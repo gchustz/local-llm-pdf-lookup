@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" width="800" height="550">
+  <rect width="800" height="550" fill="#ffffff"/>
+  <g font-family="sans-serif" fill="#202326">
+    <g stroke="#d6d9db" stroke-width="1">
+      <path d="M96 50H774 M96 150H774 M96 250H774 M96 350H774 M96 450H774"/>
+    </g>
+    <g fill="none" stroke="#34383b" stroke-width="1.4">
+      <path d="M96 37V450H774"/>
+      <path d="M90 50H96 M90 150H96 M90 250H96 M90 350H96 M90 450H96"/>
+      <path d="M120 450V456 M190 450V456 M260 450V456 M330 450V456 M400 450V456 M470 450V456 M540 450V456 M610 450V456 M680 450V456 M750 450V456"/>
+    </g>
+    <g font-size="15" text-anchor="end">
+      <text x="81" y="55">60</text>
+      <text x="81" y="155">40</text>
+      <text x="81" y="255">20</text>
+      <text x="81" y="355">0</text>
+      <text x="81" y="455">−20</text>
+    </g>
+    <g font-size="15" text-anchor="middle">
+      <text x="120" y="475">2013</text>
+      <text x="190" y="475">2014</text>
+      <text x="260" y="475">2015</text>
+      <text x="330" y="475">2016</text>
+      <text x="400" y="475">2017</text>
+      <text x="470" y="475">2018</text>
+      <text x="540" y="475">2019</text>
+      <text x="610" y="475">2020</text>
+      <text x="680" y="475">2021</text>
+      <text x="750" y="475">2022</text>
+    </g>
+    <text x="435" y="501" font-size="17" text-anchor="middle">Year of publication</text>
+    <text transform="translate(29 244) rotate(-90)" font-size="17" text-anchor="middle">Change in resident C mineralisation (%)</text>
+    <path d="M120 201.2L750 308.8" fill="none" stroke="#51585d" stroke-width="2.2" stroke-linecap="round"/>
+    <g fill="#22272a" stroke="#22272a" stroke-width="1.2">
+      <circle cx="190" cy="245" r="5.5"/>
+      <circle cx="260" cy="330" r="5.5"/>
+      <circle cx="330" cy="200" r="5.5"/>
+      <circle cx="330" cy="290" r="5.5"/>
+      <circle cx="400" cy="225" r="5.5"/>
+      <circle cx="470" cy="260" r="5.5"/>
+      <circle cx="540" cy="375" r="5.5"/>
+      <circle cx="610" cy="340" r="5.5"/>
+      <circle cx="680" cy="320" r="5.5"/>
+      <circle cx="750" cy="280" r="5.5"/>
+    </g>
+    <g fill="#ffffff" stroke="#22272a" stroke-width="2">
+      <circle cx="120" cy="190" r="5.8"/>
+      <circle cx="260" cy="90" r="5.8"/>
+      <circle cx="540" cy="185" r="5.8"/>
+      <circle cx="610" cy="240" r="5.8"/>
+    </g>
+    <g>
+      <text x="755" y="133" font-size="15.5" text-anchor="end">Slope = −2.4 percentage points per year</text>
+      <path d="M689 143L663 293.9" fill="none" stroke="#686e72" stroke-width="1" stroke-linecap="round"/>
+    </g>
+    <g font-size="15.5">
+      <text x="184" y="533"><tspan font-size="21" dy="1">○</tspan><tspan dy="-1"> Living donor</tspan></text>
+      <text x="385" y="533"><tspan font-size="20" dy="1">●</tspan><tspan dy="-1"> Collected or artificial exudate</tspan></text>
+    </g>
+  </g>
+</svg>

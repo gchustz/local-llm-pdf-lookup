@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 860" font-family="Arial, Helvetica, sans-serif">
+<defs>
+<radialGradient id="face" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f4f4f4"/><stop offset="0.7" stop-color="#e2e2e2"/><stop offset="1" stop-color="#c8c8c8"/></radialGradient>
+<linearGradient id="lip" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#9a9a9a"/><stop offset="1" stop-color="#e8e8e8"/></linearGradient>
+<radialGradient id="bore" cx="40%" cy="40%" r="70%"><stop offset="0" stop-color="#555"/><stop offset="1" stop-color="#111"/></radialGradient>
+<linearGradient id="nutg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fafafa"/><stop offset="1" stop-color="#9c9c9c"/></linearGradient>
+<g id="nut">
+<circle r="29" fill="#d0d0d0" stroke="#000" stroke-width="1.5"/>
+<polygon points="24,0 12,20.8 -12,20.8 -24,0 -12,-20.8 12,-20.8" fill="url(#nutg)" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+<circle r="14" fill="#eee" stroke="#000" stroke-width="1.5"/>
+<circle r="7" fill="#333" stroke="#000" stroke-width="1"/>
+<path d="M-12,-20.8 L-6,-12 M12,-20.8 L6,-12 M24,0 L14,0 M12,20.8 L6,12 M-12,20.8 L-6,12 M-24,0 L-14,0" stroke="#000" stroke-width="1"/>
+</g>
+</defs>
+<rect width="800" height="860" fill="#fff"/>
+<rect x="10" y="10" width="780" height="840" fill="none" stroke="#000" stroke-width="1.5"/>
+<!-- wheel -->
+<circle cx="404" cy="384" r="290" fill="#bbb" opacity="0.5"/>
+<circle cx="400" cy="380" r="290" fill="url(#lip)" stroke="#000" stroke-width="3"/>
+<circle cx="400" cy="380" r="276" fill="url(#face)" stroke="#000" stroke-width="2"/>
+<circle cx="400" cy="380" r="262" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="2 4"/>
+<circle cx="400" cy="380" r="118" fill="#f0f0f0" stroke="#000" stroke-width="2.5"/>
+<circle cx="400" cy="380" r="108" fill="none" stroke="#555" stroke-width="1"/>
+<circle cx="400" cy="380" r="64" fill="#ddd" stroke="#000" stroke-width="2"/>
+<circle cx="400" cy="380" r="46" fill="url(#bore)" stroke="#000" stroke-width="3"/>
+<circle cx="400" cy="380" r="30" fill="none" stroke="#999" stroke-width="1.5"/>
+<!-- centre lines -->
+<path d="M400,80 V680 M100,380 H700" stroke="#000" stroke-width="0.8" stroke-dasharray="14 4 2 4" opacity="0.6"/>
+<circle cx="400" cy="380" r="170" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="10 3 2 3"/>
+<!-- nuts -->
+<use href="#nut" x="400" y="210"/>
+<use href="#nut" x="500" y="517.5"/>
+<use href="#nut" x="238.3" y="327.5"/>
+<use href="#nut" x="561.7" y="327.5"/>
+<use href="#nut" x="300" y="517.5"/>
+<!-- arrows -->
+<g stroke="#000" stroke-width="4.5" stroke-dasharray="14 8" fill="none">
+<line x1="409.9" y1="240.4" x2="486" y2="474"/>
+<line x1="474.1" y1="499.2" x2="268" y2="349.5"/>
+<line x1="270" y1="327.5" x2="514" y2="327.5"/>
+<line x1="536.1" y1="346.3" x2="330" y2="496"/>
+</g>
+<g fill="#000">
+<polygon points="0,0 -20,-8 -20,8" transform="translate(490.1,487.6) rotate(72)"/>
+<polygon points="0,0 -20,-8 -20,8" transform="translate(263.9,346.3) rotate(216)"/>
+<polygon points="0,0 -20,-8 -20,8" transform="translate(530,327.5) rotate(0)"/>
+<polygon points="0,0 -20,-8 -20,8" transform="translate(325.9,499.2) rotate(144)"/>
+</g>
+<!-- callouts -->
+<g fill="#fff" stroke="#000" stroke-width="2.5">
+<circle cx="400" cy="158" r="17"/>
+<circle cx="530.5" cy="559.6" r="17"/>
+<circle cx="189" cy="311.4" r="17"/>
+<circle cx="611" cy="311.4" r="17"/>
+<circle cx="269.5" cy="559.6" r="17"/>
+</g>
+<g font-size="20" font-weight="bold" text-anchor="middle" fill="#000">
+<text x="400" y="165">1</text>
+<text x="530.5" y="566.6">2</text>
+<text x="189" y="318.4">3</text>
+<text x="611" y="318.4">4</text>
+<text x="269.5" y="566.6">5</text>
+</g>
+<!-- leader -->
+<path d="M434,398 L560,442 H570" fill="none" stroke="#000" stroke-width="2"/>
+<circle cx="434" cy="398" r="3.5" fill="#000"/>
+<rect x="570" y="426" width="150" height="32" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="645" y="447" font-size="14" font-weight="bold" text-anchor="middle">HUB SPIGOT BORE</text>
+<!-- caption -->
+<rect x="150" y="710" width="500" height="100" fill="#fff" stroke="#000" stroke-width="3"/>
+<rect x="156" y="716" width="488" height="88" fill="none" stroke="#000" stroke-width="1"/>
+<text x="400" y="747" font-size="21" font-weight="bold" text-anchor="middle">SEQUENCE: 1 → 2 → 3 → 4 → 5</text>
+<line x1="180" y1="762" x2="620" y2="762" stroke="#000" stroke-width="1"/>
+<text x="400" y="790" font-size="17" font-weight="bold" text-anchor="middle">DRY THREADS ONLY — DO NOT LUBRICATE</text>
+</svg>

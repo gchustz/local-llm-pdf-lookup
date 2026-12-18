@@ -1,0 +1,37 @@
+# Server mode: the app on a Linux host with an NVIDIA card, reachable from your tailnet only. The index and models live in a Docker
+# volume, the PDF library is mounted read-only. Nothing has a default address: set the variables below in the environment or in an
+# env file (docker compose --env-file FILE ...).
+#   PDFRAG_ADDRESS  your tailnet address (100.64.0.0/10); the app refuses any other address but loopback
+#   PDFRAG_GPU      which card the container sees: its UUID from nvidia-smi -L, or an index
+#   PDFRAG_LIBRARY  the folder of PDFs on the host (mounted read-only)
+#   optional: PDFRAG_PORT (8790), PDFRAG_NAME (another name of the host for the address bar), PDFRAG_LEVEL (q3swap),
+#             PDFRAG_IMAGE (pdfrag:dev), PDFRAG_PROJECT and PDFRAG_CONTAINER (pdfrag), PDFRAG_VOLUME (pdfrag-data)
+#   docker compose -f compose.yaml run --rm pdfrag --fetch-models     (one-time model download)
+#   docker compose -f compose.yaml up -d
+name: ${PDFRAG_PROJECT:-pdfrag}
+services:
+  pdfrag:
+    image: ${PDFRAG_IMAGE:-pdfrag:dev}
+    container_name: ${PDFRAG_CONTAINER:-pdfrag}
+    init: true
+    restart: unless-stopped
+    network_mode: host          # the app itself binds only PDFRAG_ADDRESS; its llama-servers bind 127.0.0.1
+    runtime: nvidia
+    command: ["--serve", "${PDFRAG_ADDRESS:?set PDFRAG_ADDRESS to your tailnet address}", "--port", "${PDFRAG_PORT:-8790}", "--name", "${PDFRAG_NAME:-localhost}"]
+    environment:
+      NVIDIA_VISIBLE_DEVICES: ${PDFRAG_GPU:?set PDFRAG_GPU to the card to use (UUID or index)}
+      NVIDIA_DRIVER_CAPABILITIES: compute,utility
+      PDFRAG_LEVEL: ${PDFRAG_LEVEL:-q3swap}   # q3 taking turns, all on the card: fits a small 8 GB card shared with other programs
+      # On hosts with very many threads, OpenBLAS in each page reader starts one per thread and can run into pids_limit
+      OPENBLAS_NUM_THREADS: "4"
+      OMP_NUM_THREADS: "4"
+    volumes:
+      - data:/data
+      - ${PDFRAG_LIBRARY:?set PDFRAG_LIBRARY to the folder of PDFs}:/library:ro
+    mem_limit: 24g
+    memswap_limit: 24g
+    cpus: 8
+    pids_limit: 512
+volumes:
+  data:
+    name: ${PDFRAG_VOLUME:-pdfrag-data}

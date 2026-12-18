@@ -1,0 +1,527 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Primary statements",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The primary financial statements of Hollin Ridge Joinery Ltd for the year ended 31 December 2024 have been prepared in accordance with United Kingdom Generally Accepted Accounting Practice, comprising Financial Reporting Standard 102 (The Financial Reporting Standard applicable in the UK and Republic of Ireland) and the requirements of the Companies Act 2006. They are drawn up under the historical cost convention and on the going concern basis, reflecting the Board's assessment of trading performance, committed borrowing facilities and projected cash headroom for at least twelve months from the date of approval. To ensure consistency across the four statements, all monetary figures are presented in thousands of pounds sterling (£000) unless explicitly stated otherwise, and each statement should be read alongside the accompanying notes to the accounts, which form an integral part of these financial statements.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Income statement",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The income statement is presented using the function-of-expense format permitted by Schedule 1 to the Large and Medium-sized Companies and Groups (Accounts and Reports) Regulations 2008. Direct timber, sheet materials, ironmongery, workshop labour, factory overheads and production depreciation are charged to cost of sales, whereas design administration, commercial management, finance, premises overheads unrelated to manufacture and software amortisation are recognised within administrative expenses. Comparative figures for the year ended 31 December 2023 have been restated on the basis explained in footnote 2.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "y2-revenue-2024",
+    "y2-revenue-2023-restated",
+    "y2-admin-2023-restated",
+    "y2-gross-profit-2023-restated",
+    "y2-profit-after-tax-2024"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2024 (£000)",
+     "2023 restated² (£000)"
+    ],
+    [
+     "Revenue",
+     "5,310",
+     "4,760"
+    ],
+    [
+     "Cost of sales",
+     "(3,450)",
+     "(3,135)"
+    ],
+    [
+     "Gross profit",
+     "1,860",
+     "1,625"
+    ],
+    [
+     "Administrative expenses",
+     "(1,280)",
+     "(1,130)"
+    ],
+    [
+     "Operating profit",
+     "580",
+     "495"
+    ],
+    [
+     "Finance costs",
+     "(42)",
+     "(38)"
+    ],
+    [
+     "Profit before taxation",
+     "538",
+     "457"
+    ],
+    [
+     "Tax on profit",
+     "(134)",
+     "(110)"
+    ],
+    [
+     "Profit for the financial year",
+     "404",
+     "347"
+    ]
+   ],
+   "text": "All results arise from continuing operations. The company recognised no items of other comprehensive income in either year; accordingly, total comprehensive income for each period equals profit for the financial year and no separate statement of comprehensive income is presented.",
+   "title": "Income statement for the year ended 31 December 2024¹",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1. Presentation currency and rounding: All amounts in the primary statements are stated in thousands of pounds sterling (£000), the company's functional and presentational currency. Individual balances are rounded to the nearest £1,000, and where minor rounding variances arise between underlying ledger balances and displayed totals, component presentation is reconciled so that every subtotal and total equals the exact arithmetic sum of its reported parts.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2. Restatement of FY2023 comparative figures: During the preparation of the 2024 financial statements, management reviewed the accounting treatment of the customer rebate granted to Marlow & Pike. In the financial statements previously approved for the year ended 31 December 2023, that rebate was recorded within administrative expenses. Under Section 23 of FRS 102 (Revenue), revenue must be measured at the fair value of the consideration received or receivable, net of trade discounts and volume rebates. Comparative figures for 2023 have therefore been restated to deduct the Marlow & Pike rebate directly from revenue and remove the corresponding charge from administrative expenses. The reclassification reduces 2023 revenue, gross profit and administrative expenses by an equal amount and has no effect on operating profit, profit before taxation, profit for the financial year, net assets, total equity or cash flows. A full line-by-line reconciliation is set out in the prior-period restatement note in the notes to the accounts.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Balance sheet",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The balance sheet presents the company's financial position as at 31 December 2024 with comparative balances as at 31 December 2023. Assets expected to be realised or consumed in the normal operating cycle of bespoke and batch joinery manufacture are classified as current assets, while workshop machinery, leasehold and freehold improvements, vehicles and enterprise software held for continuing operational use are carried within fixed assets at cost less accumulated depreciation or amortisation. Liabilities are disaggregated between amounts falling due within twelve months of the reporting date and amounts falling due after more than one year, with deferred taxation presented separately within provisions for liabilities.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "y2-cash-2024"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2024 (£000)",
+     "2023 (£000)"
+    ],
+    [
+     "Fixed assets",
+     "",
+     ""
+    ],
+    [
+     "Intangible assets",
+     "38",
+     "44"
+    ],
+    [
+     "Tangible assets",
+     "1,664",
+     "1,510"
+    ],
+    [
+     "Total fixed assets",
+     "1,702",
+     "1,554"
+    ],
+    [
+     "Current assets",
+     "",
+     ""
+    ],
+    [
+     "Stocks",
+     "540",
+     "465"
+    ],
+    [
+     "Debtors",
+     "912",
+     "785"
+    ],
+    [
+     "Cash at bank and in hand",
+     "113",
+     "190"
+    ],
+    [
+     "Total current assets",
+     "1,565",
+     "1,440"
+    ],
+    [
+     "Creditors: amounts falling due within one year",
+     "",
+     ""
+    ],
+    [
+     "Trade and other payables",
+     "(618)",
+     "(572)"
+    ],
+    [
+     "Corporation tax payable",
+     "(114)",
+     "(98)"
+    ],
+    [
+     "Borrowings",
+     "(105)",
+     "(100)"
+    ],
+    [
+     "Total creditors falling due within one year",
+     "(837)",
+     "(770)"
+    ],
+    [
+     "Net current assets",
+     "728",
+     "670"
+    ],
+    [
+     "Total assets less current liabilities",
+     "2,430",
+     "2,224"
+    ],
+    [
+     "Creditors: amounts falling due after more than one year",
+     "",
+     ""
+    ],
+    [
+     "Borrowings",
+     "(375)",
+     "(435)"
+    ],
+    [
+     "Provisions for liabilities",
+     "",
+     ""
+    ],
+    [
+     "Deferred taxation",
+     "(84)",
+     "(72)"
+    ],
+    [
+     "Net assets",
+     "1,971",
+     "1,717"
+    ],
+    [
+     "Capital and reserves",
+     "",
+     ""
+    ],
+    [
+     "Called-up share capital",
+     "100",
+     "100"
+    ],
+    [
+     "Share premium account",
+     "250",
+     "250"
+    ],
+    [
+     "Profit and loss account",
+     "1,621",
+     "1,367"
+    ],
+    [
+     "Total equity",
+     "1,971",
+     "1,717"
+    ]
+   ],
+   "text": "Cash at bank and in hand is presented on the balance sheet at £113k as at 31 December 2024, representing the exact balance of £112,906 reconciled to bank confirmations in the cash note. Because the restatement described in footnote 2 was purely an income statement reclassification, comparative balance sheet figures at 31 December 2023 were unaffected.",
+   "title": "Balance sheet as at 31 December 2024¹",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "These financial statements were approved and authorised for issue by the Board of Directors on 22 April 2025 in accordance with section 414 of the Companies Act 2006, and were signed on its behalf by Priya Halvorsen, Finance Director. Hollin Ridge Joinery Ltd is a private company limited by shares, incorporated and domiciled in England and Wales (company registration number 09482716).",
+   "title": "Approval of the financial statements",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Statement of changes in equity",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The statement of changes in equity reconciles the opening and closing balances of each component of shareholders' funds across the two financial years. Called-up share capital comprises ordinary shares of £1 each, all allotted, called up and fully paid, carrying equal voting and dividend rights. The share premium account records the excess of proceeds received over nominal value on historical share issues and is non-distributable. The profit and loss account represents cumulative undistributed profits after taxation and forms the company's distributable reserve; equity dividends are recognised only when paid or formally approved by shareholders.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "",
+     "Called-up share capital (£000)",
+     "Share premium account (£000)",
+     "Profit and loss account (£000)",
+     "Total equity (£000)"
+    ],
+    [
+     "At 1 January 2023",
+     "100",
+     "250",
+     "1,140",
+     "1,490"
+    ],
+    [
+     "Profit for the financial year",
+     "—",
+     "—",
+     "347",
+     "347"
+    ],
+    [
+     "Total comprehensive income for 2023",
+     "—",
+     "—",
+     "347",
+     "347"
+    ],
+    [
+     "Equity dividends paid",
+     "—",
+     "—",
+     "(120)",
+     "(120)"
+    ],
+    [
+     "At 31 December 2023",
+     "100",
+     "250",
+     "1,367",
+     "1,717"
+    ],
+    [
+     "Profit for the financial year",
+     "—",
+     "—",
+     "404",
+     "404"
+    ],
+    [
+     "Total comprehensive income for 2024",
+     "—",
+     "—",
+     "404",
+     "404"
+    ],
+    [
+     "Equity dividends paid",
+     "—",
+     "—",
+     "(150)",
+     "(150)"
+    ],
+    [
+     "At 31 December 2024",
+     "100",
+     "250",
+     "1,621",
+     "1,971"
+    ]
+   ],
+   "text": "No shares were issued, cancelled or repurchased during 2023 or 2024. The comparative reclassification explained in footnote 2 had no impact on profit for 2023 or on opening and closing reserves at 31 December 2023.",
+   "title": "Statement of changes in equity for the year ended 31 December 2024¹",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Statement of cash flows",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The statement of cash flows is prepared using the indirect method under Section 7 of FRS 102, starting from operating profit and adjusting for non-cash depreciation and amortisation charges and for movements in stocks, debtors and trade and other payables between the opening and closing balance sheets. Corporation tax payments are presented within operating activities, whereas interest paid on term loans and asset finance agreements is classified alongside borrowing movements and equity dividends within financing activities so that operating cash flow reflects underlying trading conversion before capital structure costs. Capital expenditure represents cash paid for workshop machinery, site improvements and software additions during the period.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2024 (£000)",
+     "2023 (£000)"
+    ],
+    [
+     "Cash flows from operating activities",
+     "",
+     ""
+    ],
+    [
+     "Operating profit",
+     "580",
+     "495"
+    ],
+    [
+     "Depreciation of tangible fixed assets",
+     "156",
+     "140"
+    ],
+    [
+     "Amortisation of intangible fixed assets",
+     "18",
+     "18"
+    ],
+    [
+     "Increase in stocks",
+     "(75)",
+     "(55)"
+    ],
+    [
+     "Increase in debtors",
+     "(127)",
+     "(65)"
+    ],
+    [
+     "Increase in trade and other payables",
+     "46",
+     "42"
+    ],
+    [
+     "Cash generated from operations",
+     "598",
+     "575"
+    ],
+    [
+     "Corporation tax paid",
+     "(106)",
+     "(92)"
+    ],
+    [
+     "Net cash generated from operating activities",
+     "492",
+     "483"
+    ],
+    [
+     "Cash flows from investing activities",
+     "",
+     ""
+    ],
+    [
+     "Purchase of tangible fixed assets",
+     "(310)",
+     "(230)"
+    ],
+    [
+     "Purchase of intangible fixed assets",
+     "(12)",
+     "(10)"
+    ],
+    [
+     "Net cash used in investing activities",
+     "(322)",
+     "(240)"
+    ],
+    [
+     "Cash flows from financing activities",
+     "",
+     ""
+    ],
+    [
+     "Proceeds from new borrowings",
+     "60",
+     "80"
+    ],
+    [
+     "Repayment of borrowings",
+     "(115)",
+     "(105)"
+    ],
+    [
+     "Interest paid",
+     "(42)",
+     "(38)"
+    ],
+    [
+     "Equity dividends paid",
+     "(150)",
+     "(120)"
+    ],
+    [
+     "Net cash used in financing activities",
+     "(247)",
+     "(183)"
+    ],
+    [
+     "Net (decrease)/increase in cash and cash equivalents",
+     "(77)",
+     "60"
+    ],
+    [
+     "Cash and cash equivalents at beginning of year",
+     "190",
+     "130"
+    ],
+    [
+     "Cash and cash equivalents at end of year",
+     "113",
+     "190"
+    ]
+   ],
+   "text": "Cash and cash equivalents comprise solely cash at bank and in hand; no bank overdrafts, money-market deposits or restricted cash balances were held at 31 December 2024 or 31 December 2023. The comparative reclassification described in footnote 2 did not affect operating profit or cash flows for 2023.",
+   "title": "Statement of cash flows for the year ended 31 December 2024¹",
+   "type": "table"
+  }
+ ]
+}

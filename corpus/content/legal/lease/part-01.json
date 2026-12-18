@@ -1,0 +1,465 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Residential Lease Agreement",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "This Agreement is made on 12 August 2024 between Harrowgate Residential LLC, whose registered office is at 9 Quarry Row, Brackenford (the Landlord), and Dana Okafor (the Tenant), for the letting of Unit 4B, 218 Linnet Street, Brackenford (the Premises).",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "lease-parties"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Landlord agrees to let and the Tenant agrees to take the Premises for residential use upon the terms set out below and in the schedules to this Agreement.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "1. Parties and Premises",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1.1 Description of the letting",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Premises are a one-bedroom flat on the fourth floor of the building. The flat is shown edged in heavy line on the floor plan in Schedule B. The letting extends to the inside of the entrance door to the flat and includes the hall cupboard and the cupboard opening off the kitchen, whether or not those cupboards are separately marked on the plan.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The room names on the plan are for ease of identification. The Tenant shall take all measurements required for the fitting of furniture, curtains or other articles at the flat. No allowance in rent shall be made for a difference between a measurement taken from the plan and a measurement taken at the flat.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1.2 Fittings and equipment",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The letting includes the floor coverings, light fittings, blinds, kitchen appliances and other articles supplied by the Landlord and entered on the condition report in Schedule C. These articles shall remain the property of the Landlord. The Tenant shall keep them at the Premises and shall obtain the Landlord’s written consent before removing any of them to storage, even for a short period.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "An article left in the flat by a former occupier and accepted by the Tenant for the Tenant’s own use shall be entered as such on the condition report. The Landlord shall have no duty to service or replace an article so entered.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1.3 Common parts",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Tenant may use the entrance hall, stairs, lift and fourth-floor landing in common with the other occupiers for access to and from the Premises. The Tenant may also use the rear passage for access to the refuse enclosure and the mailboxes in the entrance hall for the receipt of mail. The Tenant shall keep the approaches to the lift and the doors to the stairs clear at all times.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "No parking space, basement compartment or part of the roof is included in the letting. The space on the landing beside the entrance door is part of the common landing. Delivery of a parcel to that space shall give no right to leave goods there.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1.4 Management of the building",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Landlord has appointed Miriam Castell, Property Manager, to attend to the day-to-day management of the letting. The Property Manager may arrange the issue of keys, receive reports of defects and make appointments on behalf of the Landlord for the purposes of Section 9. The Landlord shall advise the Tenant of any change in the person to whom such matters are to be referred.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "2. Term and Possession",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.1 Period of letting",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The tenancy shall run for a fixed term of 12 months beginning on 1 September 2024 and ending on 31 August 2025, both dates inclusive, and shall thereafter run from month to month unless brought to an end in accordance with this Agreement.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "lease-term"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.2 Delivery of possession",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Landlord shall make the flat available for occupation on the opening day of the term. The Tenant shall arrange a time with the Property Manager for collection of the keys and inspection of the flat. If the Tenant wishes another person to collect the keys, the Tenant shall give the Property Manager that person’s full name and written authority to sign for the keys.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Where the flat is ready for occupation and the keys have been made available as arranged, a delay on the Tenant’s part in collecting them or in bringing furniture to the flat shall have no effect on the commencement of rent.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.3 Monthly tenancy",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Each rental period following the fixed term shall be a calendar month. The provisions of this Agreement shall remain in force so far as they apply to a monthly letting. Neither party need sign a fresh letting agreement for the monthly tenancy to take effect.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Either party may end the monthly tenancy by giving the other at least one full calendar month’s written notice expiring on the last day of a rental period. Notice may be given during the fixed term to take effect at its end. This paragraph gives neither party a right to shorten the fixed term.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.4 Giving up possession",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "By the end of the last day of the tenancy the Tenant shall remove all persons and belongings for which the Tenant is responsible, empty the mailbox and leave the flat reasonably clean and free of refuse. The Tenant shall close the windows, lock the entrance door and deliver the keys in the manner set out in Section 5.3. Arrangements for the use of the lift on removal day shall be made with the Property Manager in advance.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "3. Rent and Charges",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.1 Rent payable",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Rent for the Premises",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "Item",
+     "Amount",
+     "Due"
+    ],
+    [
+     "Monthly rent",
+     "$1,350",
+     "1st of each month, in advance"
+    ]
+   ],
+   "facts": [
+    "lease-rent"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Tenant shall pay the rent by bank transfer to the Landlord’s operating account. The Property Manager shall supply the bank particulars to the Tenant before the first payment falls due. The Tenant shall enter the flat number and the Tenant’s surname in the reference field of each transfer so that the payment can be credited to the correct rent ledger.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The first payment shall cover the opening calendar month of the term. Thereafter the Tenant shall make payment regularly without waiting for a bill, a rent statement or a request from the Landlord. The security deposit payable under Section 5 is a separate payment and shall be identified separately on transfer.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.2 Time of payment",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Payment shall be made in time for the funds to reach the Landlord on the due date. Where the Tenant’s bank does not process transfers on a Saturday, Sunday or bank holiday, the Tenant shall make the necessary arrangements on the preceding banking day. The Tenant shall bear any fee charged by the Tenant’s bank for making the transfer.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If a transfer is refused or returned, the Tenant shall arrange a replacement payment promptly and advise the Property Manager of the reference used for it. A transfer instruction appearing on the Tenant’s bank statement as pending shall be checked by the Tenant before a second instruction is given.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.3 Payment records",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "On request the Landlord shall supply a statement showing the rent charged, the payments credited and the balance, if any, owing for the period requested. The Tenant shall draw any apparent omission to the attention of the Property Manager and give the date, amount and bank reference of the payment in question. The Tenant may cover unrelated entries on any bank record supplied for this purpose.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Acceptance of part of a payment shall leave the balance payable. Where a payment has been credited twice in error, the Landlord may correct the entry and shall furnish the Tenant with a corrected statement.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.4 Water and other services",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Landlord shall pay the charge for water supplied to the Premises. The Tenant shall arrange and pay for all other utilities serving the flat, including electricity and gas, together with any telephone, internet or television service ordered by the Tenant. Charges for lighting and operating the common parts of the building shall be borne by the Landlord.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Tenant shall have the supply accounts put in the Tenant’s name with effect from the commencement of the tenancy and shall give the suppliers a forwarding address on leaving. Where access to the building’s meter cupboard is required for a reading, the Property Manager shall arrange access on reasonable notice. The Tenant shall quote the number on the meter when reporting a reading to a supplier.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If a supplier bills the Landlord directly for a service chargeable to the Tenant under this paragraph, the Landlord shall give the Tenant a copy of the bill showing the period of supply. The Tenant shall reimburse the Landlord within 14 days of receipt for the portion properly attributable to the tenancy. No handling charge shall be added.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "5. Security Deposit",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5.1 Payment on signing",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "On signing this Agreement the Tenant shall pay the Landlord a security deposit of $2,400 (two months’ rent).",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "lease-deposit-amount"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Landlord shall acknowledge receipt in writing, giving the date of receipt and the amount received. Where payment is made on the Tenant’s behalf, the receipt shall also show the name of the person making payment. The Tenant shall retain the receipt with the Tenant’s copy of this Agreement.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Tenant shall have no right to apply the deposit towards the last rental payment or to direct the Landlord to draw on it during the tenancy in place of a payment falling due under Section 3.1. The giving of notice by either party shall make no difference to this provision.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5.2 Deductions",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Landlord may deduct from the deposit only rent remaining unpaid and the reasonable cost of making good damage to the Premises or the Landlord’s fittings and equipment beyond fair wear and tear. In deciding whether damage exceeds fair wear and tear, the Landlord shall compare the condition at the end of the letting with the condition recorded at entry in the Schedule C condition report.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Regard shall be had to the age and quality of the article concerned, its state of repair when supplied, the length of the letting and the use reasonably to be expected of it in a dwelling. Ordinary fading of a blind exposed to sunlight and gradual flattening of carpet in a doorway are examples of fair wear. A burn in the carpet or a split in a door caused by forcing it open shall be treated as damage.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Where a satisfactory repair can be carried out, the cost allowed shall be the cost of that repair. Where replacement is reasonably necessary, allowance shall be made for the useful life already spent. The Landlord shall give credit for any sum already paid by the Tenant towards making good the same damage.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Property Manager shall offer the Tenant an opportunity to attend the closing inspection. If the Tenant cannot attend at the time arranged, the Property Manager may proceed with the inspection and shall make the inspection notes available to the Tenant on request.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5.3 Return of deposit and keys",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Landlord shall return the deposit to the Tenant, less any deductions allowed under Section 5.2, within 30 days after the Tenant has both vacated the Premises and handed back the keys.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "lease-deposit-return"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Tenant shall hand all sets of keys, including duplicates, the mailbox key and any building entry fobs, to the Property Manager or to a person designated in writing by the Property Manager. The person receiving them shall give the Tenant a dated receipt. Keys shall not be left inside the flat or put through the mail slot of the management office unless the Property Manager has agreed to that arrangement in advance.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Tenant shall supply a forwarding address for correspondence and may give written instructions for payment by bank transfer. In the absence of transfer instructions the Landlord shall make the refund by check payable to the Tenant. Any statement of deductions shall accompany the check or, where payment is made by transfer, be sent to the Tenant at the time of payment.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

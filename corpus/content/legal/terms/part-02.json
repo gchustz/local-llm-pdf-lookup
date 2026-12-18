@@ -1,0 +1,276 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3. Payouts and Reserves",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Here's the deal: when a customer taps, dips, or types a card at your checkout, the money doesn't teleport straight into your checking account. It travels through the Card Networks, clears our settlement pipes, gets netted against the fees in Section 2, and lands in your linked Settlement Account (see Section 1 for all capitalized definitions). Most days, payouts run like clockwork. Sometimes, though, we need to hold back a slice of your card sales in a Reserve (also defined in Section 1) to cover refunds or disputes that surface well after the register closes. This Section explains how payouts arrive, when we can adjust them, and how Reserves work.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.1 Standard Payouts and Your Settlement Account",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To receive Settlement Proceeds, you must keep an active, verified U.S. business checking account linked as your Settlement Account in the Merchant Dashboard. After each daily batch closes, Tallypay Inc. (\"Tallypay\") tallies your captured card sales, subtracts processing fees under Section 2, refunds, and any adjustments under Section 3.2 or Section 4, and initiates an ACH transfer to your Settlement Account on the standard payout schedule shown in Figure 3-1. You authorize Tallypay and its sponsor banks to credit your Settlement Account for net payouts and to send small test micro-deposits whenever you add or change bank details.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Standard payout timing counts Business Days only (defined in Section 1), so weekends and federal banking holidays do not count toward transit. Once Tallypay sends a payout file into the ACH network, posting speed depends on your bank's clearing rules, which sit outside our control. If your bank rejects a transfer because your Settlement Account is closed, frozen, or mistyped, we hold the returned funds in your Tallypay balance until you verify a working account in the Merchant Dashboard. Swapping bank accounts may trigger a short verification pause to guard against account takeover.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.2 Offsets, Adjustments, and Negative Balances",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Payouts always reflect your net balance, not gross sales. Tallypay may automatically deduct or offset amounts you owe under these Terms—including Section 2 fees, customer refunds, Card Network assessments, and Section 4 dispute debits—from pending payouts, your Reserve, or any other Tallypay account you control. If refunds or disputes push your balance below zero, you owe the shortfall immediately. You give Tallypay ongoing authorization to debit your Settlement Account via ACH for any negative balance without separate invoice approval, and we may pause outgoing payouts until your balance turns positive again.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.3 Reserves: Why We Hold Back a Slice of Your Sales",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Card processing carries a built-in timing gap: Tallypay pays you for a sale long before a cardholder's right to seek a refund or file a dispute expires. If a shop shuts down, ships faulty goods, or can't cover customer claims, Tallypay remains financially liable to the Card Networks. To manage that exposure, Tallypay may place a Reserve (see Section 1) on your account at onboarding or anytime later. Common triggers include sudden jumps in Processing Volume, high average ticket sizes, pre-orders or custom work delivered well after checkout, rising refund or dispute rates under Section 4, catalog shifts, or weakened financial health.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Depending on your shop's risk profile, a Reserve may be structured as a rolling percentage withheld from daily card sales, a fixed cushion funded from incoming settlements, or a minimum floor maintained while elevated risk continues. We notify you in the Merchant Dashboard and by email whenever we impose or modify a Reserve, specifying the rate or cap. Reserve balances do not earn interest for you and may be held alongside other merchant reserves at Tallypay's banking partners, though our ledger tracks your exact dollar balance. Released Reserve funds flow back to your Settlement Account on the staged timeline shown in Figure 3-1.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A Reserve is not a fine or hidden fee—it's a refundable security cushion funded from your card sales while recent orders settle down. Every dollar in your Reserve still belongs to you unless we draw on it for actual unpaid obligations like refunds, Section 2 fees, or Section 4 disputes. As each milestone in Figure 3-1 arrives, the remaining funds head straight to your Settlement Account, and you can request a Risk Team review whenever your volume stabilizes.",
+   "title": "Here's the deal on Reserves",
+   "type": "aside"
+  },
+  {
+   "facts": [
+    "terms-payout-timeline"
+   ],
+   "items": [
+    "Standard Payout Timeline",
+    "Sale Captured (T)",
+    "Batching & ACH Clearing",
+    "Standard Payout Arrives: T+2 Business Days",
+    "Reserve Release Schedule",
+    "Reserve Imposed (Day 0)",
+    "Day 30: 1/3 Released (First Equal Part)",
+    "Day 60: 1/3 Released (Second Equal Part)",
+    "Day 90: 1/3 Released (Final Equal Part)",
+    "100% of Held Reserve Released in Three Equal Parts"
+   ],
+   "rows": [],
+   "text": "A clean, horizontal two-track infographic timeline on a crisp white background with slate-navy, teal, and warm-amber accents, styled like modern fintech documentation. The top track is titled 'Standard Payout Timeline' and features a short left-to-right progress bar beginning at a navy node labeled 'Sale Captured (T)', passing over a lightly shaded bar labeled 'Batching & ACH Clearing', and ending at a highlighted teal node labeled 'Standard Payout Arrives: T+2 Business Days'. Separated by a subtle horizontal divider rule, the bottom track is titled 'Reserve Release Schedule' and shows a longer left-to-right timeline beginning at an amber node labeled 'Reserve Imposed (Day 0)', followed by three evenly spaced teal milestone nodes along the line: 'Day 30: 1/3 Released (First Equal Part)', 'Day 60: 1/3 Released (Second Equal Part)', and 'Day 90: 1/3 Released (Final Equal Part)'. Underneath the three release milestones, a bracket spans from Day 30 to Day 90 with a centered summary pill reading '100% of Held Reserve Released in Three Equal Parts'. Keep typography crisp sans-serif with generous whitespace and no extraneous numbers or dates.",
+   "title": "Figure 3-1: Standard Payout and Reserve Release Timeline",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.4 Reserves vs. Routine Delays and Account Holds",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Status",
+     "Typical Trigger",
+     "Can You Keep Processing?",
+     "How Funds Release"
+    ],
+    [
+     "Routine Delay",
+     "Bank holiday, weekend cutoff, or bank verification check",
+     "Yes, uninterrupted",
+     "Next available clearing cycle once bank clears"
+    ],
+    [
+     "Reserve (Section 3.3)",
+     "Volume spike, pre-orders, or rising dispute risk",
+     "Yes; only the Reserve slice is held",
+     "Released in stages per Figure 3-1, less offsets"
+    ],
+    [
+     "Account Hold (Section 5)",
+     "Suspected fraud, prohibited goods, or material breach",
+     "Paused or restricted pending review",
+     "Held until review or post-termination risk clears"
+    ]
+   ],
+   "text": "Check your Merchant Dashboard status banner to see which category applies to any held payout.",
+   "title": "Table 3-1: Routine Payout Delays, Reserves, and Account Holds",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.5 Security Interest and Post-Termination Reserves",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To secure your obligations under these Terms, you grant Tallypay Inc. (410 Brazos Creek Way, Suite 420, Austin, TX 78701) a continuing, first-priority security interest and lien under the Uniform Commercial Code in your Reserve balance, pending Settlement Proceeds, and funds in your Tallypay balance. You authorize us to file financing statements needed to perfect that interest if your account defaults. If either party terminates this Agreement under Section 5, we may keep an existing Reserve—or fund a new one from final settlements—until post-termination exposure to refunds, Card Network fines, and Section 4 disputes ends.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4. Disputes and Chargebacks",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.1 How a Card Dispute Starts",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Even the best-run shop faces a customer dispute eventually. A Chargeback (defined in Section 1) occurs when a cardholder asks their issuing bank to reverse a purchase—claiming unauthorized card use, non-delivery, an item materially different from its description, or an unfulfilled refund. The issuing bank pulls the funds through the Card Network and notifies Tallypay. Here's the catch worth knowing upfront: Tallypay does not judge who wins a Chargeback. The cardholder's bank decides under Card Network Rules, while our role is to alert you promptly, gather your evidence, and transmit your response on your behalf.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.2 Deductions, Fees, and Your Response Window",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "terms-chargeback-fee"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "When a customer disputes a charge, Tallypay alerts you by email and flags the order in your Merchant Dashboard. Immediately upon receiving the Chargeback notice, Tallypay deducts the disputed transaction amount plus a $15 chargeback fee from your available balance, pending payouts, Reserve (Section 3.3), or linked Settlement Account under Section 3.2. To contest the claim, you have 7 days from our notice to upload your supporting evidence through the Merchant Dashboard. If you miss that deadline or accept the dispute, the cardholder wins automatically. If the issuing bank rules in your favor, we return the disputed sale amount to your balance, though the chargeback fee remains non-refundable under Section 2.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.3 Tips for Stronger Evidence",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Bank analysts review stacks of dispute files daily and rarely wade through cluttered uploads. Match your proof to the exact reason code listed in the Merchant Dashboard, keep images crisp, and stick to verifiable facts:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Itemized receipt or invoice: Show your statement descriptor, sale date, line items, taxes, and final total matching the disputed charge.",
+    "Proof of delivery or completion: Upload carrier tracking confirming delivery to the customer's address, plus any delivery signature. For local pickup or on-site work, include a signed pickup slip or service log.",
+    "Verification and digital-use logs: Attach AVS and CVV match records, matching billing and shipping details, and—for online or digital goods—IP addresses, device records, and account download timestamps.",
+    "Checkout refund and cancellation terms: Screenshot your policy exactly as shown at checkout, alongside any timestamped acceptance checkbox, signed quote, or receipt footer.",
+    "Complete customer communications: Include unedited email threads, support tickets, or text messages showing the buyer confirmed delivery or bypassed your stated return process.",
+    "Brief cover summary: Lead with a calm, short paragraph explaining what happened, referencing attached filenames, and addressing the specific reason code.",
+    "Clean file formatting: Merge pages into legible PDF or PNG files within dashboard size limits, and avoid external links or password-protected files that bank reviewers cannot open."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Suppose a regular at Birch & Barrel Bakery misreads a pickup note and emails you upset. Resolving the issue directly with a voluntary refund before the buyer calls their bank keeps a Chargeback off your account, spares you the non-refundable dispute fee, and protects the dispute ratios Card Networks monitor.",
+   "title": "Pro tip: Refund beats fight on small tickets",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.4 Bank Review, Escalation, and Excessive Disputes",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "After you upload your evidence before the dashboard window closes, Tallypay checks the files for formatting issues and sends them to the Card Network and issuing bank. Review durations vary by Card Network and reason code, with live status updates in the Merchant Dashboard. If you lose and believe decisive evidence was missed, you may ask us to file Card Network pre-arbitration where eligible—noting that pre-arbitration carries substantial, non-refundable network fees passed through under Section 2 if the network rules against you.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Card Networks enforce strict ceilings on merchant Chargeback rates and counts. If your dispute ratio climbs into warning territory—or signals fulfillment breakdowns or misleading billing—Tallypay may require a remediation plan, pass through Card Network monitoring fines under Section 2, establish or raise a Reserve under Section 3.3, or impose an Account Hold or termination under Section 5. Finally, keep in mind that customer Chargebacks follow Card Network Rules under this Section 4, while any legal dispute between you and Tallypay Inc. over these Terms goes to individual binding arbitration under Section 6.",
+   "title": "",
+   "type": "para"
+  }
+ ]
+}

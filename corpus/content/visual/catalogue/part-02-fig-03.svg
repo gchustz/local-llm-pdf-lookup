@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Georgia, serif">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3ede0"/><stop offset="1" stop-color="#e2d9c6"/></linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bdb5a4"/><stop offset="1" stop-color="#d6cfbf"/></linearGradient>
+<linearGradient id="elm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b98757"/><stop offset="1" stop-color="#8f6137"/></linearGradient>
+<linearGradient id="leg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7d5230"/><stop offset="1" stop-color="#a77649"/></linearGradient>
+<linearGradient id="sun" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6c8" stop-opacity=".8"/><stop offset="1" stop-color="#fff6c8" stop-opacity="0"/></linearGradient>
+<radialGradient id="bowl" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#f1ead9"/><stop offset="1" stop-color="#b9ab8f"/></radialGradient>
+</defs>
+<rect width="800" height="600" fill="url(#wall)"/>
+<rect y="330" width="800" height="270" fill="url(#floor)"/>
+<g stroke="#a89f8c" stroke-width="1" fill="none" opacity=".7">
+<path d="M0 380H800M0 440H800M0 510H800M0 580H800"/>
+<path d="M100 330V380M300 330V380M520 330V380M700 330V380M50 380V440M210 380V440M400 380V440M600 380V440M760 380V440M130 440V510M330 440V510M540 440V510M730 440V510M80 510V580M280 510V580M480 510V580M680 510V580"/>
+</g>
+<rect x="0" y="322" width="800" height="10" fill="#c9bfa8"/>
+<rect x="540" y="50" width="190" height="200" fill="#fdf7dc" stroke="#8a7a5c" stroke-width="6"/>
+<path d="M635 50V250M540 150H730" stroke="#8a7a5c" stroke-width="4"/>
+<path d="M540 250L330 560H620L730 250Z" fill="url(#sun)" opacity=".6"/>
+<ellipse cx="400" cy="548" rx="290" ry="18" fill="#6b5a40" opacity=".25"/>
+<!-- far chairs -->
+<g fill="#5b3d24">
+<rect x="150" y="300" width="6" height="130"/><rect x="226" y="300" width="6" height="130"/>
+<rect x="150" y="300" width="82" height="8"/>
+<path d="M165 308V380M178 308V380M191 308V380M204 308V380M217 308V380" stroke="#5b3d24" stroke-width="3"/>
+<rect x="146" y="380" width="90" height="9"/><rect x="150" y="389" width="6" height="55"/><rect x="226" y="389" width="6" height="55"/>
+<rect x="568" y="300" width="6" height="130"/><rect x="644" y="300" width="6" height="130"/>
+<rect x="568" y="300" width="82" height="8"/>
+<path d="M583 308V380M596 308V380M609 308V380M622 308V380M635 308V380" stroke="#5b3d24" stroke-width="3"/>
+<rect x="564" y="380" width="90" height="9"/><rect x="568" y="389" width="6" height="55"/><rect x="644" y="389" width="6" height="55"/>
+</g>
+<!-- near chairs -->
+<g fill="#4a3019">
+<rect x="40" y="380" width="8" height="200"/><rect x="138" y="380" width="8" height="200"/>
+<rect x="40" y="380" width="106" height="10"/>
+<path d="M58 390V470M72 390V470M86 390V470M100 390V470M114 390V470M128 390V470" stroke="#4a3019" stroke-width="3"/>
+<rect x="34" y="470" width="118" height="12"/>
+<rect x="654" y="380" width="8" height="200"/><rect x="752" y="380" width="8" height="200"/>
+<rect x="654" y="380" width="106" height="10"/>
+<path d="M672 390V470M686 390V470M700 390V470M714 390V470M728 390V470M742 390V470" stroke="#4a3019" stroke-width="3"/>
+<rect x="648" y="470" width="118" height="12"/>
+</g>
+<!-- legs -->
+<polygon points="190 400 215 400 225 540 180 540" fill="url(#leg)"/>
+<polygon points="585 400 610 400 620 540 575 540" fill="url(#leg)"/>
+<rect x="165" y="535" width="75" height="14" fill="#6e4528"/>
+<rect x="560" y="535" width="75" height="14" fill="#6e4528"/>
+<!-- stretcher -->
+<rect x="200" y="478" width="400" height="22" fill="url(#elm)" stroke="#5e3b20"/>
+<rect x="190" y="482" width="20" height="14" fill="#c9966a" stroke="#5e3b20"/>
+<rect x="590" y="482" width="20" height="14" fill="#c9966a" stroke="#5e3b20"/>
+<path d="M200 482V496M600 482V496" stroke="#3b2412" stroke-width="3"/>
+<!-- apron -->
+<rect x="130" y="385" width="540" height="22" fill="#8a5c36"/>
+<rect x="395" y="392" width="22" height="9" fill="#d8b24a" stroke="#8a6a1c" stroke-width=".8"/>
+<!-- tabletop -->
+<polygon points="95 380 705 380 740 330 60 330" fill="#c79763"/>
+<polygon points="60 330 740 330 705 380 95 380" fill="url(#elm)" opacity=".5"/>
+<rect x="95" y="380" width="610" height="12" fill="#7a4e2c"/>
+<path d="M110 350H690M100 365H700" stroke="#8f6137" stroke-width="1" opacity=".6"/>
+<path d="M80 340L730 340" stroke="#5e3b20" stroke-width="1" opacity=".5"/>
+<path d="M330 330L345 380" stroke="#2f1a0c" stroke-width="3"/>
+<path d="M300 345C340 352 380 350 420 360" stroke="#a97444" fill="none"/>
+<polygon points="330 338 352 338 346 358 336 358" fill="#4a2f1c"/>
+<polygon points="312 352 340 352 336 372 316 372" fill="#4a2f1c"/>
+<polygon points="360 334 386 334 380 352 366 352" fill="#4a2f1c" opacity="0"/>
+<polygon points="520 336 545 336 540 358 526 358" fill="#4a2f1c" opacity="0"/>
+<rect x="300" y="334" width="50" height="5" fill="#fff" opacity=".12"/>
+<polygon points="0 0" />
+<!-- bowls -->
+<g fill="url(#bowl)" stroke="#8a7c60" stroke-width="1">
+<path d="M130 350Q150 375 170 350Z"/><path d="M210 350Q230 375 250 350Z"/>
+<path d="M440 350Q460 375 480 350Z"/><path d="M520 350Q540 375 560 350Z"/>
+<path d="M600 350Q620 375 640 350Z"/><path d="M660 350Q675 370 690 350Z"/>
+</g>
+<g fill="#7d6a4c"><ellipse cx="150" cy="350" rx="20" ry="3"/><ellipse cx="230" cy="350" rx="20" ry="3"/><ellipse cx="460" cy="350" rx="20" ry="3"/><ellipse cx="540" cy="350" rx="20" ry="3"/><ellipse cx="620" cy="350" rx="20" ry="3"/><ellipse cx="675" cy="350" rx="15" ry="3"/></g>
+<!-- jug -->
+<g>
+<path d="M375 358Q362 330 372 305H398Q408 330 395 358Z" fill="#9db0b3" stroke="#5f7478"/>
+<path d="M396 315Q415 320 396 340" fill="none" stroke="#5f7478" stroke-width="3"/>
+<g stroke="#4f7a3a" stroke-width="1.5" fill="none"><path d="M385 305L355 255M385 305L380 240M385 305L405 245M385 305L425 262M385 305L340 280"/></g>
+<g fill="#fff"><circle cx="355" cy="255" r="9"/><circle cx="380" cy="240" r="10"/><circle cx="405" cy="245" r="9"/><circle cx="425" cy="262" r="8"/><circle cx="340" cy="280" r="8"/><circle cx="392" cy="262" r="8"/></g>
+</g>
+<!-- labels -->
+<rect x="20" y="16" width="360" height="30" fill="#fbf7ea" opacity=".85"/>
+<text x="30" y="37" font-size="19" fill="#3b2a18">Barrow Trestle Table — English Elm</text>
+<text x="20" y="298" font-size="14" fill="#3b2a18" font-style="italic">Walnut butterfly keys</text>
+<path d="M130 303L318 345" stroke="#3b2a18" stroke-width="1"/>
+<text x="330" y="578" font-size="14" fill="#3b2a18" font-style="italic">Wedged through-tenon stretcher</text>
+<path d="M480 566L598 500" stroke="#3b2a18" stroke-width="1"/>
+</svg>

@@ -1,0 +1,505 @@
+{
+ "blocks": [
+  {
+   "type": "aside",
+   "title": "Fictional test material",
+   "text": "This leaflet is part of a set written for testing purposes. The medicines and medical conditions in the set are imaginary. Please do not use this leaflet to make decisions about your care.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Leaflet 3: Halverine (to lower potassium)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Please read this leaflet before you take your first sachet of Halverine. Keep it handy, particularly while you're getting used to fitting the sachets in around your other medicines. You might like to ask someone who helps you with your medicines to read it too.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Take care! Two names that look very much alike",
+   "text": "HALVERINE is for lowering potassium. HALVORINE is for feeling sick. There's just one letter different in the middle of the names. Please read the whole name on the dispensing label and on the medicine inside the pack. If you're in any doubt about which you've been given, leave the pack unopened and ask your pharmacist to check it for you.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Why have I been given Halverine?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Your blood test showed that you had more potassium in your blood than you needed. Potassium is a mineral which helps your muscles work. This includes the muscle in your heart. Too much potassium can upset the way your heart beats.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You get potassium from quite a few of the things you eat and drink. Usually your kidneys get rid of any extra in your urine (wee). Sometimes they can't quite keep up. You can feel perfectly well even when there's quite a lot of extra potassium in your blood.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Halverine comes as little grains which you mix with water. As the grains travel through your bowel they pick up potassium and carry it out of your body when you have a poo.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "A sachet of Halverine, shown from the front",
+   "text": "Draw a single rectangular orange foil sachet standing upright against a plain pale grey background. Give it narrow crimped edges at the top and bottom and a small tear notch on the right. A broad white diagonal stripe runs from the bottom left to the top right. Print the product name horizontally in dark lettering across the upper orange area. Print 'HLV 15' in bold black type on the white stripe, following its slope. Show a slight crease in the foil clear of the lettering. Make the lettering easy to read at the printed size.",
+   "items": [
+    "Halverine",
+    "HLV 15"
+   ],
+   "rows": [],
+   "facts": [
+    "leaflet-halverine-sachet-look"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Before you start",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Tell the ward pharmacist if you have trouble swallowing drinks, if you've recently had an operation on your bowel or if you haven't opened your bowels for several days. Please also tell us if you've been asked to keep to a particular amount of fluid each day. The water you use to mix and rinse out your drink will count towards this.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "When should I take it?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Look on the label the pharmacy has put on your box to see how many sachets to use and when to use them. Leave a gap of at least 3 hours between taking Halverine and taking any other medicine, whichever you take first. The grains can pick up some medicines too, so less of your other medicine may get through to work where it's needed.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "leaflet-halverine-separate-3h"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "It helps to have all your usual medicines to hand when you work out a good time for your drink. Remember anything you buy yourself and things you take only now and again. If you use a tablet organiser, keep your sachets in their box alongside it. Ask the pharmacist to write the time for your drink on your medicines chart.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Going home part way through the day?",
+   "text": "Ask your nurse to tell you which medicines you've already had today. It's easy to forget a drink you had on the ward, especially if someone else mixed it for you.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Making up your drink",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Choose a glass with plenty of room to stir. Put in the amount of cool water shown on your box.",
+    "Tap the sachet gently so the grains settle at the bottom. Tear it open at the notch and tip the contents into the water. Check the corners for grains left behind.",
+    "Stir well with a spoon. The drink will look cloudy and feel a little gritty in your mouth. The grains won't dissolve however long you stir.",
+    "Drink the mixture straight away. Give it another stir if you stop for a moment and the grains settle.",
+    "Swirl a little more water round the glass and drink that too. You may need to do this again if you can still see grains on the bottom."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Don't swallow the grains dry. If you find the drink difficult to manage, let your nurse know. It can help to have someone watch you make it up and see which bit is giving you trouble.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "What if I forget a drink or spill it?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Make a note of what's happened and ring the ward for advice. Tell us roughly how much you managed to drink and when your other medicines are due. Don't make up an extra sachet to replace what you think you've lost.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "How will I know it's working?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You'll need another blood test. Before you leave the ward, check where you're going for the test, when it's due and who'll get in touch with you about the result. Make sure we have a phone number we can reach you on during the day.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The amount of Halverine you need may change quite quickly. Keep the box with you when you take a call about your result so you can write any new instructions down and read them back to the caller.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Things to look out for",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You may feel full of wind or find your poo is harder to pass. Tell the ward team if this bothers you. Get help straight away if you have bad tummy pain, your tummy swells up or you keep being sick.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If you've been given advice about what to eat, keep following it until you see your dietitian again. Please check with the dietitian before using a salt substitute. Some contain quite a lot of potassium.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Looking after your sachets",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Keep the box somewhere dry, out of the sight and reach of children. Steam from a kettle can make the grains clump together if a sachet has even a tiny hole in it. Take damaged sachets and any you no longer need back to a pharmacy.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Fictional test material",
+   "text": "This leaflet is part of a set written for testing purposes. The medicines and medical conditions in the set are imaginary. Please do not use this leaflet to make decisions about your care.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Leaflet 4: Pallacor (for Dunmore rhythm disorder)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "This leaflet is for you if the ward team has started you on Pallacor tablets. It explains why we'd like you to take your pulse at home. There's a little practice exercise you can do with your nurse before you go home.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "What is Dunmore rhythm disorder?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Each beat of your heart starts with a tiny electrical signal. In Dunmore rhythm disorder a signal sometimes goes round the top part of the heart several times before it dies away. Each time it goes round it can set off another beat. This gives you a run of quick beats, often followed by a little pause.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You might feel a flutter quite high up in your chest or a thump in your throat as the run comes to an end. Some people first find out they have Dunmore rhythm disorder when a nurse notices the change in their pulse during a routine check.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "How does Pallacor help?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Pallacor makes it harder for the signal to go round again. You may notice that the spells of fluttering get shorter or come less often. It can take a little while to see a pattern, particularly if you had days between spells to begin with.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Pallacor can also slow your usual heartbeat. That's why we'll ask you to check your pulse before you take each dose, even on a day when you feel fine.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Before you leave the ward",
+   "text": "Have a go at finding your pulse while there's someone beside you to help. Ask your nurse for the ward phone number and keep it somewhere you can get at it easily when you're sitting down to take your tablets.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Finding your pulse at your wrist",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Your pulse is the little push you can feel in an artery each time your heart pumps blood along it. You'll need a clock or watch with a second hand, or a timer that you can set to run for a whole minute. Take off anything tight round your wrist.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Sit in a chair and rest quietly for a few minutes. If you've just come upstairs, give yourself time to get your breath back.",
+    "Rest one forearm on a table or on your lap. Turn your hand palm upwards and let your fingers curl a little.",
+    "Put the tips of the first two fingers of your other hand on the crease where your wrist bends, on the same side as your thumb.",
+    "Slide your fingertips a little way up your arm until they're just clear of the crease. Feel for a soft hollow between the bone at the edge of your wrist and the firm cord nearer the middle.",
+    "Press down gently. Keep your fingers still for a few moments to give yourself a chance to feel the tapping."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If you lose the tapping as you press down, ease off a little. Try the other wrist if that's more comfortable. Avoid using your thumb to feel for the beat as you can sometimes feel a pulse in the thumb itself.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Counting the beats",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Once you've found a good spot, start your timer or wait for the second hand to reach the top of the clock. Count the first tap you feel after you start as one. Carry on counting every tap for a full minute. If there's a pause, keep the clock running and pick up your count again at the next tap.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The number you've counted is your pulse in beats per minute. You may see this written as bpm on your ward chart. Write the number down straight away. If you lost count or someone interrupted you, settle yourself and start again from the beginning.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "What to do about a slow pulse",
+   "text": "If your pulse is below 55 beats per minute, skip that dose of Pallacor and call the ward. Have your pulse reading and your tablet box handy when you ring.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "leaflet-pallacor-pulse-55"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If you can't find a pulse you can count, or the beats are coming so unevenly that you're unsure of the number, get in touch with the ward for help before taking your tablet.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "A practice run with your nurse",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Find your pulse on one wrist and ask your nurse to feel the other one. Agree when to start and finish. Count quietly to yourself and compare your answers afterwards. If the numbers are quite different, try counting aloud together. This can help you pick out the fainter beats.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Taking your tablets at home",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Follow the directions on the label on your tablet box. Swallow the tablets whole with a drink of water. If you have difficulty getting a tablet down, speak to the pharmacist before trying to break it up.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Keep a pencil and a small notebook with your pulse timer. Put the date and time beside each reading and tick it when you've taken your tablet. Leave room for a few words about how you felt. Bring the notebook to your clinic appointment, even if you've only managed a few entries.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "What if I miss a tablet?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Don't take two doses together to catch up. If you aren't sure whether you've already taken a tablet, check your notebook and the strip of tablets. Ring the ward if you're still unsure. If you've taken more than you were meant to, get medical help straight away and take the pack with you.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "How might I feel when I start Pallacor?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You may feel more tired than usual or a little light-headed when you stand up. Sit down again if this happens. Allow yourself a bit of extra time to get up and dressed in the morning. Tell the ward team if the feeling keeps coming back or gets in the way of things you usually do.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If you faint, have chest pain or become very short of breath, get emergency help straight away. Don't spend time trying to get a pulse reading first.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "When will I see the team again?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Your appointment details should be in the envelope you take home from the ward. At the clinic we'll look through your readings with you and ask about any spells of fluttering you've had. It's useful to know what you were doing when a spell started and roughly how long it lasted.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Please check how many tablets you have left well before your appointment. If you're going to run short, contact the number on your appointment letter while you still have some left. Allow a little extra time over weekends and bank holidays.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

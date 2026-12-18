@@ -1,0 +1,291 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "3. Control Panel and Programmes",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "This section describes the control panel of your Lumora AquaSpin 7, the technical specification of the appliance and the washing programmes available. Please read it before your first wash and keep this manual for future reference.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.1 Technical Specification",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 3-1: Appliance specification",
+   "text": "Values are nominal. Minor variations may occur between production batches. The rating plate inside the door opening shows the figures for your individual appliance.",
+   "items": [],
+   "rows": [
+    [
+     "Item",
+     "Specification"
+    ],
+    [
+     "Model",
+     "Lumora AquaSpin 7"
+    ],
+    [
+     "Type",
+     "Front-loading, freestanding"
+    ],
+    [
+     "Rated capacity (cotton, dry)",
+     "7 kg"
+    ],
+    [
+     "Maximum spin speed",
+     "1400 rpm"
+    ],
+    [
+     "Supply voltage",
+     "220–240 V, 50 Hz"
+    ],
+    [
+     "Water pressure (flow)",
+     "0.05–0.8 MPa"
+    ],
+    [
+     "Height × width × depth",
+     "845 × 600 × 560 mm"
+    ],
+    [
+     "Net weight",
+     "63 kg"
+    ],
+    [
+     "Door opening diameter",
+     "300 mm"
+    ]
+   ],
+   "facts": [
+    "washer-spec"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.2 The Control Panel",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Figure 3-1: Control panel layout",
+   "text": "Front view of a washing machine control panel, drawn as a clean line diagram. A large round programme selector dial sits at the left, with a pointer. To its right is a rectangular display showing a time readout. Below the display is a row of four small buttons, and a round power button at the far right. A detergent drawer is shown at the far left below the dial. Each part carries a numbered leader line.",
+   "items": [
+    "1 Programme selector",
+    "2 Display",
+    "3 Temperature button",
+    "4 Spin button",
+    "5 Delay Start button",
+    "6 Start/Pause button",
+    "7 Power button",
+    "8 Detergent drawer"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "Control functions",
+   "text": "",
+   "items": [
+    "Programme selector (1): turn in either direction to choose a programme. The selector does not switch the appliance on by itself.",
+    "Display (2): shows the remaining time, the delay countdown, selected options and error codes.",
+    "Temperature button (3): press repeatedly to step down through the available water temperatures. Cold is shown as a dash.",
+    "Spin button (4): press repeatedly to reduce the final spin speed. Selecting the lowest setting omits the final spin.",
+    "Delay Start button (5): delays the start of the programme in one-hour steps, up to 19 hours.",
+    "Start/Pause button (6): starts the selected programme, or pauses it while running.",
+    "Power button (7): switches the appliance on and off."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Note",
+   "text": "If no button is pressed for ten minutes after switching on, the appliance switches itself off to save energy. Press the power button again to resume.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.3 Programme Table",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The table below lists the maximum water temperature, maximum spin speed and maximum load for each programme. Do not exceed the maximum load; overloading reduces washing performance and may cause an unbalanced spin.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 3-2: Washing programmes",
+   "text": "Loads are given as dry weight. Temperatures and spin speeds can be lowered, but not raised above the maximum shown.",
+   "items": [],
+   "rows": [
+    [
+     "Programme",
+     "Max. temperature",
+     "Max. spin speed",
+     "Max. load",
+     "Suitable for"
+    ],
+    [
+     "Cotton",
+     "90°C",
+     "1400 rpm",
+     "7 kg",
+     "Sturdy cottons and linens, towels, bed linen"
+    ],
+    [
+     "Cotton Eco",
+     "60°C",
+     "1400 rpm",
+     "7 kg",
+     "Normally soiled cottons, lowest energy use"
+    ],
+    [
+     "Synthetics",
+     "60°C",
+     "1200 rpm",
+     "3.5 kg",
+     "Polyester, polyamide, mixed fabrics"
+    ],
+    [
+     "Delicates",
+     "40°C",
+     "800 rpm",
+     "2.5 kg",
+     "Fine fabrics, lingerie, curtains"
+    ],
+    [
+     "Wool",
+     "30°C",
+     "600 rpm",
+     "2 kg",
+     "Hand-washable and machine-washable wool"
+    ],
+    [
+     "Quick 30",
+     "30°C",
+     "1000 rpm",
+     "3.5 kg",
+     "Lightly soiled items, 30-minute wash"
+    ],
+    [
+     "Rinse + Spin",
+     "Cold",
+     "1400 rpm",
+     "7 kg",
+     "Extra rinse and spin"
+    ],
+    [
+     "Drain",
+     "—",
+     "—",
+     "7 kg",
+     "Pumps out water only"
+    ]
+   ],
+   "facts": [
+    "washer-wool-programme",
+    "washer-quick-30"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.4 Programme Notes",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Cotton. The standard programme for everyday loads. At 90°C, use it only for items whose care label permits boiling temperatures. Programme duration varies with load size, as the appliance senses the weight of the laundry and adjusts the water level.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Wool. This programme uses gentle drum movements and extra water to protect fibres. Only wash items bearing a machine-washable label. Use a detergent intended for wool and do not use fabric softener in the same wash.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Quick 30. Intended for lightly soiled items worn briefly. Heavily stained laundry may need a longer programme. Use a reduced amount of detergent, and do not fill the drum beyond the load stated in the table.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Warning 3.1",
+   "text": "Do not open the door while the DOOR LOCKED symbol is lit. The door remains locked until the water has cooled and drained. If you must interrupt a programme, press Start/Pause and wait for the lock to release.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.5 Starting a Programme",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Press the power button.",
+    "Load the laundry, one item at a time, without overfilling the drum.",
+    "Close the door firmly until it clicks.",
+    "Add detergent to the drawer as described in Section 4.",
+    "Turn the programme selector to the desired programme.",
+    "Adjust temperature, spin and delay if required.",
+    "Press Start/Pause."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "To cancel a programme, hold the power button for three seconds, then select Drain to remove the water before opening the door.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

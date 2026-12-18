@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 590" width="800" height="590">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6ba8d2" stop-opacity="0.21"/>
+      <stop offset="1" stop-color="#96c6e4" stop-opacity="0.035"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="590" fill="url(#paper)"/>
+  <g fill="#eff5f9">
+    <rect x="148" y="32" width="612" height="144" rx="2"/>
+    <rect x="148" y="200" width="612" height="144" rx="2"/>
+    <rect x="148" y="368" width="612" height="144" rx="2"/>
+  </g>
+  <g fill="#fcfdfe">
+    <rect x="149" y="33" width="610" height="142"/>
+    <rect x="149" y="201" width="610" height="142"/>
+    <rect x="149" y="369" width="610" height="142"/>
+  </g>
+  <g fill="none" stroke="#e1e9ef" stroke-width="1">
+    <path d="M199 32V176 M250 32V176 M301 32V176 M403 32V176 M454 32V176 M505 32V176 M607 32V176 M658 32V176 M709 32V176"/>
+    <path d="M199 200V344 M250 200V344 M301 200V344 M403 200V344 M454 200V344 M505 200V344 M607 200V344 M658 200V344 M709 200V344"/>
+    <path d="M199 368V512 M250 368V512 M301 368V512 M403 368V512 M454 368V512 M505 368V512 M607 368V512 M658 368V512 M709 368V512"/>
+    <path d="M148 56H760 M148 80H760 M148 128H760 M148 152H760 M148 224H760 M148 248H760 M148 296H760 M148 320H760 M148 392H760 M148 416H760 M148 464H760 M148 488H760"/>
+  </g>
+  <g fill="none" stroke="#c9d8e3" stroke-width="1.15">
+    <path d="M148 32H760V176H148 M352 32V176 M556 32V176 M148 104H760"/>
+    <path d="M148 200H760V344H148 M352 200V344 M556 200V344 M148 272H760"/>
+    <path d="M148 368H760V512 M352 368V512 M556 368V512 M148 440H760"/>
+  </g>
+  <g fill="url(#water)">
+    <path d="M148 104 C165 76.8 182 52 199 52 S233 76.8 250 104 S284 156 301 156 S335 131.2 352 104 S386 52 403 52 S437 76.8 454 104 S488 156 505 156 S539 131.2 556 104 S590 52 607 52 S641 76.8 658 104 S692 156 709 156 S743 131.2 760 104 V176H148Z"/>
+    <path d="M148 272 C182 244.8 216 220 250 220 S318 244.8 352 272 S420 324 454 324 S522 299.2 556 272 S624 220 658 220 S726 244.8 760 272 V344H148Z"/>
+    <path d="M148 440 C165 410 182 386 199 386 C233 386 267 474 301 474 C335 474 369 421 403 421 C437 421 471 496 505 496 C539 496 573 386 607 386 C641 386 675 474 709 474 C726 474 743 460 760 447.5 V512H148Z"/>
+  </g>
+  <g fill="none" stroke="#617b90" stroke-width="1.5" stroke-linecap="square">
+    <path d="M148 32V176 M148 200V344 M148 368V512H760"/>
+    <path d="M142 32H148 M144 56H148 M144 80H148 M141 104H148 M144 128H148 M144 152H148 M142 176H148"/>
+    <path d="M142 200H148 M144 224H148 M144 248H148 M141 272H148 M144 296H148 M144 320H148 M142 344H148"/>
+    <path d="M142 368H148 M144 392H148 M144 416H148 M141 440H148 M144 464H148 M144 488H148 M142 512H148"/>
+    <path d="M148 512V520 M199 512V516 M250 512V516 M301 512V516 M352 512V520 M403 512V516 M454 512V516 M505 512V516 M556 512V520 M607 512V516 M658 512V516 M709 512V516 M760 512V520"/>
+  </g>
+  <g fill="none" stroke="#123f70" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M148 104 C165 76.8 182 52 199 52 S233 76.8 250 104 S284 156 301 156 S335 131.2 352 104 S386 52 403 52 S437 76.8 454 104 S488 156 505 156 S539 131.2 556 104 S590 52 607 52 S641 76.8 658 104 S692 156 709 156 S743 131.2 760 104"/>
+    <path d="M148 272 C182 244.8 216 220 250 220 S318 244.8 352 272 S420 324 454 324 S522 299.2 556 272 S624 220 658 220 S726 244.8 760 272"/>
+    <path d="M148 440 C165 410 182 386 199 386 C233 386 267 474 301 474 C335 474 369 421 403 421 C437 421 471 496 505 496 C539 496 573 386 607 386 C641 386 675 474 709 474 C726 474 743 460 760 447.5"/>
+  </g>
+  <g font-family="sans-serif" font-size="16" font-weight="600" fill="#233f58" text-anchor="end">
+    <text x="129" y="110">Semidiurnal</text>
+    <text x="129" y="278">Diurnal</text>
+    <text x="129" y="446">Mixed</text>
+  </g>
+  <g font-family="sans-serif" font-size="16" fill="#334e65" text-anchor="middle">
+    <text x="148" y="541">0</text>
+    <text x="352" y="541">12</text>
+    <text x="556" y="541">24</text>
+    <text x="760" y="541">36</text>
+    <text x="454" y="572" font-size="18" font-weight="600" fill="#233f58">Time (hours)</text>
+  </g>
+</svg>

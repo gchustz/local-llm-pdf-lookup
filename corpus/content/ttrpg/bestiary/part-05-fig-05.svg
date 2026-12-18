@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" font-family="Georgia, serif">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d4a5c"/><stop offset="0.6" stop-color="#4f7a7a"/><stop offset="1" stop-color="#9aa77a"/></linearGradient>
+<linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a5230"/><stop offset="1" stop-color="#3b2616"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffd27a" stop-opacity="0.9"/><stop offset="0.5" stop-color="#f0a040" stop-opacity="0.35"/><stop offset="1" stop-color="#f0a040" stop-opacity="0"/></radialGradient>
+<linearGradient id="int" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a1a14"/><stop offset="0.8" stop-color="#4a3418"/><stop offset="1" stop-color="#6a4a20"/></linearGradient>
+<linearGradient id="dress" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3f4d42"/><stop offset="0.6" stop-color="#6b7b66"/><stop offset="1" stop-color="#8a8a58"/></linearGradient>
+<radialGradient id="eye" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fffbe0"/><stop offset="1" stop-color="#e8e090" stop-opacity="0.2"/></radialGradient>
+<clipPath id="pic"><rect x="40" y="60" width="720" height="810"/></clipPath>
+</defs>
+<rect width="800" height="1000" fill="#eadfc0"/>
+<rect x="20" y="20" width="760" height="960" fill="none" stroke="#5a4325" stroke-width="3"/>
+<rect x="28" y="28" width="744" height="944" fill="none" stroke="#8a6f45" stroke-width="1"/>
+<text x="400" y="50" text-anchor="middle" font-size="20" fill="#4a3720" letter-spacing="3">Plate IV</text>
+<g clip-path="url(#pic)">
+<rect x="40" y="60" width="720" height="810" fill="url(#sky)"/>
+<ellipse cx="200" cy="170" rx="160" ry="22" fill="#c9b27a" opacity="0.25"/>
+<ellipse cx="620" cy="130" rx="130" ry="16" fill="#c9b27a" opacity="0.2"/>
+<rect x="40" y="640" width="720" height="230" fill="#5c6e5a"/>
+<!-- heron -->
+<g fill="#1d2a2e"><path d="M92,650 Q96,600 100,560 Q104,540 112,538 L128,534 L112,545 Q108,570 108,600 Q118,640 112,655 Z"/><ellipse cx="102" cy="618" rx="14" ry="22" transform="rotate(15 102 618)"/><path d="M98,655 L96,700 M108,655 L110,700" stroke="#1d2a2e" stroke-width="2"/></g>
+<!-- punt-house -->
+<polygon points="110,160 400,82 690,160" fill="#4a3826"/>
+<polygon points="110,160 400,82 400,96 130,166" fill="#6b5236"/>
+<rect x="140" y="160" width="520" height="590" fill="#5a4630"/>
+<g stroke="#3a2a1a" stroke-width="1.5"><path d="M170,160V750M200,160V750M600,160V750M630,160V750M140,300H230M140,450H230M570,330H660M570,500H660"/></g>
+<rect x="225" y="170" width="350" height="580" fill="url(#int)"/>
+<rect x="215" y="165" width="20" height="585" fill="#6e5538"/><rect x="565" y="165" width="20" height="585" fill="#6e5538"/><rect x="215" y="160" width="370" height="16" fill="#7a5f3e"/>
+<!-- lantern -->
+<path d="M640,160 V190 Q640,205 620,205" fill="none" stroke="#2a2018" stroke-width="3"/>
+<circle cx="610" cy="270" r="110" fill="url(#glow)"/>
+<path d="M612,205 V228" stroke="#2a2018" stroke-width="2"/>
+<path d="M596,232 L628,232 L624,238 L600,238 Z M598,238 H626 V290 H598 Z" fill="#2a2018"/>
+<rect x="602" y="242" width="20" height="44" fill="#ffd77a"/><ellipse cx="612" cy="268" rx="6" ry="12" fill="#fff4c0"/>
+<path d="M596,292 H628 L624,298 H600 Z" fill="#2a2018"/>
+<circle cx="400" cy="450" r="170" fill="url(#glow)" opacity="0.5"/>
+<!-- hag -->
+<path d="M352,700 L340,716 M448,700 L460,716" stroke="#2a1d10" stroke-width="6"/>
+<rect x="300" y="690" width="200" height="14" rx="3" fill="#6a4a28"/>
+<path d="M345,380 Q400,345 455,380 L505,560 Q525,680 535,712 L265,712 Q278,680 298,560 Z" fill="url(#dress)"/>
+<path d="M300,560 Q400,600 500,560 L525,700 Q400,730 275,700 Z" fill="#2f3b33" opacity="0.5"/>
+<g stroke="#a89a52" stroke-width="2" fill="none"><path d="M320,640 q10,-40 6,-70 M350,690 q8,-50 4,-90 M450,690 q-8,-50 -4,-90 M485,640 q-10,-40 -6,-70 M385,700 q-2,-50 -6,-90 M420,700 q2,-50 6,-90"/></g>
+<path d="M345,385 L316,592 L352,602 L378,440 Z" fill="#4d5d4c"/><path d="M455,385 L484,592 L448,602 L422,440 Z" fill="#5d6d55"/>
+<path d="M352,330 Q345,360 330,385 Q400,365 470,385 Q455,360 448,330 Z" fill="#46543f"/>
+<ellipse cx="400" cy="308" rx="36" ry="44" fill="#4b5845"/>
+<ellipse cx="400" cy="312" rx="28" ry="36" fill="#8d9a86"/>
+<path d="M366,290 Q400,265 434,290 L440,350 Q400,380 360,350 Z" fill="#cfd8c8" opacity="0.5"/>
+<circle cx="387" cy="308" r="9" fill="url(#eye)"/><circle cx="413" cy="308" r="9" fill="url(#eye)"/>
+<circle cx="387" cy="308" r="4" fill="#fff6b0"/><circle cx="413" cy="308" r="4" fill="#fff6b0"/>
+<path d="M392,332 Q400,338 408,332" stroke="#3b4a3a" stroke-width="2" fill="none"/>
+<path d="M360,270 Q400,235 440,270 Q400,255 360,270Z" fill="#3a463a"/>
+<!-- hands: seven fingers each -->
+<g transform="translate(335,600)">
+<ellipse cx="0" cy="6" rx="22" ry="16" fill="#9fae9a"/>
+<g stroke="#a9b8a3" stroke-width="4" stroke-linecap="round" fill="none">
+<g transform="rotate(-66)"><path d="M0,0 L0,-20 L1,-38 L0,-54"/><circle cx="0" cy="-20" r="2.5" fill="#8a9a86"/><circle cx="1" cy="-38" r="2.5" fill="#8a9a86"/><path d="M0,-54 L0,-58" stroke="#2a2a26"/></g>
+<g transform="rotate(-44)"><path d="M0,0 L0,-24 L1,-44 L0,-62"/><circle cx="0" cy="-24" r="2.5" fill="#8a9a86"/><circle cx="1" cy="-44" r="2.5" fill="#8a9a86"/><path d="M0,-62 L0,-66" stroke="#2a2a26"/></g>
+<g transform="rotate(-22)"><path d="M0,0 L0,-26 L1,-48 L0,-68"/><circle cx="0" cy="-26" r="2.5" fill="#8a9a86"/><circle cx="1" cy="-48" r="2.5" fill="#8a9a86"/><path d="M0,-68 L0,-72" stroke="#2a2a26"/></g>
+<g transform="rotate(0)"><path d="M0,0 L0,-28 L1,-52 L0,-72"/><circle cx="0" cy="-28" r="2.5" fill="#8a9a86"/><circle cx="1" cy="-52" r="2.5" fill="#8a9a86"/><path d="M0,-72 L0,-76" stroke="#2a2a26"/></g>
+<g transform="rotate(22)"><path d="M0,0 L0,-26 L1,-48 L0,-68"/><circle cx="0" cy="-26" r="2.5" fill="#8a9a86"/><circle cx="1" cy="-48" r="2.5" fill="#8a9a86"/><path d="M0,-68 L0,-72" stroke="#2a2a26"/></g>
+<g transform="rotate(44)"><path d="M0,0 L0,-24 L1,-44 L0,-62"/><circle cx="0" cy="-24" r="2.5" fill="#8a9a86"/><circle cx="1" cy="-44" r="2.5" fill="#8a9a86"/><path d="M0,-62 L0,-66" stroke="#2a2a26"/></g>
+<g transform="rotate(66)"><path d="M0,0 L0,-20 L1,-38 L0,-54"/><circle cx="0" cy="-20" r="2.5" fill="#8a9a86"/><circle cx="1" cy="-38" r="2.5" fill="#8a9a86"/><path d="M0,-54 L0,-58" stroke="#2a2a26"/></g>
+</g></g>
+<g transform="translate(465,600)">
+<ellipse cx="0" cy="6" rx="22" ry="16" fill="#9fae9a"/>
+<g stroke="#a9b8a3" stroke-width="4" stroke-linecap="round" fill="none">
+<g transform="rotate(-66)"><path d="M0,0 L0,-20 L1,-38 L0,-54"/><circle cx="0" cy="-20" r="2.5" fill="#8a9a86"/><circle cx="1" cy="-38" r="2.5" fill="#8a9a86"/><path d="M0,-54 L0,-58" stroke="#2a2a26"/></g>
+<g transform="rotate(-44)"><path d="M0,0 L0,-24 L1,-44 L0,-62"/><circle cx="0" cy="-24" r="2.5" fill="#8a9a86"/><circle cx="1" cy="-44" r="2.5" fill="#8a9a86"/><path d="M0,-62 L0,-66" stroke="#2a2a26"/></g>
+<g transform="rotate(-22)"><path d="M0,0 L0,-26 L1,-48 L0,-68"/><circle cx="0" cy="-26" r="2.5" fill="#8a9a86"/><circle cx="1" cy="-48" r="2.5" fill="#8a9a86"/><path d="M0,-68 L0,-72" stroke="#2a2a26"/></g>
+<g transform="rotate(0)"><path d="M0,0 L0,-28 L1,-52 L0,-72"/><circle cx="0" cy="-28" r="2.5" fill="#8a9a86"/><circle cx="1" cy="-52" r="2.5" fill="#8a9a86"/><path d="M0,-72 L0,-76" stroke="#2a2a26"/></g>
+<g transform="rotate(22)"><path d="M0,0 L0,-26 L1,-48 L0,-68"/><circle cx="0" cy="-26" r="2.5" fill="#8a9a86"/><circle cx="1" cy="-48" r="2.5" fill="#8a9a86"/><path d="M0,-68 L0,-72" stroke="#2a2a26"/></g>
+<g transform="rotate(44)"><path d="M0,0 L0,-24 L1,-44 L0,-62"/><circle cx="0" cy="-24" r="2.5" fill="#8a9a86"/><circle cx="1" cy="-44" r="2.5" fill="#8a9a86"/><path d="M0,-62 L0,-66" stroke="#2a2a26"/></g>
+<g transform="rotate(66)"><path d="M0,0 L0,-20 L1,-38 L0,-54"/><circle cx="0" cy="-20" r="2.5" fill="#8a9a86"/><circle cx="1" cy="-38" r="2.5" fill="#8a9a86"/><path d="M0,-54 L0,-58" stroke="#2a2a26"/></g>
+</g></g>
+<!-- water -->
+<path d="M40,735 Q140,725 240,737 T440,735 T640,738 T760,733 V870 H40 Z" fill="url(#wat)"/>
+<path d="M215,738 Q300,728 400,740 T585,738" stroke="#c9a070" stroke-width="2" fill="none" opacity="0.7"/>
+<g stroke="#b88a58" stroke-width="1.5" fill="none" opacity="0.6"><path d="M80,770 q40,-6 80,0 t80,0M300,790 q50,-7 100,0 t100,0M500,820 q40,-6 80,0 t80,0M120,840 q50,-6 100,0M380,850 q40,-6 80,0"/></g>
+<ellipse cx="400" cy="760" rx="120" ry="12" fill="#e0a040" opacity="0.3"/>
+<!-- reeds left -->
+<g fill="none" stroke-linecap="round">
+<g stroke="#b88a34" stroke-width="4"><path d="M70,870 Q80,600 60,300"/><path d="M95,870 Q110,560 130,260"/><path d="M125,870 Q125,650 170,380"/><path d="M50,870 Q60,700 90,480"/></g>
+<g stroke="#8a6322" stroke-width="3"><path d="M150,870 Q165,700 215,520"/><path d="M85,870 Q60,650 110,430"/></g>
+<g stroke="#d1a64a" stroke-width="2"><path d="M110,870 Q100,620 85,360"/><path d="M140,870 Q150,720 195,600"/></g>
+<g stroke="#b88a34" stroke-width="4"><path d="M730,870 Q720,600 745,290"/><path d="M700,870 Q690,560 660,250"/><path d="M670,870 Q675,680 640,420"/><path d="M750,870 Q740,700 710,500"/></g>
+<g stroke="#8a6322" stroke-width="3"><path d="M645,870 Q630,720 590,560"/><path d="M715,870 Q740,650 700,430"/></g>
+<g stroke="#d1a64a" stroke-width="2"><path d="M685,870 Q700,620 720,340"/></g>
+</g>
+<g fill="#6b4a1e"><ellipse cx="62" cy="310" rx="4" ry="14"/><ellipse cx="130" cy="270" rx="4" ry="14"/><ellipse cx="744" cy="300" rx="4" ry="14"/><ellipse cx="661" cy="260" rx="4" ry="14"/></g>
+<!-- knots on reeds -->
+<g stroke="#5a3d14" stroke-width="2" fill="none"><path d="M650,600 q10,-8 20,0 q-10,8 -20,0M105,560 q10,-8 20,0 q-10,8 -20,0"/></g>
+<!-- labels -->
+<path d="M200,128 L232,176" stroke="#f2e8c8" stroke-width="1"/>
+<rect x="52" y="108" width="150" height="24" fill="#eadfc0" opacity="0.9"/>
+<text x="127" y="125" text-anchor="middle" font-size="14" font-style="italic" fill="#3a2a18">Punt-house door</text>
+<path d="M600,800 L663,610" stroke="#f2e8c8" stroke-width="1"/>
+<rect x="560" y="800" width="150" height="24" fill="#eadfc0" opacity="0.9"/>
+<text x="635" y="817" text-anchor="middle" font-size="14" font-style="italic" fill="#3a2a18">Knotted rushes</text>
+</g>
+<rect x="40" y="60" width="720" height="810" fill="none" stroke="#3a2a18" stroke-width="2"/>
+<rect x="40" y="880" width="720" height="70" fill="#f3ead0" stroke="#3a2a18" stroke-width="1.5"/>
+<line x1="52" y1="890" x2="748" y2="890" stroke="#8a6f45"/><line x1="52" y1="940" x2="748" y2="940" stroke="#8a6f45"/>
+<text x="400" y="924" text-anchor="middle" font-size="24" fill="#2e2112" letter-spacing="2">The Sedge Widow</text>
+</svg>

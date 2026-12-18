@@ -1,0 +1,197 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5. Account Holds and Termination",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "We want your card sales landing in your bank account on schedule. Occasionally, unusual transaction patterns or compliance checks mean we must pause a payout while we verify what is happening. This section covers when we pause payouts, how to appeal a hold, and how either side can end this agreement. If this summary conflicts with the fine print below, the binding clauses control.",
+   "title": "Here's the deal",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.1 When Tallypay May Pause Payouts",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In addition to maintaining a Reserve under Section 3, Tallypay may temporarily pause, delay, or withhold all or part of your Payouts (a \"Payout Hold\") if we reasonably determine that your Merchant Account presents heightened financial, compliance, or operational risk. Common triggers include sudden sales spikes outside your normal volume, atypical ticket sizes, incomplete onboarding records, card-network alerts, or reasonable doubt that your Settlement Account can cover pending Fees under Section 2 or Disputes and Chargebacks under Section 4. A Payout Hold is a protective measure, not a forfeiture, and we release held amounts once our review clears.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.2 Notice and Reason Codes",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "terms-hold-notice"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Nobody likes guessing why money hasn't arrived, so we keep you in the loop. Whenever Tallypay places a Payout Hold under Section 5.1, we will email you notice within 2 Business Days (as defined in Section 1) at your registered primary email address. That message will state the held amount and include a reason code explaining what prompted the hold—such as R-04 for an elevated refund rate or R-07 for an identity check—along with any documents we need to move things forward.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.3 How to Appeal a Hold",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "If you think we got it wrong, or you have context our filters missed, you may appeal a Payout Hold within 14 calendar days of the Section 5.2 notice. Submit your appeal in the Merchant Dashboard or reply from your verified account email with records addressing the flagged issue:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Itemized receipts, tracking numbers, or signed delivery confirmations for the card sales under review.",
+    "A brief note explaining any seasonal sale, bulk order, or product shift behind higher volume or refunds.",
+    "Current business filings, beneficial-owner identification, or statements for the Settlement Account linked under Section 3.",
+    "Supplier invoices or fulfillment contracts confirming inventory for pre-ordered or custom goods."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Our Risk Operations team reviews complete appeals in order and aims to send a written decision within 5 Business Days. Depending on what we find, we may lift the hold in full, release a partial Payout while transferring the remainder to a Reserve under Section 3, or keep the hold active until risk exposure drops. Appealing does not pause Fees under Section 2 or extend Dispute response deadlines under Section 4.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.4 Termination by Either Side",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "You may close your Merchant Account and terminate these Terms at any time via the Merchant Dashboard or by emailed notice, provided no active review or unpaid balance remains open. Tallypay may suspend or terminate these Terms for convenience on 30 days' email notice. We may also suspend your account or terminate immediately upon notice if you materially breach these Terms, fail a review under Section 5.1, exceed card-network Dispute limits under Section 4, become insolvent, or expose Tallypay or our banking partners to unacceptable legal or regulatory risk.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.5 Effect of Termination",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Once termination under Section 5.4 takes effect, you must stop submitting transactions through Tallypay and remove our marks from your shop and checkout flows. Ending your account does not erase prior obligations: you remain liable for unpaid Fees under Section 2, Refunds, and Chargebacks under Section 4. To cover trailing Disputes, we may hold remaining funds in a Reserve under Section 3 for up to 180 days after your final card sale before paying out any net balance. Sections 2, 3, 4, 5.5, and 6 survive termination.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "6. Governing Law, Arbitration and Contact",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "6.1 Governing Law",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "These Terms, and any claim arising from your Merchant Account or our Services, are governed by the local laws applicable in Kestrel Bay, without regard to conflict-of-laws rules, except that federal arbitration law governs the interpretation and enforcement of Section 6.2. For any claim permitted in court under Section 6.2 or Section 6.3, both parties consent to the exclusive venue of the courts serving Kestrel Bay.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "6.2 Binding Individual Arbitration",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Here's the deal if a disagreement comes up: before starting formal proceedings, the complaining party will send a short written notice and give the other side 30 days to resolve it informally. If that fails, any remaining dispute relating to these Terms, a Payout Hold, or termination under Section 5 must be resolved exclusively through final and binding individual arbitration administered by the Northstar Commercial Arbitration Association under its expedited commercial rules. BOTH YOU AND TALLYPAY WAIVE ANY RIGHT TO A JURY TRIAL OR TO BRING OR JOIN ANY CLASS, COLLECTIVE, OR REPRESENTATIVE ACTION. Either side may still pursue an eligible individual claim in small-claims court or seek injunctive relief for misuse of intellectual property.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "6.3 Opting Out of Arbitration",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "terms-arbitration"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "You don't have to accept arbitration if you tell us promptly. You may opt out of Section 6.2 by mailing a signed letter within 30 days of accepting these Terms to Tallypay Inc., Attn: Arbitration Opt-Out, 500 Ferrous Avenue, Suite 12, Kestrel Bay. Include your business name, Merchant Account ID, account email, and a clear statement that you opt out of arbitration. Opting out applies only to Section 6.2 and leaves every other clause—including Section 6.1—fully binding.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "6.4 Contact Us",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "For day-to-day support, billing questions under Section 2, or Payout Hold appeals under Section 5.3, message us in the Merchant Dashboard or email support@tallypay.example. Formal legal notices other than arbitration opt-outs go to legal@tallypay.example or our Kestrel Bay office listed in Section 6.3, Attn: Legal Team.",
+   "title": "",
+   "type": "para"
+  }
+ ]
+}

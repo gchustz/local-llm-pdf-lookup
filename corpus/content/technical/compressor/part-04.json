@@ -1,0 +1,305 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "4. Maintenance Schedule and Lubrication",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.1 General",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "4.1.1 Correct and timely maintenance is the most important single factor in the service life and efficiency of the HSR-22. The intervals given in this section apply to a compressor operating in a clean, ventilated room at an ambient temperature between +5 °C and +40 °C. Where the ambient air is dusty, humid or contains oil vapour, solvents or other contaminants, the intervals for the intake filter, oil and separator shall be shortened accordingly. Consult your Halvorsen Airtech authorised service partner if in doubt.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "4.1.2 Running hours are read from the HC-3 controller (see Section 3). The controller displays a service reminder when an interval is reached. After each service the corresponding counter shall be reset in the service menu. A record of all work performed shall be kept in the service log supplied with the machine.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "4.1.3 Use only genuine Halvorsen Airtech spare parts. Damage resulting from the use of non-approved filters, separator elements or lubricants is not covered by the warranty.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "WARNING",
+   "text": "Before any maintenance work, stop the compressor, open and lock the main isolator, and wait at least 5 minutes. Vent all pressure from the system by opening the manual vent valve and confirm that the pressure gauge reads 0 bar. The machine contains pressurised air and hot oil. Oil temperature can exceed 90 °C during operation. Failure to observe this may cause severe injury.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.2 Maintenance Schedule",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "4.2.1 Table 4-1 lists the tasks to be carried out at each interval. Tasks at a longer interval include all tasks at the shorter intervals. Where an interval is given in both hours and months, the one reached first applies.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 4-1 Maintenance schedule, HSR-22",
+   "text": "Tasks at 500 h and above shall be performed by trained personnel only. Part numbers are listed in the spare parts catalogue.",
+   "items": [],
+   "rows": [
+    [
+     "Interval",
+     "Task"
+    ],
+    [
+     "Daily",
+     "Check oil level in sight glass with the compressor stopped and the machine at rest for 10 minutes. Check for oil and air leaks. Check controller for warnings. Drain condensate from the receiver, if no automatic drain is fitted."
+    ],
+    [
+     "500 h",
+     "Inspect the intake filter element; clean by tapping or replace if soiled. Clean the cooler fins with low-pressure dry air. Check the condensate drain function. Inspect hoses and clamps."
+    ],
+    [
+     "2000 h",
+     "Replace the intake filter element. Check the tension and condition of the drive belts. Check the minimum pressure valve and the thermostatic valve for leaks. Tighten electrical terminals in the control cabinet. Check the cooling fan motor."
+    ],
+    [
+     "4000 h / 12 months",
+     "Change the compressor oil and oil filter HA-OF-118 every 4000 h or 12 months, whichever comes first. Replace the separator element if not already replaced (see 4.5). Inspect the oil hoses. Check the safety valve function."
+    ],
+    [
+     "8000 h",
+     "Replace the drive belts and the belt tensioner bearing. Replace the intake valve seals and the minimum pressure valve kit. Inspect the airend for end-float and noise (see Section 6). Calibrate the pressure and temperature sensors."
+    ]
+   ],
+   "facts": [
+    "compressor-oil-change-interval"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.3 Lubricant Specification",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "4.3.1 The HSR-22 is filled at the factory with Halvorsen HA-Synth 46, a fully synthetic compressor oil of ISO VG 46. Mineral oils and oils of other viscosity grades shall not be used. Different oil types shall never be mixed. When changing from another lubricant the system shall be drained completely and flushed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "4.3.2 The total oil charge, including the filter, separator tank and cooler, is approximately 9 litres. Quantities in this manual are given for guidance; the final level shall always be set using the sight glass.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.4 Oil Level and Oil Change",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "4.4.1 The oil level is checked at the sight glass on the side of the separator tank, see Figure 4-1. The check shall be made with the compressor stopped, depressurised and after the oil has settled for at least 10 minutes. The correct level is within the upper half of the glass, between the MAX and MIN marks.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Figure 4-1 Oil level sight glass on the separator tank",
+   "text": "Technical line drawing in a Scandinavian service-manual style, black and white with light grey shading. Front view of a vertical cylindrical separator tank side with a round sight glass window in the upper third. Inside the glass, show a liquid oil level in the upper half, between two horizontal marks, MAX near the top and MIN near the bottom of the glass. Show an area above the oil level as empty and the area below as filled with shaded oil. Beside the glass, show the oil filler plug above it and the oil drain valve at the bottom of the tank. Use thin leader lines with labels.",
+   "items": [
+    "MAX",
+    "MIN",
+    "Sight glass",
+    "Correct level range",
+    "Oil filler plug",
+    "Oil drain valve",
+    "Separator tank"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "4.4.2 If the level is below the MIN mark, add oil as described in 4.4.5. Do not overfill. An excessive level causes oil carry-over into the compressed air and raises the power consumption.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "4.4.3 Oil change procedure. Run the compressor for approximately 10 minutes to warm the oil, then stop it and carry out the isolation described in the WARNING at 4.1. Place a container of at least 12 litres below the drain valve.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "a) Open the drain valve slowly and drain the oil completely from the separator tank. Also drain the oil cooler at its lowest drain point.",
+    "b) Remove the old oil filter with a strap wrench. Dispose of it as oil-contaminated waste.",
+    "c) Lightly lubricate the gasket of the new filter with fresh oil and screw it on by hand until the gasket makes contact. Tighten a further three-quarters of a turn. Do not use tools for final tightening.",
+    "d) Close the drain valve. Remove the filler plug and fill with new oil until the level reaches the upper half of the sight glass.",
+    "e) Refit the filler plug. Restore the power and run the compressor unloaded for 2 minutes. Stop it, wait 10 minutes and recheck the level. Top up if necessary.",
+    "f) Inspect the filter and drain valve for leaks. Reset the oil service counter in the controller."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "4.4.5 Add oil only through the filler plug opening, and only when the machine is stopped and depressurised. Wipe up any spills at once.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "CAUTION",
+   "text": "Used oil is hazardous to the environment. Collect it and deliver it to an approved waste handler in accordance with local regulations. Avoid prolonged skin contact; wear oil-resistant gloves.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.5 Oil Separator Element",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "4.5.1 The separator element removes oil mist from the compressed air before it leaves the machine. As the element becomes loaded with contaminants, the pressure drop across it rises, which increases energy consumption and the risk of oil carry-over.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "4.5.2 The separator differential pressure is shown in the controller service menu (menu path 3.4, see Section 3). Replace separator element HA-SEP-220 when the separator differential pressure exceeds 1.0 bar, or every 4000 h, whichever occurs first. The element cannot be cleaned or reused.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "compressor-separator-dp"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "4.5.3 Replacement procedure:",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "a) Isolate and depressurise the machine as described in 4.1. Allow the separator tank to cool.",
+    "b) Disconnect the scavenge line from the tank cover and the discharge pipe. Note the position of all connections.",
+    "c) Remove the cover bolts in a cross pattern and lift off the cover.",
+    "d) Withdraw the old element and inspect the inside of the tank for sludge or deposits. Clean with a lint-free cloth.",
+    "e) Fit the new element with its gasket and verify that the earthing spring makes contact with the tank cover. This prevents static charge build-up.",
+    "f) Fit a new cover gasket, refit the cover and tighten the bolts in a cross pattern to 45 Nm.",
+    "g) Reconnect the scavenge line, using a new sealing washer. Reset the separator counter in the controller.",
+    "h) Start the machine and check all joints for air and oil leaks."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "CAUTION",
+   "text": "The scavenge line must be fitted with the nozzle and strainer in place. A blocked scavenge line causes oil to collect in the element and leads to high oil carry-over.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.6 Intake Filter and Cooler",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "4.6.1 Open the intake filter housing by releasing the two clips. Remove the element and tap it gently against the palm of the hand to remove loose dust. Do not use compressed air at more than 5 bar, and never brush or wash the element. Replace the element if it is damaged, oily or visibly soiled.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "4.6.2 Clean the cooler fins from the clean-air side towards the dirty side, using dry air or a soft brush. Take care not to bend the fins. Dirty coolers cause high oil temperature and may trigger a shutdown.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.7 Service Record",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "4.7.1 Enter the date, running hours, work performed and the name of the technician in the service log after each service. Keep used part numbers and oil batch numbers where possible. A complete log is required for any warranty claim.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

@@ -1,0 +1,989 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Weeks 5–6: Waves",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "This fortnight",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Weeks 1–4 = the slow stuff (hours). Now the fast stuff (seconds).",
+    "Where waves come from",
+    "How to describe one wave",
+    "Deep vs shallow: why the sea floor matters",
+    "Energy: what actually travels",
+    "Refraction, shoaling, breaking",
+    "Bring a calculator to the lecture. Not joking."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "What is a wave?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**A wave is a disturbance that moves energy through a medium without moving the medium along with it.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Cork on the water: goes up, down, a bit back and forth",
+    "Cork does NOT surf to the beach",
+    "Energy goes. Water (mostly) stays",
+    "Tides = waves too (very, very long ones)"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Cartoon: the stubborn cork",
+   "text": "Cartoon in a cheerful hand-drawn style. A side view of a gently rolling sea surface moving left to right across the frame. A small cork with a bemused face floats on it. Three faint ghost copies of the cork, drawn at successive moments, trace a small closed loop and end close to where it started. A long arrow beside the sea surface points to the right and is labelled as the direction the wave travels; a short curved arrow around the cork loop shows the cork's own motion. A tiny cartoon beachgoer on the right edge waits impatiently with a towel.",
+   "items": [
+    "Wave goes this way",
+    "Cork stays (roughly) here",
+    "Still waiting for the cork"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Where do ocean waves come from?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Wind (most of what you will see at the beach)",
+    "Earthquakes, landslides, volcanoes → tsunami",
+    "Ships, boats → wakes",
+    "Moon and Sun → tides (see Weeks 1–2)",
+    "Storm surge: wind and low pressure pile water up"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Wind waves grow when wind transfers energy to the sea surface.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Three dials for wave size",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Wind speed – how hard",
+    "Duration – how long it blows",
+    "Fetch – how far it blows over open water",
+    "Turn up any dial → bigger waves",
+    "Limit: when all three are maxed, the sea is “fully developed”"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Say it with me",
+   "text": "Fetch is a distance, not a verb. Nobody is asking the sea to go and get anything.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Sea vs swell",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Sea: waves still under the wind that made them. Choppy, messy, short period",
+    "Swell: waves that have left the storm. Smooth, regular, long period",
+    "Swell can cross a whole ocean",
+    "Long-period waves travel faster and fade less",
+    "Surfers read swell. Sailors fear sea."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Anatomy of a wave",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Anatomy of a simple progressive wave",
+   "text": "Clean side-view line diagram of one and a half wavelengths of a smooth sinusoidal water wave travelling left to right, with a light blue fill beneath the curve and white above. A dashed horizontal line passes through the mean height of the surface, midway between the highest and lowest points. Mark the highest point of the curve and the lowest point of the curve each with a pointer line. Draw a vertical double-headed arrow from the lowest point up to the highest point to show the full vertical span. Draw a horizontal double-headed arrow along the top of the diagram spanning the horizontal distance from one highest point to the next highest point. Place a small arrow at the right pointing in the direction of travel. Use a distinct colour for each dimension arrow. Label all marked features with the exact labels listed.",
+   "items": [
+    "Crest",
+    "Trough",
+    "Wave height, H",
+    "Wavelength, L",
+    "Still water level (SWL)"
+   ],
+   "rows": [],
+   "facts": [
+    "sl-fig-wave-anatomy"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Describing one wave",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "**Wave height H** – vertical distance, trough to crest (m)",
+    "**Wavelength L** – horizontal distance between matching points on neighbouring waves (m)",
+    "**Period T** – time for two successive crests to pass a fixed point (s)",
+    "**Frequency f** – waves per second (Hz)",
+    "**Amplitude a** – half the height, for a simple sine wave (m)",
+    "**Celerity c** – speed at which the crest moves (m/s)"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "(5.1)",
+   "text": "f = \\frac{1}{T}, \\qquad a = \\frac{H}{2}",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "(5.2)",
+   "text": "c = \\frac{L}{T}",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Do not confuse",
+   "text": "H is crest-to-trough. Amplitude is from the still water level to the crest. Exam marks are lost here every single year.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Steepness",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Steepness is wave height divided by wavelength.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "(5.3)",
+   "text": "S = \\frac{H}{L}",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Dimensionless: no units",
+    "Too steep → the crest tips over and the wave breaks",
+    "Rule of thumb for the limit in deep water: about 1/7",
+    "Same limit applies to a wave in open ocean (“whitecaps”)"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Particle motion: what the water does",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Water parcels move in closed orbits as the wave passes",
+    "Under a crest: forward. Under a trough: backward",
+    "Orbit size shrinks with depth",
+    "Near the bottom in shallow water, orbits flatten into back-and-forth ellipses",
+    "Tiny net drift forward (Stokes drift). Cork gets there… eventually"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Orbits shrink with depth",
+   "text": "Side-view schematic of a wave profile at the top, with a vertical stack of small circles beneath one crest, descending through the water column. The circles are largest at the surface (same diameter as the wave height) and get steadily smaller going down, to tiny circles near the bottom of the diagram. Arrows on the circles show clockwise rotation for a wave moving to the right. A second panel on the right shows the same stack in much shallower water over a flat sea floor, where the circles are stretched into flattened horizontal ellipses and are flattest at the bed. Simple flat colours, thin outlines.",
+   "items": [
+    "Deep water: circles",
+    "Shallow water: flattened ellipses",
+    "Sea floor",
+    "Direction of travel"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Does the sea floor matter?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Whether a wave “feels” the bottom depends on water depth h compared with wavelength L.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Ratio to remember: h / L",
+    "Small h/L → bottom matters a lot",
+    "Large h/L → bottom is irrelevant",
+    "Three regimes (next slide)"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Wave classification by relative depth",
+   "text": "h = water depth, L = wavelength. Use the local wavelength, which changes as the wave moves into shallower water.",
+   "items": [],
+   "rows": [
+    [
+     "Class",
+     "Condition on depth",
+     "Condition as h/L",
+     "Behaviour"
+    ],
+    [
+     "Deep-water wave",
+     "h > L/2",
+     "h/L > 1/2",
+     "Speed set by wavelength; bottom ignored"
+    ],
+    [
+     "Intermediate-water wave",
+     "L/20 < h < L/2",
+     "1/20 < h/L < 1/2",
+     "Both wavelength and depth matter"
+    ],
+    [
+     "Shallow-water wave",
+     "h < L/20",
+     "h/L < 1/20",
+     "Speed set by depth; wavelength ignored"
+    ]
+   ],
+   "facts": [
+    "sl-wave-classification"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The full recipe (just look at it)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**The dispersion relation links period, wavelength and depth for small-amplitude waves.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "(5.4)",
+   "text": "\\omega^{2} = g\\,k\\,\\tanh(kh), \\qquad \\omega = \\frac{2\\pi}{T}, \\quad k = \\frac{2\\pi}{L}",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "(5.5)",
+   "text": "c = \\frac{g T}{2\\pi}\\,\\tanh\\!\\left(\\frac{2\\pi h}{L}\\right)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "ω = angular frequency (rad/s), k = wavenumber (rad/m)",
+    "g = 9.81 m/s²",
+    "tanh → 1 when kh is big; tanh → kh when kh is small",
+    "The two limits are the only versions you need to memorise"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Limit 1: deep-water waves",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "(5.6)",
+   "text": "c_0 = \\frac{g T}{2\\pi} \\approx 1.56\\,T",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "(5.7)",
+   "text": "L_0 = \\frac{g T^{2}}{2\\pi} \\approx 1.56\\,T^{2}",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Subscript 0 = deep water",
+    "c and L in SI units (m/s, m) when T is in seconds",
+    "Longer period → longer wave → faster wave",
+    "Depth does not appear. Not in the formula, not in the speed",
+    "Waves of different periods travel at different speeds = dispersion",
+    "That is why swell sorts itself out: long waves arrive first"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Limit 2: shallow-water waves",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "(5.8)",
+   "text": "c = \\sqrt{g\\,h}",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Speed depends on depth only",
+    "Period and wavelength do not matter",
+    "Not dispersive: all waves travel together",
+    "Shallower → slower",
+    "Tsunami: so long that they behave like this even in the open ocean",
+    "Tides too (Weeks 1–2). Same equation. Long waves!"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Cartoon: speed vs depth",
+   "text": "Simple two-axis line graph in a sketchy style. Horizontal axis is water depth, vertical axis is wave speed. A rising curve starts at the origin, follows a square-root-shaped rise at small depths, then flattens out into a horizontal plateau at large depths. A dotted extension of the initial square-root curve continues above the plateau for comparison. A cartoon wave on a surfboard rides the plateau, and a tiny cartoon snail rides the low-depth part of the curve. Arrow on the left half marks the depth-controlled region, arrow on the right half marks the period-controlled region.",
+   "items": [
+    "Depth, h",
+    "Wave speed, c",
+    "Depends on depth",
+    "Depends on period",
+    "Plateau"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Phase speed vs group speed",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Group speed is how fast wave energy travels. Phase speed is how fast an individual crest travels.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "(5.9)",
+   "text": "c_g = n\\,c, \\qquad n = \\frac{1}{2}\\left(1 + \\frac{2kh}{\\sinh 2kh}\\right)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Deep water: n = 1/2, so the group moves at half the crest speed",
+    "Shallow water: n = 1, so the group and crests move together",
+    "Watch a boat wake: crests appear at the back of the group, run forward, and vanish at the front"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Wave energy",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Wave energy per unit sea-surface area goes with the square of the height.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "(5.10)",
+   "text": "E = \\frac{1}{8}\\,\\rho\\, g\\, H^{2}",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "E in J/m²; ρ = seawater density, about 1025 kg/m³",
+    "Double the height → four times the energy",
+    "Half kinetic (moving water), half potential (raised water)",
+    "This is why a 3 m wave is not “a bit more” than a 1 m wave"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Wave power",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "(5.11)",
+   "text": "P = E\\,c_g",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "(5.12)",
+   "text": "P_0 = \\frac{\\rho\\, g^{2}}{32\\pi}\\,H^{2}\\,T \\approx 0.98\\,H^{2}\\,T \\ \\text{kW per metre of crest}",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "P = energy flux, power passing through each metre of wave crest",
+    "Second form is deep water only, with H in m and T in s",
+    "Long and tall = powerful",
+    "Wave-energy engineers love period"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Cartoon corner",
+   "text": "A small sketch of a surfer, a crab, and a ferry captain all voting on whether the waves are “big”. Surfer: “Period!” Crab: “Depth!” Captain: “Height!” Moral: they are all right, about different things.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Waves approach the coast",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Offshore: deep-water waves, far apart, fast",
+    "Approaching shore: bottom starts to drag",
+    "Speed falls → wavelength falls",
+    "Period does NOT change (it is set at the source)",
+    "Height changes: first dips a little, then grows",
+    "Finally the wave breaks"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Shoaling",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Shoaling is the growth in wave height as a wave moves into shallower water.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "(5.13)",
+   "text": "H = K_s\\,H_0, \\qquad K_s = \\sqrt{\\frac{c_{g,0}}{c_g}}",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Energy flux stays constant if nothing is lost",
+    "Group speed falls → energy gets squeezed into a taller wave",
+    "Ks = shoaling coefficient",
+    "Assumes the crests run parallel to the depth contours"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Refraction",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Refraction is the bending of wave crests as one end of the wave slows down before the other.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "(5.14)",
+   "text": "\\frac{\\sin\\theta_1}{c_1} = \\frac{\\sin\\theta_2}{c_2}",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "θ = angle between wave crest and depth contour… careful, see diagram convention in the lab handout",
+    "Shallower → slower → crests turn to line up with the shore",
+    "Same idea as light going into glass (Snell’s law)",
+    "Results: waves almost always arrive nearly parallel to the beach"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Refraction at a headland and a bay",
+   "text": "Plan-view map-style sketch of a coastline with one rounded headland pointing out to sea in the centre and a curved bay on each side. Light blue water, tan land. Several evenly spaced wavy lines represent wave crests approaching from the top, initially straight and parallel far offshore, then bending to wrap around the headland and spreading out in the bays. Thin dotted lines perpendicular to the crests show wave rays. Rays converge at the headland tip and diverge into the bays. Depth contours are drawn as thin grey lines hugging the coast. Little cartoon flames-of-energy symbols concentrate at the headland; small sleeping seagulls sit in the bays.",
+   "items": [
+    "Wave crests",
+    "Wave rays",
+    "Headland: rays converge, energy concentrated",
+    "Bay: rays diverge, energy spread out",
+    "Depth contours"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Why headlands erode",
+   "text": "Energy is focused on headlands and dispersed in bays. Over time, waves wear headlands back and sand collects in bays. Coastlines tend to straighten. More in Weeks 7–8.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Diffraction (briefly)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Waves bend around obstacles: breakwaters, islands, harbour mouths",
+    "Energy leaks sideways into the “shadow” zone",
+    "Wave height is smaller in the shadow than outside it",
+    "Different from refraction: no depth change is needed"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Reflection",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Angle in = angle out",
+    "Vertical seawall: strong reflection",
+    "Gently sloping sand: very little reflection",
+    "Incoming + reflected waves → standing wave (clapotis)",
+    "Harbours: reflected waves can make boats roll"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Breaking",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**A wave breaks when it becomes too tall for the water under it.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "(5.15)",
+   "text": "\\gamma_b = \\frac{H_b}{h_b} \\approx 0.78",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Subscript b = at breaking",
+    "Breaker index γb: height at breaking ÷ depth at breaking",
+    "Rule of thumb only; real beaches range around this value",
+    "Breaking dumps energy as turbulence, sound, heat and currents",
+    "Water now actually moves toward the shore"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Three kinds of breaker",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "(5.16)",
+   "text": "\\xi_0 = \\frac{\\tan\\beta}{\\sqrt{H_0 / L_0}}",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Breaker types and the surf similarity parameter",
+   "text": "β = beach slope angle. H₀ and L₀ are the deep-water height and wavelength. Boundaries are approximate.",
+   "items": [],
+   "rows": [
+    [
+     "Type",
+     "ξ₀ (approx.)",
+     "Beach",
+     "Look"
+    ],
+    [
+     "Spilling",
+     "below 0.5",
+     "Gentle slope",
+     "Foam tumbles slowly down the face"
+    ],
+    [
+     "Plunging",
+     "0.5 to 3.3",
+     "Moderate slope",
+     "Crest curls over and crashes; surfers’ tube"
+    ],
+    [
+     "Surging",
+     "above 3.3",
+     "Steep slope",
+     "Wave surges up the beach, hardly breaks"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Cartoon: three breakers",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Three breaker types",
+   "text": "Three side-by-side panels, each a side-view cross-section of a wave meeting a sloping beach, with the beach slope increasing from left to right. Left panel: a gentle slope and a wave with a small foamy patch at the crest spilling down the front face. Middle panel: a moderate slope and a wave whose crest curls forward into a hollow tube. Right panel: a steep slope and a wave that rushes up the beach face with only a little foam at the base. Flat, friendly colours, with a tiny cartoon surfer in each panel reacting differently (relaxed, thrilled, confused).",
+   "items": [
+    "Spilling",
+    "Plunging",
+    "Surging"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The surf zone",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Shoaling zone: waves grow",
+    "Breaker zone: waves collapse",
+    "Surf zone: broken waves, turbulent bores",
+    "Swash zone: water runs up and down the beach face",
+    "Wide, gentle beach → wide surf zone",
+    "Steep beach → narrow surf zone, plunging or surging"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Wave-driven currents",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Waves arrive at an angle → longshore current along the beach",
+    "Waves push water up the beach (set-up) → water must return",
+    "Return flow concentrates into narrow seaward jets = rip currents",
+    "Rip current: swim parallel to the shore, not against it",
+    "Longshore current is the engine of beach drift (Weeks 7–8)"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Tsunami: the long-wave special",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**A tsunami is a series of very long waves, made by sudden displacement of the sea floor or water column.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Period: minutes to an hour. Wavelength: tens to hundreds of kilometres",
+    "Ocean is shallow compared with this wavelength, so use c = √(gh)",
+    "Height at sea: small. Height at the coast: huge (shoaling)",
+    "First sign may be the water retreating",
+    "Not “tidal waves”. Tides don’t cause them. Please stop saying it."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Recap for Weeks 5–6",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Wind makes waves: speed, duration, fetch",
+    "Describe waves with H, L, T, c",
+    "Depth vs wavelength decides which speed formula applies",
+    "Period stays constant; speed, length and height change on approach",
+    "Energy goes with H², travels at the group speed",
+    "Refraction bends, shoaling grows, breaking dumps",
+    "Formulas for the exam are on the data sheet at the end of the deck"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "Symbols follow the course data sheet. The lab manual sometimes writes wave speed as C. Same thing.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

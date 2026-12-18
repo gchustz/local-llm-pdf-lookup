@@ -1,0 +1,93 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Introduction & How to Read Entries",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I have been asked, with some insistence and no little impertinence, why a bestiary of the shore and the marsh should begin with a lecture on arithmetic. The answer is that I have waded through three decades of sodden notebooks, and the single greatest cause of error among my correspondents has not been the misidentification of a creature but the misreading of its entry. I therefore beg the reader's patience for a few pages. Those who skip them will write to me. I will, regrettably, reply.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Anatomy of an Entry",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Each creature is given a short prose description, drawn from my own observations wherever my boots survived, and from the testimony of fishermen, reed-cutters and one very unreliable lighthouse keeper where they did not. Beneath the prose sits the stat block. It is a compact thing, in the generic twenty-sided manner, and I have kept it deliberately plain.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "AC (Armor Class): the number an attacker must equal or exceed on a twenty-sided die, with modifiers, to strike the creature. Higher is harder to hit. A slick, eel-bodied thing may have a high AC though it wears nothing at all.",
+    "HP (Hit Points): the damage the creature endures before it is slain or driven off. I give an average, followed in parentheses by the dice from which it is rolled.",
+    "Speed: given in feet per round. Where a creature swims, burrows or drifts, the mode is named; an unadorned figure means walking, and a wading creature is not to be assumed a swimmer.",
+    "Ability scores: Strength, Dexterity, Constitution, Intelligence, Wisdom and Charisma, in that order, each between 1 and 20 or thereabouts. A score of 10 is a plain, unremarkable fisherman. I have noted that the marsh rewards Constitution and punishes Charisma.",
+    "CR (Challenge Rating): my estimate of the danger posed to a party of four sensible adventurers of the matching level. Fractional ratings (1/8, 1/4, 1/2) denote creatures that are a nuisance rather than a menace.",
+    "Traits: passive qualities, such as resistances, senses and peculiar habits, which operate without being called upon.",
+    "Actions: what the creature may do on its turn, each with its attack bonus, reach and damage."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Specimen Entry: Common Tidewrack Mite",
+   "text": "",
+   "items": [
+    "AC: 12",
+    "HP: 9 (2d6 + 2)",
+    "Speed: 20 ft., climb 20 ft.",
+    "STR 6, DEX 14, CON 12, INT 2, WIS 10, CHA 3",
+    "CR: 1/8",
+    "Habitat: Shore, Tidal",
+    "Traits: Salt-Crusted. Resists damage from the spray of brine.",
+    "Actions: Nip. +4 to hit, reach 5 ft., one target. 1d4 + 2 piercing damage."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The mite above is invented for illustration, and I would thank readers not to go looking for it on the strand at Hallow Spit, where several have already done so and returned with nothing but wet stockings.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "A Note on Habitat Tags",
+   "text": "Beneath each stat block appears a line of habitat tags, such as Shore, Tidal, Fen, Carr, Bog, Estuary or Ruin. They indicate where a creature is most likely to be met, not where it is confined. Tags are listed in order of likelihood, the first being the most probable. A creature tagged Fen, Estuary will be found chiefly among the sedges, but may follow a spring tide inland. I have also used Ruin for drowned chapels, wrecks and sunken causeways. The appendix gathers all creatures by tag and by rating for the convenience of the harried.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "I use \"round\" throughout to mean six seconds of confusion, in the customary fashion.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

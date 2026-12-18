@@ -1,0 +1,788 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Chapter 1: Tide-generating forces",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Anyone who spends even a single week beside an open coastline quickly notices that the sea does not stay still. Twice each day on most shores—and once each day on a few—the water creeps up the beach, floods estuaries and harbours, pauses briefly at slack water, and then withdraws to expose sandbars, rock pools, and mudflats. Unlike wind waves or storm surges, which come and go with the weather, these rhythmic rises and falls continue in calm and gale alike, following a timetable that mariners have been able to forecast months or years in advance. The regularity of the tides is our clearest everyday reminder that the oceans are governed not only by winds and heating within the atmosphere, but also by the gravitational pull of astronomical neighbours.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In this opening chapter we examine the astronomical forces that drive the tides. We follow a strategy that will serve us throughout the book: we begin by stripping away the complications of real ocean basins—continents, irregular seafloor topography, friction, and the Earth's rotation acting on moving water—so that the underlying gravitational mechanism can be seen without distraction. From that stripped-down setting we construct the equilibrium theory of the tides, a classic idealisation first sketched by Isaac Newton and refined over the succeeding two centuries. Only after the idealised picture is firmly in place do we ask where it succeeds, where it fails, and what qualifications are needed before we confront actual coastal records in Chapter 2.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "It is tempting to skip straight to tide charts and local quirks, particularly when an equilibrium model predicts modest open-ocean displacements that look nothing like the dramatic vertical excursions observed in narrow bays and estuaries. Yet the equilibrium theory is far from an obsolete exercise. It fixes the exact frequencies at which the ocean is forced, explains why solar and lunar rhythms beat together over fortnightly and monthly intervals, and supplies the vocabulary of harmonic analysis still used by hydrographic offices worldwide. Understanding the forcing cleanly is the indispensable first step towards understanding the ocean's response.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.1 The Earth–Moon system and the origin of two bulges",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A common first guess about the tides is straightforward: the Moon pulls on the ocean beneath it, drawing water into a single mound on the side of the Earth facing the Moon. That intuition accounts for one high tide each day, yet most coasts experience two. Explaining the second mound—located on the far side of the Earth, directly opposite the Moon—requires careful attention to how the Earth and Moon move around one another.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "We often speak loosely of the Moon orbiting a stationary Earth, but Newton's third law requires both bodies to attract each other with equal and opposite forces. Consequently, the Earth and the Moon revolve together around their shared centre of mass, known as the barycentre. Because the Earth is roughly eighty-one times as massive as the Moon, this balance point does not sit halfway between them; it lies about 4,670 kilometres from the centre of the Earth along the line joining the two bodies. Since the Earth's mean radius is 6,371 kilometres, the barycentre actually resides inside the Earth's outer mantle, roughly 1,700 kilometres below the surface on the side facing the Moon. As the Moon sweeps around a wide orbit once each month, the centre of the Earth traces a much smaller circle of radius 4,670 kilometres around that internal pivot.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To isolate the effect of this monthly orbital motion from the Earth's daily spin on its axis, imagine for a moment that the Earth revolves around the barycentre without rotating about its own centre—much as a teacup held in your hand moves in a horizontal circle if you keep the handle pointing continuously towards the same wall. Under pure circular translation of this kind, every point on or inside the Earth moves along a circle of the exact same radius (4,670 kilometres) and completes one circuit in the exact same orbital period. It follows that the centripetal acceleration required to keep each parcel of rock or water on its circular path—or, viewed from a frame moving with the Earth, the outward centrifugal acceleration—has the same magnitude and the same direction at every point on the globe. Specifically, this uniform centrifugal acceleration points directly away from the Moon, and its magnitude exactly balances the Moon's gravitational pull at the Earth's centre of mass.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Earth",
+    "Moon",
+    "Barycentre (B)",
+    "Earth centre (C)",
+    "Sub-lunar point (Z)",
+    "Antipodal point (N)",
+    "Identical orbital circles (radius 4,670 km)",
+    "Uniform centrifugal acceleration",
+    "Lunar gravitational acceleration"
+   ],
+   "rows": [],
+   "text": "Plan-view diagram looking down onto the Earth–Moon orbital plane. On the left is a circle representing the Earth (centre marked C) and on the right, much smaller and further away, a circle representing the Moon (not to scale, separated by a broken distance line). Inside the Earth, roughly three-quarters of the way from C towards the Moon-facing edge, a cross marks the barycentre B. Three dashed circles of identical radius are centred on the paths traced by C, the sub-lunar point Z on the near side, and the antipodal point N on the far side, illustrating that under pure circular revolution without axial spin every point on the Earth traces an identical circle. At Z, C, and N, equal-length horizontal arrows pointing left (away from the Moon) represent the uniform centrifugal acceleration, while right-pointing arrows of varying lengths represent lunar gravitational acceleration: longest at Z, medium at C (matching the centrifugal arrow), and shortest at N. Clean textbook line art in navy and slate grey.",
+   "title": "Figure 1.1 Revolution of the Earth–Moon system about the common barycentre (not to scale). Every point on a non-rotating Earth traces a circle of identical radius and experiences the same centrifugal acceleration, whereas the Moon's gravitational pull weakens across the Earth's diameter.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Now compare that uniform centrifugal acceleration with the Moon's gravitational attraction, which is not uniform across the Earth. Because gravity weakens with distance, water on the side facing the Moon (the sub-lunar point, or zenith) lies one Earth radius closer to the Moon than the Earth's centre does and feels a stronger lunar pull than the centre experiences. Here, lunar gravity wins over the centrifugal term, producing a small net force directed towards the Moon. Conversely, water on the opposite side of the Earth (the antipodal point, or nadir) lies one Earth radius farther from the Moon than the Earth's centre does and feels a weaker lunar pull. There, the uniform outward centrifugal acceleration exceeds the weakened lunar attraction, leaving a net force of nearly equal size directed away from the Moon. At the centre of the Earth itself, the two accelerations cancel exactly, which is why the planet stays in orbit rather than plunging into the Moon or drifting away.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "An equivalent—and to many physicists even cleaner—way to reach the same conclusion dispenses with centrifugal force altogether. In an inertial reference frame, the Earth as a whole is in continuous free fall towards the Moon, accelerating at the rate set by lunar gravity at the Earth's centre of mass. Any parcel of water on the near side is pulled towards the Moon slightly more strongly than the Earth's centre, so it tends to fall ahead of the solid planet towards the Moon. Any parcel of water on the far side is pulled less strongly than the Earth's centre, so the solid Earth accelerates away from it slightly faster than the water follows, leaving the water behind on the far side. Whether we describe the situation in a co-moving frame with a uniform centrifugal term or in an inertial frame as a difference in free-fall accelerations, the physical result is identical: the lunar gravitational field stretches the Earth along the Earth–Moon axis, tending to draw water towards both the near and the far sides simultaneously.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, students often conflate the orbital centrifugal term just described with the centrifugal force produced by the Earth's daily spin on its axis. The two are physically distinct. Axial rotation does produce an outward centrifugal acceleration that is largest at the equator and zero at the poles, and over geological time it has deformed both the solid Earth and the mean sea surface into an oblate spheroid whose equatorial radius exceeds its polar radius by about 21 kilometres. Because that rotational bulge is symmetric around the spin axis and fixed in latitude, however, a coastal observer moving with the rotating Earth experiences no daily rise and fall from it. The tidal bulges arise solely from the spatial variation of external gravitational fields across the Earth's finite diameter.",
+   "title": "In practice: separating orbital motion from axial spin",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.2 Deriving the tide-generating force",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Qualitative arguments explain why there are two opposing bulges, but to determine how large the forcing is—and to compare the Moon against the Sun—we must write the difference in gravitational acceleration algebraically. Consider an attracting body of mass M whose centre lies at a distance r from the centre of a spherical Earth of mean radius a. By Newton's law of universal gravitation, the gravitational acceleration at the Earth's centre of mass has magnitude GM/r^2, directed towards the attracting body. At the sub-lunar point on the surface, which lies at distance r − a from the attracting body, the gravitational acceleration is GM/(r − a)^2 in the same direction. Subtracting the centre acceleration from the local surface acceleration gives the outward radial tide-generating acceleration at the zenith:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "a_r(0) = \\frac{GM}{(r - a)^2} - \\frac{GM}{r^2} = \\frac{GM}{r^2}\\left[\\left(1 - \\frac{a}{r}\\right)^{-2} - 1\\right] \\approx \\frac{2GMa}{r^3}",
+   "title": "(1.1)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The final step uses the binomial approximation (1 − x)^(-2) ≈ 1 + 2x, which is exceptionally accurate here because the ratio a/r is small: for the Moon, a/r is roughly 1/60, and for the Sun it is roughly 1/23,500. Repeating the expansion at the antipodal point, where the distance is r + a, gives an acceleration of almost identical magnitude directed away from the Moon; the slight asymmetry between near and far sides enters only at the next term of order (a/r)^4 and amounts to less than two per cent for the Moon and a negligible fraction for the Sun.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-tgf-inverse-cube"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Equation (1.1) reveals the most consequential scaling law in tidal mechanics. Whereas ordinary gravitational attraction decreases with the square of distance, the tide-generating force is proportional to the mass of the attracting body divided by the cube of its distance from the Earth. That extra power of distance in the denominator reflects the fact that tides are driven not by the total gravitational pull of a neighbouring body, but by the spatial gradient of that pull across the diameter of the Earth. Doubling the distance to an attracting body reduces its direct gravitational tug by a factor of four, yet cuts its tide-generating capability by a factor of eight.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "So far we have inspected only the two points lying directly on the Earth–Moon line. To map the tide-generating acceleration over the entire spherical surface, let θ denote the zenith angle measured at the Earth's centre between the radius to a given surface point and the line directed towards the attracting body. Performing the same vector subtraction at arbitrary θ and retaining the leading-order terms in a/r yields two orthogonal components: a vertical (radial) component a_r directed outward from the Earth's centre, and a horizontal (tangential or tractive) component a_θ directed along the surface in the direction of increasing θ:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "a_r(\\theta) = \\frac{GMa}{r^3}(3\\cos^2\\theta - 1)",
+   "title": "(1.2)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "a_\\theta(\\theta) = -\\frac{3GMa}{2r^3}\\sin 2\\theta",
+   "title": "(1.3)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Inspecting Equations (1.2) and (1.3) shows how the forcing field wraps around the globe. At the sub-lunar point (θ = 0°) and the antipodal point (θ = 180°), the radial acceleration reaches its positive maximum of +2GMa/r^3 while the horizontal component vanishes. Along the great circle 90° away from the Earth–Moon axis (θ = 90°), cos θ = 0, so the radial acceleration is negative (−GMa/r^3), gently compressing water inward towards the Earth's centre, and the horizontal component again vanishes. Everywhere in between, the horizontal component is non-zero. Because sin 2θ is positive between 0° and 90° and negative between 90° and 180°, the negative sign in Equation (1.3) ensures that the horizontal tractive acceleration always points towards the nearer of the two poles of the tidal axis: towards the sub-lunar point across the Moon-facing hemisphere, and towards the antipodal point across the far hemisphere. Its magnitude peaks at θ = 45° and θ = 135°, halfway between the tidal bulges and the intervening belt of depression.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "To Moon",
+    "θ = 0° (Sub-lunar)",
+    "θ = 180° (Antipodal)",
+    "θ = 90°",
+    "θ = 45° (Maximum tractive force)",
+    "θ = 135° (Maximum tractive force)",
+    "Local lunar gravity",
+    "Centre gravity",
+    "Resultant tidal acceleration"
+   ],
+   "rows": [],
+   "text": "Circular cross-section of the Earth with an arrow to the right labelled 'To Moon'. Around the perimeter at 15-degree intervals, arrows depict the local tide-generating acceleration vectors obtained by subtracting the centre gravitational vector from the local lunar gravitational vector. At θ = 0° (right) and θ = 180° (left), outward radial arrows point away from the Earth's centre. At θ = 90° (top) and θ = 270° (bottom), shorter inward radial arrows point towards the centre. At intermediate angles—most prominently at θ = 45°, 135°, 225°, and 315°—curved tangential arrows hugging the surface highlight the horizontal tractive force converging on the sub-lunar and antipodal points. An inset in the upper right shows the vector subtraction triangle at θ = 45°: local lunar gravity minus centre gravity equals the resultant tidal acceleration. Clear black and blue technical line illustration.",
+   "title": "Figure 1.2 Spatial distribution of the tide-generating acceleration over the Earth's surface, showing the radial component and the horizontal tractive vectors converging towards the sub-lunar (θ = 0°) and antipodal (θ = 180°) points.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "This decomposition into radial and horizontal components corrects a second widespread misconception about tides. Even at the sub-lunar point, where the outward radial tidal acceleration is at its peak, its value is roughly 1.1 × 10^(-6) metres per second squared—barely one nine-millionth of the Earth's own surface gravity (g ≈ 9.81 m s^(-2)). A vertical pull so faint cannot lift a sheet of seawater off the ocean floor in any meaningful sense; it merely alters the effective weight of a litre of water by a fraction of a milligram. By contrast, on a level ocean surface there is no horizontal component of Earth's gravity to oppose the tractive acceleration a_θ. Unchecked at first, the tractive force nudges water sideways from the belt near θ = 90° towards the regions around θ = 0° and θ = 180°. As water accumulates there, the sea surface tilts slightly, creating a horizontal pressure gradient that pushes back. Equilibrium is reached when the opposing pressure-gradient force balances the tractive acceleration everywhere.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, the distinction between radial lift and horizontal tractive transport explains why small lakes and swimming pools show no noticeable tide. Because the maximum sea-surface slope needed to balance the lunar tractive force is only about 8 × 10^(-8)—less than one millimetre of elevation change over ten kilometres—a basin must span hundreds or thousands of kilometres before horizontal water convergence can accumulate a measurable rise in surface level. In Lake Superior, the largest freshwater lake by surface area on Earth, the astronomical tide is still only a few centimetres and is ordinarily masked by wind set-up and atmospheric pressure fluctuations.",
+   "title": "In practice: why small basins do not have appreciable tides",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.3 Comparing lunar and solar tide-generating effects",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Earth does not move through space with the Moon alone. It orbits the Sun, a star roughly twenty-seven million times more massive than the Moon, and shares the Solar System with several other planets. Before constructing our equilibrium sea surface, we must establish which celestial bodies contribute appreciably to terrestrial tides and how their strengths compare. Table 1.1 lists the standard astronomical and geophysical constants required for these calculations.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Quantity",
+     "Symbol",
+     "Value",
+     "Notes"
+    ],
+    [
+     "Gravitational constant",
+     "G",
+     "6.674 × 10⁻¹¹ m³ kg⁻¹ s⁻²",
+     "Universal constant"
+    ],
+    [
+     "Mean radius of Earth",
+     "a",
+     "6.371 × 10⁶ m",
+     "Volumetric mean radius"
+    ],
+    [
+     "Standard surface gravity",
+     "g",
+     "9.81 m s⁻²",
+     "Reference value at sea level"
+    ],
+    [
+     "Mass of Earth",
+     "M_E",
+     "5.972 × 10²⁴ kg",
+     "About 81.3 lunar masses"
+    ],
+    [
+     "Mass of Moon",
+     "M_m",
+     "7.342 × 10²² kg",
+     "Principal tidal body"
+    ],
+    [
+     "Mean Earth–Moon distance",
+     "r_m",
+     "3.844 × 10⁸ m",
+     "Semi-major axis of lunar orbit"
+    ],
+    [
+     "Mass of Sun",
+     "M_s",
+     "1.989 × 10³⁰ kg",
+     "About 2.71 × 10⁷ lunar masses"
+    ],
+    [
+     "Mean Earth–Sun distance",
+     "r_s",
+     "1.496 × 10¹¹ m",
+     "One astronomical unit (AU)"
+    ]
+   ],
+   "text": "Values are rounded to four significant figures; orbital distances are mean values and vary over each orbit because of orbital eccentricity.",
+   "title": "Table 1.1 Astronomical and terrestrial constants used in equilibrium tide calculations.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Using the constants in Table 1.1, let us evaluate two benchmark quantities: (1) the maximum lunar radial and tractive accelerations on Earth, and (2) the ratio of the Sun's direct gravitational pull on the Earth to that of the Moon. First, from Equation (1.1), a_r(0) = 2GM_m a / r_m³ = 2(6.674 × 10⁻¹¹)(7.342 × 10²²)(6.371 × 10⁶) / (3.844 × 10⁸)³ = (6.244 × 10¹⁹) / (5.680 × 10²⁵) ≈ 1.10 × 10⁻⁶ m s⁻². From Equation (1.3), the peak horizontal tractive acceleration at θ = 45° is three-quarters as large, |a_θ(45°)| ≈ 8.24 × 10⁻⁷ m s⁻². Second, for direct Newtonian attraction on the Earth as a whole, the solar-to-lunar ratio is (M_s / M_m)(r_m / r_s)² = (1.989 × 10³⁰ / 7.342 × 10²²)(3.844 × 10⁸ / 1.496 × 10¹¹)² = (2.709 × 10⁷)(6.602 × 10⁻⁶) ≈ 179. The Sun therefore pulls on the Earth nearly 180 times more strongly than the Moon does, which is why Earth orbits the Sun rather than being wrenched away by its satellite.",
+   "title": "Worked Example 1.1: Lunar tidal acceleration and direct solar gravity",
+   "type": "aside"
+  },
+  {
+   "facts": [
+    "tb-sun-moon-ratio"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "When we compare tide-generating effects rather than direct gravitational attraction, however, that hierarchy reverses dramatically. Multiplying the direct gravitational ratio of 179 by one further distance ratio, r_m / r_s ≈ 2.57 × 10⁻³, reduces the solar contribution to roughly 0.46 of the Moon's tide-generating effect. Despite being tens of millions of times more massive than the Moon, the Sun lies nearly four hundred times further away, so its gravitational field is far more uniform across the width of the Earth. The Moon therefore dominates terrestrial tides, while the Sun supplies a substantial secondary tide slightly less than half as strong—large enough to modulate the lunar tide conspicuously throughout every month.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "What of the other planets? Even at its closest approach to Earth, Venus exerts a tide-generating acceleration of less than one ten-thousandth of the Moon's, and Jupiter—though vastly more massive than Venus—is so remote that its effect is ten times smaller still. For coastal engineering, hydrography, and physical oceanography alike, terrestrial tides are purely a Sun–Moon phenomenon.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In precision astronomical ephemerides used for space geodesy, planetary perturbations are not discarded altogether: Jupiter and Venus subtly perturb the orbits of the Earth and Moon over decades and centuries, indirectly shifting lunar and solar distances rather than raising a measurable ocean tide themselves.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.4 The equilibrium tide model",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Having determined the tide-generating acceleration field, we now ask what shape the ocean surface would adopt if it could adjust instantaneously to that forcing. This thought experiment defines the equilibrium tide. To keep the analysis transparent, the model rests on five explicit idealisations:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "The solid Earth is completely rigid and perfectly spherical, with no land masses interrupting the sea.",
+    "A continuous ocean of uniform depth covers the entire globe.",
+    "Seawater has zero inertia and experiences no friction against the seabed or within the water column, so it responds instantaneously to any change in the astronomical forcing.",
+    "The Coriolis deflection caused by Earth's rotation acting on horizontal water currents is neglected.",
+    "The self-gravitation of the displaced tidal bulges—the slight extra pull exerted by the piled-up water itself—is ignored."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Under these assumptions, the free sea surface must coincide everywhere with a surface of constant total potential—that is, the sum of the Earth's gravitational potential gζ_eq (where ζ_eq is the vertical sea-surface displacement relative to the undisturbed sphere) and the astronomical tide-generating potential V_t = −(GMa² / 2r³)(3cos²θ − 1) must be constant over the globe. Equivalently, requiring the horizontal pressure-gradient acceleration −(g/a)(∂ζ_eq/∂θ) to balance the tractive acceleration a_θ from Equation (1.3) and enforcing conservation of total ocean volume yields the equilibrium sea-surface elevation:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\\zeta_{\\mathrm{eq}}(\\theta) = \\frac{GMa^2}{2gr^3}\\left(3\\cos^2\\theta - 1\\right)",
+   "title": "(1.4)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Equation (1.4) describes a prolate ellipsoid of revolution whose long axis points directly along the Earth–Moon line. Substituting the lunar constants from Table 1.1 into the prefactor G M_m a² / (2 g r_m³) gives approximately 0.18 metres. At the sub-lunar point (θ = 0°) and the antipodal point (θ = 180°), where 3cos²θ − 1 = +2, the equilibrium sea surface rises by +0.36 metres above mean sea level. Along the great circle at θ = 90°, where 3cos²θ − 1 = −1, the surface drops by −0.18 metres. Notice that the crest is twice as high above mean sea level as the trough is deep below it; this asymmetry preserves the total volume of water on the sphere, because the equatorial trough belt encircles a much larger area of the globe than the two polar caps of the tidal ellipsoid. From crest to trough, the idealised lunar equilibrium tidal range is therefore about 0.54 metres.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Undisturbed spherical sea surface",
+    "Equilibrium tidal ellipsoid (greatly exaggerated)",
+    "To Moon",
+    "High water (+0.36 m)",
+    "Low water (−0.18 m)",
+    "Sub-lunar bulge",
+    "Antipodal bulge",
+    "Direction of horizontal convergence"
+   ],
+   "rows": [],
+   "text": "Schematic cross-section of a water-covered Earth in the plane containing the Earth–Moon line. A dashed inner circle marks the undisturbed spherical sea surface, surrounded by a pale-blue shaded prolate ellipsoid representing the equilibrium tidal envelope with vertical scale greatly exaggerated for clarity. An arrow on the right points 'To Moon'. At θ = 0° (right) and θ = 180° (left), the envelope swells outward into the sub-lunar bulge and antipodal bulge, labelled 'High water (+0.36 m)'. At θ = 90° (top) and θ = 270° (bottom), the envelope dips inside the dashed reference circle, labelled 'Low water (−0.18 m)'. Small curved arrows along the water layer show horizontal water convergence from the low-water belt towards both bulges. Clean textbook diagram in navy, cyan, and charcoal.",
+   "title": "Figure 1.3 Idealised lunar equilibrium tidal ellipsoid on a water-covered Earth (vertical displacement greatly exaggerated). The sea surface aligns with a gravitational equipotential, rising twice as far at the bulges as it falls along the intervening trough belt.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, even the first assumption—a perfectly rigid solid Earth—breaks down slightly under careful measurement. The Earth's mantle and crust respond elastically to the same tide-generating potential, flexing up and down by roughly 20 to 30 centimetres in what geophysicists call the solid-Earth tide. Because a tide gauge is bolted to a pier or rock ledge that rises and falls with the crust, it measures the ocean surface relative to the moving seafloor rather than relative to the Earth's centre. Accounting for solid-Earth elasticity and the associated change in Earth's own gravity field reduces the effective equilibrium ocean tide by the Love-number factor γ₂ ≈ 0.69, trimming the theoretical lunar equilibrium range from 0.54 metres down to about 0.37 metres. Satellite radar altimeters, which measure sea-surface height relative to the centre of mass of the Earth, must distinguish carefully between this geocentric tide and the relative tide experienced by coastal communities.",
+   "title": "In practice: the flexing of the solid Earth",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.5 Earth's rotation and the lunar day",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Our equilibrium ellipsoid so far looks static, aligned patiently with the Moon. To see why coastal water rises and falls twice a day, we restore the Earth's daily eastward spin on its axis. Imagine standing on an island at the equator while the Earth turns beneath the twin lunar bulges. Over one full rotation relative to the Moon, your island passes beneath the sub-lunar bulge, moves through the low-water belt ninety degrees later, passes beneath the antipodal bulge on the far side of the planet, and crosses a second low-water belt before returning beneath the Moon. You therefore record two high waters and two low waters in a single cycle—a pattern termed a semidiurnal tide.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "If the Moon hung motionless in the sky, high water would recur at the exact same clock hour every day. In reality, high tides drift steadily later from one calendar day to the next. The reason is that the Moon orbits the Earth in the same eastward direction that the Earth spins. While the Earth completes one 24-hour rotation relative to the Sun, the Moon has moved roughly 13.2 degrees eastward along its orbit against the background stars (completing a full 360-degree sidereal circuit in 27.32 days). Because the Earth itself advances about one degree per day around the Sun, the Moon shifts roughly 12.2 degrees eastward each solar day relative to the Earth–Sun line.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-lunar-day"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Consequently, after 24 hours of rotation a coastal meridian has not yet caught up with the Moon; the Earth must turn through that additional 12.2 degrees—at an angular rate of roughly 15 degrees per hour—before the same meridian lies directly beneath the Moon again. That extra rotation takes just over fifty minutes, making the lunar day approximately 24 h 50 min long. Because the equilibrium ellipsoid contains two opposite bulges, successive lunar high waters arrive at intervals of half a lunar day, shifting later on our civil solar clocks by almost an hour each day.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, coastal observers checking printed tide tables notice immediately that the daily progression of high-water times is rarely an exact fifty minutes every single day. Over a fortnight, the daily increment can shorten to around 35 minutes near spring tides and lengthen to more than an hour near neap tides. That uneven march arises because the observed tide is a blend of lunar and solar rhythms: when the solar tide pulls the combined crest slightly ahead of or behind the lunar crest, the apparent daily lag speeds up and slows down around its long-term average.",
+   "title": "In practice: why consecutive high tides do not advance uniformly",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.6 Spring and neap tides, orbital eccentricity, and the age of the tide",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Because both the Moon and the Sun generate equilibrium ellipsoids—and because the underlying potential equations are linear—the combined equilibrium sea surface is simply the sum of the lunar and solar envelopes. While the solar bulges stay locked to the Earth–Sun line, the lunar bulges swing steadily around the Earth as the Moon completes its orbit. As a result, the two ellipsoids periodically move into and out of alignment, producing the fortnightly modulation in tidal range familiar to every harbourmaster and coastal ecologist.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Twice each lunar month, at new moon and full moon, the Earth, Moon, and Sun lie nearly along a single straight line—an astronomical configuration called syzygy. At syzygy, the crests of the solar tidal ellipsoid coincide with the crests of the lunar ellipsoid, and their troughs coincide as well. The two equilibrium tides reinforce each other constructively, generating unusually high high waters, unusually low low waters, and therefore the largest tidal ranges of the month, known as spring tides. Roughly a week later, at first-quarter and third-quarter moon, the Earth–Moon line stands at right angles to the Earth–Sun line—a configuration called quadrature. At quadrature, the solar high-water bulge sits inside the lunar low-water trough, partially cancelling the lunar signal and producing the smallest tidal ranges of the month, known as neap tides. Because the lunar tide is substantially stronger than the solar tide, cancellation at quadrature is only partial; neap tides are muted rather than flat.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-spring-neap-cycle"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "The full sequence from new moon back to new moon—the synodic month—takes 29.53 days, slightly longer than the 27.32-day sidereal orbit because the Earth's own motion around the Sun requires the Moon to travel a little further to regain alignment with the Sun. Since syzygy occurs twice per synodic month (once at new moon and once at full moon), the spring–neap cycle lasts about 14.77 days, exactly half of that 29.53-day synodic month. Between any spring tide and the following neap tide, roughly 7.38 days elapse.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-spring-tide-age"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "In the frictionless equilibrium model, the maximum range would arrive at the exact moment of syzygy. In real ocean basins, however, energy dissipation and the time required for tidal waves to travel across ocean shelves introduce a measurable phase lag: although spring tides are linked to syzygy at new and full moon, at many ports the largest range actually occurs 1–2 days later, a delay hydrographers refer to as the age of the tide. Furthermore, not all spring tides are equal in height. Because the Moon's orbit is an ellipse rather than a circle, its distance from Earth fluctuates each month between a closest point (perigee) and a farthest point (apogee). When syzygy happens to coincide with lunar perigee, the enhanced lunar forcing reinforces the solar alignment to produce perigean spring tides that are larger still—often referred to in coastal news reports as king tides, especially when they coincide with onshore winds or low atmospheric pressure.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Moon's orbital eccentricity is e_m ≈ 0.0549, causing the Earth–Moon separation to vary between a mean perigee distance of r_per ≈ 3.633 × 10⁸ m and a mean apogee distance of r_apo ≈ 4.055 × 10⁸ m over the 27.55-day anomalistic month. Because the tide-generating force scales inversely with the cube of distance, the ratio of lunar tidal forcing at perigee to that at apogee is (r_apo / r_per)³ = (4.055 / 3.633)³ = (1.116)³ ≈ 1.39. Relative to the mean orbital distance of 3.844 × 10⁸ m, lunar forcing rises by about 18 per cent at perigee and drops by about 15 per cent at apogee. By comparison, Earth's orbit around the Sun has a much smaller eccentricity (e_s ≈ 0.0167), varying from perihelion in early January (1.471 × 10¹¹ m) to aphelion in early July (1.521 × 10¹¹ m), which alters solar tidal forcing by roughly ±5 per cent over the course of the year.",
+   "title": "Worked Example 1.2: How lunar eccentricity modulates tidal strength",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, the mismatch between the anomalistic month (27.55 days) and the synodic cycle means that perigee drifts slowly through the lunar phases. Roughly every seven months, perigee aligns closely with either new moon or full moon, creating a cluster of unusually large tidal ranges. When that alignment occurs near the March or September equinoxes—when the Sun crosses the celestial equator and concentrates its semidiurnal forcing along the equatorial plane—or near Earth's January perihelion, coastal managers pay close attention: even a moderate mid-latitude storm arriving on top of such an astronomical tide can overtop sea walls that easily withstand the same storm at neap tide.",
+   "title": "In practice: coastal flooding and astronomical alignments",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.7 Orbital inclination and daily asymmetry",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "One further geometric simplification has been hidden in our account so far: we have assumed that the Moon and the Sun always lie directly above the Earth's equator. Under that assumption, both equilibrium bulges sit squarely on the equatorial plane, and any observer at any latitude passes through two identical bulges on each rotation, recording two high waters of equal height and two low waters of equal depth every day.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In nature, neither the Sun nor the Moon remains over the equator. The Earth's rotational axis is tilted relative to its orbital plane around the Sun (the ecliptic), causing the Sun to migrate smoothly north of the equator during northern summer and south of the equator during northern winter. The Moon's orbital plane is itself inclined slightly relative to the ecliptic, and the line where those two planes intersect precesses westward around the ecliptic over an 18.6-year nodal cycle. Depending on whether the lunar orbital inclination adds to or subtracts from Earth's axial obliquity during a given year of that cycle, the Moon swings further north and south of the equator during some decades than during others, completing a full north–south excursion every tropical month (27.32 days).",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Whenever the Moon stands well north or south of the equatorial plane, the long axis of the equilibrium ellipsoid tips away from the equator to stay pointed at the Moon. The two bulges are now offset into opposite hemispheres: one sits in northern latitudes on the Moon-facing side, while its antipodal partner sits at the corresponding southern latitude on the far side. An observer right on the equator still crosses two equal cross-sections of the tilted envelope, but an observer at mid-latitudes no longer does. Figure 1.4 illustrates the resulting geometry for a northern mid-latitude station rotating around the Earth's spin axis beneath an off-equatorial Moon, showing how the two daily high waters cease to be equal. At high enough latitudes, a station may even miss one of the bulges almost completely, experiencing only a single pronounced high water and low water each day.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-fig-bulges-declination"
+   ],
+   "items": [
+    "Earth's spin axis",
+    "Equator",
+    "To Moon",
+    "Tidal bulges tilted by lunar declination",
+    "up to 28.6°",
+    "50°N",
+    "Large bulge",
+    "Small bulge",
+    "Observer at 50°N passes through one large bulge and one small bulge",
+    "diurnal inequality"
+   ],
+   "rows": [],
+   "text": "Meridional cross-section of the Earth showing its vertical spin axis and horizontal equatorial plane, surrounded by a dashed circle for the undisturbed ocean and a pale-blue shaded prolate ellipsoid representing the equilibrium tidal envelope. An arrow towards the upper right points 'To Moon', showing the tidal bulges tilted by lunar declination above the equator on the right (near side) and below the equator on the left (far side). A curved angular arc between the horizontal equator and the tilted axis of the tidal bulges is labelled 'up to 28.6°'. A horizontal dashed line across the northern hemisphere marks the latitude circle labelled '50°N'. Two small black observer markers sit on the 50°N circle 12 hours apart: the right marker (facing the Moon) sits beneath the thick northern flank of the near-side bulge labelled 'Large bulge', whereas the left marker (half a rotation later) sits beneath the thin tail of the opposite-side envelope labelled 'Small bulge'. An annotation notes 'Observer at 50°N passes through one large bulge and one small bulge', and two vertical depth bars on the margin compare the high-water heights at the two positions, joined by a bracket labelled 'diurnal inequality'. Crisp scientific textbook style in navy, slate blue, and black.",
+   "title": "Figure 1.4 Cross-section of the equilibrium tidal envelope when the Moon lies north of the equatorial plane.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, this orbital tilt explains why tide charts for many Pacific and Indian Ocean ports display a striking alternation between a higher high water and a lower high water—and between a higher low water and a lower low water—within a single day. Every fortnight, as the Moon crosses the celestial equator on its way north or south, the asymmetry subsides and consecutive tides temporarily become nearly equal (sometimes called equatorial tides); a week later, when the Moon reaches its northernmost or southernmost excursion (tropic tides), the contrast between successive daily tides reaches its peak.",
+   "title": "In practice: equatorial and tropic tides in coastal records",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.8 Tidal constituents and harmonic decomposition",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "By now it should be clear that the astronomical tide-generating potential at any point on Earth is not a single simple sine wave. The Moon's orbit is eccentric and inclined; the Earth's orbit around the Sun is also eccentric and tilted; the Moon's perigee advances every 8.85 years; and the lunar orbital nodes regress every 18.61 years. Even within the equilibrium model, plotting the sea-surface elevation at a single port over a year produces a richly modulated curve that never repeats itself identically from one month to the next.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In the late nineteenth century, William Thomson (Lord Kelvin) and George Darwin showed how to tame this complexity through harmonic analysis, an approach later systematised by Arthur Doodson. Because every astronomical motion involved is periodic, the tide-generating potential—and therefore the sea-level response in a linear ocean—can be decomposed into a sum of pure sinusoidal waves called tidal constituents, each with a precisely known astronomical angular speed ω_j (or period T_j = 360°/ω_j):",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\\zeta(t) = \\zeta_0 + \\sum_{j=1}^{N} A_j \\cos(\\omega_j t - \\phi_j)",
+   "title": "(1.5)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Here ζ_0 is mean sea level, while A_j and φ_j are the amplitude and phase lag of constituent j at a particular port. Although hundreds of minor constituents can be catalogued from the full lunar and solar ephemeris, a handful of principal semidiurnal (roughly twice-daily) and diurnal (roughly once-daily) terms capture the great majority of the tidal variance in open waters. Each constituent carries a traditional letter-and-subscript code: the subscript 2 denotes semidiurnal species (two cycles per day) and the subscript 1 denotes diurnal species (one cycle per day). Table 1.2 summarises the principal constituents and their exact astronomical periods.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-m2-period-table"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Symbol",
+     "Constituent name",
+     "Species",
+     "Period",
+     "Angular speed (° h⁻¹)"
+    ],
+    [
+     "M2",
+     "Principal lunar semidiurnal",
+     "Semidiurnal",
+     "12.42 h (12 h 25 min)",
+     "28.984"
+    ],
+    [
+     "S2",
+     "Principal solar semidiurnal",
+     "Semidiurnal",
+     "12.00 h",
+     "30.000"
+    ],
+    [
+     "N2",
+     "Larger lunar elliptic semidiurnal",
+     "Semidiurnal",
+     "12.66 h",
+     "28.440"
+    ],
+    [
+     "K2",
+     "Lunisolar semidiurnal",
+     "Semidiurnal",
+     "11.97 h",
+     "30.082"
+    ],
+    [
+     "K1",
+     "Lunisolar diurnal",
+     "Diurnal",
+     "23.93 h",
+     "15.041"
+    ],
+    [
+     "O1",
+     "Principal lunar diurnal",
+     "Diurnal",
+     "25.82 h",
+     "13.943"
+    ],
+    [
+     "P1",
+     "Principal solar diurnal",
+     "Diurnal",
+     "24.07 h",
+     "14.959"
+    ],
+    [
+     "Q1",
+     "Larger lunar elliptic diurnal",
+     "Diurnal",
+     "26.87 h",
+     "13.399"
+    ]
+   ],
+   "text": "Periods are rounded to two decimal places; angular speeds represent the rate of phase advance in degrees per mean solar hour. Long-period constituents such as the fortnightly Mf (13.66 days) and monthly Mm (27.55 days) have much smaller equilibrium amplitudes and are omitted here.",
+   "title": "Table 1.2 Principal harmonic tidal constituents, their species, periods, and angular speeds.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Each row of Table 1.2 corresponds to a physical feature we have already met. The dominant M2 and S2 terms represent the idealised lunar and solar semidiurnal bulges; their slight difference in angular speed (about 1.016 degrees per hour) causes them to drift in and out of phase, generating the fortnightly spring–neap beat. The N2 constituent accounts for the monthly variation in lunar distance between perigee and apogee, beating against M2 over the anomalistic month. Meanwhile, K1 and O1 together represent the diurnal forcing introduced whenever the Moon and Sun move away from the equatorial plane; their combination modulates the height contrast between consecutive daily tides over each tropical month.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, hydrographic offices do not try to compute coastal amplitudes A_j and phases φ_j directly from equilibrium theory. Instead, they use equilibrium astronomy solely to supply the exact frequencies ω_j in Equation (1.5), and then fit A_j and φ_j statistically to at least one year—ideally 18.6 years—of tide-gauge observations at each harbour. Once those local constants are known, Equation (1.5) can predict astronomical tides decades into the future with centimetre accuracy, even though the equilibrium model alone could never have guessed the local range. In shallow estuaries, engineers also add extra 'overtide' constituents (such as M4 and M6, at exact multiples of the M2 frequency) to capture nonlinear distortion of the tide wave as it enters shoaling water, a topic we return to in Chapter 2.",
+   "title": "In practice: how real tide predictions use harmonic constituents",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.9 Limitations of equilibrium theory and looking ahead to real oceans",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "We conclude this chapter by testing the equilibrium model squarely against observation. Earlier we calculated that the equilibrium lunar tidal range is roughly half a metre—and even combining lunar and solar bulges at alignment yields well under a metre. Yet a traveller visiting the Bay of Fundy in eastern Canada or the Bristol Channel in western Britain can witness vertical tidal ranges exceeding twelve to fifteen metres, while a traveller on the shores of Tahiti or the western Mediterranean sees ranges of only twenty or thirty centimetres. Even more tellingly, high water at most coastal ports does not occur when the Moon stands directly overhead; it may arrive three, six, or nine hours after lunar transit, and in some basins the tide appears to propagate southward or eastward rather than westward beneath the Moon.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Why does the ocean fail so dramatically to track the equilibrium ellipsoid? The deepest reason is dynamical rather than astronomical. Because the Earth rotates eastward once a day, a tidal bulge that stayed directly beneath the Moon at the equator would have to race westward at roughly 448 metres per second (over 1,600 kilometres per hour). However, a tidal bulge is an enormously long gravity wave—its wavelength spans half the circumference of the Earth, far exceeding the ocean's mean depth of about 4 kilometres—so it behaves as a shallow-water wave whose maximum free propagation speed is c = √(gH). In a 4,000-metre ocean, √(gH) is only about 198 metres per second, less than half the speed required to keep pace with the sub-lunar point at the equator. To follow the equilibrium bulge freely around the equator, the global ocean would have to be more than 20 kilometres deep.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Three additional realities compound this speed limit. First, continents block the oceans into separate basins—the Atlantic, Pacific, and Indian—preventing any unimpeded westward belt of water from circling the globe except in the Southern Ocean around Antarctica. Second, as water moves horizontally in response to tidal forcing, the Earth's rotation deflects it via the Coriolis effect (to the right in the Northern Hemisphere and to the left in the Southern Hemisphere), trapping tidal energy against basin boundaries and steering waves into rotary patterns around nodal points called amphidromes. Third, each ocean basin, shelf sea, and estuary possesses its own natural oscillation periods determined by its length and depth; where a basin's natural period lies close to a principal forcing period from Table 1.2, near-resonance can amplify the tide tenfold or more, whereas basins out of tune with the forcing remain nearly tideless.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, none of these shortcomings invalidates Chapter 1. The ocean behaves as a forced, damped oscillator: its geometry, depth, and rotation control how strongly it responds and by how many hours it lags behind the forcing, while the astronomical mechanics developed here dictate the exact rhythm and relative strength of the driving force. In Chapter 2, we replace the static equilibrium ellipsoid with Pierre-Simon Laplace's dynamic tidal equations and follow the tides into real ocean basins, amphidromic systems, and resonant coastal shelves.",
+   "title": "In practice: keeping equilibrium theory in perspective",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Chapter 1 summary",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Tides arise from the spatial difference between the gravitational attraction of an external body at a point on Earth's surface and at Earth's centre of mass; equivalently, they reflect the imbalance between varying external gravity and the uniform orbital centrifugal acceleration of the Earth–Moon revolution about the barycentre.",
+    "While the vertical component of the tide-generating acceleration is tiny relative to Earth's surface gravity, the horizontal tractive component (peaking at zenith angles of 45° and 135°) drives lateral water convergence towards the sub-lunar and antipodal regions.",
+    "Because tide-generating strength falls off far more steeply with distance than direct gravitational attraction does, the nearby Moon dominates terrestrial tides over the much more massive but distant Sun; other planets have negligible direct effects.",
+    "In the idealised equilibrium model, the ocean surface conforms instantaneously to a prolate equipotential ellipsoid with a crest-to-trough lunar range of about 0.54 m (reduced further when solid-Earth elasticity is considered).",
+    "Earth's rotation beneath the lunar and solar envelopes, combined with orbital eccentricity and orbital inclination relative to the equator, produces fortnightly spring–neap variations, monthly perigee–apogee modulations, and asymmetric consecutive daily tides.",
+    "Harmonic analysis decomposes the complex astronomical forcing into discrete sinusoidal constituents whose frequencies are fixed exactly by orbital mechanics, providing the foundation for modern tide prediction even where real ocean dynamics depart sharply from equilibrium heights."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Review questions",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Explain why a point on Earth directly opposite the Moon experiences an outward tide-generating acceleration nearly equal in magnitude to that at the sub-lunar point, without appealing to Earth's daily axial rotation.",
+    "Show from Equations (1.2) and (1.3) where on the globe (a) the radial tide-generating acceleration vanishes and (b) the horizontal tractive acceleration reaches its maximum magnitude. Why is the horizontal component more effective than the vertical component at building up tidal bulges?",
+    "Using the data in Table 1.1 and the method of Worked Example 1.1, calculate the equilibrium sea-surface displacement at θ = 0° and θ = 90° for the Sun alone, and verify that the total solar equilibrium range is slightly under half of the lunar equilibrium range.",
+    "Explain physically why high water arrives progressively later on solar clocks from one day to the next, and describe why the daily time increment fluctuates over the course of a fortnight.",
+    "Compare the speed of a free shallow-water gravity wave in a 4,000-metre-deep ocean with the westward speed of the sub-lunar point along the equator. What does this comparison imply for the validity of the equilibrium tide model in the open ocean?"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "OCN 1140 Tides and Coasts",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Lecture Slides, Weeks 1–8",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Dr. Tomasz Reinholt\nDepartment of Ocean Sciences\nFall term 2025 · Version of 22 September 2025",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Slide 1 cartoon: the Moon, grinning, tugging at a small worried-looking Earth",
+   "text": "Cartoon on the title slide. A round Earth with a thin blue ocean layer and a worried face stands at left. A grinning, cratered Moon at right pulls on it with a rope. The ocean bulges slightly toward the Moon and slightly away on the far side. A little surfer rides the near-side bulge and waves. Flat bold colours, thick outlines, light sea-blue background.",
+   "items": [
+    "Earth",
+    "Moon",
+    "Not to scale!"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Read this first",
+   "text": "These slides are the skeleton, not the whole body. Definitions are short on purpose. Come to lecture, do the readings, and use the lab sessions to fill in the gaps.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Course admin",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "Who and where",
+   "text": "",
+   "items": [
+    "Lectures: Mon and Wed, Room 214, Marine Sciences Building",
+    "Labs: weekly, sign up for one section on the course page",
+    "Office hours: Thursdays, 2–4 pm, or by email",
+    "Slides go up the evening before each lecture",
+    "Bring a calculator to every lab, no phone calculators"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Assessment breakdown",
+   "text": "Late work loses 10% per day. Lowest quiz mark is dropped.",
+   "items": [],
+   "rows": [
+    [
+     "Component",
+     "Weight",
+     "Notes"
+    ],
+    [
+     "Final exam",
+     "60%",
+     "Closed book, data sheet provided"
+    ],
+    [
+     "Lab reports (4)",
+     "20%",
+     "Best of four counts in full, the rest in part"
+    ],
+    [
+     "Midterm quiz",
+     "10%",
+     "Week 5, in class"
+    ],
+    [
+     "Weekly mini-quizzes",
+     "10%",
+     "Online, short, open for 48 h"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Final exam",
+   "text": "The final exam takes place on 9 December 2025. It runs for 2 hours and counts for 60% of your course mark. The last two slides of this deck, the data sheet of constants and formulas, are printed on the exam paper.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "sl-admin-exam-date"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Tips for surviving the term",
+   "text": "",
+   "items": [
+    "Look at the sea. Seriously, go and look at it.",
+    "Sketch every diagram yourself at least once",
+    "Learn the data sheet before exam week, not during",
+    "Ask questions early; tides are not as bad as they look",
+    "Study in groups, but write your own lab reports"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Slide 3 cartoon: course roadmap",
+   "text": "A winding coastal path drawn as a map with four signposts spaced along it, each with a small icon: a Moon for tides, a wave for waves, a beach with a palm for beaches, and a lighthouse at the end marked Exam. A tiny hiker with a backpack walks the path.",
+   "items": [
+    "Weeks 1–2: Why tides?",
+    "Weeks 3–4: Patterns",
+    "Weeks 5–6: Waves",
+    "Weeks 7–8: Beaches",
+    "Exam"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "The sea does not care about your schedule, so check the tide table.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

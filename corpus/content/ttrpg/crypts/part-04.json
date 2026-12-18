@@ -1,0 +1,89 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Rumours from the Graveyard",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Of the two men commonly employed to open a grave, one will have a good deal to say and the other will occasionally spit upon the ground. It is worth a little trouble to get the latter alone. He has heard all these things a great many times and has had leisure to think of improvements.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I allow the men a small fire in the lee of the bone house from the first of the autumn gales until the sea pinks come out. About this fire you may hear any of the following. Roll once upon the arrival of company and again if anybody has brought something to roast.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Talk about the bone house fire",
+   "text": "Where several of the company know a tale, give each a different opinion of the sum of money concerned.",
+   "items": [],
+   "rows": [
+    [
+     "d10",
+     "What the diggers have heard"
+    ],
+    [
+     "1",
+     "At the very bottom of the ebb you can hear bells going under Mallowick Fen. Put an ear to the end of a good long turf spade sunk well in the peat and you can hear the boys in the bell loft quarrelling over whose turn it is to tread the great wheel."
+    ],
+    [
+     "2",
+     "Old Mother Gantle had a little window let into the foot of her vault on the cliff so as to see the boats come in. Somebody goes down over the edge on a rope every few weeks to clean the salt off it. There’s sixpence laid out on the sill for him, inside."
+    ],
+    [
+     "3",
+     "The gulls up at Wrymouth have learnt to say the short office for a burial at sea. They get it pretty well right as far as the petition for fair weather. After that they all want to do the part of the bereaved."
+    ],
+    [
+     "4",
+     "A man digging at Little Sill turned up a fine head of yellow hair with the comb still in it. He sold the hair to a travelling fellow who stuffs saddle pads. You can tell the beast that got that saddle by the way it backs up to the church door on a Sunday."
+    ],
+    [
+     "5",
+     "There’s a family buried down in the salt crypt at Orris Ness that have all grown together by the elbows. It was a great grief to the eldest daughter in life that she could never get them to sit down to a meal in peace."
+    ],
+    [
+     "6",
+     "The widow of the last keeper of the west light takes a basket of little hot pies to his grave every eighth day. She says the plate comes back up through the mould quite clean. Asked if she’d ever tried him with a bit of cold pie, she took considerable offence."
+    ],
+    [
+     "7",
+     "Some winter mornings a great many bare wet feet go up the steps from the strand to the old receiving house. There’s generally a pair of small neat hoof marks amongst them. The men who sleep out with the ewes have offered a crown to know which of their rams it is."
+    ],
+    [
+     "8",
+     "A lad from the lime boats got shut up overnight in the lower galleries at Dolewater. He passed the time teaching a hand that came out of a crack in the paving to play odd and even with him for buttons. Came home holding his breeches up with both hands."
+    ],
+    [
+     "9",
+     "They say the pale stuff that gathers on the lip of the holy well in the yard at Skellit is good for taking out mourning black. One laundress got a whole suit back to its wedding colour and found a sprig of fresh sweetbine in the buttonhole besides."
+    ],
+    [
+     "10",
+     "There’s an empty grave on the seaward side of our own enclosure where a fellow can lie down out of the wind and have a very pleasant dream of his infancy. The difficulty comes of an evening when he wants to go home and the woman nursing him wants him to stay."
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "A small courtesy",
+   "text": "Should the brethren be within earshot, the men generally give the keeper of the west light a second helping and leave off there. I find it expedient to go indoors for more coal.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "5. Troubleshooting",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "5.1 General. This section helps the service technician to find and correct faults on the HSR-22 compressor in a systematic way. It should be read together with section 3 (HC-3 Controller and Fault Codes), since most electrical and pressure faults are first reported by the controller as a fault code on the display.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "5.1.1 Before any fault-finding is started, the technician shall establish what the operator has observed, when the fault first appeared, and whether any maintenance work has been carried out recently. Check the HC-3 fault log and note all codes with their time stamps. Do not clear the log until the cause has been found.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "WARNING",
+   "text": "The compressor contains pressurised air and oil, and the control circuit is live when the main switch is on. Before opening any pipe, hose, valve or terminal cover, stop the compressor, switch off and lock the main switch, and vent the sump completely. Confirm that the sump pressure gauge reads 0 bar. Measurements in section 5.2 are the only work permitted with the voltage connected, and they shall be done by a qualified electrician.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "5.1.2 Work through the flowchart from the top and follow the arrows. Each box must be answered with a measured value, not with an assumption. If the answer to a box is not clear, repeat the measurement before continuing.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "5.1.3 Only genuine Halvorsen Airtech spare parts shall be used. Part numbers are given in the spare parts list, document HSR-22-SPL. Fit new O-rings and gaskets whenever a joint has been opened.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5.2 Compressor does not build pressure",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "5.2.1 The flowchart in Fig. 5-1 applies when the compressor runs and is loaded but the line pressure remains too low. Start at the top of the chart. Terminal references refer to the wiring diagram in the electrical documentation supplied with the unit.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Fig. 5-1 Compressor does not build pressure",
+   "text": "Full-page vertical flowchart in clean Scandinavian technical-manual style, black lines on white, rectangular start box at top, diamond-shaped decision boxes with YES/NO arrows, rectangular action boxes. Top start box: 'Compressor running, loaded, no pressure'. First diamond: 'Line pressure below 5 bar after 60 s loaded?'. NO leads to a box 'No fault in this chart – see Table 5-1'. YES leads to action box 'Measure voltage across inlet valve solenoid Y1, terminal X1:14' with result diamond 'Voltage 24 V DC present?'. NO branch leads to action box 'Check fuse F3'. YES branch leads to diamond 'Does the valve move?' whose NO outcome leads to action box 'Replace coil'. YES outcome continues down to a second diamond: 'Sump pressure above 4 bar while line pressure is low?'. YES leads to action box 'Replace minimum pressure valve kit HA-MPV-4'. NO leads to a final box 'Contact Halvorsen Airtech service'.",
+   "items": [
+    "Compressor running, loaded, no pressure",
+    "Line pressure below 5 bar after 60 s loaded?",
+    "Measure voltage across inlet valve solenoid Y1, terminal X1:14",
+    "24 V DC present?",
+    "Check fuse F3",
+    "Valve moves?",
+    "Replace coil",
+    "Sump pressure above 4 bar while line pressure is low?",
+    "Replace minimum pressure valve kit HA-MPV-4",
+    "Contact Halvorsen Airtech service",
+    "No fault in this chart – see Table 5-1",
+    "YES",
+    "NO"
+   ],
+   "rows": [],
+   "facts": [
+    "compressor-flowchart-inlet-solenoid",
+    "compressor-flowchart-mpv"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "5.2.2 After any repair, run the compressor loaded for at least five minutes and observe that the pressure rises steadily to the set cut-out value. Record the result in the service report.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5.3 Noise, oil carry-over and frequent cycling",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "5.3.1 Table 5-1 lists other common symptoms that are not covered by Fig. 5-1, with probable causes and the recommended remedy. Remedies are listed in the order in which they should be tried.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 5-1 Symptoms, causes and remedies",
+   "text": "Section references in the Remedy column refer to this manual.",
+   "items": [],
+   "rows": [
+    [
+     "Symptom",
+     "Probable cause",
+     "Remedy"
+    ],
+    [
+     "Abnormal noise from airend",
+     "Low oil level or wrong oil grade",
+     "Check oil level and grade; correct according to section 4"
+    ],
+    [
+     "Abnormal noise from airend",
+     "Worn airend bearings",
+     "Measure bearing play and replace airend or bearings according to section 6"
+    ],
+    [
+     "Knocking or rattling from drive",
+     "Worn or loose coupling element",
+     "Inspect coupling and replace the element; tighten the fixing screws"
+    ],
+    [
+     "High-pitched whine at the cooler",
+     "Loose fan guard or damaged fan blade",
+     "Tighten the guard; replace the fan if damaged"
+    ],
+    [
+     "Oil in the compressed air downstream",
+     "Clogged or damaged oil separator element",
+     "Replace the separator element"
+    ],
+    [
+     "Oil in the compressed air downstream",
+     "Blocked scavenge line or nozzle",
+     "Clean the scavenge line and nozzle; fit new O-rings"
+    ],
+    [
+     "Oil in the compressed air downstream",
+     "Oil level too high",
+     "Drain to the middle of the sight glass"
+    ],
+    [
+     "Frequent cycling between load and idle",
+     "Pressure band set too narrow",
+     "Adjust the load and cut-out settings in the HC-3 menu"
+    ],
+    [
+     "Frequent cycling between load and idle",
+     "Air receiver too small for the demand",
+     "Install an additional receiver in the line"
+    ],
+    [
+     "Frequent cycling between load and idle",
+     "Leakage in the air network",
+     "Locate and repair leaks; check the condensate drain"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "CAUTION",
+   "text": "Do not run the compressor with a suspected oil separator fault for longer than necessary. A blocked element causes a high differential pressure and may result in a high discharge temperature trip.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "5.3.2 If the fault is not found with the help of this section, contact Halvorsen Airtech service and state the serial number from the rating plate, the running hours and all fault codes from the HC-3 log.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3. Quenzaprine dosing",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.1 Principles of initiation and standard adult regimen",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Once a working or confirmed diagnosis of Orvane fever has been established in an adult inpatient in accordance with the clinical and microbiological criteria set out in Section 2, targeted therapy with Quenzaprine should be commenced without undue delay. In the consensus view of the Northmere Regional Clinical Guidelines Group, clinicians should not withhold the opening dose while awaiting confirmatory reference-laboratory typing when the clinical picture and preliminary ward investigations point convincingly towards Orvane fever, as regional audit experience suggests that delayed initiation is associated with protracted pyrexia and slower recovery. Baseline venous blood specimens for serum creatinine, electrolytes, liver transaminases, and full blood count should be drawn beforehand, though prescribing should proceed promptly once renal status has been appraised. Quenzaprine is the sole targeted agent endorsed by this guideline for inpatient adult Orvane fever; any decision to withhold treatment in a confirmed inpatient case should be discussed with the duty consultant and documented clearly in the medical notes.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "old-qzp-max-900"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "For adult inpatients with adequate renal function, the standard regimen for oral or intravenous Quenzaprine is 300 mg TDS, with a strict maximum of 900 mg per 24 hours. This daily ceiling applies across all routes of administration combined, so a patient who switches between intravenous infusion and oral tablets within the same day must never receive a cumulative total exceeding 900 mg in any rolling twenty-four-hour period. No loading dose is recommended under this guideline, as steady therapeutic exposure is ordinarily achieved early in inpatient treatment without exposing the patient to excessive peak concentrations. The evidence supporting this regimen comes from the multicentre ORVANE-1 trial, which evaluated inpatient Quenzaprine therapy across participating regional units and demonstrated consistent clinical recovery alongside an acceptable tolerability profile. Prescribers must chart the regimen using regular eight-hourly administration times rather than imprecise daytime-only intervals, ensuring uniform systemic exposure and interpretable trough-concentration sampling as described in Section 4.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Throughout this guideline, TDS (ter die sumendum) denotes strictly spaced eight-hourly dosing (for example, 06:00, 14:00, and 22:00 on inpatient prescription charts) rather than mealtime-clustered daytime scheduling, so that inter-dose intervals remain uniform across each twenty-four-hour cycle.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.2 Route selection, administration, and step-down to oral therapy",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Oral and intravenous formulations of Quenzaprine achieve broadly comparable systemic exposure in patients with intact gastrointestinal function, and the same unit dose is therefore used regardless of route. Choice of initial route should consequently be governed by clinical stability and the patient's ability to swallow and absorb tablets reliably, rather than by any assumption of superior intrinsic potency from parenteral administration. Oral Quenzaprine is preferred for alert, haemodynamically stable adults who tolerate oral fluids without persistent nausea or vomiting. Intravenous Quenzaprine should be reserved for inpatients with marked systemic instability, impaired consciousness, dysphagia, ongoing emesis, or clinical features of acute gastrointestinal malabsorption. Even where venous access is already in place for fluid resuscitation, clinicians should avoid defaulting to intravenous dosing when oral therapy is viable, as unnecessary parenteral administration adds line-related risk, nursing workload, and pharmacy preparation time without demonstrable clinical advantage.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Oral Quenzaprine tablets should be swallowed whole with water and may be taken with or after light food if mild epigastric discomfort occurs; tablets must not be crushed or administered via enteral feeding tubes without prior advice from the ward clinical pharmacist. Intravenous Quenzaprine should be reconstituted per the hospital pharmacy monograph, diluted in a compatible sterile isotonic intravenous carrier fluid, and infused slowly over at least thirty minutes through a dedicated venous line. Rapid bolus injection must be avoided owing to local infusion-site discomfort and transient vasomotor flushing. Nursing staff should inspect the cannulation site during each infusion and record the exact completion time on the administration chart.",
+   "title": "Box 1. Practical administration notes for ward staff",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Every inpatient commenced on intravenous Quenzaprine should undergo documented daily medical review specifically addressing suitability for step-down to oral therapy. Transition to oral tablets is ordinarily appropriate once the patient shows sustained haemodynamic stability, a downward trend in fever or systemic malaise, reliable tolerance of oral fluids and light diet without vomiting for twelve to twenty-four hours, and no ongoing absorptive disturbance. At switch, the initial oral dose should simply replace the next scheduled intravenous administration at the established eight-hourly clock time rather than starting a new timetable. Prescribers and ward nurses must verify the completion time of the final intravenous infusion before administering the first oral tablet so that overlapping doses are prevented and the rolling twenty-four-hour limit is respected throughout the transition.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.3 Renal function assessment and Cockcroft–Gault adjustment",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Renal excretion represents the principal elimination route for both unchanged Quenzaprine and its pharmacologically active metabolites, meaning that impaired glomerular filtration produces progressive accumulation across successive eight-hourly intervals. Unrecognised renal impairment is the foremost avoidable contributor to dose-dependent toxicity during inpatient care, including somnolence, disequilibrium, and gastrointestinal intolerance. Every adult inpatient must therefore have renal function formally assessed before Quenzaprine is prescribed, using a serum creatinine specimen obtained within the preceding twenty-four hours or on acute admission. Across Northmere Regional Clinical Guidelines Group hospitals, dosing is anchored to estimated creatinine clearance (CrCl) calculated by the Cockcroft–Gault method rather than to unadjusted serum creatinine concentrations, because raw creatinine measurements frequently mask substantial loss of renal reserve in elderly, frail, or low-body-weight inpatients.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\\mathrm{CrCl}\\ (\\mathrm{mL/min}) = \\frac{(140 - \\mathrm{Age\\ [years]}) \\times \\mathrm{Weight\\ [kg]} \\times F}{\\mathrm{Serum\\ Creatinine\\ [\\mu mol/L]}}",
+   "title": "Equation 1",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In Equation 1, age is entered in completed years, serum creatinine is expressed in micromoles per litre, and the sex-specific factor F equals 1.23 for men and 1.04 for women. Actual body weight in kilograms should be used for most adult inpatients, whereas ideal body weight should be substituted and documented in the clinical record for patients with pronounced obesity so that renal clearance is not overestimated. Prescribers must then select the appropriate dosing regimen directly from Table 2. This first edition deliberately adopts a straightforward two-band stratification around a single Cockcroft–Gault threshold so that inpatient prescribing remains clear, reproducible, and auditable across both district general and tertiary wards. When renal function is unstable during acute febrile illness, CrCl should be recalculated daily and the charted regimen updated promptly if the patient crosses the threshold.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "old-qzp-renal-crcl50"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Estimated CrCl (Cockcroft–Gault)",
+     "Quenzaprine Regimen (Oral or IV)",
+     "Clinical Guidance"
+    ],
+    [
+     "≥50 mL/min",
+     "300 mg TDS",
+     "Standard adult regimen; reassess renal biochemistry if hydration or clinical state deteriorates."
+    ],
+    [
+     "<50 mL/min",
+     "150 mg TDS",
+     "Reduced regimen for impaired renal clearance; maintain eight-hourly spacing and monitor trough levels per Section 4."
+    ]
+   ],
+   "text": "Bands are defined exclusively by Cockcroft–Gault creatinine clearance (Equation 1) and apply equally to oral and intravenous therapy. No further renal bands are applied in this edition; for patients receiving renal replacement therapy or experiencing abrupt oliguria, seek early advice from the regional renal and infectious-diseases liaison service.",
+   "title": "Table 2. Renal adjustment",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Confirm Orvane fever (Sec. 2) & draw baseline bloods",
+    "Tolerating oral intake & haemodynamically stable?",
+    "Yes",
+    "No",
+    "Initiate oral Quenzaprine tablets",
+    "Initiate slow IV infusion & review daily for oral switch",
+    "Calculate Cockcroft–Gault CrCl (Equation 1)",
+    "Select two-band regimen from Table 2",
+    "Chart 8-hourly schedule & arrange trough monitoring (Sec. 4)"
+   ],
+   "rows": [],
+   "text": "A clean, hand-drawn-style clinical decision flowchart rendered in black ink with light cross-hatched grey shading inside action boxes on a white background, resembling an early regional hospital guideline diagram. Flow proceeds top to bottom through hand-ruled rounded rectangles, one central diamond decision node, and straight ink arrows with small triangular arrowheads. The top box reads 'Confirm Orvane fever (Sec. 2) & draw baseline bloods' and points downward to a diamond reading 'Tolerating oral intake & haemodynamically stable?'. Two branches leave the diamond: the left branch, labelled 'Yes', enters a box reading 'Initiate oral Quenzaprine tablets'; the right branch, labelled 'No', enters a box reading 'Initiate slow IV infusion & review daily for oral switch'. Both branches converge into a central box reading 'Calculate Cockcroft–Gault CrCl (Equation 1)', which leads to a lightly shaded action box reading 'Select two-band regimen from Table 2', and finally to a closing box reading 'Chart 8-hourly schedule & arrange trough monitoring (Sec. 4)'.",
+   "title": "Figure 2. Ward pathway for initiating and scheduling inpatient Quenzaprine",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.4 Special clinical considerations, missed doses, and concomitant care",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Although renal elimination dominates Quenzaprine clearance, clinicians should remain attentive to broader physiological factors influencing tolerance. Hepatic metabolism accounts for only a modest fraction of total clearance, and routine dose adjustment is not required for mild or moderate transaminase elevation arising from acute Orvane fever itself; in severe pre-existing chronic liver dysfunction, however, treatment should proceed cautiously with close clinical surveillance and senior specialist oversight. In elderly or volume-depleted inpatients, maintaining adequate hydration and avoiding unnecessary concomitant nephrotoxic medications is vital, since febrile fluid losses can rapidly depress creatinine clearance early in admission. Topical symptomatic measures recommended in Section 5, including Ostebrin cooling gel for patient comfort during febrile peaks, exhibit negligible systemic interaction with Quenzaprine and may be used without altering the dosing schedule. Likewise, the isolation and infection-control measures set out in Section 5 should never be allowed to delay scheduled eight-hourly dosing on the ward.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Missed, delayed, or vomited doses arise periodically during diagnostic transfers, procedural fasting, or intercurrent nausea. To preserve steady exposure without breaching the daily cumulative limit, ward staff should follow these operational rules whenever scheduled dosing is disrupted:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Minor delay (under two hours): administer the overdue dose promptly upon recognition and keep the existing eight-hourly timetable for subsequent administrations.",
+    "Extended delay (two hours or longer): administer the dose as soon as practicable and reset subsequent times to maintain an eight-hourly interval, verifying that cumulative intake over any rolling twenty-four-hour window remains within the permitted ceiling.",
+    "Omitted dose: never administer a double dose at the next scheduled time to compensate for a missed administration; record the reason clearly in the clinical notes.",
+    "Post-dose emesis: if vomiting occurs within thirty minutes of an oral tablet and intact tablet material is seen, consider a single repeat dose after clinical review; if vomiting persists, switch temporarily to intravenous therapy until oral tolerance returns."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Every inpatient prescribed Quenzaprine must have the indication, baseline and updated Cockcroft–Gault CrCl calculations, selected dosing band, route, and intended review date documented legibly on the prescription chart and in the medical notes. Formal senior reassessment should occur forty-eight to seventy-two hours after initiation, integrating clinical trajectory, repeat renal biochemistry, and the trough-concentration measurements detailed in Section 4 to confirm that the chosen schedule remains suitable as acute illness evolves. Course duration should be guided by sustained defervescence, clinical recovery, and consultant review rather than extended indefinitely by default. Any prescribing or administration error, or any suspected severe drug-related adverse event, must be escalated promptly to the responsible medical team and logged via the regional adverse-event reporting procedures set out in Section 6.",
+   "title": "",
+   "type": "para"
+  }
+ ]
+}

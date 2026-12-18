@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1010" width="800" height="1010">
+<rect width="800" height="1010" fill="white"/>
+<g fill="none" stroke="#171717" stroke-linejoin="miter" stroke-linecap="square">
+<path d="M60 130V38H490V130" stroke="#777" stroke-width="1.5"/>
+<path d="M66 124V44H484V124" stroke="#aaa" stroke-width=".8"/>
+<path d="M60 58H192M60 73H192M60 88H192M60 103H192M60 118H192M192 38V130" stroke="#777" stroke-width="1.2"/>
+<path d="M126 113V54M120 62L126 54L132 62" stroke-width="1.3"/>
+<g fill="#f5f5f5" stroke="none">
+<path d="M65 135H295V278H65Z"/>
+<path d="M495 134H735V324H495Z"/>
+<path d="M495 334H735V405H495Z"/>
+<path d="M555 415H735V472H555Z"/>
+</g>
+<g stroke="#dedede" stroke-width=".7">
+<path d="M516 135V325M540 135V325M564 135V325M588 135V325M612 135V325M636 135V325M660 135V325M684 135V325M708 135V325M732 135V325M495 154H735M495 178H735M495 202H735M495 226H735M495 250H735M495 274H735M495 298H735M495 322H735"/>
+</g>
+<g fill="#eaeaea" stroke="#171717" stroke-width="1.6">
+<path d="M65 289H132V514H65Z"/>
+<path d="M132 289H275V344H132Z"/>
+</g>
+<g stroke-width="1.1">
+<path d="M70 294H270V339H127V509H70ZM132 289V344M181 289V344M228 289V344M65 366H132M65 441H132M65 482H132"/>
+<path d="M142 335H162M193 335H215M239 335H260M123 350V360M123 452V470M123 489V502"/>
+</g>
+<g fill="white" stroke-width="1.6">
+<rect x="75" y="302" width="47" height="58" rx="5"/>
+<rect x="80" y="307" width="37" height="48" rx="6" stroke-width="1.1"/>
+<circle cx="98.5" cy="331" r="3" stroke-width="1.1"/>
+<path d="M72 326H84Q90 326 90 332V336H86V332Q86 330 83 330H72Z"/>
+<rect x="70" y="373" width="56" height="61" rx="2"/>
+<g stroke-width="1.3">
+<circle cx="85" cy="388" r="9"/><circle cx="111" cy="388" r="8"/><circle cx="85" cy="414" r="8"/><circle cx="111" cy="414" r="10"/>
+<circle cx="85" cy="388" r="5"/><circle cx="111" cy="388" r="4.5"/><circle cx="85" cy="414" r="4.5"/><circle cx="111" cy="414" r="6"/>
+<path d="M78 429H81M89 429H92M100 429H103M111 429H114"/>
+</g>
+</g>
+<g fill="white" stroke-width="1.7">
+<rect x="660" y="140" width="69" height="177" rx="3"/>
+<path d="M669 159Q669 149 681 149H708Q720 149 720 161V279Q720 307 695 307Q669 307 669 279Z"/>
+<circle cx="694.5" cy="166" r="3.5" stroke-width="1.2"/>
+<path d="M685 144V153M704 144V153M694.5 144V157" stroke-width="2"/>
+<circle cx="685" cy="148" r="2.5"/><circle cx="704" cy="148" r="2.5"/>
+<path d="M577 140H645V181Q645 201 611 201Q577 201 577 181Z"/>
+<path d="M584 158Q584 153 591 153H631Q638 153 638 160V178Q638 193 611 193Q584 193 584 178Z" stroke-width="1.2"/>
+<circle cx="611" cy="176" r="2.5" stroke-width="1.1"/>
+<path d="M608 144H614V162H608Z"/>
+<circle cx="599" cy="148" r="2.5"/><circle cx="623" cy="148" r="2.5"/>
+<rect x="505" y="140" width="52" height="22" rx="3"/>
+<path d="M512 162H550L554 185Q555 211 531 214Q507 211 508 185Z"/>
+<ellipse cx="531" cy="187" rx="16" ry="20" stroke-width="1.2"/>
+<path d="M523 147H539" stroke-width="1.2"/>
+</g>
+<g stroke="#777" stroke-width="1.1">
+<path d="M77 148H279M77 148V261H102V148M85 157V252M110 151V158M137 151V158M164 151V158M191 151V158M218 151V158M245 151V158M272 151V158"/>
+<path d="M565 426H725M571 422V430M719 422V430"/>
+</g>
+<g stroke="#181818" stroke-width="9">
+<path d="M60 837V130H304M390 130H740V837H703M623 837H574M494 837H394M291 837H217M114 837H60"/>
+</g>
+<g stroke-width="5.5">
+<path d="M300 130V183M300 251V283H60M300 283V518H270M60 518H143"/>
+<path d="M490 130V247M490 321V337M490 402V410H740M490 329H740"/>
+<path d="M450 837V510M450 430V410H490M550 410V477H558M732 477H740"/>
+</g>
+<g stroke-width="1.5">
+<path d="M303 126V136M391 126V136M295 183H305M295 251H305M485 247H495M485 321H495M485 337H495M485 402H495M445 430H455M445 510H455"/>
+<path d="M143 514V522M270 514V522"/>
+</g>
+<g stroke-width="1.15" stroke="#555" stroke-linecap="round">
+<path d="M390 130A86 86 0 0 1 304 216"/>
+<path d="M300 251A68 68 0 0 1 232 183"/>
+<path d="M490 247A74 74 0 0 1 564 321"/>
+<path d="M490 402A65 65 0 0 1 425 337"/>
+<path d="M450 510A80 80 0 0 0 530 430"/>
+</g>
+<g fill="white" stroke-width="1.9">
+<path d="M302 131H306V216H302Z"/>
+<path d="M300 181V185H232V181Z"/>
+<path d="M490 319H564V323H490Z"/>
+<path d="M490 335H425V339H490Z"/>
+<path d="M450 428H530V432H450Z"/>
+</g>
+<g stroke-width="1.3">
+<path d="M307 207H312M240 186V191M555 318V313M433 340V345M521 433V438"/>
+</g>
+<g fill="white" stroke-width="1.6">
+<path d="M558 473H651V477H558ZM640 479H732V483H640Z"/>
+<path d="M558 470V485M732 470V485M565 475H579M711 481H725"/>
+</g>
+<g fill="white" stroke-width="1.6">
+<path d="M114 831H217V843H114ZM291 831H394V843H291ZM494 831H574V843H494ZM623 831H703V843H623Z"/>
+<path d="M114 835H217M114 839H217M291 835H394M291 839H394M494 835H574M494 839H574M623 835H703M623 839H703" stroke-width="1"/>
+<path d="M119 831V843M212 831V843M296 831V843M389 831V843M499 831V843M569 831V843M628 831V843M698 831V843"/>
+<path d="M165 831V843M342 831V843M534 831V843M663 831V843" stroke-width="2"/>
+<path d="M109 846H222M286 846H399M489 846H579M618 846H708" stroke-width="1.4"/>
+</g>
+</g>
+<g font-family="sans-serif" fill="#151515" text-anchor="middle">
+<text x="339" y="80" font-size="18">Common landing</text>
+<text x="347" y="115" font-size="17" font-weight="bold">4B</text>
+<text x="180" y="223" font-size="17">Coat closet</text>
+<text x="395" y="276" font-size="18">Entrance hall</text>
+<text x="575" y="260" font-size="18">Bathroom</text>
+<text x="591" y="376" font-size="17">Hall cupboard</text>
+<text x="214" y="434" font-size="19">Kitchen</text>
+<text x="645" y="456" font-size="16">Closet</text>
+<text x="595" y="662" font-size="20">Bedroom</text>
+<text x="255" y="681" font-size="20">Living and dining room</text>
+<text x="400" y="892" font-family="serif" font-size="24" letter-spacing="2">Linnet Street</text>
+</g>
+<path d="M693 351L710 382H676Z" fill="#005bc4"/>
+<g stroke="#171717" fill="none">
+<rect x="60" y="925" width="306" height="57" stroke-width="1.6"/>
+</g>
+<path d="M88 938L105 969H71Z" fill="#005bc4"/>
+<g font-family="sans-serif" fill="#151515">
+<text x="119" y="960" font-size="17">Main water shutoff valve</text>
+<text x="740" y="960" font-size="16" text-anchor="end">Not to scale</text>
+</g>
+</svg>

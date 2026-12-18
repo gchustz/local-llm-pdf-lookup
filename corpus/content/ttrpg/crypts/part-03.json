@@ -1,0 +1,561 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Crypt Architecture & Traps",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Allow the breadth of a good fat man on either side of a bier, and room at the turns for a boy to go ahead with a light. These are the first particulars I give a mason. He will generally have buried somebody of his own and will know what a misery it is to have to stand a coffin on end.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Much of our work on the coast is done in the dry season between the going of the white geese and the flowering of the ditch plum. In this short allowance of fine weather we must get the ground open, lay the drains and turn the vault. The fitting of doors, the cutting of beds and all the pretty work about the lamps can wait upon the convenience of the house.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Under the gate",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The lychgate affords shelter for the Office of Reception in wet weather. Its great wooden cheeks carry the weight of the roof well clear of the opening in the pavement through which the parish dead go down. A little wicket in the uphill cheek admits the brother on watch, who has a stair of his own. In the older houses this wicket is just wide enough to take a man sideways. I have had occasion to wish it wider.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "A parish crypt beneath a lychgate, cut along the line of the bier road",
+   "text": "Draw a black ink architectural section through a timber gatehouse on sloping ground, uphill at left. Cut away the near wall. Show exactly three distinct underground levels, each with a solid paved floor and its own vaulted ceiling. Set the level labels in the left margin with fine leaders ending on the respective floors. The upper receiving room has a bier suspended on ropes through open pavement leaves. The middle gallery has coffin beds in the far wall. The bottom chamber contains a sorting bench and a hand windlass. A narrow stair zigzags down the left side from the gate cheek to connect all the floors. At right, cut vertically through the cylindrical ossuary well, its lip flush with the bottom chamber floor. Carry the shaft down through unbroken stippled rock to a shallow heap of bones on its blind bottom. Give the shaft a vertical dimension line with arrowheads at lip and bottom, the depth lettered alongside. Break the long shaft and dimension line midway with matching wavy cuts. Show a small drain running out to daylight on the downhill side of the receiving room. Keep the gate open to the sky, with no loft.",
+   "items": [
+    "Bier road",
+    "Watch wicket",
+    "I  Receiving room",
+    "Fall drain",
+    "II  Bed gallery",
+    "III  Sorting chamber",
+    "Windlass",
+    "Ossuary well",
+    "60 ft deep"
+   ],
+   "rows": [],
+   "facts": [
+    "crypts-section-three-levels"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Where the road falls away sharply there is commonly a small iron mouth in the bank, well grown about with penny fern. Here the washings of the receiving room come out. A child might creep in as far as the bend. Beyond it the channel is divided by stone fins set close enough to catch a winding pin. Clean them from within by lifting the paving stone bearing the little foot.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Beds and their furniture",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A bed is cut head inland, with a fall of a finger's breadth towards the feet. For a poor burial we put in a pair of clay bolsters to keep the shroud out of the wet. The rich have shallow boats of pierced lead, sometimes very handsomely chased on the underside. The smith gets his money whether anybody sees the work or no.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The face stone runs in a groove and can be slid back into the thickness of the pier. Look for a pair of dark crescents where the lifting dogs have bitten. A successful DC 12 Intelligence check made while examining the pier will tell which of two adjoining beds must be opened first. A wrong guess brings both stones to a pinch. It takes an hour with wedges to free them.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "A courtesy to the next watch",
+   "text": "Put a dab of soft lime over the joint when you leave a bed. Press in the end of your lamp key. If on your return the little crown of wards is whole and there is somebody sitting up in the passage, you may spare yourself a good deal of labour looking for his lodging.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Translation of the bones",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "At the end of the term purchased by his kin a tenant gives up his bed. We take him out on a sailcloth and piece him together on the bench as well as we can. There is a penny fine for every tooth found in the folds of the cloth after it has been shaken out in the yard.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The long bones go down in slings. The small go in a covered pail. Skulls are ranged about the lip until the eve of the winter fast, when the parish comes to claim any it wishes to keep. In the fishing villages a wife will often take her husband's head home for the season of the great winds.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Devices against unlawful entry",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Our founders took considerable pains to distinguish between a thief coming in and a tenant going out. In laying out a crypt, draw a little arrow on the plan for the direction in which each device takes effect. Allow for the possibility that a party coming in by a drain has already got on the easy side of most of the doors.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "The Bone-Tithe",
+   "text": "The pressure plate occupies the full width of the sill. Whoever treads on it must make a DC 14 Wisdom save or be compelled to leave an item of their own behind. The afflicted person has the choice of the gift and will take some trouble to find a place where it will come to no harm. The fit passes on crossing the sill empty of the chosen article. A companion may subsequently fetch it away.",
+   "items": [
+    "Sign: Several small possessions tucked neatly into the joints of the doorcase",
+    "Discovery: DC 13 Wisdom check",
+    "Bypass: Bridge the sill with a loose bed cover"
+   ],
+   "rows": [],
+   "facts": [
+    "crypts-bone-tithe"
+   ]
+  },
+  {
+   "type": "record",
+   "title": "The Mourning Sleeve",
+   "text": "A black woollen sleeve hangs inside the hand hole by which the latch is lifted. It closes fondly about the wrist of anyone reaching through from the road side. Each round thereafter the captive hears a familiar voice begging to be let in. All the dead within earshot hear it too. A brother coming down the watch stair can loose the poor fellow by unbuttoning the cuff.",
+   "items": [
+    "Sign: A smell of wet sheep about the latch",
+    "Discovery: DC 15 Intelligence check",
+    "Escape: DC 16 Strength check, or 5 slashing damage to the wool"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "The Widow's Measure",
+   "text": "On the return journey the last tread of the bier stair takes account of the weight carried up. For every burden heavier than a swaddled child it sounds a great brass note in the gate roof. The bearer must succeed on a DC 13 Constitution save or be deafened for ten minutes. Roll an encounter at once, even in a house believed to be quite empty.",
+   "items": [
+    "Sign: Green streaks down the plaster under the stair",
+    "Discovery: DC 12 Wisdom check",
+    "Bypass: Pass the burden hand to hand over the tread"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I have heard the Measure sound on a still evening when the only soul going up was our little kitchen sister with a basket of mushrooms. We had the whole picking out on the flags and found a leaden ear amongst them. There had been a good deal of trouble with votive offerings that autumn.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Encounter Tables",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Roll a d6 for each half hour spent below ground. On a 1, consult the table proper to the house. Make an extra check whenever the company breaks masonry, sings in parts or leaves a light burning in an empty room. For a bell rung in earnest dispense with the preliminary die.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The rating in the last column is for a single creature. Where a company of the dead is occupied in some common labour, give it a round to put down its work and get to its feet. Those already on their feet are generally ready enough.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Houses within sound of the surf",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Use the sea table wherever salt water comes up between the flags on a spring tide. At low water encounters begin as far off as the light will carry. At high water allow only 1d6 × 5 feet of warning. A thing swimming belly upwards in a flooded passage is easily mistaken for a reflection on the vault.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Coastal Crypt",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "d20",
+     "Encounter",
+     "CR each"
+    ],
+    [
+     "1–2",
+     "2d6 cockle children picking mortar out of the joints with their little pink nails",
+     "1/2"
+    ],
+    [
+     "3",
+     "1d6 ebb curs worrying a length of plaited hair",
+     "1"
+    ],
+    [
+     "4–5",
+     "1d4 tarred mourners carrying a dripping sail between them",
+     "2"
+    ],
+    [
+     "6",
+     "1 gullwife calling the roll of a boat lost off the Teeth of Orrel",
+     "3"
+    ],
+    [
+     "7–8",
+     "2d4 salt thumbs crawling in single file along the high-water mark",
+     "1/2"
+    ],
+    [
+     "9",
+     "1d3 keel penitents dragging their long wooden shoes",
+     "4"
+    ],
+    [
+     "10",
+     "1 bellied pilot with a light shining through the skin of his belly",
+     "5"
+    ],
+    [
+     "11–12",
+     "1d6 reef gleaners sorting the contents of a lately opened bed",
+     "2"
+    ],
+    [
+     "13",
+     "1d4 undertow lads lying flat under a raft of dead flowers",
+     "3"
+    ],
+    [
+     "14",
+     "1 netted aunt mending a rent in her skirts with copper wire",
+     "6"
+    ],
+    [
+     "15",
+     "1d3 chalk porpoises swimming through the stone of the outer wall",
+     "4"
+    ],
+    [
+     "16",
+     "1 master of drowned rents collecting pennies in his cheek",
+     "8"
+    ],
+    [
+     "17–18",
+     "1d4 brine wights",
+     "5"
+    ],
+    [
+     "19",
+     "1 nine-mouth widow tasting the air at a stairhead",
+     "9"
+    ],
+    [
+     "20",
+     "1 abbot of the bottom tide attended by the shadows of his boats",
+     "11"
+    ]
+   ],
+   "facts": [
+    "crypts-coastal-d20"
+   ]
+  },
+  {
+   "type": "aside",
+   "title": "A turn of the tide",
+   "text": "Keep a saucer of water on the table and put a penny in it when the flood begins. It is a great help to have the state of the passages plain to everybody. I allow a laden man half his usual pace in water up to his belt and leave him to make his own arrangements beyond that.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Parish houses",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "These are busy places even on days when nobody dies. Between the morning offices and dinner there is an even chance that a living person is present at the encounter. A flower seller, a joiner's lad or an elderly relative with a pot of whitening will do very well. Give the bystander a name before throwing for the dead.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Parish Lychgate Crypt",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "d20",
+     "Encounter",
+     "CR each"
+    ],
+    [
+     "1–2",
+     "1d6 tallow pickers rolling candle ends into a ball as big as a head",
+     "1/2"
+    ],
+    [
+     "3–4",
+     "2d4 Sunday bones dressed in scraps of good broadcloth",
+     "1"
+    ],
+    [
+     "5",
+     "1 pew mother counting the buttons on a little coat",
+     "3"
+    ],
+    [
+     "6–7",
+     "1d4 lime brothers white to the elbow and quite blind",
+     "2"
+    ],
+    [
+     "8",
+     "1d3 borrowed grandfathers each anxious to be taken home",
+     "4"
+    ],
+    [
+     "9–10",
+     "1d6 hinge mites rocking a door gently to and fro",
+     "1/2"
+    ],
+    [
+     "11",
+     "1 parish eater asleep with its chin on the sorting bench",
+     "6"
+    ],
+    [
+     "12–13",
+     "2d4 corded bearers practising a difficult turn with an empty bier",
+     "2"
+    ],
+    [
+     "14",
+     "1d4 pardon hens scratching about in a spill of teeth",
+     "3"
+    ],
+    [
+     "15",
+     "1 long verger stooping to examine a lamp wick",
+     "5"
+    ],
+    [
+     "16–17",
+     "1d3 bed claimants loudly disputing the tenancy of a warm recess",
+     "4"
+    ],
+    [
+     "18",
+     "1 waxen precentor blowing the pitch on a hollow finger",
+     "7"
+    ],
+    [
+     "19",
+     "1 dame of the common cloth letting out her seams",
+     "9"
+    ],
+    [
+     "20",
+     "1 whole parish in the person of a very small boy",
+     "11"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "In the last event every mouth in the house speaks when the boy speaks. This includes the mouths of visitors. Allow each player to write down what his character would like to say. When the parish has finished its business the boy will read these petitions aloud in the order in which he received them.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Private vaults of the headland families",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The families of the high pasture keep their dead under the turf in long galleries entered by way of a sunken dairy. Milk stands beautifully in the outer rooms. A stranger who takes so much as a lick of cream comes under the obligations of a guest and may be called upon to sit up all night with the latest arrival.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Headland Family Vault",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "d20",
+     "Encounter",
+     "CR each"
+    ],
+    [
+     "1–2",
+     "2d6 curd imps huddled for warmth under an overturned pan",
+     "1/2"
+    ],
+    [
+     "3",
+     "1d4 apron dead scouring the family silver with grave dirt",
+     "2"
+    ],
+    [
+     "4–5",
+     "1d6 little heirs playing at funerals with a dead hare",
+     "1"
+    ],
+    [
+     "6",
+     "1 horn nurse carrying a bowl of milk quite level at a run",
+     "4"
+    ],
+    [
+     "7–8",
+     "1d3 skin cousins trying on a visitor's discarded gloves",
+     "3"
+    ],
+    [
+     "9",
+     "1 pasture uncle with turf still growing on his shoulders",
+     "5"
+    ],
+    [
+     "10–11",
+     "2d4 ribbon hounds straining at a single silken lead",
+     "2"
+    ],
+    [
+     "12",
+     "1 dowry calf lowing behind a bricked doorway",
+     "6"
+    ],
+    [
+     "13–14",
+     "1d4 milk glass daughters holding hands around a cradle",
+     "3"
+    ],
+    [
+     "15",
+     "1d3 black butter men smoothing over the prints of bare feet",
+     "4"
+    ],
+    [
+     "16",
+     "1 hearth legatee warming a deed over a blue flame",
+     "7"
+    ],
+    [
+     "17–18",
+     "1d4 mourning grooms leading something very reluctant by the nose",
+     "5"
+    ],
+    [
+     "19",
+     "1 old mistress of the downhill rooms asking after the hay",
+     "8"
+    ],
+    [
+     "20",
+     "1 first father unfolding himself from the family chest",
+     "10"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Meeting the same company twice",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Keep the first throw for numbers in the margin of the plan. Cross off any dead put to rest and give the survivors some small advantage of acquaintance on the next meeting. They may have learnt which member of the party carries the keys. They may simply have remembered a name.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If all have been laid quiet, let the company come upon the work they left unfinished. There is generally something to be gained by finishing it for them. At our house a man who put the last button on a coat was shown the way out by a hand laid very lightly in the small of his back.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

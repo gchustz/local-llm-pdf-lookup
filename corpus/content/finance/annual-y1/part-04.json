@@ -1,0 +1,603 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Primary statements",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Income statement for the year ended 31 December 2023",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Hollin Ridge Joinery Ltd | Income statement",
+   "text": "All the business shown above was carried on throughout both years.",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "Note",
+     "2023 £000",
+     "2022 £000"
+    ],
+    [
+     "Revenue",
+     "2",
+     "4,820",
+     "4,500"
+    ],
+    [
+     "Cost of sales",
+     "",
+     "(3,135)",
+     "(2,950)"
+    ],
+    [
+     "Gross profit",
+     "",
+     "1,685",
+     "1,550"
+    ],
+    [
+     "Administrative expenses",
+     "3",
+     "(1,190)",
+     "(1,120)"
+    ],
+    [
+     "Operating profit",
+     "",
+     "495",
+     "430"
+    ],
+    [
+     "Finance costs",
+     "5",
+     "(38)",
+     "(40)"
+    ],
+    [
+     "Profit before tax",
+     "",
+     "457",
+     "390"
+    ],
+    [
+     "Tax on profit",
+     "6",
+     "(110)",
+     "(90)"
+    ],
+    [
+     "Profit after tax for the financial year",
+     "",
+     "347",
+     "300"
+    ]
+   ],
+   "facts": [
+    "y1-revenue-2023",
+    "y1-gross-profit-2023",
+    "y1-admin-2023",
+    "y1-operating-profit-2023",
+    "y1-profit-after-tax-2023"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There were no gains or losses to put through reserves direct in either year. The profit for the financial year is therefore also the total comprehensive income of the company.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The figures in these statements are in thousands of pounds. We have put the previous year's figures alongside, with the more recent year on the left. Brackets in the income statement show amounts taken off in arriving at profit.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "What we include under each heading",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Revenue covers joinery made at our Kelderby works and the charge for fitting where we undertake to fit it. We leave out VAT. On a supply only order we generally make out the invoice when the goods go out on the wagon. A customer who collects from the yard signs for the goods at the office.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Cost of sales includes timber, boards, glass and bought-in fittings. It also includes the wages of the men and women in the shop and on site, the cost of running the works and the cost of getting the finished work to the customer. We allow for the work still on the benches at each year end.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Office salaries, estimating, selling costs and the general expenses of the company come under administrative expenses. We have included here the rebate due to a customer on the year's purchases. We agreed the amount with the customer's buying office once the December account was made up.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Operating margin",
+   "text": "We divide operating profit by revenue and multiply by 100 to give the margin as a percentage. On this basis we kept 10.3p in the pound in 2023 before interest and tax. The corresponding figure for 2022 was 9.6p.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Balance sheet at 31 December 2023",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Hollin Ridge Joinery Ltd | Balance sheet",
+   "text": "The whole of the share capital is ordinary share capital and is fully paid.",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "Note",
+     "2023 £000",
+     "2022 £000"
+    ],
+    [
+     "Fixed assets",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Tangible fixed assets",
+     "8",
+     "1,550",
+     "1,400"
+    ],
+    [
+     "Current assets",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Stocks and work in progress",
+     "9",
+     "500",
+     "460"
+    ],
+    [
+     "Debtors",
+     "10",
+     "680",
+     "620"
+    ],
+    [
+     "Cash at bank and in hand",
+     "",
+     "192",
+     "220"
+    ],
+    [
+     "Total current assets",
+     "",
+     "1,372",
+     "1,300"
+    ],
+    [
+     "Creditors falling due within one year",
+     "11",
+     "(840)",
+     "(770)"
+    ],
+    [
+     "Net current assets",
+     "",
+     "532",
+     "530"
+    ],
+    [
+     "Total assets less current liabilities",
+     "",
+     "2,082",
+     "1,930"
+    ],
+    [
+     "Creditors falling due after more than one year",
+     "12",
+     "(400)",
+     "(500)"
+    ],
+    [
+     "Provision for deferred tax",
+     "13",
+     "(65)",
+     "(60)"
+    ],
+    [
+     "Net assets",
+     "",
+     "1,617",
+     "1,370"
+    ],
+    [
+     "Capital and reserves",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Called up share capital",
+     "14",
+     "100",
+     "100"
+    ],
+    [
+     "Profit and loss account",
+     "",
+     "1,517",
+     "1,270"
+    ],
+    [
+     "Total shareholders' funds",
+     "",
+     "1,617",
+     "1,370"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The balance sheet shows what we had in the business at the close of the year and what we owed at that date. The works closed for Christmas on 22 December. We took stock during the last two working days and checked the few movements between the count and 31 December against the yard book.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Stocks include the timber laid down to dry in the back shed. Some of it has been there a good while. Each year the works manager goes through the rack with the foreman and marks down any lengths we are likely to have to cut round to get useful stock out of them.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Debtors include amounts held back by builders until the end of the maintenance period on a job. We keep a separate list of these sums with the date each falls due. All the amounts included in debtors this December are expected in within a year.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We have split the bank loan at the balance sheet date. The four quarterly instalments due over the coming twelve months are in creditors falling due within one year. The balance of the loan makes up the whole of the longer term creditors.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The directors approved the accounts on 14 April 2024. Signed on behalf of the board by Margaret Oduya, Finance Director.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Statement of changes in equity for the year ended 31 December 2023",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Hollin Ridge Joinery Ltd | Movements in shareholders' funds",
+   "text": "The addition to the profit and loss account shown for each year is the balance of that year's earnings left in the business after payment of dividends.",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "Share capital £000",
+     "Profit and loss account £000",
+     "Total £000"
+    ],
+    [
+     "At 1 January 2022",
+     "100",
+     "1,050",
+     "1,150"
+    ],
+    [
+     "Retained for the year after dividends",
+     "–",
+     "220",
+     "220"
+    ],
+    [
+     "At 31 December 2022",
+     "100",
+     "1,270",
+     "1,370"
+    ],
+    [
+     "Retained for the year after dividends",
+     "–",
+     "247",
+     "247"
+    ],
+    [
+     "At 31 December 2023",
+     "100",
+     "1,517",
+     "1,617"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Dividends paid on ordinary shares (note 7)",
+   "text": "Both payments in each year were made out of the profit and loss account.",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2023 £000",
+     "2022 £000"
+    ],
+    [
+     "Final dividend in respect of the previous year",
+     "60",
+     "50"
+    ],
+    [
+     "Interim dividend in respect of the current year",
+     "40",
+     "30"
+    ],
+    [
+     "Total paid",
+     "100",
+     "80"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The final dividend paid in May was in respect of the year ended 31 December 2022. It appears in the figures for 2023 as that was when the shareholders approved it. We paid the interim dividend in October. There was nothing owing to shareholders by way of dividend at either balance sheet date.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The family has kept to the practice of looking at the timber account and the list of plant due for renewal before settling the autumn payment. The two can make quite a call on the bank in the same month. This year we had taken delivery of the new machinery and paid the last of the supplier's account by the time the directors met in October.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There were no shares issued or bought back during the two years. The company has one class of share. Each share carries the same entitlement to a dividend.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Statement of cash flows for the year ended 31 December 2023",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Hollin Ridge Joinery Ltd | Cash received and paid",
+   "text": "Brackets show money paid out or a fall in the cash balance. A dash indicates that there was no payment or receipt under that heading.",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2023 £000",
+     "2022 £000"
+    ],
+    [
+     "Operating activities",
+     "",
+     ""
+    ],
+    [
+     "Receipts from customers",
+     "4,760",
+     "4,450"
+    ],
+    [
+     "Payments to suppliers and employees",
+     "(4,160)",
+     "(3,950)"
+    ],
+    [
+     "Cash generated by trading",
+     "600",
+     "500"
+    ],
+    [
+     "Corporation tax paid",
+     "(90)",
+     "(80)"
+    ],
+    [
+     "Net cash from operating activities",
+     "510",
+     "420"
+    ],
+    [
+     "Investing activities",
+     "",
+     ""
+    ],
+    [
+     "Purchase of plant and machinery",
+     "(246)",
+     "(148)"
+    ],
+    [
+     "Purchase of vehicles and office equipment",
+     "(54)",
+     "(32)"
+    ],
+    [
+     "Net cash used in investing activities",
+     "(300)",
+     "(180)"
+    ],
+    [
+     "Financing activities",
+     "",
+     ""
+    ],
+    [
+     "Repayment of bank loan",
+     "(100)",
+     "(100)"
+    ],
+    [
+     "Interest paid",
+     "(38)",
+     "(40)"
+    ],
+    [
+     "Dividends paid",
+     "(100)",
+     "(80)"
+    ],
+    [
+     "Net cash used in financing activities",
+     "(238)",
+     "(220)"
+    ],
+    [
+     "Net increase or (decrease) in cash",
+     "(28)",
+     "20"
+    ],
+    [
+     "Cash at 1 January",
+     "220",
+     "200"
+    ],
+    [
+     "Cash at 31 December",
+     "192",
+     "220"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We have set out the cash from trading by showing the money collected and the bills and wages paid. Receipts include money collected this year on invoices outstanding last December. Equally, quite a bit of the work delivered in the last fortnight before Christmas will come into next year's bankings.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Payments to suppliers and employees include the employer's share of National Insurance and the payments we make into the works pension scheme. We have shown interest with the repayments to the bank so that the two amounts paid for the loan can be read together.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The corporation tax payment in the autumn settled the amount outstanding for the previous financial year. The charge in the income statement includes an allowance for deferred tax. No money passes through the bank when we make that allowance.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Cash held at the year end",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2023 £000",
+     "2022 £000"
+    ],
+    [
+     "Current account and cash in hand",
+     "72",
+     "70"
+    ],
+    [
+     "Business deposit account",
+     "120",
+     "150"
+    ],
+    [
+     "Cash at bank and in hand",
+     "192",
+     "220"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We can draw on the deposit account the same day. We usually move enough across to the current account on a Thursday to cover the weekly pay and any large timber bills coming up for payment on Friday. Both accounts are with the company's own bank.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "The notes to the accounts form part of these financial statements.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

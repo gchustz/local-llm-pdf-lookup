@@ -1,0 +1,381 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "6. Fastener Torque Specifications",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You will need two torque wrenches to cover the range of settings given here. Have the smaller one handy when you start on the brake pipes. It is quite easy to lose the feel of a small union nut on the end of a long handle.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Use clean, dry threads unless there is a special instruction in the Notes column. Where you fit a replacement bolt with a patch of locking compound on the thread, leave the patch in place. Run a finger round the underside of the bolt head to check for packing material before you fit it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The thread size will help you pick out the right fixing when you have several on the bench. Remember that the size across the flats of the nut or bolt head can vary even where the threads are the same.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "T350 (3,500 kg GVW) — Brake and chassis fastener settings",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "Item",
+     "Thread",
+     "Torque N·m",
+     "Notes"
+    ],
+    [
+     "Caliper guide pins",
+     "M10",
+     "32",
+     "Hold the flats with a thin spanner to keep the rubber bellows straight."
+    ],
+    [
+     "Front brake hose to caliper hollow bolt",
+     "M10x1.0",
+     "28",
+     "Fit a new copper washer on each side of the hose eye."
+    ],
+    [
+     "Front caliper bleed screw",
+     "M8x1.25",
+     "9",
+     "Wipe the nipple dry and put the dust cap back on."
+    ],
+    [
+     "Front hose support to steering knuckle",
+     "M8",
+     "22",
+     "Seat the small tongue in the recess before you tighten the bolt."
+    ],
+    [
+     "Front disc retaining screws",
+     "M8",
+     "14",
+     "Draw the disc up evenly against the clean hub face."
+    ],
+    [
+     "Front disc splash shield screws",
+     "M6",
+     "9",
+     "Check the clearance round the lower lip of the shield."
+    ],
+    [
+     "Rear brake backplate to axle flange",
+     "M12",
+     "78",
+     "Use new locking nuts. Work across the flange in pairs."
+    ],
+    [
+     "Rear wheel cylinder securing bolts",
+     "M8",
+     "19",
+     "Start both bolts with your fingers while you hold the cylinder square."
+    ],
+    [
+     "Rear wheel cylinder bleed screw",
+     "M7x1.0",
+     "6",
+     "Use the small wrench for this one."
+    ],
+    [
+     "Rear drum locating screws",
+     "M8",
+     "14",
+     "Make sure the countersunk heads finish flush with the drum face."
+    ],
+    [
+     "Brake pipe union at wheel cylinder",
+     "M10x1.0",
+     "16",
+     "Leave the pipe clip loose until you have seated the union."
+    ],
+    [
+     "Brake pipe union at flexible hose",
+     "M10x1.0",
+     "16",
+     "Support the hose end with a second spanner."
+    ],
+    [
+     "Rear hose tee to axle casing",
+     "M8",
+     "20",
+     "Turn the tee so that both pipes lie easily in their clips."
+    ],
+    [
+     "Master cylinder to servo nuts",
+     "M10",
+     "25",
+     "Take up the two nuts a little at a time."
+    ],
+    [
+     "Servo mounting nuts inside cab",
+     "M8",
+     "21",
+     "Lift the edge of the insulation clear of the washers."
+    ],
+    [
+     "Brake pedal pivot bracket bolts",
+     "M10",
+     "42",
+     "Check that the pedal returns freely to its stop."
+    ],
+    [
+     "Parking brake lever to cab floor",
+     "M10",
+     "38",
+     "Fit the distance tubes through the floor covering first."
+    ],
+    [
+     "Caliper bracket bolts",
+     "M14",
+     "115",
+     "Fit new bolts with the locking patch supplied. Tighten the lower bolt first."
+    ],
+    [
+     "Front hub nut",
+     "M30x1.5",
+     "250",
+     "Use a new nut. After tightening, stake the collar into the groove in the stub axle."
+    ],
+    [
+     "Front hub bearing housing to knuckle",
+     "M12x1.5",
+     "96",
+     "Bring all four heads into contact before you tighten opposite pairs."
+    ],
+    [
+     "Front wheel speed sensor screw",
+     "M6",
+     "8",
+     "Push the sensor fully home by hand before you fit the screw."
+    ],
+    [
+     "Sensor lead clip to upper arm",
+     "M6",
+     "9",
+     "Leave a loop of lead on the knuckle side of the clip."
+    ],
+    [
+     "Upper ball joint to upper arm",
+     "M10x1.25",
+     "54",
+     "Put the bolt heads on the spring side of the arm."
+    ],
+    [
+     "Upper ball joint pin nut",
+     "M14x1.5",
+     "85",
+     "Clean the taper and fit a new self-locking nut."
+    ],
+    [
+     "Lower ball joint to lower arm",
+     "M12x1.5",
+     "105",
+     "Seat the joint flange flat against the underside of the arm."
+    ],
+    [
+     "Lower ball joint pin nut",
+     "M16x1.5",
+     "135",
+     "Keep grease off both faces of the taper."
+    ],
+    [
+     "Upper arm pivot shaft to crossmember",
+     "M14x1.5",
+     "125",
+     "Return the shim packs to the positions you marked on removal."
+    ],
+    [
+     "Upper arm pivot end nuts",
+     "M14x1.5",
+     "105",
+     "Set the truck at normal running height for the final pull."
+    ],
+    [
+     "Lower arm inner pivot nuts",
+     "M16x1.5",
+     "165",
+     "Hold the eccentric washers on your setting marks as you tighten the nuts."
+    ],
+    [
+     "Front damper lower through-bolt nut",
+     "M12",
+     "82",
+     "Tighten with the weight of the truck on the springs."
+    ],
+    [
+     "Front damper upper mounting nuts",
+     "M8",
+     "23",
+     "These are the three small nuts round the mounting plate."
+    ],
+    [
+     "Steering rack clamp bolts",
+     "M12",
+     "88",
+     "Start all four bolts before you pull either clamp down."
+    ],
+    [
+     "Track rod outer ball pin nut",
+     "M12x1.25",
+     "62",
+     "Fit a new nut and check that the dust cover sits evenly."
+    ],
+    [
+     "Track rod adjustment locknut",
+     "M16x1.5",
+     "68",
+     "Hold the rod on its flats to preserve the toe setting."
+    ],
+    [
+     "Steering column lower coupling pinch bolt",
+     "M10",
+     "44",
+     "Pass the bolt through the shaft recess and fit a new locking nut."
+    ],
+    [
+     "Wheel nuts",
+     "M14x1.5",
+     "140",
+     "All wheels. Work across the centre in stages and make a final round with the torque wrench."
+    ],
+    [
+     "Rear spring U-bolts",
+     "M14",
+     "95",
+     "Tighten the four nuts diagonally in stages. Keep equal lengths of thread showing below the plate."
+    ],
+    [
+     "Rear spring front eye nut",
+     "M18x1.5",
+     "185",
+     "Make the final adjustment with the truck standing on level ground at running height."
+    ],
+    [
+     "Rear spring shackle upper pin nut",
+     "M16x1.5",
+     "145",
+     "Hold the pin head against the outer plate as you tighten."
+    ],
+    [
+     "Rear spring shackle lower pin nut",
+     "M16x1.5",
+     "145",
+     "Let the spring settle under the weight of the truck first."
+    ],
+    [
+     "Rear spring front hanger to frame",
+     "M14",
+     "125",
+     "Fit the reinforcing plate inside the frame rail."
+    ],
+    [
+     "Rear bump stop to frame",
+     "M10",
+     "40",
+     "Check that the locating peg enters the smaller hole."
+    ],
+    [
+     "Rear damper upper pin nut",
+     "M14x1.5",
+     "100",
+     "Fit the large plain washer against the bush sleeve."
+    ],
+    [
+     "Rear damper lower bolt nut",
+     "M14",
+     "110",
+     "Tighten at running height with the bolt head towards the wheel."
+    ],
+    [
+     "Front stabiliser bar saddle bolts",
+     "M10",
+     "45",
+     "Draw the two ears down evenly on each saddle."
+    ],
+    [
+     "Front stabiliser link ball pin nuts",
+     "M12x1.25",
+     "60",
+     "Use the hexagon socket in the pin end to hold it still."
+    ],
+    [
+     "Rear stabiliser bar saddle bolts",
+     "M10",
+     "45",
+     "Centre the bar between the stops before tightening either saddle."
+    ],
+    [
+     "Rear stabiliser link through-bolt nuts",
+     "M12",
+     "75",
+     "Set both links upright with the truck on its wheels."
+    ],
+    [
+     "Spare wheel carrier to rear crossmember",
+     "M10",
+     "42",
+     "Check that the winding shaft lines up with the access hole."
+    ],
+    [
+     "Rear crossmember end bolts",
+     "M12",
+     "90",
+     "Start the bolts at both ends before you tighten up."
+    ],
+    [
+     "Cab rear mounting through-bolt nuts",
+     "M14x1.5",
+     "105",
+     "Check that each distance sleeve bears against the lower washer."
+    ],
+    [
+     "Front recovery eye to frame rail",
+     "M14",
+     "130",
+     "Clean the mounting face and fit both bolts before tightening."
+    ],
+    [
+     "Undertray rear support bolts",
+     "M8",
+     "20",
+     "Slip the slotted ends over the bolts before you fit the front screws."
+    ],
+    [
+     "Undertray front screws",
+     "M6",
+     "8",
+     "Use the wide washers. Give the tray a shake to check for a loose corner."
+    ]
+   ],
+   "facts": [
+    "truck-caliper-guide-pin-torque",
+    "truck-caliper-bracket-torque",
+    "truck-hub-nut-torque",
+    "truck-wheel-nut-torque",
+    "truck-ubolt-torque"
+   ]
+  }
+ ]
+}

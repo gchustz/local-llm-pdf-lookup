@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460">
+<defs>
+<radialGradient id="earth" cx="40%" cy="40%" r="70%"><stop offset="0" stop-color="#6fa86a"/><stop offset="1" stop-color="#2f6a52"/></radialGradient>
+<radialGradient id="moon" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="#f1f1ec"/><stop offset="1" stop-color="#9a9a96"/></radialGradient>
+<radialGradient id="sea" cx="50%" cy="50%" r="50%"><stop offset="0.6" stop-color="#4f9bd6"/><stop offset="1" stop-color="#2a6fb0"/></radialGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f9fc"/><stop offset="1" stop-color="#e6ecf4"/></linearGradient>
+<marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#222"/></marker>
+<marker id="ar" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#8a1c1c"/></marker>
+</defs>
+<rect width="800" height="460" fill="#ffffff"/>
+<rect x="10" y="30" width="380" height="400" rx="10" fill="url(#bg)" stroke="#555" stroke-width="1.5"/>
+<rect x="410" y="30" width="380" height="400" rx="10" fill="url(#bg)" stroke="#555" stroke-width="1.5"/>
+<g fill="#fff" opacity="0.9"><circle cx="40" cy="60" r="1.5"/><circle cx="360" cy="400" r="1.5"/><circle cx="440" cy="400" r="1.5"/><circle cx="760" cy="60" r="1.5"/></g>
+
+<!-- Panel a -->
+<line x1="40" y1="230" x2="335" y2="230" stroke="#555" stroke-width="1" stroke-dasharray="6 4"/>
+<ellipse cx="185" cy="230" rx="110" ry="82" fill="url(#sea)" stroke="#1d4f86" stroke-width="2"/>
+<ellipse cx="185" cy="230" rx="110" ry="82" fill="none" stroke="#bfe0f7" stroke-width="1" stroke-dasharray="3 5" transform="scale(1)" opacity="0.7"/>
+<circle cx="185" cy="230" r="70" fill="url(#earth)" stroke="#1f4a3a" stroke-width="2"/>
+<g fill="none" stroke="#d9efd0" stroke-width="0.8" opacity="0.7">
+<circle cx="185" cy="230" r="23"/><circle cx="185" cy="230" r="47"/>
+<line x1="185" y1="160" x2="185" y2="300"/><line x1="115" y1="230" x2="255" y2="230"/>
+<line x1="135.5" y1="180.5" x2="234.5" y2="279.5"/><line x1="234.5" y1="180.5" x2="135.5" y2="279.5"/></g>
+<circle cx="185" cy="230" r="3" fill="#fff" stroke="#1f4a3a"/>
+<path d="M245,103 A135,135 0 0 0 125,108" fill="none" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<circle cx="350" cy="230" r="16" fill="url(#moon)" stroke="#6b6b68" stroke-width="1.2"/>
+<g fill="#8f8f8b" opacity="0.6"><circle cx="344" cy="224" r="3.5"/><circle cx="356" cy="236" r="2.5"/><circle cx="346" cy="238" r="2"/></g>
+<g stroke="#1d4f86" stroke-width="1.5" fill="none"><path d="M300,230 L330,230" marker-end="url(#ah)" stroke="#222"/><path d="M70,230 L40,230" marker-end="url(#ah)" stroke="#222"/></g>
+
+<!-- Panel b -->
+<line x1="440" y1="230" x2="735" y2="230" stroke="#555" stroke-width="1" stroke-dasharray="6 4"/>
+<ellipse cx="565" cy="230" rx="110" ry="82" fill="#8dbfe6" stroke="#2a6fb0" stroke-width="1.5" transform="rotate(-30 565 230)"/>
+<g transform="rotate(-30 565 230)">
+<path d="M650,200 Q690,215 675,230 Q690,250 650,262 Q665,230 650,200 Z" fill="#2a6fb0"/>
+<path d="M480,200 Q440,215 455,230 Q440,250 480,262 Q465,230 480,200 Z" fill="#2a6fb0"/>
+</g>
+<circle cx="565" cy="230" r="70" fill="url(#earth)" stroke="#1f4a3a" stroke-width="2"/>
+<g fill="#c9b27c" stroke="#7a6232" stroke-width="1.5" stroke-linejoin="round">
+<path d="M525,150 L560,135 L575,160 L555,185 L530,200 L500,185 Z"/>
+<path d="M620,250 L655,262 L650,292 L630,312 L600,300 L610,270 Z"/>
+<path d="M470,215 L490,205 L500,240 L485,275 L462,262 Z"/>
+<path d="M565,300 L585,312 L575,330 L552,322 Z"/>
+</g>
+<g fill="#7a6232" opacity="0.35"><path d="M528,160 L558,148 L566,165 L545,182 L515,182 Z"/><path d="M475,222 L490,215 L494,240 L482,262 Z"/></g>
+<g fill="#0f2c52">
+<circle cx="580" cy="158" r="1.4"/><circle cx="586" cy="166" r="1.4"/><circle cx="578" cy="170" r="1.4"/><circle cx="592" cy="158" r="1.4"/><circle cx="584" cy="150" r="1.4"/><circle cx="572" cy="150" r="1.4"/>
+<circle cx="662" cy="258" r="1.4"/><circle cx="660" cy="270" r="1.4"/><circle cx="666" cy="282" r="1.4"/><circle cx="655" cy="300" r="1.4"/><circle cx="645" cy="310" r="1.4"/><circle cx="668" cy="266" r="1.4"/>
+<circle cx="458" cy="225" r="1.4"/><circle cx="454" cy="240" r="1.4"/><circle cx="460" cy="252" r="1.4"/><circle cx="452" cy="232" r="1.4"/><circle cx="466" cy="280" r="1.4"/><circle cx="476" cy="286" r="1.4"/>
+<circle cx="540" cy="132" r="1.4"/><circle cx="548" cy="126" r="1.4"/><circle cx="534" cy="140" r="1.4"/><circle cx="560" cy="334" r="1.4"/><circle cx="570" cy="338" r="1.4"/>
+</g>
+<line x1="457" y1="292" x2="673" y2="167" stroke="#1d4f86" stroke-width="1.2" stroke-dasharray="3 3"/>
+<path d="M685,230 A120,120 0 0 0 669,170" fill="none" stroke="#8a1c1c" stroke-width="1.8"/>
+<g fill="none" stroke="#8a1c1c" stroke-width="1.6">
+<path d="M645,205 Q625,215 632,235" marker-end="url(#ar)"/>
+<path d="M600,325 Q618,335 640,320" marker-end="url(#ar)"/>
+<path d="M455,205 Q470,190 490,195" marker-end="url(#ar)"/>
+<path d="M505,135 Q520,120 545,118" marker-end="url(#ar)"/>
+</g>
+<path d="M625,103 A135,135 0 0 0 505,108" fill="none" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<circle cx="750" cy="230" r="16" fill="url(#moon)" stroke="#6b6b68" stroke-width="1.2"/>
+<g fill="#8f8f8b" opacity="0.6"><circle cx="744" cy="224" r="3.5"/><circle cx="756" cy="236" r="2.5"/><circle cx="746" cy="238" r="2"/></g>
+</svg>

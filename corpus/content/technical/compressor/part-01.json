@@ -1,0 +1,155 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "1. Safety and Identification",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "HSR-22 Rotary Screw Compressor, Service Manual, Revision 4. Oil-injected, 22 kW, with HC-3 controller. Published by Halvorsen Airtech AB, Technical Documentation Department.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1.1 Scope and intended readers",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "1.1.1 This manual is intended for trained service personnel who are authorised by Halvorsen Airtech AB or by an appointed distributor. It describes inspection, maintenance, fault finding and repair of the HSR-22. Operating instructions for the end user are given in the separate Operator's Guide.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "1.1.2 Read this chapter completely before any work is started on the machine. The notices in this manual do not replace national safety regulations or the rules of the site.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1.2 General warnings",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "WARNING – Stored pressure",
+   "text": "The oil sump, separator element, minimum pressure valve and the air receiver connected to the machine hold compressed air. Escaping air or ejected parts can cause serious injury or death. Never loosen a fitting, cover or plug on a pressurised component.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "WARNING – Blowdown",
+   "text": "After stopping the HSR-22, wait at least 5 minutes and confirm that the sump gauge reads 0 bar before opening the oil fill plug or any pressurised component. Do not rely on the controller display alone.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "compressor-blowdown-rule"
+   ]
+  },
+  {
+   "type": "aside",
+   "title": "WARNING – Hot oil and surfaces",
+   "text": "Oil, airend housing, discharge piping and the oil cooler can reach temperatures that cause burns. Allow the machine to cool before servicing. Wear gloves and eye protection when handling oil.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "WARNING – Automatic restart",
+   "text": "The HC-3 controller may start the compressor automatically when the line pressure falls, or after a power failure if automatic restart is enabled. Before any work, switch off the main isolator, lock it in the open position and attach a personal lock and tag.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "CAUTION – Rotating parts",
+   "text": "Do not operate the machine with the belt guard, fan guard or panels removed. Long hair, loose clothing and jewellery must be secured.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1.3 Identification",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "1.3.1 The nameplate is riveted to the frame beside the electrical cabinet, on the left side when facing the controller. Quote the model designation and serial number in all correspondence and when ordering parts.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "1.3.2 The serial number has the format HSR22-YYNNNNN, where YY is the year of manufacture and NNNNN is a running number. Example: HSR22-2301842 would be incorrect, since only five digits follow the year; a correct number reads HSR22-2301842 minus one digit, for instance HSR22-230184.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Figure 1-1. Nameplate of the HSR-22",
+   "text": "Flat, technical line drawing of a rectangular stainless steel nameplate with four rivets at the corners, rounded corners and a thin border. Top row: company name and model. Below, a two-column list of data fields with values, in plain industrial sans-serif type. Lower right: a small CE mark. Bottom left: a small box with a barcode. Leader lines from the serial number field to a callout.",
+   "items": [
+    "Halvorsen Airtech AB",
+    "HSR-22 ROTARY SCREW COMPRESSOR",
+    "Serial no. HSR22-2301842",
+    "Motor 22 kW",
+    "Max. working pressure 8.5 bar",
+    "Year 2023",
+    "CE"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1.4 Personnel and tools",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Use only calibrated torque wrenches and tools in good condition.",
+    "Use only Halvorsen Airtech original spare parts and approved lubricants.",
+    "Dispose of used oil, filters and separator elements according to local environmental regulations.",
+    "Keep the area around the machine clean and free from oil spills."
+   ],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

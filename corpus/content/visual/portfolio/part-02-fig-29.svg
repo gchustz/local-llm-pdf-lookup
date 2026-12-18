@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2234"/><stop offset="1" stop-color="#2c2a33"/></linearGradient>
+<linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9a8"/><stop offset="0.6" stop-color="#ffc766"/><stop offset="1" stop-color="#d98a3a"/></linearGradient>
+<linearGradient id="pav" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a5a4e"/><stop offset="1" stop-color="#1e1a1c"/></linearGradient>
+<linearGradient id="post" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a4a"/><stop offset="1" stop-color="#7a2f52"/></linearGradient>
+<linearGradient id="refl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.28"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="0.12"/></linearGradient>
+<radialGradient id="vig" cx="0.5" cy="0.5" r="0.75"><stop offset="0.6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.6"/></radialGradient>
+<radialGradient id="clk" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff6d0"/><stop offset="1" stop-color="#e8cf8a"/></radialGradient>
+<pattern id="grain" width="14" height="14" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="3" r="0.7" fill="#fff" opacity="0.35"/><circle cx="9" cy="1" r="0.6" fill="#000" opacity="0.5"/><circle cx="6" cy="8" r="0.8" fill="#000" opacity="0.4"/><circle cx="12" cy="10" r="0.6" fill="#fff" opacity="0.3"/><circle cx="3" cy="12" r="0.5" fill="#000" opacity="0.5"/><circle cx="10" cy="6" r="0.5" fill="#fff" opacity="0.25"/>
+</pattern>
+<clipPath id="ph"><rect x="40" y="40" width="720" height="920"/></clipPath>
+<clipPath id="gl"><rect x="70" y="200" width="660" height="590"/></clipPath>
+<g id="moth"><path d="M0 0 C-30 -35 -60 -20 -55 10 C-50 30 -25 25 0 8 C25 25 50 30 55 10 C60 -20 30 -35 0 0Z" fill="#f2c36b"/><path d="M0 4 C-20 -15 -40 -8 -38 6 C-35 16 -18 14 0 6Z" fill="#b5532f" opacity="0.7"/><ellipse cx="0" cy="8" rx="4" ry="18" fill="#3a2418"/><path d="M-3 -8 L-12 -26 M3 -8 L12 -26" stroke="#3a2418" stroke-width="2" fill="none"/></g>
+</defs>
+<rect width="800" height="1000" fill="#000"/>
+<g clip-path="url(#ph)">
+<rect x="40" y="40" width="720" height="920" fill="url(#wall)"/>
+<!-- sky sliver and upper facade -->
+<rect x="40" y="40" width="720" height="40" fill="#2a3a5c"/>
+<path d="M40 80 H760 V200 H40Z" fill="#232638"/>
+<g fill="#121522"><rect x="90" y="95" width="70" height="70"/><rect x="230" y="95" width="70" height="70"/><rect x="370" y="95" width="70" height="70"/><rect x="510" y="95" width="70" height="70"/><rect x="650" y="95" width="70" height="70"/></g>
+<g fill="#e7b25a" opacity="0.8"><rect x="236" y="101" width="58" height="58"/><rect x="656" y="101" width="58" height="58"/></g>
+<rect x="40" y="165" width="720" height="35" fill="#3b2a2a"/>
+<rect x="40" y="198" width="720" height="8" fill="#0c0c10"/>
+<!-- shop window -->
+<rect x="60" y="190" width="680" height="610" fill="#15110f"/>
+<rect x="70" y="200" width="660" height="590" fill="url(#glow)"/>
+<g clip-path="url(#gl)">
+<rect x="70" y="200" width="660" height="40" fill="#fff3c4" opacity="0.5"/>
+<rect x="70" y="720" width="660" height="70" fill="#a9622c" opacity="0.6"/>
+<!-- shelf -->
+<rect x="70" y="470" width="660" height="8" fill="#6b3d1f" opacity="0.7"/>
+<!-- poster 1 -->
+<g><rect x="104" y="236" width="170" height="215" fill="#3b2410"/><rect x="100" y="230" width="170" height="215" fill="url(#post)"/><use href="#moth" x="185" y="305"/>
+<text x="185" y="410" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20" fill="#ffe9a8" text-anchor="middle" textLength="150" lengthAdjust="spacingAndGlyphs">LANTERN MOTHS</text></g>
+<!-- poster 2 upside down -->
+<g transform="rotate(180 400 337.500)"><rect x="319" y="236" width="170" height="215" fill="#3b2410"/><rect x="315" y="230" width="170" height="215" fill="url(#post)"/><use href="#moth" x="400" y="305"/>
+<text x="400" y="410" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20" fill="#ffe9a8" text-anchor="middle" textLength="150" lengthAdjust="spacingAndGlyphs">LANTERN MOTHS</text></g>
+<!-- poster 3 -->
+<g><rect x="534" y="236" width="170" height="215" fill="#3b2410"/><rect x="530" y="230" width="170" height="215" fill="url(#post)"/><use href="#moth" x="615" y="305"/>
+<text x="615" y="410" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20" fill="#ffe9a8" text-anchor="middle" textLength="150" lengthAdjust="spacingAndGlyphs">LANTERN MOTHS</text></g>
+<g fill="#fff" opacity="0.8"><rect x="97" y="228" width="12" height="6"/><rect x="261" y="228" width="12" height="6"/><rect x="312" y="228" width="12" height="6"/><rect x="476" y="228" width="12" height="6"/><rect x="527" y="228" width="12" height="6"/><rect x="691" y="228" width="12" height="6"/></g>
+<!-- shop interior details -->
+<rect x="90" y="500" width="120" height="220" fill="#8a4a20" opacity="0.45"/><rect x="590" y="500" width="120" height="220" fill="#8a4a20" opacity="0.45"/>
+<g fill="#ffe08a" opacity="0.9"><circle cx="150" cy="525" r="10"/><circle cx="650" cy="525" r="10"/><circle cx="110" cy="600" r="8"/><circle cx="690" cy="600" r="8"/></g>
+<!-- reflected clock -->
+<g opacity="0.55">
+<rect x="388" y="480" width="24" height="20" fill="#cfd6e6"/>
+<circle cx="400" cy="540" r="52" fill="#5b4a3a"/>
+<circle cx="400" cy="540" r="46" fill="url(#clk)"/>
+<g stroke="#2a2018" stroke-width="3"><path d="M400 498V508M400 572V582M358 540H368M432 540H442"/></g>
+<g stroke="#2a2018" stroke-width="1.5"><path d="M421 504L416 512M436 519L428 524M436 561L428 556M421 576L416 568M379 576L384 568M364 561L372 556M364 519L372 524M379 504L384 512"/></g>
+<path d="M400 540 L400 510 M0 0" stroke="none"/>
+<path d="M400 540 L426 555" stroke="#1a120c" stroke-width="3" stroke-linecap="round"/>
+<path d="M400 540 L394 515" stroke="#1a120c" stroke-width="5" stroke-linecap="round"/>
+<circle cx="400" cy="540" r="4" fill="#1a120c"/>
+</g>
+<!-- child -->
+<g>
+<path d="M360 700 Q345 760 352 800 L440 800 Q452 740 440 700 Q400 680 360 700Z" fill="#1b2a44"/>
+<path d="M440 700 Q452 740 440 800" stroke="#ffc766" stroke-width="3" fill="none" opacity="0.7"/>
+<circle cx="400" cy="635" r="30" fill="#c58a62"/>
+<path d="M370 632 A30 30 0 0 1 430 632 Q400 622 370 632Z" fill="#d33a2c"/>
+<path d="M372 640 A28 28 0 0 0 428 640" fill="#2b1a12" opacity="0.7"/>
+<rect x="395" y="660" width="12" height="14" fill="#b27a55"/>
+<path d="M425 690 Q460 700 472 722" stroke="#1b2a44" stroke-width="16" fill="none" stroke-linecap="round"/>
+<circle cx="476" cy="726" r="8" fill="#c58a62"/>
+</g>
+</g>
+<rect x="70" y="200" width="660" height="590" fill="url(#refl)"/>
+<path d="M70 200 L330 200 L70 520Z" fill="#fff" opacity="0.08"/>
+<rect x="395" y="200" width="10" height="590" fill="#15110f" opacity="0"/>
+<!-- sill and street -->
+<rect x="50" y="790" width="700" height="24" fill="#2b221e"/>
+<path d="M40 814 H760 V960 H40Z" fill="url(#pav)"/>
+<g stroke="#120f10" stroke-width="2" opacity="0.8"><path d="M40 850 L760 830"/><path d="M40 900 L760 860"/><path d="M40 960 L760 900"/><path d="M200 814 L120 960"/><path d="M420 814 L400 960"/><path d="M620 814 L690 960"/></g>
+<ellipse cx="400" cy="850" rx="140" ry="12" fill="#000" opacity="0.4"/>
+<!-- child legs and scooter (foreground, dark) -->
+<g>
+<path d="M368 790 L360 845 L384 845 L392 790Z" fill="#2a2f3d"/>
+<path d="M408 790 L412 842 L436 842 L430 790Z" fill="#2a2f3d"/>
+<path d="M350 845 H388 V858 H346Z M408 842 H442 V856 H408Z" fill="#e9e9ee"/>
+<rect x="320" y="858" width="165" height="9" rx="4" fill="#b9bec7"/>
+<path d="M322 862 H485" stroke="#fff" stroke-width="1.5" opacity="0.7"/>
+<path d="M468 860 L448 706" stroke="#c9ced6" stroke-width="7" stroke-linecap="round"/>
+<path d="M470 716 L430 698" stroke="#99a0ab" stroke-width="6" stroke-linecap="round"/>
+<circle cx="480" cy="876" r="22" fill="#15151a"/><circle cx="480" cy="876" r="13" fill="#aeb4be"/><circle cx="480" cy="876" r="4" fill="#15151a"/>
+<circle cx="326" cy="873" r="16" fill="#15151a"/><circle cx="326" cy="873" r="9" fill="#aeb4be"/><circle cx="326" cy="873" r="3" fill="#15151a"/>
+</g>
+<!-- light spill on pavement -->
+<path d="M70 814 H730 L780 960 H20Z" fill="#ffc766" opacity="0.12"/>
+<rect x="40" y="40" width="720" height="920" fill="url(#vig)"/>
+<rect x="40" y="40" width="720" height="920" fill="url(#grain)"/>
+<rect x="40" y="40" width="720" height="920" fill="url(#grain)" transform="translate(5 7)"/>
+</g>
+<rect x="40" y="40" width="720" height="920" fill="none" stroke="#050505" stroke-width="2"/>
+</svg>

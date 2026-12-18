@@ -1,0 +1,122 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "3 Mechanical Drawing and Pinout",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Dimensions in mm. Housing and wetted parts: stainless steel 1.4404 (316L). Process connection: G1/4 male, EN 837 form. Weight approx. 85 g without mating connector.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Fig. 3-1 Dimension drawing, PX-416 with G1/4 male port and M12 connector",
+   "text": "Technical side-view line drawing of a compact cylindrical stainless pressure transmitter, standing vertically with the M12 connector at the top and the G1/4 threaded port at the bottom. Show a hexagon section below the housing body, with a horizontal dimension line across the hex labelled 27 (across flats), and a long vertical dimension line along the right side spanning the full height from the bottom of the threaded port to the top of the M12 connector labelled 62. Add a smaller thread label at the port and a connector label at the top. Thin black lines, extension lines, arrowheads, light grey hatching on the cut section, white background, no color.",
+   "items": [
+    "27",
+    "62",
+    "G1/4",
+    "M12 x 1",
+    "Ø 20"
+   ],
+   "rows": [],
+   "facts": [
+    "sensor-wrench-size"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.1 Electrical connection",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Connector: M12 x 1, A-coded, 4-pin, male. Protection IP67 with mating connector fitted and tightened. View in Fig. 3-2 is onto the sensor side of the connector. Pin 3 and pin 4 must stay unconnected; do not use as tie points.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Fig. 3-2 M12 connector pinout, view onto sensor side",
+   "text": "Front view of a round M12 A-coded 4-pin male connector face, with four contact pins arranged on a circle at the corners of a square and a small keyway notch at the top. Number each pin 1 to 4 clockwise starting at upper left. Leader lines from each pin lead to labels at the side showing the signal name and wire colour. Pin 1 is labelled +Vs with brown, pin 2 labelled Iout with white, pins 3 and 4 labelled n.c. Clean black line drawing with small colour swatches for brown and white only.",
+   "items": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "+Vs (brown)",
+    "Iout (white)",
+    "n.c.",
+    "n.c."
+   ],
+   "rows": [],
+   "facts": [
+    "sensor-pinout"
+   ]
+  },
+  {
+   "type": "aside",
+   "title": "Note",
+   "text": "Cable colours apply to the Mettrix accessory cable MK-M12-4 only. Third-party cables may use other colour codes; check continuity before applying supply voltage.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "4 Installation Notes",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Depressurise and de-energise the system before mounting or removal.",
+    "Tighten the G1/4 port to no more than 25 N·m. Apply the wrench to the hex only, never to the housing or connector.",
+    "Use a bonded seal (profile ring, e.g. 14 x 20 x 1.5) in the sealing face. Do not add PTFE tape on the parallel thread.",
+    "Seal seat must be clean, undamaged and free of old sealing residue.",
+    "Do not probe the pressure port or diaphragm with tools.",
+    "Connect the cable shield at one end only, normally at the control cabinet, to avoid ground loops.",
+    "Route signal cable away from motor and frequency-converter lines.",
+    "Mount with the port downward where condensate or viscous media are present, to prevent build-up."
+   ],
+   "rows": [],
+   "facts": [
+    "sensor-install-torque"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Zero offset may shift slightly after mounting. Re-check output at atmospheric pressure after installation. Dispose of units according to local electronics regulations.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "Specifications subject to change without notice. Mettrix Sensortechnik GmbH accepts no liability for errors.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

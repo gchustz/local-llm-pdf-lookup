@@ -1,0 +1,297 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Lectures 1–2: Tide basics",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Lec 1  ~  Why do we have to move the time of the field trip?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Reinholt said imagine you’ve got a very nice flat rock you like to sit on to eat lunch. Went out at noon yesterday, walked all the way out to it, dry feet. Go out at noon today → little bit of a wade. Try again in a week & you might have to swim. Assume for the moment absolutely gorgeous weather all week. Where’s all that water coming from??",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Tide = regular rise & fall of sea level due principally to gravitational effects of Moon & Sun. Regular here means we can pick out repeating patterns in it. Doesn’t have to go up just as far every time. Underline that last bit twice.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "High water (HW) → local maximum in water level. Low water (LW) → local minimum.",
+    "Range = difference in HEIGHT between a high & an adjacent low. Put units on it!",
+    "Period = time to go thru one whole cycle. Start anywhere you like on a simple repeating wave, get back to the same place on it going the same way."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Little exercise on board — put a yardstick up against a piling, come along every 10 min & write down where the water hits it. Really you’d want to smooth out the little ups & downs from boat wakes etc. Plot time along bottom, height up the side. Join dots. Now tip the paper up so you can see it from the back row (ha).",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "",
+   "text": "Loose blue-ink drawing on faint ruled paper. At left a barnacled piling with a narrow graduated stick nailed to it, water lapping partway up. At right draw axes and a smooth sinusoidal trace with two complete crests and a trough between them. Small ink dots at equal horizontal intervals sit on the trace. Dashed horizontal guides from the first crest and trough meet a vertical double arrow just to the left of the trace. A horizontal double arrow spans crest to crest above the curve. Letter the two arrows by hand. A tiny gull perches on the piling.",
+   "items": [
+    "height",
+    "time",
+    "range",
+    "period",
+    "HW",
+    "LW"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "In the margin of my graph",
+   "text": "That lovely hill you’ve drawn is what happened at ONE stick over a stretch of time. Nobody went out in a boat & found a hill that shape in the harbor.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "OK, why the Moon?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Gravity pulls on the whole Earth, rock included. Draw 3 little arrows pointing toward Moon, one on nearest side of Earth, one at center, one on far side. Near one a little longer, far one a little shorter. Moon’s pull falls off with distance. Leave lots of space on your paper for the next drawing!",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Now take away the acceleration of Earth’s center from each of those 3. What’s left over? Near side → toward Moon. Center → zero. Far side → away from Moon. This last arrow is the one everybody wanted Reinholt to do over. The far side gets pulled moonward too, just less strongly than the center does. So relative to center it gets left behind a bit.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Off to the sides the directions of the original arrows matter too. They all aim at the Moon, so they’re ever so slightly tipped in toward one another. Result of doing the subtraction all round the globe → a stretch along the Earth–Moon line & a squeeze in from the sides. The part of the tide-generating force along the surface is awfully good at getting water moving.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Very fancy model ocean",
+   "text": "Cover Earth completely w/ water, same depth everywhere to start, let surface adjust fully to the forcing. Get 2 broad bulges, one facing Moon & one opposite. Pencil in a little person on equator & turn Earth under the bulges. For this drawing keep Moon over equator. Count how many highs the little person goes thru.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Don’t try to get a time for high water at the pier out of this drawing. For one thing, we’ve just erased North America. Also takes time for water to move! Keep the drawing for the business about the clocks ↓",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Two clocks  ☼  ☾",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Solar day — use the mean one, 24 hr. Lunar day — pick a line of longitude, wait for Moon to cross overhead along that meridian (could be pretty far south in your sky), start watch. Wait for next pass in same direction. About 24 hr 50 min on average. Why the extra bit?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Look down on N Pole. Earth turns counterclockwise. While we’ve been busy turning, Moon has gone a little way counterclockwise around us in its orbit. By the time our line comes round to where Moon WAS, we’ve got a little farther to turn to catch up. Reinholt used the swivel chair & had somebody walk slowly around him carrying the eraser. Apparently much easier if you take your feet off the floor.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Upshot for the lunch rock → high tide comes about 50 min later each day. Compare the corresponding highs from one day to the next where the lunar tide dominates. Give or take quite a bit at a real station.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "nt-high-tide-50min"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Lec 2  ~  Sorting out the wiggles",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Look at a MONTH of the record first. Then take a strip about a lunar day long & slide it along the record. How many highs usually fit in there? How alike are they? Watch out for counting the same peak at both ends of your strip.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Semidiurnal → 2 highs & 2 lows, successive highs about equal, likewise the lows. Semi = half, i.e. takes about half a day to cycle.",
+    "Diurnal → 1 high & 1 low.",
+    "Mixed, mainly semidiurnal → usually get 2 of each but quite a difference between the heights of the 2 highs and/or the 2 lows. That difference is called diurnal inequality."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Can think of the messy line on the graph as a whole bunch of very tidy little waves added together. Each has its own period, amplitude (half the top-to-bottom distance for that individual wave) & timing of the crest. These pieces = tidal constituents. Like getting individual notes out of a chord, says Reinholt. Here are the two names he actually wrote down.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Constituents  —  leave room for more",
+   "text": "Little 2 goes downstairs. M for Moon, S for Sun.",
+   "items": [],
+   "rows": [
+    [
+     "Symbol",
+     "Which one?",
+     "Period"
+    ],
+    [
+     "M₂",
+     "main lunar semidiurnal",
+     "12 h 52 min"
+    ],
+    [
+     "S₂",
+     "main solar semidiurnal",
+     "12 h 00 min"
+    ]
+   ],
+   "facts": [
+    "nt-m2-period-error"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Sun is HUGE but also very far away. For tide raising we care how much the pull varies across Earth. Distance enters roughly as 1 over distance CUBED for this, so Moon wins. Solar tide-generating force still nearly half as strong as lunar. Plenty to make a difference on our stick.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Big ranges, little ranges, big again …",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "New Moon & full Moon → Sun, Earth, Moon lined up or nearly so. Both sets of ideal bulges lie along about the same line. Draw full Moon case too if it bothers you that Sun & Moon are pulling in opposite directions. Remember each gets TWO bulges. Effects reinforce → especially big tidal range = spring tide.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "",
+   "text": "Spring ≠ the season! Think the tide springs UP.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "nt-mnemonic-spring"
+   ]
+  },
+  {
+   "type": "figure",
+   "title": "",
+   "text": "Small pencil sketch squeezed into the outer margin, with the word NEAP underlined in blue. Draw a round Earth at the vertex of an L. A horizontal dotted ray goes left from Earth's center to a spiky little Sun. A vertical dotted ray goes up from Earth's center to a quarter Moon drawn as a circle with its left half light and its right half shaded in soft pencil. Mark the angle between the rays at Earth with a little square and the angle value. Keep the labels close to their objects. Add two short emphasis strokes beside NEAP.",
+   "items": [
+    "Sun",
+    "Earth",
+    "quarter Moon",
+    "90°",
+    "NEAP"
+   ],
+   "rows": [],
+   "facts": [
+    "nt-fig-neap-sketch"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "At neaps the solar contribution fills in some of the lunar low & takes a bit off the lunar high in our simple picture. Smaller range. Still have tides! Sketch the two constituent waves one above the other & add their heights vertically at a few times to see this. Keep the solar wave smaller or you’ll get a perfectly flat line when you put them exactly out of step.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Spring to next spring ≈ 2 weeks (about 14¾ days). Neap in between. Local biggest range can lag the alignment by a day or more. On the long record put a finger on the highs & another on the lows & follow along → fingers spread apart, come together, spread apart. Very low-tech way to find the pattern.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Before lab",
+   "text": "Check what zero on the height axis means. A minus sign just means water below the reference level they picked. And bring the whole graph! We’ll want the dates along the bottom.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

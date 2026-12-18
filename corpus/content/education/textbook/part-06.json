@@ -1,0 +1,216 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Appendix: Symbols, Units, and Reference Constants",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "This appendix gathers the mathematical symbols and physical constants used across the four chapters of the text. Standard SI units are followed throughout all derivations so that dimensional checks remain straightforward. In practice, harbour authorities, hydrographic offices, and coastal engineers frequently mix units—reporting tidal periods in hours, storm fetch in kilometres, and wave heights in metres—so the reader should convert every quantity to consistent SI units before substituting into a formula.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-appendix-symbols"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Symbol",
+     "Quantity",
+     "SI unit",
+     "Context and notes"
+    ],
+    [
+     "a",
+     "Wave or tidal amplitude",
+     "m",
+     "Ch. 2, Ch. 3; half of wave height or tidal range"
+    ],
+    [
+     "c",
+     "Wave speed",
+     "m s⁻¹",
+     "Ch. 3; phase speed c = L/T of an individual crest"
+    ],
+    [
+     "c_g",
+     "Group speed",
+     "m s⁻¹",
+     "Ch. 3; speed of wave-energy transport (c/2 in deep water)"
+    ],
+    [
+     "d",
+     "Earth–Moon or Earth–Sun distance",
+     "m",
+     "Ch. 1; tide-generating force scales as 1/d³"
+    ],
+    [
+     "E",
+     "Wave energy per unit horizontal area",
+     "J m⁻²",
+     "Ch. 3; E = (1/8) ρ g H² in linear wave theory"
+    ],
+    [
+     "f",
+     "Coriolis parameter",
+     "s⁻¹",
+     "Ch. 2; f = 2 Ω sin φ, governs amphidromic rotation"
+    ],
+    [
+     "g",
+     "Gravitational acceleration",
+     "m s⁻²",
+     "Ch. 1–4; taken as 9.81 m s⁻² at sea level"
+    ],
+    [
+     "h",
+     "Water depth",
+     "m",
+     "Ch. 3, Ch. 4; measured from mean water level to the seabed"
+    ],
+    [
+     "H",
+     "Wave height",
+     "m",
+     "Ch. 3, Ch. 4; vertical distance from trough to crest"
+    ],
+    [
+     "k",
+     "Wavenumber",
+     "m⁻¹",
+     "Ch. 3; k = 2π/L, used in the dispersion relation"
+    ],
+    [
+     "L",
+     "Wavelength",
+     "m",
+     "Ch. 3; horizontal distance between successive crests"
+    ],
+    [
+     "M_2, S_2",
+     "Principal lunar and solar semidiurnal constituents",
+     "—",
+     "Ch. 1, Ch. 2; periods 12.42 h and 12.00 h respectively"
+    ],
+    [
+     "Q_s",
+     "Longshore sediment transport rate",
+     "m³ s⁻¹",
+     "Ch. 4; bulk volumetric drift driven by oblique breaking waves"
+    ],
+    [
+     "R",
+     "Mean Earth radius",
+     "m",
+     "Ch. 1; taken as 6.371 × 10⁶ m"
+    ],
+    [
+     "T",
+     "Period",
+     "s",
+     "Ch. 1–3; time for one complete wave or tidal cycle"
+    ],
+    [
+     "ρ",
+     "Seawater density",
+     "kg m⁻³",
+     "Ch. 2–4; standard value 1025 kg m⁻³"
+    ],
+    [
+     "φ",
+     "Geographic latitude",
+     "rad",
+     "Ch. 1, Ch. 2; positive north of the equator"
+    ],
+    [
+     "ω",
+     "Angular frequency",
+     "rad s⁻¹",
+     "Ch. 2, Ch. 3; ω = 2π/T"
+    ]
+   ],
+   "text": "Note: Worked examples adopt g = 9.81 m s⁻², ρ = 1025 kg m⁻³, R = 6.371 × 10⁶ m, and Earth's sidereal rotation rate Ω = 7.292 × 10⁻⁵ rad s⁻¹. In practice, estuarine water density varies considerably with freshwater discharge, and surface gravity differs slightly between the equator and the poles; neither variation materially alters first-year estimates.",
+   "title": "Table A.1 Principal symbols, definitions, and SI units.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Two habits prevent most arithmetic mistakes in coastal calculations. First, verify that every equation is dimensionally balanced before inserting numbers. Second, evaluate the ratio of water depth to wavelength early in any wave problem: deep-water and shallow-water approximations simplify the dispersion relation substantially, yet in practice many shelf-sea waves occupy the intermediate regime where neither limit holds.",
+   "title": "In practice: checking units and regimes",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Index",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Index entries refer to chapter and section numbers (§). Worked examples are denoted (ex.) and summary tables (tab.); mathematical symbols are collected separately in Table A.1.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "amphidromic point, §2.2, §2.3 (ex.)",
+    "barrier island, §4.4",
+    "beach profile, seasonal change in, §4.2",
+    "breaking waves, spilling and plunging, §3.4",
+    "capillary waves, §3.1",
+    "centrifugal force, Earth–Moon orbit, §1.2",
+    "co-range line, §2.2",
+    "co-tidal line, §2.2",
+    "Coriolis effect, in tidal basins, §2.2",
+    "declination, lunar and solar, §1.4",
+    "deep-water approximation, §3.2, §3.2 (ex.)",
+    "dispersion relation, linear waves, §3.2",
+    "diurnal inequality, §1.4, §2.4",
+    "equilibrium tide, assumptions and limits, §1.3",
+    "estuaries, tidal asymmetry in, §2.5",
+    "fetch, wind-wave growth and, §3.1",
+    "group speed, wave-energy flux and, §3.3",
+    "groynes, downdrift erosion from, §4.5",
+    "harmonic analysis, tidal constituents, §2.4 (tab.)",
+    "inverse-cube law, tide-generating force, §1.1",
+    "Kelvin wave, coastal trapping of, §2.2",
+    "longshore drift, §4.3, §4.3 (ex.)",
+    "neap tide, §1.4",
+    "orbital motion, water particles, §3.2",
+    "refraction, wave rays and headlands, §3.4, §4.1",
+    "resonance, in semi-enclosed basins, §2.3",
+    "rip current, §4.3",
+    "salt marsh, intertidal accretion, §4.4",
+    "sea-level change, eustatic and relative, §4.5",
+    "sediment budget, littoral cell, §4.3 (tab.)",
+    "shallow-water approximation, §3.2, §3.4",
+    "shoaling, wave height and speed during, §3.4",
+    "spit, formation at coastal bends, §4.4",
+    "spring tide, §1.4, §1.4 (ex.)",
+    "storm surge, §2.5",
+    "swell, dispersive sorting of, §3.3",
+    "tidal bore, §2.5",
+    "wave-cut platform, cliff retreat and, §4.1"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  }
+ ]
+}

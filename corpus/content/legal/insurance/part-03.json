@@ -1,0 +1,413 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Section V: Conditions and Making a Claim",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1. What you must do when a loss occurs",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If property insured under this policy is lost or damaged, the following conditions apply. You may have someone act for you if you are unable to attend to a claim yourself. Please tell us who that person is and how we can get in touch with them.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Give us notice of the loss within 30 days after you discover it and send us a signed proof of loss within 60 days after you discover it.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "ins-claim-notice"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You can make your first report by telephone or in writing to us or to the agent shown on your Declarations Page. Give your policy number, the address where the loss happened and a telephone number where we can reach you during the day. Tell us when you first noticed the loss and what you know about its cause. An approximate amount will do for the first report.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Figure V-1. The usual course of a property claim",
+   "text": "Draw a vertical flowchart of five outlined rectangular boxes of equal width, joined in sequence by short downward arrows with solid arrowheads. Set the step name at the top of each box in bold. In the second box place the additional instruction beneath the step name, inside the same outline, in a slightly smaller face with NOT in bold capitals. Allow two lines for the instruction. Give this box a pale grey background. The other four boxes have white backgrounds. Centre all lettering. Use the labels in the order supplied, with the second and third labels together in the second box.",
+   "items": [
+    "Report",
+    "Protect property",
+    "Do NOT throw away damaged items until adjuster visit",
+    "Photograph",
+    "Adjuster visit",
+    "Settlement"
+   ],
+   "rows": [],
+   "facts": [
+    "ins-claims-flowchart"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2. Protection and emergency expenses",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Take reasonable steps to protect the property from further damage. If it is necessary to move belongings to a dry or secure place, make a note of the address and of the date you moved them. Tell us promptly if the property will have to be moved a second time.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Make such temporary repairs as are reasonably necessary to protect insured property. Where the repair is the responsibility of the owner of the building, give the owner or the building manager prompt notice of the trouble. You need not wait for a reply from us before arranging for emergency assistance.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Keep an account of what you spend. Ask for an itemized bill showing the work done, the materials used and any charge for a call outside ordinary business hours. We will pay reasonable and necessary expenses of protecting property against further damage by a cause of loss insured against. These expenses are included in the limit applying to that property.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3. Making up your statement of loss",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We will supply a proof of loss form on request. Complete the parts that apply to your claim. If you need more room, attach separate sheets bearing your name and claim number. Give the following particulars to the best of your knowledge and belief.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "(a) The time and cause of the loss and the circumstances in which you discovered it.",
+    "(b) Your interest in the property and the names and interests of anyone else who has a claim to it, including anyone to whom you still owe money under a purchase agreement.",
+    "(c) Any other insurance that may cover the loss, with the name of the insurer and the policy number, if known.",
+    "(d) Any change in the ownership, use or occupancy of the premises since the beginning of the policy period that may have a bearing on the loss.",
+    "(e) A list of the articles for which you claim, the amount claimed for each and the total amount of your claim."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Use a separate list for each address. For articles bought in sets, show the number of pieces in the set and the number affected. For stock, give the quantity, a description sufficient to identify the goods in your purchase records and the cost to you. Show any trade discount allowed on the purchase.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Photographs taken before the loss may help establish the description and condition of an article. Where practicable, take both a general view of the area affected and a close view of the damage. Include the manufacturer's plate or serial number in a separate view if the lettering is difficult to read.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4. Our inquiries",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "As often as we reasonably require, give us access to the premises at a mutually convenient time and help us establish the cause and extent of the loss. Where access to a part of the building is controlled by someone else, give us that person's name and any contact particulars you have.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You must produce for examination such accounts, bills, receipts and other records as we reasonably require and permit us to make copies. If your records are kept electronically, a legible printout or an electronic copy in a form we can read will ordinarily be sufficient. We may ask you to obtain duplicates from a supplier where an entry is incomplete.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We may require you to answer questions under oath about the claim and to sign a transcript of your answers. We will arrange a reasonable time and place for this purpose. We will bear the expense of taking and transcribing the examination.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5. Adjustment and payment",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We will adjust the loss with you. We may ask for an estimate from a repairer familiar with the kind of property involved. An estimate should show the charge for parts, labour, carriage and applicable taxes separately. Please give the repairer your claim number when asking that an estimate be sent direct to us.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We will give you a statement showing how we arrived at the amount payable under Section II, Coverage A. It will show any allowance for depreciation, any limit that affects the amount and the deductible applied. If we agree on part of the amount while another part remains in question, you may ask us to pay the agreed part on account.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We will pay you unless another person is legally entitled to receive payment. Where two or more persons have an interest in an article, we may make payment to them jointly. Payment for an article will discharge our obligation to the extent of that payment, regardless of the number of persons interested in it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "6. Recovery from others",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If we make a payment, we may exercise your right to recover that amount from anyone responsible for the loss. Give us the papers and assistance reasonably needed to exercise that right. After a loss you must do nothing to prejudice it. Forward to us any offer of reimbursement you receive for an expense we have paid.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Endorsement LM-WB-04: Sudden Water Escape and Storm Roof Leak",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Schedule of attachment",
+   "text": "This endorsement forms part of the policy identified in this schedule. It takes effect at the same hour as the policy on the date shown below.",
+   "items": [
+    "Insurer: Larkspur Mutual Insurance Company",
+    "Policy number: LMR-3308-2215",
+    "Named insured: Dana Okafor",
+    "Effective date: March 20, 2025",
+    "Issued by: Personal Lines Underwriting"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1. Amendment of the water exclusion",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "At both locations shown on the Declarations Page, the flat and the shop, Section IV, paragraph 4(c), is amended by adding the following exception. We insure direct physical loss of or damage to property covered under Section II, Coverage A, caused by a sudden and accidental escape of water within the meaning of Definition 7 of Section I, or by rain entering the building through a part of the roof first damaged by windstorm or hail. Our liability under this exception is subject to a sublimit of $10,000 per occurrence and a separate deductible of $1,000 per occurrence. Continuous seepage and leakage resulting from wear, rot or lack of maintenance remain excluded.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "ins-endorse-water"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2. Property to which the exception applies",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The designation of a location in paragraph 1 does not alter the description of the property insured there. We will determine whether an article is insured at the location of the loss in accordance with Section II and the entries for that location on the Declarations Page.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "In applying this endorsement to business property, we will use the interest you had in the goods immediately before the loss. An entry in your books for goods belonging to a customer, a consignor or a supplier does not of itself establish that the goods are insured under Coverage A.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "No insurance on the building is granted by this endorsement. The cost of putting right the part of the building through which water entered, including the cost of opening up and making good the structure to reach that part, is outside the insurance granted here. This provision also applies where you have agreed with the owner to bear all or part of that cost.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3. Extent of the loss insured",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The exception applies to the resulting damage to insured property. It does not extend to the cost of correcting the fault in, or replacing the defective part of, any appliance, fitting, pipe or other equipment from which the water came. Where a bill includes work on that part and work on other insured property, the charges shall be apportioned according to the work performed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Reasonable charges for extracting water from insured articles and for drying, cleaning and treating them may be included in the amount of the loss. We will take into account the usefulness of the treatment and the amount we would otherwise have had to pay for the articles. A charge for treatment shall be allowed only once, whether it appears in the account of a contractor or in an estimate for repair.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The insurance granted here does not extend to loss of sales, delay in filling orders, loss of use of equipment or a reduction in the rental value of the premises. The fact that premises have been closed while work is in progress shall not of itself establish physical damage to any article at those premises.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4. Application of limits",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The sublimit in paragraph 1 is part of the amount of insurance shown for Coverage A. It does not increase that amount. Any lower limit applicable to a particular article or class of property shall continue to apply in determining the amount of loss eligible for payment.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Where one occurrence affects property at both scheduled locations, we shall first determine the amount of insured loss at each location, subject to its applicable limits. We shall then combine those amounts for the purpose of applying this endorsement. The number of rooms, tenancies, accounts or inventories involved shall have no bearing on the amount available for the occurrence.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Expenses allowed under Section V, paragraph 2, in respect of a loss insured solely by reason of this endorsement shall be included in the combined amount. Where an expense relates partly to property insured here and partly to other property, we shall include only the reasonable share attributable to the property insured here.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5. Order of calculation",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "From the amount determined under paragraph 4 we shall subtract the deductible specified in paragraph 1. We shall pay the balance, if any, up to the sublimit. The ordinary Coverage A deductible shall not also be charged against the portion of loss adjusted under this endorsement.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If part of a claim is payable under Coverage A independently of this endorsement, that part shall be adjusted under the provisions ordinarily applicable to it. No item of damage or expense may be included in both calculations. The sum of the payments shall in no event exceed the amount of insurance available for the property concerned.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "6. Particulars of a claim",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Section V applies to a claim under this endorsement. In giving the particulars required by paragraph 3 of that section, include, so far as known, the place at which the water entered or escaped and the date and approximate hour at which the supply was shut off or the entry of water was stopped.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If the building owner arranged for a tradesperson to attend, give us the name of the firm and any work order number available to you. Where the owner holds the account for the work, identify the person from whom we may obtain particulars of the work done.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "All other terms unchanged.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

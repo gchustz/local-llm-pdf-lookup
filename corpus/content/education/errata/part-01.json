@@ -1,0 +1,132 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "OCN 1140 Errata to Course Materials, Autumn 2025",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Issued 20 November 2025 by Dr. Saoirse Venn, course coordinator. Please annotate your own copies of the materials listed below. Thank you to the students and teaching assistants who reported these items, and apologies for any confusion caused in problem-set work.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "1. Corrections to TA lecture notes",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The scanned TA lecture notes (the handwritten set posted to the course site in week 6) contain one numerical slip that affects the tides material. It matters because several of you used the figure when converting between tidal periods and cycles per day in Problem Set 4. The correction is given in the table below. Please check any working that relied on the printed value, and if your answer changed, you do not need to resubmit; note the change at the top of your sheet and the marker will take it into account.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 1. Corrections to the scanned TA lecture notes",
+   "text": "The M2 constituent is the principal lunar semidiurnal tide, so two high waters occur in a little over one lunar day. Minutes and decimal hours are both given so that you can use whichever your calculation needs.",
+   "items": [],
+   "rows": [
+    [
+     "Document",
+     "Page",
+     "Reads",
+     "Should read"
+    ],
+    [
+     "TA lecture notes (scanned)",
+     "2",
+     "M2 period = 12 h 52 min",
+     "12 h 25 min (12.42 h)"
+    ]
+   ],
+   "facts": [
+    "er-m2-period-fix"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "No other changes have been made to the scanned notes. If you find further problems, please email the course office address on the syllabus with the page number and a short description, rather than approaching individual TAs, so that we can keep one record.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "2. Corrections to slides and data-sheet note",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "One correction applies to the lecture slides on tides in shelf seas. It concerns the North Sea map used to illustrate rotating tidal waves. The slide file on the course site has been replaced, so students who download it again will have the corrected version; those who printed the handout should amend it by hand.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 2. Corrections to lecture slides",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "Document",
+     "Page",
+     "Reads",
+     "Should read"
+    ],
+    [
+     "Lecture slides, tides in shelf seas",
+     "17",
+     "North Sea map: arrows circle clockwise",
+     "North Sea map: arrows circle anticlockwise"
+    ]
+   ],
+   "facts": [
+    "er-amphidrome-direction-fix"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Please bear this in mind when you answer any question that asks you to describe the sense of rotation of the tidal wave around an amphidromic point in the North Sea.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Note on the exam data sheet",
+   "text": "The data sheet supplied in the final exam will reproduce the constants listed on slide 39. In particular, use g = 9.81 m/s² in all calculations. Do not use the rounded value of 9.8 that appears in some textbook worked examples; answers computed that way may differ in the third significant figure and will not be treated as the intended result. You will not need to memorise any of the constants.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "er-data-sheet-g"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Dr. Saoirse Venn, Course Coordinator, OCN 1140",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

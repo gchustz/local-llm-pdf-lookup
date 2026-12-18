@@ -1,0 +1,385 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "OCN 1140 Past Examination Papers 2023–2024 with Marking Schemes",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Module Code and Title: OCN 1140 — Fundamentals of Physical Oceanography",
+    "Issuing Body: Examinations Committee, Department of Earth and Ocean Sciences",
+    "Compiled by: Dr. Rafe Okonkwo-Hale, Chair of First-Year Examinations",
+    "Compilation Date: 30 April 2025",
+    "Scope: 2023 and 2024 Main Summer Examination Papers and Approved Marking Schemes",
+    "Distribution: Undergraduate Revision Archive (Registered OCN 1140 Candidates Only)"
+   ],
+   "rows": [],
+   "text": "This official compilation reproduces the formal unseen examination papers set for OCN 1140 during the 2023 and 2024 summer assessment diets, accompanied by the terse marking schemes ratified by the Examinations Committee. Candidates preparing for upcoming sittings should treat these papers as representative of style, mathematical rigour, and mark weighting rather than an exhaustive syllabus checklist.",
+   "title": "Document and Module Details",
+   "type": "record"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Cover and General Examination Instructions",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "ex-instructions"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Time allowed for each paper is 2 hours. Candidates must answer all questions; no optional choices are provided in either section. Non-programmable scientific calculators are permitted, subject to routine invigilator inspection at the start of the sitting, whereas programmable, graphing, and wireless-enabled devices are strictly forbidden. A printed OCN 1140 Lecture Data Sheet is provided with every examination paper and supplies the standard physical constants, reference seawater parameters, and unit conversions required for calculation questions.",
+   "title": "Examination Rubric",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Quantitative questions in this module are designed to be solved using the standard first-year textbook derivations in combination with the numerical constants tabulated on the provided lecture data sheet. Full credit requires clear statements of any physical approximations invoked (such as shallow-water wave dispersion, hydrostatic balance, or steady-state salt conservation), transparent algebraic manipulation, and correct SI units on intermediate and final values unless an alternative unit is explicitly requested. Method marks are awarded generously where an arithmetical slip occurs late in an otherwise sound derivation, provided the logical sequence of steps is legible.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Record your six-digit anonymous candidate number—never your name or student email address—on the front cover of every answer booklet and on any loose graph sheets submitted.",
+    "Begin each numbered question on a fresh right-hand sheet of the answer booklet, and write the question and sub-part numbers clearly in the left margin.",
+    "Draw all sketches and vertical sections neatly in dark pencil or black ink, labelling axes, directions, contours, and key physical features; unlabelled sketches earn no credit.",
+    "Strike through rough working or abandoned attempts with a single clean diagonal line. Where two uncrossed solutions are presented for the same sub-part, only the first complete attempt will be marked.",
+    "Unless a question specifies an exact decimal precision, report numerical answers to three significant figures (or to a precision consistent with the input data) and state units explicitly.",
+    "Leave the question paper and the accompanying lecture data sheet flat on your desk for collection at the close of the examination; removal of examination stationery from the hall is an academic offence."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Section",
+     "Document Component",
+     "Examination Session",
+     "Total Marks"
+    ],
+    [
+     "1",
+     "Cover and General Examination Instructions",
+     "2023–2024 Compilation",
+     "—"
+    ],
+    [
+     "2",
+     "OCN 1140 Examination Paper (2024)",
+     "May 2024 Main Sitting",
+     "80"
+    ],
+    [
+     "3",
+     "OCN 1140 Approved Marking Scheme (2024)",
+     "May 2024 Main Sitting",
+     "80"
+    ],
+    [
+     "4",
+     "OCN 1140 Examination Paper (2023)",
+     "May 2023 Main Sitting",
+     "80"
+    ],
+    [
+     "5",
+     "OCN 1140 Approved Marking Scheme (2023)",
+     "May 2023 Main Sitting",
+     "80"
+    ]
+   ],
+   "text": "Note: The marking schemes included in Sections 3 and 5 record the indicative model answers and mark distributions approved prior to external examiner moderation. Alternative derivations that are physically and mathematically sound receive full credit.",
+   "title": "Contents of This Compilation",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2024 Examination Paper",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Paper Code: OCN1140/24/M1",
+    "Examination Date: Tuesday, 14 May 2024 (Morning Sitting)",
+    "Structure: Section A (Questions 1–5, 24 marks) and Section B (Questions 6–8, 56 marks)",
+    "Total Marks Available: 80 marks",
+    "Stationery Issued: One 16-page answer booklet, one sheet of 2 mm graph paper, and the OCN 1140 Lecture Data Sheet"
+   ],
+   "rows": [],
+   "text": "Candidates must observe the standard OCN 1140 examination rubric printed in Section 1. Attempt all eight questions. Mark allocations for individual questions and sub-parts are indicated in square brackets and should be used as a guide to time management.",
+   "title": "OCN 1140 — Fundamentals of Physical Oceanography (2024 Main Paper)",
+   "type": "record"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Section A — Short-Answer and Core Calculation Questions (24 marks)",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Question 1 [2 marks]. Define the term spring tide and state the astronomical configuration of the Earth, Moon, and Sun under which it occurs.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Question 2 [6 marks]. Figure 1 presents an idealised co-tidal and co-range chart for the principal lunar semidiurnal constituent (M2) in a semi-enclosed marginal shelf basin. Solid lines indicate co-tidal contours labelled in lunar hours (0 h to 11 h) after a fixed reference epoch, and dashed contours indicate co-range lines of tidal amplitude in metres. Directional arrows and geographic coordinates have been omitted from the chart.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "ex-2024-q2-amphidrome-fig"
+   ],
+   "items": [
+    "A",
+    "0 h",
+    "1 h",
+    "2 h",
+    "3 h",
+    "4 h",
+    "5 h",
+    "6 h",
+    "7 h",
+    "8 h",
+    "9 h",
+    "10 h",
+    "11 h",
+    "0.5 m",
+    "1.0 m",
+    "1.5 m",
+    "2.0 m",
+    "P",
+    "Q",
+    "Solid lines: co-tidal (h)",
+    "Dashed lines: co-range (m)",
+    "0 — 100 — 200 km"
+   ],
+   "rows": [],
+   "text": "A crisp black-and-white technical oceanographic line diagram showing an idealised rectangular marginal shelf basin bounded on the west, north, and east by stippled coastal landmasses and open to the south along a straight dashed boundary. Near the geometric centre of the basin is a single amphidromic point represented by a small solid black dot labelled 'A'. Twelve solid radial co-tidal lines radiate outward from point A to the basin boundaries at regular 30-degree intervals, numbered consecutively from 0 h through 11 h in an anticlockwise sequence around A: the '0 h' line points straight upward toward the northern coast (12 o'clock), '1 h' points toward 11 o'clock, '2 h' toward 10 o'clock, '3 h' straight left toward the western coast (9 o'clock), '4 h' toward 8 o'clock, '5 h' toward 7 o'clock, '6 h' straight downward toward the southern open boundary (6 o'clock), '7 h' toward 5 o'clock, '8 h' toward 4 o'clock, '9 h' straight right toward the eastern coast (3 o'clock), '10 h' toward 2 o'clock, and '11 h' toward 1 o'clock. Three concentric dashed elliptical co-range contours enclose point A, labelled '0.5 m', '1.0 m', and '1.5 m' moving progressively outward toward the coasts, with a partial fourth dashed contour '2.0 m' nestled in the northeastern and northwestern coastal corners. Two small open circles mark coastal tide-gauge stations: station 'P' on the western coast at the intersection of the '3 h' co-tidal line and the '1.5 m' co-range contour, and station 'Q' on the eastern coast at the intersection of the '9 h' co-tidal line and the '1.5 m' co-range contour. Below the basin sit a horizontal bar scale ('0 — 100 — 200 km') and a compact legend ('Solid lines: co-tidal (h)', 'Dashed lines: co-range (m)'). Omit all directional rotation arrows, latitude or longitude ticks, and any hemisphere text so that the rotation sense must be deduced solely from the numbered co-tidal sequence.",
+   "title": "Figure 1. Idealised M2 co-tidal and co-range chart for a marginal shelf basin (Question 2).",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [
+    "(a) Using Figure 1, determine the direction in which the tidal wave rotates around amphidromic point A, and identify the hemisphere in which this basin is most likely located. Briefly explain the physical mechanism responsible for this rotational behaviour. [3 marks]",
+    "(b) Describe what is observed in terms of sea-surface tidal elevation and tidal range directly at amphidromic point A. [1 mark]",
+    "(c) Compare the tidal phase and tidal range at coastal station P with those at coastal station Q. [2 marks]"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [
+    "ex-2024-q3-shelf"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Question 3 [5 marks]. Estimate how long a tidal crest takes to travel 300 km along a continental shelf of mean depth 50 m, using the constants from the data sheet. State explicitly the wave-speed approximation you adopt, justify briefly why it applies to a semidiurnal tide over this depth, show all intermediate steps, and express your final answer in hours to two decimal places.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "ex-2024-q4-twelfths"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Question 4 [4 marks]. At a coastal port with a regular semidiurnal tidal regime, low water of 0.8 m above chart datum is recorded at 06:00 and the subsequent high water of 4.4 m above chart datum occurs at 12:00. Using the rule of twelfths, find the predicted tidal height at 08:00, showing each hourly increment clearly in your working.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Question 5 [7 marks]. A CTD cast collected in a temperate shelf sea during late August measures temperature T = 18.0 °C and practical salinity S = 34.5 at a depth of 10 m, and temperature T = 10.5 °C and practical salinity S = 35.1 at a depth of 60 m.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "(a) Define potential density anomaly (sigma-theta) and explain why physical oceanographers prefer potential density over in-situ density when comparing water masses at different depths. [2 marks]",
+    "(b) Using the linearised equation of state and the reference thermal expansion and haline contraction coefficients on the data sheet, estimate the density difference between 60 m and 10 m. State clearly whether temperature or salinity makes the dominant contribution to this density difference. [3 marks]",
+    "(c) State whether the water column between 10 m and 60 m is statically stable or unstable, and explain briefly how this vertical structure influences wind-driven mixing from the sea surface. [2 marks]"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Section B — Structured Data Analysis and Extended Problems (56 marks)",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Question 6 [18 marks]. An offshore directional wave buoy moored in water of uniform depth 450 m records a monochromatic swell train with a dominant wave period T = 12.0 s and an offshore wave height H_0 = 2.4 m. The swell propagates shoreward across a smoothly shoaling continental shelf toward a straight sandy coastline.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "(a) Verify that the swell at the offshore buoy satisfies the deep-water wave criterion (h / λ > 0.5), and calculate its deep-water wavelength λ_0, phase speed c_0, and group speed c_g0 using the constants from the data sheet. [5 marks]",
+    "(b) Explain the physical difference between phase speed and group speed for surface gravity waves, and describe how the ratio c_g / c evolves as the swell advances from deep water into progressively shallower coastal depths. [3 marks]",
+    "(c) At the 15 m isobath, the approaching wave crests are oriented at an angle of 28° to the straight, parallel bottom contours. Describe qualitatively how wave refraction alters crest orientation and wave-ray spacing during further shoaling, and explain why wave energy tends to focus on rocky headlands while diverging inside neighbouring bays. [4 marks]",
+    "(d) Estimate the water depth at which the shoaling swell begins to break, applying the empirical shallow-water breaking criterion H_b / h_b = 0.78 and assuming a pre-breaking wave height H_b = 2.8 m. Briefly distinguish between spilling and plunging breakers in terms of beach slope and incident wave steepness. [4 marks]",
+    "(e) Identify two distinct nearshore currents generated by breaking waves in the surf zone, stating the orientation of each current relative to the shoreline. [2 marks]"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Question 7 [20 marks]. Along an eastern boundary coastline at latitude 35°N, persistent equatorward winds blow parallel to a straight north–south shore for five consecutive days, exerting a steady southward surface wind stress of approximately τ_y = -0.14 N m^-2. Table 1 summarises hydrographic and meteorological observations gathered at a fixed mooring located 20 km offshore before and during this wind event.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Sampling Day",
+     "Alongshore Wind Stress (N m^-2)",
+     "Sea Surface Temperature (°C)",
+     "Surface Salinity",
+     "Surface Nitrate (µmol L^-1)"
+    ],
+    [
+     "Day 0 (pre-wind)",
+     "-0.01",
+     "17.4",
+     "33.2",
+     "0.6"
+    ],
+    [
+     "Day 2",
+     "-0.14",
+     "15.1",
+     "33.5",
+     "4.8"
+    ],
+    [
+     "Day 4",
+     "-0.14",
+     "12.6",
+     "33.8",
+     "13.2"
+    ],
+    [
+     "Day 5",
+     "-0.13",
+     "12.2",
+     "33.9",
+     "15.5"
+    ]
+   ],
+   "text": "Note: Negative values of alongshore wind stress represent southward (equatorward) stress. Reference seawater density and Earth's angular rotation rate are provided on the lecture data sheet.",
+   "title": "Table 1. Mooring observations collected 20 km offshore at 35°N during a five-day coastal wind event (Question 7).",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "For a steady, horizontally uniform surface wind stress τ, the magnitude of the depth-integrated Ekman mass transport per unit coastline length is given by Equation (1):",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "M_E = \\frac{\\tau}{f}",
+   "title": "(1)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [
+    "(a) Calculate the Coriolis parameter f at latitude 35°N using the Earth's angular rotation rate from the data sheet, and explain briefly why the horizontal Coriolis deflection vanishes at the Equator. [3 marks]",
+    "(b) State the compass direction of the net Ekman transport in the upper mixed layer under the southward wind stress, and calculate both the Ekman mass transport M_E (in kg m^-1 s^-1) and the corresponding volume transport per metre of coastline (in m^2 s^-1) on Day 4. [5 marks]",
+    "(c) Using the physical mechanism established in part (b), account for the concurrent changes in sea surface temperature, surface salinity, and surface nitrate concentration recorded in Table 1 between Day 0 and Day 5. [5 marks]",
+    "(d) Draw a clearly labelled cross-shelf vertical section (depth against offshore distance) illustrating the induced sea-surface tilt, the cross-shelf horizontal pressure gradient force, and the resulting alongshore geostrophic surface jet during sustained upwelling. State the compass direction of this surface geostrophic current. [5 marks]",
+    "(e) Explain briefly why eastern boundary upwelling regions contribute a disproportionately large fraction of global marine primary production despite covering a very small percentage of total ocean area. [2 marks]"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Question 8 [18 marks]. A temperate coastal-plain estuary receives a steady freshwater river discharge Q_r = 120 m^3 s^-1 of negligible salinity (S_r ≈ 0). Tidally averaged hydrographic observations across a transect near the estuary mouth show a well-defined two-layer exchange flow: a seaward-flowing surface layer with mean salinity S_1 = 26.0 and a landward-flowing bottom layer with mean salinity S_2 = 34.0.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "(a) Write down the steady-state volume conservation and salt conservation equations for this two-layer estuarine cross-section (the Knudsen relations), defining all symbols and stating the main simplifying assumptions. [4 marks]",
+    "(b) Calculate the mean volume transport of the seaward-flowing upper layer (Q_1) and the landward-flowing lower layer (Q_2), giving both values in m^3 s^-1. Comment briefly on the magnitude of Q_1 compared with the freshwater river inflow Q_r. [6 marks]",
+    "(c) Compare the three principal circulation regimes of positive estuaries—salt-wedge, partially mixed, and well-mixed—in terms of the balance between river discharge and tidal mixing, and sketch representative vertical salinity profiles for each regime. [5 marks]",
+    "(d) Suppose an upcoming spring-tide cycle increases tidal current amplitudes by 40% while river discharge Q_r remains constant. Predict qualitatively how the vertical salinity difference (S_2 - S_1) and the volume exchange transports Q_1 and Q_2 will respond, justifying your answer physically. [3 marks]"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "END OF 2024 EXAMINATION PAPER. Before closing your script, verify that all eight questions have been attempted and that your anonymous candidate number is entered on every answer booklet and supplementary sheet.",
+   "title": "",
+   "type": "para"
+  }
+ ]
+}

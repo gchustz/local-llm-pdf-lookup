@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" font-family="Arial, Helvetica, sans-serif">
+<defs>
+<pattern id="g1" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M10 0H0V10" fill="none" stroke="#c9d6e2" stroke-width="0.4"/></pattern>
+<pattern id="g2" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="#9fb4c8" stroke-width="0.8"/></pattern>
+<pattern id="braid" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0H6M0 0V6" stroke="#6b7480" stroke-width="0.8"/></pattern>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7d8794"/><stop offset="0.35" stop-color="#e8edf2"/><stop offset="0.7" stop-color="#aab3be"/><stop offset="1" stop-color="#626c78"/></linearGradient>
+<linearGradient id="steelV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef2f6"/><stop offset="0.5" stop-color="#b4bcc6"/><stop offset="1" stop-color="#7d8794"/></linearGradient>
+<linearGradient id="jacket" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8c929a"/><stop offset="0.35" stop-color="#d5d9de"/><stop offset="1" stop-color="#50565e"/></linearGradient>
+<linearGradient id="sleeve" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0674f"/><stop offset="0.4" stop-color="#ff9a7f"/><stop offset="1" stop-color="#8f2a1a"/></linearGradient>
+<linearGradient id="brass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a6a1c"/><stop offset="0.4" stop-color="#e9cf74"/><stop offset="1" stop-color="#7a5a14"/></linearGradient>
+<linearGradient id="blk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9aa3ad"/><stop offset="0.5" stop-color="#d9dfe5"/><stop offset="1" stop-color="#7c8691"/></linearGradient>
+<linearGradient id="hc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f6f9"/><stop offset="1" stop-color="#d3dce5"/></linearGradient>
+</defs>
+<rect width="800" height="620" fill="#f6f9fc"/>
+<rect width="800" height="620" fill="url(#g1)"/>
+<rect width="800" height="620" fill="url(#g2)"/>
+<rect x="8" y="8" width="784" height="604" fill="none" stroke="#2b3a4a" stroke-width="1.6"/>
+<rect x="14" y="14" width="772" height="592" fill="none" stroke="#2b3a4a" stroke-width="0.6"/>
+
+<!-- pin face inset -->
+<path d="M82 282L66 148M118 282L154 148" stroke="#445" stroke-width="0.8" stroke-dasharray="4 3" fill="none"/>
+<circle cx="110" cy="108" r="52" fill="#fff" stroke="#2b3a4a" stroke-width="1.6"/>
+<circle cx="110" cy="108" r="44" fill="url(#blk)" stroke="#556" stroke-width="1"/>
+<circle cx="110" cy="108" r="35" fill="#2e343b" stroke="#111" stroke-width="1"/>
+<rect x="105" y="70" width="10" height="7" fill="#99a" />
+<circle cx="110" cy="108" r="6" fill="#555c66" stroke="#222"/>
+<circle cx="92" cy="90" r="7" fill="url(#brass)" stroke="#222"/>
+<circle cx="128" cy="90" r="7" fill="url(#brass)" stroke="#222"/>
+<circle cx="128" cy="126" r="7" fill="url(#brass)" stroke="#222"/>
+<circle cx="92" cy="126" r="7" fill="url(#brass)" stroke="#222"/>
+<circle cx="92" cy="90" r="2.5" fill="#6b3a12"/>
+<circle cx="128" cy="90" r="2.5" fill="#fff" stroke="#333" stroke-width="0.5"/>
+<path d="M97 86L205 52" stroke="#6b3a12" stroke-width="1" fill="none"/>
+<path d="M134 88L205 78" stroke="#333" stroke-width="1" fill="none"/>
+<path d="M134 124L205 112" stroke="#333" stroke-width="1" fill="none"/>
+<path d="M92 133V152H196V116" stroke="#333" stroke-width="1" fill="none"/>
+<g font-size="8.5" fill="#1a2430" font-weight="bold">
+<text x="212" y="55">PIN 1: BROWN -&gt; X2:5 (+24 V DC)</text>
+<text x="212" y="81">PIN 2: WHITE -&gt; X2:6 (AI1)</text>
+<text x="212" y="115">PIN 3: NC / PIN 4: NC</text>
+</g>
+
+<!-- manifold -->
+<path d="M36 462L50 450H170L180 462Z" fill="#cfd6dd" stroke="#2b3a4a" stroke-width="1.2"/>
+<rect x="36" y="462" width="144" height="62" fill="url(#steelV)" stroke="#2b3a4a" stroke-width="1.5"/>
+<rect x="84" y="462" width="32" height="36" fill="#6c757f" stroke="#2b3a4a"/>
+<path d="M100 498V540M100 512H36M100 512H180" stroke="#59636e" stroke-width="7" stroke-linecap="butt"/>
+<path d="M100 498V540M100 512H36M100 512H180" stroke="#aeb7c1" stroke-width="3"/>
+<circle cx="52" cy="476" r="5" fill="#9aa3ad" stroke="#333"/><circle cx="164" cy="476" r="5" fill="#9aa3ad" stroke="#333"/>
+<path d="M52 472v8M48 476h8M164 472v8M160 476h8" stroke="#333" stroke-width="0.8"/>
+<!-- thread -->
+<rect x="88" y="446" width="24" height="18" fill="url(#brass)" stroke="#2b3a4a"/>
+<path d="M88 450h24M88 454h24M88 458h24M88 462h24" stroke="#5a430c" stroke-width="0.8"/>
+<!-- hex -->
+<path d="M78 446V428L84 422H116L122 428V446Z" fill="url(#steel)" stroke="#2b3a4a" stroke-width="1.3"/>
+<path d="M92 422V446M108 422V446" stroke="#667" stroke-width="0.7"/>
+<!-- body -->
+<rect x="70" y="340" width="60" height="84" fill="url(#steel)" stroke="#2b3a4a" stroke-width="1.5"/>
+<ellipse cx="100" cy="340" rx="30" ry="7" fill="#dfe5ea" stroke="#2b3a4a" stroke-width="1.3"/>
+<rect x="76" y="372" width="48" height="26" fill="#f1f4f7" stroke="#556" stroke-width="0.8"/>
+<path d="M82 380h36M82 386h36M82 392h24" stroke="#99a3ad" stroke-width="1.5"/>
+<!-- connector -->
+<rect x="84" y="318" width="32" height="26" fill="url(#steel)" stroke="#2b3a4a" stroke-width="1.2"/>
+<rect x="82" y="284" width="36" height="38" rx="4" fill="url(#blk)" stroke="#2b3a4a" stroke-width="1.4"/>
+<path d="M82 296h36M82 302h36M82 308h36" stroke="#6a737d" stroke-width="0.8"/>
+<rect x="118" y="290" width="12" height="32" rx="2" fill="url(#steelV)" stroke="#2b3a4a" stroke-width="1.2"/>
+
+<!-- cabinet -->
+<rect x="420" y="195" width="365" height="385" rx="4" fill="#fbfdff" fill-opacity="0.75" stroke="#2b3a4a" stroke-width="1.8" stroke-dasharray="12 5 2 5"/>
+<rect x="410" y="282" width="22" height="48" fill="url(#blk)" stroke="#2b3a4a" stroke-width="1.2"/>
+<path d="M410 292h22M410 302h22M410 312h22M410 322h22" stroke="#7a838d" stroke-width="0.6"/>
+
+<!-- shield box & braid -->
+<rect x="185" y="282" width="260" height="48" rx="8" fill="url(#braid)" fill-opacity="0.35" stroke="#3b4652" stroke-width="1.6" stroke-dasharray="6 3"/>
+
+<!-- wires -->
+<path d="M118 298H450L470 250H660" fill="none" stroke="#4a2a10" stroke-width="5" stroke-linejoin="round"/>
+<path d="M118 298H450L470 250H660" fill="none" stroke="#8a4b1e" stroke-width="3.2" stroke-linejoin="round"/>
+<path d="M118 316H450L470 360H660" fill="none" stroke="#1d2630" stroke-width="5.4" stroke-linejoin="round"/>
+<path d="M118 316H450L470 360H660" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linejoin="round"/>
+<!-- jacket -->
+<rect x="185" y="285" width="145" height="42" fill="url(#jacket)" stroke="#2b3a4a" stroke-width="1.3"/>
+<path d="M330 285L336 291L330 297L336 303L330 309L336 315L330 321L336 327" fill="none" stroke="#2b3a4a" stroke-width="1.1"/>
+<!-- sleeve -->
+<path d="M130 283H182Q190 283 190 291V321Q190 329 182 329H130Z" fill="url(#sleeve)" stroke="#5a1a10" stroke-width="1.4"/>
+<path d="M140 283V329M176 283V329" stroke="#7a2416" stroke-width="0.8"/>
+<!-- shield drain -->
+<path d="M440 330V520" stroke="#2f7d3a" stroke-width="3.2"/>
+<path d="M440 330V520" stroke="#e5d52c" stroke-width="1.4" stroke-dasharray="6 6"/>
+<rect x="426" y="410" width="28" height="22" rx="4" fill="url(#steel)" stroke="#2b3a4a" stroke-width="1.3"/>
+<path d="M426 421h28" stroke="#556" stroke-width="0.8"/>
+<circle cx="432" cy="421" r="2" fill="#333"/><circle cx="448" cy="421" r="2" fill="#333"/>
+<!-- busbar -->
+<rect x="428" y="520" width="352" height="16" fill="url(#brass)" stroke="#2b3a4a" stroke-width="1.3"/>
+<circle cx="440" cy="528" r="4" fill="#cfd6dd" stroke="#333"/>
+<circle cx="480" cy="528" r="3" fill="#cfd6dd" stroke="#333"/><circle cx="560" cy="528" r="3" fill="#cfd6dd" stroke="#333"/><circle cx="640" cy="528" r="3" fill="#cfd6dd" stroke="#333"/><circle cx="720" cy="528" r="3" fill="#cfd6dd" stroke="#333"/>
+
+<!-- HC-3 block -->
+<rect x="660" y="230" width="120" height="270" rx="5" fill="url(#hc)" stroke="#2b3a4a" stroke-width="1.8"/>
+<rect x="652" y="240" width="16" height="22" fill="url(#brass)" stroke="#2b3a4a"/>
+<rect x="652" y="350" width="16" height="22" fill="url(#brass)" stroke="#2b3a4a"/>
+<circle cx="660" cy="250" r="3" fill="#333"/><circle cx="660" cy="360" r="3" fill="#333"/>
+<!-- internal circuit -->
+<g fill="none" stroke="#1d2a38" stroke-width="1.5">
+<path d="M660 250H740V284"/>
+<circle cx="740" cy="300" r="16" fill="#fff"/>
+<path d="M733 296h14M740 289v14" stroke="#c0392b"/>
+<path d="M733 308h14" />
+<path d="M740 316V470H700"/>
+<path d="M660 360H700V385l-6 5 12 8-12 8 12 8-12 8 6 5V470"/>
+<path d="M700 470H730M720 470V480M708 480h24M713 485h14M717 490h6"/>
+</g>
+<circle cx="700" cy="360" r="2.5" fill="#1d2a38"/>
+
+<!-- leaders -->
+<g stroke="#445" stroke-width="0.8" fill="none">
+<path d="M198 198L120 290"/>
+<path d="M150 352L152 329"/>
+<path d="M436 424L432 424"/>
+<path d="M425 425H410"/>
+<path d="M60 552V430"/>
+</g>
+
+<!-- labels -->
+<g font-size="8.5" fill="#1a2430" font-weight="bold">
+<text x="202" y="201">CON-B1 — M12 4-PIN A-CODED CONNECTOR (IP67)</text>
+<text x="190" y="266">CABLE W201 — SCREENED INSTRUMENTATION LEAD</text>
+<text x="140" y="364">SHIELD ISOLATED AT SENSOR END (INSULATED SLEEVE)</text>
+<text x="404" y="440" text-anchor="end">SHIELD BONDED TO PE AT PANEL END ONLY (EMC CLAMP)</text>
+<text x="40" y="568">B1 — NORVIK PX-416 PRESSURE TRANSMITTER (0–16 BAR G)</text>
+<text x="428" y="214">HC-3 CONTROLLER TERMINAL STRIP X2</text>
+<text x="496" y="242" font-size="8">X2:5 (+24 V DC LOOP SUPPLY)</text>
+<text x="496" y="352" font-size="8">X2:6 (AI1 ANALOGUE INPUT 1)</text>
+<text x="470" y="556">X2:PE (PANEL EARTH BUSBAR)</text>
+</g>
+<path d="M410 425H426" stroke="#445" stroke-width="0.8"/>
+</svg>

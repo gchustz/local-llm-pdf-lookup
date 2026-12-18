@@ -1,0 +1,306 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Chapter 1: Introduction",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "16 October 2014 — Tea room notes after Drabek paper: If 2,400-year-old carbon at 75 cm moves by forty per cent when you feed it cellulose, then half of our vertical profile assumptions are too polite. Check whether the isotope lab has spare 250 mL serum bottles before Friday.",
+   "title": "",
+   "type": "quote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.1 An autumn seminar and a stubborn graph",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "This thesis began in a draughty third-floor seminar room in the Old Agronomy Wing at the University of Kestrel Downs, on a wet Thursday afternoon in October 2014. At the time I was finishing the last write-up chapter of a master's dissertation on macroaggregate turnover in arable topsoils, and I had a tidy, slightly dutiful plan for what would come next: three years of modelling plough-layer carbon budgets, punctuated by the odd summer coring campaign. I was only half-listening as the radiator knocked against the skirting board and Professor Ewan Calderwick passed a stapled stack of photocopies down the table. The paper had appeared three weeks earlier in Journal of Subsurface Biogeochemistry—a short, tightly argued incubation study by Marek Drabek, Clara Fenstermacher, and Oluwaseun Adeyemi (2014)—and Calderwick had chosen it because he thought the graduate group had grown a little too comfortable with the idea that deep soil organic matter was effectively inert.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Drabek and his colleagues had collected deep clay-loam cores from between 65 and 85 cm depth at the Bramley Hollow Experimental Station, a long-running arable site in the eastern lowlands whose subsoils carried a mean radiocarbon age of just over 2,400 years. They sieved the subsoils, brought them to field moisture in sealed glass vessels, and amended half of the jars with uniformly 13C-labelled cellulose at a rate meant to mimic a modest pulse of senescing fine roots. Over a 56-day incubation at 20 °C, they partitioned the respired carbon dioxide into substrate-derived and native soil-derived fractions using a standard two-pool isotopic mixing model. The graph that stopped the room—Figure 3 of their paper—showed the cumulative native carbon efflux from the amended subsoils peeling steadily away from the unamended controls after the first week. By Day 56, the addition of fresh cellulose had apparently accelerated the mineralisation of millennia-old native subsoil carbon by +44%, an effect the authors termed deep priming activation.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "It is hard to overstate how unsettling that figure felt to someone trained in the classical pedological view of vertical soil profiles. In most of the literature I had absorbed as an undergraduate and master's student, subsoil organic carbon was treated as the quiet ballast of the terrestrial carbon cycle. Whereas topsoil carbon turns over rapidly in a bustling rhizosphere, organic matter below 30 cm sits at low concentrations, bound tightly to reactive clay and iron-oxide surfaces or tucked inside narrow pore throats that microbes struggle to reach. Even when deep carbon is chemically decomposable, the prevailing argument ran, sparse subsoil microbial communities lack the energetic subsidy required to synthesise extracellular enzymes and unlock it. Drabek et al. (2014) turned that comfort upside down. If a single pulse of root-like carbon could wake up 2,400-year-old organic matter so readily, then deeper rooting crops, shifting rainfall regimes, or changing tillage practices might not simply store carbon at depth; they might inadvertently destabilise the ancient carbon already resting there.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The seminar discussion that afternoon was brisk and politely sceptical. Two senior staff members wondered aloud whether cellulose powder mixed uniformly through a sieved mineral matrix bore much resemblance to spatially patchy root exudates in an intact profile. Someone else pointed out that Bramley Hollow had a history of heavy liming, raising the faint spectre of inorganic carbonate interference. Yet what stayed with me as I walked back across the wet gravel path to the gas-handling laboratory was not the ecological critique—which seemed easy enough to test with more realistic substrates—but the sheer simplicity of the experimental claim. On the back of my damp photocopy, I sketched a four-soil comparison using our own isotope manifold, certain that I had found a clean, high-stakes doctoral project. Looking back seven years later, I am struck by how little attention I paid to the thin dashed error bars on that stubborn graph, and how unquestioningly I trusted the algebra sitting beneath it.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.2 Subsoil carbon, priming, and the arithmetic of two pools",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The motivation for studying deep soil organic carbon is straightforward once one looks at the vertical inventory. Global syntheses consistently estimate that between forty-five and fifty-five per cent of terrestrial soil organic carbon in the upper two metres resides below the 30 cm plough boundary (Chen-Bauer and Al-Mansoor, 2011). Because these deep horizons experience muted temperature swings, reduced aeration, and sporadic inputs of fresh plant litter, their carbon pools typically exhibit mean residence times spanning centuries to millennia (Telford, Nwachukwu, and Rizzo, 2009). Even a small fractional acceleration in the decomposition rate of such a large reservoir would represent a carbon flux of considerable consequence for regional soil carbon balances and atmospheric greenhouse gas budgets. Conversely, many land-management proposals aimed at long-term carbon sequestration rely on transferring plant-derived carbon deeper into the profile, implicitly assuming that the resident subsoil stock will remain undisturbed while new carbon accumulates alongside it.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "That assumption runs directly into the phenomenon known as the priming effect: a short- or medium-term change in the turnover rate of native soil organic matter triggered by the addition of fresh organic substrates or mineral nutrients (Bramston and Peltola, 1994). Positive priming occurs when the input stimulates microbes to mineralise more native carbon than they would have in an unamended soil, often explained through co-metabolism of recalcitrant compounds or microbial mining of nitrogen and phosphorus locked within native humic structures. Negative priming, in which microbes temporarily switch away from native organic matter to consume the easier substrate, is also well documented, particularly in the first hours or days after amendment. In fertile topsoils, where basal respiration is brisk and microbial biomass is dense, measuring priming is routine even if interpreting its ecological mechanism remains contested. In mineral subsoils, however, basal respiration rates are routinely an order of magnitude lower, microbial populations are sparse, and the total mass of carbon dioxide accumulating in an incubation jar over several days can be uncomfortably close to the detection and blank limits of the analytical bench.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Because an infrared gas analyser or gas chromatograph measures only total respired carbon dioxide, separating native soil mineralisation from the respiration of the added substrate requires an isotopic tracer. In the classic two-end-member stable-isotope approach—the framework used by Drabek et al. (2014) and adopted at the outset of my own doctorate—the added substrate is enriched in 13C relative to the native soil organic matter (or chosen from a plant photosynthetic pathway with a contrasting natural-abundance signature). At each sampling interval, one measures both the total carbon dioxide respired from an amended vessel, C_tot, and its bulk carbon isotopic composition, expressed in standard delta notation relative to the international carbonate reference standard. Assuming that all respired gas originates from exactly two isotopically uniform sources, the fraction of total respiration derived from native soil organic matter, f_soil, is given by a linear mass balance:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "f_{\\text{soil}} = \\frac{\\delta^{13}\\text{C}_{\\text{tot}} - \\delta^{13}\\text{C}_{\\text{sub}}}{\\delta^{13}\\text{C}_{\\text{soil}} - \\delta^{13}\\text{C}_{\\text{sub}}}",
+   "title": "1.1",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Multiplying this fraction by the total respired carbon yields the estimated native soil carbon respired in the amended treatment, which is then compared against the carbon dioxide respired from parallel unamended control vessels, C_control, to express the relative priming effect as a percentage:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\\text{PE}(\\%) = \\frac{f_{\\text{soil}}\\,C_{\\text{tot}} - C_{\\text{control}}}{C_{\\text{control}}} \\times 100",
+   "title": "1.2",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "On paper, Equations 1.1 and 1.2 possess an appealing, textbook cleanliness. In practice, their algebraic simplicity hides a sharp sensitivity to small measurement biases whenever native fluxes are small. Notice first that the priming estimate depends on a difference between two comparable numbers—amended native efflux and control efflux—divided by a small control denominator. More subtly, Equation 1.1 treats the isotopic signature of the native soil end-member, \\delta^{13}\\text{C}_{\\text{soil}}, as a fixed, known scalar. In many published priming studies, that scalar is taken directly from the bulk organic carbon signature of the dried soil measured by elemental-analyser isotope-ratio mass spectrometry before the experiment even begins, or else from a single measurement of control-jar headspace collected early in the incubation. If the actual isotopic signature of the carbon dioxide breathed out by unamended subsoil microbes differs from the bulk soil—or, worse, if it drifts systematically over the weeks of an incubation as different substrate pools are exhausted—then every percentage point of unrecorded drift passes straight through Equation 1.1 and reappears in Equation 1.2 as phantom priming.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Throughout this thesis I use the shorthand \"old carbon\" to denote native organic matter residing in mineral subsoil horizons (typically below 30 to 45 cm) characterised by depleted radiocarbon activity relative to contemporary atmospheric carbon dioxide; strictly speaking, subsoil organic matter is a continuum of ages rather than a single homogeneous age class. Relative priming values are reported with an explicit sign (+ for accelerated native mineralisation, - for suppressed mineralisation) following Equation 1.2.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [
+    "δ¹³C_sub (labelled substrate)",
+    "δ¹³C_tot (measured headspace)",
+    "Assumed fixed δ¹³C_soil (Day 0 / bulk)",
+    "True drifting δ¹³C_soil (Day 28)",
+    "Apparent f_soil (overestimated)",
+    "True f_soil",
+    "Unmeasured end-member drift (Δδ¹³C)",
+    "Resulting phantom priming (+PE bias)"
+   ],
+   "rows": [],
+   "text": "A clean, two-panel scientific conceptual diagram in muted academic tones (slate blue, warm ochre, and dark charcoal on a white background). Left panel (a) shows a horizontal isotopic mixing line spanning from a depleted native soil end-member on the left to an enriched labelled substrate on the right, with a central marker for the measured total headspace δ¹³C_tot. Two end-member positions are plotted on the left side: a dashed hollow circle marking the assumed fixed δ¹³C_soil measured at Day 0 or from bulk soil, and a solid slate-blue circle shifted modestly to the right marking the true drifting δ¹³C_soil at Day 28, connected by a short double-headed arrow labelled for unmeasured end-member drift. Horizontal brackets above the mixing line contrast the wider lever arm (giving a larger apparent f_soil) against the narrower true lever arm (giving the smaller true f_soil). Right panel (b) shows a schematic time-series graph of cumulative native CO₂ efflux over Days 0 to 42: a grey curve for unamended controls, a solid dark curve for amended native efflux calculated with a time-resolved drifting end-member (tracking close to the control), and a dashed ochre curve above it showing the inflated native efflux computed under a fixed end-member assumption, with shaded hatching between the two amended curves highlighting the resulting phantom priming bias.",
+   "title": "Figure 1.1: Schematic illustration of how an unmeasured drift in the soil end-member (δ¹³C_soil) biases two-pool isotope partitioning and inflates the calculated priming effect in a low-flux subsoil incubation.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.3 From early confirmation to quiet unease",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "When I formally started my doctoral programme in early 2015, I had no intention of writing a methodological critique. I wanted to map where deep priming happened and where it did not. Working alongside Tomas Okafor-Lindqvist, then a postdoctoral fellow in the same laboratory, I spent my first year assembling a compact twelve-vessel headspace sampling manifold designed to run steady, low-leak incubations on mineral subsoils without monopolising the department's main mass spectrometer. We cored chalk-loam subsoils from 45 to 75 cm depth at Larkspur Down, a gently sloping pasture six kilometres east of Kestrel Downs, brought the cores back in chilled liners, air-dried them on stainless trays so we could sieve out chalk fragments cleanly to 2 mm, and stored the homogenised soil in sealed polythene tubs. For our pilot methodological trial, we rewetted the air-dried subsoil to 55% of water-holding capacity, allowed a brief four-day pre-incubation to settle the initial flush, added lightly 13C-enriched glucose, and ran four replicate vessels per treatment over 35 days.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "That trial became Varga-Holt and Okafor-Lindqvist (2017), published in Pedological Methods Quarterly. Using the bulk soil carbon signature as our soil end-member—verified, we thought, by a single pair of control-headspace readings taken on Day 3—we calculated a statistically significant positive priming effect of +31% over the five-week incubation. Because the four amended replicates clustered tolerably well once a single leaky septum was excluded from the Day 14 time point, we also offered a practical design recommendation: four replicates per treatment, we wrote, struck a defensible balance between analytical throughput and statistical power for low-flux subsoil studies. At the time, the paper felt like a reassuring green light. Our manifold worked, our numbers lined up neatly beneath the +44% benchmark of Drabek et al. (2014), and I spent the summer of 2017 preparing a much larger multi-site experiment spanning Larkspur Down and the alluvial silt loams of Mallowford Terrace.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The unease set in gradually over the winter of 2017–2018, not through any dramatic instrument failure, but through a series of small discrepancies in the unamended control jars that I could no longer talk myself out of noticing. Because the new multi-site run included extra analytical slots on our cavity ring-down analyser, I began measuring the \\delta^{13}\\text{C} of control-jar headspace at every single gas-sampling date rather than only at the beginning of the run. To my surprise, the unamended subsoils refused to stay put. In both the Larkspur Down and Mallowford Terrace controls, the isotopic composition of respired carbon dioxide drifted by between 1.3 and 1.9‰ over four weeks, rarely matching the bulk soil organic carbon value on any given day. Worse still, individual control jars that had been treated identically after rewetting sometimes breathed at nearly twice the rate of their bench-mates during the first ten days before converging slowly in week three. On a rainy Tuesday evening in February 2018, I opened the archived spreadsheet from Varga-Holt and Okafor-Lindqvist (2017) and ran a crude sensitivity test: if the true soil end-member in our 2017 run had drifted by even 1.5‰—well within the range now staring back at me from the new control curves—more than half of our published +31% priming effect evaporated on the spot.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Returning to the wider literature with sharper eyes, I realised I was hardly the first researcher to notice that soil respiration is isotopically restless. Kallio and Vermeer (2016), writing in Isotope Biogeochemistry Letters, had already warned that shifts in microbial carbon-use efficiency, preferential exhaustion of isotopically distinct compound classes, and subtle carbonate-bicarbonate equilibria can alter the \\delta^{13}\\text{C} of respired carbon dioxide even in unamended soils. Yet in subsoil priming protocols, those warnings were routinely acknowledged in a closing caveat paragraph and then set aside during calculation. Similarly, air-drying and rewetting—a near-universal convenience in laboratory soil science because wet clay-loam subsoils are miserable to sieve and impossible to sub-sample uniformly—was widely assumed to require only a few days of pre-incubation before microbial activity settled back to baseline. What had begun as an ecological inquiry into the vulnerability of ancient carbon slowly turned into a more humbling question: how much of the subsoil priming we thought we had seen—including my own 2017 result—was actually an artefact of a drifting end-member, underpowered replication, and an impatiently short pre-incubation?",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Three distinct experimental artefacts are easily conflated in subsoil priming studies, and I separate them deliberately throughout this thesis. Apparent priming (or pool substitution) arises when newly added substrate enters microbial biomass and displaces older intracellular carbon into the respired CO2 stream without accelerating the actual depolymerisation of native soil organic matter. Soil end-member drift refers to any temporal shift in the δ13C of native respired CO2 over the course of an incubation, caused by changing substrate utilisation, respiratory fractionation, or mineral-carbonate exchange; if left unmeasured, it biases the mixing fraction in Equation 1.1. Rewetting disequilibrium refers to the transient pulse in respiration rate, microbial turnover, and headspace isotopic composition triggered when air-dried soil is brought back to field moisture, which inflates both baseline drift and replicate-to-replicate variance if the pre-incubation period is cut short.",
+   "title": "Box 1.1: Distinguishing three sources of apparent priming",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.4 Research questions",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Those bench-level doubts reshaped the entire architecture of my doctorate. Rather than pressing ahead with a broad geographic survey of priming magnitudes built on an unstable assay, I decided to pull the method apart at the joints and test its underlying assumptions directly. Three linked research questions emerged from that pivot, and together they govern the empirical chapters that follow. My first research question asks whether the carbon isotopic composition of native carbon dioxide respired from unamended mineral subsoils remains genuinely stationary across the multi-week timescale of a standard laboratory priming incubation, or whether the soil end-member drifts systematically enough—and diverges enough from bulk soil organic carbon—to introduce material bias into two-pool isotope partitioning. Answering this requires moving away from single-point or bulk-soil end-member assumptions and tracking control-jar isotopic signatures continuously alongside flux rates across contrasting subsoil horizons.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "My second research question turns directly on the consequences of that drift for published estimates—beginning, unavoidably, with my own. I ask how much of the positive subsoil priming reported in Varga-Holt and Okafor-Lindqvist (2017) persists when the experiment is re-evaluated with time-resolved soil end-member measurements and full uncertainty propagation, and what level of experimental replication is actually required to distinguish realistic, modest subsoil priming from biological and analytical noise. In other words, once the arithmetic of Equation 1.1 is anchored to a measured, time-varying end-member rather than a convenient constant, does the earlier +31% signal hold up, or does it collapse toward statistical indistinguishability—and if variance in low-flux subsoils is intrinsically higher than our 2017 methods paper assumed, how many replicate vessels must an honest experimental design commit to?",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "My third research question steps backward from the moment of substrate addition to the sample preparation that precedes it. Specifically, I ask how the routine laboratory sequence of air-drying, sieving, and rewetting perturbs both the respiratory flux trajectory and the isotopic stability of deep mineral subsoils, and how long a pre-incubation period is necessary before rewetted subsoils settle into a stable physiological and isotopic baseline suitable for priming measurements. Because air-drying is often unavoidable when working with cohesive subsoils that must be homogenised across dozens of jars, the practical goal here is not to ban rewetting altogether, but to determine whether the conventional three-to-seven-day settling window leaves the soil still reeling from moisture shock—and if so, what pre-incubation duration is genuinely required before a tracer is introduced.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.5 Voice, scope, and outline of the thesis",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Readers accustomed to the impersonal register of soil biogeochemistry journals will already have noticed that this thesis is written deliberately in the first person. That choice was neither casual nor purely stylistic. A central chapter of this dissertation revises and substantially retracts the quantitative conclusion of a methods paper I co-authored midway through my doctorate. In the passive voice—\"it was assumed that four replicates were sufficient\", \"the bulk organic carbon signature was adopted as the native end-member\"—those earlier choices read like neutral technical inevitabilities rather than human decisions taken under time pressure, instrument queues, and the quiet pull of an exciting 2014 headline. Writing in the first person keeps the chain of judgement visible. It allows me to trace how an attractive hypothesis guided my bench choices, where the data first pushed back, and why changing my mind required redoing the measurements rather than merely qualifying them in a discussion section.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "It is equally important to state clearly what this thesis does not claim. Nothing in the pages that follow proves that the priming of ancient subsoil carbon is ecologically impossible in intact soils under field conditions. Root systems in the field deliver complex mixtures of exudates, mucilage, and decaying tissue along preferential macropore pathways over months and years, interacting with mycorrhizal networks and fluctuating moisture gradients that no sealed borosilicate bottle can reproduce. My argument is narrower, though I believe no less urgent for the discipline: our standard laboratory assay for detecting and quantifying subsoil priming is far more fragile than the recent literature—including my own 2017 contribution—has acknowledged. Until we account for end-member drift, commit to adequate replication, and give rewetted subsoils the pre-incubation time they require, we risk mistaking laboratory instability for a dramatic mobilisation of millennia-old carbon.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The remainder of this thesis unfolds across five chapters. Chapter 2 reviews the literature on subsoil carbon persistence, the theoretical mechanisms of priming, and the evolution of two-pool isotope partitioning protocols, identifying where methodological shortcuts accumulated as topsoil techniques migrated downward into deep horizons. Chapter 3 addresses the first research question by directly re-measuring the native soil end-member across prolonged incubations of contrasting mineral subsoils, documenting both its divergence from bulk soil organic carbon and its pronounced temporal drift. Chapter 4 returns explicitly to Varga-Holt and Okafor-Lindqvist (2017): applying time-resolved end-member partitioning and formal error propagation reduces our previously reported +31% priming estimate to a statistically non-significant +9%, and motivates a revised, substantially higher replicate recommendation for low-flux subsoil assays. Chapter 5 tackles the third research question through a dedicated rewetting and pre-incubation factorial trial, demonstrating that rewetted subsoils require a much longer pre-incubation than standard protocols allow before fluxes and headspace isotopes stabilise. Finally, Chapter 6 synthesises these empirical findings into a practical protocol for future subsoil priming studies and reflects on what the fragility of our measurements means for models of deep soil carbon vulnerability.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Chapter",
+     "Focus",
+     "Primary Research Question Addressed",
+     "Key Methodological Outcome"
+    ],
+    [
+     "Chapter 2",
+     "Literature review of subsoil carbon persistence and isotope partitioning",
+     "Conceptual framing (Questions 1–3)",
+     "Identifies untested assumptions carried over from topsoil assays into low-flux subsoils"
+    ],
+    [
+     "Chapter 3",
+     "Direct re-measurement of the native soil end-member during incubation",
+     "Question 1: End-member stationarity and drift",
+     "Demonstrates systematic temporal drift in respired δ¹³C_soil and mismatch with bulk soil carbon"
+    ],
+    [
+     "Chapter 4",
+     "Re-analysis and replication of Varga-Holt and Okafor-Lindqvist (2017)",
+     "Question 2: Persistence of 2017 priming signal and replication",
+     "Revises priming estimate from +31% to a non-significant +9%; raises replicate recommendation"
+    ],
+    [
+     "Chapter 5",
+     "Rewetting disturbance and pre-incubation duration experiment",
+     "Question 3: Moisture-shock artefacts and baseline stabilisation",
+     "Establishes that air-dried, rewetted subsoils require an extended pre-incubation period"
+    ],
+    [
+     "Chapter 6",
+     "Synthesis, revised experimental protocol, and modelling implications",
+     "Integration (Questions 1–3)",
+     "Proposes updated quality-control standards for isotope-partitioned subsoil priming studies"
+    ]
+   ],
+   "text": "Note: Raw gas-flux logs, isotopic calibration standards, and full uncertainty-propagation scripts supporting Chapters 3 through 5 are compiled in Appendices A–C.",
+   "title": "Table 1.1: Overview of thesis chapters, alignment with the three research questions, and principal methodological outcomes.",
+   "type": "table"
+  }
+ ]
+}

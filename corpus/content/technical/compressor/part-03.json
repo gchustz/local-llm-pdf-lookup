@@ -1,0 +1,267 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "3. HC-3 Controller and Fault Codes",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.1 General",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "3.1.1 The HC-3 controller is mounted in the front door of the electrical compartment. It controls starting, loaded and unloaded running, stopping and the monitoring of pressure, temperature and motor current. All operator settings are made through the display and keys described in this section.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "3.1.2 The controller is supplied with 24 V DC from the internal control transformer and rectifier. Do not connect external equipment to the controller terminals without written approval from Halvorsen Airtech AB.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.2 Display and keys",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "3.2.1 The HC-3 has a backlit graphic display with four lines. In normal operation the display shows the following: line 1, operating state; line 2, discharge pressure in bar; line 3, discharge temperature in °C; line 4, accumulated running hours. The backlight turns red when a fault is active and amber when a warning is active.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "3.2.2 Six keys are fitted below the display.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "START (green): starts the compressor when no fault is active. The compressor then runs in automatic load/unload control.",
+    "STOP (red): unloads the compressor and stops it after the run-on period of 10 s.",
+    "RESET (blue): acknowledges a warning or a fault when the cause has been removed (see 3.4).",
+    "MENU: opens the main menu from the operating screen. Pressing it again returns to the previous level.",
+    "UP / DOWN: move the cursor and change values.",
+    "ENTER: confirms a selection or a changed value."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "CAUTION",
+   "text": "The STOP key on the HC-3 is not an emergency stop. In an emergency, use the red mushroom-head emergency stop button on the front of the machine. Never use the controller keys as a means of isolation before service work.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.3 Menus",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "3.3.1 The main menu has five items. Items 1 and 2 are available without a code. Items 3 to 5 require the service code, which is given only to trained personnel.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "1 Status: live values for pressure, temperature, motor current, load state and the state of the digital inputs.",
+    "2 Fault log: the last 32 faults and warnings with code, time stamp and running hours. Entries cannot be deleted.",
+    "3 Settings: load and unload pressure, run-on time, restart delay, automatic restart after power failure (ON/OFF), language and units.",
+    "4 Service: service timers, reset of service counters, test of outputs (fan, load valve, drain valve).",
+    "5 Calibration: zero and span adjustment of the pressure sensor and temperature sensor."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "3.3.2 To change a setting: open Settings, select the parameter with UP/DOWN, press ENTER, change the value with UP/DOWN and confirm with ENTER. The value flashes until confirmed. Press MENU to leave without saving.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "3.3.3 Factory settings are: load pressure 6.5 bar, unload pressure 7.5 bar, run-on time 10 s, restart delay 30 s. The setting for unload pressure must not exceed the maximum working pressure stated on the data plate. The controller does not accept a difference of less than 0.5 bar between load and unload pressure.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.4 Warnings, faults and reset",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "3.4.1 Warnings are indicated by the code prefix W. The compressor continues to run. Faults are indicated by the code prefix E. The compressor stops immediately, the load valve closes and the fault is stored in the fault log.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "3.4.2 Three reset types are used in the table below. Type A: automatic reset when the cause has disappeared. Type M: manual reset with RESET once the cause has been removed. Type S: manual reset after the main isolator has been switched off for at least 10 s and then on again.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "WARNING",
+   "text": "Never reset a fault repeatedly without finding the cause. Repeated restarts after E04 or E12 can damage the motor or the airend and may cause oil carry-over into the air system.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.5 Fault code table",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 3-1 HC-3 fault codes",
+   "text": "Codes not listed are internal. Note the code and the running hours from the fault log and contact the service organisation.",
+   "items": [],
+   "rows": [
+    [
+     "Code",
+     "Meaning",
+     "Action",
+     "Reset type"
+    ],
+    [
+     "E01",
+     "Emergency stop activated",
+     "Find and remedy the reason for the stop. Release the emergency stop button by turning it clockwise.",
+     "M"
+    ],
+    [
+     "E02",
+     "Motor thermistor tripped",
+     "Allow the motor to cool. Check fan, cooling air path and ambient temperature.",
+     "A"
+    ],
+    [
+     "E04",
+     "Motor overload (current above trip setting)",
+     "Check supply voltage, cable terminations and motor current on all phases. Check the airend for free rotation (6.2).",
+     "M"
+    ],
+    [
+     "E07",
+     "Phase sequence error or phase loss on the 400 V supply (trip)",
+     "Check fuses and supply at the main isolator. Swap two phases at the main isolator only if the installation is new. Do not swap phases on an installation that has been running.",
+     "S"
+    ],
+    [
+     "E09",
+     "Pressure sensor signal out of range (below 3.8 mA or above 20.5 mA)",
+     "Check sensor cable and connector. Measure the loop current at terminals X4:3–4. Replace the sensor if the cable is intact.",
+     "M"
+    ],
+    [
+     "E12",
+     "Discharge temperature above 110 °C (trip); warning W12 appears at 103 °C",
+     "Check oil level and the oil sight glass. Clean the cooler on both the air and the oil side. Check the thermostatic valve and the cooling fan.",
+     "M"
+    ],
+    [
+     "E15",
+     "Separator element differential pressure too high",
+     "Replace the oil separator element (4.4).",
+     "M"
+    ],
+    [
+     "W03",
+     "Oil filter service due",
+     "Replace oil filter and reset the timer under Service.",
+     "M"
+    ]
+   ],
+   "facts": [
+    "compressor-e07-phase",
+    "compressor-e12-discharge-temp"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.6 Notes on selected faults",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "3.6.1 After an E07 trip, the fault log is to be checked for earlier occurrences. A single E07 after a mains disturbance is normally not a reason for further action. Repeated E07 indicates a poor connection or a fault in the supply and must be investigated by an authorised electrician.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "3.6.2 After an E09 trip, the controller will not start until the signal is again within range. Do not bridge the sensor input.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "3.6.3 If W12 is shown repeatedly, the cause must be removed before the fault E12 occurs. See 5.3.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

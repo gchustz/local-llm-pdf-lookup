@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1d2338"/>
+<stop offset="0.45" stop-color="#3b3f58"/>
+<stop offset="0.72" stop-color="#6d5f74"/>
+<stop offset="0.82" stop-color="#b49299"/>
+<stop offset="1" stop-color="#8d7a86"/>
+</linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#7d6d7c"/>
+<stop offset="1" stop-color="#2b3045"/>
+</linearGradient>
+<linearGradient id="rail" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#4a4a55"/>
+<stop offset="1" stop-color="#1a1b25"/>
+</linearGradient>
+<linearGradient id="env" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#f6ecd2"/>
+<stop offset="1" stop-color="#d9c8a0"/>
+</linearGradient>
+<radialGradient id="seal" cx="0.4" cy="0.4" r="0.7">
+<stop offset="0" stop-color="#b8302e"/>
+<stop offset="1" stop-color="#6e1416"/>
+</radialGradient>
+<linearGradient id="jump" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#6b4f4a"/>
+<stop offset="0.6" stop-color="#8a6a60"/>
+<stop offset="1" stop-color="#5a423f"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1000" fill="url(#sky)"/>
+<!-- clouds -->
+<g fill="#2a2e45" opacity="0.8">
+<path d="M0 200 Q150 160 300 200 T600 190 T800 180 V270 Q600 300 400 270 T0 280Z"/>
+<path d="M0 360 Q200 320 380 365 T800 340 V430 Q500 460 300 430 T0 440Z" fill="#4a4660" opacity="0.8"/>
+<path d="M0 500 Q200 470 400 505 T800 490 V560 Q500 580 250 560 T0 570Z" fill="#74627a" opacity="0.8"/>
+</g>
+<!-- horizon band -->
+<rect x="0" y="590" width="800" height="26" fill="#c8a0a2" opacity="0.8"/>
+<rect x="0" y="600" width="800" height="8" fill="#e0b9b5" opacity="0.7"/>
+<!-- sea -->
+<rect x="0" y="612" width="800" height="400" fill="url(#sea)"/>
+<g stroke="#a58b98" stroke-width="2" opacity="0.5" fill="none">
+<path d="M40 630 h90 M300 640 h120 M560 628 h150 M150 660 h100 M450 670 h140"/>
+</g>
+<!-- far shore -->
+<path d="M430 612 Q500 590 560 600 Q640 580 720 604 L800 600 V614 H430Z" fill="#3a3a52"/>
+<path d="M520 600 l4 -10 l4 10z M650 592 l3 -8 l3 8z" fill="#2c2d42"/>
+<!-- gallery floor -->
+<path d="M0 840 H800 V1000 H0Z" fill="#2a2630"/>
+<path d="M0 840 H800 V856 H0Z" fill="#4d4753"/>
+<g stroke="#17151c" stroke-width="2"><path d="M0 900 H800 M0 950 H800 M120 856 L60 1000 M400 856 V1000 M680 856 L740 1000"/></g>
+<!-- railing -->
+<rect x="0" y="690" width="800" height="14" fill="url(#rail)"/>
+<rect x="0" y="704" width="800" height="4" fill="#0f1018" opacity="0.5"/>
+<g fill="url(#rail)">
+<rect x="20" y="704" width="14" height="140"/><rect x="130" y="704" width="14" height="140"/>
+<rect x="240" y="704" width="14" height="140"/><rect x="550" y="704" width="14" height="140"/>
+<rect x="660" y="704" width="14" height="140"/><rect x="770" y="704" width="14" height="140"/>
+</g>
+<rect x="0" y="780" width="800" height="8" fill="#2c2c38"/>
+<!-- figure -->
+<g>
+<!-- skirt/legs -->
+<path d="M300 800 L296 860 L330 862 L340 800Z" fill="#241f2b"/>
+<path d="M360 800 L368 860 L402 858 L396 800Z" fill="#241f2b"/>
+<ellipse cx="312" cy="866" rx="26" ry="9" fill="#14121a"/>
+<ellipse cx="388" cy="864" rx="26" ry="9" fill="#14121a"/>
+<!-- skirt -->
+<path d="M290 640 Q270 740 282 810 L420 812 Q432 740 410 640Z" fill="#2f2a3d"/>
+<path d="M330 650 Q325 740 322 810 M370 650 Q375 740 380 810" stroke="#1d1a28" stroke-width="3" fill="none"/>
+<!-- jumper -->
+<path d="M290 430 Q270 520 285 660 L415 660 Q432 520 410 430 Q350 400 290 430Z" fill="url(#jump)"/>
+<path d="M300 640 H405 V664 H300Z" fill="#5a423f"/>
+<path d="M320 450 Q350 480 380 450" stroke="#4a3532" stroke-width="3" fill="none"/>
+<g stroke="#4a3532" stroke-width="2" opacity="0.6"><path d="M300 520 Q350 535 402 520 M298 570 Q350 585 405 570"/></g>
+<!-- neck/head -->
+<path d="M337 385 h26 v36 q-13 12 -26 0z" fill="#e2b79a"/>
+<ellipse cx="350" cy="350" rx="38" ry="46" fill="#edc4a6"/>
+<path d="M322 352 q8 -4 14 0 M366 352 q8 -4 14 0" stroke="#3a2a28" stroke-width="3" fill="none"/>
+<path d="M323 343 q10 -6 15 -2 M366 341 q10 -4 16 2" stroke="#3a2a28" stroke-width="3" fill="none"/>
+<path d="M340 392 q12 6 22 0" stroke="#a5574f" stroke-width="3" fill="none"/>
+<path d="M350 360 l-3 14 h8" stroke="#c99a80" stroke-width="2" fill="none"/>
+<!-- hair blown right -->
+<path d="M312 340 Q308 292 350 288 Q396 292 392 345 Q380 320 350 316 Q326 318 312 340Z" fill="#3b2420"/>
+<path d="M312 340 Q300 380 310 410 Q320 380 322 350Z" fill="#3b2420"/>
+<path d="M388 320 Q440 300 500 320 Q450 322 420 340 Q470 340 520 370 Q450 360 400 360Z" fill="#3b2420"/>
+<path d="M395 340 Q450 335 490 355" stroke="#6a4a40" stroke-width="2" fill="none"/>
+<!-- arms holding letter -->
+<path d="M292 450 Q262 540 318 590 L340 570 Q310 530 318 480Z" fill="#7a5c54"/>
+<path d="M408 450 Q438 540 392 590 L372 570 Q398 530 392 480Z" fill="#7a5c54"/>
+<!-- envelope -->
+<g transform="rotate(-6 355 545)">
+<rect x="300" y="500" width="110" height="76" fill="url(#env)" stroke="#a89670" stroke-width="2"/>
+<path d="M300 500 L355 545 L410 500" fill="none" stroke="#b5a37c" stroke-width="2"/>
+<path d="M300 576 L342 540 M410 576 L368 540" stroke="#c4b48c" stroke-width="1.5"/>
+<path d="M410 500 l30 -10 l-4 22 l-26 -6z" fill="#efe2c0" stroke="#a89670" stroke-width="1.5" transform="translate(-4 4)" opacity="0"/>
+<circle cx="355" cy="545" r="12" fill="url(#seal)"/>
+<path d="M346 548 q-8 4 -4 10 q6 -2 10 -6z" fill="#8b1f20" opacity="0.8"/>
+<circle cx="352" cy="541" r="4" fill="#d05a50" opacity="0.5"/>
+<path d="M400 576 l16 8 l-4 -18z" fill="#e6d8b4" stroke="#a89670" stroke-width="1.5"/>
+</g>
+<!-- hands -->
+<ellipse cx="312" cy="580" rx="14" ry="11" fill="#e2b79a"/>
+<ellipse cx="398" cy="578" rx="14" ry="11" fill="#e2b79a"/>
+<path d="M300 575 q4 -8 12 -6 M386 573 q6 -8 14 -4" stroke="#b98a70" stroke-width="2" fill="none"/>
+</g>
+<!-- wind streaks -->
+<g stroke="#d9c9d0" stroke-width="2" fill="none" opacity="0.4" stroke-linecap="round">
+<path d="M40 420 q80 -14 160 0 M560 440 q80 -16 180 4 M80 560 q60 -10 130 2 M600 520 q60 -10 140 0 M500 250 q90 -12 200 6"/>
+</g>
+<!-- foreground vignette -->
+<rect width="800" height="1000" fill="#000" opacity="0.08"/>
+</svg>

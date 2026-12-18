@@ -1,0 +1,837 @@
+{
+ "summary": "A fictional home PDF library for someone cooking, baking, knitting, gardening or doing the laundry, who tends to remember things by picture, colour and the person who passed them on. There are six documents with distinct voices: a painterly illustrated cookbook in metric, scanned Hollis family recipe cards in US cups and °F, a flour company's baking booklet, a yarn company's cardigan pattern leaflet, a washing machine manual with a later dosing insert, and a neighbour's allotment notebook. Required features: (1) a dish known only from a full-page photo of a cobalt-blue pot, with no recipe text; (2) two handwritten ginger snap cards with different quantities, where Aunt Peg's later card replaces Gran Edie's; (3) a cardigan size chart that exists only as an image; (4) metric and US measures mixed across the books, including conflicting cup-to-gram values for flour. All brands are invented: Brightmill, Fernhollow, Lumora, Redwing, Kettleby. All recipes use safe, cookable temperatures and quantities. The plan has 59 facts, 17 of which can only be seen in figures.",
+ "docs": [
+  {
+   "id": "cookbook",
+   "title": "The Painted Table: Everyday Cooking in Colour",
+   "author": "Marisol Ainsley-Reyes",
+   "date": "2019-09-12",
+   "synopsis": "An illustrated, warm and painterly cookbook in which full-page photos and watercolours often say more than the text. All measures are metric (grams, millilitres, °C) with a conversion table at the back. Some photos have only a mood caption and no matching recipe, including the famous blue pot.",
+   "sections": [
+    {
+     "title": "Introduction and Pantry",
+     "brief": "First-person welcome about cooking 'by colour'. Explain that oven temperatures are for conventional ovens in °C and give the fan-oven rule. Describe the watercolour cover, but leave the specific details of the painting visible only in the cover image. Include a short pantry list (tinned tomatoes, red lentils, lemons, rosemary).",
+     "pages": 4,
+     "facts": [
+      "cookbook-oven-fan-rule",
+      "cookbook-cover-lemons"
+     ]
+    },
+    {
+     "title": "Soups and Stews",
+     "brief": "Recipes for red lentil soup and for chicken and leek stew, including a food-safety line about internal temperature. Insert a full-page photo with the caption 'Sunday, late' and no recipe, ingredient list or description anywhere in the text. Its contents are known only from the picture. The prose next to it talks about the weather, not food.",
+     "pages": 8,
+     "facts": [
+      "cookbook-lentil-soup",
+      "cookbook-chicken-stew-temp",
+      "cookbook-blue-pot-photo",
+      "cookbook-blue-pot-spoon"
+     ]
+    },
+    {
+     "title": "Vegetables and Salads",
+     "brief": "Short, sensory recipes for seasonal vegetables. A beetroot and orange salad comes with a photo. The text names the salad but does not mention the plate or its colour.",
+     "pages": 6,
+     "facts": [
+      "cookbook-beetroot-salad-colour"
+     ]
+    },
+    {
+     "title": "Weeknight Mains",
+     "brief": "Practical recipes for midweek cooking: fishcakes with a chilling step, and baked pork meatballs with a safe internal temperature. Keep the tone brisk but friendly.",
+     "pages": 8,
+     "facts": [
+      "cookbook-fishcakes",
+      "cookbook-meatballs-temp"
+     ]
+    },
+    {
+     "title": "Puddings",
+     "brief": "Comfort puddings. Give a baked rice pudding recipe in full. A plum crumble appears in a photo; the text says only 'use whatever dish your mother used', so the dish's colour and shape are seen only in the picture.",
+     "pages": 6,
+     "facts": [
+      "cookbook-rice-pudding",
+      "cookbook-plum-crumble-dish"
+     ]
+    },
+    {
+     "title": "Conversions and Index",
+     "brief": "A conversion table for readers with US recipes (cups to grams, °C to °F to gas mark), followed by an alphabetical index. The index has no entry for the blue pot dish.",
+     "pages": 4,
+     "facts": [
+      "cookbook-cup-flour-125",
+      "cookbook-gas-mark-4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "family-recipes",
+   "title": "Recipe Cards from the Hollis Tin (scanned)",
+   "author": "Ruth Hollis (scanned and compiled)",
+   "date": "2021-03-07",
+   "synopsis": "A PDF of 22 handwritten recipe cards scanned from the family tin, mostly on printed 'From the kitchen of' card templates. US measures (cups, °F, pounds) throughout. It includes two versions of the ginger snap recipe with different quantities, and margin notes in several hands.",
+   "sections": [
+    {
+     "title": "Scan Notes and Card Index",
+     "brief": "A typed note from Ruth explaining when and why she scanned the tin, how many cards there are and whose they are. Include a thumbnail contact sheet showing all the cards. Each person's card stock differs in colour, which is visible only in the thumbnails.",
+     "pages": 2,
+     "facts": [
+      "family-scan-index",
+      "family-card-colours"
+     ]
+    },
+    {
+     "title": "Gran Edie's Cards",
+     "brief": "Scans of Edie Hollis's cards from the 1960s–70s in looping handwriting. The ginger snap card is dated 1968 and filled in on the printed template. The scan shows a stain and a small doodle that nobody mentions in writing.",
+     "pages": 6,
+     "facts": [
+      "family-ginger-snaps-edie",
+      "family-edie-card-stain"
+     ]
+    },
+    {
+     "title": "Aunt Peg's Cards",
+     "brief": "Scans of Peg Hollis-Dunn's neater cards. Her 1994 ginger snap card rewrites Edie's with different quantities, a hotter oven and a margin note explaining why. Also include her lemon bars and a potato salad card she copied from a neighbour, with a refrigeration warning.",
+     "pages": 5,
+     "facts": [
+      "family-ginger-snaps-peg",
+      "family-peg-note",
+      "family-lemon-bars",
+      "family-potato-salad-alvarez"
+     ]
+    },
+    {
+     "title": "Mum's Cards",
+     "brief": "Carol Hollis's few cards, in ballpoint and short to the point of terseness. The pot roast card is the main one, with oven temperature and time.",
+     "pages": 3,
+     "facts": [
+      "family-pot-roast"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "baking",
+   "title": "Brightmill Home Baking: Bread, Buns and Bakes",
+   "author": "Brightmill Flour Test Kitchen, edited by Owen Tredwell",
+   "date": "2015-04-01",
+   "synopsis": "A promotional booklet from an invented flour mill, upbeat and instructional. Metric throughout, with a small cups conversion panel whose flour figure differs from the cookbook's. It covers a basic loaf, soda bread, buns and troubleshooting.",
+   "sections": [
+    {
+     "title": "Flour and Yeast Basics",
+     "brief": "A cheerful brand voice. Include a nutrition and protein table for Brightmill flours, a yeast substitution rule and a small 'Baking from American recipes?' conversion panel.",
+     "pages": 3,
+     "facts": [
+      "baking-flour-protein",
+      "baking-yeast-swap",
+      "baking-cup-flour-120"
+     ]
+    },
+    {
+     "title": "The Basic White Loaf",
+     "brief": "A step-by-step loaf recipe with exact quantities, proving guidance and baking temperature and time. Include a four-panel shaping diagram whose steps are shown only in the drawing; the text just says 'shape as shown'.",
+     "pages": 4,
+     "facts": [
+      "baking-white-loaf",
+      "baking-loaf-bake",
+      "baking-shaping-diagram"
+     ]
+    },
+    {
+     "title": "Soda Bread and Quick Breads",
+     "brief": "A no-yeast soda bread made with buttermilk, including the cross-cut step and baking time. Add a short paragraph on scones without a full recipe.",
+     "pages": 3,
+     "facts": [
+      "baking-soda-bread"
+     ]
+    },
+    {
+     "title": "Buns and Enriched Doughs",
+     "brief": "Hot cross buns and a cinnamon swirl. The finished bun photo shows a distinctive baking tray that is not mentioned in the text.",
+     "pages": 4,
+     "facts": [
+      "baking-hot-cross-buns-tray"
+     ]
+    },
+    {
+     "title": "Troubleshooting",
+     "brief": "A table matching problems to causes and fixes. Cover dense loaves, pale crusts and collapsed tops.",
+     "pages": 2,
+     "facts": [
+      "baking-dense-loaf-fix"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "knitting",
+   "title": "Fernhollow Yarns Leaflet FH-214: Hearthside Cardigan and Matching Hat",
+   "author": "Ingrid Solberg-Marsh for Fernhollow Yarns",
+   "date": "2020-10-05",
+   "synopsis": "A compact knitting pattern leaflet written in terse pattern abbreviations. The size chart and schematic are images only, with no text equivalent. An errata box corrects a cast-on number.",
+   "sections": [
+    {
+     "title": "Materials, Gauge and Cover",
+     "brief": "A cover photo of the finished cardigan worn outdoors. Then list materials: yarn brand, shade and ball weight, needles, buttons, and gauge. The cover image shows details the text never mentions.",
+     "pages": 2,
+     "facts": [
+      "knit-yarn-damson",
+      "knit-gauge",
+      "knit-buttons",
+      "knit-cover-photo"
+     ]
+    },
+    {
+     "title": "Size Chart and Schematic",
+     "brief": "Image-only page. The size chart is a scanned table graphic, and the schematic is a line drawing with measurements. Do not repeat any numbers in body text; the only caption is 'Choose size from chart'.",
+     "pages": 2,
+     "facts": [
+      "knit-size-chest-chart",
+      "knit-size-balls-chart",
+      "knit-schematic-length"
+     ]
+    },
+    {
+     "title": "Cardigan Instructions",
+     "brief": "Row-by-row instructions for the body, sleeves and bands. The original text gives a cast-on count for size M, and a boxed errata (dated 2021 in the reprint) corrects it.",
+     "pages": 4,
+     "facts": [
+      "knit-cast-on-original",
+      "knit-cast-on-errata"
+     ]
+    },
+    {
+     "title": "Hat and Finishing",
+     "brief": "Hat instructions plus a finishing section covering blocking, sewing on buttons and care. The care line points readers to a gentle wool wash at 30°C. Keep it brief.",
+     "pages": 2,
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "washer",
+   "title": "Lumora AquaSpin 7 Front-Loading Washing Machine: User Manual",
+   "author": "Lumora Home Appliances Ltd.",
+   "date": "2022-06-30",
+   "synopsis": "A formal, numbered-warning appliance manual for an invented 7 kg washer. It covers installation, programmes, dosing, maintenance and error codes. A one-page insert from 2023 revises the detergent dose given in the original table.",
+   "sections": [
+    {
+     "title": "Safety Instructions",
+     "brief": "Numbered warnings in formal manual style about electricity, children, and hot water when draining. Do not introduce searchable facts here beyond general warnings.",
+     "pages": 2,
+     "facts": []
+    },
+    {
+     "title": "Installation",
+     "brief": "Unpacking, removing the transit bolts, levelling and connecting hoses. Include a rear-view diagram labelling the bolt positions; the tool size appears only in the diagram.",
+     "pages": 4,
+     "facts": [
+      "washer-transit-bolts",
+      "washer-transit-diagram"
+     ]
+    },
+    {
+     "title": "Control Panel and Programmes",
+     "brief": "A specification table plus a programme table listing maximum temperature, spin speed and load for each programme, including Wool and Quick 30.",
+     "pages": 5,
+     "facts": [
+      "washer-spec",
+      "washer-wool-programme",
+      "washer-quick-30"
+     ]
+    },
+    {
+     "title": "Detergent and Dosing",
+     "brief": "A diagram of the detergent drawer in which the compartment symbols are shown only in the picture, and a dosing table by load and soil level.",
+     "pages": 3,
+     "facts": [
+      "washer-drawer-diagram",
+      "washer-dose-2022"
+     ]
+    },
+    {
+     "title": "Cleaning and Maintenance",
+     "brief": "Cleaning the drain pump filter (location, frequency, and waiting for water to cool) and the monthly Drum Clean programme.",
+     "pages": 3,
+     "facts": [
+      "washer-filter-clean",
+      "washer-drum-clean"
+     ]
+    },
+    {
+     "title": "Troubleshooting and Error Codes",
+     "brief": "A table of error codes with meanings and actions.",
+     "pages": 2,
+     "facts": [
+      "washer-error-e21"
+     ]
+    },
+    {
+     "title": "Insert: Dosing Update (2023)",
+     "brief": "A single loose-leaf insert dated March 2023, stating that it supersedes the dosing table for normal loads in soft water areas.",
+     "pages": 1,
+     "facts": [
+      "washer-dose-2023"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "garden",
+   "title": "Plot 14: Garden Calendar and Planting Notes",
+   "author": "Joan Pettigrew",
+   "date": "2024-01-20",
+   "synopsis": "A chatty allotment notebook typed up by a neighbour, with a hand-drawn plot map, a sowing calendar and dated notes from 2023 and 2024. Measurements are in cm with the occasional inch. One 2024 note revises an earlier sowing time.",
+   "sections": [
+    {
+     "title": "Plot Map",
+     "brief": "A hand-drawn map of the plot with labelled beds, rotation arrows and landmarks. Location details appear only on the map; the text says 'see map'.",
+     "pages": 2,
+     "facts": [
+      "garden-map-rhubarb",
+      "garden-map-beds"
+     ]
+    },
+    {
+     "title": "Spring Sowings",
+     "brief": "A month-by-month spring list in Joan's chatty voice: tomatoes indoors, the frost date she works to, runner beans, and her dated sweet pea notes from 2023 and 2024.",
+     "pages": 4,
+     "facts": [
+      "garden-tomato-sow",
+      "garden-last-frost",
+      "garden-runner-beans",
+      "garden-sweetpea-2023",
+      "garden-sweetpea-2024"
+     ]
+    },
+    {
+     "title": "Summer and Harvest",
+     "brief": "Watering, picking, and what to do with gluts, including who gets the spare courgettes.",
+     "pages": 3,
+     "facts": [
+      "garden-courgette-glut"
+     ]
+    },
+    {
+     "title": "Autumn and Winter",
+     "brief": "Clearing beds, garlic planting with a spacing table, and mulching.",
+     "pages": 3,
+     "facts": [
+      "garden-garlic"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "cookbook-oven-fan-rule",
+   "doc": "cookbook",
+   "statement": "All oven temperatures are for conventional ovens in °C; for a fan oven, reduce by 20°C.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "cookbook-cover-lemons",
+   "doc": "cookbook",
+   "statement": "The watercolour cover shows three yellow lemons and a sprig of rosemary on a green-striped tea towel.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "cookbook-lentil-soup",
+   "doc": "cookbook",
+   "statement": "Red lentil soup uses 250 g red lentils and 1.2 litres of stock, simmered for 25 minutes until soft.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "cookbook-chicken-stew-temp",
+   "doc": "cookbook",
+   "statement": "Chicken and leek stew is done when the thickest piece of chicken reaches 75°C inside and the juices run clear.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "cookbook-blue-pot-photo",
+   "doc": "cookbook",
+   "statement": "A full-page photo captioned only 'Sunday, late' shows a cobalt-blue cast-iron pot of white beans in tomato with rosemary sprigs and a lemon wedge. No recipe or description of it appears anywhere in the text.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "cookbook-blue-pot-spoon",
+   "doc": "cookbook",
+   "statement": "In the same blue pot photo, an orange-handled wooden ladle rests in the pot beside a torn crusty loaf on a red checked cloth.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "cookbook-beetroot-salad-colour",
+   "doc": "cookbook",
+   "statement": "The beetroot and orange salad is photographed on a mustard-yellow plate scattered with mint leaves.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "cookbook-fishcakes",
+   "doc": "cookbook",
+   "statement": "Fishcakes use 400 g mashed potato and 300 g cooked white fish, and are chilled for 30 minutes before frying.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "cookbook-meatballs-temp",
+   "doc": "cookbook",
+   "statement": "Pork meatballs are baked at 200°C for about 20 minutes, until they reach 71°C in the centre.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "cookbook-rice-pudding",
+   "doc": "cookbook",
+   "statement": "Baked rice pudding uses 100 g pudding rice, 1 litre whole milk and 50 g sugar, baked at 150°C for 2 hours.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "cookbook-plum-crumble-dish",
+   "doc": "cookbook",
+   "statement": "The plum crumble photo shows purple plums bubbling up through the topping in a green oval enamel dish.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "cookbook-cup-flour-125",
+   "doc": "cookbook",
+   "statement": "The conversion table gives 1 US cup of plain flour as 125 g.",
+   "where": "table",
+   "conflicts_with": [
+    "baking-cup-flour-120"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "cookbook-gas-mark-4",
+   "doc": "cookbook",
+   "statement": "The conversion table gives 180°C as equal to 350°F and gas mark 4.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "family-scan-index",
+   "doc": "family-recipes",
+   "statement": "Ruth Hollis scanned 22 cards from the family tin in March 2021: 9 from Gran Edie, 8 from Aunt Peg and 5 from Mum (Carol).",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "family-card-colours",
+   "doc": "family-recipes",
+   "statement": "In the thumbnails, Gran Edie's cards have pink edges, Aunt Peg's are green-lined and Mum's are plain white.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "family-ginger-snaps-edie",
+   "doc": "family-recipes",
+   "statement": "Gran Edie's 1968 ginger snaps: 2 cups flour, 1 cup sugar, 1/2 cup butter, 1 egg, 1/4 cup molasses, 2 tsp baking soda, 2 tsp ground ginger; bake at 350°F for 10–12 minutes.",
+   "where": "form",
+   "conflicts_with": [
+    "family-ginger-snaps-peg"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "family-edie-card-stain",
+   "doc": "family-recipes",
+   "statement": "Edie's ginger snap card has a brown coffee-ring stain over the corner and a small ink doodle of a sleeping cat.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "family-ginger-snaps-peg",
+   "doc": "family-recipes",
+   "statement": "Aunt Peg's 1994 ginger snaps: 2 1/4 cups flour, 3/4 cup sugar, 3/4 cup butter, 1 egg, 1/3 cup molasses, 2 tsp baking soda, 1 tbsp ground ginger; bake at 375°F for 8–9 minutes.",
+   "where": "form",
+   "conflicts_with": [
+    "family-ginger-snaps-edie"
+   ],
+   "replaces": [
+    "family-ginger-snaps-edie"
+   ]
+  },
+  {
+   "id": "family-peg-note",
+   "doc": "family-recipes",
+   "statement": "Peg's margin note reads: 'Less sugar, more ginger — softer for Dad's teeth. Use this one now.'",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "family-lemon-bars",
+   "doc": "family-recipes",
+   "statement": "Aunt Peg's lemon bars are made in a 9x13-inch pan at 350°F: bake the crust for 20 minutes, then add a filling of 4 eggs and bake for 25 minutes more until set.",
+   "where": "form",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "family-potato-salad-alvarez",
+   "doc": "family-recipes",
+   "statement": "The potato salad card is 'From the kitchen of Mrs. Alvarez next door' and warns to keep it refrigerated and not leave it out for more than 2 hours.",
+   "where": "form",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "family-pot-roast",
+   "doc": "family-recipes",
+   "statement": "Mum's pot roast uses a 3 lb chuck roast covered with onions and carrots, cooked at 325°F for 3 hours until fork-tender.",
+   "where": "form",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "baking-flour-protein",
+   "doc": "baking",
+   "statement": "Brightmill Strong White Bread Flour contains 13.2 g protein per 100 g.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "baking-yeast-swap",
+   "doc": "baking",
+   "statement": "One 7 g sachet of fast-action dried yeast can replace 15 g of fresh yeast.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "baking-cup-flour-120",
+   "doc": "baking",
+   "statement": "Brightmill's conversion panel gives 1 US cup of flour as 120 g.",
+   "where": "table",
+   "conflicts_with": [
+    "cookbook-cup-flour-125"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "baking-white-loaf",
+   "doc": "baking",
+   "statement": "The basic white loaf uses 500 g Brightmill Strong White flour, 7 g fast-action yeast, 10 g salt and 320 ml warm water.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "baking-loaf-bake",
+   "doc": "baking",
+   "statement": "Bake the loaf at 220°C for 30–35 minutes, until it sounds hollow when tapped underneath.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "baking-shaping-diagram",
+   "doc": "baking",
+   "statement": "The four-panel shaping diagram shows: press into a rectangle, fold into thirds, roll up tightly, and place seam-side down in the tin.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "baking-soda-bread",
+   "doc": "baking",
+   "statement": "Soda bread uses 450 g plain flour, 1 tsp bicarbonate of soda and 400 ml buttermilk. Cut a deep cross on top and bake at 200°C for 35–40 minutes.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "baking-hot-cross-buns-tray",
+   "doc": "baking",
+   "statement": "The hot cross buns are photographed glazed on a white enamel tray with a navy-blue rim.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "baking-dense-loaf-fix",
+   "doc": "baking",
+   "statement": "A dense loaf is usually caused by under-proving or water that was too cold. Prove until doubled, about 1 hour at around 24°C.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "knit-yarn-damson",
+   "doc": "knitting",
+   "statement": "The cardigan is knitted in Fernhollow Merino DK, shade 417 'Damson', in 50 g balls.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "knit-gauge",
+   "doc": "knitting",
+   "statement": "Gauge is 22 stitches and 30 rows to 10 cm over stocking stitch on 4 mm needles.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "knit-buttons",
+   "doc": "knitting",
+   "statement": "The cardigan needs 7 buttons, each 20 mm across.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "knit-cover-photo",
+   "doc": "knitting",
+   "statement": "The cover photo shows the model in the plum cardigan sitting on a dry-stone wall next to a red setter dog.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "knit-size-chest-chart",
+   "doc": "knitting",
+   "statement": "The size chart image gives finished chest sizes of 86, 96, 106, 116 and 126 cm for sizes S, M, L, XL and 2XL.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "knit-size-balls-chart",
+   "doc": "knitting",
+   "statement": "The size chart image gives yarn needs of 9, 10, 11, 13 and 14 balls for sizes S to 2XL.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "knit-schematic-length",
+   "doc": "knitting",
+   "statement": "The schematic drawing shows a body length of 58 cm and a sleeve length of 46 cm for size M.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "knit-cast-on-original",
+   "doc": "knitting",
+   "statement": "The original instructions say to cast on 103 stitches for the body in size M.",
+   "where": "text",
+   "conflicts_with": [
+    "knit-cast-on-errata"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "knit-cast-on-errata",
+   "doc": "knitting",
+   "statement": "The errata box corrects the size M body cast-on to 105 stitches.",
+   "where": "text",
+   "conflicts_with": [
+    "knit-cast-on-original"
+   ],
+   "replaces": [
+    "knit-cast-on-original"
+   ]
+  },
+  {
+   "id": "washer-transit-bolts",
+   "doc": "washer",
+   "statement": "Remove all 4 transit bolts from the back before first use and keep them for moving the machine later.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "washer-transit-diagram",
+   "doc": "washer",
+   "statement": "The rear-view diagram labels the bolt positions A–D and shows a 10 mm spanner being used to remove them.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "washer-spec",
+   "doc": "washer",
+   "statement": "The Lumora AquaSpin 7 has a 7 kg capacity and a top spin speed of 1400 rpm.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "washer-wool-programme",
+   "doc": "washer",
+   "statement": "The Wool programme washes at up to 30°C, spins at up to 600 rpm and takes a maximum load of 2 kg.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "washer-quick-30",
+   "doc": "washer",
+   "statement": "Quick 30 runs for 30 minutes with a maximum load of 3.5 kg at up to 30°C.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "washer-drawer-diagram",
+   "doc": "washer",
+   "statement": "The drawer diagram shows compartment I for pre-wash, II for main wash, and a flower symbol for fabric softener.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "washer-dose-2022",
+   "doc": "washer",
+   "statement": "The 2022 dosing table gives 75 ml of liquid detergent for a normal, moderately soiled load.",
+   "where": "table",
+   "conflicts_with": [
+    "washer-dose-2023"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "washer-filter-clean",
+   "doc": "washer",
+   "statement": "Clean the drain pump filter behind the lower-right flap every 3 months, waiting for the water to cool after a hot wash first.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "washer-drum-clean",
+   "doc": "washer",
+   "statement": "Run the Drum Clean programme at 90°C with the drum empty once a month.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "washer-error-e21",
+   "doc": "washer",
+   "statement": "Error code E21 means the drain is blocked: check the pump filter and the drain hose.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "washer-dose-2023",
+   "doc": "washer",
+   "statement": "The March 2023 insert reduces the dose for a normal load in a soft water area to 55 ml of liquid detergent.",
+   "where": "text",
+   "conflicts_with": [
+    "washer-dose-2022"
+   ],
+   "replaces": [
+    "washer-dose-2022"
+   ]
+  },
+  {
+   "id": "garden-map-rhubarb",
+   "doc": "garden",
+   "statement": "The plot map shows the rhubarb in the north-east corner next to the blue water butt.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "garden-map-beds",
+   "doc": "garden",
+   "statement": "The plot map shows four beds, A to D, with arrows marking the crop rotation clockwise: legumes, brassicas, roots, then potatoes.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "garden-tomato-sow",
+   "doc": "garden",
+   "statement": "Sow 'Redwing Cherry' tomatoes indoors in mid-March on the kitchen windowsill.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "garden-last-frost",
+   "doc": "garden",
+   "statement": "Joan works to a last frost date of 10 May and plants nothing tender outside before then.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "garden-runner-beans",
+   "doc": "garden",
+   "statement": "Sow runner beans outdoors in late May, 5 cm deep and 15 cm apart (about 6 in).",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "garden-sweetpea-2023",
+   "doc": "garden",
+   "statement": "The 2023 note says to sow sweet peas indoors in February.",
+   "where": "text",
+   "conflicts_with": [
+    "garden-sweetpea-2024"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "garden-sweetpea-2024",
+   "doc": "garden",
+   "statement": "The 2024 note revises this: sow sweet peas in October and overwinter them in the cold frame, because they gave stronger plants.",
+   "where": "text",
+   "conflicts_with": [
+    "garden-sweetpea-2023"
+   ],
+   "replaces": [
+    "garden-sweetpea-2023"
+   ]
+  },
+  {
+   "id": "garden-courgette-glut",
+   "doc": "garden",
+   "statement": "Courgettes glut in August, and the spares go to Ruth for her courgette loaf.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "garden-garlic",
+   "doc": "garden",
+   "statement": "Plant garlic cloves (Kettleby Purple) in October, 15 cm apart and 2.5 cm below the surface.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  }
+ ]
+}

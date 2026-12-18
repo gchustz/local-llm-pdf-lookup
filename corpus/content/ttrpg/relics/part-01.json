@@ -1,0 +1,482 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Using This Compendium",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I have kept to the coast as far inland as a man may go in a boat with a fixed keel, taking the spring tides for my convenience. This admits a good deal of country about the mouths of the Werril and very little indeed upon the western side of the Skears. The reader who misses a favourite piece of river magic will perhaps indulge me in this small economy of travelling expenses.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Rarity and price",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The following distinctions express the difficulty a purchaser in one of the larger salt towns may expect to encounter in getting sight of a sound specimen. A thing may be common and exceedingly dear. The little glass mills in which the excisemen grind their blue powder are to be had of any respectable optician, at about the price of his house.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Degrees of rarity employed in the catalogue",
+   "text": "An asterisk against a degree signifies that all the examples known to me are in public keeping.",
+   "items": [],
+   "rows": [
+    [
+     "Degree",
+     "Where inquiry may profitably begin"
+    ],
+    [
+     "Common",
+     "At the shops along the better quays."
+    ],
+    [
+     "Uncommon",
+     "With a factor who does business in several ports."
+    ],
+    [
+     "Rare",
+     "At a sale of household or guild effects, given a season's notice."
+    ],
+    [
+     "Very rare",
+     "Among the heirs of a particular family or the brethren of a particular foundation."
+    ],
+    [
+     "Singular",
+     "At the address given in the account of the piece."
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Values are in gold pieces (gp), reckoned at the full weight of the Herring Seat coinage. I give the price of the article with its ordinary fittings. Cases, pedigrees and exemptions from harbour dues have occasionally fetched more at auction than the wonders they accompanied.[1]",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Attunement",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Where attunement is called for, spend an uninterrupted hour handling the relic and making yourself familiar with its use. You must have it to yourself for the hour. At the close you may elect to take it into keeping, as the old expression goes. You can keep three such bonds at once. An attempt to take a fourth leaves the former three undisturbed and the hour wasted.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You may give up a bond by spending ten minutes in quiet with the article. Death, or a full seven days at a distance greater than a mile from it, will do the same office. A bonded article admits no second keeper. Common uses of the thing, such as telling the time by an enchanted clock, remain open to everybody.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Reading a spell",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Under the name stand the circle and branch of the art, followed in order by the time required, reach, necessaries and duration. Reach is measured from the caster at the completion of the work. A substance to be spent in the casting bears the word ‘spent’ immediately after its name. Other necessaries may be put back in the bag, a distinction of some consequence in the higher circles of pearl work.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A saving throw is given with the effect it governs. Use the caster's spell difficulty unless a number is supplied. The last paragraph, where headed ‘Greater undertaking’, gives the allowance for employing a circle above that printed. Daily allowances throughout the book are renewed at local sunrise.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "[1] A pedigree in the salt towns commonly includes a list of persons upon whom the purchaser may call for a night's lodging. I have had occasion to try two such lists.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Wondrous Relics",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Reed Crown",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Reed Crown",
+   "text": "Draw the brow knot tight to begin breathing water. You have an hour of this faculty each day, which you may take in portions of a minute apiece. Slacken the knot to stop the expenditure. Any part of a minute begun is charged in full.",
+   "items": [
+    "Rarity: Rare",
+    "Attunement: Required",
+    "Value: 1,200 gp"
+   ],
+   "rows": [],
+   "facts": [
+    "relics-reed-crown-1200"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The green husk of the great bed reed turns a handsome tobacco colour in its second winter. A crown of the best Werril plait shows a narrow green stripe down the middle of each leaf long after the rest has turned. It is a pretty exercise to follow one of these stripes round the work with a pin. You will come at last to the very tip of the leaf you began upon, tucked under the knot above the left ear.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The crown makes no provision for cold, the weight of deep water or the difficulty of seeing where one has put one's feet. Its principal customers up the Werril are the men who go under the floating gardens to thin out the roots. They wear a little brass bell at either ankle, by which the gardener above can follow the progress of the work.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "A point in fitting",
+   "text": "Have the knot made up with wet hands. A dry fitting leaves a most uncomfortable ridge across the temples when the pith swells. The loose ends may safely be cut back to a finger's breadth.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Lantern of the Drowned",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Lantern of the Drowned",
+   "text": "Spend 1 charge by opening the little door in the floor of the lantern. A Drowned Lamplighter comes up through the nearest unoccupied patch of ground within 10 feet and serves you for 1 hour. See the particulars of the servant below.",
+   "items": [
+    "Rarity: Very rare",
+    "Value: 3,600 gp",
+    "Capacity: 3 charges",
+    "Recovery: 1 charge at sunrise if the lantern stood in salt water all night"
+   ],
+   "rows": [],
+   "facts": [
+    "relics-lantern-drowned"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Give your orders aloud, in any tongue spoken about the salt coast. The fellow attends closely to the person who opened the door, even after the lantern has passed into other hands. In the absence of orders he goes about trimming such lights as he can reach. He has a great partiality for an even row of flames and will put out the end light of a row if he lacks the oil to bring it up to the standard of its neighbours.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Drowned Lamplighter",
+   "text": "A tall figure in a dripping watch coat, with a bright little ladder carried flat against its back. Its face is visible to anyone looking through a pane of smoked glass. The features vary considerably from one summons to the next.[2]",
+   "items": [
+    "Size: Medium",
+    "Type: Undead",
+    "Challenge rating: 3",
+    "Armour class: 14",
+    "Hit points: 52 (8d8 + 16)",
+    "Speed: 30 ft., climb 20 ft., swim 30 ft.",
+    "STR: 14 (+2)",
+    "DEX: 16 (+3)",
+    "CON: 14 (+2)",
+    "INT: 10 (+0)",
+    "WIS: 15 (+2)",
+    "CHA: 9 (−1)",
+    "Skills: Perception +4, Stealth +5",
+    "Immunities: Poison damage, exhaustion",
+    "Senses: Darkvision 60 ft., passive Perception 14",
+    "Languages: Understands coastal speech, communicates by signs"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Ladder of light. As an action the lamplighter may set its ladder against any visible point up to 20 feet above its footing, including a point in empty air. The ladder bears up to 500 pounds. It comes away at a touch from its owner and goes with him when he departs.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Collect the arrears. As an action the lamplighter holds out its palm to a creature it can see within 30 feet. The creature must make a DC 13 Wisdom saving throw. On a failure it takes 3d8 cold damage and sheds dim green light for 10 feet until the end of its next turn. On a success it takes half damage only. A creature shedding this light gains no benefit from invisibility.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "[2] Among the faces observed at the winter trials at Broad Sill was that of the gentleman conducting the trials, who enjoyed excellent health for a further eleven years.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Syndic's Hookchain",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "While wearing the Syndic's Hookchain you have advantage on Persuasion checks made in dealing with sailors.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Syndic's Hookchain. From the specimen at Broad Sill.",
+   "text": "Antiquarian engraving on warm ivory paper, with a pale wash of metallic silver applied by hand. Lay out a dark, fine oval-link chain in a broad shallow U, the plain barrel clasp undone at the top. Suspend exactly thirteen separate silver fishhooks by their eyes from the lower edge of the chain. Space six along the descending left limb, one at the lowest point and six along the ascending right limb. Give every hook a complete round eye, straight shank, deep bend and distinct inward barb, with its point turned to the right. All hang freely against bare paper with ample space between them. Use fine black hatching beneath each bend and leave a bright silver highlight along each shank. Show the entire piece within the plate. No loose fittings, decorative border, lettering or inset details.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "relics-hookchain-thirteen"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Widow's Sounding Cup",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "The Widow's Sounding Cup",
+   "text": "Dip the cup brimful from a body of water and set it upon a level surface within a minute. Tap the rim with a fingernail. For every fathom of water directly beneath the place where you dipped, the cup gives one clear note. A fraction of a fathom produces a little rattle at the end of the performance.",
+   "items": [
+    "Rarity: Uncommon",
+    "Value: 185 gp",
+    "Uses: Twice daily"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There is a considerable trade in cups bearing upon the bottom a counterfeit of the widow's thumb mark. The fraud is easily discovered. Fill the suspected cup from a shallow dish and carry it upstairs before making the trial. The common forgery gives the height of the room below with surprising fidelity, a property which has lately recommended it to the surveyors of the old tenements on Gull Stairs.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "At sixty fathoms the true cup runs through a descending scale and falls silent. Allow a round for every ten notes or part thereof. Pouring away the water brings the sounding to an end.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Brindlewick's Ferry Penny",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Brindlewick's Ferry Penny",
+   "text": "Press the penny into the palm of a willing creature and name a landing place on the opposite bank of a stream. For the next ten minutes the recipient may walk upon the surface towards that landing at ordinary walking speed. The landing must be in sight when named and within 600 feet.",
+   "items": [
+    "Rarity: Uncommon",
+    "Value: 240 gp",
+    "Recovery: See below"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The passenger may stand still to let traffic pass. A deliberate step back towards the bank of departure ends the passage immediately, as does opening the hand. On reaching dry ground the passenger will find an impression of the penny in the palm, complete to the last stop in the legend, and the penny itself will be in the giver's pocket.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "To restore the virtue of the coin, pay it in good faith to a ferryman for an ordinary passage and get it back in change upon some subsequent occasion. The family at Brindlewick employed a boy to keep an account of the whereabouts of their pennies. His wages appear among the stable expenses.[3]",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "[3] The boy had the use of a pony on market days.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Apron of the Oyster Clerk",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Apron of the Oyster Clerk",
+   "text": "Tie on the apron and put a sample of some small article into the breast pocket. You may then spend an action to learn how many articles of the same description lie within 15 feet of you. The tally appears in brown figures on the linen below the pocket and remains until you remove the sample.",
+   "items": [
+    "Rarity: Common",
+    "Value: 75 gp",
+    "Limit: 999 articles per tally"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The apron sorts things much as a busy clerk would sort them at the end of a long afternoon. It knows a button of horn from one of shell and accepts every colour of horn in the same reckoning. It takes a tolerable imitation for good coin. In cases of doubt the referee may allow the wearer a DC 12 Intelligence check to foresee what the apron will admit to the count.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A tally beyond the capacity of the linen is expressed by a large blot. Wash in cold water with a little meal. Hot water sets the figures permanently, and a second tally written over the first is a sad business to decipher.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Sleep Buoy",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "The Sleep Buoy",
+   "text": "Before settling to sleep aboard a vessel, let this cork float over the side on its own length of flax. Name a sound familiar to you. Whenever that sound occurs within 100 feet of the buoy, you wake at once with a distinct recollection of the direction from which it came.",
+   "items": [
+    "Rarity: Rare",
+    "Attunement: Required",
+    "Value: 680 gp",
+    "Duration: Until hauled aboard or until sunrise"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Particularity is very desirable in naming the sound. ‘The voice of the mate calling my name’ has served me admirably. On the one occasion when I tried ‘the tread of a stranger’ I was brought up broad awake by successive generations of a family of mice living in the lining of the after cabin.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The buoy can wake a sleeper under an enchantment if the sleeper succeeds on a DC 15 Wisdom saving throw. Allow a fresh throw upon each distinct occurrence of the sound, at most once in a round. A sustained noise, however loud, affords a single opportunity.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Pocket Orchard of Little Sedge",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Pocket Orchard of Little Sedge",
+   "text": "Open the two halves of this box of pear wood and bed the lower half in damp sand. In ten minutes a little tree grows out of each of the four brass sockets. Each bears a single ripe pear of the small russet variety peculiar to Little Sedge.",
+   "items": [
+    "Rarity: Very rare",
+    "Value: 2,100 gp",
+    "Uses: Once in seven days"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A creature eating a whole pear recovers 2d6 hit points and has its thirst satisfied for the day. Further fruit eaten that day affords ordinary nourishment. The pears keep perfectly well on the bough for a month and spoil within an hour of picking. Closing the lid draws the entire plantation back into the box, together with any fruit still attached.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "My specimen has a little drawer beneath the sockets containing a folded square of lawn and a horn spoon of exquisite workmanship. I had supposed these to be the property of some former owner until I saw the orchard in flower. The blossoms open all together for perhaps half a minute, and in that time a patient hand with the spoon may gather quite enough honey for the breakfast of one person.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

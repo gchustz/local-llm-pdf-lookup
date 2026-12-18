@@ -1,0 +1,457 @@
+{
+ "queries": [
+  {
+   "query": "whats the new box 23 for",
+   "before": [],
+   "type": "contradiction",
+   "hard": false,
+   "facts": [
+    "new-box-23"
+   ],
+   "answer": "The 2026 instructions (§4) say Box 23 records digital platform income already included in turnover. Your 2026 IR-3S draft (filled-forms, Part C) labels it other allowable expenses.",
+   "id": "government-tune-1-01",
+   "proof": [
+    "We’ve added Box 23 to IR-3S for 2026 so you can show how much of your income came from digital sales platforms.",
+    "Box 23 Any other allowable expense (Cr)",
+    "Box 23 is for costs that do not fit any other box."
+   ]
+  },
+  {
+   "query": "permit fee box 22 can i claim the whole lot",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "box22-permit-fee"
+   ],
+   "answer": "Yes. Street trading permit fees paid during the year are claimed in full in Box 22.",
+   "id": "government-tune-1-02"
+  },
+  {
+   "query": "how many yrs do i have to keep receipts",
+   "before": [],
+   "type": "contradiction",
+   "hard": false,
+   "facts": [
+    "reg-records-retention"
+   ],
+   "answer": "The 2026 regulation (§10) requires six years after the relevant tax year ends. The 2025 instructions (§3.5, 15 September 2025) specify five years, through 31 December 2030. Your filed 2025 IR-3S (filled-forms) says seven years from filing. The payment receipt dated 22 January 2026 says at least six years.",
+   "id": "government-tune-1-03",
+   "proof": [
+    "A small trader shall preserve each record required by section 9 for 6 years after the end of the tax year to which the record relates.",
+    "Keep all records for seven years from the date of filing.",
+    "Retention of books and vouchers | Until 31 December 2030 (5 years) | Statutory records",
+    "Please keep it with your records for at least six years."
+   ]
+  },
+  {
+   "query": "address to post paper return to",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "postal-address-2026"
+   ],
+   "answer": "Paper returns go to PO Box 77, Merrow Street, Calder Quay. The old PO Box 410 closed on 30 June 2026.",
+   "id": "government-tune-1-04"
+  },
+  {
+   "query": "longest a street trading permit can be issued for",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "reg-permit-max-term"
+   ],
+   "answer": "The regulation says a street trading permit can be granted for no more than 12 months.",
+   "id": "government-tune-1-05"
+  },
+  {
+   "query": "my taxpayer ref",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "ff-utr"
+   ],
+   "answer": "In filled-forms, your filed 2025 IR-3S gives VX-4471-208 in Box 3. Your 2026 draft gives 4471-0293-HH as the TPN in Part A.",
+   "id": "government-tune-1-06",
+   "proof": [
+    "Box 3 Taxpayer reference = VX-4471-208",
+    "Taxpayer Number (TPN) = 4471-0293-HH",
+    "Payment reference = PRV-IR-VX-4471-208"
+   ]
+  },
+  {
+   "query": "deadline paper return 2026 tax yr",
+   "before": [],
+   "type": "contradiction",
+   "hard": false,
+   "facts": [
+    "paper-deadline-2026"
+   ],
+   "answer": "The 2026 instructions (§3) give 15 January 2027 for paper filing and 31 January 2027 for payment. The 2026 IR-3S draft (filled-forms, opening notes and Part D) gives 31 March following the tax year for both.",
+   "id": "government-tune-1-07",
+   "proof": [
+    "File your paper return | 15 January 2027",
+    "Pay the balance of your tax | 31 January 2027",
+    "Returns must reach the Service by 31 March of the year after the tax year ends.",
+    "Any balance must be paid by 31 March following the tax year, the same date as the return is due."
+   ]
+  },
+  {
+   "query": "fine for trading without permit first offense",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "reg-penalty-schedule"
+   ],
+   "answer": "Under Schedule 1 of the regulation, a first offence costs Cr 250. A repeat offence costs Cr 600.",
+   "id": "government-tune-1-08"
+  },
+  {
+   "query": "what turnover did i put on last years ir3s",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "ff-2025-turnover"
+   ],
+   "answer": "Box 9 on your filed 2025 IR-3S shows a turnover of Cr 46,900.",
+   "id": "government-tune-1-09"
+  },
+  {
+   "query": "my street permit number",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "ff-permit-number"
+   ],
+   "answer": "Your permit is ST-HG-0917. It covers Zone B, at the Fennick Lane corner pitch.",
+   "id": "government-tune-1-10"
+  },
+  {
+   "query": "which doc has the actual law on late return penalty",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "reg-late-return-penalty"
+   ],
+   "answer": "Section 18 of the Small Traders (Registration and Simplified Accounting) Regulation 2026 sets it: Cr 100 plus 1% of unpaid tax per month or part month.",
+   "id": "government-tune-1-11"
+  },
+  {
+   "query": "where does it say what reference to use on bank transfer for tax",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "payment-account"
+   ],
+   "answer": "The 2026 Income Return Instructions cover this. Pay the Provincial Revenue account by bank transfer and quote 'PRV-IR' plus your taxpayer reference.",
+   "id": "government-tune-1-12"
+  },
+  {
+   "query": "which pdf says when the new small trader rules kicked in",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "reg-commencement"
+   ],
+   "answer": "The Small Traders Regulation 2026 itself. It commenced on 1 March 2026 and revoked the 2019 Regulation.",
+   "id": "government-tune-1-13"
+  },
+  {
+   "query": "which file is the receipt for paying 2025 tax",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "ff-payment-receipt"
+   ],
+   "answer": "The Provincial Revenue payment receipt in filled-forms shows Cr 3,118 paid on 22 January 2026, reference PRV-IR-VX-4471-208. It does not specify the tax year or confirm this was the 2025 balance.",
+   "id": "government-tune-1-14",
+   "proof": [
+    "Amount received = Cr 3,118 | Date paid = 22 January 2026 | Payment reference = PRV-IR-VX-4471-208",
+    "Taxpayer name | Tax reference number | Return type and year | Method of payment | Received by (officer or system)",
+    "It is not an assessment and does not confirm that a return has been accepted as correct."
+   ]
+  },
+  {
+   "query": "zone map is fennick lane zone a or b",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "zone-map"
+   ],
+   "answer": "The permit guide's zone map puts Fennick Lane in Zone B. Zone A is around Old Market Row and Zone C is on the outer ring.",
+   "id": "government-tune-1-15"
+  },
+  {
+   "query": "max pitch size metres",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "pitch-size"
+   ],
+   "answer": "The guide's diagram shows a maximum pitch of 3 m by 2 m, with a 1 m clear walkway kept free.",
+   "id": "government-tune-1-16"
+  },
+  {
+   "query": "how late can i trade in zone b",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "guide-hours"
+   ],
+   "answer": "The trading hours chart gives Zone B as 07:00 to 22:00.",
+   "id": "government-tune-1-17"
+  },
+  {
+   "query": "heating claim if i use 1 room of 6 for the books",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "home-use-diagram"
+   ],
+   "answer": "The floor-plan diagram in the 2026 instructions shows that using 1 room out of 6 lets you claim one-sixth of heating and lighting.",
+   "id": "government-tune-1-18"
+  },
+  {
+   "query": "5300 km box 14 what should it actualy be this year",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "vehicle-rate-2026",
+    "ff-2026-vehicle-km"
+   ],
+   "answer": "Your 2026 draft (filled-forms, Box 14) shows 5,300 km at Cr 0.39, totalling Cr 2,067, with a note to check the distance. The 2026 instructions (§5) give Cr 0.42/km for the first 8,000 business km and Cr 0.25 thereafter. You’ll need to calculate the claim yourself.",
+   "id": "government-tune-1-19",
+   "proof": [
+    "Box 14 Vehicle costs, mileage method: kilometres x rate (Cr) = 5,300 km x 0.39 = Cr 2,067",
+    "First 8,000 km | Cr 0.42",
+    "Each km over 8,000 km | Cr 0.25",
+    "Yellow sticky note beside Box 14 = check the km figure against the mileage book before filing"
+   ]
+  },
+  {
+   "query": "when can i renew my permit earliest and latest",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "renewal-window",
+    "ff-permit-expiry",
+    "ff-sticky-renew"
+   ],
+   "answer": "Your ST-1 (filled-forms, Part A) shows expiry on 28 February 2027 and a sticky note saying ‘renew by 14 Feb!’ The permit guide (20 May 2026, §4) sets the window at 60 to 14 days before expiry. You’ll need to work out the calendar dates.",
+   "id": "government-tune-1-20",
+   "proof": [
+    "Current expiry date = 28 February 2027",
+    "renewals may be submitted no earlier than 60 days and no later than 14 days before your permit expires.",
+    "Note (yellow sticky) = renew by 14 Feb!",
+    "Renewal applications should reach the Licensing and Markets Office before the current permit runs out."
+   ]
+  },
+  {
+   "query": "half year permit for my zone how much",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "zone-fees",
+    "ff-permit-number"
+   ],
+   "answer": "Your permit is for Zone B, where the annual fee is Cr 420. A half-year permit costs 55% of that, which is Cr 231.",
+   "id": "government-tune-1-21"
+  },
+  {
+   "query": "turnover 51k so over 48 - do i have to do full ir3 now??",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "ff-note-over-48k",
+    "ff-2026-draft-turnover",
+    "simplified-threshold-2026",
+    "reg-threshold"
+   ],
+   "answer": "Your 2026 draft (filled-forms, Box 9) shows Cr 51,200. Its opening notes set a Cr 48,000 limit and require no employees or foreign income. The 2026 instructions (§§1–2) and regulation (§§3, 6) give a Cr 55,000 limit for small traders with up to two employees. You’ll need to decide which requirements apply to you.",
+   "id": "government-tune-1-22",
+   "proof": [
+    "Box 9 Total turnover for the tax year (Cr) = 51,200",
+    "The IR-3S may be used by a sole trader who has no employees, no foreign income and whose turnover for the tax year does not exceed Cr 48,000.",
+    "From the 2026 tax year, you may file the simplified return, IR-3S, if your turnover is up to Cr 55,000.",
+    "“small trader” means an individual who carries on trade on the individual’s own account and employs no more than 2 persons."
+   ]
+  },
+  {
+   "query": "does someone selling own veg few days a yr need a street permit",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "reg-produce-exemption",
+    "guide-all-need-permit"
+   ],
+   "answer": "The Harrowgate permit guide (20 May 2026, §1) says all street sellers need permits. The 2026 regulation (§14) exempts sellers exclusively selling their own produce on fewer than 12 days per calendar year across the Province, counting partial days as whole days. You’ll need to decide how these provisions apply.",
+   "id": "government-tune-1-23",
+   "proof": [
+    "Everyone who sells goods in a Harrowgate street needs a permit, no exceptions.",
+    "A person who sells in a street exclusively produce grown or reared by that person is exempt from the requirement to hold a street trading permit if the person so trades on fewer than 12 days in the calendar year.",
+    "trading for part of a day counts as trading for a whole day",
+    "account shall be taken of days on which the person has so traded anywhere in the Province"
+   ]
+  },
+  {
+   "query": "whats different on the 2026 return compared to last year",
+   "before": [],
+   "type": "overview",
+   "hard": true,
+   "facts": [
+    "whats-new-icons",
+    "simplified-threshold-2026",
+    "new-box-23",
+    "vehicle-rate-2026",
+    "box17-adjust-codes",
+    "postal-address-2026"
+   ],
+   "answer": "The 2026 instructions (§§1, 4, 5, 7) raise the IR-3S limit from Cr 48,000 to Cr 55,000, introduce Box 23 for platform income and Box 17 code M for private market levies, raise the first 8,000 km rate from Cr 0.39 to Cr 0.42, and change the postal address to PO Box 77, Merrow Street. Your 2026 draft (filled-forms) still prints Cr 48,000, uses Cr 0.39, and labels Boxes 17 and 23 insurance and other allowable expenses respectively.",
+   "id": "government-tune-1-24",
+   "proof": [
+    "Higher turnover limit for IR-3S | New Box 23 | New vehicle rate",
+    "The IR-3S may be used by a sole trader who has no employees, no foreign income and whose turnover for the tax year does not exceed Cr 48,000.",
+    "Box 14 Vehicle costs, mileage method: kilometres x rate (Cr) = 5,300 km x 0.39 = Cr 2,067",
+    "Box 22 Licences and permit fees (Cr) = 420 | Box 23 Any other allowable expense (Cr)"
+   ]
+  },
+  {
+   "query": "can i claim van insurance seperate from the mileage rate",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [],
+   "answer": "No. The 2026 instructions (§5, Step 5) say the mileage rate covers insurance and that these bills must be left out of expenses when using the mileage table.",
+   "id": "government-tune-1-25",
+   "proof": [
+    "The mileage payment covers fuel, oil, tyres, servicing, repairs, insurance, licensing and wear on the vehicle.",
+    "If you use the table, leave these bills out of your expenses and don’t take an equipment allowance for the vehicle."
+   ]
+  },
+  {
+   "query": "zone a waiting list how long",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "The permit guide (§§2, 4) says Zone A is in high demand and often has a waiting list. Joining is free, but no waiting time is given.",
+   "id": "government-tune-1-26",
+   "proof": [
+    "High demand; a waiting list often applies",
+    "If your first-choice corner is already spoken for, we will ring you to chat through nearby options or add your name to the zone waiting list at no charge."
+   ]
+  },
+  {
+   "query": "vat threshold small trader",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "None of your documents cover VAT registration. The nearest thresholds are the Cr 55,000 simplified return limit and the 2-employee small trader definition.",
+   "id": "government-tune-1-27"
+  },
+  {
+   "query": "revenue office counter opening times",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [],
+   "answer": "The 2025 notes (instructions-old, Table 6.1) list lodgements Mon–Fri 08:30–16:30, general enquiries Mon–Fri 09:00–15:30, account statements Tue/Thu 09:30–14:30 and appointed interviews Mon/Wed/Fri 10:00–16:00. All desks close on public holidays and at 12:30 on December’s final working day.",
+   "id": "government-tune-1-28",
+   "proof": [
+    "Desk A — Lodgements | Monday to Friday | 08:30–16:30",
+    "Desk B — General Enquiries | Monday to Friday | 09:00–15:30",
+    "Desk C — Account Statements | Tuesday and Thursday | 09:30–14:30",
+    "Desk D — Appointed Interviews | Monday, Wednesday, Friday | 10:00–16:00"
+   ]
+  },
+  {
+   "query": "what if i take on a 3rd helper",
+   "before": [
+    "ir3 or ir3s which one for me"
+   ],
+   "type": "follow-up",
+   "hard": true,
+   "facts": [
+    "which-form-flowchart",
+    "reg-definition-small-trader"
+   ],
+   "answer": "The 2026 instructions (§2) use the highest simultaneous employee count and direct three or more to IR-3. The 2026 regulation (§3) allows up to two employees for small traders and counts a worker and their temporary replacement for leave or illness as one. Your 2026 draft (filled-forms) requires no employees for IR-3S. You’ll need to determine how your helper counts and which requirements apply.",
+   "id": "government-tune-1-29",
+   "proof": [
+    "Use the largest number of people you employed at any one time.",
+    "Route ‘1 or 2’ to the green end box on the left and ‘3 or more’ to the blue end box on the right.",
+    "The IR-3S may be used by a sole trader who has no employees, no foreign income and whose turnover for the tax year does not exceed Cr 48,000.",
+    "the two persons are, for the duration of that absence, to be reckoned as one employee."
+   ]
+  },
+  {
+   "query": "and what did he put for mileage",
+   "before": [
+    "dov pettis example box 9"
+   ],
+   "type": "follow-up",
+   "hard": false,
+   "facts": [
+    "sample-form-figure"
+   ],
+   "answer": "In the worked example IR-3S for Dov Pettis the knife grinder, Box 14 (vehicle) shows Cr 1,260. His Box 9 turnover is Cr 38,400 and his Box 17 code is N.",
+   "id": "government-tune-1-30"
+  },
+  {
+   "query": "box 17 codes this yr vs last yr",
+   "before": [],
+   "type": "comparison",
+   "hard": false,
+   "facts": [
+    "box17-codes-2025",
+    "box17-adjust-codes"
+   ],
+   "answer": "The 2025 notes (§4.4) give R for municipal stall-fee refunds and N for none. The 2026 instructions (§4) retain both and add M for a private market levy. However, the 2026 draft (filled-forms, Part C) uses Box 17 for insurance, and the 2026 worked example (§6) uses Y/N for estimates.",
+   "id": "government-tune-1-31",
+   "proof": [
+    "For the 2025 tax year, Box 17 permits only two single-letter codes: R, where the taxpayer received a refund of municipal stall fees during the year, and N, where none applies.",
+    "M | You paid a market levy to a private market operator. This code is new for 2026.",
+    "Box 17 Insurance (Cr) = 590",
+    "17   Did you use an estimate in any of the figures above?   Y = Yes   N = No | Code   N"
+   ]
+  },
+  {
+   "query": "late penalty changed from 2025?",
+   "before": [],
+   "type": "comparison",
+   "hard": false,
+   "facts": [
+    "old-late-penalty",
+    "late-penalty-2026"
+   ],
+   "answer": "The 2025 notes (§3.3) and 2026 instructions (§3) both specify Cr 100 plus 1% of unpaid tax per month or part month. The 2025 notes use month-end unpaid balances, while the 2026 regulation (§18) uses balances at the start of each penalty month. The 2026 IR-3S draft (filled-forms) instead states Cr 25 per full week.",
+   "id": "government-tune-1-32",
+   "proof": [
+    "with any part of a month counted as a complete month.",
+    "If you file your return late, we charge a fixed penalty of Cr 100, plus 1% of the unpaid tax for each month or part of a month that your return is late.",
+    "Late returns attract a penalty of Cr 25 for each full week.",
+    "The unpaid tax in respect of any month is the amount of tax payable for the period to which the return relates which remains unpaid at the beginning of that month"
+   ]
+  }
+ ]
+}

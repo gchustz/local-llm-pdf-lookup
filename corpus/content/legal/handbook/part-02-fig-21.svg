@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Helvetica, Arial, sans-serif"><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f1e6"/><stop offset="1" stop-color="#ece6d6"/></linearGradient><linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe6ee"/><stop offset="1" stop-color="#8fb8c9"/></linearGradient><linearGradient id="bld" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9a592"/><stop offset="1" stop-color="#d2c2b0"/></linearGradient><linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d7075"/><stop offset="1" stop-color="#4f5257"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<rect x="0" y="0" width="800" height="178" fill="url(#bld)"/>
+<rect x="0" y="170" width="800" height="8" fill="#8f7d6c"/>
+<g stroke="#9a8671" stroke-width="1" opacity="0.6"><path d="M0 30H800M0 60H800M0 90H800M0 120H800M0 150H800"/></g>
+<rect x="320" y="100" width="160" height="72" fill="url(#glass)" stroke="#4a5a63" stroke-width="2"/>
+<path d="M360 100V172M400 100V172M440 100V172M320 130H480" stroke="#4a5a63" stroke-width="1.5" fill="none"/>
+<path d="M330 165L370 108M380 165L420 108" stroke="#fff" stroke-width="3" opacity="0.5"/>
+<rect x="312" y="94" width="176" height="6" fill="#7b6a5b"/>
+<text x="400" y="66" font-size="20" text-anchor="middle" fill="#2f2a25">Front entrance</text>
+<rect x="60" y="185" width="680" height="40" fill="#e8dcae" stroke="#8a7a55" stroke-width="1.5"/>
+<path stroke="#b5483a" stroke-width="3" fill="none" d="M60 225L100 185M74 225L114 185M88 225L128 185M102 225L142 185M116 225L156 185M130 225L170 185M144 225L184 185M158 225L198 185M172 225L212 185M186 225L226 185M200 225L240 185M214 225L254 185M228 225L268 185M242 225L282 185M256 225L296 185M270 225L310 185M284 225L324 185M298 225L338 185M452 225L492 185M466 225L506 185M480 225L520 185M494 225L534 185M508 225L548 185M522 225L562 185M536 225L576 185M550 225L590 185M564 225L604 185M578 225L618 185M592 225L632 185M606 225L646 185M620 225L660 185M634 225L674 185M648 225L688 185M662 225L702 185M676 225L716 185M690 225L730 185M704 225L740 189M718 225L740 203"/>
+<rect x="340" y="190" width="120" height="30" rx="4" fill="#f6f1e6" stroke="#8a7a55"/>
+<text x="400" y="211" font-size="17" text-anchor="middle" fill="#2f2a25">Fire lane</text>
+<rect x="100" y="236" width="580" height="164" fill="url(#road)"/>
+<path d="M130 250V390M240 250V390M350 250V390M460 250V390M570 250V390M130 250H570M130 390H570" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+<g font-size="24" font-weight="bold" fill="#fff" text-anchor="middle"><text x="185" y="345">V1</text><text x="295" y="345">V2</text><text x="405" y="345">V3</text><text x="515" y="345">V4</text></g>
+<ellipse cx="645" cy="378" rx="16" ry="5" fill="#2d2f33" opacity="0.6"/>
+<rect x="640" y="326" width="10" height="50" fill="#9aa0a6" stroke="#555" stroke-width="1"/>
+<circle cx="645" cy="296" r="30" fill="#1f5fae" stroke="#fff" stroke-width="3"/>
+<circle cx="645" cy="296" r="19" fill="#fff"/>
+<path d="M645 296V282M645 296L655 301" stroke="#1f3a66" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<rect x="609" y="333" width="72" height="22" rx="3" fill="#fff" stroke="#1f5fae" stroke-width="1.5" transform="translate(-8 0)"/>
+<text x="637" y="349" font-size="14" text-anchor="middle" fill="#1f3a66">3 hours</text>
+<rect x="0" y="400" width="800" height="52" fill="#d8d2c4"/>
+<path d="M0 426H800M80 400V452M200 400V452M320 400V452M440 400V452M560 400V452M680 400V452" stroke="#b3ab99" stroke-width="1" fill="none"/>
+<rect x="0" y="452" width="800" height="8" fill="#a39d90"/>
+<rect x="0" y="460" width="800" height="140" fill="url(#road)"/>
+<path d="M0 530H800" stroke="#e8e0b0" stroke-width="3" stroke-dasharray="26 18"/>
+<text x="400" y="504" font-size="20" text-anchor="middle" fill="#f0ede4">Street</text>
+</svg>

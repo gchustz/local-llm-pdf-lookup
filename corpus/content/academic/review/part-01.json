@@ -1,0 +1,167 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "1. Introduction",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The priming wars, after a relatively quiet spell in the plough layer, have gone underground. The first dispatches from depth were decidedly cheerful. Give the inhabitants of a metre of rather unpromising yellow clay a little of what leaks out of a growing root and they will make short work of carbon laid down when the hillside was under oak. There followed, in fairly quick succession, reports that the inhabitants would do very little of the kind, that they would do it for about a fortnight and that, given a sufficiently generous allowance of root products, they could be persuaded to leave the oak alone altogether.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There is a good deal at stake here for an argument conducted largely in the headspace of small glass jars. Much of the enthusiasm for putting carbon deep in the soil by breeding crops with longer roots rests on an appealing piece of natural history. Where roots are scarce, organic matter is generally old. We propose to send more roots down there on the understanding that the conditions responsible for the great age of the resident organic matter will obtain also for the new arrivals. One of the conditions we shall have altered rather substantially is the scarcity of roots.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A root supplies its immediate neighbourhood with a rather good assortment of readily assimilable carbon compounds. On the scale of a soil profile the expenditure looks modest. On the scale of the film of water shared by a root hair and a colony of bacteria it may amount to a considerable subsidy. The interesting question for the carbon account is how much additional organic matter already in the soil is mineralised in the course of spending this subsidy. There is also the agreeable possibility of a saving, should the recipients turn their attentions exclusively to the subsidy for a time.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "In this review I examine 14 studies published between 2012 and 2022 in which the effect of root exudates on the mineralisation of indigenous organic carbon was investigated in subsoil. I have admitted experiments with exudates collected from living plants, with mixtures compounded to resemble such collections and, subject to a qualification below, with roots in situ. The geographical spread is less impressive than the considerable variety of soils in the sample might suggest. Three research farms along the western edge of the Bellweather Plain between them supplied soil for nearly half the experiments.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "rev-scope"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For admission of a planted treatment I required some independent estimate of the contribution of soluble root products to the below-ground carbon supply during the measurement period. This lets in the split-chamber experiment of Vennick and Orle (2016), in which a fine mesh and a small air gap did rather ingenious service in keeping the roots upstairs. It excludes a considerable body of good work on the effects of growing a crop on the respiration of the soil beneath it. Sloughed cells, dead laterals and the activities of the larger root grazers have ample claims to a review of their own.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I have been fairly liberal about the composition of an artificial exudate. A mixture of sugars, low molecular weight organic acids and amino acids qualified if the authors gave some botanical grounds for the proportions employed. Glucose on its own did not. There is an uncomfortable degree of arbitrariness about the position this gives to glucose with a little malate in it. In practice the doubtful cases could be settled by going back to the recipes, several of which proved on enquiry to be dilutions of the same stock solution devised for a sand culture of red fescue at Lower Dinnet Field Station.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "My particular concerns are the size of the response one might reasonably expect in a new soil, its persistence and the grounds for supposing that there is a minimum effective expenditure by the root. Before taking an average of the published answers it is worth spending a little time on the questions actually put to the soil.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "2. What do we mean by priming and subsoil?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "In its most economical usage, priming is a change in the turnover of soil organic matter occasioned by an addition of fresh material. For present purposes turnover is represented by the evolution of carbon dioxide derived from organic matter present at the start of the experiment. The distinction between the provenance of the carbon and the occasion of its release is essential. A quite spectacular flush of carbon dioxide may be obtained from a deep soil supplied with a few drops of pea root washings without a single atom of the extra carbon having come from the soil.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Suppose that over a given interval an amended soil yields 12 µg of indigenous carbon as carbon dioxide per gram of dry soil and its unamended companion yields 8. The investigator interested in the cost to the soil gives the answer as 4 µg C per gram. Her colleague interested in the responsiveness of the decomposer population gives it as 50%. A third member of the party will want to know how much pea went in. All three usages have acquired the name ‘priming intensity’ in the literature surveyed here.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 1. Operational definitions of priming and corresponding sampling depths in the studies reviewed. Each study is entered under the measure given prominence in its results.",
+   "text": "E and U denote cumulative CO₂–C of indigenous origin in exudate and unamended treatments, respectively, per gram of dry soil. A is the cumulative exudate C supplied on the same mass basis. Depths are in centimetres below the mineral soil surface. A comma separates distinct sampling intervals. For comparisons across studies I recommend relative priming (%) calculated from cumulative recoveries at a fixed endpoint of day 21 after the first addition.",
+   "items": [],
+   "rows": [
+    [
+     "Measure",
+     "Calculation",
+     "Studies (n)",
+     "Intervals described as subsoil (cm)"
+    ],
+    [
+     "Relative cumulative priming (%)",
+     "100 × (E − U)/U",
+     "6",
+     "20–40, 30–60, 40–60, 60–90, 90–120"
+    ],
+    [
+     "Absolute cumulative priming (µg C g⁻¹)",
+     "E − U",
+     "4",
+     "25–45, 40–80, 50–70, 100–150"
+    ],
+    [
+     "Absolute priming rate (µg C g⁻¹ d⁻¹)",
+     "Change in (E − U) over a sampling interval divided by its duration in days",
+     "2",
+     "30–50, 70–100"
+    ],
+    [
+     "Priming per unit of added C (mg C mg⁻¹ C supplied)",
+     "(E − U)/A",
+     "2",
+     "15–30, 45–60, 80–100"
+    ]
+   ],
+   "facts": [
+    "rev-definitions-table"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The fourth usage in Table 1 has the considerable merit of making an expensive treatment look expensive. It has the corresponding disadvantage that a perfectly constant loss of soil carbon across a series of increasing doses will give a handsome declining curve of priming against dose. There is some scope for discovering an inhibition here by arithmetic alone. The rate measure presents a different difficulty. In both papers employing it the interval chosen for the summary comparison was the one in which the amended soil respired most rapidly. In one instance the interval was six hours long.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The choice of three weeks is a concession to the habits of investigators. By then most have taken a gas sample since the first flush subsided and remarkably few have dismantled the apparatus. A cumulative measure also allows a spell of depressed mineralisation to cancel some of the excess recorded in the early days. I would urge authors to print the two quantities entering the difference, together with their errors, however little room the editor allows. In the deepest samples the control respiration can be perilously close to the uncertainty in the blank. A percentage calculated in these circumstances has a sporting interest out of all proportion to its ecological one.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Subsoil ought to be the easier half of the definition. At the tilled sites there was usually a serviceable boundary visible in the pit face, although at Brindle Howe the lower limit of cultivation had evidently moved down some 9 cm between the soil survey and the arrival of the sampling party. In woodland a convention of starting at the upper boundary of the B horizon brought the collectors at Moss Keld well within the zone of maximum fine-root density. At a neighbouring pasture the same convention took them below practically all the roots they could recover by washing.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I retain the field workers’ horizon designations and use the midpoint of the sampled interval for comparisons involving depth. Where a core straddled the base of a cultivated horizon I took only the separately analysed lower portion, if available. An unfortunate casualty of this arrangement is the very well instrumented upper part of the Brindle Howe profile. It does at least spare us the embarrassment of attributing to life at depth a response elicited in soil last turned over with the spring barley.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

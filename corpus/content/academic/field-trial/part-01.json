@@ -1,0 +1,317 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1. Introduction",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Improving soil carbon retention on working upland farms has moved from an academic aspiration to an operational target in regional agri-environment payments and whole-farm carbon audits. Much of the discussion still centres on topsoil organic matter, yet more than half of the organic carbon held beneath temperate grasslands resides below the shallow rooting zone (Kallio & Brennan, 2013). Encouraging deeper-rooting swards or reducing inversion tillage is widely promoted as a practical route to building more persistent subsurface carbon stocks (Haldane-Osei & Pielska, 2012). However, live roots reaching deeper horizons release soluble carbohydrates, organic acids, and amino compounds that can energise dormant microbial communities. Rather than accumulating passively, native subsurface carbon may be mineralised faster in response to these fresh inputs—a positive priming effect capable of eroding expected farm-scale sequestration gains.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "ft-subsoil-def"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Translating priming research into upland grazing advice requires a clear, management-relevant boundary between surface and subsurface soil. Throughout this trial, we define subsoil as the mineral soil sitting directly below the plough layer, from 25 to 50 cm depth. This operational definition differs from laboratory incubation and repacked-column studies, which routinely restrict the term to deeper parent-material layers below 60 cm where routine farm management rarely exerts direct influence (Moriarty et al., 2015). On upland pastures and leys, the zone directly beneath historical cultivation receives regular pulses of live root exudates while still responding to seasonal drainage, temperature swings, and stock-induced surface compaction.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Most estimates of exudate-driven priming rely on sieved, homogenised soil incubated at fixed temperature and moisture, conditions that strip away intact macropore networks, root-soil contact, and field weather variability (Ndiaye et al., 2011). Field managers therefore lack direct evidence on whether realistic soluble carbon pulses accelerate native carbon losses under contrasting upland soils and swards. Here we report a two-season (2016–2017) in situ artificial root exudate (ARE) injection experiment across four upland grassland and heath sites spanning a gradient in texture, drainage, acidity, and grazing intensity.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2. Sites",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Four commercial and common-grazing upland parcels—Varnmoor, Corrach Fell, Lisdune Flats, and Ostergaard Heath—were chosen to capture the range of soils and sward management typical of cool maritime uplands (Figure 1; Table 1). Elevations span 215 to 425 m above sea level, with cool summers, prolonged winter wetness, and an effective grass-growing season running from late April into early October. Management records for at least the fifteen years preceding 2016 were verified with each landholder before plot layout. Temporary electrified stock netting excluded sheep and cattle from the instrumented enclosures during both experimental years, while handheld brush-cutters trimmed the sward to match the grazing height and off-take schedule of the surrounding field.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "ft-ostergaard-ph"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Site",
+     "Elevation (m)",
+     "MAP (mm)",
+     "Soil type and texture",
+     "Subsoil pH (H2O)",
+     "Subsoil SOC (g kg^-1)",
+     "Land use and dominant vegetation"
+    ],
+    [
+     "Varnmoor",
+     "345",
+     "1,180",
+     "Cambic brown earth; silty clay loam",
+     "5.8",
+     "24.6",
+     "Improved upland sheep pasture (Lolium perenne, Trifolium repens)"
+    ],
+    [
+     "Corrach Fell",
+     "425",
+     "1,460",
+     "Surface-water gley; heavy clay loam",
+     "5.1",
+     "31.2",
+     "Unimproved hill grazing, beef and sheep (Agrostis capillaris, Festuca ovina)"
+    ],
+    [
+     "Lisdune Flats",
+     "215",
+     "880",
+     "Alluvial loam; fine sandy silt loam",
+     "6.2",
+     "18.9",
+     "Two-cut silage ley and autumn aftermath grazing (Phleum pratense, Dactylis glomerata)"
+    ],
+    [
+     "Ostergaard Heath",
+     "270",
+     "970",
+     "Sandy podzol; loamy sand",
+     "4.3",
+     "14.4",
+     "Low-input rough grazing and moorland (Calluna vulgaris, Deschampsia flexuosa)"
+    ]
+   ],
+   "text": "MAP = 30-year mean annual precipitation (1986–2015) from the nearest upland meteorological stations. Soil chemical properties are means of six composite baseline cores collected from the experimental subsoil horizon before instrumentation.",
+   "title": "Table 1. Geographic, edaphic, and land-use characteristics of the four upland trial sites (baseline sampling conducted March 2016).",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Varnmoor (345 m)",
+    "Corrach Fell (425 m)",
+    "Lisdune Flats (215 m)",
+    "Ostergaard Heath (270 m)",
+    "900 mm",
+    "1,100 mm",
+    "1,400 mm",
+    "N",
+    "50 km"
+   ],
+   "rows": [],
+   "text": "Greyscale regional topographic map with 100 m elevation contours and dashed mean annual precipitation isohyets (900, 1,100, and 1,400 mm). Four filled black triangle markers locate Varnmoor on a central upland bench, Corrach Fell on a higher north-west ridge, Lisdune Flats on an eastern valley terrace, and Ostergaard Heath on a northern coastal-margin upland. A clean north arrow and a 50 km scale bar appear in the lower right corner.",
+   "title": "Figure 1. Regional schematic map showing the locations, elevation contours, and mean annual rainfall zones of the four upland trial sites.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Varnmoor occupies a gently sloping mid-elevation bench last ploughed and reseeded twelve years before the trial. Routine maintenance liming has sustained near-neutral surface fertility and vigorous earthworm burrowing, though autumn slurry-tanker traffic has left a mildly compacted transition immediately beneath the former tillage sole. Corrach Fell lies higher on an exposed ridge receiving heavy orographic precipitation; the sward has never been ploughed within living memory, forming a dense, fibrous root mat over mottled, slowly permeable clay-rich material where perched water tables routinely persist into late May. Across both sites, winter temperatures frequently drop below freezing, causing minor surface heave on poorly vegetated patches.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "ft-lisdune-drought"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Lisdune Flats sits on a lower, sheltered valley terrace managed more intensively for two summer silage cuts followed by autumn ewe grazing, with modest compound fertiliser applied each April. Growing-season weather stayed near regional norms at three sites across 2016 and 2017, but Lisdune Flats experienced an acute dry spell in the first year: summer 2016 rainfall there was 38% below the long-term average, creating a prolonged moisture deficit from late June through August that stalled aftermath regrowth and opened narrow desiccation cracks across the cut stubble. By contrast, Ostergaard Heath occupies an exposed, freely draining upland terrace where a thin fibrous mor layer overlies bleached, strongly leached coarse mineral ground and a thin iron-stained illuvial band; agricultural input is nil, and grazing is restricted to light winter stocking.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "At every site, three replicate experimental blocks were aligned along the contour to account for minor downslope drainage variation. Each block comprised one ARE-treated plot, one sham-injected sterile water control, and one uninstrumented disturbance reference situated 4 m upslope. Soil thermistors and capacitance moisture sensors installed in one representative block per site logged hourly temperature and volumetric water content throughout both growing seasons, supplemented by tipping-bucket rain gauges mounted at each enclosure fence.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3. Injection protocol",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.1 Artificial root exudate formulation",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To replicate the low-molecular-weight dissolved carbon released by cool-temperate upland grasses without introducing excess mineral nitrogen that would confound priming with nutrient fertilisation, we prepared a simplified artificial root exudate blend modelled on the perennial grass exudate profiles of Svensson, Bako & Reid (2016). The solution combined soluble sugars, organic acids, and trace amino acids at a fixed C:N mass ratio of 28:1 and a working concentration of 4.2 mg C mL^-1 (Table 2). Stock pH was adjusted gently to 5.5 using dilute potassium hydroxide or hydrochloric acid so that liquid delivery would not create abrupt local pH shifts around the diffuser.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Compound class",
+     "Constituent",
+     "Concentration (mmol L^-1)",
+     "Share of total C (%)"
+    ],
+    [
+     "Carbohydrates",
+     "D-Glucose",
+     "26.5",
+     "45.4"
+    ],
+    [
+     "Carbohydrates",
+     "D-Fructose",
+     "8.8",
+     "15.1"
+    ],
+    [
+     "Carbohydrates",
+     "Sucrose",
+     "4.4",
+     "15.1"
+    ],
+    [
+     "Organic acids",
+     "Malic acid",
+     "11.2",
+     "12.8"
+    ],
+    [
+     "Organic acids",
+     "Citric acid",
+     "4.1",
+     "7.0"
+    ],
+    [
+     "Amino acids",
+     "Glycine",
+     "5.3",
+     "3.0"
+    ],
+    [
+     "Amino acids",
+     "L-Serine",
+     "1.9",
+     "1.6"
+    ]
+   ],
+   "text": "Prepared in sterile ultra-pure water (4.2 mg C mL^-1; C:N mass ratio 28:1; adjusted to pH 5.5). Sham-control plots received matched volumes of sterile ultra-pure water.",
+   "title": "Table 2. Composition of the working artificial root exudate (ARE) solution applied across all four upland sites.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To partition exogenous exudate respiration from primed native soil organic carbon in the surface CO2 efflux, a portion of the D-glucose and malic acid was substituted with 13C-enriched reagent to bring the bulk solution to a uniform δ13C signature of +185 ‰. Concentrated stocks were passed through 0.22 µm sterile nylon filters into autoclaved amber glass bottles, stored at −20 °C, and thawed overnight in insulated cool-boxes before transport to the field. Once unsealed at a site, unused working solution was discarded at the end of the day rather than refrozen, preventing heterotrophic spoilage of the sugar-rich medium.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.2 Port construction and installation",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Subsurface delivery ports were assembled from rigid PTFE capillary tubing (2.0 mm internal diameter) solvent-welded to sintered-polyethylene diffuser tips (25 mm length, 8 mm outer diameter, 20 µm mean pore size), adapting the buried field diffuser design of Tarrant & Okafor (2015). Each tubing line terminated just above the ground surface in a colour-coded brass compression bulkhead fitted with a replaceable butyl-rubber septum and a snap-on rain cap. All hardware was installed in early April 2016, four weeks ahead of the initial dosing cycle, so that physical disturbance fluxes could dissipate. Turf sods were lifted intact with a flat spade, narrow pilot holes were augered at a gentle slant to discourage vertical bypassing directly above the diffuser, and each tip was bedded in a slurry of site-matched sieved subsoil before backfilling and hand-tamping. The layout of the surface port heads relative to the gas-sampling collar is shown in Figure 2.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "ft-port-photo"
+   ],
+   "items": [
+    "Central gas chamber (PVC collar)",
+    "Hexagonal array of 6 injection ports",
+    "Port 1",
+    "Port 2",
+    "Port 3",
+    "Port 4",
+    "Port 5",
+    "Port 6",
+    "30 cm",
+    "30 cm",
+    "30 cm spacing",
+    "Scale bar: 30 cm",
+    "N"
+   ],
+   "rows": [],
+   "text": "High-angle oblique field photograph looking down onto an open, freshly prepared upland grassland plot at Varnmoor where lifted turf sods expose dark silty clay loam soil. Positioned at the exact centre of the plot is a circular white PVC gas chamber collar (20 cm diameter) seated flush in the soil. Arranged around this central gas chamber in a regular hexagonal array are 6 buried injection port heads, each visible as a small orange weather-capped brass septum projecting 2 cm above the soil surface at the six vertices of the hexagon. Crisp white and yellow technical overlay lines drawn directly onto the photograph connect the six ports into a clear hexagon and show dimension arrows marking the uniform 30 cm spacing between adjacent ports (and 30 cm radial distance from the central gas chamber). Include leader lines naming the central gas chamber and all six ports, explicit spacing annotations, a 30 cm scale bar, and a north arrow.",
+   "title": "Figure 2. Field photograph of a newly instrumented plot at Varnmoor prior to turf replacement, overlaid with a schematic diagram of the surface gas-sampling collar and injection port heads.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.3 Dosing schedule and field quality control",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "ft-injection-volume"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Across both the 2016 and 2017 field seasons, 15 mL of ARE was injected at 40 cm depth every 10 days from May to September, giving fifteen scheduled dosing rounds per growing season at each site. All injections were completed between 08:00 and 11:30 local time using calibrated gas-tight glass syringes fitted with blunt-tip stainless needles inserted through the surface septa. To avoid hydraulically fracturing the subsoil pore structure or driving liquid back up the tubing annulus, each delivery was paced slowly over roughly 90 seconds and immediately followed by a 2.5 mL chase of sterile ultra-pure water to purge the tubing dead volume and place the full exudate pulse inside the diffuser zone.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Routine mechanical maintenance proved essential for consistent field delivery across contrasting textures. Technicians logged qualitative plunger resistance at every dosing visit so that partially fouled diffuser tips—encountered intermittently in the dense clay-rich horizon at Corrach Fell—could be noted ahead of gas-flux interpretation. Pierced butyl septa were swapped every third round to prevent ambient air diffusing down into the capillary lines between visits. Before the 2017 season opened, all plots were inspected in late March for winter frost heave and animal disturbance; two slackened brass fittings at Ostergaard Heath and one frost-lifted collar at Corrach Fell were re-seated and checked for airtightness four weeks before dosing resumed.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The 2.5 mL flush volume was calculated from the internal cross-section of the 2.0 mm PTFE capillary line plus the internal void of the sintered diffuser housing, verified gravimetrically on bench mock-ups before field deployment.",
+   "title": "",
+   "type": "footnote"
+  }
+ ]
+}

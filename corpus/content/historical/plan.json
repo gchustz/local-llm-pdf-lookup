@@ -1,0 +1,476 @@
+{
+ "summary": "This is a plan for the personal PDF library of a local historian who is researching the Vandermeulen family and Mill No. 2 at Pellam Ford in Corriwen Falls, a fictional woolen-mill town on the fictional Pellam River in Pellam County. The four planned documents cover 1919 to 1926: council minutes, family letters, four issues of a weekly newspaper and a land survey. In the owner's real library they would sit alongside real public-domain scans, which are not planned here. The surname appears three ways: Vandermolen in the minutes, Vandermeulen in the letters and survey, and Vandermullen in the newspaper. The minutes put the mill fire on Saturday 11 March 1922. The newspaper and a letter put it on Tuesday 14 March 1922. In the minutes, a pencilled margin note reverses a typed vote to condemn the mill. The 1926 survey renames Gallows Lane, Tanner's Bottom and Pellam Ford. All weekdays match the real calendar for those years. The plan lists 33 facts, and 8 of them can be seen only in figures.",
+ "docs": [
+  {
+   "id": "minutes",
+   "title": "Minutes of the Common Council of the Town of Corriwen Falls, 1921–1924",
+   "author": "Josiah T. Wexley, Town Clerk",
+   "date": "1921-01-10 to 1924-12-08",
+   "synopsis": "Typewritten minutes, carbon copies bound into one volume. The clerk writes in a dry, formulaic style: 'Moved by Ald. Harker, seconded by Ald. Pruett, that...' Each entry gives the meeting date, who was present and the motions with their votes. Regular meetings fall on the second Monday of the month. The minutes spell the family name 'Vandermolen'. Pages show typewriter strike-overs, and one page carries a handwritten pencil note in the margin.",
+   "sections": [
+    {
+     "title": "Sessions of 1921",
+     "brief": "Five meetings from January to December 1921. The main business is at the meeting of Monday 14 February 1921, when the town-owned stone mill known as Mill No. 2 at Pellam Ford is leased to Hendrik Vandermolen, woolen manufacturer, for five years at $240 a year, payable quarterly. Write the lease resolution in full. Pad the rest with routine business: road gravel, the dog tax, the lamplighter's salary. Spell the name 'Vandermolen' every time.",
+     "pages": 5,
+     "facts": [
+      "minutes-lease-rent",
+      "minutes-surname-vandermolen"
+     ]
+    },
+    {
+     "title": "Sessions of 1922, including the Mill No. 2 fire",
+     "brief": "Meetings for 1922, centred on the regular meeting of Monday 10 April 1922. Its typed minutes refer to 'the fire at Mill No. 2 on Saturday, 11 March last'. Include a typed table that estimates losses by item (building, machinery, stock, town hose) and totals $18,500. Alderman Pruett moves that the burned building be condemned and removed, and the typed text reads 'Carried, four to three.' The scan must show a faint pencil note in the left margin beside that motion: 'LOST 3–4 — clerk's error, Harker voted nay. Corr. 9 May '22, J.T.W.' The typed text never corrects itself. Only the margin note shows that the motion failed. Later 1922 meetings deal with routine business and say nothing about demolition.",
+     "pages": 6,
+     "facts": [
+      "minutes-fire-date",
+      "minutes-fire-loss",
+      "minutes-condemn-motion",
+      "minutes-margin-note"
+     ]
+    },
+    {
+     "title": "Sessions of 1923",
+     "brief": "Meetings for 1923 about fire safety and the rebuilding. Ordinance No. 31 is adopted in full: no open flame, lamp or lighted pipe within fifty feet of any picker room or wool store, with a fine of up to $25 for each offence. A building permit is granted to Vandermolen for brick repairs. Include a typed table of the town's fire hydrants by ward, totalling 14 hydrants, with Tanner's Bottom having only one.",
+     "pages": 5,
+     "facts": [
+      "minutes-flame-ordinance",
+      "minutes-hydrant-table"
+     ]
+    },
+    {
+     "title": "Sessions of 1924 and clerk's index",
+     "brief": "The 1924 meetings. Residents of Tanner's Bottom present a petition complaining of flooding and poor drainage below the mill race. At the meeting of Monday 8 December 1924, the council engages Ezra M. Lindqvist, C.E., to make a full survey and plat of the town for a fee of $375, and to recommend a scheme for 'regularising the names of streets and places'. The last page is the clerk's typed subject index, which lists the family as 'Vandermolen, H.'",
+     "pages": 4,
+     "facts": [
+      "minutes-survey-commission",
+      "minutes-tanners-bottom"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "letters",
+   "title": "Letters of Greta Vandermeulen to her sister Margriet, 1919–1925",
+   "author": "Greta Vandermeulen",
+   "date": "1919-09-02 to 1925-06-07",
+   "synopsis": "Letters from Greta Vandermeulen, wife of the mill lessee, to her sister Margriet in the fictional town of Lindhaven. The tone is warm, observant and a little wry. Greta writes in careful English and sometimes slips in a Dutch endearment. She spells the family name 'Vandermeulen'. The scans include an enclosed child's sketch, an envelope and a photograph.",
+   "sections": [
+    {
+     "title": "Settling in, 1919–1921",
+     "brief": "Three or four letters. The family arrives in Corriwen Falls and Hendrik dreams of having his own mill. In the spring of 1921 he takes the lease on 'the old stone mill at Pellam Ford'. Greta describes the eleven looms, two of which stand idle waiting for parts, and the damp in the dye house at the north end. She signs herself 'Greta Vandermeulen' and mentions the council's 'Mr. Wexley'.",
+     "pages": 4,
+     "facts": [
+      "letters-surname-vandermeulen",
+      "letters-loom-count"
+     ]
+    },
+    {
+     "title": "The fire, March 1922",
+     "brief": "A long letter dated Thursday 16 March 1922 that describes 'the fire on Tuesday night last'. The bells woke them and Hendrik ran down in his nightshirt. The west wall fell in. Enclose a scan of a pencil sketch by her son Pieter, aged 10, showing the mill floor plan. The sketch marks the dye house at the north end with an arrow labelled 'here it started'. Greta's text does not say where the fire began.",
+     "pages": 4,
+     "facts": [
+      "letters-fire-weekday",
+      "letters-floor-sketch"
+     ]
+    },
+    {
+     "title": "Rebuilding, 1922–1923",
+     "brief": "Letters about money and worry. Pellam Mutual Fire Insurance Co. pays $11,200. Hendrik feared the council had voted to pull the mill down, 'but Mr. Wexley came by to say the vote was lost after all, and the minute was wrong'. Brick is being bought for the rebuilding.",
+     "pages": 3,
+     "facts": [
+      "letters-insurance-payout"
+     ]
+    },
+    {
+     "title": "Later years, 1924–1925",
+     "brief": "The mill is running again and the family moves house. Include a scanned envelope postmarked 1924 and addressed in Margriet's hand to 'Mrs. H. Vandermeulen, No. 4 Gallows Lane, Corriwen Falls'. The letter text gives no street address. The last letter, dated 7 June 1925, encloses a photograph captioned on the back 'Hendrik, me, Pieter & Jan before the mill, Whitsun 1925'. The photo shows a new square brick tower on the rebuilt mill. The letter text does not mention the tower.",
+     "pages": 3,
+     "facts": [
+      "letters-gallows-lane-address",
+      "letters-whitsun-photo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "newspaper",
+   "title": "The Corriwen Falls Weekly Sentinel — four issues, 1922–1925",
+   "author": "Thaddeus R. Boyle, Editor and Proprietor",
+   "date": "1922-03-17 to 1925-09-18",
+   "synopsis": "Four issues of four pages each from the town weekly, published on Fridays. The style is florid and boosterish, with dense columns, local gossip and advertisements. The paper spells the family name 'Vandermullen'.",
+   "sections": [
+    {
+     "title": "Issue of Friday 17 March 1922",
+     "brief": "The front page leads with 'DESTRUCTIVE BLAZE AT PELLAM FORD — Vandermullen Mill Gutted'. It dates the fire to 'Tuesday night, March 14'. Hose Company No. 1 fought the fire for four hours, and no lives were lost. Run a halftone picture with the caption 'Scene of Tuesday's conflagration'. The picture shows the collapsed west wall and the hand-drawn pumper of Hose Company No. 1. The text mentions neither detail. The inside pages carry church notes and advertisements.",
+     "pages": 4,
+     "facts": [
+      "newspaper-surname-vandermullen",
+      "newspaper-fire-date",
+      "newspaper-fire-engraving"
+     ]
+    },
+    {
+     "title": "Issue of Friday 24 March 1922",
+     "brief": "A Relief Fund for the idled mill hands. Print a table of subscribers and amounts, headed by Corriwen Savings Bank at $100.00 and totalling $612.40. Print a clip-out coupon form: 'I enclose $____ for the Mill Hands' Relief Fund', with blanks for name and address, to be sent to the Sentinel office on Front Street. Fill the rest with ordinary news.",
+     "pages": 4,
+     "facts": [
+      "newspaper-relief-fund",
+      "newspaper-relief-coupon"
+     ]
+    },
+    {
+     "title": "Issue of Friday 5 October 1923",
+     "brief": "The rebuilt mill reopened on Monday 1 October 1923 with fourteen looms running. Mr. Vandermullen gives a short speech. Print a table of wage rates by grade, including weavers at 42 cents an hour, spinners, carders and boys. The issue also carries farm prices and a serial story.",
+     "pages": 4,
+     "facts": [
+      "newspaper-reopening",
+      "newspaper-wage-table"
+     ]
+    },
+    {
+     "title": "Issue of Friday 18 September 1925",
+     "brief": "A notice of a public hearing on Friday 2 October 1925 at the Grange Hall about Mr. Lindqvist's survey and the proposed new street names. The editor grumbles about losing 'the old names our grandfathers knew'. Run a photograph of the new concrete bridge at Pellam Ford. Only the photo shows the date stone '1925' set in its parapet.",
+     "pages": 4,
+     "facts": [
+      "newspaper-hearing-notice",
+      "newspaper-bridge-photo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "survey",
+   "title": "Survey and Plat of the Town of Corriwen Falls, Pellam County",
+   "author": "Ezra M. Lindqvist, C.E.",
+   "date": "1926-06-30",
+   "synopsis": "A formal land survey commissioned by the council. It is precise, technical and impersonal. It includes a schedule that renames streets and places, a folded map and a schedule of lots and owners, which spells the family name 'Vandermeulen'.",
+   "sections": [
+    {
+     "title": "Surveyor's certificate and methods",
+     "brief": "Lindqvist certifies the survey and describes his chain and transit methods. He establishes Bench Mark No. 1, a chiselled cross on the stone door sill of the mill formerly called Mill No. 2, at an elevation of 412.7 feet above datum.",
+     "pages": 2,
+     "facts": [
+      "survey-benchmark"
+     ]
+    },
+    {
+     "title": "Schedule of renamed streets and places",
+     "brief": "A table with the columns Former Name, New Name and Authority. Gallows Lane becomes Elm Street. Tanner's Bottom becomes Riverside Ward. Pellam Ford becomes Mill Street Crossing. Add a few other renamings as filler. A short note explains that the council adopted the schedule after the public hearing of October 1925.",
+     "pages": 2,
+     "facts": [
+      "survey-rename-elm",
+      "survey-rename-riverside",
+      "survey-rename-mill-street"
+     ]
+    },
+    {
+     "title": "Folded plat map",
+     "brief": "A scan of a large hand-drawn map spread over three pages. The mill is labelled 'Corriwen Woolen Co. — Bldg. B (formerly Mill No. 2)'. The north end shows a cross-hatched footprint marked 'burnt ruin 1922, not rebuilt'. Neither label appears anywhere in the survey's text. The map also has a scale bar, a north arrow and the new street names.",
+     "pages": 3,
+     "facts": [
+      "survey-map-mill-label",
+      "survey-map-ruin-hatch"
+     ]
+    },
+    {
+     "title": "Schedule of lots and owners",
+     "brief": "A table of lots with lot number, area, owner and street. Lot 17, Elm Street, covers 1.84 acres and is owned by H. Vandermeulen. Add the remaining lots as filler.",
+     "pages": 3,
+     "facts": [
+      "survey-lot-17"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "minutes-lease-rent",
+   "doc": "minutes",
+   "statement": "On 14 February 1921, Mill No. 2 at Pellam Ford was leased to Hendrik Vandermolen for five years at $240 a year, payable quarterly.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "minutes-surname-vandermolen",
+   "doc": "minutes",
+   "statement": "The council minutes spell the lessee's surname 'Vandermolen'.",
+   "where": "text",
+   "conflicts_with": [
+    "letters-surname-vandermeulen",
+    "newspaper-surname-vandermullen"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "minutes-fire-date",
+   "doc": "minutes",
+   "statement": "The minutes of 10 April 1922 date the Mill No. 2 fire to Saturday 11 March 1922.",
+   "where": "text",
+   "conflicts_with": [
+    "newspaper-fire-date",
+    "letters-fire-weekday"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "minutes-fire-loss",
+   "doc": "minutes",
+   "statement": "The council's loss table estimates the fire damage at $18,500 in total.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "minutes-condemn-motion",
+   "doc": "minutes",
+   "statement": "The typed minutes record Pruett's motion to condemn and remove the burned mill as 'Carried, four to three.'",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "minutes-margin-note",
+   "doc": "minutes",
+   "statement": "A pencil margin note reads 'LOST 3–4 — clerk's error, Harker voted nay. Corr. 9 May '22, J.T.W.', showing that the condemnation motion failed.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": [
+    "minutes-condemn-motion"
+   ]
+  },
+  {
+   "id": "minutes-flame-ordinance",
+   "doc": "minutes",
+   "statement": "Ordinance No. 31 (1923) bans open flame within fifty feet of any picker room or wool store, with a fine of up to $25 for each offence.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "minutes-hydrant-table",
+   "doc": "minutes",
+   "statement": "In 1923 the town had 14 fire hydrants, and only one of them was in Tanner's Bottom.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "minutes-survey-commission",
+   "doc": "minutes",
+   "statement": "On 8 December 1924, Ezra M. Lindqvist, C.E., was engaged to survey the town for $375.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "minutes-tanners-bottom",
+   "doc": "minutes",
+   "statement": "Residents of Tanner's Bottom petitioned the council in 1924 about flooding below the mill race.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "letters-surname-vandermeulen",
+   "doc": "letters",
+   "statement": "Greta signs her letters 'Greta Vandermeulen'.",
+   "where": "text",
+   "conflicts_with": [
+    "minutes-surname-vandermolen",
+    "newspaper-surname-vandermullen"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "letters-loom-count",
+   "doc": "letters",
+   "statement": "In 1921 the mill had eleven looms, two of which stood idle waiting for parts.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "letters-fire-weekday",
+   "doc": "letters",
+   "statement": "Greta's letter of Thursday 16 March 1922 describes 'the fire on Tuesday night last', which points to 14 March.",
+   "where": "text",
+   "conflicts_with": [
+    "minutes-fire-date"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "letters-floor-sketch",
+   "doc": "letters",
+   "statement": "Pieter's pencil floor plan marks the north-end dye house with 'here it started'.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "letters-insurance-payout",
+   "doc": "letters",
+   "statement": "Pellam Mutual Fire Insurance Co. paid the family $11,200 after the fire.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "letters-gallows-lane-address",
+   "doc": "letters",
+   "statement": "A 1924 envelope is addressed to Mrs. H. Vandermeulen, No. 4 Gallows Lane, Corriwen Falls.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "letters-whitsun-photo",
+   "doc": "letters",
+   "statement": "The Whitsun 1925 photograph of Hendrik, Greta, Pieter and Jan shows a new square brick tower on the rebuilt mill.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "newspaper-surname-vandermullen",
+   "doc": "newspaper",
+   "statement": "The Sentinel spells the family name 'Vandermullen'.",
+   "where": "text",
+   "conflicts_with": [
+    "minutes-surname-vandermolen",
+    "letters-surname-vandermeulen"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "newspaper-fire-date",
+   "doc": "newspaper",
+   "statement": "The Sentinel of 17 March 1922 dates the fire to 'Tuesday night, March 14'.",
+   "where": "text",
+   "conflicts_with": [
+    "minutes-fire-date"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "newspaper-fire-engraving",
+   "doc": "newspaper",
+   "statement": "The halftone picture of the fire shows the collapsed west wall and the hand-drawn pumper of Hose Company No. 1.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "newspaper-relief-fund",
+   "doc": "newspaper",
+   "statement": "The Mill Hands' Relief Fund reached $612.40, and Corriwen Savings Bank gave the most at $100.00.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "newspaper-relief-coupon",
+   "doc": "newspaper",
+   "statement": "A clip-out coupon asked readers to send donations to the Sentinel office on Front Street.",
+   "where": "form",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "newspaper-reopening",
+   "doc": "newspaper",
+   "statement": "The rebuilt mill reopened on Monday 1 October 1923 with fourteen looms.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": [
+    "letters-loom-count"
+   ]
+  },
+  {
+   "id": "newspaper-wage-table",
+   "doc": "newspaper",
+   "statement": "In 1923, weavers at the reopened mill were paid 42 cents an hour.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "newspaper-hearing-notice",
+   "doc": "newspaper",
+   "statement": "A public hearing on the survey and the new street names was set for Friday 2 October 1925 at the Grange Hall.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "newspaper-bridge-photo",
+   "doc": "newspaper",
+   "statement": "The photo of the new concrete bridge at Pellam Ford shows a date stone reading '1925' in its parapet.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "survey-benchmark",
+   "doc": "survey",
+   "statement": "Bench Mark No. 1 is a chiselled cross on the mill's stone door sill, at an elevation of 412.7 feet above datum.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "survey-rename-elm",
+   "doc": "survey",
+   "statement": "The 1926 survey renames Gallows Lane as Elm Street.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": [
+    "letters-gallows-lane-address"
+   ]
+  },
+  {
+   "id": "survey-rename-riverside",
+   "doc": "survey",
+   "statement": "The 1926 survey renames Tanner's Bottom as Riverside Ward.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": [
+    "minutes-tanners-bottom"
+   ]
+  },
+  {
+   "id": "survey-rename-mill-street",
+   "doc": "survey",
+   "statement": "The 1926 survey renames Pellam Ford as Mill Street Crossing.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "survey-map-mill-label",
+   "doc": "survey",
+   "statement": "The plat map labels the mill 'Corriwen Woolen Co. — Bldg. B (formerly Mill No. 2)'.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "survey-map-ruin-hatch",
+   "doc": "survey",
+   "statement": "The plat map cross-hatches the north end of the mill as 'burnt ruin 1922, not rebuilt'.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "survey-lot-17",
+   "doc": "survey",
+   "statement": "Lot 17 on Elm Street covers 1.84 acres and is owned by H. Vandermeulen.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  }
+ ]
+}

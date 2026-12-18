@@ -1,0 +1,544 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Mettrix PX-416 Industrial Pressure Transmitter",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Stainless steel pressure transmitter. Thin-film sensing element. Compact all-welded housing. For hydraulics, pneumatics, pumps, compressors and general machine building.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "PX-416 with G1/4 process port and M12 connector",
+   "text": "Studio product photo on a plain light-grey background, three-quarter view. A slim cylindrical stainless steel pressure transmitter stands upright, hex wrench flats at the lower third, a G1/4 male threaded port at the bottom, and a round M12 four-pin plug connector at the top. A laser-etched label band is visible on the housing. Soft shadow beneath. Thin leader lines point to the main features.",
+   "items": [
+    "M12 connector",
+    "Laser-marked type label",
+    "Hex AF 27",
+    "Welded stainless housing",
+    "G1/4 process port"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Features",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Five standard ranges, 0–6 bar to 0–40 bar",
+    "Gauge pressure reference, vented via internal breather",
+    "Wetted parts: 1.4404 (316L) stainless steel, no internal elastomer seals",
+    "Welded sensing cell, no O-ring in the media path",
+    "Fully potted electronics, resistant to shock and vibration",
+    "Reverse-polarity, short-circuit and overvoltage protection",
+    "Compact M12 × 1 connector, 4-pin, A-coded",
+    "Factory-set zero and span, no user adjustment needed",
+    "CE marked; EMC to EN 61326-1 for industrial environments",
+    "RoHS compliant"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Typical applications",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Hydraulic power units and presses",
+    "Compressed-air stations and filtration",
+    "Pump control and dry-run protection",
+    "Process water and cooling circuits",
+    "Mobile and stationary machinery"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Ordering code",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Build the type designation from the four fields below, separated by hyphens. Fields are read left to right: series, range, pressure port, output signal.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Ordering code breakdown",
+   "text": "Not every combination is stocked. Non-standard ranges, ports and cable versions on request, minimum order quantity applies. Example: PX-416-016-G-A4 = 0–16 bar gauge, G1/4 port, 4–20 mA 2-wire output.",
+   "items": [],
+   "rows": [
+    [
+     "Field",
+     "Code",
+     "Meaning",
+     "Remark"
+    ],
+    [
+     "Series",
+     "PX-416",
+     "Industrial transmitter, stainless steel",
+     "Fixed"
+    ],
+    [
+     "Range",
+     "006",
+     "0–6 bar",
+     "Gauge"
+    ],
+    [
+     "Range",
+     "010",
+     "0–10 bar",
+     "Gauge"
+    ],
+    [
+     "Range",
+     "016",
+     "0–16 bar",
+     "Gauge"
+    ],
+    [
+     "Range",
+     "025",
+     "0–25 bar",
+     "Gauge"
+    ],
+    [
+     "Range",
+     "040",
+     "0–40 bar",
+     "Gauge"
+    ],
+    [
+     "Port",
+     "G",
+     "G1/4 male, EN ISO 1179-2 (DIN 3852-E)",
+     "Sealing by FKM ring, supplied"
+    ],
+    [
+     "Port",
+     "N",
+     "1/4-18 NPT male",
+     "Thread sealant by user"
+    ],
+    [
+     "Output",
+     "A4",
+     "4–20 mA, 2-wire",
+     "Supply from loop"
+    ],
+    [
+     "Output",
+     "V3",
+     "0–10 V, 3-wire",
+     "Separate supply input"
+    ]
+   ],
+   "facts": [
+    "sensor-ordering-code"
+   ]
+  },
+  {
+   "type": "aside",
+   "title": "Note on port codes",
+   "text": "Code G has a sealing face and takes the supplied flat ring. Do not combine it with tapered-thread sealing compounds.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Accessories",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Accessories and spare parts",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "Order no.",
+     "Description",
+     "Qty"
+    ],
+    [
+     "ZB-M12-4S-5",
+     "M12 female cable connector, straight, 5 m PUR cable, 4 × 0.34 mm²",
+     "1"
+    ],
+    [
+     "ZB-M12-4W-5",
+     "M12 female cable connector, angled, 5 m PUR cable, 4 × 0.34 mm²",
+     "1"
+    ],
+    [
+     "ZB-DR-14-F",
+     "FKM sealing ring 14 × 20 × 1.5 mm for G1/4",
+     "10"
+    ],
+    [
+     "ZB-DR-14-C",
+     "Copper sealing ring 14 × 18 × 1.5 mm for G1/4",
+     "10"
+    ],
+    [
+     "ZB-DMP-01",
+     "Pulsation damper, stainless steel, G1/4 female to G1/4 male",
+     "1"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Electrical and Performance Specifications",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "All data at 23 °C ambient, nominal supply and vertical mounting unless noted. Percentages refer to full scale (FS) span.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Accuracy and dynamics",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Performance",
+   "text": "BFSL: best-fit straight line, includes non-linearity, hysteresis and repeatability.",
+   "items": [],
+   "rows": [
+    [
+     "Parameter",
+     "Value",
+     "Condition"
+    ],
+    [
+     "Accuracy",
+     "±0.25 % FS BFSL",
+     "23 °C, per IEC 61298-2"
+    ],
+    [
+     "Response time",
+     "< 2 ms",
+     "10–90 % of span"
+    ],
+    [
+     "Non-linearity",
+     "≤ ±0.2 % FS",
+     "BFSL"
+    ],
+    [
+     "Hysteresis and repeatability",
+     "≤ ±0.05 % FS",
+     "Combined"
+    ],
+    [
+     "Turn-on time",
+     "≤ 50 ms",
+     "After supply applied"
+    ],
+    [
+     "Long-term drift",
+     "≤ ±0.1 % FS / year",
+     "Reference conditions"
+    ],
+    [
+     "Thermal error, zero",
+     "≤ ±0.02 % FS / K",
+     "Typical, compensated range"
+    ],
+    [
+     "Thermal error, span",
+     "≤ ±0.02 % FS / K",
+     "Typical, compensated range"
+    ],
+    [
+     "Compensated temperature range",
+     "0 to +80 °C",
+     ""
+    ]
+   ],
+   "facts": [
+    "sensor-accuracy"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Supply and output",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Electrical data",
+   "text": "Vs is the voltage at the transmitter terminals. Load includes cable resistance. Output limits per NAMUR NE 43 style: 3.8 mA to 20.5 mA in normal operation.",
+   "items": [],
+   "rows": [
+    [
+     "Parameter",
+     "A4 version, 4–20 mA",
+     "V3 version, 0–10 V"
+    ],
+    [
+     "Supply voltage",
+     "10–30 V DC",
+     "15–30 V DC"
+    ],
+    [
+     "Max load resistance",
+     "(Vs − 10 V)/0.02 A",
+     "Load ≥ 10 kΩ"
+    ],
+    [
+     "Current consumption",
+     "Signal current, max. 25 mA",
+     "≤ 8 mA"
+    ],
+    [
+     "Output wires",
+     "2",
+     "3"
+    ],
+    [
+     "Residual ripple of supply",
+     "≤ 5 % Vss",
+     "≤ 5 % Vss"
+    ],
+    [
+     "Reverse polarity",
+     "Protected",
+     "Protected"
+    ],
+    [
+     "Short-circuit",
+     "Permanent",
+     "Permanent"
+    ],
+    [
+     "Insulation resistance",
+     "> 100 MΩ at 50 V DC",
+     "> 100 MΩ at 50 V DC"
+    ],
+    [
+     "Dielectric strength",
+     "500 V AC, 50 Hz, 1 min",
+     "500 V AC, 50 Hz, 1 min"
+    ]
+   ],
+   "facts": [
+    "sensor-supply-voltage"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Pressure limits",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Overpressure and range data",
+   "text": "Exceeding the burst pressure may destroy the diaphragm and cause loss of media. Fit a pressure relief device where surges may be expected.",
+   "items": [],
+   "rows": [
+    [
+     "Parameter",
+     "Value",
+     "Remark"
+    ],
+    [
+     "Proof pressure",
+     "2 x FS",
+     "Ranges up to 40 bar"
+    ],
+    [
+     "Burst pressure",
+     "4 x FS",
+     "Ranges up to 40 bar"
+    ],
+    [
+     "Vacuum",
+     "Not specified",
+     "Gauge version only"
+    ],
+    [
+     "Pressure cycles, 0 to FS",
+     "> 100 million",
+     "At 25 °C"
+    ],
+    [
+     "Pressure reference",
+     "Vented gauge",
+     "Breather inside housing"
+    ]
+   ],
+   "facts": [
+    "sensor-overpressure"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Environmental conditions",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Operating environment",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "Parameter",
+     "Value"
+    ],
+    [
+     "Operating temperature",
+     "−25 to +85 °C"
+    ],
+    [
+     "Medium temperature",
+     "−25 to +100 °C"
+    ],
+    [
+     "Storage temperature",
+     "−40 to +100 °C"
+    ],
+    [
+     "Ingress protection",
+     "IP67 with mated M12 connector"
+    ],
+    [
+     "Vibration",
+     "20 g, 10–2000 Hz, per IEC 60068-2-6"
+    ],
+    [
+     "Shock",
+     "100 g, 11 ms, per IEC 60068-2-27"
+    ],
+    [
+     "Humidity",
+     "Up to 100 % rH, condensing"
+    ],
+    [
+     "EMC emission",
+     "EN 61326-1, class B"
+    ],
+    [
+     "EMC immunity",
+     "EN 61326-1, industrial"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Materials and mass",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Materials",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "Part",
+     "Material"
+    ],
+    [
+     "Housing",
+     "Stainless steel 1.4404 (316L)"
+    ],
+    [
+     "Pressure port",
+     "Stainless steel 1.4404 (316L)"
+    ],
+    [
+     "Diaphragm",
+     "Stainless steel 1.4435, welded"
+    ],
+    [
+     "Connector body",
+     "Stainless steel, PA66 insert"
+    ],
+    [
+     "Sealing ring (supplied)",
+     "FKM"
+    ],
+    [
+     "Mass",
+     "Approx. 85 g"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Suitable media",
+   "text": "Gases and liquids compatible with 1.4404 stainless steel and FKM. Not intended for oxygen service without special cleaning, or for media that crystallise or harden in the port.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

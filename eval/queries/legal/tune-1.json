@@ -1,0 +1,445 @@
+{
+ "queries": [
+  {
+   "query": "tallypay held my payout how do they tell me why",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "terms-hold-notice"
+   ],
+   "answer": "Tallypay must email you about a payout hold within 2 Business Days. The email gives a reason code, for example R-04 (refund rate) or R-07 (identity check).",
+   "id": "legal-tune-1-01"
+  },
+  {
+   "query": "free mediation for complaints with neighbours how long does it take",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "hb-mediation"
+   ],
+   "answer": "The residents' handbook §§7.3–7.4 says free mediation is offered within 21 days of receiving your written complaint. Sessions usually last about an hour.",
+   "id": "legal-tune-1-02",
+   "proof": [
+    "Within 21 days of receiving your complaint, the committee will offer free mediation led by trained volunteers from among our neighbours.",
+    "Sessions usually last about an hour and take place in the community room, with chairs in a circle and the kettle already on."
+   ]
+  },
+  {
+   "query": "what counts as sudden and accidental in my insurance",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "ins-def-sudden"
+   ],
+   "answer": "Under Definition 7 of the Larkspur policy, 'sudden and accidental' damage has to start abruptly and be discovered within 72 hours of starting.",
+   "id": "legal-tune-1-03"
+  },
+  {
+   "query": "customer disputed a card payment what does tallypay charge me",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "terms-chargeback-fee"
+   ],
+   "answer": "Each chargeback costs $15 plus the disputed amount. You have 7 days to upload your evidence.",
+   "id": "legal-tune-1-04"
+  },
+  {
+   "query": "how many days do i get to fix it if shop landlord says im in default",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "shop-cure-period"
+   ],
+   "answer": "Shop lease §18.1 allows 15 days after written notice for monetary defaults and 30 for other breaches. Longer repairs may qualify for extra time if begun within 30 days and pursued continuously, except for damage risks or Article 12 defaults. Section 18.2 lists defaults with no cure period.",
+   "id": "legal-tune-1-05",
+   "proof": [
+    "the failure continues for fifteen (15) days after written notice from the Landlord",
+    "the failure continues for thirty (30) days after written notice from the Landlord specifying the failure",
+    "Where a Non-Monetary Default cannot reasonably be cured within thirty days, the Tenant must have begun the cure within that period and must pursue it continuously",
+    "The following are Events of Default without any requirement of notice or cure period"
+   ]
+  },
+  {
+   "query": "corvel st common area charges what % do i pay",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "shop-cam-share"
+   ],
+   "answer": "Article 6 sets your share of common area costs at 11.5%, billed every quarter.",
+   "id": "legal-tune-1-06"
+  },
+  {
+   "query": "tallypay fee per tap card in store",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "terms-fees"
+   ],
+   "answer": "Card-present sales cost 2.7% + $0.25 each. Keyed or online payments cost 3.4% + $0.30, and instant payouts cost 1.5%.",
+   "id": "legal-tune-1-07"
+  },
+  {
+   "query": "how much is shop stock covered if i keep it at my flat",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "ins-home-business-limit"
+   ],
+   "answer": "Business property kept at the flat (Location 1) is covered only up to $2,500.",
+   "id": "legal-tune-1-08"
+  },
+  {
+   "query": "which bank is my deposit sitting in, account number",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "amend-deposit-account"
+   ],
+   "answer": "Under Amendment No. 1 (new Section 5.2), the deposit is held in a separate account at Fenwick Mutual Savings. The account number ends in 4471.",
+   "id": "legal-tune-1-09"
+  },
+  {
+   "query": "quiet hours on a saturday night linnet st",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "hb-quiet-hours"
+   ],
+   "answer": "On Friday and Saturday nights, quiet hours run from 23:00 to 08:00. From Sunday to Thursday they run 22:00–07:00.",
+   "id": "legal-tune-1-10"
+  },
+  {
+   "query": "where's the arbitration opt out address",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "terms-arbitration"
+   ],
+   "answer": "It's in the Tallypay Merchant Terms of Service v4.2. To opt out, send a letter within 30 days to Tallypay Inc., Attn: Arbitration Opt-Out, 500 Ferrous Avenue, Suite 12, Kestrel Bay.",
+   "id": "legal-tune-1-11"
+  },
+  {
+   "query": "which doc says i cant keep boxes on the balcony",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "hb-balcony"
+   ],
+   "answer": "The Linnet Street Residents' Association Handbook (2025). It bans storing boxes, furniture or goods on balconies, laundry showing above the railing, and barbecues.",
+   "id": "legal-tune-1-12"
+  },
+  {
+   "query": "when does the flat lease end, is it month to month now",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "lease-term"
+   ],
+   "answer": "Residential Lease §§2.1 and 2.3 sets the fixed term from 1 September 2024 through 31 August 2025, followed automatically by a monthly tenancy unless terminated. You'll need to establish whether it was terminated.",
+   "id": "legal-tune-1-13",
+   "proof": [
+    "beginning on 1 September 2024 and ending on 31 August 2025, both dates inclusive, and shall thereafter run from month to month unless brought to an end in accordance with this Agreement.",
+    "Neither party need sign a fresh letting agreement for the monthly tenancy to take effect."
+   ]
+  },
+  {
+   "query": "landlords official address for sending letters harrowgate",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "lease-parties"
+   ],
+   "answer": "The Residential Lease (12 August 2024) gives Harrowgate's registered office as 9 Quarry Row, Brackenford. Amendments 1 and 2 (10 March and 4 August 2025) give its principal office as 740 Halcyon Avenue, Suite 310, Alderbrook. Lease §15 directs notices to the Property Manager at the Section 1 address, which is missing. The documents don't establish which address to use.",
+   "id": "legal-tune-1-14",
+   "proof": [
+    "Harrowgate Residential LLC, whose registered office is at 9 Quarry Row, Brackenford",
+    "A notice to the Landlord should be marked for the attention of the Property Manager.",
+    "having its principal office at 740 Halcyon Avenue, Suite 310, Alderbrook",
+    "Either party may give the other a new address for notices by written notice delivered in the same manner."
+   ]
+  },
+  {
+   "query": "where is the water shut off in my flat",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "lease-shutoff-valve"
+   ],
+   "answer": "The Schedule B floor plan in the lease marks the main water shutoff valve with a blue triangle. It's in the hall cupboard beside the bathroom door.",
+   "id": "legal-tune-1-15"
+  },
+  {
+   "query": "was the kitchen counter scratch already there when i moved in",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "lease-movein-scratch"
+   ],
+   "answer": "Yes. Move-in photo Figure 9-1 shows a circled 20 cm scratch on the kitchen counter that was there at move-in.",
+   "id": "legal-tune-1-16"
+  },
+  {
+   "query": "which parking spot is mine P-7?",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "amend-parking-space"
+   ],
+   "answer": "It's P-17, not P-7. The Exhibit P map in Amendment No. 2 shows it shaded in the rear row beside the bin enclosure.",
+   "id": "legal-tune-1-17"
+  },
+  {
+   "query": "bins where do they go and what day",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "hb-bin-map"
+   ],
+   "answer": "Figure 4 in the handbook shows the bin store behind Gate C in the courtyard. Collection is Thursday before 07:00.",
+   "id": "legal-tune-1-18"
+  },
+  {
+   "query": "roof leaking over the shop, who pays to fix it and will insurance cover it",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "shop-def-structural",
+    "shop-roof-responsibility",
+    "ins-water-exclusion",
+    "ins-endorse-water"
+   ],
+   "answer": "Shop lease §§9.1–9.5 assigns structural roof repairs to the landlord, subject to exceptions including tenant-caused damage, and roof covering repairs to the tenant. Larkspur endorsement LM-WB-04 §§1–2 excludes building repairs but covers insured property damaged by rain entering through prior windstorm or hail damage, with a $10,000 sublimit and $1,000 deductible. Continuous seepage and wear-related leaks remain excluded. You'll need to establish what failed and why.",
+   "id": "legal-tune-1-19",
+   "proof": [
+    "including the foundations, the load-bearing walls and columns, the floor slab, and the roof deck and supporting framework of the Building.",
+    "the Tenant's obligation under this Section 9.2 includes the Roof Covering above the Premises, being the membrane, flashings, upstands, drainage outlets, gutters, sealants, coatings and surface finishes",
+    "No insurance on the building is granted by this endorsement.",
+    "or by rain entering the building through a part of the roof first damaged by windstorm or hail."
+   ]
+  },
+  {
+   "query": "tallypay keeping back a chunk of my sales, how much can they hold and when do i get it back",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "terms-def-reserve",
+    "terms-payout-timeline"
+   ],
+   "answer": "Tallypay Terms v4.2 (1 June 2025) §1.2 allows up to 25% of the last 90 days' processed volume. Figure 3-1 shows equal thirds released on days 30, 60 and 90, less offsets. After termination, §1.2 says up to 120 days after closure, §3.5 says until exposure ends, and §5.5 says up to 180 days after the final sale. You'll need to resolve which timing applies.",
+   "id": "legal-tune-1-20",
+   "proof": [
+    "a Reserve can equal up to 25% of your last 90 days of Processed Volume and can be held for up to 120 days after your account closes",
+    "Day 30: 1/3 Released (First Equal Part) | Day 60: 1/3 Released (Second Equal Part) | Day 90: 1/3 Released (Final Equal Part)",
+    "until post-termination exposure to refunds, Card Network fines, and Section 4 disputes ends.",
+    "we may hold remaining funds in a Reserve under Section 3 for up to 180 days after your final card sale before paying out any net balance."
+   ]
+  },
+  {
+   "query": "pipe burst at the shop what do i do for the claim and deadlines",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "ins-claim-notice",
+    "ins-claims-flowchart",
+    "ins-endorse-water"
+   ],
+   "answer": "Larkspur §V and Figure V-1 require notice within 30 days of discovery and signed proof within 60 days. Protect and photograph the property, keep damaged items until the adjuster's visit and record expenses. LM-WB-04 §6 asks where water escaped and when it was stopped, if known. Section II.3(k) also covers burst pipes, and LM-WB-04 §5 provides separate treatment for independently covered losses. You'll need to establish which coverage applies.",
+   "id": "legal-tune-1-21",
+   "proof": [
+    "Give us notice of the loss within 30 days after you discover it and send us a signed proof of loss within 60 days after you discover it.",
+    "Report | Protect property | Do NOT throw away damaged items until adjuster visit | Photograph | Adjuster visit | Settlement",
+    "include, so far as known, the place at which the water entered or escaped and the date and approximate hour at which the supply was shut off or the entry of water was stopped.",
+    "If part of a claim is payable under Coverage A independently of this endorsement, that part shall be adjusted under the provisions ordinarily applicable to it."
+   ]
+  },
+  {
+   "query": "is my insurance enough for what the shop lease says i need",
+   "before": [],
+   "type": "comparison",
+   "hard": true,
+   "facts": [
+    "shop-insurance-required",
+    "ins-declarations"
+   ],
+   "answer": "Shop lease §12.1 (15 February 2024) requires at least $50,000 contents and stock cover and $1,000,000 public liability per occurrence, with the landlord as an additional insured on liability. The summary says $2,000,000 liability but expressly gives the Articles precedence. Larkspur's declarations (20 March 2025) show $40,000 shop business property cover, no additional insured and no liability cover listed. You'll need to assess compliance.",
+   "id": "legal-tune-1-22",
+   "proof": [
+    "Insurance | Tenant's public liability cover of not less than $2,000,000 per occurrence | Article 12",
+    "If anything in this Summary differs from or is inconsistent with the Articles or the Exhibits, the Articles and the Exhibits control.",
+    "in an amount of not less than $50,000; and (b) commercial public liability insurance covering bodily injury, death and property damage arising out of the Tenant's use or occupation of the Premises, in an amount of not less than $1,000,000",
+    "Location 2 — Coverage A, business property limit = $40,000"
+   ]
+  },
+  {
+   "query": "who's faster on repairs, flat landlord or shop landlord",
+   "before": [],
+   "type": "comparison",
+   "hard": true,
+   "facts": [
+    "lease-repair-request",
+    "shop-repair-start"
+   ],
+   "answer": "Residential Lease §§9.1–9.2 (12 August 2024) requires completion within 24 hours of emergency notice or 14 calendar days of a written non-urgent request. Shop lease §9.4 (15 February 2024) requires structural repairs to start within 10 Business Days of written notice and proceed with reasonable diligence, without a fixed completion deadline. You'll need to judge which is faster.",
+   "id": "legal-tune-1-23",
+   "proof": [
+    "The Landlord shall complete emergency repairs, including repairs for loss of heat, flooding or a gas leak, within 24 hours of receiving notice of the emergency.",
+    "The Landlord shall complete repairs to non-urgent items within 14 days of receipt of the Tenant’s written request under Section 9.1.",
+    "For an emergency the Tenant shall also telephone the duty manager at the number posted inside the main entrance.",
+    "the Landlord shall commence the repair of that defect within ten (10) Business Days after receipt of the notice and shall thereafter proceed with reasonable diligence."
+   ]
+  },
+  {
+   "query": "residents committee says i cant have clients over but my lease says i can??",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "lease-home-occupation",
+    "hb-no-business-visitors"
+   ],
+   "answer": "The handbook (15 January 2025), introduction and Rule 6.3, claims universal application and bans business visitors. Residential Lease §14.2 (12 August 2024) permits up to five client visits weekly by appointment, 9:00–19:00, with no signage. Section 14.3 says the lease controls conflicting building rules given by the landlord. You'll need to determine whether that provision applies to the handbook.",
+   "id": "legal-tune-1-24",
+   "proof": [
+    "Please note that these rules apply to every resident regardless of the terms of individual tenancy agreements.",
+    "No resident may receive customers, clients or business visitors at their unit.",
+    "The Tenant may receive business clients by appointment for up to five visits a week, between 9:00 and 19:00.",
+    "The Tenant shall also observe the reasonable building rules given to the Tenant by the Landlord from time to time. If a building rule conflicts with a provision of this Lease, this Lease controls to the extent of the conflict."
+   ]
+  },
+  {
+   "query": "rent is 1350 in my lease why are they charging more",
+   "before": [],
+   "type": "contradiction",
+   "hard": false,
+   "facts": [
+    "lease-rent",
+    "amend-rent-increase"
+   ],
+   "answer": "The original Section 3.1 set the rent at $1,350. Amendment No. 2 changed Section 3.1 to $1,410 a month from 1 September 2025, so $1,410 is the current rent.",
+   "id": "legal-tune-1-25"
+  },
+  {
+   "query": "rundown of the residents handbook rules",
+   "before": [],
+   "type": "overview",
+   "hard": false,
+   "facts": [
+    "hb-quiet-hours",
+    "hb-no-business-visitors",
+    "hb-bin-map",
+    "hb-visitor-parking",
+    "hb-balcony",
+    "hb-mediation"
+   ],
+   "answer": "Quiet hours are 22:00–07:00, or 23:00–08:00 at weekends. Rule 6.3 bans business visitors. Bins go behind Gate C, collected Thursday before 07:00, and visitor bays V1–V4 have a 3-hour limit. Nothing may be stored on balconies, and no barbecues. Complaints go in writing to the Secretary, with free mediation within 21 days.",
+   "id": "legal-tune-1-26"
+  },
+  {
+   "query": "how much notice does landlord need before coming into the flat",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [],
+   "answer": "Residential Lease §9.3 requires the notice prescribed by law for inspection, measurement or repair. Emergency entry without prior notice is permitted to the extent allowed by law. No specific notice period is stated.",
+   "id": "legal-tune-1-27",
+   "proof": [
+    "The Tenant shall give the Landlord and persons engaged by the Landlord access to the Premises for inspection, measurement and repair on the notice required by law.",
+    "In an emergency the Landlord may enter without prior notice to the extent permitted by law."
+   ]
+  },
+  {
+   "query": "am i allowed a cat in 4b",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "The documents don't say whether cats are allowed. Residential Lease §9.3 requires animals to be secured away from repair work, and handbook §4 mentions pet litter disposal. Neither establishes permission.",
+   "id": "legal-tune-1-28",
+   "proof": [
+    "see that any animal is secured away from the work.",
+    "Nappies, pet litter and broken crockery belong here."
+   ]
+  },
+  {
+   "query": "can i break the corvel st lease early",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [],
+   "answer": "Shop lease §12.7 allows either party to terminate within 30 days of the landlord's architect certifying that restoration cannot reasonably be completed within 180 days following casualty damage that makes the premises wholly unfit for business. No general tenant break right is shown. You'll need to determine whether the stated conditions apply.",
+   "id": "legal-tune-1-29",
+   "proof": [
+    "If the damage renders the Premises wholly unfit for the Tenant's business and the Landlord's architect certifies that restoration cannot reasonably be completed within one hundred and eighty (180) days",
+    "either party may terminate this Lease by notice given within thirty (30) days after the certificate."
+   ]
+  },
+  {
+   "query": "does larkspur pay lost income if i have to close the shop",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [],
+   "answer": "No. Larkspur policy §IV.8 expressly excludes lost income, profit and wages paid during closure. Endorsement LM-WB-04 §3 also excludes lost sales.",
+   "id": "legal-tune-1-30",
+   "proof": [
+    "We do not pay for loss of use, loss of income or profit, loss of a market, delay in completing an order or a penalty due under a contract.",
+    "We do not pay rent on substitute premises, the cost of hiring replacement equipment or wages paid while the shop is closed.",
+    "The insurance granted here does not extend to loss of sales, delay in filling orders, loss of use of equipment or a reduction in the rental value of the premises."
+   ]
+  },
+  {
+   "query": "where's the drain on it",
+   "before": [
+    "corvel roof plan which bit is above my unit"
+   ],
+   "type": "follow-up",
+   "hard": false,
+   "facts": [
+    "shop-roof-zone"
+   ],
+   "answer": "Exhibit B of the shop lease hatches the roof above Unit 3 as Zone R-3. Roof drain D-2 is at its north-east corner.",
+   "id": "legal-tune-1-31"
+  },
+  {
+   "query": "and how fast do they have to give it back when i leave",
+   "before": [
+    "whats my deposit now, still 2400?"
+   ],
+   "type": "follow-up",
+   "hard": true,
+   "facts": [
+    "amend-deposit-return",
+    "amend-deposit-amount"
+   ],
+   "answer": "Amendment No. 1 §5.3 requires return of the $1,800 deposit, less lawful deductions, within 21 days after you vacate, surrender possession and return all keys and access devices. Any deductions require an itemized statement and dated photographs within the same period.",
+   "id": "legal-tune-1-32",
+   "proof": [
+    "Within twenty-one (21) days after Tenant vacates and surrenders possession of the Premises and delivers all keys and access devices to Landlord",
+    "Any deduction must be accompanied within that same twenty-one (21) day period by an itemized written statement of each charge together with dated photographs substantiating every claimed defect or repair."
+   ]
+  }
+ ]
+}

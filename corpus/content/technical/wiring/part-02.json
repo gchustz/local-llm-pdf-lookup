@@ -1,0 +1,150 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Lathe Supply and Emergency Stop",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "DRAWING NO.: FES-2024-041-04",
+    "SITE: HARBOUR ROAD WORKSHOP, BAY 3",
+    "MACHINE: BRAMWELL MACHINERY BL-320V CENTRE LATHE (1.5 KW, 230 V 1-PH)",
+    "SUPPLY ORIGIN: DISTRIBUTION BOARD DB-W1, WAY 4L",
+    "DRAWN BY: DANA FERROW, FERROW ELECTRICAL SERVICES LTD",
+    "DATE: 2024-06-03",
+    "ISSUE: REV 0 — AS INSTALLED"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "DRAWING TITLE BLOCK — LATHE CIRCUIT",
+   "type": "record"
+  },
+  {
+   "facts": [
+    "wiring-lathe-estop-colours"
+   ],
+   "items": [
+    "DB-W1 WAY 4L — 230 V AC 50 HZ 1-PH",
+    "16 A TYPE C MCB (KCB-C16)",
+    "IS-L1: 20 A DP LOCKABLE ISOLATOR",
+    "W401A / W401B: 3C 2.5 MM2",
+    "BROWN (L)",
+    "BLUE (N)",
+    "GREEN-YELLOW (PE)",
+    "BL-320V LATHE HEADSTOCK CABINET",
+    "X1: L | N | PE",
+    "T1: 230/24 V AC",
+    "ES-INT1: INTERNAL E-STOP (NC)",
+    "X2: 11 | 12",
+    "FACTORY LINK REMOVED",
+    "W402: 2 x RED CORES",
+    "RED TO TERM 11",
+    "RED TO TERM 12",
+    "ES-EXT1: WALL E-STOP (NC, TERM 1–2)",
+    "KM1: MAIN CONTACTOR COIL"
+   ],
+   "rows": [],
+   "text": "Technical electrical wiring schematic in crisp CAD linework on a white background, split into mains power (left) and emergency stop control (right). Left: dashed box DB-W1 WAY 4L contains a 16 A Type C MCB (KCB-C16), neutral bar N and earth bar PE. Three solid coloured conductors run downward through double-pole lockable rotary isolator IS-L1 (20 A DP) to terminal strip X1 inside dashed box BL-320V LATHE HEADSTOCK CABINET: a brown conductor to terminal L, a blue conductor to terminal N, and a green-yellow striped conductor to terminal PE, feeding contactor KM1 and the motor. Right: internal 24 V AC transformer T1 feeds through internal normally closed mushroom e-stop ES-INT1 to terminal strip X2 terminals 11 and 12; a dashed crossed-out bridge beside terminals 11 and 12 reads FACTORY LINK REMOVED. Two red cores run from terminals 11 and 12 in conduit to wall-mounted box ES-EXT1 (TSD-EM102), connecting across its normally closed positive-opening contact terminals 1 and 2 in series with ES-INT1 ahead of coil KM1.",
+   "title": "FIG. 4.1 — LATHE 230 V SUPPLY AND SERIES EMERGENCY STOP WIRING DIAGRAM",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "ENGINEERING NOTES",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "1. LATHE SUPPLY FED FROM DB-W1 WAY 4L VIA 16 A TYPE C MCB (KESTREL SWITCHGEAR KCB-C16), 230 V AC 50 HZ SINGLE-PHASE, UPSTREAM 63 A 30 MA TYPE A RCCB PROTECTION AT INCOMER.",
+    "2. MOUNT LOCKABLE ISOLATOR IS-L1 (VARNHAM CONTROLS VC-20DP, 20 A DP, IP65) ON REAR WALL AT 1400 MM AFFL, CLEAR OF CHUCK GUARD AND COOLANT SPLASH.",
+    "3. REMOVE FACTORY LINK BETWEEN LATHE CONTROL TERMINALS 11 AND 12 ON STRIP X2 BEFORE TERMINATING E-STOP CABLE W402.",
+    "4. EXTERNAL WALL E-STOP ES-EXT1 (TELFORD SAFETY DEVICES TSD-EM102, TWIST-TO-RELEASE, POSITIVE-OPENING NC) WIRED IN SERIES WITH INTERNAL E-STOP ES-INT1 ACROSS TERMINALS 11 AND 12. ACTUATION OF EITHER DEVICE DROPS OUT KM1; NO AUTO-RESTART ON RELEASE.",
+    "5. TERMINATE ALL STRANDED CORES IN INSULATED BOOTLACE FERRULES; TORQUE X1 AND X2 CLAMPS TO 0.8 NM MAX.",
+    "6. ROUTE POWER AND E-STOP CABLES IN SEPARATE 20 MM GALVANISED STEEL CONDUIT DROPS WITH FLEXIBLE METALLIC CONDUIT TAILS TO REAR GLAND PLATE. BOND ALL METALLIC CONTAINMENT TO PE."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [
+    "FROM DB-W1 WAY 4L (2400 MM AFFL)",
+    "20 MM GALV. STEEL CONDUIT",
+    "IS-L1 ISOLATOR (1400 MM AFFL)",
+    "ES-EXT1 WALL E-STOP (1200 MM AFFL)",
+    "150 MM MIN. SEPARATION",
+    "M20 FLEXIBLE METALLIC CONDUIT",
+    "BL-320V REAR GLAND PLATE",
+    "FFL"
+   ],
+   "rows": [],
+   "text": "Monochrome CAD rear-wall elevation behind the dashed outline of the Bramwell BL-320V lathe. A 20 mm galvanised steel conduit runs horizontally at 2400 mm AFFL from DB-W1 Way 4L and splits into two vertical drops spaced 150 mm apart: one to rotary isolator IS-L1 at 1400 mm AFFL beside the headstock, the other to wall e-stop ES-EXT1 at 1200 mm AFFL on the right-hand pier. Sweeps of 20 mm flexible metallic conduit enter the lathe rear gland plate.",
+   "title": "FIG. 4.2 — BAY 3 REAR WALL ELEVATION AND CONDUIT ROUTING",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "CABLE AND TERMINATION SCHEDULE",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "CABLE REF",
+     "SPECIFICATION",
+     "ORIGIN (TERMINALS)",
+     "DESTINATION (TERMINALS)",
+     "DUTY"
+    ],
+    [
+     "W401A",
+     "3C 2.5 MM2 PVC IN 20 MM STEEL CONDUIT",
+     "DB-W1 WAY 4L (L, N, PE)",
+     "IS-L1 LINE (1, 3, PE)",
+     "16 A TYPE C MCB MAINS FEED"
+    ],
+    [
+     "W401B",
+     "3C 2.5 MM2 FLEX IN METALLIC CONDUIT",
+     "IS-L1 LOAD (2, 4, PE)",
+     "BL-320V X1 (L, N, PE)",
+     "ISOLATED 230 V LATHE SUPPLY"
+    ],
+    [
+     "W402",
+     "2C 1.0 MM2 PVC IN 20 MM STEEL CONDUIT",
+     "BL-320V X2 (11, 12)",
+     "ES-EXT1 (1, 2)",
+     "24 V AC SERIES E-STOP LOOP"
+    ]
+   ],
+   "text": "TERMINAL NUMBERS AS MARKED AT EQUIPMENT. LOOP RESISTANCE ACROSS TERMINALS 11–12 TO READ BELOW 0.5 OHM WITH BOTH E-STOPS RELEASED.",
+   "title": "TABLE 4.1 — LATHE SUPPLY AND E-STOP TERMINATION SCHEDULE",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "CONFIRM 16 A TYPE C MCB AT DB-W1 WAY 4L BEFORE ENERGISATION. VERIFY EARTH FAULT LOOP IMPEDANCE (ZS MAX 1.37 OHM) AND 30 MA RCCB TRIP TIME. FUNCTION-TEST BOTH ES-EXT1 AND ES-INT1 UNDER NO-LOAD RUN TO CONFIRM KM1 DROP-OUT AND NO-VOLT RELEASE. AFFIX ENGRAVED CIRCUIT LABELS AT DB-W1, IS-L1 AND ES-EXT1.",
+   "title": "COMMISSIONING AND TEST REQUIREMENTS",
+   "type": "aside"
+  }
+ ]
+}

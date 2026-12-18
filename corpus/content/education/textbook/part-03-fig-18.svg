@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 910" font-family="Helvetica, Arial, sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f9fc"/><stop offset="1" stop-color="#e9f0f7"/></linearGradient>
+<linearGradient id="f1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6ea5" stop-opacity="0.35"/><stop offset="1" stop-color="#2f6ea5" stop-opacity="0.05"/></linearGradient>
+<linearGradient id="f2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b5532a" stop-opacity="0.35"/><stop offset="1" stop-color="#b5532a" stop-opacity="0.05"/></linearGradient>
+<linearGradient id="f3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e8060" stop-opacity="0.35"/><stop offset="1" stop-color="#2e8060" stop-opacity="0.05"/></linearGradient>
+</defs>
+<rect width="800" height="910" fill="#ffffff"/>
+<!-- panel backgrounds -->
+<rect x="100" y="40" width="660" height="220" fill="url(#bg)"/>
+<rect x="100" y="335" width="660" height="220" fill="url(#bg)"/>
+<rect x="100" y="630" width="660" height="220" fill="url(#bg)"/>
+<!-- gridlines -->
+<g stroke="#c3ccd6" stroke-width="0.8">
+<path d="M100 216H760M100 172H760M100 128H760M100 84H760"/>
+<path d="M100 511H760M100 467H760M100 423H760M100 379H760"/>
+<path d="M100 806H760M100 762H760M100 718H760M100 674H760"/>
+</g>
+<g stroke="#dde3ea" stroke-width="0.8" stroke-dasharray="3 4">
+<path d="M265 40V260M430 40V260M595 40V260M265 335V555M430 335V555M595 335V555M265 630V850M430 630V850M595 630V850"/>
+</g>
+<!-- curve fills -->
+<path d="M100 168.5C118 140 125 101.6 141.25 101.6C175.3 101.6 192.5 242.4 226.5 242.4C260.6 242.4 277.7 101.6 311.75 101.6C345.8 101.6 362.9 242.4 397 242.4C431 242.4 448.2 101.6 482.25 101.6C516.3 101.6 533.4 242.4 567.5 242.4C601.6 242.4 618.7 101.6 652.75 101.6C686.8 101.6 703.9 242.4 738 242.4C745 242.4 753 229 760 216.5V260H100Z" fill="url(#f1)"/>
+<path d="M100 480C118 460 125 418.6 141.25 418.6C175.3 418.6 192.4 497.8 226.5 497.8C260.6 497.8 277.7 471.4 311.75 471.4C345.9 471.4 362.9 546.2 397 546.2C431.1 546.2 448.2 418.6 482.25 418.6C516.4 418.6 533.4 497.8 567.5 497.8C601.6 497.8 618.7 471.4 652.75 471.4C686.9 471.4 703.9 546.2 738 546.2C745 546.2 753 530 760 515V555H100Z" fill="url(#f2)"/>
+<path d="M100 822C135 806 175 784 210 784C278 784 312.5 836.8 380.5 836.8C448.5 836.8 483 784 551 784C619 784 653.5 836.8 721.5 836.8C735 836.8 750 834 760 830.4V850H100Z" fill="url(#f3)"/>
+<!-- curves -->
+<g fill="none" stroke-width="2.4" stroke-linecap="round">
+<path stroke="#1f5a8c" d="M100 168.5C118 140 125 101.6 141.25 101.6C175.3 101.6 192.5 242.4 226.5 242.4C260.6 242.4 277.7 101.6 311.75 101.6C345.8 101.6 362.9 242.4 397 242.4C431 242.4 448.2 101.6 482.25 101.6C516.3 101.6 533.4 242.4 567.5 242.4C601.6 242.4 618.7 101.6 652.75 101.6C686.8 101.6 703.9 242.4 738 242.4C745 242.4 753 229 760 216.5"/>
+<path stroke="#9a3f1a" d="M100 480C118 460 125 418.6 141.25 418.6C175.3 418.6 192.4 497.8 226.5 497.8C260.6 497.8 277.7 471.4 311.75 471.4C345.9 471.4 362.9 546.2 397 546.2C431.1 546.2 448.2 418.6 482.25 418.6C516.4 418.6 533.4 497.8 567.5 497.8C601.6 497.8 618.7 471.4 652.75 471.4C686.9 471.4 703.9 546.2 738 546.2C745 546.2 753 530 760 515"/>
+<path stroke="#1d6a4a" d="M100 822C135 806 175 784 210 784C278 784 312.5 836.8 380.5 836.8C448.5 836.8 483 784 551 784C619 784 653.5 836.8 721.5 836.8C735 836.8 750 834 760 830.4"/>
+</g>
+<!-- markers -->
+<g fill="#ffffff" stroke="#333" stroke-width="1.2">
+<circle cx="311.75" cy="101.6" r="3"/><circle cx="397" cy="242.4" r="3"/>
+<circle cx="141.25" cy="418.6" r="3"/><circle cx="482.25" cy="418.6" r="3"/>
+<circle cx="226.5" cy="497.8" r="3"/><circle cx="567.5" cy="497.8" r="3"/>
+<circle cx="311.75" cy="471.4" r="3"/><circle cx="652.75" cy="471.4" r="3"/>
+<circle cx="397" cy="546.2" r="3"/><circle cx="738" cy="546.2" r="3"/>
+<circle cx="210" cy="784" r="3"/><circle cx="551" cy="784" r="3"/>
+<circle cx="380.5" cy="836.8" r="3"/><circle cx="721.5" cy="836.8" r="3"/>
+</g>
+<!-- frames and axes -->
+<g fill="none" stroke="#222" stroke-width="1.4">
+<rect x="100" y="40" width="660" height="220"/>
+<rect x="100" y="335" width="660" height="220"/>
+<rect x="100" y="630" width="660" height="220"/>
+</g>
+<g stroke="#222" stroke-width="1.4">
+<path d="M100 260v6M265 260v6M430 260v6M595 260v6M760 260v6"/>
+<path d="M100 555v6M265 555v6M430 555v6M595 555v6M760 555v6"/>
+<path d="M100 850v6M265 850v6M430 850v6M595 850v6M760 850v6"/>
+</g>
+<!-- tick labels -->
+<g font-size="14" fill="#222" text-anchor="middle">
+<text x="100" y="873">0</text><text x="265" y="873">12</text><text x="430" y="873">24</text><text x="595" y="873">36</text><text x="760" y="873">48</text>
+<text x="430" y="897" font-size="15">Time (hours)</text>
+</g>
+<text transform="translate(32 450) rotate(-90)" font-size="15" fill="#222" text-anchor="middle">Sea-surface height above chart datum (m)</text>
+<!-- panel titles -->
+<g font-size="14" font-weight="bold" fill="#222">
+<text x="110" y="60">Port Callender (semidiurnal)</text>
+<text x="110" y="355">Skerran Sound (mixed)</text>
+<text x="110" y="650">Ostra Bay (diurnal)</text>
+</g>
+<!-- annotations -->
+<g font-size="12" font-weight="bold" fill="#222" text-anchor="middle">
+<text x="311.75" y="91">HW</text><text x="397" y="231">LW</text>
+<text x="141.25" y="408">HHW</text><text x="482.25" y="408">HHW</text>
+<text x="226.5" y="518">HLW</text><text x="567.5" y="518">HLW</text>
+<text x="311.75" y="461">LHW</text><text x="652.75" y="461">LHW</text>
+<text x="397" y="535">LLW</text><text x="738" y="535">LLW</text>
+<text x="210" y="774">HW</text><text x="551" y="774">HW</text>
+<text x="380.5" y="826">LW</text><text x="721.5" y="826">LW</text>
+</g>
+</svg>

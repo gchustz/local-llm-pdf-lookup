@@ -1,0 +1,295 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Fernhollow Yarns Leaflet FH-214: Hearthside Cardigan and Matching Hat",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Design by Ingrid Solberg-Marsh for Fernhollow Yarns · Issued 5 October 2020 · Skill level: Intermediate · Five adult sizes",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "knit-cover-photo"
+   ],
+   "items": [
+    "FERNHOLLOW YARNS",
+    "LEAFLET FH-214",
+    "Hearthside Cardigan & Matching Hat",
+    "By Ingrid Solberg-Marsh",
+    "Autumn Knitwear Collection"
+   ],
+   "rows": [],
+   "text": "Full-bleed vertical cover photograph shot outdoors on a soft overcast autumn afternoon in the northern hills. A woman in her late thirties wearing the finished Hearthside Cardigan in rich plum sits relaxed on a mossy limestone dry-stone wall beside a narrow moorland lane. The cardigan is worked in smooth stocking stitch with deep ribbed cuffs, a tidy ribbed welt, and dark buttons fastened over a cream linen collar; the matching ribbed hat rests on the flat coping stone near her left hand. Sitting attentively right next to her on the grassy verge beside the wall is a glossy red setter dog looking toward the camera. Muted copper bracken and heather blur softly behind them, leaving open space at top and bottom for leaflet typography.",
+   "title": "",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Design Overview",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Hearthside set combines a classic button-front cardigan with a snug turn-back ribbed beanie, both worked in a resilient double-knitting wool that holds crisp rib trims and an even stocking-stitch finish. The cardigan is knitted flat in pieces from the lower welt—back, left front, right front, and set-in sleeves—then seamed for shoulder stability before picking up the neckband and front bands. The companion hat is worked seamlessly in the round from brim to gathered crown. Read all abbreviations and working notes before casting on, and choose your size from the chart.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Materials",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "knit-yarn-damson",
+    "knit-buttons"
+   ],
+   "items": [
+    "Yarn: Cardigan and hat knitted in Fernhollow Merino DK (100% highland merino wool; 50 g balls, approx. 115 m / 126 yds per ball), shade 417 'Damson'. Consult the size chart for ball quantities.",
+    "Main needles: 1 pair 4 mm (UK 8 / US 6) straight needles, or size required for stated gauge.",
+    "Trim needles: 1 pair 3.25 mm (UK 10 / US 3) straight needles for rib trims and front bands.",
+    "Hat needles: 3.25 mm and 4 mm circular needles (40 cm), plus one set of 4 mm DPNs for crown shaping.",
+    "Buttons: 7 buttons for the cardigan, each 20 mm across (dark horn or smoked walnut recommended).",
+    "Notions: 2 stitch holders, 6 lockable markers, blunt wool needle, smooth waste yarn, row counter (optional)."
+   ],
+   "rows": [],
+   "text": "Purchase all yarn for the set from one dye lot and keep a ball band until finishing is complete; later dye batches cannot be matched.",
+   "title": "Yarn, Needles and Notions",
+   "type": "record"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Gauge",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "knit-gauge"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Gauge is 22 stitches and 30 rows to 10 cm (4 in) over stocking stitch on 4 mm needles after gentle wet blocking. Before casting on either piece, work a tension swatch of roughly 30 stitches by 38 rows on your main needles, bind off loosely, soak briefly in tepid water, press in a towel, and dry flat without stretching. Measure across the centre with a firm ruler. If your swatch yields too many stitches, switch to larger needles; if too few, switch to smaller needles. Accurate gauge protects both garment fit and yarn allowances.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "When substituting another DK wool, check both metreage per ball and washed tension, as denser plies alter drape and yardage. Hand wash cool (30 °C max) with mild wool wash, blot gently in a clean towel, and reshape flat away from direct heat. Never wring, hang wet, or tumble dry. Gentle dry cleaning (P) permitted.",
+   "title": "Substitution & Care",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Abbreviations",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Abbr.",
+     "Meaning",
+     "Abbr.",
+     "Meaning"
+    ],
+    [
+     "alt",
+     "alternate",
+     "p",
+     "purl"
+    ],
+    [
+     "beg",
+     "beginning",
+     "p2tog",
+     "purl 2 sts together"
+    ],
+    [
+     "BO",
+     "bind off / cast off",
+     "patt",
+     "pattern"
+    ],
+    [
+     "CO",
+     "cast on",
+     "pm",
+     "place marker"
+    ],
+    [
+     "cont",
+     "continue",
+     "psso",
+     "pass slipped st over"
+    ],
+    [
+     "dec",
+     "decrease / decreasing",
+     "rem",
+     "remaining"
+    ],
+    [
+     "DPN(s)",
+     "double-pointed needle(s)",
+     "rep",
+     "repeat"
+    ],
+    [
+     "foll",
+     "following",
+     "rev st st",
+     "reverse stocking stitch"
+    ],
+    [
+     "inc",
+     "increase / increasing",
+     "rnd(s)",
+     "round(s)"
+    ],
+    [
+     "k",
+     "knit",
+     "RS",
+     "right side"
+    ],
+    [
+     "k2tog",
+     "knit 2 sts together",
+     "sl",
+     "slip st purlwise unless stated"
+    ],
+    [
+     "M1L",
+     "make 1 left-leaning inc",
+     "sm",
+     "slip marker"
+    ],
+    [
+     "M1R",
+     "make 1 right-leaning inc",
+     "ssk",
+     "slip, slip, knit (left dec)"
+    ],
+    [
+     "st(s)",
+     "stitch(es)",
+     "st st",
+     "stocking stitch (k RS, p WS)"
+    ],
+    [
+     "tbl",
+     "through back of loop",
+     "WS",
+     "wrong side"
+    ]
+   ],
+   "text": "Work instructions in brackets [ ] or between asterisks * * the stated number of times. Single figures apply to all sizes.",
+   "title": "Standard Abbreviations Used in FH-214",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Working Notes",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Multi-size directions: figures give the smallest size first, with larger sizes inside parentheses separated by commas. Circle your chosen size throughout before starting; a zero (0) means skip that step.",
+    "Selvedge allowance: unless directed otherwise, work first and last stitch of flat pieces in stocking stitch to provide a clean one-stitch edge for mattress-stitch seaming.",
+    "M1L / M1R increases: lift horizontal strand between needles front to back and knit tbl (M1L), or back to front and knit through front loop (M1R).",
+    "SSK decrease: slip 2 sts individually knitwise to right needle, insert left needle into fronts of both slipped sts, and knit tog.",
+    "Button spacing: mark button positions evenly along the left front band with lockable markers before knitting the right buttonhole band so openings align cleanly.",
+    "Blocking: always wet-block back, fronts, and sleeves individually to schematic dimensions before seaming."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "© 2020 Fernhollow Yarns Ltd., Unit 4, Old Dyeing Mill, Kirkby-on-Tarn. Leaflet FH-214. For personal, non-commercial use only; reproduction without written permission prohibited.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Size Chart and Schematic",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [
+    "knit-size-chest-chart",
+    "knit-size-balls-chart"
+   ],
+   "items": [
+    "SIZE CHART — HEARTHSIDE SET (FH-214)",
+    "Size: S | M | L | XL | 2XL",
+    "To fit chest (cm): 76–81 | 86–91 | 96–101 | 106–111 | 116–121",
+    "Finished chest (cm): 86 | 96 | 106 | 116 | 126",
+    "Finished chest (in): 33¾ | 37¾ | 41¾ | 45¾ | 49½",
+    "Cardigan yarn (balls): 9 | 10 | 11 | 13 | 14",
+    "Matching hat yarn (balls): 2 | 2 | 2 | 2 | 2",
+    "Designed with approx. 8–12 cm positive ease"
+   ],
+   "rows": [],
+   "text": "Scanned graphic of a printed knitting leaflet size table on warm off-white matte paper, ruled with crisp charcoal 1 pt outer borders, thin 0.5 pt horizontal dividers, faint paper grain, and very slight scanner skew. A shaded slate-grey header strip prints five columns in condensed sans-serif capitals: S, M, L, XL, and 2XL, with semi-bold row labels at left. 'To fit chest (cm)' gives 76–81, 86–91, 96–101, 106–111, and 116–121. 'Finished chest (cm)' displays 86, 96, 106, 116, and 126 for sizes S, M, L, XL, and 2XL, with imperial equivalents directly beneath (33¾, 37¾, 41¾, 45¾, 49½ in). 'Cardigan yarn (balls)' displays 9, 10, 11, 13, and 14 across sizes S to 2XL, followed by 'Matching hat yarn (balls)' showing 2 across all sizes. A small italic line inside the lower border reads 'Designed with approx. 8–12 cm positive ease.'",
+   "title": "Choose size from chart",
+   "type": "figure"
+  },
+  {
+   "facts": [
+    "knit-schematic-length"
+   ],
+   "items": [
+    "GARMENT SCHEMATIC (CM)",
+    "Sizes: S / M / L / XL / 2XL",
+    "Body length (hem to shoulder): S 56 / M 58 / L 60 / XL 62 / 2XL 64 cm",
+    "Sleeve length (cuff to underarm): S 45 / M 46 / L 47 / XL 47.5 / 2XL 48 cm",
+    "Armhole depth: 19 / 20.5 / 22 / 23.5 / 25 cm",
+    "Neck width: 16 / 16.5 / 17.5 / 18.5 / 19 cm",
+    "Hem rib: 5.5 cm | Cuff rib: 6 cm",
+    "Hat height (brim folded): 21.5 cm | Brim width: 24 cm"
+   ],
+   "rows": [],
+   "text": "Clean technical garment schematic drawn in fine black ink on matching off-white leaflet stock, showing flat outlines of the finished pieces with crisp dimension arrows and perpendicular tick marks. At left, the cardigan torso outline shows the ribbed lower welt, straight side seams, shaped set-in armholes, round neckline, and narrow buttoned centre front band with small cross marks indicating button placement. Beside it sits a flat tapered set-in sleeve outline with ribbed cuff and rounded sleeve cap. In the lower right sits a smaller flat outline of the matching hat with folded ribbed brim and tapered crown. A neat legend lists 'Sizes: S / M / L / XL / 2XL'. The vertical arrow from hem to high shoulder clearly labels cardigan body length as 56 / 58 / 60 / 62 / 64 cm, showing size M as 58 cm. The arrow along the underarm sleeve seam from cuff to underarm labels sleeve length as 45 / 46 / 47 / 47.5 / 48 cm, showing size M as 46 cm. Additional arrows mark armhole depth, neck width, rib depths, and hat dimensions.",
+   "title": "",
+   "type": "figure"
+  }
+ ]
+}

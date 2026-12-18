@@ -1,0 +1,418 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2024 Marking Scheme",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Markers should apply this scheme consistently across all scripts for the May 2024 sitting of OCN 1140. Unless a question specifies otherwise, calculations assume the constants printed on the OCN 1140 Lecture Data Sheet (g = 9.81 m s⁻², seawater density ρ = 1025 kg m⁻³, synodic month = 29.53 days). Award full credit for valid alternative working that reaches an equivalent result. Apply error carried forward (ECF) within multi-step calculations where an incorrect intermediate value is used properly in subsequent steps. Deduct 0.5 mark once per question for omitted or incorrect SI units on final numerical answers; round final script totals up to the nearest half-mark only after summing all five questions.",
+   "title": "General Instructions to Markers — 2024 Paper (Total: 60 Marks)",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Question 1 — Tidal Forcing and Equilibrium Theory [10 marks]",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "ex-2024-q1-marks"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Part",
+     "Model Answer and Required Points",
+     "Marks",
+     "Marking Notes"
+    ],
+    [
+     "1(a)",
+     "Spring tides occur when the Sun, Earth, and Moon lie in alignment (syzygy) at new moon or full moon, so lunar and solar tide-generating forces reinforce constructively [1]. The greatest tidal range does not coincide exactly with syzygy; instead it lags by 1–2 days, a delay known as the age of the tide caused by ocean-basin inertia and friction [1].",
+     "2",
+     "Both points are required for full marks. Award 1 mark maximum if the candidate mentions new/full moon alignment but states that peak range happens on the exact day of syzygy without noting the 1–2 day lag."
+    ],
+    [
+     "1(b)",
+     "Neap tides occur at first- and third-quarter moons (quadrature), when the Sun and Moon stand at 90° relative to Earth [1] and solar tidal bulges partially offset lunar bulges [1]. The spring-to-spring cycle spans half a synodic month (14.77 days; accept 14.5–15 days) [1]. Because the solar tide-generating force is roughly 46% of the lunar force, equilibrium spring range is markedly larger (nearly three times neap range) [1].",
+     "4",
+     "Accept clear labelled plan-view sketches for the quadrature geometry mark. Do not penalise candidates who quote 14.8 days."
+    ],
+    [
+     "1(c)",
+     "Equilibrium theory fails in the real ocean because: (i) continental landmasses block uninterrupted westward travel of the tidal bulges [1]; (ii) ocean basins are too shallow for a free long wave (c = √(gd) ≈ 200 m/s in 4 km water) to match Earth's equatorial rotational speed (~465 m/s) [1]; (iii) Coriolis deflection turns tidal waves into rotary amphidromic systems circulating around zero-amplitude nodes [1]; and (iv) basin geometry and natural resonant periods amplify or damp individual constituents [1].",
+     "4",
+     "Award 1 mark per distinct physical reason up to 4 marks. Bare mention of 'friction' without linking it to phase lag or damping earns 0.5 mark only."
+    ]
+   ],
+   "text": "Total for Question 1: 10 marks.",
+   "title": "Table 1. Marking scheme for 2024 Question 1.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Question 2 — Wind-Wave Generation, Shoaling, and Breaking [10 marks]",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Part",
+     "Model Answer and Required Points",
+     "Marks",
+     "Marking Notes"
+    ],
+    [
+     "2(a)",
+     "Three primary controls on wind-wave size: wind speed, wind duration, and fetch (uninterrupted over-water distance) [2: award 1 mark for two correct, 2 marks for all three]. A fully developed sea is the equilibrium state reached when wave energy gained from the wind is balanced by energy lost to dissipation (chiefly whitecapping and breaking), so waves grow no larger for a given wind speed [1].",
+     "3",
+     "Accept 'length of open water over which wind blows' for fetch. Do not accept water depth as one of the three open-ocean factors."
+    ],
+    [
+     "2(b)",
+     "As waves shoal from deep into shallow water, wave period T stays constant [1], while phase speed c and wavelength L both decrease once water depth drops below L/2 [1]. Wave height H increases overall (after a minor initial dip in intermediate water) because energy flux E·c_g is conserved while group speed slows [1]. Breaking occurs when wave steepness H/L approaches 1/7 (or wave height reaches roughly 0.78 of local water depth) [1].",
+     "4",
+     "Credit either breaking criterion (H/L ≈ 1/7 or H/d ≈ 0.78). Deduct 1 mark if candidate claims period decreases during shoaling."
+    ],
+    [
+     "2(c)",
+     "Spilling breakers: gentle beach slope and steep waves; foam tumbles gradually down the wave face [1]. Plunging breakers: moderate-to-steep slope; crest curls forward over an air pocket and collapses energetically [1]. Surging breakers: very steep beach face with long, low-steepness swell; wave slides up the slope without fully cresting [1].",
+     "3",
+     "Require both morphological/slope context and breaking behaviour for full credit on each type."
+    ]
+   ],
+   "text": "Total for Question 2: 10 marks.",
+   "title": "Table 2. Marking scheme for 2024 Question 2.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Question 3 — Shallow-Water Wave Propagation [12 marks]",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "ex-2024-q3-answer"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Part",
+     "Model Answer and Required Points",
+     "Marks",
+     "Marking Notes"
+    ],
+    [
+     "3(a)",
+     "Shallow-water justification: depth-to-wavelength ratio satisfies d/L < 1/20 (for a shelf depth d = 50 m and tsunami wavelength L ~ 100–200 km, d/L ≤ 5 × 10⁻⁴ ≪ 0.05) [1]. Phase speed: c = √(gd) = √(9.81 × 50) = √490.5 ≈ 22.1 m/s [2: 1 mark formula and substitution, 1 mark answer]. Travel time across the 300 km shelf: t = x / c = (3.00 × 10⁵ m) / (22.15 m/s) ≈ 1.35 × 10⁴ s ≈ 3.8 h (accept 3.7–3.8 h) [3: 1 mark converting 300 km to metres, 1 mark for 1.35 × 10⁴ s, 1 mark for hours within tolerance].",
+     "6",
+     "1 mark is ring-fenced for explicitly justifying the shallow-water assumption via d/L < 1/20. Accept 22.1–22.2 m/s for c and 1.35 × 10⁴ to 1.36 × 10⁴ s for t depending on intermediate rounding; 3.7–3.8 h receives full credit. Apply ECF if an arithmetic error in c is carried cleanly into t."
+    ],
+    [
+     "3(b)",
+     "Moving from the 4000 m deep ocean (c ≈ 198 m/s) onto the 50 m shelf reduces wave speed by roughly a factor of nine [1]. Because period T remains fixed, wavelength L shortens proportionally by the same factor [1]. Concentrating wave energy into a much narrower horizontal span increases wave height substantially (shoaling amplification, H ∝ d⁻¹/⁴) [1].",
+     "3",
+     "Exact invocation of Green's law is not required; a clear energy-conservation explanation receives full marks."
+    ],
+    [
+     "3(c)",
+     "In the deep ocean, tsunami wave height is typically under 1 m [1] while wavelength spans tens to hundreds of kilometres, yielding negligible steepness (H/L ~ 10⁻⁵) [1]. A ship rises and falls gently over 10–30 minutes, masked by ordinary wind waves and swell [1].",
+     "3",
+     "Accept any realistic deep-ocean amplitude (0.2–1.5 m) paired with a correct steepness or period argument."
+    ]
+   ],
+   "text": "Total for Question 3: 12 marks. Candidates using g = 9.8 m s⁻² without citing the data sheet still obtain values within the accepted tolerance and are not penalised.",
+   "title": "Table 3. Marking scheme for 2024 Question 3.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Question 4 — Tidal Height Estimation and Asymmetry [12 marks]",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "ex-2024-q4-answer"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Part",
+     "Model Answer and Required Points",
+     "Marks",
+     "Marking Notes"
+    ],
+    [
+     "4(a)",
+     "Tidal range = HW − LW = 4.4 m − 0.8 m = 3.6 m [1]. Under the Rule of Twelfths, the water rises 1/12 of the range in the first hour (06:00–07:00) and 2/12 in the second hour (07:00–08:00), giving a combined rise of 3/12 of the range over the first two hours [2]. Computing the rise: (3/12) × 3.6 m = 0.9 m [1]. Adding this rise to low water (0.8 m) yields a tidal height at 08:00 of 1.7 m above chart datum [2].",
+     "6",
+     "Award 1 mark for 1/12 + 2/12 = 3/12 (or 1/4) even if the candidate makes a subsequent multiplication slip. Common error: subtracting 0.9 m from high water or forgetting to add the 0.8 m low-water offset (gives 0.9 m); award 4/6 maximum if offset is omitted."
+    ],
+    [
+     "4(b)",
+     "The Rule of Twelfths assumes a purely semidiurnal tide with symmetrical flood and ebb durations of approximately 6 hours each [1.5], and a smooth sinusoidal variation of sea level between low and high water without prominent shallow-water harmonics [1.5].",
+     "3",
+     "Accept 1 mark each for symmetry, ~6 h half-period, and sinusoidal shape (total 3 marks)."
+    ],
+    [
+     "4(c)",
+     "Any two well-explained real-world departures (1.5 marks each, max 3): (i) meteorological effects—storm surge, onshore/offshore winds, or atmospheric pressure anomalies shifting observed level away from astronomical prediction; (ii) mixed or diurnal tidal regimes where strong diurnal inequality invalidates a single 6-hour symmetric rise; (iii) shallow estuaries or restricted inlets where bottom friction creates overtides and flood- or ebb-dominant asymmetry.",
+     "3",
+     "Simple lists without brief explanation earn 1 mark per item up to 2 marks total."
+    ]
+   ],
+   "text": "Total for Question 4: 12 marks.",
+   "title": "Table 4. Marking scheme for 2024 Question 4.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Question 5 — Littoral Drift, Coastal Structures, and Estuaries [16 marks]",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Part",
+     "Model Answer and Required Points",
+     "Marks",
+     "Marking Notes"
+    ],
+    [
+     "5(a)",
+     "Waves approaching a shoreline obliquely refract partially yet still break at an angle to the beach [1]. Swash pushes sand diagonally up the beach face while backwash pulls grains straight downslope under gravity, producing saw-tooth beach-face transport [2]. In the surf zone, momentum transferred by oblique breaking drives a shore-parallel longshore current [1] that suspends and carries sediment in the same downdrift direction (littoral drift) [1].",
+     "5",
+     "Award up to 2 marks for a neat annotated diagram illustrating oblique swash, orthogonal backwash, and net drift vector, provided prose links it to the surf-zone current."
+    ],
+    [
+     "5(b)",
+     "Groynes built perpendicular to the shoreline physically intercept longshore sediment transport [1]. Sand accumulates on the updrift side of each groyne, widening the beach and rotating the shoreline toward the incoming wave crests [2]. Downdrift of the structure, reduced sediment supply causes accelerated beach narrowing and erosion ('terminal groyne effect') [2].",
+     "5",
+     "Credit mention of sediment bypassing once updrift compartments fill as an alternative final mark if downdrift erosion is already stated."
+    ],
+    [
+     "5(c)",
+     "Salt-wedge estuary: strong river discharge dominates weak tidal mixing; dense seawater intrudes along the bed beneath freshwater outflow across a sharp halocline [2]. Partially mixed estuary: moderate tidal currents mix salt upward and freshwater downward; weakened vertical gradient drives net seaward surface flow and compensating landward bottom flow [2]. Well-mixed estuary: intense tidal stirring overwhelms river runoff; salinity is nearly uniform vertically, varying mainly longitudinally and laterally via Coriolis deflection [2].",
+     "6",
+     "Require explicit reference to the balance of river runoff versus tidal mixing and the resulting vertical salinity structure for full credit on each class."
+    ]
+   ],
+   "text": "Total for Question 5: 16 marks. End of 2024 Marking Scheme.",
+   "title": "Table 5. Marking scheme for 2024 Question 5.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2023 Examination Paper",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Course: OCN 1140 — Introduction to Physical and Coastal Oceanography",
+    "Sitting: Spring Term Final Examination, May 2023",
+    "Time Allowed: 2 hours",
+    "Total Marks: 60 marks",
+    "Permitted Materials: Non-programmable scientific calculator; OCN 1140 Lecture Data Sheet (attached)"
+   ],
+   "rows": [],
+   "text": "Answer ALL FIVE questions in the examination booklet provided. Show all intermediate working clearly, state any assumptions used in calculations, and attach appropriate SI units to numerical answers. Marks available for each part are indicated in square brackets.",
+   "title": "Examination Rubric — OCN 1140 (2023)",
+   "type": "record"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Question 1 [10 marks]",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "(a) Define the surface mixed layer, the pycnocline, and the deep zone of the open ocean, and explain how temperature and salinity differ in controlling vertical density stratification between low-latitude tropical waters and high-latitude polar seas. [5 marks]\n\n(b) Describe how a seasonal thermocline develops during spring and summer in mid-latitude temperate oceans, and explain the physical mechanisms that erode it during autumn and winter. [5 marks]",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Question 2 [12 marks]",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "ex-2023-q2-deep-wave"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "(a) A deep-water ocean wave has a measured period of T = 8 s. Using the standard deep-water wave relations and constants from the lecture data sheet, find its wavelength and phase speed, and calculate the minimum water depth at which this wave still counts as a deep-water wave. [6 marks]",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "(b) Determine the group speed of this deep-water wave train and explain briefly why an observer watching a travelling wave packet sees individual crests form at the rear, advance through the group, and disappear at the leading edge. [3 marks]\n\n(c) Sketch or describe how the circular orbital motion of water particles changes with increasing depth beneath this wave, stating the depth at which orbital displacement becomes negligible. [3 marks]",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Question 3 [12 marks]",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Harmonic analysis of year-long sea-level records from three coastal tide gauges yields the principal tidal constituent amplitudes listed in Table 1.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Station",
+     "M₂ (m)",
+     "S₂ (m)",
+     "K₁ (m)",
+     "O₁ (m)"
+    ],
+    [
+     "Port Halcyon",
+     "1.42",
+     "0.48",
+     "0.14",
+     "0.10"
+    ],
+    [
+     "Cape Maren",
+     "0.56",
+     "0.18",
+     "0.46",
+     "0.31"
+    ],
+    [
+     "Bay of Verris",
+     "0.08",
+     "0.03",
+     "0.24",
+     "0.19"
+    ]
+   ],
+   "text": "Amplitudes represent half the constituent tidal range at each gauge.",
+   "title": "Table 1. Principal harmonic tidal constituent amplitudes measured at three coastal gauges.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "(a) State the astronomical origin and approximate period of the M₂ and K₁ tidal constituents. [2 marks]\n\n(b) Using the tidal form-factor expression on the lecture data sheet, compute the form factor F for each of the three stations in Table 1 and classify each station according to the standard four-category tidal regime scheme. [6 marks]\n\n(c) Contrast the daily water-level curve expected at Port Halcyon with that observed at Cape Maren, referring explicitly to diurnal inequality and the relative heights of successive high and low waters. [4 marks]",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Question 4 [12 marks]",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "(a) Explain how the balance between surface wind stress and the Coriolis force produces a net Ekman transport directed 90° to the wind, stating the direction of transport in both the Northern and Southern Hemispheres. [4 marks]\n\n(b) A steady southerly wind (blowing from south to north) blows parallel to a north–south coastline on the eastern boundary of a Southern Hemisphere ocean basin, with land to the east and open ocean to the west. Determine whether coastal upwelling or downwelling results, and explain the expected effects on coastal sea-surface temperature, nutrient supply, and primary productivity. [5 marks]\n\n(c) Define geostrophic balance and explain briefly why subtropical gyres exhibit narrow, fast western boundary currents alongside broad, sluggish eastern boundary currents. [3 marks]",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Question 5 [14 marks]",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "ex-2023-q5-beach-fig"
+   ],
+   "items": [
+    "Landward",
+    "Seaward",
+    "Mean High Water",
+    "Mean Low Water",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "rows": [],
+   "text": "A crisp, unshaded black-and-white scientific line diagram depicting a blank cross-sectional beach profile of a sandy coast, oriented from left (Landward) to right (Seaward). On the far left, a low vegetated dune ridge descends onto a flat dry upper beach, ending at a distinct break in slope that dips seaward across an intertidal beach face. Two horizontal dashed reference lines extend rightward from the sloping face into the water column, labelled Mean High Water and Mean Low Water. Below Mean Low Water, the sandy seabed slopes gently to a narrow terrace, dips into a shallow submerged trough, rises smoothly over an offshore submerged sand ridge, and then slopes gradually deeper toward the right margin. Stylized shoaling and breaking wave crests run along the water surface above the submerged zone. Distributed in order from landward to seaward—progressing from the backshore to the longshore bar—are seven empty rectangular label boxes for candidates to identify, each containing only a single bold capital letter (A, B, C, D, E, F, and G) and blank space, linked by clean leader arrows or horizontal brackets to its corresponding feature: Box A brackets the dry backshore between the dune base and the upper slope break; Box B points to the berm crest; Box C brackets the intertidal foreshore between Mean High Water and Mean Low Water; Box D points to the gently sloping low-tide terrace; Box E brackets the surf zone beneath the breaking waves; Box F points to the submerged longshore trough; and Box G points to the submerged longshore bar.",
+   "title": "Figure 1. Idealised coastal cross-section for Question 5.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "(a) Refer to Figure 1. In your examination booklet, identify each coastal zone or morphological feature indicated on the diagram, matching each identifier clearly to its standard oceanography term. [7 marks]\n\n(b) Explain how the cross-sectional profile of a temperate sandy coast typically adjusts during sustained high-energy winter storm waves compared with fair-weather summer swell, describing the direction of cross-shore sediment transport and the resulting changes in nearshore morphology. [7 marks]",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "End of 2023 Examination Paper.",
+   "title": "",
+   "type": "para"
+  }
+ ]
+}

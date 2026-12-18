@@ -1,0 +1,106 @@
+# Real, openly licensed or public-domain PDFs that make the library large. They hold no answer to a corpus question, but
+# many look like they might. `distractors.py find` turns the searches into a fixed list (distractors.json).
+# Left out on purpose: OpenStax (its books carry a notice against use in generative AI products), and sites that refuse
+# automated downloads (faa.gov, eur-lex.europa.eu, basicfantasy.org).
+
+[licences]
+usgov = "US government work, public domain (17 USC 105)"
+srd = "CC BY 4.0"
+
+[[direct]]
+domain = "ttrpg"
+licence = "srd"
+urls = ["https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf",
+        "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"]
+
+[[direct]]
+domain = "finance"
+licence = "usgov"
+urls = ["https://www.irs.gov/pub/irs-pdf/p17.pdf", "https://www.irs.gov/pub/irs-pdf/p334.pdf", "https://www.irs.gov/pub/irs-pdf/p463.pdf",
+        "https://www.irs.gov/pub/irs-pdf/p527.pdf", "https://www.irs.gov/pub/irs-pdf/p544.pdf", "https://www.irs.gov/pub/irs-pdf/p550.pdf",
+        "https://www.irs.gov/pub/irs-pdf/p551.pdf", "https://www.irs.gov/pub/irs-pdf/p946.pdf", "https://www.irs.gov/pub/irs-pdf/p587.pdf",
+        "https://www.federalreserve.gov/publications/files/2023-annual-report.pdf",
+        "https://www.federalreserve.gov/publications/files/2022-annual-report.pdf",
+        "https://www.federalreserve.gov/publications/files/2021-annual-report.pdf"]
+
+[[direct]]
+domain = "government"
+licence = "usgov"
+urls = ["https://www.irs.gov/pub/irs-pdf/i1040gi.pdf", "https://www.irs.gov/pub/irs-pdf/i1120.pdf", "https://www.irs.gov/pub/irs-pdf/i1065.pdf",
+        "https://www.irs.gov/pub/irs-pdf/f1040.pdf", "https://www.irs.gov/pub/irs-pdf/fw9.pdf", "https://www.irs.gov/pub/irs-pdf/f4562.pdf",
+        "https://www.irs.gov/pub/irs-pdf/i4562.pdf", "https://www.irs.gov/pub/irs-pdf/p1.pdf", "https://www.irs.gov/pub/irs-pdf/p519.pdf",
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title36-vol1/pdf/CFR-2024-title36-vol1.pdf",
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title33-vol3/pdf/CFR-2024-title33-vol3.pdf"]
+
+[[direct]]
+domain = "legal"
+licence = "usgov"
+urls = ["https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol1/pdf/CFR-2024-title24-vol1.pdf",
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol4/pdf/CFR-2024-title24-vol4.pdf",
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol1/pdf/CFR-2024-title16-vol1.pdf",
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/pdf/CFR-2024-title29-vol3.pdf",
+        "https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf"]
+
+[[direct]]
+domain = "medical"
+licence = "usgov"
+urls = ["https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol4/pdf/CFR-2024-title21-vol4.pdf",
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol5/pdf/CFR-2024-title21-vol5.pdf",
+        "https://www.cdc.gov/mmwr/volumes/71/rr/pdfs/rr7103a1-H.pdf", "https://www.cdc.gov/mmwr/volumes/70/rr/pdfs/rr7004a1-H.pdf",
+        "https://www.cdc.gov/mmwr/volumes/69/rr/pdfs/rr6902a1-H.pdf", "https://www.cdc.gov/mmwr/volumes/72/rr/pdfs/rr7201a1-H.pdf",
+        "https://www.cdc.gov/mmwr/volumes/68/rr/pdfs/rr6803a1-H.pdf", "https://www.cdc.gov/mmwr/volumes/67/rr/pdfs/rr6701a1-H.pdf"]
+
+# NASA reports whose record says "public use permitted" and "work of the US government".
+[[ntrs]]
+domain = "technical"
+searches = ["maintenance manual", "operation and maintenance handbook", "pressure transducer calibration", "compressor installation",
+            "machine shop practices", "electrical wiring standard", "brake system"]
+each = 6
+
+[[ntrs]]
+domain = "education"
+searches = ["educator guide", "student activities mathematics science"]
+each = 8
+
+# arXiv papers whose authors chose CC BY 4.0 (read from arXiv's licence field).
+[[arxiv]]
+domain = "academic"
+sets = ["cs:cs:CL", "stat:stat:AP", "q-bio:q-bio:QM", "physics:physics:soc-ph", "eess:eess:SP", "econ:econ:GN"]
+each = 14
+
+# Internet Archive scans of books printed before 1929, which are in the public domain in the United States.
+[[archive]]
+domain = "home"
+searches = ["subject:(cookery) AND language:(eng)", "title:(knitting) AND language:(eng)", "title:(vegetable gardening) AND language:(eng)", "title:(household recipes)"]
+each = 4
+
+[[archive]]
+domain = "historical"
+searches = ["title:(history of the town) AND language:(eng)", "title:(letters) AND subject:(correspondence) AND language:(eng)", "title:(minutes) AND subject:(council)"]
+each = 4
+
+[[archive]]
+domain = "technical"
+searches = ["title:(lathe) AND language:(eng)", "title:(machine shop) AND language:(eng)", "title:(instructions) AND subject:(machinery)"]
+each = 3
+
+[[archive]]
+domain = "visual"
+searches = ["title:(illustrated catalogue) AND language:(eng)", "subject:(picture books) AND language:(eng)", "title:(posters)"]
+each = 5
+
+[[archive]]
+domain = "medical"
+searches = ["title:(materia medica) AND language:(eng)", "title:(nursing) AND language:(eng)"]
+each = 2
+
+[[archive]]
+domain = "legal"
+searches = ["title:(landlord and tenant)", "title:(law of contracts) AND language:(eng)"]
+each = 2
+
+[[archive]]
+domain = "education"
+searches = ["title:(elementary algebra)", "title:(physics) AND subject:(textbooks)", "title:(chemistry) AND subject:(textbooks)"]
+each = 3
+

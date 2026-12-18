@@ -1,0 +1,221 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "IR-3S Tax Year 2026 (draft)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Inland Revenue Service of Varnmark. Form IR-3S: Simplified Annual Return for Sole Traders. Tax year 1 January to 31 December 2026. Please write in black or blue ink, or complete the fillable fields on screen. Do not staple supporting papers to this form. Amounts are in credits (Cr) and should be rounded down to the whole credit. If a box does not apply to you, leave it blank. Do not enter a dash or zero unless the notes ask for one.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Who may use this form. The IR-3S may be used by a sole trader who has no employees, no foreign income and whose turnover for the tax year does not exceed Cr 48,000. Traders outside these limits must file the full return, form IR-3, and should read the guide IR-3G before they start. Returns must reach the Service by 31 March of the year after the tax year ends. Late returns attract a penalty of Cr 25 for each full week.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Part A: About you",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "form",
+   "title": "IR-3S 2026, Part A: About you",
+   "text": "",
+   "items": [
+    "Taxpayer Number (TPN) = 4471-0293-HH",
+    "Family name = Halloran",
+    "Given name(s) = Ines Margaret",
+    "Date of birth = 14 06 1979",
+    "Trading name = Halloran's Hot Pies",
+    "Main trading address = Stall 6, Cooper's Row Market, Lower Quay, Eskerby",
+    "Postcode = ES2 7DT",
+    "Telephone = 0412 555 0187",
+    "Email = ines@halloranspies.example",
+    "Nature of trade = Hot food, street and market stall",
+    "Date trading began = 02 03 2019",
+    "Did you change address during the tax year? (Yes / No) = No"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Notes for Part A. Your TPN is printed on every letter we send you and on your payment receipts. If you have lost it, call the Taxpayer Line during office hours. Please give the address where you actually trade; if you trade from more than one place, give the main one and list the others on a separate sheet headed with your TPN. We will send our reply to the email address you provide unless you tell us in writing that you prefer post.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Part B: Business income",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "form",
+   "title": "IR-3S 2026, Part B: Business income",
+   "text": "",
+   "items": [
+    "Box 7 Accounting period start = 01 01 2026",
+    "Box 8 Accounting period end = 31 12 2026",
+    "Box 9 Total turnover for the tax year (Cr) = 51,200",
+    "Box 10 Other business income, such as tips pooled with the business (Cr) = ",
+    "Box 11 Total business income (Box 9 plus Box 10) (Cr) = "
+   ],
+   "rows": [],
+   "facts": [
+    "ff-2026-draft-turnover"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Notes for Part B. Turnover means everything you received from customers for goods sold, before any costs are taken off. Include cash, card and token payments. Do not include the Goods and Services Charge you collected on behalf of the Service; show that on your quarterly GSC statements instead. Keep your till rolls, card terminal summaries and takings book for six years. We may ask to see them.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Part C: Allowable expenses",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Enter only costs you paid during the tax year that were wholly for the business. If a cost was partly private, enter only the business share. For vehicle costs, you may use the standard mileage rate printed in the guide instead of actual costs; show your working in the box. Do not claim both for the same vehicle.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "form",
+   "title": "IR-3S 2026, Part C: Allowable expenses",
+   "text": "",
+   "items": [
+    "Box 12 Cost of ingredients and packaging (Cr) = 17,840",
+    "Box 13 Stall rent and pitch charges (Cr) = 4,680",
+    "Box 14 Vehicle costs, mileage method: kilometres x rate (Cr) = 5,300 km x 0.39 = Cr 2,067",
+    "Box 15 Fuel for ovens and warmers, gas and electricity (Cr) = 1,915",
+    "Box 16 Repairs and replacement of small equipment (Cr) = 640",
+    "Box 17 Insurance (Cr) = 590",
+    "Box 18 Accountancy and bank charges (Cr) = 310",
+    "Box 19 Phone and internet (Cr) = 360",
+    "Box 20 Clothing, aprons and laundry (Cr) = 175",
+    "Box 21 Advertising and printing (Cr) = 230",
+    "Box 22 Licences and permit fees (Cr) = 420",
+    "Box 23 Any other allowable expense (Cr) = ",
+    "Box 24 Total allowable expenses (Boxes 12 to 23) (Cr) = "
+   ],
+   "rows": [],
+   "facts": [
+    "ff-2026-vehicle-km"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Notes for Box 22. Include the annual street trading permit fee and any food premises registration charged by the local council. Do not include fines or penalty payments; these are never allowable. If you pay your permit by instalments, enter only the amounts paid within this tax year. Box 23 is for costs that do not fit any other box. If you use it, describe the expense on a separate sheet and attach the sheet to your return.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Part D: Profit and tax",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "form",
+   "title": "IR-3S 2026, Part D: Profit and tax",
+   "text": "",
+   "items": [
+    "Box 25 Net profit (Box 11 minus Box 24) (Cr) = ",
+    "Box 26 Personal allowance (Cr) = ",
+    "Box 27 Taxable profit (Box 25 minus Box 26) (Cr) = ",
+    "Box 28 Tax due on taxable profit, from the rate table (Cr) = ",
+    "Box 29 Payments on account already made for 2026 (Cr) = ",
+    "Box 30 Balance of tax to pay, or refund due (Cr) = ",
+    "Box 31 Pay by direct debit from the account held for last year? (Yes / No) = "
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Notes for Part D. Work through the boxes in order and do not round until Box 28. The rate table is on the back of the guide IR-3G. Any balance must be paid by 31 March following the tax year, the same date as the return is due. If you are due a refund, give your bank details in Part E and we will pay it within thirty days of processing your return.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Part E: Declaration",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "form",
+   "title": "IR-3S 2026, Part E: Declaration",
+   "text": "",
+   "items": [
+    "Bank account name for refunds = ",
+    "Bank sort code and account number = ",
+    "I declare that the information given on this return is correct and complete to the best of my knowledge. (Signature) = ",
+    "Date signed = ",
+    "Name of agent, if any = "
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "form",
+   "title": "Handwritten notes on this draft (PDF annotations, not printed form text)",
+   "text": "",
+   "items": [
+    "Red margin note beside Box 9 = over 48k — must I do the full IR-3??",
+    "Yellow sticky note beside Box 14 = check the km figure against the mileage book before filing",
+    "Yellow sticky note beside Box 23 = look through the receipt tin for anything that fits here"
+   ],
+   "rows": [],
+   "facts": [
+    "ff-note-over-48k"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Privacy. The Service collects the information on this form to assess your tax and to check your entitlement to allowances. We may share it with the Revenue Appeals Panel and with local councils where the law allows. You may ask to see or correct the information we hold about you by writing to the Privacy Officer at the address on the back of the guide. Form IR-3S, revised for the 2026 tax year.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

@@ -1,0 +1,460 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "6. Airend and Drive Service",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "6.1 General",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.1.1 This section describes removal, inspection, tensioning and refitting of the drive belts, and removal and refitting of the airend of the HSR-22. The drive consists of the 22 kW motor, the motor pulley, a set of three wedge belts, the airend pulley and the motor slide base with its tensioning screw. The exploded view is shown in Fig. 6-1 and the corresponding parts are listed in Table 6-1.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.1.2 All work in this section shall be carried out by trained service personnel who have read Section 1. Use only genuine Halvorsen Airtech spare parts. Belts are supplied as matched sets and shall always be replaced as a set, even when only one belt appears damaged.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.1.3 Before starting, prepare the following tools: metric socket and spanner set, torque wrench with a range of 20–120 N·m, straight edge of at least 600 mm length, a spring-type tension gauge with a push-rod, a soft-faced mallet, a two-leg puller for the pulleys, lint-free cloths and a drip tray of at least 5 litres capacity.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "WARNING",
+   "text": "Isolate the compressor at the main switch and lock it in the OFF position before opening any panel. Close the discharge isolating valve and vent the entire system to atmospheric pressure. Wait at least 10 minutes after switching off, because the separator tank, the oil and the airend remain hot. Failure to observe this may result in serious injury from pressurised air, hot oil or an unexpected start.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "6.2 Preparation and Access",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.2.1 Switch off the compressor with the STOP key on the HC-3 controller, then turn the main switch to OFF and fit your personal lock. Confirm on the controller display that the line pressure reads zero before continuing.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.2.2 Remove the top panel and the front and right-hand side panels. Each panel is retained by M6 screws and a captive quarter-turn fastener. Place the panels on a clean surface so that the sound-insulating foam is not damaged.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.2.3 Remove the belt guard (item 1 in Fig. 6-1) by unscrewing the four M8 screws. Note that the guard carries the interlock switch for the controller; do not pull on the connector cable. Disconnect the connector if the guard must be set aside.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "6.3 Belt Removal",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.3.1 Slacken the four motor base fixing screws (item 11) by approximately two turns. Do not remove them.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.3.2 Turn the tensioning screw (item 10) anticlockwise to move the motor towards the airend. Continue until the belts hang loosely in the pulley grooves and can be lifted over the flange of the airend pulley without force.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.3.3 Remove the belts one at a time, starting with the belt nearest the airend housing. Never lever belts over the pulley flange with a screwdriver or similar tool, because this damages the cord and the pulley groove.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "CAUTION",
+   "text": "Do not allow oil or cleaning solvents to contact the belts. Contaminated belts slip, overheat and fail prematurely. If oil has leaked onto the belts, find and rectify the leak and replace the complete belt set.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.3.4 Inspect the belts and pulleys before fitting new belts. Replace the belt set if any of the following is found: cracks across the belt underside, glazed or shiny flanks, frayed edges, swelling, or hardening of the rubber. Check the pulley grooves for wear using a groove gauge. A groove with a visible shiny step at the bottom, or a flange that has become sharp or dished, indicates that the pulley is worn and shall be replaced.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.3.5 Check the alignment of the motor pulley (item 7) and the airend pulley (item 6) by laying the straight edge across the faces of both pulleys. The straight edge shall touch each pulley at two points. Permissible offset is 1 mm. Where the offset is greater, loosen the taper bush of the motor pulley and move the pulley on the shaft, or shift the motor on its slide base, and repeat the check.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "6.4 Belt Fitting and Tensioning",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.4.1 Clean the pulley grooves with a lint-free cloth. Fit the new belts (item 8) over the motor pulley first and then over the airend pulley, with the motor in its fully advanced position. The belts shall seat freely in the grooves; they must not be forced.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.4.2 Turn the tensioning screw clockwise to move the motor away from the airend until the belts are taut. Rotate the airend pulley by hand through at least five revolutions so that the belts distribute evenly in the grooves, then continue tensioning.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.4.3 Check the belt tension at the middle of the free span of the longest-travel belt, with tension as shown in Fig. 6-2. Place the straight edge along the top of the belts from pulley to pulley, apply the push-rod of the tension gauge at the mid-point of the span, and read the deflection against the specified test force. Adjust the tensioning screw until the deflection is correct.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Fig. 6-2 Drive belt tension check",
+   "text": "Technical line drawing, side view, of the belt drive of the HSR-22. A larger motor pulley at the lower left and a smaller airend pulley at the upper right are connected by a wedge belt. A straight edge is laid along the top of the belt from pulley to pulley. At the mid-point of the span a spring tension gauge presses down on the belt with an arrow marked with the test force. A dimension line between the straight edge and the depressed belt shows the deflection. The values must be clearly legible next to their dimension line and force arrow. Plain black-and-white line style with thin leader lines.",
+   "items": [
+    "Motor pulley",
+    "Airend pulley",
+    "Straight edge",
+    "Mid-span",
+    "Tension gauge",
+    "Test force 45 N",
+    "Deflection 6 mm"
+   ],
+   "rows": [],
+   "facts": [
+    "compressor-belt-tension"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.4.4 Tighten the four motor base fixing screws evenly and repeat the tension check, because the tension can change as the screws are tightened. Recheck the pulley alignment as described in 6.3.5.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.4.5 Refit the belt guard and connect the interlock cable. Run the compressor for approximately 30 minutes at load, stop it, isolate it again as in 6.2.1 and check the tension a second time. New belts settle during the first hours of operation; therefore a further check shall be carried out after 50 operating hours and recorded in the service log.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "CAUTION",
+   "text": "Excessive belt tension overloads the airend bearings and the motor bearings. Insufficient tension causes slip, noise and heat. Do not use the belt tension as a means of compensating for a worn pulley.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "6.5 Airend Removal",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.5.1 The airend shall be removed when the controller reports a persistent bearing or vibration fault, when the rotors show contact damage, or when an overhaul is scheduled. Overhaul of the rotors and bearings is carried out only at a Halvorsen Airtech authorised workshop; this section covers removal and refitting of the complete unit.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.5.2 Drain the oil from the separator tank and the oil cooler into the drip tray, as described in 4.5. Remove the belts according to 6.3. Remove the airend pulley (item 6) using the two-leg puller; do not strike the pulley or the shaft.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.5.3 Disconnect the following connections and mark each one for refitting: the inlet valve connection and the unloader line, the discharge hose to the separator tank, the oil supply hose to the airend, and the temperature sensor cable. Cover all open ports immediately with clean plugs or tape to keep out dirt.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.5.4 Support the airend with a lifting strap or a small trolley jack. The airend weighs approximately 68 kg including the inlet valve. Remove the four M12 mounting bolts (item 4) and the washers, then withdraw the airend carefully towards the front, taking care that the rotor shaft does not strike the frame.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "WARNING",
+   "text": "The airend is heavy. Never support it by the hoses, the inlet valve or the discharge flange. Use lifting equipment with sufficient capacity and keep hands clear of the space between the airend and the mounting frame.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "6.6 Airend Refitting",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.6.1 Clean the mounting faces on the frame and on the airend foot. Check that the vibration dampers (item 3) are undamaged and not hardened; replace them if they show cracks or permanent set. Fit new O-rings and gaskets on all connections that were opened.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.6.2 Lift the airend into position and fit the four M12 bolts with their washers. Screw them in by hand first. The four M12 airend mounting bolts are torqued to 85 N·m in a cross pattern, working diagonally from one bolt to the opposite and then to the remaining pair. Do not tighten any bolt fully before all four are seated.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "compressor-airend-bolt-torque"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.6.3 Reconnect the hoses and cables in accordance with the markings made at removal. Hose connections shall be tightened until the sealing face is seated, and then checked for leaks during the first run. Refit the airend pulley on its taper bush, and tighten the bush screws progressively and evenly in turn.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.6.4 Fit the belts and tension them as described in 6.4. Fill the separator tank with the specified oil to the upper mark of the sight glass. Turn the airend by hand through several revolutions at the pulley; it shall turn freely without scraping noises.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.6.5 Before the first start, prime the airend by pouring approximately 1 litre of clean oil into the inlet port. Refit the inlet valve connection. Briefly start the compressor with the STOP key ready and verify that the direction of rotation corresponds to the arrow on the belt guard. Let the compressor run unloaded for 5 minutes and check for oil leaks, abnormal noise and vibration. Then load the compressor and check the discharge temperature on the HC-3 display.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "6.7 Exploded View and Parts List",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.7.1 Fig. 6-1 shows the drive assembly in exploded form. The item numbers correspond to those in Table 6-1. When ordering spare parts, state the compressor type, the serial number from the rating plate and the part number from the table.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Fig. 6-1 Exploded view of the drive assembly",
+   "text": "Exploded isometric line drawing of the HSR-22 drive assembly, with parts separated along a diagonal axis running from the airend at the upper right to the motor at the lower left. From the upper right: the airend with its inlet valve, four mounting bolts with washers above the airend foot, vibration dampers between the foot and the frame rail, the airend pulley on its taper bush, a set of three wedge belts, the motor pulley on its taper bush, the electric motor on its slide base with the tensioning screw at the end, and the belt guard drawn separately in front. Each part has a numbered balloon with a leader line. Black-and-white technical style, thin dash-dot lines showing the assembly axes.",
+   "items": [
+    "1 Belt guard",
+    "2 Airend",
+    "3 Vibration damper",
+    "4 Mounting bolt M12",
+    "5 Taper bush",
+    "6 Airend pulley",
+    "7 Motor pulley",
+    "8 Wedge belt set",
+    "9 Motor",
+    "10 Tensioning screw",
+    "11 Base fixing screw",
+    "12 Slide base"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 6-1 Parts list, drive assembly",
+   "text": "Quantities are for one compressor. Belts are supplied only as a matched set.",
+   "items": [],
+   "rows": [
+    [
+     "Item",
+     "Part no.",
+     "Description",
+     "Qty"
+    ],
+    [
+     "1",
+     "HA-620-1140",
+     "Belt guard with interlock switch",
+     "1"
+    ],
+    [
+     "2",
+     "HA-410-2201",
+     "Airend, complete with inlet valve",
+     "1"
+    ],
+    [
+     "3",
+     "HA-620-3318",
+     "Vibration damper, airend foot",
+     "4"
+    ],
+    [
+     "4",
+     "HA-910-0412",
+     "Bolt M12 × 40, airend mounting",
+     "4"
+    ],
+    [
+     "5",
+     "HA-620-2207",
+     "Taper bush, type 2517",
+     "2"
+    ],
+    [
+     "6",
+     "HA-620-2210",
+     "Airend pulley, 3 grooves SPB",
+     "1"
+    ],
+    [
+     "7",
+     "HA-620-2214",
+     "Motor pulley, 3 grooves SPB",
+     "1"
+    ],
+    [
+     "8",
+     "HA-620-2251",
+     "Wedge belt set, 3 × SPB 1700",
+     "1"
+    ],
+    [
+     "9",
+     "HA-530-2200",
+     "Motor, 22 kW, 400 V, 50 Hz",
+     "1"
+    ],
+    [
+     "10",
+     "HA-620-3402",
+     "Tensioning screw M16 with locknut",
+     "1"
+    ],
+    [
+     "11",
+     "HA-910-0316",
+     "Screw M12 × 35, motor base",
+     "4"
+    ],
+    [
+     "12",
+     "HA-620-3400",
+     "Motor slide base",
+     "1"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "6.8 Final Checks and Records",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.8.1 After any work on the airend or drive, check that all panels, guards and interlocks are refitted and function correctly. Reset the service counter on the HC-3 only for those items that have actually been replaced.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6.8.2 Enter the date, the operating hours, the work performed and the part numbers used in the service log supplied with the compressor. Retain the removed parts until the warranty case, if any, has been closed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

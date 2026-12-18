@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 810" width="800" height="810">
+<defs>
+<pattern id="stipple" width="29" height="27" patternUnits="userSpaceOnUse">
+<rect width="29" height="27" fill="white"/>
+<g fill="black">
+<circle cx="3" cy="4" r="1.05"/><circle cx="14" cy="2" r="0.8"/><circle cx="24" cy="7" r="1.15"/><circle cx="8" cy="13" r="0.9"/><circle cx="18" cy="11" r="0.85"/><circle cx="2" cy="21" r="0.8"/><circle cx="13" cy="23" r="1.1"/><circle cx="22" cy="18" r="0.95"/><circle cx="28" cy="25" r="0.7"/>
+</g>
+</pattern>
+</defs>
+<rect width="800" height="810" fill="white"/>
+<path d="M16 660V12H784V660H740V40H60V660Z" fill="url(#stipple)"/>
+<g fill="none" stroke="black" stroke-linejoin="miter">
+<path d="M60 660V40H740V660" stroke-width="3.2"/>
+<path d="M60 660H740" stroke-width="2.5" stroke-dasharray="15 8"/>
+<g stroke-width="1.85" stroke-dasharray="8 6">
+<ellipse cx="400" cy="350" rx="113.33" ry="95"/>
+<ellipse cx="400" cy="350" rx="226.67" ry="190"/>
+<ellipse cx="400" cy="350" rx="340" ry="285"/>
+<path d="M60 147.4A414 355 0 0 1 198.25 40M601.75 40A414 355 0 0 1 740 147.4"/>
+</g>
+<g stroke-width="2.05" stroke-linecap="butt">
+<path d="M400 40V660"/>
+<path d="M221.02 40L578.98 660"/>
+<path d="M60 153.7L740 546.3"/>
+<path d="M60 350H740"/>
+<path d="M60 546.3L740 153.7"/>
+<path d="M221.02 660L578.98 40"/>
+</g>
+</g>
+<g font-family="sans-serif" font-size="23" fill="black" text-anchor="middle" stroke="white" stroke-width="6" stroke-linejoin="round" paint-order="stroke fill">
+<text x="371" y="93">0 h</text>
+<text x="271" y="76">1 h</text>
+<text x="103" y="164">2 h</text>
+<text x="109" y="336">3 h</text>
+<text x="103" y="551">4 h</text>
+<text x="270" y="641">5 h</text>
+<text x="371" y="627">6 h</text>
+<text x="530" y="641">7 h</text>
+<text x="697" y="551">8 h</text>
+<text x="691" y="336">9 h</text>
+<text x="692" y="163">10 h</text>
+<text x="526" y="76">11 h</text>
+</g>
+<g font-family="sans-serif" font-size="21" text-anchor="middle" fill="black" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke fill">
+<text x="477" y="427" transform="rotate(-38 477 420)">0.5 m</text>
+<text x="555" y="496" transform="rotate(-38 555 489)">1.0 m</text>
+<text x="632" y="565" transform="rotate(-38 632 558)">1.5 m</text>
+<text x="679" y="95" transform="rotate(39 679 88)">2.0 m</text>
+</g>
+<circle cx="400" cy="350" r="6.4" fill="black"/>
+<text x="438" y="347" font-family="serif" font-size="25" font-weight="bold" font-style="italic" text-anchor="middle" fill="black" stroke="white" stroke-width="4" paint-order="stroke fill">A</text>
+<g fill="white" stroke="black" stroke-width="2.7">
+<circle cx="60" cy="350" r="7.2"/><circle cx="740" cy="350" r="7.2"/>
+</g>
+<g font-family="serif" font-size="26" font-weight="bold" font-style="italic" text-anchor="middle" stroke="white" stroke-width="5" paint-order="stroke fill" fill="black">
+<text x="37" y="358">P</text><text x="763" y="358">Q</text>
+</g>
+<g stroke="black" stroke-width="2" fill="none">
+<rect x="61" y="720" width="220" height="11" fill="white"/>
+<rect x="61" y="720" width="110" height="11" fill="black"/>
+<path d="M61 714V735M171 714V735M281 714V735"/>
+</g>
+<text x="61" y="765" font-family="sans-serif" font-size="21" fill="black" textLength="259" lengthAdjust="spacing">0 — 100 — 200 km</text>
+<g fill="none" stroke="black" stroke-width="2.2">
+<path d="M382 719H445"/>
+<path d="M382 760H445" stroke-dasharray="8 6"/>
+</g>
+<g font-family="sans-serif" font-size="21" fill="black">
+<text x="460" y="726">Solid lines: co-tidal (h)</text>
+<text x="460" y="767">Dashed lines: co-range (m)</text>
+</g>
+</svg>

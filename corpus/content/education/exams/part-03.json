@@ -1,0 +1,138 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2023 Marking Scheme",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "This scheme covers Questions 2 and 3 of the 2023 OCN 1140 examination. Full credit requires the textbook equation, explicit substitution using constants from the lecture data sheet (g = 9.81 m s⁻²), and SI units. Error carried forward (ECF) applies across dependent parts provided the method is sound; deduct at most 1 mark per question for omitted or incorrect units, and accept intermediate rounding within ±2%.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Question 2 — Surface Gravity Waves (20 marks)",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "ex-2023-q2-answer"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Part",
+     "Expected Working and Model Answer",
+     "Marks",
+     "Marker Guidance"
+    ],
+    [
+     "2(a)",
+     "Deep-water wavelength for period T = 8.0 s using g = 9.81 m s⁻²: L = gT² / (2π) = (9.81 × 64) / (2π) = 99.92 m ≈ 100 m.",
+     "5",
+     "2 marks formula; 2 marks squaring T and substituting g; 1 mark value (99.9–100 m) with unit. Accept L = 1.56T² from textbook."
+    ],
+    [
+     "2(b)",
+     "Wave phase speed (celerity): c = L / T = 100 / 8.0 ≈ 12.5 m s⁻¹ (equivalently c = gT / 2π = 12.49 m s⁻¹ ≈ 12.5 m/s).",
+     "4",
+     "2 marks c = L/T (or gT/2π); 2 marks evaluation and unit (m/s or m s⁻¹). Full ECF from 2(a)."
+    ],
+    [
+     "2(c)",
+     "Deep-water regime requires water depth d ≥ L / 2; substituting L gives a minimum depth of approximately 50 m (49.96 m unrounded).",
+     "4",
+     "2 marks stating d ≥ L/2; 2 marks depth (~50 m) with unit. Max 1 mark if shallow-water criterion d ≤ L/20 is confused."
+    ],
+    [
+     "2(d)",
+     "During shoaling into shallow water (d < L/20), period T stays constant, phase speed falls toward c = √(gd), wavelength L = cT shortens, and wave height H grows; steepness H/L increases until breaking.",
+     "7",
+     "2 marks invariant T; 2 marks decreasing c and L; 2 marks rising H and steepness; 1 mark breaking limit (H/L ≈ 1/7 or H/d ≈ 0.78)."
+    ],
+    [
+     "Total",
+     "",
+     "20",
+     "Award 0 method marks in 2(a)–(b) if shallow-water speed equation is used."
+    ]
+   ],
+   "text": "Note: Accept g/(2π) = 1.56 m s⁻² in 2(a) where clearly linked to the data sheet constant.",
+   "title": "Table 2.1: Marking scheme for 2023 Question 2 (deep-water wave properties and shoaling).",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Question 3 — Harmonic Tidal Analysis (20 marks)",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "ex-2023-q3-form-factor-answer"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Part",
+     "Expected Working and Model Answer",
+     "Marks",
+     "Marker Guidance"
+    ],
+    [
+     "3(a)",
+     "M₂ (principal lunar, 12.42 h) and S₂ (principal solar, 12.00 h) are semidiurnal constituents; K₁ (lunisolar, 23.93 h) and O₁ (principal lunar, 25.82 h) are diurnal constituents linked to lunar and solar declination.",
+     "4",
+     "1 mark per constituent correctly classified by forcing body and diurnal/semidiurnal band. Exact periods not required."
+    ],
+    [
+     "3(b)",
+     "Form factor F = (K₁ + O₁) / (M₂ + S₂). Given station amplitudes K₁ = 0.30 m, O₁ = 0.20 m, M₂ = 0.90 m, and S₂ = 0.30 m: F = (0.30 + 0.20) / (0.90 + 0.30) = 0.50 / 1.20 = 0.417 ≈ 0.42.",
+     "6",
+     "2 marks formula; 2 marks diurnal sum (0.50 m) and semidiurnal sum (1.20 m); 2 marks dimensionless value 0.42 (accept 0.417). Deduct 1 mark if metres are attached to F."
+    ],
+    [
+     "3(c)",
+     "Since 0.25 ≤ F < 1.50, the tide is mixed, mainly semidiurnal: two high waters and two low waters occur each lunar day (~24 h 50 min), with pronounced diurnal inequality between successive highs or lows.",
+     "5",
+     "2 marks class interval (0.25–1.50); 2 marks naming 'mixed, mainly semidiurnal'; 1 mark daily inequality description. ECF from 3(b)."
+    ],
+    [
+     "3(d)",
+     "Spring–neap modulation (~14.77-day cycle) arises from interference between M₂ and S₂: constructive alignment at syzygy (new/full moon) produces spring tides of maximum range; destructive alignment at quadrature (quarter moons) gives neap tides of minimum range.",
+     "5",
+     "2 marks M₂/S₂ interference; 2 marks syzygy/spring and quadrature/neap pairing; 1 mark fortnightly period (~14.8 d)."
+    ],
+    [
+     "Total",
+     "",
+     "20",
+     "Accept 'form number' in place of 'form factor'."
+    ]
+   ],
+   "text": "Note: Standard Defant thresholds are 0.25, 1.50, and 3.00; do not penalise minor boundary notation differences (< vs ≤).",
+   "title": "Table 3.1: Marking scheme for 2023 Question 3 (tidal constituents and form factor).",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Scripts showing correct physical reasoning with minor arithmetic slips should be flagged for second marking if the candidate sits within 2 marks of a grade boundary. Keep annotated working on the cover mark grid.",
+   "title": "Examiners' Moderation Note",
+   "type": "aside"
+  }
+ ]
+}

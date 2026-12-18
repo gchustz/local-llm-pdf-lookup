@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="Helvetica, Arial, sans-serif">
+<defs>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f3e8"/><stop offset="1" stop-color="#ebe5d3"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b9c0c6"/><stop offset="0.5" stop-color="#e3e7ea"/><stop offset="1" stop-color="#a7afb6"/></linearGradient>
+<linearGradient id="chan" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5d666d"/><stop offset="0.25" stop-color="#8d969c"/><stop offset="0.75" stop-color="#8d969c"/><stop offset="1" stop-color="#5d666d"/></linearGradient>
+<linearGradient id="frame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5f7f99"/><stop offset="0.5" stop-color="#34556f"/><stop offset="1" stop-color="#223a4e"/></linearGradient>
+<linearGradient id="cyl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d858b"/><stop offset="0.35" stop-color="#f2f4f5"/><stop offset="1" stop-color="#6a7278"/></linearGradient>
+<linearGradient id="thimble" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d2f31"/><stop offset="0.4" stop-color="#6b7075"/><stop offset="1" stop-color="#1e2022"/></linearGradient>
+<radialGradient id="disc" cx="0.4" cy="0.35" r="0.8"><stop offset="0" stop-color="#d9dde0"/><stop offset="1" stop-color="#8f979d"/></radialGradient>
+</defs>
+<rect width="800" height="560" fill="url(#paper)"/>
+<rect x="8" y="8" width="784" height="544" fill="none" stroke="#8a826c" stroke-width="1"/>
+
+<!-- rotor section -->
+<g>
+<rect x="250" y="110" width="80" height="230" fill="url(#chan)"/>
+<path d="M250 225 L330 205 V340 H250 Z" fill="#a4acb2" stroke="#3b4248" stroke-width="1"/>
+<path d="M190 110 H250 V340 H200 V140 L190 133 Z" fill="url(#steel)" stroke="#20262b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M330 110 H390 V133 L380 140 V340 H330 Z" fill="url(#steel)" stroke="#20262b" stroke-width="1.6" stroke-linejoin="round"/>
+<path stroke="#4a5560" stroke-width="0.8" fill="none" d="M200 170 L250 120 M200 185 L250 135 M200 200 L250 150 M200 215 L250 165 M200 230 L250 180 M200 245 L250 195 M200 260 L250 210 M200 275 L250 225 M200 290 L250 240 M200 305 L250 255 M200 320 L250 270 M200 335 L250 285 M200 125 L215 110 M200 140 L230 110 M200 155 L245 110 M215 340 L250 305 M230 340 L250 320 M245 340 L250 335"/>
+<path stroke="#4a5560" stroke-width="0.8" fill="none" d="M330 170 L380 120 M330 185 L380 135 M330 200 L380 150 M330 215 L380 165 M330 230 L380 180 M330 245 L380 195 M330 260 L380 210 M330 275 L380 225 M330 290 L380 240 M330 305 L380 255 M330 320 L380 270 M330 335 L380 285 M330 125 L345 110 M330 140 L360 110 M330 155 L375 110 M345 340 L380 305 M360 340 L380 320 M375 340 L380 335"/>
+<!-- worn face polish -->
+<path d="M200 140 V340 M380 140 V340" stroke="#ffffff" stroke-width="1.2" opacity="0.7" fill="none"/>
+</g>
+
+<!-- frame shadow and frame -->
+<path d="M154 54 H434 V219 H412 V84 H176 V219 H154 Z" fill="#000" opacity="0.18"/>
+<path d="M158 50 H422 Q430 50 430 58 V215 H408 V80 H172 V215 H150 V58 Q150 50 158 50 Z" fill="url(#frame)" stroke="#142636" stroke-width="1.5"/>
+<path d="M160 56 H420 M156 66 V205 M424 66 V205" stroke="#a9c4d8" stroke-width="1.2" opacity="0.6" fill="none"/>
+
+<!-- anvil (fixed) -->
+<rect x="166" y="172" width="34" height="16" fill="url(#cyl)" stroke="#20262b" stroke-width="1.2"/>
+<rect x="195" y="172" width="5" height="16" fill="#d7c9a0" stroke="#20262b" stroke-width="1"/>
+<!-- spindle -->
+<rect x="380" y="174" width="52" height="12" fill="url(#cyl)" stroke="#20262b" stroke-width="1.2"/>
+<rect x="376" y="174" width="4" height="12" fill="#d7c9a0" stroke="#20262b" stroke-width="1"/>
+<!-- barrel -->
+<rect x="430" y="161" width="76" height="38" fill="url(#cyl)" stroke="#20262b" stroke-width="1.2"/>
+<path d="M434 180 H504 M438 180 V170 M446 180 V172 M454 180 V170 M462 180 V172 M470 180 V170 M478 180 V172 M486 180 V170 M494 180 V172 M442 180 V189 M458 180 V189 M474 180 V189 M490 180 V189" stroke="#222" stroke-width="0.9" fill="none"/>
+<!-- thimble -->
+<path d="M500 154 H556 Q564 154 564 162 V198 Q564 206 556 206 H500 Z" fill="url(#thimble)" stroke="#111" stroke-width="1.2"/>
+<path d="M508 156 V204 M515 156 V204 M522 156 V204 M529 156 V204 M536 156 V204 M543 156 V204 M550 156 V204 M557 156 V204" stroke="#b5babe" stroke-width="0.8" opacity="0.7" fill="none"/>
+<rect x="564" y="165" width="26" height="30" rx="6" fill="url(#thimble)" stroke="#111" stroke-width="1.2"/>
+
+<!-- centre line of anvils -->
+<path d="M96 180 H150 M174 180 H445" stroke="#a8321f" stroke-width="1" stroke-dasharray="12 3 2 3" fill="none"/>
+
+<!-- dimension -->
+<path d="M100 110 H190" stroke="#222" stroke-width="0.9" stroke-dasharray="6 2" fill="none"/>
+<path d="M110 110 V180" stroke="#222" stroke-width="1" fill="none"/>
+<polygon points="110,110 106,121 114,121" fill="#222"/>
+<polygon points="110,180 106,169 114,169" fill="#222"/>
+<text x="102" y="149" font-size="14" text-anchor="end" fill="#1a1a1a">10 mm</text>
+
+<!-- labels -->
+<path d="M466 113 L392 124" stroke="#222" stroke-width="1" fill="none"/>
+<circle cx="392" cy="124" r="2.5" fill="#222"/>
+<text x="470" y="117" font-size="14" fill="#1a1a1a">Wear ridge</text>
+<path d="M92 268 L186 190" stroke="#222" stroke-width="1" fill="none"/>
+<circle cx="186" cy="190" r="2.5" fill="#222"/>
+<text x="52" y="282" font-size="14" fill="#1a1a1a">Anvil</text>
+
+<!-- face view -->
+<g>
+<circle cx="633" cy="403" r="105" fill="#000" opacity="0.15"/>
+<circle cx="630" cy="400" r="105" fill="url(#disc)" stroke="#2a3238" stroke-width="1.5"/>
+<circle cx="630" cy="400" r="102.5" fill="none" stroke="#eef1f3" stroke-width="4" opacity="0.8"/>
+<circle cx="630" cy="400" r="77" fill="none" stroke="#6f777d" stroke-width="26" opacity="0.45"/>
+<circle cx="630" cy="400" r="64" fill="none" stroke="#3b4248" stroke-width="0.8"/>
+<circle cx="630" cy="400" r="90" fill="none" stroke="#3b4248" stroke-width="0.8"/>
+<circle cx="630" cy="400" r="38" fill="#7b838a" stroke="#2a3238" stroke-width="1.2"/>
+<circle cx="630" cy="400" r="11" fill="#2b3035"/>
+<g fill="#2b3035"><circle cx="630" cy="378" r="4.5"/><circle cx="650.9" cy="393.2" r="4.5"/><circle cx="642.9" cy="417.8" r="4.5"/><circle cx="617.1" cy="417.8" r="4.5"/><circle cx="609.1" cy="393.2" r="4.5"/></g>
+<path d="M630 336 V310 M675.3 354.7 L693.6 336.4 M694 400 H720 M675.3 445.3 L693.6 463.6 M630 464 V490 M584.7 445.3 L566.4 463.6 M566 400 H540 M584.7 354.7 L566.4 336.4" stroke="#f6f2e4" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+<path d="M630 336 V310" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+<path d="M652 291 L632 308" stroke="#222" stroke-width="1" fill="none"/>
+<circle cx="632" cy="308" r="2.5" fill="#222"/>
+<text x="656" y="288" font-size="14" fill="#1a1a1a">First chalk mark</text>
+<path d="M684 516 L659 473" stroke="#222" stroke-width="1" fill="none"/>
+<circle cx="659" cy="473" r="2.5" fill="#222"/>
+<text x="680" y="532" font-size="14" fill="#1a1a1a">Pad track</text>
+</g>
+</svg>

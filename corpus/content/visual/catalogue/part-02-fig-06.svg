@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="Georgia, serif">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9b9a0"/><stop offset="1" stop-color="#8fa188"/></linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8603d"/><stop offset="1" stop-color="#8f4528"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f2f6"/><stop offset="1" stop-color="#fbf6e6"/></linearGradient>
+<radialGradient id="top" cx="0.45" cy="0.4" r="0.7"><stop offset="0" stop-color="#f1e2c4"/><stop offset="1" stop-color="#d4bb8e"/></radialGradient>
+<radialGradient id="brass" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#f3dc8a"/><stop offset="1" stop-color="#9a7421"/></radialGradient>
+<linearGradient id="col" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b99c6c"/><stop offset="0.4" stop-color="#e6d3a9"/><stop offset="1" stop-color="#a98c5c"/></linearGradient>
+<radialGradient id="orange" cx="0.4" cy="0.4" r="0.7"><stop offset="0" stop-color="#e5503a"/><stop offset="1" stop-color="#8e1420"/></radialGradient>
+<linearGradient id="cup" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9a5a36"/><stop offset="0.4" stop-color="#c47e52"/><stop offset="1" stop-color="#7a4126"/></linearGradient>
+</defs>
+<rect width="800" height="700" fill="#f4efe6"/>
+<rect x="0" y="0" width="800" height="440" fill="url(#wall)"/>
+<rect x="150" y="40" width="500" height="290" fill="#7e8f76"/>
+<rect x="170" y="58" width="460" height="254" fill="url(#sky)"/>
+<path d="M400 58V312M170 185H630" stroke="#d9dfd0" stroke-width="8"/>
+<path d="M200 312L300 58h40L240 312z M470 312L540 58h30L510 312z" fill="#fff" opacity="0.35"/>
+<rect x="130" y="326" width="540" height="18" fill="#c7d2bd"/>
+<rect x="130" y="344" width="540" height="6" fill="#6f8068" opacity="0.5"/>
+<rect x="0" y="440" width="800" height="260" fill="url(#floor)"/>
+<g stroke="#6e3119" stroke-width="2" opacity="0.6">
+<path d="M0 480H800M0 530H800M0 590H800M0 660H800"/>
+<path d="M100 440L40 480M240 440L200 480M380 440L360 480M520 440L520 480M660 440L690 480M780 440L830 480"/>
+<path d="M60 480L20 530M200 480L160 530M340 480L310 530M480 480L470 530M620 480L630 530M760 480L790 530"/>
+<path d="M0 530L-30 590M130 530L90 590M280 530L240 590M430 530L420 590M580 530L590 590M730 530L760 590"/>
+</g>
+<ellipse cx="400" cy="640" rx="260" ry="26" fill="#3a1a0e" opacity="0.35"/>
+<!-- legs -->
+<path d="M382 400L380 520L300 600Q285 615 270 632L292 640Q310 618 338 604L398 545L400 400z" fill="#c4a874"/>
+<path d="M418 400L420 520L500 600Q515 615 530 632L508 640Q490 618 462 604L402 545L400 400z" fill="#a98c5c"/>
+<path d="M392 520L388 640Q400 652 412 640L408 520z" fill="#d6c196"/>
+<path d="M270 632Q280 612 300 600" stroke="#7a6038" fill="none" stroke-width="3"/>
+<!-- column -->
+<path d="M386 345H414L411 380Q420 392 410 405L406 440Q414 455 404 470L408 530H392L396 470Q386 455 394 440L390 405Q380 392 389 380z" fill="url(#col)"/>
+<!-- table top edge -->
+<ellipse cx="400" cy="320" rx="270" ry="60" fill="#a88b5c"/>
+<path d="M130 316Q130 350 400 372Q670 350 670 316L670 324Q670 368 400 384Q130 368 130 324z" fill="#c2a572"/>
+<ellipse cx="400" cy="310" rx="270" ry="60" fill="url(#top)"/>
+<g stroke="#a78a5a" stroke-width="1.2" opacity="0.75">
+<path d="M400 310L130 310M400 310L670 310M400 310L236 255M400 310L564 255M400 310L236 365M400 310L564 365M400 310L400 250M400 310L400 370M400 310L320 252M400 310L480 252M400 310L320 368M400 310L480 368"/>
+</g>
+<g stroke="#c9a96f" stroke-width="0.8" fill="none" opacity="0.7">
+<path d="M170 305Q260 295 360 308M440 312Q540 322 630 312M300 340Q340 335 380 330M450 285Q520 275 580 285M260 280Q300 285 340 290"/>
+</g>
+<ellipse cx="400" cy="310" rx="26" ry="8" fill="#6d5220"/>
+<ellipse cx="400" cy="309" rx="22" ry="6.5" fill="url(#brass)"/>
+<!-- runner -->
+<path d="M250 318Q330 290 420 300Q520 312 560 330Q500 345 420 338Q340 335 250 318z" fill="#e8dfc9" stroke="#c6b99b"/>
+<path d="M290 316Q340 305 380 312M430 320Q480 326 530 328M330 325Q370 328 410 326" stroke="#bfb293" fill="none" stroke-width="1.5"/>
+<!-- cups -->
+<g>
+<ellipse cx="318" cy="316" rx="20" ry="6" fill="#5a2e19"/>
+<path d="M298 290H338L332 316Q318 324 304 316z" fill="url(#cup)"/>
+<ellipse cx="318" cy="290" rx="20" ry="6" fill="#e0b48a"/>
+<ellipse cx="318" cy="291" rx="15" ry="4" fill="#2e1608"/>
+<path d="M338 297Q352 297 348 308Q344 312 334 311" stroke="#a5603a" stroke-width="4" fill="none"/>
+<ellipse cx="430" cy="322" rx="20" ry="6" fill="#5a2e19"/>
+<path d="M410 296H450L444 322Q430 330 416 322z" fill="url(#cup)"/>
+<ellipse cx="430" cy="296" rx="20" ry="6" fill="#e0b48a"/>
+<ellipse cx="430" cy="297" rx="15" ry="4" fill="#2e1608"/>
+<path d="M410 303Q396 303 400 314Q404 318 412 317" stroke="#a5603a" stroke-width="4" fill="none"/>
+</g>
+<!-- orange -->
+<ellipse cx="504" cy="328" rx="26" ry="8" fill="#5a3a20" opacity="0.4"/>
+<path d="M478 312Q480 336 504 336Q528 336 530 312z" fill="#d9541e"/>
+<ellipse cx="504" cy="312" rx="26" ry="9" fill="#f0b090"/>
+<ellipse cx="504" cy="312" rx="22" ry="7" fill="url(#orange)"/>
+<path d="M504 312L504 305M504 312L488 308M504 312L520 308M504 312L490 316M504 312L518 316" stroke="#f3a090" stroke-width="1.5"/>
+<!-- labels -->
+<g font-size="15" fill="#2b2a24">
+<text x="400" y="30" font-size="20" text-anchor="middle" fill="#2b2a24">Alder Pedestal Table — Kiln-Dried Ash</text>
+<path d="M606 560L520 612" stroke="#2b2a24"/><circle cx="520" cy="612" r="3" fill="#2b2a24"/>
+<text x="610" y="560">Tripod splayed base</text>
+<path d="M312 220L396 305" stroke="#2b2a24"/><circle cx="397" cy="306" r="3" fill="#2b2a24"/>
+<text x="180" y="218">Recessed brass centre disc</text>
+</g>
+</svg>

@@ -1,0 +1,244 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Financial review",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The year’s trading",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We earned an operating profit of £495,000 on revenue of £4,820,000 in the year ended 31 December 2023. I am reasonably pleased with the result. For much of the spring we had the rather uncomfortable business of working our way through a book of orders priced when we could buy quite a bit more timber for our money.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The summer was good to us. We had a long run of work on the bench for two local builders and very few of the interruptions that go with waiting for a site to be ready. We were able to give reasonably firm delivery dates to our smaller customers too. A good deal of the credit for this goes to the people who do the measuring up.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "How we arrived at our operating profit",
+   "text": "Amounts are in thousands of pounds. Figures in brackets are amounts deducted.",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2023 £’000"
+    ],
+    [
+     "Revenue",
+     "4,820"
+    ],
+    [
+     "Cost of sales",
+     "(3,378)"
+    ],
+    [
+     "Gross profit",
+     "1,442"
+    ],
+    [
+     "Distribution costs",
+     "(186)"
+    ],
+    [
+     "Administrative expenses",
+     "(761)"
+    ],
+    [
+     "Operating profit",
+     "495"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "By operating margin we mean operating profit divided by revenue. For 2023 our operating margin was 10.3% (495 ÷ 4,820), rounded to one decimal place.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "y1-op-margin-definition",
+    "y1-op-margin-2023"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There is quite a spread in the return we get on individual jobs. A set of six identical windows generally earns its keep very well. Six windows in an old house in Kelderby may look much the same from the road and each need a drawing of its own. We have been a little better this year at allowing for the drawing office time when we quote for this sort of work.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Timber and other workshop costs",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Timber prices gave us most trouble in the first five months. The price of the better grades of redwood had gone up and the lengths we generally ask for were in short supply. On a number of occasions we bought longer lengths to be sure of getting a delivery. There is a cost to this even where we can eventually find a use for all the short ends.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We keep a rack by the saw for pieces worth putting by. In April we started putting the cutting lists for the smaller jobs up there as well. It sounds a very small thing. It has saved opening up a fresh pack on quite a few occasions and the men tell me they can now see what is at the back of the rack.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "By September we were getting a little relief on the price of softwood. Oak remained dear, particularly in the wider boards we use for stair work. We buy much of our oak against a particular order and can usually get a price from the merchant while we are preparing our estimate. The difficulty comes when there is a long interval between the estimate going out and the customer giving us the go-ahead.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Our estimates now say how long we can hold the price and we make a diary entry to ring the customer a few days before that time is up. We have kept to the prices already agreed on work booked in under the old arrangements. The last sizeable job on those terms went out of the yard in July.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Workshop wages include the time spent training our apprentices. There is a fair call on a senior joiner’s time in the early months and we allow for this in setting the weekly work programme. We had very little Saturday working in the second half. This helped to meet some of the extra cost of the increase in basic rates agreed in June.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Delivery and office expenses",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "It cost us £186,000 to get the work out to customers. This includes our drivers’ wages, the running costs and depreciation of the lorries and vans, and the sums paid to outside hauliers. We still use a local carrier for the occasional load that needs to be on site early in the morning some distance from Kelderby.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There was a useful saving in mileage once we got back to having a regular delivery day for the villages to the west of the town. We have had less success with collections of empty stillages. These are costly to replace and we shall have to persevere with getting them back, even if it means a journey out with an empty van now and again.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Administrative expenses came to £761,000. The larger items here are salaries and the cost of running the office and drawing office. We have also charged a customer rebate to administrative expenses. Under the arrangement we have with this customer a rebate becomes payable once purchases for the calendar year reach an agreed sum. We allowed for the full amount due at 31 December in drawing up the accounts. The credit went on to the customer’s account in January.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We had the office roof over the old part of the building stripped and re-felted in August. For some time we had been paying for a succession of small repairs, generally after a spell of rain with the wind in the east. The whole of the bill for the August work has gone through expenses this year.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Stock and money owing to us",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We closed the works for the Christmas break on 22 December and took stock that afternoon and the following morning. There were two deliveries of timber over the break. Both were entered separately on the stock sheets and the invoices have been included in the December purchases. I mention this as there was a good deal of timber still in its wrapping in the yard when we came back in January.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Work in progress included a staircase and several sets of frames ready for glazing. We went through the job cards with the foreman to establish how far each had got. We include materials used, time spent in the workshop and a share of workshop overheads. We take no credit for the profit we hope to earn on the finished article.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Most of our trade customers pay in the month following delivery. A few like to have a signed delivery ticket with each invoice and we lost time in the early part of the year getting copies out to them. The drivers now bring the tickets straight into the office at the end of the day. It has made quite a difference to the pile of queries at the month end.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Cash requirements",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Our heaviest calls on the bank account tend to come just after the summer and Christmas holidays. Wages and the timber merchants’ accounts fall due much as usual and we have a week or more of very little going out on the lorries to invoice. We have allowed for both quiet spells in our cash estimates for the coming year.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We have some work to do on the dust extraction pipework when the works shut in the summer. I have put aside the full amount of the estimate in our plans for July. I would like to see how the spring orders come in before we commit ourselves to replacing the smaller of the two delivery vans.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Margaret Oduya\nFinance Director\n14 April 2024",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

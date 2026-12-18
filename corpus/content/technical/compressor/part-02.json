@@ -1,0 +1,212 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "2. Technical Specifications",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.1 General",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "2.1.1 This section gives the rated data, physical dimensions and electrical interface values for the HSR-22 oil-injected rotary screw compressor fitted with the HC-3 controller. All values are stated in SI units and apply to a unit in new condition, installed and operated in accordance with Section 1.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "2.1.2 Free air delivery is measured according to the test method used by Halvorsen Airtech AB for the HSR series, with intake air at 20 °C and 100 kPa absolute. Deviations of up to ±5 % are normal between individual units and should not be treated as a fault.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.2 Main Specification",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "2.2.1 The principal data for the compressor are listed in Table 2-1. Rated values on the nameplate (see 1.4.2) take precedence if they differ from this table for a special-order unit.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 2-1 Main specification, HSR-22",
+   "text": "Sound level is measured at 1 m distance, free-field conditions, at full load.",
+   "items": [],
+   "rows": [
+    [
+     "Parameter",
+     "Value"
+    ],
+    [
+     "Model",
+     "HSR-22"
+    ],
+    [
+     "Motor rating",
+     "22 kW, 400 V 3~ 50 Hz"
+    ],
+    [
+     "Maximum working pressure",
+     "10 bar"
+    ],
+    [
+     "Free air delivery",
+     "3.6 m³/min at 7.5 bar"
+    ],
+    [
+     "Oil capacity (system total)",
+     "14 L Halvorsen AirLube S46"
+    ],
+    [
+     "Ambient temperature range",
+     "2–45 °C"
+    ],
+    [
+     "Sound level",
+     "68 dB(A)"
+    ],
+    [
+     "Controller",
+     "HC-3"
+    ],
+    [
+     "Cooling",
+     "Air-cooled, oil and aftercooler"
+    ]
+   ],
+   "facts": [
+    "compressor-model-rating",
+    "compressor-oil-capacity"
+   ]
+  },
+  {
+   "type": "aside",
+   "title": "CAUTION",
+   "text": "Do not operate the compressor below 2 °C ambient temperature. Oil viscosity at low temperature may prevent adequate lubrication of the airend at start-up. For installations that may fall below this limit, contact Halvorsen Airtech AB service before commissioning.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "2.2.2 Above 45 °C ambient the HC-3 will raise a high-temperature warning and, if the condition persists, will stop the unit. Ensure that the ventilation requirements in 3.2 of the Installation Guide are met, with a minimum clearance of 600 mm around the cooling air inlets.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.3 Dimensions and Mass",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "2.3.1 The overall dimensions and dry mass of the unit are shown in Figure 2-1. The mass includes the enclosure, motor and airend but excludes the oil charge. The unit should be lifted only by the forklift pockets in the base frame; the lifting eyes on the motor must not be used for the complete unit.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Figure 2-1 Overall dimensions of the HSR-22",
+   "text": "Three-view technical dimension drawing in thin black line style on white background: front elevation, side elevation and plan view of a rectangular sheet-metal compressor enclosure on a base frame with two forklift pockets. Dimension lines with arrows show length 1650 mm, width 900 mm and height 1250 mm. A small boxed note beside the drawing states the mass 620 kg. Show the control panel on the front face, cooling air inlet louvres on the side, and the discharge connection at the rear. Style similar to a Scandinavian industrial manual, with no colour.",
+   "items": [
+    "1650",
+    "900",
+    "1250",
+    "620 kg",
+    "Front",
+    "Side",
+    "Plan",
+    "Control panel",
+    "Air inlet",
+    "Air outlet",
+    "Forklift pockets"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.4 Electrical Data",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "2.4.1 The supply must be a three-phase, four-wire system with protective earth. Voltage tolerance is ±10 % and frequency tolerance ±2 %. The installer is responsible for upstream short-circuit protection and for sizing the supply cable according to local regulations and the cable length.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "2.4.2 The motor is protected by a thermal overload relay set by Halvorsen Airtech AB at the factory. The setting must not be altered unless the supply voltage differs from the nameplate value, and then only by authorised personnel.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.5 Pressure Transducer Input",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "2.5.1 The HC-3 reads system pressure from analogue input AI1, which expects a two-wire 4–20 mA signal from a transducer with a measuring range of 0–16 bar. A signal of 4 mA corresponds to 0 bar and 20 mA to 16 bar, with linear scaling between the two points. The loop is supplied at 24 V DC from terminal X4 of the controller.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "2.5.2 A current below 3.6 mA or above 21 mA is interpreted by the controller as a sensor or wiring failure and is reported as a fault (see Section 3). Use screened cable for the transducer loop and connect the screen at the controller end only. Substituting a transducer with another measuring range will give incorrect readings and will also move the pressure trip points.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "WARNING",
+   "text": "Never disconnect or replace the pressure transducer while the system is pressurised. Stop the compressor, isolate the supply, and vent the system to 0 bar before work is begun.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

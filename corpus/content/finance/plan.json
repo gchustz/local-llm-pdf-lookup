@@ -1,0 +1,782 @@
+{
+ "summary": "A fictional PDF library for a part-time bookkeeper at Hollin Ridge Joinery Ltd who needs one number and its source before a meeting. It holds five documents. Two are Hollin Ridge annual reports: FY2023, and FY2024, which restates FY2023. The third is the FY2025 annual report of the competitor Corvane Timber Supplies plc. The last two are Hollin Ridge's twelve 2024 Wexmoor Bank statements and a bundle of 2024 supplier invoices. The figures tie together. FY2023 revenue was first reported as £4,820k and restated to £4,760k after a £60k customer rebate was reclassified; footnote 2 explains this, and operating profit stays at £495k. The year-two segment table runs over three pages, and its £000 unit appears only in the first header. Hollin Ridge measures operating margin as operating profit ÷ revenue, while Corvane uses EBITDA ÷ revenue. Brannock invoice INV-7712 is for £14,388.00, but the bank statement shows £14,838.00 paid. The bank closing balance of £112,905.62 matches the year-two cash note. There are 56 facts, and 11 of them can be seen only in figures.",
+ "docs": [
+  {
+   "id": "annual-y1",
+   "title": "Hollin Ridge Joinery Ltd — Annual Report and Accounts for the year ended 31 December 2023",
+   "author": "Margaret Oduya, Finance Director",
+   "date": "2024-04-14",
+   "synopsis": "A modest, plain-spoken report from a family-run joinery firm in Kelderby. The voice is cautious and slightly homely, and the Finance Director explains figures in short sentences. It reports FY2023 revenue of £4,820k and operating profit of £495k, defines operating margin, and treats a customer rebate as an administrative expense. Year two later restates these figures.",
+   "sections": [
+    {
+     "title": "Chair's letter",
+     "brief": "A warm three-page letter from the chair about a steady year, with thanks to staff. A full-width photo shows the Kelderby workshop: green sliding doors with 'Unit 4' painted in white above them. The letter states that the board paid a final dividend of £120,000, or £1.20 per share on 100,000 shares. Do not give the revenue figure here.",
+     "pages": 3,
+     "facts": [
+      "y1-workshop-photo",
+      "y1-dividend-2023"
+     ]
+    },
+    {
+     "title": "Business review",
+     "brief": "Five pages on the three product lines (fitted kitchens, staircases, commercial fit-out), customers and workshop capacity. Include a bar chart of revenue for 2021–2023 with bar labels £3,910k, £4,350k and £4,820k. Do not repeat the 2021 and 2022 values in the text. Include a simple map with pins at two sites, Unit 4 Kelderby Trading Estate and the Ashmoor Lane timber store. Name the sites only on the map; the text says only 'our two sites'.",
+     "pages": 5,
+     "facts": [
+      "y1-revenue-chart",
+      "y1-sites-map"
+     ]
+    },
+    {
+     "title": "Financial review",
+     "brief": "Four pages by the FD. State the house definition plainly: 'By operating margin we mean operating profit divided by revenue.' Give the FY2023 operating margin as 10.3% (495 ÷ 4,820). Discuss cost pressure in timber prices. Use the original, unrestated figures throughout.",
+     "pages": 4,
+     "facts": [
+      "y1-op-margin-definition",
+      "y1-op-margin-2023"
+     ]
+    },
+    {
+     "title": "Primary statements",
+     "brief": "Four pages with the income statement, balance sheet and cash flow, all in £000. Income statement for 2023: revenue 4,820; cost of sales (3,135); gross profit 1,685; administrative expenses (1,190); operating profit 495; finance costs (38); profit before tax 457; tax (110); profit after tax 347. Every subtotal must add up. Comparatives for 2022 may be invented, but they must add up too.",
+     "pages": 4,
+     "facts": [
+      "y1-revenue-2023",
+      "y1-gross-profit-2023",
+      "y1-admin-2023",
+      "y1-operating-profit-2023",
+      "y1-profit-after-tax-2023"
+     ]
+    },
+    {
+     "title": "Notes to the accounts",
+     "brief": "Six pages of notes. Note 1 (accounting policies) states that volume rebates to the customer Marlow & Pike Developments, £60k in 2023, are included in administrative expenses. Note 9 states that the Unit 4 lease requires a refundable deposit of £18,000, held by the landlord Kelderby Estates. Other notes (tax, fixed assets, payables) should agree with the primary statements.",
+     "pages": 6,
+     "facts": [
+      "y1-customer-rebate-policy",
+      "y1-lease-deposit"
+     ]
+    },
+    {
+     "title": "Directors and governance",
+     "brief": "Two short pages listing the directors. Margaret Oduya is named as Finance Director and company secretary. Include a brief statement of directors' responsibilities.",
+     "pages": 2,
+     "facts": [
+      "y1-fd-name"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "annual-y2",
+   "title": "Hollin Ridge Joinery Ltd — Annual Report and Accounts for the year ended 31 December 2024",
+   "author": "Priya Halvorsen, Finance Director",
+   "date": "2025-04-22",
+   "synopsis": "A more formal and precise report written by the new Finance Director, who explains her methods in detail. It reports FY2024 revenue of £5,310k and operating profit of £580k. It restates FY2023 to treat the Marlow & Pike rebate as a deduction from revenue, explained in footnote 2. It also includes a three-page segment table whose £000 unit is stated only once.",
+   "sections": [
+    {
+     "title": "Chair's statement",
+     "brief": "Two pages on investment and growth. Include a photo of the new CNC router in Unit 6, with the machine plate reading 'Beltane 2400'. Do not name the model in the text; call it only 'our new router'.",
+     "pages": 2,
+     "facts": [
+      "y2-cnc-photo"
+     ]
+    },
+    {
+     "title": "Strategic report",
+     "brief": "Four pages on markets and suppliers. Include a pie chart of 2024 revenue by segment, labelled Fitted kitchens 49.7%, Staircases 26.7% and Commercial fit-out 23.6%. Do not give the percentages in the text. State that Brannock Hardwoods remains the largest supplier, with 2024 purchases of £148k.",
+     "pages": 4,
+     "facts": [
+      "y2-segment-pie",
+      "y2-brannock-purchases"
+     ]
+    },
+    {
+     "title": "Segment analysis",
+     "brief": "A single table that runs over three pages. The header on the first page alone says 'All figures £000'; the continuation pages repeat the column headings but give no units. Columns: 2024 and 2023 (restated). Rows for revenue: Fitted kitchens 2,640 / 2,410; Staircases 1,415 / 1,330; Commercial fit-out 1,255 / 1,020; Total 5,310 / 4,760. Later rows (cost of sales by segment, segment gross profit) must sum to the totals in the statements: gross profit 1,860 for 2024 and 1,625 for 2023 restated.",
+     "pages": 3,
+     "facts": [
+      "y2-segment-units",
+      "y2-segment-kitchens-2024",
+      "y2-segment-staircases-2024",
+      "y2-segment-commercial-2024",
+      "y2-segment-2023-restated"
+     ]
+    },
+    {
+     "title": "Financial review",
+     "brief": "Three pages. Use the same definition of operating margin as before (operating profit ÷ revenue). FY2024 operating profit is £580k, a margin of 10.9%. The restated FY2023 margin is 10.4% (495 ÷ 4,760), against the 10.3% reported last year, with a cross-reference to footnote 2.",
+     "pages": 3,
+     "facts": [
+      "y2-op-margin-2024",
+      "y2-op-margin-2023-restated"
+     ]
+    },
+    {
+     "title": "Primary statements",
+     "brief": "Four pages, all in £000. Income statement for 2024 / 2023 restated: revenue 5,310 / 4,760; cost of sales (3,450) / (3,135); gross profit 1,860 / 1,625; administrative expenses (1,280) / (1,130); operating profit 580 / 495; finance costs (42) / (38); profit before tax 538 / 457; tax (134) / (110); profit after tax 404 / 347. Mark the 2023 column 'restated²'. The balance sheet shows cash at bank of 113 at 31 December 2024.",
+     "pages": 4,
+     "facts": [
+      "y2-revenue-2024",
+      "y2-revenue-2023-restated",
+      "y2-admin-2023-restated",
+      "y2-gross-profit-2023-restated",
+      "y2-profit-after-tax-2024",
+      "y2-cash-2024"
+     ]
+    },
+    {
+     "title": "Notes to the accounts",
+     "brief": "Six pages. Footnote 2 (prior-year restatement) explains that £60k of 2023 volume rebates to Marlow & Pike Developments, previously shown in administrative expenses, are now deducted from revenue. 2023 revenue moves from 4,820 to 4,760, administrative expenses from 1,190 to 1,130 and gross profit from 1,685 to 1,625. Operating profit is unchanged at 495. A cash note gives the exact bank balance of £112,906.",
+     "pages": 6,
+     "facts": [
+      "y2-restatement-footnote"
+     ]
+    },
+    {
+     "title": "Governance and people",
+     "brief": "Two pages. State that Priya Halvorsen succeeded Margaret Oduya as Finance Director on 1 September 2024. Include a line chart of average headcount labelled 38 (2022), 41 (2023) and 46 (2024). Do not give the numbers in the text.",
+     "pages": 2,
+     "facts": [
+      "y2-fd-change",
+      "y2-headcount-chart"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rival-annual",
+   "title": "Corvane Timber Supplies plc — Annual Report 2025",
+   "author": "Tobias Renwick, Chief Financial Officer",
+   "date": "2025-06-30",
+   "synopsis": "A glossy, upbeat report from a larger timber merchant, with full of words like 'momentum'. Its headline 'operating margin' is EBITDA divided by revenue (14.0%), so it is not comparable with Hollin Ridge's measure. Its statutory operating profit gives 9.0%.",
+   "sections": [
+    {
+     "title": "Highlights",
+     "brief": "Two pages of big-number panels. Include a bar chart titled 'Operating margin', with bars for FY2023 12.8%, FY2024 13.5% and FY2025 14.0%. Do not state the earlier years anywhere else.",
+     "pages": 2,
+     "facts": [
+      "rival-margin-chart"
+     ]
+    },
+    {
+     "title": "Chief executive's review",
+     "brief": "Four pages in a promotional voice about growth and service. Name the three depots: Port Selby, Harrowgate Cross and Linfield. Mention that the year ended 31 March 2025.",
+     "pages": 4,
+     "facts": [
+      "rival-depots"
+     ]
+    },
+    {
+     "title": "Alternative performance measures",
+     "brief": "Two pages. Define 'operating margin' as EBITDA (earnings before interest, tax, depreciation and amortisation) divided by revenue. Show the calculation: EBITDA £1,736k ÷ revenue £12,400k = 14.0%. Do not mention other companies' definitions.",
+     "pages": 2,
+     "facts": [
+      "rival-op-margin-definition",
+      "rival-op-margin-2025"
+     ]
+    },
+    {
+     "title": "Financial statements",
+     "brief": "Five pages, in £000. Revenue 12,400; EBITDA 1,736; depreciation (620); operating profit 1,116, which is 9.0% of revenue but is not labelled as a margin. Finance costs, tax and profit after tax can be invented, as long as they add up.",
+     "pages": 5,
+     "facts": [
+      "rival-revenue-2025",
+      "rival-operating-profit-2025"
+     ]
+    },
+    {
+     "title": "Notes",
+     "brief": "Five pages of notes. The depreciation policy is straight-line: buildings over 40 years and fleet vehicles over 5 years. Other notes must agree with the statements.",
+     "pages": 5,
+     "facts": [
+      "rival-depreciation-policy"
+     ]
+    },
+    {
+     "title": "Board of directors",
+     "brief": "Two pages of board biographies. Include a photo of chair Imelda Strachan in a hard hat at the Port Selby depot, with the depot sign visible behind her. The caption gives her name only.",
+     "pages": 2,
+     "facts": [
+      "rival-chair-photo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bank",
+   "title": "Wexmoor Bank — Business Current Account statements, January–December 2024 (Hollin Ridge Joinery Ltd)",
+   "author": "Wexmoor Bank plc, Business Banking",
+   "date": "2025-01-03",
+   "synopsis": "Twelve terse two-page monthly statements for Hollin Ridge's current account. Each month's balances roll forward to the next. The June statement shows a payment of £14,838.00 to Brannock Hardwoods, while the invoice is for £14,388.00. The closing balance of £112,905.62 matches the year-two cash note.",
+   "sections": [
+    {
+     "title": "January–March statements",
+     "brief": "Six pages in a fixed statement format. Each header shows a blue heron logo and the account ending 4471, sort code 40-17-62. The January opening balance is £86,240.17. On 14 March there is a payment to FENWRIGHT FIXINGS of £2,580.00. Each month's opening balance plus money in, minus money out, must equal its closing balance.",
+     "pages": 6,
+     "facts": [
+      "bank-opening-balance",
+      "bank-account-number",
+      "bank-logo",
+      "bank-fenwright-payment"
+     ]
+    },
+    {
+     "title": "April–June statements",
+     "brief": "Six pages. On 18 June there is a payment to BRANNOCK HDWDS REF INV7712 of £14,838.00. The June summary box shows opening £97,310.40, money in £61,402.50, money out £58,917.35 and closing £99,795.55.",
+     "pages": 6,
+     "facts": [
+      "bank-brannock-payment",
+      "bank-june-summary"
+     ]
+    },
+    {
+     "title": "July–September statements",
+     "brief": "Six pages. On 20 September there is a payment to OSTLER PLANT HIRE of £4,080.00. Balances roll forward correctly from June.",
+     "pages": 6,
+     "facts": [
+      "bank-ostler-payment"
+     ]
+    },
+    {
+     "title": "October–December statements",
+     "brief": "Six pages. The December statement closes at £112,905.62 on 31 December 2024. Balances roll forward correctly.",
+     "pages": 6,
+     "facts": [
+      "bank-closing-balance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "invoices",
+   "title": "Supplier invoices 2024 — Hollin Ridge Joinery Ltd (accounts office bundle)",
+   "author": "Denise Fairbairn, Accounts Assistant",
+   "date": "2025-01-10",
+   "synopsis": "Scanned supplier invoices with a typed cover index and a short reconciliation note. Each supplier's invoices have their own letterhead style. Brannock invoice INV-7712 totals £14,388.00, but the bank paid £14,838.00. The reconciliation note records the £450 overpayment.",
+   "sections": [
+    {
+     "title": "Cover sheet and index",
+     "brief": "One page listing the invoices by supplier, number and page. Give no amounts here.",
+     "pages": 1,
+     "facts": []
+    },
+    {
+     "title": "Brannock Hardwoods invoices",
+     "brief": "Four pages. Invoice INV-7712, dated 28 May 2024, is laid out as a form with line items: oak boards £9,600.00, ash boards £2,000.00 and delivery £390.00, giving net £11,990.00, VAT at 20% £2,398.00 and total £14,388.00. Across the scan is a red 'PAID 18/06/24' rubber stamp initialled 'DF'. The stamp appears only in the image.",
+     "pages": 4,
+     "facts": [
+      "invoice-brannock-total",
+      "invoice-brannock-lines",
+      "invoice-brannock-stamp"
+     ]
+    },
+    {
+     "title": "Fenwright Fixings invoices",
+     "brief": "Three pages. Invoice F-2291, dated 15 February 2024: net £2,150.00, VAT £430.00, total £2,580.00.",
+     "pages": 3,
+     "facts": [
+      "invoice-fenwright-total"
+     ]
+    },
+    {
+     "title": "Tallis Glue & Finishes invoices",
+     "brief": "Two pages. The letterhead has a line drawing of a paint tin with a brush resting across it; the company does not describe it anywhere in words. Invoice TG-0384 has amounts that add up correctly.",
+     "pages": 2,
+     "facts": [
+      "invoice-tallis-logo"
+     ]
+    },
+    {
+     "title": "Ostler Plant Hire invoices",
+     "brief": "Three pages. Invoice OPH-1150, dated 21 August 2024, is for hire of a forklift: net £3,400.00, VAT £680.00, total £4,080.00.",
+     "pages": 3,
+     "facts": [
+      "invoice-ostler-total"
+     ]
+    },
+    {
+     "title": "Reconciliation note",
+     "brief": "One typed page by Denise Fairbairn. It states that £14,838.00 was paid against Brannock INV-7712 for £14,388.00, an overpayment of £450.00 caused by transposed digits. A credit was requested on 2 July 2024 and had not been received at year end.",
+     "pages": 1,
+     "facts": [
+      "invoice-reconciliation-note"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "y1-workshop-photo",
+   "doc": "annual-y1",
+   "statement": "Photo of the Kelderby workshop showing green sliding doors with 'Unit 4' painted above them.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y1-dividend-2023",
+   "doc": "annual-y1",
+   "statement": "The final dividend for 2023 was £120,000, or £1.20 per share on 100,000 shares.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y1-revenue-chart",
+   "doc": "annual-y1",
+   "statement": "Revenue bar chart: £3,910k (2021), £4,350k (2022), £4,820k (2023).",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y1-sites-map",
+   "doc": "annual-y1",
+   "statement": "Map pins mark the two sites: Unit 4 Kelderby Trading Estate and the Ashmoor Lane timber store.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y1-op-margin-definition",
+   "doc": "annual-y1",
+   "statement": "Hollin Ridge defines operating margin as operating profit divided by revenue.",
+   "where": "text",
+   "conflicts_with": [
+    "rival-op-margin-definition"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "y1-op-margin-2023",
+   "doc": "annual-y1",
+   "statement": "FY2023 operating margin was reported as 10.3% (495 ÷ 4,820).",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y1-revenue-2023",
+   "doc": "annual-y1",
+   "statement": "FY2023 revenue was originally reported as £4,820k.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y1-gross-profit-2023",
+   "doc": "annual-y1",
+   "statement": "FY2023 gross profit was originally £1,685k (4,820 − 3,135).",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y1-admin-2023",
+   "doc": "annual-y1",
+   "statement": "FY2023 administrative expenses were originally £1,190k.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y1-operating-profit-2023",
+   "doc": "annual-y1",
+   "statement": "FY2023 operating profit was £495k.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y1-profit-after-tax-2023",
+   "doc": "annual-y1",
+   "statement": "FY2023 profit after tax was £347k: profit before tax £457k less tax of £110k, after finance costs of £38k.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y1-customer-rebate-policy",
+   "doc": "annual-y1",
+   "statement": "Note 1: the £60k of volume rebates to Marlow & Pike Developments are included in administrative expenses.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y1-lease-deposit",
+   "doc": "annual-y1",
+   "statement": "Note 9: the Unit 4 lease requires a refundable deposit of £18,000, held by Kelderby Estates.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y1-fd-name",
+   "doc": "annual-y1",
+   "statement": "Margaret Oduya is Finance Director and company secretary.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y2-cnc-photo",
+   "doc": "annual-y2",
+   "statement": "Photo of the new CNC router in Unit 6; its machine plate reads 'Beltane 2400'.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y2-segment-pie",
+   "doc": "annual-y2",
+   "statement": "Pie chart of 2024 revenue: Fitted kitchens 49.7%, Staircases 26.7%, Commercial fit-out 23.6%.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y2-brannock-purchases",
+   "doc": "annual-y2",
+   "statement": "Brannock Hardwoods is the largest supplier, with 2024 purchases of £148k.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y2-segment-units",
+   "doc": "annual-y2",
+   "statement": "The three-page segment table states 'All figures £000' only once, in its first-page header.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y2-segment-kitchens-2024",
+   "doc": "annual-y2",
+   "statement": "Fitted kitchens revenue for 2024 was 2,640 (£000).",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y2-segment-staircases-2024",
+   "doc": "annual-y2",
+   "statement": "Staircases revenue for 2024 was 1,415 (£000).",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y2-segment-commercial-2024",
+   "doc": "annual-y2",
+   "statement": "Commercial fit-out revenue for 2024 was 1,255 (£000); the three segments total 5,310.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y2-segment-2023-restated",
+   "doc": "annual-y2",
+   "statement": "Restated 2023 segment revenue: kitchens 2,410, staircases 1,330, commercial 1,020; total 4,760 (£000).",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y2-op-margin-2024",
+   "doc": "annual-y2",
+   "statement": "FY2024 operating profit was £580k, an operating margin of 10.9% (operating profit ÷ revenue).",
+   "where": "text",
+   "conflicts_with": [
+    "rival-op-margin-2025"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "y2-op-margin-2023-restated",
+   "doc": "annual-y2",
+   "statement": "The restated FY2023 operating margin is 10.4% (495 ÷ 4,760).",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": [
+    "y1-op-margin-2023"
+   ]
+  },
+  {
+   "id": "y2-revenue-2024",
+   "doc": "annual-y2",
+   "statement": "FY2024 revenue was £5,310k.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y2-revenue-2023-restated",
+   "doc": "annual-y2",
+   "statement": "FY2023 revenue is restated to £4,760k.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": [
+    "y1-revenue-2023"
+   ]
+  },
+  {
+   "id": "y2-admin-2023-restated",
+   "doc": "annual-y2",
+   "statement": "FY2023 administrative expenses are restated to £1,130k.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": [
+    "y1-admin-2023"
+   ]
+  },
+  {
+   "id": "y2-gross-profit-2023-restated",
+   "doc": "annual-y2",
+   "statement": "FY2023 gross profit is restated to £1,625k (4,760 − 3,135).",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": [
+    "y1-gross-profit-2023"
+   ]
+  },
+  {
+   "id": "y2-profit-after-tax-2024",
+   "doc": "annual-y2",
+   "statement": "FY2024 profit after tax was £404k: profit before tax £538k less tax of £134k, after finance costs of £42k.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y2-cash-2024",
+   "doc": "annual-y2",
+   "statement": "Cash at bank at 31 December 2024 was £113k on the balance sheet, or £112,906 exactly in the cash note.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "y2-restatement-footnote",
+   "doc": "annual-y2",
+   "statement": "Footnote 2: £60k of 2023 Marlow & Pike rebates were moved from administrative expenses to a deduction from revenue; operating profit is unchanged at £495k.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": [
+    "y1-customer-rebate-policy"
+   ]
+  },
+  {
+   "id": "y2-fd-change",
+   "doc": "annual-y2",
+   "statement": "Priya Halvorsen succeeded Margaret Oduya as Finance Director on 1 September 2024.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": [
+    "y1-fd-name"
+   ]
+  },
+  {
+   "id": "y2-headcount-chart",
+   "doc": "annual-y2",
+   "statement": "Line chart of average headcount: 38 (2022), 41 (2023), 46 (2024).",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rival-margin-chart",
+   "doc": "rival-annual",
+   "statement": "Corvane's 'Operating margin' chart: 12.8% (FY2023), 13.5% (FY2024), 14.0% (FY2025).",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rival-depots",
+   "doc": "rival-annual",
+   "statement": "Corvane operates depots at Port Selby, Harrowgate Cross and Linfield.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rival-op-margin-definition",
+   "doc": "rival-annual",
+   "statement": "Corvane defines operating margin as EBITDA divided by revenue.",
+   "where": "text",
+   "conflicts_with": [
+    "y1-op-margin-definition"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "rival-op-margin-2025",
+   "doc": "rival-annual",
+   "statement": "Corvane's FY2025 operating margin is 14.0% (EBITDA £1,736k ÷ revenue £12,400k).",
+   "where": "text",
+   "conflicts_with": [
+    "y2-op-margin-2024"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "rival-revenue-2025",
+   "doc": "rival-annual",
+   "statement": "Corvane's FY2025 revenue was £12,400k.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rival-operating-profit-2025",
+   "doc": "rival-annual",
+   "statement": "Corvane's statutory operating profit was £1,116k (EBITDA £1,736k less depreciation £620k), or 9.0% of revenue.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rival-depreciation-policy",
+   "doc": "rival-annual",
+   "statement": "Corvane depreciates on a straight-line basis: buildings over 40 years, fleet vehicles over 5 years.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rival-chair-photo",
+   "doc": "rival-annual",
+   "statement": "Photo of chair Imelda Strachan in a hard hat in front of the Port Selby depot sign.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "bank-opening-balance",
+   "doc": "bank",
+   "statement": "The account's opening balance on 1 January 2024 was £86,240.17.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "bank-account-number",
+   "doc": "bank",
+   "statement": "Wexmoor business current account ending 4471, sort code 40-17-62.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "bank-logo",
+   "doc": "bank",
+   "statement": "The Wexmoor Bank statement header carries a blue heron logo.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "bank-fenwright-payment",
+   "doc": "bank",
+   "statement": "14 March 2024: payment to FENWRIGHT FIXINGS of £2,580.00.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "bank-brannock-payment",
+   "doc": "bank",
+   "statement": "18 June 2024: payment to BRANNOCK HDWDS REF INV7712 of £14,838.00.",
+   "where": "table",
+   "conflicts_with": [
+    "invoice-brannock-total"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "bank-june-summary",
+   "doc": "bank",
+   "statement": "June 2024 summary: opening £97,310.40, money in £61,402.50, money out £58,917.35, closing £99,795.55.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "bank-ostler-payment",
+   "doc": "bank",
+   "statement": "20 September 2024: payment to OSTLER PLANT HIRE of £4,080.00.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "bank-closing-balance",
+   "doc": "bank",
+   "statement": "The closing balance on 31 December 2024 was £112,905.62.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "invoice-brannock-total",
+   "doc": "invoices",
+   "statement": "Brannock Hardwoods INV-7712, dated 28 May 2024, totals £14,388.00 including VAT.",
+   "where": "form",
+   "conflicts_with": [
+    "bank-brannock-payment"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "invoice-brannock-lines",
+   "doc": "invoices",
+   "statement": "INV-7712 lines: oak £9,600.00 + ash £2,000.00 + delivery £390.00 = net £11,990.00; VAT £2,398.00.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "invoice-brannock-stamp",
+   "doc": "invoices",
+   "statement": "Red rubber stamp on INV-7712 reading 'PAID 18/06/24', initialled 'DF'.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "invoice-fenwright-total",
+   "doc": "invoices",
+   "statement": "Fenwright Fixings F-2291: net £2,150.00, VAT £430.00, total £2,580.00.",
+   "where": "form",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "invoice-tallis-logo",
+   "doc": "invoices",
+   "statement": "The Tallis Glue & Finishes letterhead shows a paint tin with a brush resting across it.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "invoice-ostler-total",
+   "doc": "invoices",
+   "statement": "Ostler Plant Hire OPH-1150 (forklift hire): net £3,400.00, VAT £680.00, total £4,080.00.",
+   "where": "form",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "invoice-reconciliation-note",
+   "doc": "invoices",
+   "statement": "Brannock was overpaid by £450.00 through transposed digits; a credit was requested on 2 July 2024 and had not been received at year end.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  }
+ ]
+}

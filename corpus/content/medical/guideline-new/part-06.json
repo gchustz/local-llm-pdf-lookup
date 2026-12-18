@@ -1,0 +1,165 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Appendix: adverse-event reporting",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "This appendix replaces the reporting appendix of the first edition. It applies to every adult inpatient treated for Orvane fever on a Northmere trust site, whether or not the event is thought to be related to quenzaprine (QZP).",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "What to report",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Any suspected adverse reaction to QZP, including those already listed in the product information",
+    "Any event that prolongs admission, needs escalation to level 2 or 3 care, or results in death",
+    "Any trough result above the target range that is accompanied by symptoms",
+    "Dosing errors and near misses, including doses calculated from an out-of-date renal table",
+    "Suspected transmission of Orvane fever to another patient or to staff",
+    "Events in pregnant staff members who were exposed on the ward"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Who reports",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "The clinician who identifies the event completes the report; do not wait for a senior review",
+    "Nursing staff may report independently of the medical team",
+    "Pharmacy staff complete the report for any event identified during medicines reconciliation",
+    "Reporters should not delay treatment of the patient in order to complete the form"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Online form layout",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The mock-up below shows the layout of the online form as it appears on the trust intranet under Clinical Safety. Field names and order may be adjusted by the Medicines Safety Office; the intranet version is authoritative. Fields marked * are mandatory and the form cannot be submitted without them.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "form",
+   "title": "Form OF-2: Orvane Fever Adverse Event Report (intranet screen)",
+   "text": "",
+   "items": [
+    "Reporting status = Paper Form OF-1 withdrawn; report all adverse events through online Form OF-2 within 12 hours",
+    "Reporter name * = A. Example (Staff Nurse)",
+    "Staff number * = 000000",
+    "Ward / site * = Ward 7B, Northmere General",
+    "Patient hospital number * = 00-000000",
+    "Date and time of event * = DD/MM/YYYY  HH:MM",
+    "OSS category at admission = Mild / Moderate / Severe",
+    "eGFR band at time of event = Band 1 / Band 2 / Band 3 / Band 4",
+    "QZP dose last given (mg) = 0",
+    "Most recent trough result = 0.0",
+    "Event description * = Free text, 500 characters maximum",
+    "Outcome * = Recovered / Recovering / Not recovered / Fatal / Unknown",
+    "Patient informed = Yes / No / Not appropriate",
+    "Submit = [ Submit report ]   [ Save draft ]"
+   ],
+   "rows": [],
+   "facts": [
+    "new-ae-form-of2"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Completing the form",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Describe what happened, in order, in plain language; avoid abbreviations not used in this guideline",
+    "Record the actual dose and time given, not the prescribed dose",
+    "Do not enter patient names or dates of birth in the free-text box",
+    "Use Save draft if information is awaited; drafts are held for seven days and are then deleted",
+    "On submission a reference number is displayed. Note it in the patient record"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Local contacts",
+   "text": "Medicines Safety Office, extension 4417. Out-of-hours queries go to the on-call pharmacist via switchboard. Intranet access problems should be raised with the IT service desk, and must not be used as a reason to hold back clinical information.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "After submission",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "The Medicines Safety Office reviews each report within two working days and grades it for severity",
+    "Serious events are discussed at the weekly Orvane Fever review meeting",
+    "Reporters receive feedback by trust email; where a change to practice results, it is noted in the guideline update log",
+    "Aggregated data are shared with the Northmere Regional Clinical Guidelines Group twice yearly",
+    "Patients and families should be told that a report has been made and offered the chance to discuss it"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "Reports made through this system are for safety learning and do not replace any statutory notification that applies to a particular event.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<defs>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8d9094"/><stop offset="1" stop-color="#7b7f84"/></linearGradient>
+<linearGradient id="skin" x1="0" y1="0" x2="1" y2="0.6"><stop offset="0" stop-color="#e2b79a"/><stop offset="0.55" stop-color="#c98f72"/><stop offset="1" stop-color="#8a8a8c"/></linearGradient>
+<linearGradient id="finger" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d7a688"/><stop offset="0.7" stop-color="#b87d62"/><stop offset="1" stop-color="#8c8b8c"/></linearGradient>
+<linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f4f6"/><stop offset="0.4" stop-color="#b9bfc6"/><stop offset="1" stop-color="#6c727a"/></linearGradient>
+<radialGradient id="vig" cx="0.5" cy="0.5" r="0.7"><stop offset="0.6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.3"/></radialGradient>
+<filter id="tooth" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0.2 0 0 0 0 0.2 0 0 0 0 0.22 0 0 0 0.9 -0.35"/></filter>
+<filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<rect width="800" height="1000" fill="url(#paper)"/>
+<rect width="800" height="1000" filter="url(#tooth)" opacity="0.5"/>
+<!-- cuff and sleeve -->
+<path d="M-10 720 L190 640 L260 800 L40 1010 L-10 1010Z" fill="#3b3f4a"/>
+<path d="M190 640 L260 800 L225 835 L150 660Z" fill="#555a68"/>
+<path d="M60 900 L200 770 M30 840 L170 720 M90 960 L220 830" stroke="#262932" stroke-width="3" opacity="0.5"/>
+<!-- wrist -->
+<path d="M175 650 L250 625 L330 690 L300 840 L235 825Z" fill="url(#skin)"/>
+<!-- palm -->
+<path d="M250 625 C340 560 470 500 560 470 C640 450 700 480 715 540 C725 600 690 680 620 740 C540 810 420 860 320 850 L300 840 L330 690Z" fill="url(#skin)"/>
+<!-- shadow side of hand fades to paper -->
+<path d="M300 840 C420 870 540 820 620 740 C690 680 725 600 715 540 C740 620 700 720 610 790 C520 860 400 900 300 860Z" fill="#8a8c8f" opacity="0.8"/>
+<!-- fingers -->
+<path d="M560 470 C610 400 680 330 720 270 C740 245 775 265 765 295 C740 360 700 430 650 500Z" fill="url(#finger)"/>
+<path d="M600 500 C660 450 730 390 775 360 C795 350 800 380 790 395 C750 450 700 510 650 560Z" fill="url(#finger)"/>
+<path d="M640 560 C700 520 760 480 790 470 C805 470 805 495 795 508 C760 560 710 610 665 640Z" fill="url(#finger)"/>
+<!-- little finger -->
+<path d="M650 630 C700 600 760 570 790 560 C805 560 805 585 795 598 C760 650 720 700 670 725Z" fill="url(#finger)"/>
+<!-- thumb -->
+<path d="M330 690 C250 560 220 440 250 340 C265 300 310 300 320 340 C335 420 380 500 430 560Z" fill="#c68b6f"/>
+<path d="M250 340 C230 420 270 560 330 690 L300 700 C230 580 205 440 235 345Z" fill="#8c8c8e" opacity="0.8"/>
+<!-- palm creases -->
+<path d="M400 600 C470 580 540 560 620 560" stroke="#8a5742" stroke-width="3" fill="none" opacity="0.6"/>
+<path d="M370 660 C440 650 520 620 590 600" stroke="#8a5742" stroke-width="2.5" fill="none" opacity="0.5"/>
+<path d="M420 560 C450 650 440 720 400 800" stroke="#8a5742" stroke-width="2.5" fill="none" opacity="0.4"/>
+<!-- twine dent -->
+<path d="M380 520 C430 590 490 690 560 790" stroke="#a96c58" stroke-width="22" fill="none" opacity="0.5" filter="url(#soft)"/>
+<path d="M372 520 C425 590 485 690 553 790" stroke="#e9c1ac" stroke-width="3" fill="none" opacity="0.6"/>
+<path d="M392 523 C445 590 503 690 572 790" stroke="#7a4636" stroke-width="3" fill="none" opacity="0.5"/>
+<!-- twine -->
+<path d="M355 480 C420 540 480 640 520 700 C550 740 600 760 650 740" stroke="#d98b9d" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M355 480 C420 540 480 640 520 700 C550 740 600 760 650 740" stroke="#f4b9c6" stroke-width="3" stroke-dasharray="6 5" fill="none"/>
+<!-- ring -->
+<path d="M705 585 C720 610 730 640 722 672 L750 655 C758 620 745 592 725 568Z" fill="url(#silver)" stroke="#555a62" stroke-width="2"/>
+<path d="M712 595 C722 620 728 645 724 665" stroke="#fff" stroke-width="2" fill="none" opacity="0.8"/>
+<!-- chain -->
+<path d="M708 640 C640 700 520 730 420 760 C360 780 320 770 285 745" stroke="#d5dae0" stroke-width="3" fill="none" stroke-dasharray="5 3"/>
+<path d="M708 642 C640 702 520 732 420 762 C360 782 320 772 285 747" stroke="#4d525a" stroke-width="1" fill="none"/>
+<!-- watch -->
+<circle cx="260" cy="740" r="58" fill="url(#silver)" stroke="#40444c" stroke-width="4"/>
+<circle cx="260" cy="740" r="46" fill="#ece7da" stroke="#6c727a" stroke-width="3"/>
+<g stroke="#2f2f33" stroke-width="3"><path d="M260 700v10M260 770v10M220 740h10M290 740h10"/></g>
+<path d="M260 740V710M260 740L282 750" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+<path d="M230 705 C250 690 280 690 295 705" stroke="#fff" stroke-width="3" fill="none" opacity="0.7"/>
+<rect x="254" y="672" width="12" height="12" fill="#9aa0a8"/>
+<rect width="800" height="1000" fill="url(#vig)"/>
+<rect width="800" height="1000" filter="url(#tooth)" opacity="0.25"/>
+</svg>

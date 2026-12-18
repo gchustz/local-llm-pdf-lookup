@@ -1,0 +1,731 @@
+{
+ "summary": "This is a plan for a fictional ward medicines library for an invented hospital trust, Northmere. It has 5 documents and 48 searchable facts. It centres on an invented condition, Orvane fever, and its invented treatment, Quenzaprine (QZP). Every drug, condition, patient and trial is made up, and each document says so on its first page. Required features: (1) the 2nd-edition guideline doses QZP by kidney function (eGFR bands) in a table, replacing the 1st edition's two-band table based on CrCl, a different kidney test. (2) The 2nd edition lowers the QZP maximum from 900 mg/24 h to 600 mg/24 h. (3) The QZP leaflet says not to take it with Fenwick's syndrome, but the guideline's contraindication list leaves this out. (4) The look-alike names Halvorine (anti-sickness) and Halverine (potassium binder) differ by one letter. They appear in the leaflets and formulary, with a shelf-separation photo. Other conflicts: the old and new guidelines disagree on case definition, trough target, isolation period and when to add Ostebrin, and the leaflet and formulary disagree on the pulse threshold for holding Pallacor. Eleven of the 48 facts (more than a sixth) can be seen only in figures.",
+ "docs": [
+  {
+   "id": "guideline-old",
+   "title": "Management of Orvane Fever in Adult Inpatients — First Edition",
+   "author": "Dr Imelda Faraway-Struan, for the Northmere Regional Clinical Guidelines Group",
+   "date": "2021-03-08",
+   "synopsis": "A formal, wordy first-edition guideline in long paragraphs with a few tables and hand-drawn-style diagrams. It defines Orvane fever (an invented infection) and sets out Quenzaprine dosing with a simple two-band adjustment for CrCl, the old kidney-function measure. It also covers trough monitoring, adding Ostebrin cooling gel, isolation and adverse-event reporting. Page 1 has a boxed notice: 'FICTIONAL TEST MATERIAL — all drugs, conditions and trials are invented; not for clinical use.'",
+   "sections": [
+    {
+     "title": "Title page, fictional-material notice, scope and purpose",
+     "brief": "Title page with the boxed fictional-material notice. Set the scope as adults aged 16 and over admitted with suspected or confirmed Orvane fever, and exclude paediatrics and outpatient care. Write it in a measured committee voice and list the (fictional) group members.",
+     "pages": 2,
+     "facts": []
+    },
+    {
+     "title": "Orvane fever: definition and diagnosis",
+     "brief": "Describe Orvane fever as an invented tick-borne febrile illness. Give the case definition in prose: temperature ≥38.5 °C lasting more than 24 hours plus the characteristic rash. Include Figure 1, a clinical drawing of the rash on a forearm. The 2–4 cm 'salmon-ring' rings with pale centres must be shown and labelled only in the figure, not described in the text.",
+     "pages": 4,
+     "facts": [
+      "old-case-definition",
+      "old-rash-salmon-ring"
+     ]
+    },
+    {
+     "title": "Quenzaprine dosing",
+     "brief": "Give standard oral or IV Quenzaprine as 300 mg TDS with a maximum of 900 mg per 24 hours, stated plainly in the text. Include Table 2, 'Renal adjustment', with only two rows based on CrCl (Cockcroft-Gault): CrCl ≥50 mL/min = 300 mg TDS; CrCl <50 mL/min = 150 mg TDS. Add no further bands. Mention in passing that the evidence comes from the invented ORVANE-1 trial.",
+     "pages": 5,
+     "facts": [
+      "old-qzp-max-900",
+      "old-qzp-renal-crcl50"
+     ]
+    },
+    {
+     "title": "Monitoring and escalation",
+     "brief": "In text, give the trough-level target: take a QZP trough on day 3 and aim for 4–8 mg/L. Include Figure 2, an escalation flowchart. Only the flowchart shows that if temperature is still above 38.9 °C 48 hours after the first QZP dose, Ostebrin cooling gel is added. The text should only say 'see Figure 2'.",
+     "pages": 5,
+     "facts": [
+      "old-qzp-trough-target",
+      "old-ostebrin-48h-flowchart"
+     ]
+    },
+    {
+     "title": "Supportive care and infection control",
+     "brief": "Cover fluids and rest in general terms. State that contact isolation continues for 72 hours after the first effective Quenzaprine dose. Keep the tone discursive.",
+     "pages": 4,
+     "facts": [
+      "old-isolation-72h"
+     ]
+    },
+    {
+     "title": "Adverse-event reporting and appendices",
+     "brief": "Reproduce the paper adverse-event form 'Form OF-1' with boxes for patient ID, dose, reaction and signature. It goes to the ward pharmacist within 24 hours. Include a short fictional reference list.",
+     "pages": 2,
+     "facts": [
+      "old-audit-form"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guideline-new",
+   "title": "Management of Orvane Fever in Adult Inpatients — Second Edition",
+   "author": "Dr Kwabena Ostrander-Leigh (Chair), Northmere Regional Clinical Guidelines Group",
+   "date": "2025-09-22",
+   "synopsis": "A crisp second edition built on bullet points, with a 'What's changed' box. It lowers the QZP maximum dose, replaces the old CrCl table with a four-band eGFR table, adds a severity score (OSS), tightens the trough target, shortens isolation, and moves adverse-event reporting online. Its contraindication list does not mention Fenwick's syndrome. Page 1 has the fictional-material notice.",
+   "sections": [
+    {
+     "title": "Front matter, fictional notice and 'What's changed'",
+     "brief": "Fictional-material notice on page 1. Add a 'What's changed since edition 1' box that lists headings only: new max dose, eGFR-based renal table, OSS score, trough target, isolation period, online reporting. Do not give the new values here; point to the later sections. Use a bullet-point, clipped voice.",
+     "pages": 3,
+     "facts": []
+    },
+    {
+     "title": "Diagnosis and severity",
+     "brief": "In text, give the revised case definition: temperature ≥38.3 °C plus either the salmon-ring rash or a positive Orvane antigen test. Duration is no longer required. Include Figure 1, the Orvane Severity Score (OSS) algorithm. Only the figure shows that an OSS of 7 or more triggers senior review within 30 minutes.",
+     "pages": 4,
+     "facts": [
+      "new-case-definition",
+      "new-oss-escalation-7"
+     ]
+    },
+    {
+     "title": "Quenzaprine dosing and renal adjustment",
+     "brief": "State in bold: maximum 600 mg per 24 hours, reduced from 900 mg. Include Table 3 with eGFR in mL/min/1.73 m²: ≥60 = 200 mg TDS; 30–59 = 200 mg BD; 15–29 = 100 mg BD; <15 or on renal replacement therapy = 100 mg OD. In text below the table, say that at eGFR <15 QZP must not be started without sign-off from the renal pharmacist, and that on dialysis days the dose is given after dialysis.",
+     "pages": 6,
+     "facts": [
+      "new-qzp-max-600",
+      "new-qzp-renal-table",
+      "new-qzp-egfr15-renal-pharm"
+     ]
+    },
+    {
+     "title": "Administration",
+     "brief": "Include Figure 3, an IV administration timeline. Only the figure shows the infusion running over 45 minutes followed by a 20 mL sodium chloride 0.9% flush. In text, say to switch from IV to oral once the patient has been afebrile for 48 hours and can swallow.",
+     "pages": 4,
+     "facts": [
+      "new-qzp-iv-infusion-45min",
+      "new-qzp-iv-oral-switch"
+     ]
+    },
+    {
+     "title": "Contraindications and interactions",
+     "brief": "Bulleted contraindications: known hypersensitivity to QZP, first-trimester pregnancy, and current Pallacor therapy. Do NOT mention Fenwick's syndrome. Separate interaction note: Pallacor raises QZP levels, so stop Pallacor or pick another agent, and never give both together.",
+     "pages": 3,
+     "facts": [
+      "new-qzp-contraindications",
+      "new-qzp-pallacor-interaction"
+     ]
+    },
+    {
+     "title": "Monitoring and infection control",
+     "brief": "Trough on day 3 with a target of 3–6 mg/L (previously 4–8). Contact isolation for 48 hours after the first effective dose (previously 72). Include Figure 2, the updated escalation flowchart. Only the figure shows Ostebrin being added if temperature is above 38.9 °C at 24 hours.",
+     "pages": 2,
+     "facts": [
+      "new-qzp-trough-target",
+      "new-isolation-48h",
+      "new-ostebrin-24h"
+     ]
+    },
+    {
+     "title": "Appendix: adverse-event reporting",
+     "brief": "State that paper Form OF-1 is withdrawn. Reports now go through online Form OF-2 on the trust intranet within 12 hours. Show a screenshot-style mock-up of the form fields.",
+     "pages": 2,
+     "facts": [
+      "new-ae-form-of2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leaflets",
+   "title": "Patient Information Leaflets — Ward Medicines Set B (six leaflets)",
+   "author": "Rhiannon Tolle, Medicines Information Pharmacist, Northmere Pharmacy Patient Education Team",
+   "date": "2024-06-03",
+   "synopsis": "Six three-page leaflets in plain, friendly second-person English ('you should...') for patients, covering Quenzaprine, Halvorine, Halverine, Pallacor, Lunvetide and Ostebrin. Each leaflet starts with the fictional-material notice. The QZP leaflet lists Fenwick's syndrome as a reason not to take it, which the guideline omits. The Halvorine and Halverine leaflets stress the look-alike names and include pictures of the products.",
+   "sections": [
+    {
+     "title": "Leaflet 1: Quenzaprine for Orvane fever",
+     "brief": "Fictional notice at the top. 'Do not take Quenzaprine if...' list: allergy, early pregnancy, and Fenwick's syndrome (an invented inherited liver-enzyme condition). Explain Fenwick's in one sentence. Tell the patient never to take more than the dose on their label.",
+     "pages": 3,
+     "facts": [
+      "leaflet-qzp-fenwick"
+     ]
+    },
+    {
+     "title": "Leaflet 2: Halvorine (for feeling sick)",
+     "brief": "Warn in a box: 'Halvorine is not the same as Halverine — check the name.' Tell patients not to drive or use machinery for 12 hours after a dose. Include a photo-style figure of the tablet: round, pale blue, embossed 'HV4'. The description appears only in the figure.",
+     "pages": 3,
+     "facts": [
+      "leaflet-halvorine-drowsy",
+      "leaflet-halvorine-tablet-look"
+     ]
+    },
+    {
+     "title": "Leaflet 3: Halverine (to lower potassium)",
+     "brief": "The same look-alike warning box. Tell patients to take Halverine at least 3 hours apart from other medicines. Include a figure of the sachet: orange with a white diagonal stripe, printed 'HLV 15'. These details are visible only in the image.",
+     "pages": 3,
+     "facts": [
+      "leaflet-halverine-separate-3h",
+      "leaflet-halverine-sachet-look"
+     ]
+    },
+    {
+     "title": "Leaflet 4: Pallacor (for Dunmore rhythm disorder)",
+     "brief": "Teach pulse-checking. Tell patients to skip the dose and call the ward if their pulse is below 55 beats per minute. Pallacor is for Dunmore rhythm disorder, an invented heart-rhythm condition.",
+     "pages": 3,
+     "facts": [
+      "leaflet-pallacor-pulse-55"
+     ]
+    },
+    {
+     "title": "Leaflet 5: Lunvetide pen (for marrow-lag syndrome)",
+     "brief": "Storage: in the fridge at 2–8 °C; once opened, the pen can stay at room temperature for up to 21 days. Include an injection-site diagram. Only the diagram shows the four abdominal quadrants used in rotation and the 5 cm keep-clear zone around the navel.",
+     "pages": 3,
+     "facts": [
+      "leaflet-lunvetide-storage",
+      "leaflet-lunvetide-sites"
+     ]
+    },
+    {
+     "title": "Leaflet 6: Ostebrin cooling gel",
+     "brief": "Use no more than 4 applications in 24 hours. Do not apply to broken skin or to the salmon-ring rash. Use a gentle, reassuring tone.",
+     "pages": 3,
+     "facts": [
+      "leaflet-ostebrin-max-4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "formulary",
+   "title": "Ward 7 Pocket Formulary, v3.2",
+   "author": "Dafydd Merriweather (Senior Charge Nurse) and Anjali Coombe-Ruiz (Ward Pharmacist)",
+   "date": "2025-11-10",
+   "synopsis": "A terse pocket formulary made of tables and abbreviations (PO, IV, SC, OD, BD, TDS, q8h). It covers the 2nd-edition QZP maximum, dose tables for each drug, a look-alike/sound-alike (LASA) section with a storage photo, and the omission codes used on the drug chart. Its Pallacor hold threshold disagrees with the leaflet. Fictional notice on page 1.",
+   "sections": [
+    {
+     "title": "Front matter, fictional notice, abbreviations",
+     "brief": "Fictional-material notice. A list of abbreviations used. One line saying QZP entries follow guideline 2nd edition (2025).",
+     "pages": 2,
+     "facts": []
+    },
+    {
+     "title": "LASA alerts",
+     "brief": "A table of look-alike/sound-alike pairs, led by HalVORine/HalVERine in tall-man lettering. Note that the names differ by one letter, give each drug's use, and say to double-check against the indication. Include a photo of the treatment-room shelves. Only the photo shows Halverine on the red-tagged shelf B3, kept apart from Halvorine on shelf A1.",
+     "pages": 3,
+     "facts": [
+      "formulary-lasa-halv",
+      "formulary-halverine-shelf-b3"
+     ]
+    },
+    {
+     "title": "Anti-infectives: Quenzaprine monograph",
+     "brief": "Monograph table: available as 100 mg and 200 mg tablets and a 400 mg/20 mL IV vial; max 600 mg/24 h. IV dilution: in 100 mL sodium chloride 0.9%. For renal dosing, refer to guideline Table 3 and do not repeat the table.",
+     "pages": 3,
+     "facts": [
+      "formulary-qzp-max-600",
+      "formulary-qzp-strengths",
+      "formulary-qzp-iv-dilution"
+     ]
+    },
+    {
+     "title": "Antiemetics and electrolytes",
+     "brief": "Halvorine: 4 mg PO/IV q8h PRN, max 12 mg/24 h. Halverine: 1 sachet (15 g) PO BD; hold if K+ <4.0 mmol/L. Present both in table rows.",
+     "pages": 3,
+     "facts": [
+      "formulary-halvorine-dose",
+      "formulary-halverine-dose"
+     ]
+    },
+    {
+     "title": "Cardiac and haematology",
+     "brief": "Pallacor: 50 mg PO OD; withhold if HR <50 bpm (this disagrees with the leaflet's 55). Lunvetide: 40 units SC once weekly, same day each week.",
+     "pages": 3,
+     "facts": [
+      "formulary-pallacor-dose",
+      "formulary-lunvetide-dose"
+     ]
+    },
+    {
+     "title": "Appendix: drug-chart omission codes",
+     "brief": "Reproduce the omission-code box from the drug chart as a form: 1 nil by mouth, 2 patient away from ward, 3 drug unavailable, 4 clinical hold, 5 patient refused, 6 dose held for pulse or lab result, 7 other (document). Note that codes 4 and 6 need a nurse's initials and the time.",
+     "pages": 2,
+     "facts": [
+      "formulary-omission-codes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "labs",
+   "title": "Pathology Reports — Ward 7 Test Patients (Batch 2026-02)",
+   "author": "Dr Sabine Okonkwo-Hale, Consultant Chemical Pathologist, Northmere Pathology Laboratory",
+   "date": "2026-02-17",
+   "synopsis": "Lab printouts for three invented test patients, each in a fixed-width report layout with H/L flags and short comments from the consultant. Includes reference ranges, a falling eGFR, a high QZP trough by the new target, and a low potassium with a Halverine hold. Fictional notice on page 1.",
+   "sections": [
+    {
+     "title": "Cover, fictional notice and reference ranges",
+     "brief": "Fictional-material notice. Reference-range table: QZP trough therapeutic range 3–6 mg/L (aligned to guideline ed. 2); eGFR, K+ and creatinine ranges.",
+     "pages": 2,
+     "facts": [
+      "labs-ref-qzp-trough"
+     ]
+    },
+    {
+     "title": "TP-031 Arlo Venn: renal panel",
+     "brief": "Report table dated 2026-02-14 showing eGFR 28 mL/min/1.73 m², flagged L. Include a trend chart. Only the chart shows eGFR falling from 64 to 28 over 5 days. Comment: 'Review QZP dose against renal table.'",
+     "pages": 3,
+     "facts": [
+      "labs-tp031-egfr-28",
+      "labs-tp031-egfr-trend"
+     ]
+    },
+    {
+     "title": "TP-044 Maren Quill: Quenzaprine levels",
+     "brief": "Day-3 QZP trough of 7.4 mg/L, flagged H. Include a concentration–time graph. Only the graph shows the peak of 14.2 mg/L at 2 hours after the dose.",
+     "pages": 3,
+     "facts": [
+      "labs-tp044-trough-7-4",
+      "labs-tp044-peak-curve"
+     ]
+    },
+    {
+     "title": "TP-052 Oren Blythe: potassium",
+     "brief": "K+ 3.8 mmol/L, flagged L. Consultant's comment in text: 'Below 4.0 — hold Halverine (NOT Halvorine) and recheck in 24 h.'",
+     "pages": 2,
+     "facts": [
+      "labs-tp052-k-3-8",
+      "labs-tp052-comment-hold"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "old-case-definition",
+   "doc": "guideline-old",
+   "statement": "Ed.1 Orvane fever case definition: temp ≥38.5 °C for >24 h plus salmon-ring rash.",
+   "where": "text",
+   "conflicts_with": [
+    "new-case-definition"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "old-rash-salmon-ring",
+   "doc": "guideline-old",
+   "statement": "Fig 1 shows the salmon-ring rash: 2–4 cm rings with pale centres on the forearm.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "old-qzp-max-900",
+   "doc": "guideline-old",
+   "statement": "Ed.1: Quenzaprine 300 mg TDS, max 900 mg/24 h.",
+   "where": "text",
+   "conflicts_with": [
+    "new-qzp-max-600",
+    "formulary-qzp-max-600"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "old-qzp-renal-crcl50",
+   "doc": "guideline-old",
+   "statement": "Ed.1 renal table: CrCl ≥50 mL/min 300 mg TDS; CrCl <50 mL/min 150 mg TDS.",
+   "where": "table",
+   "conflicts_with": [
+    "new-qzp-renal-table"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "old-qzp-trough-target",
+   "doc": "guideline-old",
+   "statement": "Ed.1: day-3 QZP trough target 4–8 mg/L.",
+   "where": "text",
+   "conflicts_with": [
+    "new-qzp-trough-target",
+    "labs-ref-qzp-trough"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "old-ostebrin-48h-flowchart",
+   "doc": "guideline-old",
+   "statement": "Fig 2 flowchart: add Ostebrin if temp >38.9 °C at 48 h after first QZP dose.",
+   "where": "figure",
+   "conflicts_with": [
+    "new-ostebrin-24h"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "old-isolation-72h",
+   "doc": "guideline-old",
+   "statement": "Ed.1: contact isolation for 72 h after the first effective QZP dose.",
+   "where": "text",
+   "conflicts_with": [
+    "new-isolation-48h"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "old-audit-form",
+   "doc": "guideline-old",
+   "statement": "Ed.1: paper adverse-event Form OF-1 goes to the ward pharmacist within 24 h.",
+   "where": "form",
+   "conflicts_with": [
+    "new-ae-form-of2"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "new-case-definition",
+   "doc": "guideline-new",
+   "statement": "Ed.2 case definition: temp ≥38.3 °C plus salmon-ring rash OR positive Orvane antigen; no duration needed.",
+   "where": "text",
+   "conflicts_with": [
+    "old-case-definition"
+   ],
+   "replaces": [
+    "old-case-definition"
+   ]
+  },
+  {
+   "id": "new-oss-escalation-7",
+   "doc": "guideline-new",
+   "statement": "Fig 1 OSS algorithm: OSS ≥7 triggers senior review within 30 min.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "new-qzp-max-600",
+   "doc": "guideline-new",
+   "statement": "Ed.2: Quenzaprine max 600 mg/24 h (reduced from 900 mg).",
+   "where": "text",
+   "conflicts_with": [
+    "old-qzp-max-900"
+   ],
+   "replaces": [
+    "old-qzp-max-900"
+   ]
+  },
+  {
+   "id": "new-qzp-renal-table",
+   "doc": "guideline-new",
+   "statement": "Table 3 eGFR dosing: ≥60 200 mg TDS; 30–59 200 mg BD; 15–29 100 mg BD; <15/RRT 100 mg OD.",
+   "where": "table",
+   "conflicts_with": [
+    "old-qzp-renal-crcl50"
+   ],
+   "replaces": [
+    "old-qzp-renal-crcl50"
+   ]
+  },
+  {
+   "id": "new-qzp-egfr15-renal-pharm",
+   "doc": "guideline-new",
+   "statement": "eGFR <15: do not start QZP without renal pharmacist sign-off; on dialysis days give after dialysis.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "new-qzp-iv-infusion-45min",
+   "doc": "guideline-new",
+   "statement": "Fig 3: IV QZP infused over 45 min then 20 mL NaCl 0.9% flush.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "new-qzp-iv-oral-switch",
+   "doc": "guideline-new",
+   "statement": "Switch QZP IV to PO once afebrile 48 h and able to swallow.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "new-qzp-contraindications",
+   "doc": "guideline-new",
+   "statement": "Ed.2 QZP contraindications: hypersensitivity, first-trimester pregnancy, concurrent Pallacor. Fenwick's syndrome is not listed.",
+   "where": "text",
+   "conflicts_with": [
+    "leaflet-qzp-fenwick"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "new-qzp-pallacor-interaction",
+   "doc": "guideline-new",
+   "statement": "Pallacor raises QZP levels; never co-administer.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "new-qzp-trough-target",
+   "doc": "guideline-new",
+   "statement": "Ed.2: day-3 QZP trough target 3–6 mg/L.",
+   "where": "text",
+   "conflicts_with": [
+    "old-qzp-trough-target"
+   ],
+   "replaces": [
+    "old-qzp-trough-target"
+   ]
+  },
+  {
+   "id": "new-isolation-48h",
+   "doc": "guideline-new",
+   "statement": "Ed.2: contact isolation for 48 h after the first effective dose.",
+   "where": "text",
+   "conflicts_with": [
+    "old-isolation-72h"
+   ],
+   "replaces": [
+    "old-isolation-72h"
+   ]
+  },
+  {
+   "id": "new-ostebrin-24h",
+   "doc": "guideline-new",
+   "statement": "Fig 2 (ed.2): add Ostebrin if temp >38.9 °C at 24 h.",
+   "where": "figure",
+   "conflicts_with": [
+    "old-ostebrin-48h-flowchart"
+   ],
+   "replaces": [
+    "old-ostebrin-48h-flowchart"
+   ]
+  },
+  {
+   "id": "new-ae-form-of2",
+   "doc": "guideline-new",
+   "statement": "Adverse events reported via online Form OF-2 within 12 h; Form OF-1 withdrawn.",
+   "where": "form",
+   "conflicts_with": [
+    "old-audit-form"
+   ],
+   "replaces": [
+    "old-audit-form"
+   ]
+  },
+  {
+   "id": "leaflet-qzp-fenwick",
+   "doc": "leaflets",
+   "statement": "QZP leaflet: do not take Quenzaprine if you have Fenwick's syndrome.",
+   "where": "text",
+   "conflicts_with": [
+    "new-qzp-contraindications"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "leaflet-halvorine-drowsy",
+   "doc": "leaflets",
+   "statement": "Halvorine: no driving or using machinery for 12 h after a dose.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "leaflet-halvorine-tablet-look",
+   "doc": "leaflets",
+   "statement": "Halvorine tablet image: round, pale blue, embossed 'HV4'.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "leaflet-halverine-separate-3h",
+   "doc": "leaflets",
+   "statement": "Halverine: take at least 3 h apart from other medicines.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "leaflet-halverine-sachet-look",
+   "doc": "leaflets",
+   "statement": "Halverine sachet image: orange with a white diagonal stripe, printed 'HLV 15'.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "leaflet-pallacor-pulse-55",
+   "doc": "leaflets",
+   "statement": "Pallacor leaflet: skip the dose and call the ward if pulse <55 bpm.",
+   "where": "text",
+   "conflicts_with": [
+    "formulary-pallacor-dose"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "leaflet-lunvetide-storage",
+   "doc": "leaflets",
+   "statement": "Lunvetide pen: store at 2–8 °C; once opened, up to 21 days at room temperature.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "leaflet-lunvetide-sites",
+   "doc": "leaflets",
+   "statement": "Injection-site diagram: rotate across 4 abdominal quadrants, keep 5 cm clear of the navel.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "leaflet-ostebrin-max-4",
+   "doc": "leaflets",
+   "statement": "Ostebrin gel: max 4 applications in 24 h; not on broken skin or the rash.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "formulary-lasa-halv",
+   "doc": "formulary",
+   "statement": "LASA alert: HalVORine (antiemetic) vs HalVERine (K+ binder), one-letter difference.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "formulary-halverine-shelf-b3",
+   "doc": "formulary",
+   "statement": "Shelf photo: Halverine on red-tagged shelf B3, Halvorine on shelf A1.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "formulary-qzp-max-600",
+   "doc": "formulary",
+   "statement": "Formulary QZP max 600 mg/24 h.",
+   "where": "table",
+   "conflicts_with": [
+    "old-qzp-max-900"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "formulary-qzp-strengths",
+   "doc": "formulary",
+   "statement": "QZP forms: 100 mg and 200 mg tabs; 400 mg/20 mL IV vial.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "formulary-qzp-iv-dilution",
+   "doc": "formulary",
+   "statement": "IV QZP diluted in 100 mL NaCl 0.9%.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "formulary-halvorine-dose",
+   "doc": "formulary",
+   "statement": "Halvorine 4 mg PO/IV q8h PRN, max 12 mg/24 h.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "formulary-halverine-dose",
+   "doc": "formulary",
+   "statement": "Halverine 1 sachet (15 g) PO BD; hold if K+ <4.0 mmol/L.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "formulary-pallacor-dose",
+   "doc": "formulary",
+   "statement": "Pallacor 50 mg PO OD; withhold if HR <50 bpm.",
+   "where": "table",
+   "conflicts_with": [
+    "leaflet-pallacor-pulse-55"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "formulary-lunvetide-dose",
+   "doc": "formulary",
+   "statement": "Lunvetide 40 units SC once weekly, same day each week.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "formulary-omission-codes",
+   "doc": "formulary",
+   "statement": "Drug-chart omission codes 1–7 (5 = refused, 6 = held for pulse or lab result); codes 4 and 6 need nurse initials and time.",
+   "where": "form",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "labs-ref-qzp-trough",
+   "doc": "labs",
+   "statement": "Lab reference range for QZP trough: 3–6 mg/L.",
+   "where": "table",
+   "conflicts_with": [
+    "old-qzp-trough-target"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "labs-tp031-egfr-28",
+   "doc": "labs",
+   "statement": "TP-031 Arlo Venn: eGFR 28 mL/min/1.73 m² (L) on 2026-02-14.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "labs-tp031-egfr-trend",
+   "doc": "labs",
+   "statement": "TP-031 trend chart: eGFR fell from 64 to 28 over 5 days.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "labs-tp044-trough-7-4",
+   "doc": "labs",
+   "statement": "TP-044 Maren Quill: day-3 QZP trough 7.4 mg/L (H).",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "labs-tp044-peak-curve",
+   "doc": "labs",
+   "statement": "TP-044 concentration–time graph: peak 14.2 mg/L at 2 h post-dose.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "labs-tp052-k-3-8",
+   "doc": "labs",
+   "statement": "TP-052 Oren Blythe: K+ 3.8 mmol/L (L).",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "labs-tp052-comment-hold",
+   "doc": "labs",
+   "statement": "Consultant's comment: hold Halverine (NOT Halvorine), recheck K+ in 24 h.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  }
+ ]
+}

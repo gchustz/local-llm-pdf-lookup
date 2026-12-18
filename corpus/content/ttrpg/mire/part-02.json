@@ -1,0 +1,249 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "The Sunken Chapel",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "You come out of the willow beds at the high end of a burying ground. A little way down the slope the graves begin to fill with sky. Beyond the last of them, where the water lies quite still, a steep red roof sticks up out of the fen. A pair of white ducks are asleep on the ridge.\n\nThere's a boat drawn up on a grave at your feet. Somebody has been at considerable pains to get it level.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "This is the ferry. Two good coats, rolled up tight and wedged under the downhill side, keep her from tipping. There's a fresh coat of green paint on the inside of the stern and the ferryman, Dannel Vey, has left the pot and brush in her. The paint is still tacky under its skin.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Dannel came here yesterday towards evening to fetch something out of the chapel for Mother Brackwater. He had every expectation of being back in time to take the mill girls home. He's a good swimmer and a poor judge of company.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Getting In",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Allow ten minutes to pole the ferry down through the stones. Anybody walking ahead to sound the bottom runs out of ground quite suddenly at the old churchyard wall. From here it's 15 feet down to the flags of the chapel yard.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The little west porch has come away entire and lies on its back with the weathercock underneath it. The doors stand open. Characters diving here can swim straight up the middle aisle and come up for air in the roof, a distance of some 35 feet in all. In daylight the way is easy to see.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The ducks have a much handier way in. Under the eaves on the south side there's a gap where a dozen tiles have slipped. A broad-shouldered adventurer will have to take off a pack to squeeze through. A length of wet green wool caught on a nail here matches the stuff of the coats in the ferry.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "A word about the water",
+   "text": "For a quick reckoning, allow a character who takes a good breath a number of rounds under water equal to twice their Constitution score. Mark off an extra round for every round spent fighting or hauling a heavy load. Once the allowance is spent, the character takes 1d6 damage each round until they get air. I find it useful to give the players a handful of beans apiece and let them do their own reckoning.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Singing Loft",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "It smells of warm feathers in here. You can hear the little slaps of water against wood all the way down the dark of the roof. At the far end a wheel of yellow glass lets in just enough light for you to make out a row of heads, each with a neat white cap, sitting up in the gallery.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The heads belong to seven wooden singing boys, very prettily done in pearwood. In the old days a person at the back worked a treadle to make their mouths open and shut. There's a dry seat beside the boys for anybody who cares to climb up. The gallery floor is ankle deep in water and quite sound except at the stair end, where the boards have been pulled up for firewood.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A cold little hearth of broken tiles occupies the middle of the floor. Among the ashes are a dozen mussel shells, a boot buckle and the remains of a twist of sweetfern such as Dannel chews. A stout fishing line runs from the treadle down into the body of the chapel. Give it a tug and something tugs back.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "A Nasty Piece of Fishing",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Mudlark Ghouls have got the other end. They lie tucked up under the gallery like bats, with their long dirty fingers hooked into the cracks between the boards. One has swallowed the bait, a bit of fat bacon on a bent pin, and is still trying to get it down.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "They wait until somebody leans over the rail to look or goes down to investigate. Then half of them come tumbling over the rail while the others go for anybody in the water. A character who puts an ear to the boards beforehand can hear a dreadful business of sucking and swallowing going on underneath. Give that character a round to act before the creatures break cover.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Mudlark Ghouls",
+   "text": "Roll once for the whole gallery. The one on the line is included in the roll.",
+   "items": [],
+   "rows": [
+    [
+     "CR",
+     "AC",
+     "HP",
+     "Claw",
+     "Pack size"
+    ],
+    [
+     "1",
+     "12",
+     "22",
+     "1d6+2",
+     "1d4+2"
+    ]
+   ],
+   "facts": [
+    "mire-mudlark-ghouls"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A mudlark looks very much like a plucked goose until it unfolds its legs. It can swim 30 feet or scramble 20 feet along any wooden surface in a round. On a successful hit it may hang on, giving up its next attack to drag its victim 10 feet towards the bottom. A victim can shake it loose with a DC 12 Strength check or by getting a thumb into one of its big soft ears.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Working the treadle brings the little wooden jaws together with a splendid clack. The noise scatters the mudlarks for a round. They're wise to it the second time.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Down Among the Pews",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "Below you the benches stand in two long banks, their ends carved into sheaves of corn. Little silver fish pour out of one sheaf and into the next as your shadow passes over them. Down by the altar there's a great green bulk lying across the aisle. A pale hand sticks out from under its lip.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "",
+   "text": "Full-page illustration, looking along the chapel floor from the height of a kneeling child. The great drowned bronze bell lies canted on its mouth across the worn flags, one edge propped up on the splintered end of a pew. An enormous amber-eyed eel has coiled through the broken waist of the bell and out under the rim, its tail winding round the iron clapper. Show the four words cut deep into the bronze in a single band just above the lip, facing the viewer, perfectly legible in the light falling through the high round window. A small white hand lies palm up in the silt at lower left. In the distance the pew ends dwindle away into bottle-green gloom. Let the upper third of the picture go almost black, with a few bright flecks of rising air.",
+   "items": [
+    "RING FOR THE LOST"
+   ],
+   "rows": [],
+   "facts": [
+    "mire-bell-inscription"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The hand is wax. There are hundreds of them under the bell, each with a loop of wick at the wrist. The folk of Hollowmere used to light one in the window whenever a member of the household was late home across the fen. Six are still fit to burn. Each gives a lovely clear light for an hour, even in a high wind.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The eel will take a hand offered to it and retire to the drain behind the altar to puzzle over it. Otherwise it sits tight and gives anybody reaching inside a nip for 1d4 damage. A little brass key on a green ribbon hangs from the clapper, easily seen once the creature moves.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Bread Cupboard",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Behind the wheel of yellow glass, high up in the east gable, is a cupboard where the chapel mice could never get at the festival bread. An iron ladder leads up to it from the altar steps. The top three rungs and the cupboard itself are clear of the water. The brass key fits here. A good pull will also bring the whole affair off the wall.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Inside, snug in a bed of flour gone hard as plaster, lies a black earthenware dish. There's a clean round hollow in the flour beside it. Dannel took the matching dish and left a very good impression of his green palm on the inside of the door.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Put an ear to the dish and you'll hear Dannel trying to whistle through his teeth. He gets as far as the fourth bar of a country dance before a woman's voice asks him, quite pleasantly, to give it a rest. Sound carries both ways between the dishes. Mother Brackwater has hers on the kitchen table and will gladly give directions to her house if asked. She's been wondering how to get hold of a second lot of hands.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

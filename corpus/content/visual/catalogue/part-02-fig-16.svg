@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="Georgia, serif">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ece7dc"/><stop offset="1" stop-color="#d8d1c2"/></linearGradient>
+<linearGradient id="oak" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b5236"/><stop offset="1" stop-color="#4a3624"/></linearGradient>
+<linearGradient id="top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d6342"/><stop offset="1" stop-color="#5a4429"/></linearGradient>
+<linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1d88a"/><stop offset="1" stop-color="#a77c28"/></linearGradient>
+<linearGradient id="amber" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a4a10"/><stop offset=".4" stop-color="#e59a2e"/><stop offset="1" stop-color="#7a3d0a"/></linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9ad98"/><stop offset="1" stop-color="#9a8d76"/></linearGradient>
+</defs>
+<rect width="800" height="700" fill="url(#wall)"/>
+<g stroke="#fff" stroke-opacity=".25" stroke-width="14" fill="none">
+<path d="M0 80Q200 40 400 90T800 60"/><path d="M0 220Q250 180 450 230T800 200"/><path d="M0 380Q200 340 420 390T800 360"/></g>
+<rect y="590" width="800" height="110" fill="url(#floor)"/>
+<rect y="586" width="800" height="6" fill="#8a7d66"/>
+<ellipse cx="400" cy="622" rx="340" ry="14" fill="#000" opacity=".25"/>
+<!-- legs -->
+<g fill="#3e2d1d">
+<path d="M110 470L140 470L132 612L116 612Z"/><path d="M660 470L690 470L684 612L668 612Z"/></g>
+<path d="M140 540L170 520L170 535L140 556Z" fill="#4a3624"/>
+<path d="M660 540L630 520L630 535L660 556Z" fill="#4a3624"/>
+<path d="M122 560L170 520M678 560L630 520" stroke="#3e2d1d" stroke-width="7"/>
+<!-- frame -->
+<rect x="95" y="300" width="610" height="185" fill="#3f2e1e"/>
+<rect x="85" y="282" width="630" height="24" rx="3" fill="url(#top)"/>
+<rect x="85" y="302" width="630" height="4" fill="#2f2216"/>
+<!-- outer doors -->
+<rect x="110" y="315" width="150" height="155" fill="url(#oak)" stroke="#2f2216" stroke-width="3"/>
+<rect x="540" y="315" width="150" height="155" fill="url(#oak)" stroke="#2f2216" stroke-width="3"/>
+<g stroke="#2d2014" stroke-width="3"><path d="M122 322V462M138 322V462M154 322V462M170 322V462M186 322V462M202 322V462M218 322V462M234 322V462M250 322V462"/>
+<path d="M552 322V462M568 322V462M584 322V462M600 322V462M616 322V462M632 322V462M648 322V462M664 322V462M680 322V462"/></g>
+<g stroke="#8a6d49" stroke-width="1.5" opacity=".7"><path d="M125 322V462M141 322V462M157 322V462M173 322V462M189 322V462M205 322V462M221 322V462M237 322V462M253 322V462M555 322V462M571 322V462M587 322V462M603 322V462M619 322V462M635 322V462M651 322V462M667 322V462"/></g>
+<!-- inner doors -->
+<rect x="262" y="315" width="136" height="155" fill="#6e5538" stroke="#2f2216" stroke-width="3"/>
+<rect x="402" y="315" width="136" height="155" fill="#6e5538" stroke="#2f2216" stroke-width="3"/>
+<rect x="272" y="325" width="116" height="135" fill="#5f4730" stroke="#3a2a1b" stroke-width="2"/>
+<rect x="412" y="325" width="116" height="135" fill="#5f4730" stroke="#3a2a1b" stroke-width="2"/>
+<g stroke="#d9c49a" stroke-width="1.5" opacity=".6" fill="none">
+<path d="M330 328L336 458M345 328L342 458M358 328L350 458M372 328L362 458M300 328L312 458M285 328L300 458M388 340L375 458"/>
+<path d="M470 328L464 458M455 328L458 458M442 328L450 458M428 328L438 458M500 328L488 458M515 328L500 458M412 340L425 458"/></g>
+<g stroke="#3a2a1b" stroke-width="1" opacity=".6"><path d="M320 328V458M480 328V458"/></g>
+<!-- pulls -->
+<g fill="none" stroke="url(#brass)" stroke-width="6" stroke-linecap="round">
+<path d="M383 375Q372 395 383 415"/><path d="M417 375Q428 395 417 415"/></g>
+<!-- items -->
+<rect x="130" y="130" width="130" height="152" fill="#2f2216"/>
+<rect x="138" y="138" width="114" height="136" fill="#efe8d6"/>
+<rect x="148" y="148" width="94" height="116" fill="#e3dac2" stroke="#b8a982"/>
+<path d="M195 258Q196 200 195 160" stroke="#4d6a3a" stroke-width="2" fill="none"/>
+<g fill="#5d7c45"><path d="M195 170l-14 8 14-2zM195 170l14 8-14-2zM195 185l-18 9 18-2zM195 185l18 9-18-2zM195 200l-22 10 22-2zM195 200l22 10-22-2zM195 216l-22 10 22-2zM195 216l22 10-22-2zM195 232l-17 8 17-2zM195 232l17 8-17-2z"/></g>
+<rect x="125" y="278" width="0" height="0"/>
+<!-- carafe -->
+<path d="M458 280C440 270 445 240 465 215L468 175H490L493 215C513 240 518 270 500 280Z" fill="url(#amber)"/>
+<rect x="466" y="160" width="26" height="16" rx="3" fill="#e9b04a"/>
+<path d="M458 235Q480 245 502 235" stroke="#f5cf7c" stroke-opacity=".5" fill="none"/>
+<path d="M463 245Q460 262 468 272" stroke="#fff" stroke-opacity=".5" stroke-width="3" fill="none"/>
+<!-- candles -->
+<path d="M570 282L574 190H586L590 282Z" fill="#e8d3a0"/>
+<path d="M630 282L634 220H646L650 282Z" fill="#dfc78c"/>
+<rect x="555" y="274" width="50" height="8" fill="#b08a3c"/><rect x="615" y="274" width="50" height="8" fill="#b08a3c"/>
+<path d="M580 188Q572 172 580 158Q588 172 580 188Z" fill="#f7a41d"/>
+<path d="M640 218Q632 202 640 188Q648 202 640 218Z" fill="#f7a41d"/>
+<!-- labels -->
+<text x="400" y="52" text-anchor="middle" font-size="26" fill="#3a2a1b">Orchard Sideboard — Fumed Oak</text>
+<g font-size="15" fill="#3a2a1b" font-style="italic">
+<text x="20" y="660">Fluted outer panels</text>
+<text x="780" y="660" text-anchor="end">Unlacquered brass crescent pulls</text></g>
+<path d="M90 645L130 475" stroke="#3a2a1b" stroke-width="1"/>
+<path d="M600 645L424 410" stroke="#3a2a1b" stroke-width="1"/>
+</svg>

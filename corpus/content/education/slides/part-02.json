@@ -1,0 +1,593 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Weeks 1–2: Why there are tides",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Two weeks, ten slides. Bring a pen. Bring the data sheet from the back of the deck. Tide tables are a prediction, and predictions need numbers.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Slide 1 – Why bother with tides?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Sea level goes up and down twice a day (nearly everywhere)",
+    "Ports: ships need depth. Miss the tide, miss the sailing",
+    "Coasts: tides decide where waves break and what gets wet",
+    "Ecology: mussels, mudflats, mangroves all live on the tide line",
+    "Energy: moving water can turn a turbine",
+    "Today's question: WHY does the sea go up and down?"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Tide = the regular rise and fall of sea level caused by the gravity of the Moon and Sun.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Not a tide",
+   "text": "Storm surge, tsunami, seiche, the wake of a ferry. All move water. None is a tide. A tide is regular and predictable years ahead because the Moon and Sun are.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "Cartoon on slide: a sailor stuck on a mudflat, boat tilted, caption bubble 'Should have checked the table.'",
+   "text": "",
+   "items": [
+    "Range = high water minus low water",
+    "Open ocean range: about half a metre to a metre",
+    "Some bays: many metres. Bay of Fundy (Canada) can exceed 15 m"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Slide 2 – Gravity in one slide",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Gravity = every mass pulls on every other mass.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "1",
+   "text": "F = \\frac{G\\,m_1 m_2}{d^{2}}",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "F = force of attraction (N)",
+    "G = 6.674 × 10⁻¹¹ N m² kg⁻²",
+    "m₁, m₂ = the two masses (kg)",
+    "d = distance between their centres (m)",
+    "Double the distance: pull falls to one quarter",
+    "Pull is the same size on both bodies. Newton's third law. The smaller body just accelerates more"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Acceleration of a body due to a pull is F divided by its own mass. So the acceleration the Moon gives to anything at Earth's centre is GM/d², where M is the Moon's mass and d is the Earth–Moon distance. Mass of the test object cancels. Keep this one in your head.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Quick numbers",
+   "text": "Moon mass 7.35 × 10²² kg. Mean Earth–Moon distance 384,400 km. Plug in: GM/d² is about 3.3 × 10⁻⁵ m s⁻². That is tiny, about three millionths of the 9.8 m s⁻² you feel from Earth itself. And yet it moves oceans. Hold that thought until slide 5.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Slide 3 – Orbits: falling and missing",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Orbit = falling around a body without ever hitting it.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Throw a ball harder: it lands farther away",
+    "Throw it fast enough and the ground curves away as fast as the ball drops",
+    "Newton's cannon (cartoon: a cannon on a mountain, three dotted paths)",
+    "The Moon is doing this, with sideways speed about 1 km per second",
+    "One lap relative to the stars: 27.3 days (sidereal month)",
+    "One cycle of phases: 29.5 days (synodic month)",
+    "Why are they different? Earth also moves round the Sun while the Moon circles Earth, so the Moon needs about two extra days to line up with the Sun again"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Check yourself",
+   "text": "Does an orbiting body feel gravity? Yes, all of it. That pull is exactly what keeps bending its path. 'Weightless' in orbit means falling together, not no gravity.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Slide 4 – Earth and Moon orbit a shared point",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Barycentre = the balance point of two orbiting bodies.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "The Moon does not circle the centre of Earth. Both circle the barycentre",
+    "Earth is about 81 times the Moon's mass",
+    "So the barycentre sits about 4,700 km from Earth's centre",
+    "Earth's radius is 6,371 km, so the point is inside Earth, about three quarters of the way to the surface",
+    "Earth wobbles round it once per month (cartoon: a dancer swinging a small child round)",
+    "Earth's centre is therefore always in free fall around this point"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 1. Earth–Moon numbers for this course",
+   "text": "Round values. Use the data sheet at the back of the deck in the exam.",
+   "items": [],
+   "rows": [
+    [
+     "Quantity",
+     "Earth",
+     "Moon"
+    ],
+    [
+     "Mass (kg)",
+     "5.97 × 10²⁴",
+     "7.35 × 10²²"
+    ],
+    [
+     "Mean radius (km)",
+     "6,371",
+     "1,737"
+    ],
+    [
+     "Mean separation (km)",
+     "384,400",
+     "384,400"
+    ],
+    [
+     "Orbital period",
+     "—",
+     "27.3 d (sidereal)"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Slide 5 – The key idea: balance at the centre",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Tides come from the difference in pull across Earth, not the pull itself.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Every part of Earth feels the Moon's pull",
+    "Pull gets weaker with distance, so the Moon-facing side is pulled harder than the centre",
+    "The side facing away is pulled less than the centre",
+    "Earth's centre feels exactly the pull needed to keep the whole Earth in its monthly orbit",
+    "Everything else is judged against that: a little too much pull, or a little too little",
+    "Only the leftover matters. This leftover is the tide-generating force"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Numbers, so you believe it. The Moon's pull is 3.3 × 10⁻⁵ m s⁻² at Earth's centre. At the near surface point (distance 378,000 km) it is about 3.4 × 10⁻⁵. At the far surface point (391,000 km) about 3.2 × 10⁻⁵. Differences from the centre: about 1 × 10⁻⁶ m s⁻² each way. That is about one ten-millionth of g.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Why so small a force makes a big bulge",
+   "text": "Vertical, the force is a feeble nudge. Sideways along the surface it is also tiny, but nothing resists it. Water slides toward the point under the Moon and the point opposite. That sideways drift, not a lift, builds the bulges.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "2",
+   "text": "a_{\\text{tide}} \\propto \\frac{M}{d^{3}}",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Tide-generating force goes as mass over distance CUBED, not squared. Subtracting two inverse-square pulls leaves one more power of distance in the denominator. Remember this. It is why the small, near Moon beats the huge, far Sun on slide 8.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Slide 6 – The two-bulge cartoon",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Slide 6. Two bulges, one Moon.",
+   "text": "Cartoon, viewed from above the north pole. A blue Earth in the centre, drawn as a circle, covered by a thin ellipse of ocean that is deliberately exaggerated so it is egg-shaped, with the long axis pointing at the Moon. A small grey cratered Moon with a smiling face sits at the right, well outside the page edge distance, with a dashed arrow from Earth toward it. Short bold arrows show the Moon's pull: a long one on the near-side bulge, a medium one at Earth's centre, a short one on the far-side bulge. Add a small curved arrow around Earth showing its spin. Pale dotted rings mark the bulges. A small caption bubble from a cartoon fish on the far bulge reads 'me too!'. Place the three labels listed on the near bulge, the far bulge and the centre, each with a thin leader line.",
+   "items": [
+    "gravity > needed for orbit",
+    "gravity < needed for orbit",
+    "balanced"
+   ],
+   "rows": [],
+   "facts": [
+    "sl-fig-bulge-cartoon"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Read the cartoon",
+   "text": "",
+   "items": [
+    "Bulges are exaggerated by roughly a million times",
+    "Real bulge: well under a metre in the open ocean",
+    "Two bulges, on opposite sides, so two highs at once",
+    "Between the bulges: low water"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Slide 7 – Earth spins under the bulges",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Tidal day = the time for a place to come back under the Moon: 24 h 50 min.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Bulges stay lined up with the Moon, Earth turns through them",
+    "A coastal town passes through two highs and two lows each lap",
+    "Spacing of highs: about 12 h 25 min",
+    "Why 50 minutes extra? The Moon moves on in its orbit, same direction as Earth's spin, about 13° a day",
+    "Earth needs about 50 min more to catch up with it",
+    "So high tide is about 50 minutes later each day (cartoon: a clock with a snail on it)"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 2. Three kinds of day",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "Name",
+     "Length",
+     "Defined by"
+    ],
+    [
+     "Solar day",
+     "24 h 00 min",
+     "Sun back overhead"
+    ],
+    [
+     "Sidereal day",
+     "23 h 56 min",
+     "Stars back in the same place"
+    ],
+    [
+     "Tidal (lunar) day",
+     "24 h 50 min",
+     "Moon back overhead"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Real life is messier",
+   "text": "Not every place has two equal highs. Some get one a day, some get two unequal ones. Land blocks the bulges and the water sloshes. That is the whole story of weeks 3–4. For now: two bulges, two highs.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Slide 8 – Sun joins in",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Solar tide = the same trick, done by the Sun, at less than half the strength.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Sun's mass: 1.99 × 10³⁰ kg, about 27 million times the Moon's",
+    "Sun's distance: 1.496 × 10⁸ km, about 390 times the Moon's",
+    "Use M/d³: mass ratio is 2.7 × 10⁷, distance cubed ratio is about 5.9 × 10⁷",
+    "Sun's tidal force is about 0.46 of the Moon's, close to a half",
+    "Sun's own tide period: 12 h, as Earth turns relative to the Sun",
+    "Moon's tide period: 12 h 25 min",
+    "Two sets of bulges, running at slightly different speeds"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "So the Moon is the senior partner and the Sun is the junior partner. The two add or subtract depending on where the Moon is in its cycle. Next slide.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Worked example",
+   "text": "Moon-to-Sun ratio of pull on one kilogram at Earth's centre: Sun gives 5.9 × 10⁻³ m s⁻², Moon gives 3.3 × 10⁻⁵. The Sun pulls about 180 times harder. Yet its TIDE is weaker. Because tides depend on the difference across Earth, and the Sun's pull barely changes across an Earth-sized gap.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Slide 9 – Spring and neap tides",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Spring tide = Sun and Moon in line (new and full moon), giving the largest range.**",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "sl-spring-tide-def"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Neap tide = Sun and Moon at right angles (first and third quarter), giving the smallest range.**",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "sl-neap-def"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "'Spring' has nothing to do with the season. Think 'spring up'",
+    "'Neap' is an old word. Think 'nip', a small tide",
+    "Two springs and two neaps every 29.5 days",
+    "Gap between a spring and the next neap: about a week",
+    "In line: bulges stack, so highs get higher and lows get lower",
+    "At right angles: the Sun's bulges fill in the Moon's lows, so range is squeezed",
+    "Rough size: spring range about 1.5 times the mean, neap about half (cartoon: a fat stack of pancakes, then a thin one)"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 3. Moon phase and tidal range",
+   "text": "Ranges are relative. They depend on place.",
+   "items": [],
+   "rows": [
+    [
+     "Moon phase",
+     "Sun–Earth–Moon angle",
+     "Tide type",
+     "Relative range"
+    ],
+    [
+     "New",
+     "0°",
+     "Spring",
+     "Large"
+    ],
+    [
+     "First quarter",
+     "90°",
+     "Neap",
+     "Small"
+    ],
+    [
+     "Full",
+     "180°",
+     "Spring",
+     "Large"
+    ],
+    [
+     "Third quarter",
+     "270°",
+     "Neap",
+     "Small"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Note for the sceptical",
+   "text": "Full moon and new moon both give springs because the bulges are on opposite sides anyway. A moon on the far side of Earth from the Sun still lines up with the Sun's axis.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Slide 10 – Recap, quick check, reading",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "Five lines to take away",
+   "text": "",
+   "items": [
+    "Tides come from differences in gravity across Earth, not gravity alone",
+    "Force goes as M/d³",
+    "Two bulges, so about two highs a day",
+    "Tidal day 24 h 50 min, highs about 50 min later each day",
+    "Moon about twice the Sun's tidal power, so phase controls range"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "Quick check (answers next lecture)",
+   "text": "",
+   "items": [
+    "1. Why is the Moon's tide bigger than the Sun's, although the Sun pulls harder?",
+    "2. Where is the Earth–Moon barycentre?",
+    "3. A high tide is at 09:10 on Monday. Estimate the next high that evening.",
+    "4. What is the Sun–Earth–Moon angle at first quarter?",
+    "5. Name two ways a ferry wake differs from a tide"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "Reading and tasks",
+   "text": "",
+   "items": [
+    "Course text, chapters on gravity and tides (see syllabus)",
+    "Lab 1: plot one month of tide heights from the harbour gauge and mark the phases",
+    "Post one 'tide in the wild' photo on the course board by Friday",
+    "Office hours: Thursdays, after the lecture"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "Everything is pulled. The ocean just can't hold on.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

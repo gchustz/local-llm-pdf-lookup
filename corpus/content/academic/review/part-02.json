@@ -1,0 +1,209 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "3. Evidence synthesis",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.1. The balance of the experiments",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Fourteen studies survive the rather modest demands made of an experiment in Section 2. Between them they furnish 83 comparisons, a gratifying abundance until one discovers how often the same six jars of unamended earth have done duty as a control. I have taken the study as the unit of replication. In two instances (Veddering and Pell, 2015, and Sornay et al., 2020) it was possible to establish from the dates of collection and the pit designations that ostensibly independent experiments drew on the same stock of soil. Each pair of experiments has accordingly been kept together within its parent study.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The quantity plotted in Fig. 2 is the excess evolution of C from resident organic matter over the period of observation, expressed as a percentage of the evolution of C from that source in the control. Where the authors give a succession of rates I have integrated these by the trapezoidal rule, retaining their convention for the interval between wetting and the first collection. There is very little to be gained by being fastidious about the shape of this particular piece of the curve. In nine studies the first collection was made at the end of a day and in one at the end of a fortnight.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For a series of additions differing only in concentration I used the middle concentration, or the mean of the two middle estimates for an even number of treatments. Depth increments below the qualifying depth were combined in proportion to the dry mass of fine earth represented. Equal weights had to be used for the three increments at Little Tern Fell, for which even the thickness of the lowest increment is a matter of conjecture. The considerable labour of reconstructing a profile there buys us a difference of less than one percentage point from the estimate for the uppermost qualifying layer alone.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Figure 2. Priming of resident subsoil C following the supply of root exudates or their experimental substitutes. Studies are arranged in order of publication. Horizontal rules give 95% confidence intervals. Square area is proportional to the weight in the random-effects analysis. Open squares indicate experiments with a living donor plant.",
+   "text": "Single-column forest plot with a generous left margin for author names. Set a fine vertical reference rule at zero. On a linear percentage scale place the fourteen square centres, from top to bottom, at 50, 5, 49, 5, 39, −2, 26, 24, −8, 31, −7, 37, −11 and 28. Draw capped horizontal intervals extending respectively 19, 22, 18, 24, 21, 18, 20, 23, 19, 21, 17, 20, 22 and 19 units either side of the centres. Square areas vary only slightly, with the smallest for the fourth row and the largest for the eleventh. Leave rows 2, 6, 9 and 13 open. Separate the summary row with a hairline. Draw a solid black diamond with lateral tips at the confidence limits and centre at the estimate specified in the bottom label. Print that label immediately beneath the diamond, clear of the axis.",
+   "items": [
+    "Study",
+    "Derrin & Vosket (2013)",
+    "Lethwick et al. (2014)",
+    "Veddering & Pell (2015)",
+    "Cairnish et al. (2015)",
+    "Orbel & Tey (2016)",
+    "Fennick et al. (2016)",
+    "Mardle & Quistow (2017)",
+    "Hesker et al. (2018)",
+    "Pellin & Strake (2019)",
+    "Uddenby et al. (2019)",
+    "Sornay et al. (2020)",
+    "Brellow & Kift (2020)",
+    "Yarrowby et al. (2021)",
+    "Nessel & Torve (2022)",
+    "Random effects",
+    "◆ +19% (95% CI 7–31%)",
+    "−40",
+    "−20",
+    "0",
+    "20",
+    "40",
+    "60",
+    "80",
+    "Change in resident C mineralisation (%)"
+   ],
+   "rows": [],
+   "facts": [
+    "rev-meta-19"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Sampling variances were obtained by expansion about the two treatment means, allowing for pairing where blocks could be identified. For the four studies giving errors on total respiration only, I applied the coefficient of variation of total respiration to the resident fraction. This is a charitable assessment of the precision with which a small difference between two large fluxes can be known. Doubling the imputed standard errors costs each of these studies surprisingly little influence, owing to the large between-study component of variance estimated by restricted maximum likelihood.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The diamond falls comfortably to the right of the line of no effect. A prediction interval for a further experiment of the sort assembled here would extend well to its left. Indeed the most conspicuous feature of the array is the company kept by the four experiments in which a plant supplied the exudate. All four sit amongst the small or negative estimates. It would be a pity to conclude on this evidence that plants are particularly inept at priming soil. They are the only donors in the series permitted to take anything appreciable back out of it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.2. A short history of the effect",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There is a temptation, on reading the studies in sequence, to divide the decade into an exuberant early period and a sober period of isotope accounting. Figure 3 gives the reader some idea of the liberties this would take with the chronology. The two largest estimates do come early. Yet the separation of the two estimates published in 2020 is almost as great as the entire vertical excursion of the fitted line twice over. The line is an ordinary least-squares fit to the study estimates, each study having one vote, and the year is that of first publication in an issue.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Figure 3. Study estimates by year of publication. Symbols distinguish the source of the added C. The fine line is fitted across both groups. Points sharing a year are shown at their actual abscissae.",
+   "text": "Landscape scatter plot with a white field and light grey horizontal guides at twenty-unit intervals. Use the study order and ordinates of Figure 2, placing points at 2013, 2014, 2015, 2015, 2016, 2016, 2017, 2018, 2019, 2019, 2020, 2020, 2021 and 2022 respectively. Use hollow circles for the four living-donor studies and solid circles for the rest. Draw the fitted straight line through the centroid, descending from just under 30 at the leftmost year to just over 8 at the rightmost year. Print the slope annotation in the clear upper right of the plotting field with a short fine leader to the line. Put the symbol key below the horizontal axis.",
+   "items": [
+    "Change in resident C mineralisation (%)",
+    "−20",
+    "0",
+    "20",
+    "40",
+    "60",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "Year of publication",
+    "Slope = −2.4 percentage points per year",
+    "○ Living donor",
+    "● Collected or artificial exudate"
+   ],
+   "rows": [],
+   "facts": [
+    "rev-decline"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "What else has travelled with the calendar? The median duration of observation increased from 18 days in the first seven studies to 56 days in the remaining seven. Over much the same interval the fashion for supplying a season's estimated rhizodeposition at the outset of an incubation went into abeyance. Both developments ought to have some bearing on the result. At Bracken Wash, Mardle and Quistow (2017) could still account for nearly all the extra resident C recovered at day 42 by the excess already present in the traps at day 6. The control meanwhile went on respiring at a respectable pace.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A more useful exercise than fitting several further lines to these few points is to ask what becomes of the ranking if the clock is stopped early. Eight groups give sufficient detail to permit a comparison at, or within two days of, day 14. Brellow and Kift move up three places and Orbel and Tey down two. The living donors for which the calculation can be made still occupy the bottom two places. There is thus some scope for dilution of an early response by the denominator, though little encouragement for the view that a common harvest date would reconcile the experiments.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.3. How much constitutes a meal?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Six groups varied the quantity of exudate supplied to a given soil without also varying its composition. Their dose series are worth restoring to the discussion at this point. In the two long series, on the sandy till at Dovetail Moor and the buried A horizon at Wicken Steps, the first one or two additions on the concentration ladder produced a readily measurable flush of exudate-derived CO₂. The resident fraction scarcely stirred. Further up the ladder the two fractions rose together, and at Wicken Steps the resident fraction levelled off while recovery of added C was still increasing.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I suggest a provisional threshold of about 30 µg C g⁻¹ dry soil per pulse for the appearance of priming. This is roughly where the intervals between the last unresponsive and first responsive treatments overlap in four of the six series. In making this reckoning I counted a response only where the excess persisted over two successive collections. A single unusually lean collection from the controls will otherwise do very nicely to locate a threshold, particularly towards the end of an incubation. The remaining series begin above the putative break in one case and straddle it in a single twelvefold step in the other.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "rev-dose-threshold"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The qualification about a pulse matters. Hesker et al. (2018) supplied the same quantity of C in one instalment and in seven daily instalments. By the eighth day the small daily allowances had yielded rather more labelled CO₂ in aggregate, yet only the recipients of the lump sum showed an appreciable excess of unlabelled CO₂. The difference had largely disappeared by day 21. There is an agreeable economy to this experiment. It disposes of the practice of converting everything to an annual input per hectare for purposes of comparison, at least where a response in the first week is of interest.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Quite how much earth a pulse ought to be divided amongst is less readily settled. For the perfused cores I have used the mass of the wetted portion as determined by dye at dismantling. For the planted columns the only generally available divisor is the mass of the rooted increment. A fine lateral traversing a clod earns the whole clod admission to this category. The resulting doses for living donors are best regarded as lower bounds on exposure in the immediate neighbourhood of a root, and I have resisted the attractive circular argument of using them to explain the position of the open symbols in Fig. 3.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Finally, the till and the buried topsoil have very different stocks of organic C. Expressing the additions as a proportion of those stocks pulls their apparent breaks nearly an order of magnitude apart. Expressing them per unit of microbial biomass brings them somewhat closer together, at the expense of losing two more soils from the comparison. For the present I prefer the unglamorous gram of dry earth. It has at least been weighed in every experiment.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

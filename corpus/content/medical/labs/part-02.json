@@ -1,0 +1,351 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "TP-044 Maren Quill: Quenzaprine levels",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Patient and specimen details",
+   "text": "",
+   "items": [
+    "Patient ID: TP-044",
+    "Name: QUILL, Maren (test patient)",
+    "Location: Ward 7, bay C",
+    "Date of birth: 1971-09-03 (invented)",
+    "Requesting clinician: Dr T. Aldermere, Ward 7",
+    "Specimen: Serum, gel tube, 1 x 5 mL",
+    "Collected: 2026-02-13 07:42 (pre-dose)",
+    "Received: 2026-02-13 08:15",
+    "Reported: 2026-02-17 09:30",
+    "Analyser: Northmere CP-3 immunoassay module",
+    "Request: QZP level, day-3 trough"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Quenzaprine (QZP) was started on Ward 7 on the morning of 2026-02-11 and has been given twice daily since. The sample reported here was drawn immediately before the morning dose on day 3, which is the sampling point the unit has used for steady-state review. The nurse's collection note confirms that the previous dose was given at 19:40 the evening before and that the patient had no missed or delayed doses. The line was not in use for the infusion, and the sample was taken from the opposite arm.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 1. Day-3 QZP trough and supporting chemistry, TP-044",
+   "text": "H = above upper limit of the stated range; L = below lower limit. The QZP range is the unit's current target trough range, not a population reference interval.",
+   "items": [],
+   "rows": [
+    [
+     "Test",
+     "Result",
+     "Flag",
+     "Units",
+     "Range / target"
+    ],
+    [
+     "QZP trough, day 3",
+     "7.4",
+     "H",
+     "mg/L",
+     "2.0 - 6.0"
+    ],
+    [
+     "Creatinine",
+     "81",
+     "",
+     "umol/L",
+     "55 - 100"
+    ],
+    [
+     "eGFR",
+     "74",
+     "",
+     "mL/min/1.73 m2",
+     "> 60"
+    ],
+    [
+     "ALT",
+     "28",
+     "",
+     "U/L",
+     "10 - 45"
+    ],
+    [
+     "Albumin",
+     "39",
+     "",
+     "g/L",
+     "35 - 50"
+    ],
+    [
+     "Sodium",
+     "139",
+     "",
+     "mmol/L",
+     "135 - 145"
+    ],
+    [
+     "Potassium",
+     "4.3",
+     "",
+     "mmol/L",
+     "4.0 - 5.2"
+    ]
+   ],
+   "facts": [
+    "labs-tp044-trough-7-4"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Assay notes",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Method: competitive immunoassay, two-point calibration, run in duplicate; the duplicate values agreed within 3%.",
+    "Internal quality control: low, mid and high controls were all within 2 SD at the time of the run.",
+    "Haemolysis index 12, icterus index 2, lipaemia index 5. None is above the level at which interference is expected.",
+    "Limit of quantitation 0.4 mg/L; upper measuring limit 25 mg/L, so no dilution was required.",
+    "Serum was stored at 4 C until analysis and the sample was run within 2 h of receipt."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The unit's trough target was revised for this batch and the result above is judged against the revised upper limit. Under the earlier range it would have been read differently, but it is the current range that applies to the report. Renal function and liver enzymes are unremarkable, so there is no obvious reason in the chemistry for reduced clearance. Albumin is normal, which makes a change in protein binding an unlikely explanation.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Concentration-time profile",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Because the trough was above target, the ward agreed to a short serial-sampling profile across the dosing interval on the same day. Timed samples were drawn at pre-dose, then at 0.5, 1, 2, 3, 4, 6, 8 and 12 hours after the morning dose, and all were run in a single batch on the same calibration. The profile is plotted below with the target trough band shaded for reference. Each point is the mean of duplicate measurements.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Figure 1. TP-044 QZP serum concentration against time after the morning dose, day 3",
+   "text": "Clean laboratory line graph on a white background. X axis is time after dose in hours from 0 to 12, with ticks every 2 hours. Y axis is QZP serum concentration in mg/L from 0 to 16, with ticks every 2. A smooth curve with round data markers starts at a moderately high pre-dose level, rises steeply to a single clear maximum at 2 hours where the curve reaches 14.2 mg/L, then declines gradually through 12 hours, ending somewhat above the start of the shaded band. A thin dotted vertical guide drops from the maximum to the x axis at 2 h, and a thin dotted horizontal guide runs from the maximum to the y axis at 14.2. A horizontal pale grey band across the full width spans 2.0 to 6.0 mg/L, labelled as the target trough range. The peak point is marked with a larger filled marker and a short callout.",
+   "items": [
+    "Time after dose (h)",
+    "QZP concentration (mg/L)",
+    "Peak 14.2 mg/L at 2 h",
+    "Target trough range 2.0 - 6.0 mg/L",
+    "0",
+    "2",
+    "4",
+    "6",
+    "8",
+    "10",
+    "12"
+   ],
+   "rows": [],
+   "facts": [
+    "labs-tp044-peak-curve"
+   ]
+  },
+  {
+   "type": "aside",
+   "title": "Consultant's comment",
+   "text": "Trough is above the revised target on a day-3 sample taken correctly before the dose. Chemistry gives no renal or hepatic reason for it. I would suggest the prescriber reviews the dose interval and that a repeat trough is sent after the next steady-state period. Please do not adjust on the profile alone; it is supplied for context. - S.O-H.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Report footer",
+   "text": "This is a fictional report for test purposes only. No real patient is described.",
+   "items": [
+    "Authorised by: Dr Sabine Okonkwo-Hale, Consultant Chemical Pathologist",
+    "Laboratory: Northmere Pathology Laboratory",
+    "Copies to: Ward 7 pharmacist; Ward 7 test-patient file",
+    "Report status: Final"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "TP-052 Oren Blythe: potassium",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Patient and specimen details",
+   "text": "",
+   "items": [
+    "Patient ID: TP-052",
+    "Name: BLYTHE, Oren (test patient)",
+    "Location: Ward 7, side room 2",
+    "Date of birth: 1958-04-21 (invented)",
+    "Requesting clinician: Dr P. Wensley, Ward 7",
+    "Specimen: Lithium-heparin plasma, 1 x 4 mL",
+    "Collected: 2026-02-16 06:55",
+    "Received: 2026-02-16 07:20",
+    "Reported: 2026-02-17 08:10",
+    "Analyser: Northmere CP-3 ion-selective module",
+    "Request: Urea and electrolytes"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The sample was taken as part of the routine morning bloods for a patient currently receiving Halverine. It reached the laboratory within 25 minutes and was centrifuged on receipt, so artefactual change from delayed separation is not expected. There was no haemolysis. The sample is therefore regarded as reliable for potassium.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 2. Urea and electrolytes, TP-052",
+   "text": "Ranges are the Ward 7 test-patient ranges listed in the reference table at the front of this batch. L = below range.",
+   "items": [],
+   "rows": [
+    [
+     "Test",
+     "Result",
+     "Flag",
+     "Units",
+     "Range"
+    ],
+    [
+     "Potassium (K+)",
+     "3.8",
+     "L",
+     "mmol/L",
+     "4.0 - 5.2"
+    ],
+    [
+     "Sodium",
+     "141",
+     "",
+     "mmol/L",
+     "135 - 145"
+    ],
+    [
+     "Chloride",
+     "103",
+     "",
+     "mmol/L",
+     "98 - 108"
+    ],
+    [
+     "Bicarbonate",
+     "26",
+     "",
+     "mmol/L",
+     "22 - 29"
+    ],
+    [
+     "Urea",
+     "5.4",
+     "",
+     "mmol/L",
+     "2.5 - 7.8"
+    ],
+    [
+     "Creatinine",
+     "88",
+     "",
+     "umol/L",
+     "55 - 105"
+    ],
+    [
+     "Magnesium",
+     "0.81",
+     "",
+     "mmol/L",
+     "0.70 - 1.00"
+    ]
+   ],
+   "facts": [
+    "labs-tp052-k-3-8"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Specimen quality indices",
+   "text": "",
+   "items": [
+    "Haemolysis index: 6 (acceptable)",
+    "Icterus index: 1",
+    "Lipaemia index: 3",
+    "Internal quality control for potassium: within 1.5 SD on all three levels"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The remaining electrolytes are within range. Sodium and chloride are in keeping with each other, bicarbonate does not suggest a significant acid-base disturbance, and magnesium is normal, so there is no second abnormality needing attention alongside the potassium. Renal function is stable.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Consultant's comment",
+   "text": "Below 4.0 — hold Halverine (NOT Halvorine) and recheck in 24 h.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "labs-tp052-comment-hold"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A note on the drug names, since the two are easy to confuse on a handwritten chart: Halverine and Halvorine are different products, and only the former is the one under review here. Please check the label against the prescription before acting on this report.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Report footer",
+   "text": "This is a fictional report for test purposes only. No real patient is described.",
+   "items": [
+    "Authorised by: Dr Sabine Okonkwo-Hale, Consultant Chemical Pathologist",
+    "Laboratory: Northmere Pathology Laboratory",
+    "Copies to: Ward 7 pharmacist; Ward 7 test-patient file",
+    "Report status: Final"
+   ],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

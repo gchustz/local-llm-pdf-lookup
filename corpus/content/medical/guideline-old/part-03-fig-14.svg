@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" width="800" height="1100">
+<defs>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M-2 2L2-2M0 7L7 0M5 9L9 5" fill="none" stroke="#55534d" stroke-width="1.1"/></pattern>
+</defs>
+<rect width="800" height="1100" fill="#faf9f4"/>
+<g fill="none" stroke="#282824" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M400 76Q399.3 84 400 93M400 175Q400.6 184 400 192"/>
+<path d="M163 274Q137 273.3 111 274L111.5 319Q110.9 344 111 367M637 274Q663 274.5 689 274L688.5 325Q689.4 347 689 367"/>
+<path d="M201 456Q200.3 494 201.1 530L200.7 595M599 456Q599.6 464 599 473M599 578Q598.4 587 599 595"/>
+<path d="M400 672Q399.3 680 400 688"/>
+<path d="M113 808Q87 807.5 62 808L62.4 868Q61.7 906 62 937M687 808Q712 808.4 738 808L737.6 872Q738.3 908 738 937"/>
+</g>
+<g fill="#faf9f4" stroke="#282824" stroke-width="2.1" stroke-linejoin="round">
+<path d="M394.5 91L405.5 91.2L400 102Z"/>
+<path d="M394.3 190L405.7 190.3L400 201Z"/>
+<path d="M105.3 365L116.8 365.2L111 377Z"/>
+<path d="M683.2 365.2L694.8 365L689 377Z"/>
+<path d="M195 593L206.5 593.2L200.7 605Z"/>
+<path d="M593.3 471L604.8 471.2L599 483Z"/>
+<path d="M593.2 593.2L604.8 593L599 605Z"/>
+<path d="M394.2 686L405.7 686.2L400 697Z"/>
+<path d="M56.3 935L67.8 935.2L62 947Z"/>
+<path d="M732.2 935.2L743.8 935L738 947Z"/>
+</g>
+<g stroke="#292925" fill="#faf9f4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M157 16Q278 15.4 400 16.1L644 16Q673.5 16.4 674 45.7Q673.8 75.5 644 76L400 75.6Q279 76.4 156 76Q126.4 75.5 126 46Q126.2 16.3 157 16Z" stroke-width="2.6"/>
+<path d="M135 103.5Q268 102.6 400 103.2T665 103L664.7 139L665.3 174.8Q531 175.5 399 174.9L134.8 175.2Q135.4 139 135 103.5Z" stroke-width="2.3"/>
+<path d="M400 202Q340 220.6 281 238L162 274Q220 291.1 281 310L400 346L519 309.8Q580 291 638 274L519 238Q461 220.8 400 202Z" stroke-width="2.5" stroke-linejoin="miter"/>
+<path d="M24.5 378Q112 377.4 201 378.2L378.5 377.7Q379.4 416 378.8 456L201 455.7Q112 456.5 24 456L24.5 417Z" stroke-width="2.3"/>
+<path d="M421.5 378Q511 377.1 599 378.1L775.5 377.8Q776.3 417 775.6 456L599 455.6Q510 456.5 421 455.8L421.5 417Z" stroke-width="4.2"/>
+<path d="M421.3 484Q512 483.4 599 484L775.7 483.8L775.4 531L776 577.8Q688 578.4 599 577.8L421.2 578.2Q420.6 531 421.3 484Z" stroke-width="2.3"/>
+<path d="M143 606Q272 605.4 400 606.1L657 605.8Q656.5 639 657.2 672L400 671.7Q272 672.4 142.8 672L143.3 639Z" stroke-width="2.5"/>
+<path d="M400 698L256.5 752.6Q184 780.7 113 808L256.5 863.3Q328 890.4 400 918L543.5 863Q616 835.6 687 808L543.5 752.8Q472 725.2 400 698Z" stroke-width="2.5" stroke-linejoin="miter"/>
+<path d="M89 948Q201 947.2 312 948Q378.5 948.6 379 1015.8Q378.8 1083.4 312 1084L89 1083.8Q23.5 1083 24 1016Q23.7 948.5 89 948Z" stroke-width="2.6"/>
+<path d="M421 948Q510 947.4 599 948.1L776 947.8L775.6 1016L776 1084Q687 1084.4 599 1083.8L421.2 1084L421.5 1016Z" stroke-width="3"/>
+<path d="M428 955Q514 954.5 599 955.1L769 954.8L768.6 1016L769 1077Q684 1077.3 599 1076.8L428.2 1077L428.5 1016Z" stroke-width="1.7"/>
+</g>
+<g fill="none" stroke="#57564f" stroke-width="0.75" stroke-linecap="round" opacity="0.65">
+<path d="M148 18.8Q153 17.4 165 17.6L308 17.3M489 74.3L642 74.5Q660 74.5 668.5 59"/>
+<path d="M137 105.6L273 105.1M662.8 143L663.4 173.1L563 173.4"/>
+<path d="M178 271.1L283 239.4L379 210.1M415 339.5L518 308.3L614 279.7"/>
+<path d="M26.4 380.3L147 379.6M377 425L376.7 454L270 454.2"/>
+<path d="M424 487L515 485.8M773.5 541L773.8 575.7L666 576"/>
+<path d="M145.4 608.3L279 607.8M655 650L654.8 670L535 669.9"/>
+<path d="M130 803.4L259 753.8L363 714M436 902L543 861L670 812.5"/>
+<path d="M35 985Q50 951 89 950L178 949.8M241 1081.8L310 1082Q350 1082 367 1052"/>
+</g>
+<g fill="url(#hatch)" opacity="0.78">
+<path d="M429 956H461L429 984Z"/>
+<path d="M768 956H737L768 984Z"/>
+<path d="M429 1076H460L429 1048Z"/>
+<path d="M768 1076H737L768 1048Z"/>
+</g>
+<g font-family="sans-serif" fill="#242420" text-anchor="middle" font-size="21" font-weight="500">
+<text x="400" y="53" font-size="22">First dose of Quenzaprine (QZP) administered</text>
+<text x="400" y="133"><tspan x="400">4-hourly ward observations,</tspan><tspan x="400" dy="26">NIAI score &amp; fluid balance</tspan></text>
+<text x="400" y="267" font-size="21" font-weight="600"><tspan x="400">48 h after first QZP dose:</tspan><tspan x="400" dy="27">Temp &gt; 38.9 °C?</tspan></text>
+<g font-size="20" font-weight="700" letter-spacing="1.2">
+<text x="135" y="260">NO</text>
+<text x="665" y="260">YES</text>
+</g>
+<text x="201" y="411" font-size="20"><tspan x="201">Continue scheduled QZP;</tspan><tspan x="201" dy="26">routine ward monitoring</tspan></text>
+<text x="599" y="411" font-size="20.5" font-weight="700"><tspan x="599">Add Ostebrin cooling gel</tspan><tspan x="599" dy="26" font-weight="500">(see Section 5)</tspan></text>
+<text x="599" y="513" font-size="20"><tspan x="599">Review CrCl band,</tspan><tspan x="599" dy="25">repeat blood cultures &amp;</tspan><tspan x="599" dy="25">Vellic-4 antigen</tspan></text>
+<text x="400" y="633"><tspan x="400">Scheduled clinical review</tspan><tspan x="400" dy="25">&amp; QZP trough check</tspan></text>
+<text x="400" y="776" font-size="20"><tspan x="400" font-weight="700">Red-flag deterioration?</tspan><tspan x="400" dy="26">(SBP &lt; 90 mmHg, SpO2 &lt; 92%,</tspan><tspan x="400" dy="26">new confusion,</tspan><tspan x="400" dy="26">or oliguria)</tspan></text>
+<g font-size="20" font-weight="700" letter-spacing="1.2">
+<text x="85" y="794">NO</text>
+<text x="715" y="794">YES</text>
+</g>
+<text x="201" y="986" font-size="19.5"><tspan x="201">Maintain ward</tspan><tspan x="201" dy="25">management; adjust QZP</tspan><tspan x="201" dy="25">if CrCl band or trough</tspan><tspan x="201" dy="25">indicates</tspan></text>
+<text x="599" y="985" font-size="19.5"><tspan x="599" font-weight="700">Urgent Senior Registrar /</tspan><tspan x="599" dy="25" font-weight="700">Consultant review</tspan><tspan x="599" dy="25">within 30 min; consider</tspan><tspan x="599" dy="25">HDU transfer</tspan></text>
+</g>
+</svg>

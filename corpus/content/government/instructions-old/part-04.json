@@ -1,0 +1,227 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5. Expenses",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.1 General Conditions for Deduction",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A deduction for business expenses shall be allowed only where the outgoing was incurred wholly, exclusively, and necessarily in the production of assessable trade, professional, or vocational income during the tax year 2025. The onus of proving both the amount and the commercial necessity of every claimed item rests upon the taxpayer. Outgoings shall follow the accounting basis adopted under Section 2: under the cash basis, only sums disbursed in 2025 may be claimed; under the accruals basis, liabilities properly incurred for 2025 shall be claimed regardless of settlement date.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A taxpayer electing Form IR-3S under the simplified scheme in Section 2 shall apply only the standard deduction on that form and shall make no itemised claim under Section 5. Itemised expenses are admissible solely on Form IR-3 and shall be stated in Cr in accordance with the rounding rule in Section 1. Where a taxpayer conducts more than one trade, separate expense records shall be kept for each.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Where an outgoing serves both trade and private purposes, only the severable trade proportion is deductible, and only where an objective basis of apportionment exists; otherwise the entire sum shall be disallowed. Private or domestic outlays, and costs incurred merely to place the taxpayer in a position to trade, are excluded.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Capital outlays shall not be deducted under Section 5. This exclusion covers the acquisition, construction, extension, or lasting improvement of land, buildings, vehicles, plant, machinery, durable furnishings, and intangible rights, together with incidental costs such as conveyance fees, freight, and installation. Eligible depreciating assets shall be entered solely in the Capital Allowances Schedule referenced in Section 4.",
+   "title": "Capital Expenditure Excluded",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.2 Allowable and Disallowed Expenses",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "On Form IR-3, allowable revenue outgoings shall be classified under the headings below. Each sum shall be entered once under its primary commercial heading, net of supplier rebates, trade discounts, or recoverable credits.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Stock, raw materials, and goods for resale: Direct cost of trading inventory, consumables, and packaging acquired for trade supply, adjusted for opening and closing stock under the accruals basis.",
+    "Wages, salaries, and employer contributions: Gross remuneration and mandatory employer payroll contributions paid to bona fide employees. Payments to relatives are allowable only at commercial rates for actual recorded work.",
+    "Commercial premises rent, rates, and utilities: Rent, municipal occupancy levies, water, heating, lighting, power, and waste removal for premises used solely for trade. Refundable tenancy deposits are excluded.",
+    "Repairs and maintenance: Outlays restoring trade premises, plant, or equipment to working order without enlarging capacity or creating a new asset.",
+    "Professional, accountancy, and legal fees: Routine charges for trade bookkeeping, debt recovery, and commercial contracts. Fees for capital acquisitions, criminal proceedings, or tax penalty disputes are disallowed.",
+    "Insurance premiums: Cover for commercial premises, stock, plant, goods in transit, public liability, or professional indemnity. Personal life, health, or domestic policies are excluded.",
+    "Office supplies, postage, and telecommunications: Stationery, printing, courier fees, and business telephone or data subscriptions, limited to the substantiated trade share where a line is shared.",
+    "Advertising and trade subscriptions: Commercial notices, catalogues, trade directories, and mandatory annual dues to recognised trade or professional bodies.",
+    "Bank charges and trade finance costs: Account maintenance fees, transaction charges, and interest on borrowings applied solely to working capital. Interest on overdue tax or personal loans is disallowed.",
+    "Subcontractor services: Payments to independent contractors for work executed directly for the trade, backed by itemised invoices identifying the payee.",
+    "Irrecoverable trade debts: Specific debts previously included in assessable turnover and formally written off in 2025 after reasonable recovery efforts. General provisions for doubtful debts are disallowed.",
+    "Protective clothing and business travel: Specialist safety garments or uniforms unsuitable for street wear, minor short-life tools, and necessary fares, lodging, and modest subsistence on trade journeys away from the regular place of business. Commuting between residence and regular workplace is disallowed."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The following outgoings are disallowed by statute regardless of commercial motive: personal drawings or notional wages of a sole proprietor or partner; client entertainment, hospitality, meals, event admissions, or gifts for customers or prospective clients; fines, forfeitures, or penalties imposed by any court or public authority; political contributions and social or recreational club dues; and income tax, provisional remittances, or late-payment surcharges paid to the Revenue Office of Vessmark. Charitable donations are not trade expenses and shall be claimed, where eligible, solely in the personal relief boxes described in Section 4.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.3 Motor Vehicles and Standard Kilometre Rates",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Where a privately owned passenger car, light van, or motorcycle is used in trade, the taxpayer shall claim running costs under either the actual-cost method or the standard kilometre rate method, but not both. Under the actual-cost method, verified running outlays—fuel, oil, servicing, insurance, and road duty—shall be aggregated and multiplied by the ratio of trade distance to total distance driven in 2025. Under the standard kilometre rate method, verified trade distance shall be multiplied by the tiered rates in Table 5.1. An election binds the vehicle for the full tax year; fleet-leased vehicles and vehicles entered in the Capital Allowances Schedule shall use the actual-cost method exclusively.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "vehicle-rate-2025"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Cumulative Trade Distance (2025)",
+     "Rate per Kilometre",
+     "Covered Outgoings"
+    ],
+    [
+     "First 8,000 km",
+     "Cr 0.39",
+     "Fuel, servicing, routine repairs, insurance, road duty, and depreciation"
+    ],
+    [
+     "Each kilometre after 8,000 km",
+     "Cr 0.25",
+     "Fuel, servicing, routine repairs, insurance, road duty, and depreciation"
+    ]
+   ],
+   "text": "Rates apply to aggregate qualifying trade distance across all vehicles combined. Road tolls and necessary off-site parking fees on trade journeys may be claimed separately against receipts.",
+   "title": "Table 5.1 — Standard Kilometre Rates for Tax Year 2025",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Under either method, daily travel between the taxpayer's residence and a regular place of business is private commuting and shall be excluded. To substantiate any vehicle claim, the taxpayer shall maintain a contemporaneous log recording, for each trade journey, the date, departure and arrival points, commercial purpose, and start and finish odometer readings, together with opening and closing odometer readings for 2025. Reconstructed estimates or unverified round figures shall be rejected on examination.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Where a taxpayer operates more than one qualifying vehicle during 2025, trade kilometres from all such vehicles shall be combined to determine when the lower rate in Table 5.1 takes effect.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.4 Use of Residence for Trade Purposes",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Where a taxpayer conducts part or all of a trade from a private dwelling, a proportionate share of qualifying domestic running costs may be deducted only if a definite room or clearly bounded workspace is used regularly for trade operations. Occasional administrative tasks performed in shared living rooms, dining rooms, or bedrooms confer no entitlement to deduction.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The deductible share shall be established in two steps from verifiable measurements. First, the taxpayer shall compute the spatial fraction by dividing the measured floor area of the trade room or workspace by the total usable floor area of the dwelling, excluding passages, stairwells, bathrooms, and unheated storage outside the main living space. Second, unless that room is dedicated solely to trade and contains no domestic furnishings or private activity, the spatial fraction shall be multiplied by the time fraction: the hours of active trade use divided by the total hours during which the room is available for occupation over the same period. Where a room is reserved wholly and exclusively for trade throughout 2025, the spatial fraction alone governs; however, exclusive trade designation of part of a dwelling may affect municipal occupancy charges or future disposal assessments.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Only recurring costs tied to occupying and running the dwelling may enter the apportioned pool: heating fuel, electricity, water, domestic building insurance, rent paid by a tenant, mortgage interest (never repayments of principal), and structural repairs benefiting the whole building. Repairs confined to the trade room shall be claimed by the time fraction alone, whereas repairs or decoration in purely domestic rooms or gardens are wholly disallowable. Standing utility charges shall be apportioned on the same combined basis as metered usage unless a separate commercial meter serves the workspace.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The taxpayer shall preserve a signed sheet stating the measured floor areas of the workspace and dwelling, the weekly log of trade hours where use is shared, and copies of all apportioned utility bills, rent receipts, or mortgage interest statements. Unsupported percentage claims shall be disallowed in full.",
+   "title": "Workspace Records Required",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.5 Substantiation, Record-Keeping, and Foreign Currency",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Every expense entered on Form IR-3 shall be supported by an original primary voucher—such as a supplier invoice, itemised receipt, contract, or debit notice—showing the date, the payee's name and address, a clear description of the supply, and the sum paid. Bank or card statements alone are insufficient where they omit supply particulars. For minor outlays where receipts are not customarily issued, such as coin-operated parking or local transit fares, the taxpayer shall keep a contemporaneous petty cash register stating the date, purpose, and sum; unvouchered entries shall not substantiate material purchases, recurring accounts, or subcontractor fees.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Where an allowable trade expense is invoiced and settled in a currency other than Cr, the taxpayer shall convert the sum into Cr at the official spot rate on the date of payment, or at the exact Cr sum debited from a domestic Cr bank account. One convention shall be applied uniformly across all foreign-currency outgoings in 2025, with documentary proof of the rate or debit filed alongside the invoice.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "All vouchers, vehicle logs, workspace calculations, and ledgers shall be retained in orderly form for the statutory period specified in Section 1 and produced upon written requisition by the Revenue Office of Vessmark. Original vouchers shall not be enclosed with Form IR-3 or Form IR-3S unless directed in writing. Enquiries concerning lost records or disputed deductions shall be sent in writing to the office stated in Section 6.",
+   "title": "",
+   "type": "para"
+  }
+ ]
+}

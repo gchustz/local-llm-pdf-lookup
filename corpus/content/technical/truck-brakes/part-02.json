@@ -1,0 +1,299 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "2. Front Disc Brakes",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Getting acquainted with the front brake",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Take a look through one of the front wheels and you will see quite a bit of the brake. The wide, bright band is the working face of the rotor. Over towards the rear of the wheel you can see the outer fingers of the caliper. There is a good deal more brake tucked away on the other side of the rotor!",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The T350 has a ventilated front rotor and a sliding caliper with two pistons. Both pistons bear on the inner pad. As they push the pad against the rotor, the caliper body slides on two guide pins and brings the outer pad into contact with the opposite face. You will soon get a feel for how easily the body ought to slide when you have the pads out.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The carrier stays on the steering knuckle during a pad change. You will need to take it off to change the rotor. The rotor fits over the wheel studs and is held in position with a single countersunk screw while the wheel is off.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Fig. 2.1  Left front brake viewed from inboard",
+   "text": "Draw the assembled brake with the wheel removed and the steering turned to give a good view of the back of the caliper. Show the two rounded piston housings, the hose entering between them and the bleed nipple high on the upper housing. Bring out the distinction between the two small guide pin bolts and the two larger carrier bolts by shading the carrier lightly. Use a forked leader for each pair of bolts. Include the flexible boots between the caliper ears and carrier.",
+   "items": [
+    "Bleed nipple",
+    "Hose connection",
+    "Guide pin bolts",
+    "Guide pin boot",
+    "Carrier bolts",
+    "Carrier",
+    "Rotor"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "What you will need",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "In addition to your usual wheel and hand tools, have a slim open-ended spanner for the guide pin flats, a caliper hanger, a twin-piston spreader and a torque wrench handy. For the inspection you will need a lining gauge, a deep-throat brake micrometer and a good inspection lamp. Have a dial indicator and a rigid mounting arm available if you are investigating pedal pulsation.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Set out a shallow cleaning tray, approved brake cleaner, lint-free wipes and a small nylon brush. You will also need the rubber-compatible guide pin grease supplied in the front brake service kit. Keep a clean corner of the bench for the new pads and their fittings. Leave them in the carton until you have finished cleaning up.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "A word about brake dust",
+   "text": "Use the workshop brake dust extraction equipment or the approved wet cleaning method. Wear the protective equipment provided for the job. Keep the air line well away from the brake and leave the dry sweeping brush in the cupboard. Collect the washings in the tray for disposal.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Opening up the brake",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "1. Park the truck on the level and straighten the steering. Apply the parking brake, chock the rear wheels and slacken the front wheel nuts. Raise and support the front of the truck at the points shown in Section 1. Take off both front wheels.",
+    "2. Open the bonnet and clean around the brake fluid reservoir cap. Check the level through the wall of the reservoir. If somebody has topped up the fluid as the pads have worn, you may have very little room for the fluid coming back from the calipers.",
+    "3. If necessary, draw off a little fluid with a clean syringe reserved for brake fluid. Put the cap back on and keep an eye on the level as you work on each side. Dispose of any fluid you take out. Protect the paintwork around the reservoir.",
+    "4. Start on the side nearest your bench. Turn the steering to bring the back of the caliper out where you can get at it comfortably. Put the tray underneath and clean the brake assembly. Give the recesses around the ends of the pads a second wash if they are packed with dirt.",
+    "5. Follow the hose back to its support bracket. Look for dampness at the unions, chafing along the hose and cracks where the hose enters either end fitting. Check that the retaining clip is home in the bracket. Attend to any hose defect before putting the truck back into service.",
+    "6. Fit the hanger to a sound point on the chassis. Try the reach of the hook before you undo anything. Allow enough room to lift the caliper clear of the top edge of the rotor without pulling on the hose.",
+    "7. Hold the flats of the lower guide pin with the slim spanner and remove the guide pin bolt. Do the same at the upper pin, supporting the body with your free hand. Lift the body away and hang it up with the open side facing you."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "If the caliper catches",
+   "text": "A small ridge at the outer edge of the rotor can hold the pads quite firmly. Draw the body slowly outwards by hand to ease the pistons back a little. Take care where you put your fingers as the body comes free.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Reading the old pads",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "8. Take a moment to see how the pad ears sit in the stainless steel abutment clips. Locate the little spring tongue at each end. Lift out the outer pad, then the inner one. Lay them down in the order in which you took them out, with the working surfaces uppermost.",
+    "9. Measure the remaining lining at both ends of each pad and along the middle. Keep the foot of the gauge clear of the chamfer and the centre groove. Leave the steel backing plate and the noise shim out of your measurement. Write down the smallest reading for each pad."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Replace the T350 front pads as an axle set if any lining measures less than 3.0 mm at its thinnest working point. You will also need a full set if a lining is loose on its plate, badly cracked or soaked in grease or brake fluid. Find and put right the source of any contamination first.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "truck-pad-min"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "10. Compare the two pads. If one has plenty of lining left and the other is nearly worn out, pay particular attention to the slide pins and the fit of the pad ears. If the lining slopes from end to end, mark the thin end with chalk. It is surprisingly easy to lose track of which end was uppermost once you get to the bench.",
+    "11. Ease the abutment clips out of the carrier. Look underneath for a build-up of rust. Even a small flake trapped under a clip can take up all the running clearance at that end of the pad. Clean the seats without cutting into the carrier."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Checking the rotor",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The T350 front rotor has a nominal thickness of 26.0 mm and a minimum thickness of 24.0 mm. You will find the minimum stamped on the rotor hat, on the narrow flat between the wheel mounting face and the start of the braking surface. A wipe with cleaner usually brings the lettering up nicely.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "truck-rotor-min-thickness"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "12. Secure the rotor against the hub with three wheel nuts spaced evenly around the stud circle. Use the flat service spacers under the nuts so that the tapered seats clear the holes in the hat. Make sure the nuts have enough thread engagement and draw them up evenly.",
+    "13. Turn the rotor through a full revolution under the lamp. Look over both working faces for heavy scoring, blue patches and cracks. A small mirror will help you see the inner face past the splash shield. Look into the ventilation passages for broken ribs and heavy scaling.",
+    "14. Check the zero of your micrometer. Measure across the two working faces about 10 mm in from the outside edge, clear of the wear ridge. Take eight readings at equal intervals around the rotor, keeping the anvils on the same circular track. A chalk mark beside the first reading will tell you when you are round again.",
+    "15. Record the lowest and highest readings. Renew a rotor that has reached its wear limit or has a crack, a broken rib or deep grooves across the pad track. Fit new rotors in pairs and fit new pads with them."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Fig. 2.2  Taking a thickness reading",
+   "text": "Show a section through the outer portion of the ventilated rotor with a deep-throat micrometer square across the two friction faces. Exaggerate the small unworn lip sufficiently to show daylight between the lip and the frame of the instrument. Dimension the radial distance from the outer circumference to the centre line of the anvils. Beside the section draw a small face view with eight equally spaced chalk ticks on one circular track.",
+   "items": [
+    "Wear ridge",
+    "10 mm",
+    "Anvil",
+    "Pad track",
+    "First chalk mark"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "When the pedal beats under your foot",
+   "text": "Before disturbing the rotor, check for play in the hub bearing. With the rotor held down evenly, mount the indicator on the knuckle and set its tip square to the outer working face near the edge of the pad track. Turn the hub slowly by a wheel stud. Mark the high spot and record the total needle travel. Keep these readings with your thickness measurements so you can compare them with a second check after cleaning the hub face.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Changing the rotors",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If you are keeping the rotors, take off the temporary nuts and spacers and go straight to step 22. Keep the brake pedal clear while either caliper is off its carrier.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "16. Support the carrier and remove its two mounting bolts from the back of the knuckle. Lift the carrier away. Remove the temporary wheel nuts and spacers. Mark the position of the rotor on the hub if you intend to refit it for a run-out check.",
+    "17. Clean out the socket in the retaining screw and seat the driver fully before you turn it. Remove the screw. Run one wheel nut loosely onto a top stud to catch the rotor when it comes free.",
+    "18. Pull the rotor squarely off the hub register. If it sticks, use the two threaded release holes in the hat. Start a clean M8 × 1.25 bolt in each hole by hand and turn them alternately, half a turn at a time. Once the joint opens up, back out both bolts, remove the wheel nut and lift off the rotor.",
+    "19. Clean the hub face and the raised centre register. Work right around the foot of each stud. Wipe away the loose material and feel across the face with a clean fingertip for any remaining high spots. Check the splash shield for bent edges while you have a clear view of it.",
+    "20. Wash the protective film off both faces of the replacement rotor with brake cleaner. Wipe with fresh cloths until they come away clean. Line up the screw hole and slide the rotor onto the register. Press it flat against the hub and fit the retaining screw.",
+    "21. Refit the clean carrier to the knuckle with new mounting bolts. Start both bolts by hand. Tighten the retaining screw and carrier bolts to the appropriate torques in the fastener table at the end of this guide."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Servicing the slides and fitting the pads",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "22. Withdraw one guide pin at a time, easing the boot lip out of its groove. The lower pin carries a damping sleeve near its tip. Keep it in the lower bore. Wipe off the old grease and inspect the pin, sleeve and boot. Renew any pin with pitting on the sliding surface and any boot with a split or a stretched lip.",
+    "23. Apply a thin film of guide pin grease to the clean pin. Slide it home and seat both ends of the boot in their grooves. Stroke the pin in and out several times. If it springs back hard, check for excess grease in the bottom of the bore. Repeat for the other pin.",
+    "24. Look around both piston dust seals for fluid and tears. If all is dry and sound, lay the old inner pad across both pistons and fit the spreader. Wind it in slowly, keeping the plate square. Watch the seals fold in and check the reservoir level. Stop if either piston binds.",
+    "25. Snap the new abutment clips fully into their seats. Fit the inner pad with the audible wear tab at the lower end, then fit the outer pad. Check that the ears slide freely under the spring tongues. Leave the factory-fitted shims in place.",
+    "26. Lower the caliper over the pads, taking care to clear the shims. Push the guide pins in just far enough to slip the caliper ears into position. Fit new guide pin bolts and hold each pin by its flats as you tighten the bolts to the torque in the table at the end. Check that neither boot has wound up with the pin.",
+    "27. Repeat the work on the other front brake. Turn the steering from lock to lock and check the hose clearance on both sides. Return the wheels to the straight-ahead position."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Before you move the truck",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "28. With the engine off, press and release the brake pedal in short, steady strokes until you have a firm pedal. Hold pressure on it and check both front brakes for leaks. Check the reservoir again and bring the fluid up to the MAX mark as required. Secure the cap.",
+    "29. Clean the wheel mounting faces, fit the wheels and run the nuts up evenly in a crosswise sequence. Lower the truck and complete the sequence with a torque wrench. Use the wheel nut entry in the fastener table at the end of the guide.",
+    "30. Start the engine and check pedal feel with assistance available. Make a gentle stop at walking pace in the workshop test area before going out on the road. Check for pull, rubbing and pedal pulsation. Allow the brakes to cool between applications as you bed in the new linings."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "At the service counter",
+   "text": "Give the driver a little time to get used to the feel of the new brakes. Explain that the pads need a period of ordinary driving to seat fully against the rotors. Enter the lining and rotor readings for each side on the job card while you still have them to hand.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

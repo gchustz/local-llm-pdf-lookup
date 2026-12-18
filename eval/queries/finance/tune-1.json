@@ -1,0 +1,431 @@
+{
+ "queries": [
+  {
+   "query": "hollin ridge 2023 dividend per share",
+   "before": [],
+   "type": "contradiction",
+   "hard": false,
+   "facts": [
+    "y1-dividend-2023"
+   ],
+   "answer": "The 2023 report (14 April 2024) gives a final dividend for 2023 of £1.20 per share in the Chair’s letter. For dividends paid during 2023, its Note 11 reports two payments of £7 per share, while the 2024 report (22 April 2025), Note 14, gives £1.00 per share.",
+   "id": "finance-tune-1-01",
+   "proof": [
+    "the board paid a final dividend for 2023 of £1.20 on each of the 100,000 shares, making £120,000 in all.",
+    "There were 10,000 ordinary shares of £1 each in issue and fully paid throughout both years.",
+    "Two dividends of £7 per ordinary share were paid in the year, in June and December (2022, two payments of £6 per share).",
+    "equity dividends paid of £120k (£1.20 per share; 2023: £100k, or £1.00 per share)"
+   ]
+  },
+  {
+   "query": "who's the FD now, margaret still?",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "y2-fd-change"
+   ],
+   "answer": "No. Priya Halvorsen took over from Margaret Oduya as Finance Director on 1 September 2024, according to the 2024 annual report.",
+   "id": "finance-tune-1-02"
+  },
+  {
+   "query": "biggest supplier 2024 how much did we buy from them",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "y2-brannock-purchases"
+   ],
+   "answer": "Brannock Hardwoods was the largest supplier, with 2024 purchases of £148k. This is in the 2024 annual report.",
+   "id": "finance-tune-1-03"
+  },
+  {
+   "query": "corvane depot locations",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "rival-depots"
+   ],
+   "answer": "Corvane runs depots at Port Selby, Harrowgate Cross and Linfield.",
+   "id": "finance-tune-1-04"
+  },
+  {
+   "query": "unit 4 lease deposit how much and who holds it",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "y1-lease-deposit"
+   ],
+   "answer": "The Unit 4 lease requires a refundable deposit of £18,000, held by Kelderby Estates. This is Note 9 of the 2023 report.",
+   "id": "finance-tune-1-05"
+  },
+  {
+   "query": "wexmoor opening balance 1 jan 24",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "bank-opening-balance"
+   ],
+   "answer": "The opening balance on 1 January 2024 was £86,240.17.",
+   "id": "finance-tune-1-06"
+  },
+  {
+   "query": "ostler forklift invoice total inc vat",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "invoice-ostler-total"
+   ],
+   "answer": "Ostler Plant Hire invoice OPH-1150 is £3,400.00 net plus £680.00 VAT, a total of £4,080.00.",
+   "id": "finance-tune-1-07"
+  },
+  {
+   "query": "profit after tax fy24",
+   "before": [],
+   "type": "contradiction",
+   "hard": false,
+   "facts": [
+    "y2-profit-after-tax-2024"
+   ],
+   "answer": "Hollin Ridge’s 2024 report (22 April 2025) gives £404k in the income statement and £413k in Note 14. It does not explain the difference.",
+   "id": "finance-tune-1-08",
+   "proof": [
+    "Profit before taxation | 538 | 457\nTax on profit | (134) | (110)\nProfit for the financial year | 404 | 347",
+    "opening retained earnings of £1,182k at 1 January 2024, increased by profit for the financial year of £413k"
+   ]
+  },
+  {
+   "query": "june 2024 statement closing bal",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "bank-june-summary"
+   ],
+   "answer": "June 2024 closed at £99,795.55. It opened at £97,310.40, with £61,402.50 in and £58,917.35 out.",
+   "id": "finance-tune-1-09"
+  },
+  {
+   "query": "staircase revenue 2024 is that thousands or pounds",
+   "before": [],
+   "type": "comparison",
+   "hard": true,
+   "facts": [
+    "y2-segment-staircases-2024",
+    "y2-segment-units"
+   ],
+   "answer": "Both tables in the 2024 report (22 April 2025) use thousands of pounds. Segment analysis gives £1,415k for Staircases. Note 3, Table 3.1, gives £1,490k for Bespoke staircases and balustrades.",
+   "id": "finance-tune-1-10",
+   "proof": [
+    "Segment analysis for the year ended 31 December 2024 — All figures £000",
+    "Fitted kitchens | 2,640 | 2,410\nStaircases | 1,415 | 1,330\nCommercial fit-out | 1,255 | 1,020",
+    "Product and service stream | 2024 (£000) | 2023 Restated (£000)",
+    "Bespoke staircases and balustrades | 1,490 | 1,355"
+   ]
+  },
+  {
+   "query": "which file explains the 450 overpaid to brannock",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "invoice-reconciliation-note"
+   ],
+   "answer": "The reconciliation note in the 2024 supplier invoices bundle covers it. The £450 came from transposed digits, a credit was requested on 2 July 2024, and it had not arrived by year end.",
+   "id": "finance-tune-1-11"
+  },
+  {
+   "query": "where's the footnote about marlow pike rebates moving out of admin",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "y2-restatement-footnote"
+   ],
+   "answer": "It is footnote 2 of the 2024 annual report. The £60k of 2023 Marlow & Pike rebates was moved from administrative expenses to a deduction from revenue, and operating profit stayed at £495k.",
+   "id": "finance-tune-1-12"
+  },
+  {
+   "query": "which report has corvanes depreciation policy",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "rival-depreciation-policy"
+   ],
+   "answer": "The Corvane Timber Supplies Annual Report 2025 has it. Depreciation is straight-line: buildings over 40 years and fleet vehicles over 5 years.",
+   "id": "finance-tune-1-13"
+  },
+  {
+   "query": "where do i find our bank sort code / acct no",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "bank-account-number"
+   ],
+   "answer": "See the account details on the 2024 Wexmoor statements. January–March show 40-17-62, account ending 4471. April–June show 48-16-32, account 31608547. July–September show 23-84-16, account 60441827. October–December show 40-76-31, account 31680427.",
+   "id": "finance-tune-1-14",
+   "proof": [
+    "Wexmoor Business Current Account ending 4471     Sort code 40-17-62",
+    "Sort code: 48-16-32 | Account number: 31608547 | Statement number: 040 | Statement date: 30 April 2024",
+    "Sort code: 23-84-16 | Account number: 60441827 | Statement number: 043 | Statement date: 31 July 2024",
+    "Sort code: 40-76-31 | Account number: 31680427 | Statement number: 024 | Statement date: 31 December 2024"
+   ]
+  },
+  {
+   "query": "brannock invoice paid stamp date and initials",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "invoice-brannock-stamp"
+   ],
+   "answer": "INV-7712 has a red stamp reading 'PAID 18/06/24', initialled 'DF'.",
+   "id": "finance-tune-1-15"
+  },
+  {
+   "query": "make of the new cnc machine in unit 6",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "y2-cnc-photo"
+   ],
+   "answer": "The photo in the 2024 report shows the machine plate reading 'Beltane 2400'.",
+   "id": "finance-tune-1-16"
+  },
+  {
+   "query": "avg headcount 2024",
+   "before": [],
+   "type": "comparison",
+   "hard": false,
+   "facts": [
+    "y2-headcount-chart"
+   ],
+   "answer": "The 2024 report’s Governance and people chart shows 46 full-time equivalents. Note 5 gives an average of 52 people employed, including executive directors.",
+   "id": "finance-tune-1-17",
+   "proof": [
+    "the Company measures average headcount as the arithmetic mean of twelve month-end full-time equivalent payroll totals, weighting part-time staff by contracted hours against our standard 39-hour workshop week.",
+    "A single solid green line connects three filled circular data points at 38 (2022), 41 (2023), and 46 (2024)",
+    "The average monthly number of persons employed by the company during the year, including executive directors, was 52 (2023: 48)."
+   ]
+  },
+  {
+   "query": "hollin ridge revenue 2021",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "y1-revenue-chart"
+   ],
+   "answer": "The revenue bar chart in the 2023 report shows £3,910k for 2021.",
+   "id": "finance-tune-1-18"
+  },
+  {
+   "query": "revenue growth 23 to 24 % using restated",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "y2-revenue-2024",
+    "y2-revenue-2023-restated"
+   ],
+   "answer": "The 2024 Financial review reports 11.6% growth, from restated 2023 revenue of £4,760k to £5,310k in 2024.",
+   "id": "finance-tune-1-19",
+   "proof": [
+    "Total revenue increased by 11.6% from £4,760k on a restated basis in 2023 to £5,310k in 2024."
+   ]
+  },
+  {
+   "query": "do the 3 segments add up to total revenue 2024",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "y2-segment-kitchens-2024",
+    "y2-segment-staircases-2024",
+    "y2-segment-commercial-2024",
+    "y2-revenue-2024"
+   ],
+   "answer": "Yes. Kitchens 2,640 + staircases 1,415 + commercial fit-out 1,255 = 5,310 (£000), which matches FY2024 revenue of £5,310k.",
+   "id": "finance-tune-1-20"
+  },
+  {
+   "query": "bank yr end balance agree to cash in accounts?",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "bank-closing-balance",
+    "y2-cash-2024"
+   ],
+   "answer": "Wexmoor’s 31 December 2024 statement closes at £112,905.62. The 2024 report (22 April 2025), Note 10, gives £112,906 across two Yorkshire Commercial Bank accounts and £114,000 including petty cash. The balance sheet shows £113k. The documents do not reconcile these figures, so you’ll need to judge whether they agree.",
+   "id": "finance-tune-1-21",
+   "proof": [
+    "31 Dec 2024 |  | Closing balance |  |  | 112,905.62 CR",
+    "Every sterling bank account was reconciled directly to third-party bank confirmation certificates issued by Yorkshire Commercial Bank plc as at the close of business on 31 December 2024",
+    "Total cash at bank | 112,906 | 86,500\nPetty cash float (workshop and site offices) | 1,094 | 1,500\nTotal cash and cash equivalents | 114,000 | 88,000",
+    "Cash at bank and in hand is presented on the balance sheet at £113k as at 31 December 2024, representing the exact balance of £112,906 reconciled to bank confirmations in the cash note."
+   ]
+  },
+  {
+   "query": "our op margin vs corvane apples to apples",
+   "before": [],
+   "type": "comparison",
+   "hard": true,
+   "facts": [
+    "y2-op-margin-2024",
+    "rival-op-margin-definition",
+    "rival-operating-profit-2025",
+    "y1-op-margin-definition"
+   ],
+   "answer": "Hollin Ridge's FY2024 operating margin is 10.9%, which is operating profit ÷ revenue. Corvane's headline 14.0% is EBITDA ÷ revenue, so it isn't comparable. On statutory operating profit Corvane is 9.0%.",
+   "id": "finance-tune-1-22"
+  },
+  {
+   "query": "pat 2023 vs 2024 how much up",
+   "before": [],
+   "type": "comparison",
+   "hard": false,
+   "facts": [
+    "y1-profit-after-tax-2023",
+    "y2-profit-after-tax-2024"
+   ],
+   "answer": "The 2024 report (22 April 2025) income statement gives £347k for 2023 and £404k for 2024. Its Note 2 gives £348k for 2023 and Note 14 gives £413k for 2024. The 2023 report (14 April 2024) gives £347k in the income statement and £360k in Note 11. You’ll need to choose the figures and calculate the change.",
+   "id": "finance-tune-1-23",
+   "proof": [
+    "Profit before taxation | 538 | 457\nTax on profit | (134) | (110)\nProfit for the financial year | 404 | 347",
+    "Profit for the financial year | 360 | 332",
+    "Profit for the financial year | 348 | — | 348",
+    "opening retained earnings of £1,182k at 1 January 2024, increased by profit for the financial year of £413k"
+   ]
+  },
+  {
+   "query": "fy23 revenue was it 4820 or 4760",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "y1-revenue-2023",
+    "y2-revenue-2023-restated",
+    "y2-restatement-footnote"
+   ],
+   "answer": "The 2023 report originally gave £4,820k. The 2024 report restates it to £4,760k after moving £60k of Marlow & Pike rebates from admin expenses to a deduction from revenue. £4,760k is the current figure.",
+   "id": "finance-tune-1-24"
+  },
+  {
+   "query": "brannock june payment was 14,388 right? matches invoice?",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "bank-brannock-payment",
+    "invoice-brannock-total",
+    "invoice-reconciliation-note"
+   ],
+   "answer": "No. Invoice INV-7712 is £14,388.00, but the bank paid £14,838.00 on 18 June 2024. That is a £450 overpayment from transposed digits, and the credit requested on 2 July had not come in by year end.",
+   "id": "finance-tune-1-25"
+  },
+  {
+   "query": "quick rundown of whats different in the 2024 accounts",
+   "before": [],
+   "type": "overview",
+   "hard": true,
+   "facts": [
+    "y2-revenue-2024",
+    "y2-op-margin-2024",
+    "y2-restatement-footnote",
+    "y2-fd-change"
+   ],
+   "answer": "FY2024 revenue was £5,310k and operating profit £580k, a 10.9% margin. 2023 was restated to treat the £60k Marlow & Pike rebates as a deduction from revenue (footnote 2). Priya Halvorsen replaced Margaret Oduya as FD from 1 September 2024.",
+   "id": "finance-tune-1-26"
+  },
+  {
+   "query": "corvane dividend per share 2025",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [],
+   "answer": "Corvane’s 2025 annual report gives 15.0p per share for the year ended 31 March 2025, including the recommended final dividend (Highlights and Chief executive’s review).",
+   "id": "finance-tune-1-27",
+   "proof": [
+    "Basic earnings per share: 41.0p | Dividend per share: 15.0p",
+    "The board is recommending a final dividend that brings the total for the year to 15.0p per share"
+   ]
+  },
+  {
+   "query": "hollin ridge final divi for 2024",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [],
+   "answer": "The 2024 annual report, Note 15, says the directors proposed a final dividend of £0.40 per ordinary share (£40k total) on 14 March 2025.",
+   "id": "finance-tune-1-28",
+   "proof": [
+    "On 14 March 2025, the directors proposed a final dividend in respect of the year ended 31 December 2024 of £0.40 per ordinary share (£40k in aggregate)."
+   ]
+  },
+  {
+   "query": "tallis glue invoice total",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [],
+   "answer": "The 2024 supplier invoices bundle shows two Tallis Glue & Finishes totals including VAT. TG-0384 (12 April) was £1,728.00 and TG-0519 (5 September) was £1,200.00.",
+   "id": "finance-tune-1-29",
+   "proof": [
+    "Invoice Reference = TG-0384 | Account Number = 4082-HRJ | Due Date = 10 May 2024 (28 days net) | Amount Remitted = £1,728.00",
+    "Net Total | £1,440.00\n |  |  |  | VAT (20.0%) | £288.00\n |  |  |  | Invoice Total | £1,728.00",
+    "Invoice Reference = TG-0519 | Account Number = 4082-HRJ | Due Date = 03 October 2024 (28 days net) | Amount Remitted = £1,200.00",
+    "Net Total | £1,000.00\n |  |  |  | VAT (20.0%) | £200.00\n |  |  |  | Invoice Total | £1,200.00"
+   ]
+  },
+  {
+   "query": "did the brannock credit note come thru in 2025",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "Receipt in 2025 is unconfirmed. The supplier bundle’s reconciliation note (10 January 2025, p. 14) says the £450 credit was outstanding at 31 December 2024 and calls for follow-up in January.",
+   "id": "finance-tune-1-30",
+   "proof": [
+    "Follow-up chasers were sent in September and late November, but the requested credit had still not been received at year end (31 December 2024).",
+    "Telephone Brannock's credit controller during the week commencing 13 January 2025; if no cash refund or formal credit note arrives before the end of January, seek written agreement",
+    "Prepared and checked by Denise Fairbairn, Accounts Assistant, Hollin Ridge Joinery Ltd, 10 January 2025."
+   ]
+  },
+  {
+   "query": "and after the restatement?",
+   "before": [
+    "fy23 operating margin hollin ridge"
+   ],
+   "type": "follow-up",
+   "hard": true,
+   "facts": [
+    "y1-op-margin-2023",
+    "y2-op-margin-2023-restated"
+   ],
+   "answer": "The 2023 report first gave 10.3% (495 ÷ 4,820). After the restatement, with revenue at £4,760k, it is 10.4% (495 ÷ 4,760), and that is the current figure.",
+   "id": "finance-tune-1-31"
+  },
+  {
+   "query": "when did that go out of the bank",
+   "before": [
+    "fenwright fixings invoice total"
+   ],
+   "type": "follow-up",
+   "hard": false,
+   "facts": [
+    "invoice-fenwright-total",
+    "bank-fenwright-payment"
+   ],
+   "answer": "Fenwright invoice F-2291 for £2,580.00 was paid on 14 March 2024. The statement shows a £2,580.00 payment to FENWRIGHT FIXINGS, which matches the invoice.",
+   "id": "finance-tune-1-32"
+  }
+ ]
+}

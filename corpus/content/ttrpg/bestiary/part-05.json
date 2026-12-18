@@ -1,0 +1,278 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Bargainers of the Reeds",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I approach this chapter with some reluctance, and the reader should know why. Every other creature in these notes may be measured, sketched, avoided or, failing the last, killed. The creatures of the reeds may instead be talked to, and a scholar who has talked to one is never again quite certain of his own ledgers. I have met only one such being in person. I record her here as faithfully as my nerves and my much-blotted notebook permit.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Sedge Widow",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Sedge Widow is a hag of the deep fens, found where the sedge grows higher than a mounted man and the water beneath it is the colour of strong tea. She keeps no fixed hut. Instead she is said to occupy whichever abandoned punt-house, eel-weir or heronry has gone longest unvisited, and the local people mark such places with knotted rushes tied to a post. A knot of three means \"she is in\"; a knot of five means \"she is in, and has company.\" I never learned what sort of company, and I did not ask.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "In manner she is courteous to the point of unease. She offers a stool, a bowl of something warm and faintly sweet (I declined; my assistant did not, and slept for eleven hours), and a good deal of attention. She wears grey-green widow's weeds that seem to be woven from the very sedge about her, and a veil of fine pond-silk through which her eyes are visible only as two pale coins of light. She speaks in a low, unhurried voice, and she never, in my experience, lies. This is far worse than lying. A liar may be caught out; the Widow need only wait for you to misunderstand yourself.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Plate IV. The Sedge Widow receiving a visitor at the door of a drowned punt-house. Full-colour plate after the author's sketch.",
+   "text": "Full-colour painted plate in the style of a Victorian natural-history illustration. A tall, stooped hag in grey-green layered widow's weeds woven with sedge blades, seated on a low stool in the doorway of a half-sunken wooden punt-house at dusk. Pond-silk veil over her face, two pale yellow-white eyes glowing through it. Her hands are resting open and visible on her knees, palms up, and EACH HAND HAS SEVEN LONG, thin, jointed fingers, clearly countable, pale green-grey with dark nails. Tall golden-brown sedge and reeds frame the scene, a lantern hanging from a hook, teacup-brown water lapping at the threshold, a small heron silhouetted in the background. Warm amber lantern light against cool green-blue twilight. Lower margin has a plain ruled caption band.",
+   "items": [
+    "Plate IV",
+    "The Sedge Widow",
+    "Punt-house door",
+    "Knotted rushes"
+   ],
+   "rows": [],
+   "facts": [
+    "best-sedge-widow-hands"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Her Terms",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Widow grants requests. A cure for a fevered child, a safe road across the Greywater flats, the name of a thief, the silencing of a neighbour's hounds: all these lie within her gift, and she will name them without hesitation. What she asks in return is always the same, and she asks it so gently that visitors often agree before the sum has quite registered. For any bargain, large or small, her price is one year of the bargainer's life. The year is not taken in some distant, bookkeeping fashion. It is taken on the spot, and the character visibly ages: hair greys at the temples, hands lose their plumpness, the face acquires lines it had not earned a moment before. A man who strikes three bargains walks out three years older and rarely walks in again.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "best-sedge-widow-price"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I note, for the benefit of any Game Master who wishes to use her, that the Widow is endlessly patient about haggling over the thing granted and wholly inflexible about the price. Offers of gold, jewels, secrets and firstborn nephews are all politely set aside.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "A Note on Manners",
+   "text": "Never thank the Widow aloud. Local custom holds that thanks is itself a small bargain, and I have seen no reason to test the custom. A nod is sufficient. Do not eat her bread. Do not step over her threshold-rushes; step on them, as one would on a doormat.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Sedge Widow",
+   "text": "A hag who prefers conversation to combat, but who is far from helpless when conversation fails. She will retreat into the reeds, which close behind her like curtains, and return when the quarrel has cooled.",
+   "items": [
+    "Type: Fey humanoid (hag), neutral evil",
+    "CR: 5",
+    "AC: 14 (natural armour and reed-woven garb)",
+    "HP: 82 (11d8 + 33)",
+    "Speed: 30 ft., swim 30 ft.",
+    "Attacks: Claw +8 (1d8+4); Reed Lash +7, reach 15 ft. (1d6+3 and grappled)",
+    "Saves: Fort +7, Ref +4, Will +8",
+    "Abilities: Str 18, Dex 12, Con 16, Int 15, Wis 17, Cha 16",
+    "Skills: Bluff +11, Sense Motive +11, Stealth +9 (+17 in reeds)",
+    "Special: Fen-Veil (concealment in marsh terrain); Fair Dealing (cannot knowingly speak a falsehood during a negotiation)",
+    "Spell-like (3/day): fog cloud, hold person, speak with plants",
+    "Habitat: Deep fen, abandoned dwellings",
+    "Treasure: Standard, mostly in jars"
+   ],
+   "rows": [],
+   "facts": [
+    "best-sedge-widow-cr5"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Dealing With Her, and Otherwise",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There are three recorded ways to leave the Widow's presence with no bargain struck: to say nothing at all, to ask for nothing, or to leave quickly. The first is harder than it sounds, since she is an excellent listener and silence in her company has a way of filling itself. Those who attack her are not, I regret to say, uniformly unsuccessful, but the reeds in that district are said to grow noticeably thicker afterwards, and the local eel-catchers will not discuss it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "From a letter to the author, undated, from a reeve of the Greywater parishes",
+   "text": "\"She did what she said, sir, and I would not call her unfair. I went in a man of forty and came out looking like my own father. The child is well, mind. I think of that when I look in the glass, and I try to think of it kindly.\"",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Appendix: Creatures by CR & Habitat",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For the convenience of those who wish to find a creature by its danger rather than by its manners, the following table lists every entry in this volume in ascending order of Challenge Rating. Where a creature frequents more than one habitat, I have given the one in which I most often encountered it, and the rest follow after a semicolon. Fractions are given as they appear in the entries.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table A-1. All creatures, by CR, with habitat",
+   "text": "Habitat names follow the usage of each entry. \"Fen\" includes reed-bed, sedge-flat and peat-cutting.",
+   "items": [],
+   "rows": [
+    [
+     "Creature",
+     "CR",
+     "Habitat",
+     "Chapter"
+    ],
+    [
+     "Brinewhelk",
+     "1/2",
+     "Tidal rock pools; shingle",
+     "Shoreline Creatures"
+    ],
+    [
+     "Bog Lantern Wisp",
+     "1",
+     "Fen; peat-cutting",
+     "Marsh and Fen Creatures"
+    ],
+    [
+     "Lychgull",
+     "1",
+     "Cliff-foot; wrack-line",
+     "The Drowned & Restless"
+    ],
+    [
+     "Tidewrack Gull-Knot",
+     "1",
+     "Wrack-line; harbour mole",
+     "Shoreline Creatures"
+    ],
+    [
+     "Fenhound",
+     "2",
+     "Fen; reed-bed",
+     "Marsh and Fen Creatures"
+    ],
+    [
+     "Drowned Sexton",
+     "2",
+     "Flooded churchyard; estuary",
+     "The Drowned & Restless"
+    ],
+    [
+     "Salt Crab Matriarch",
+     "2",
+     "Tidal flats; salt pans",
+     "Shoreline Creatures"
+    ],
+    [
+     "Kelp Strangler",
+     "3",
+     "Shallows; kelp beds",
+     "Shoreline Creatures"
+    ],
+    [
+     "Mire Leech Swarm",
+     "3",
+     "Fen; stagnant pools",
+     "Marsh and Fen Creatures"
+    ],
+    [
+     "Wrack Revenant",
+     "3",
+     "Shipwreck sites; tidal flats",
+     "The Drowned & Restless"
+    ],
+    [
+     "Reedstalker",
+     "4",
+     "Reed-bed; fen",
+     "Marsh and Fen Creatures"
+    ],
+    [
+     "Skerry Drake",
+     "4",
+     "Offshore skerries; sea cliffs",
+     "Shoreline Creatures"
+    ],
+    [
+     "Peat Wight",
+     "5",
+     "Peat-cutting; barrow-fen",
+     "The Drowned & Restless"
+    ],
+    [
+     "Sedge Widow",
+     "5",
+     "Deep fen; abandoned dwellings",
+     "Bargainers of the Reeds"
+    ],
+    [
+     "Great Bittern Wyrm",
+     "6",
+     "Open fen; reed-bed",
+     "Marsh and Fen Creatures"
+    ],
+    [
+     "Tollbell Ghost",
+     "7",
+     "Drowned chapel; estuary",
+     "The Drowned & Restless"
+    ]
+   ],
+   "facts": [
+    "best-sedge-widow-cr5"
+   ]
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "Challenge Ratings are my own estimates, made from a safe distance and with the assistance of a sturdy ladder. Game Masters with more spirited parties are encouraged to adjust.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

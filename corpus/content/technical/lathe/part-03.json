@@ -1,0 +1,450 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "3 Operation and Threading",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.1 Preparation for turning",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Before commencing the work, wipe the bed ways and give oil to the sliding surfaces. Move the carriage and the cross slide by hand over the distance required for the work. In this manner the oil is distributed also under the slides. Leave the automatic feed disengaged.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Examine the ends of the material. Remove with a file any burr left by the saw, before bringing the material to the chuck. A burr between the material and one jaw causes an appreciable running error already quite near to the chuck.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Fastening in the three-jaw chuck",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Open the jaws sufficiently for the piece to go freely between them. Bring the piece against the steps of the jaws, where the form of the piece permits this. Otherwise hold it straight with the left hand whilst closing the jaws with the key. Tighten finally at each of the three key holes in turn. Take away the key immediately.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Keep the free length as short as possible. For a piece projecting more than three times its diameter from the jaws, use the revolving centre for support whenever possible. A slender piece may require support also with a smaller projection. Material passing out at the left end of the spindle must have a support and a cover over the whole projecting length.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "ATTENTION",
+   "text": "The two sets of jaws belong to the chuck delivered with the machine. Do not mix the jaws of the sets. When changing, clean the grooves and enter the jaws in the order of the numbers stamped on them. Check that all three come together evenly at the middle.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Setting of the tool",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Turn the tool post to a convenient position and lock it by the upper handle. Put the tool shank well into the post. The distance from the edge of the post to the cutting point should generally be no more than one and a half times the height of the shank. Tighten at least two fixing screws on the shank.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Bring the tailstock centre alongside the tool point. Viewed from the front, the points shall be at equal height. For raising the tool use flat packing plates extending under the whole bearing length of the shank. A short packing put under the foremost screw only will bend the tool when tightening.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Fig. 10. Checking the height of the turning tool",
+   "text": "Draw the tool post from the operator's side with the near wall cut away to show the tool shank resting on two thin full-length plates. At the right show the conical end of the tailstock centre almost touching the cutting point. A fine horizontal chain line through the centre passes exactly through the cutting point. Lead a short arrow from below to the two plates.",
+   "items": [
+    "Centre height",
+    "Packing plates"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.2 Starting and choice of speed",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "With the supply disconnected, turn the chuck by hand one full revolution. Check the clearance of the jaws to the tool post and to the cross slide also at the finishing position of the cut. Return the tool clear of the piece. Please to ensure the guard is closed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Turn the speed adjusting knob fully to the left. Connect the supply and release the emergency stop button by turning in the direction of the arrow.",
+    "Put the direction switch to F for ordinary turning with the tool on the front side of the piece.",
+    "Press the green starting button. Increase the speed slowly and observe the piece at a low speed before adjusting to the working speed.",
+    "For an ordinary stop press the red stopping button. Wait for complete standstill before changing the direction of rotation."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The indication in the window is the spindle speed in revolutions per minute. Allow a little time for the indication to settle after moving the knob. At a heavy cut the indication can fall somewhat. If the speed falls continually, withdraw the tool and reduce the depth of cut.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Guiding values for outside turning with a sharp high-speed steel tool",
+   "text": "Speeds are given in r/min for the diameter at the place of cutting. Use the lower value for the first trial.",
+   "items": [],
+   "rows": [
+    [
+     "Material",
+     "Ø 10 mm",
+     "Ø 25 mm",
+     "Ø 50 mm"
+    ],
+    [
+     "Mild steel",
+     "650–900",
+     "250–360",
+     "125–180"
+    ],
+    [
+     "Grey cast iron",
+     "450–650",
+     "180–260",
+     "90–130"
+    ],
+    [
+     "Free-cutting brass",
+     "1 600–2 000",
+     "650–900",
+     "320–450"
+    ],
+    [
+     "Aluminium alloy",
+     "1 800–2 500",
+     "750–1 000",
+     "380–500"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.3 Longitudinal turning",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For the first exercise use a round piece having a reasonably even surface. Bring the carriage by the large handwheel so that the tool is a little to the left of the free end. Feed in by the cross slide until the point just makes a circular mark. Take the tool to the right clear of the end, leaving the cross slide untouched.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Hold the cross slide handle stationary and turn the graduated ring with the fingers to bring zero against the index. One division of this ring gives 0.025 mm movement of the tool. In outside turning the decrease of diameter is consequently 0.05 mm for one division.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Feed in four divisions and turn a length of about 6 mm by the carriage handwheel. Withdraw the tool, stop the spindle and measure the turned portion with a micrometer. From this measure calculate how much is still to be taken away. Leave a small allowance for the finishing cut.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Play of the screw",
+   "text": "Make the final setting always by turning the handle in the feeding direction. If going past the wanted graduation, go back about half a turn and approach the graduation anew. Merely turning back by the excess amount gives an incorrect setting.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Use of automatic longitudinal feed",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Check that the gear arrangement for fine feed is fitted. With spindle stopped set the feed reversing lever for travel towards the headstock. Start with the tool clear and engage the half nuts by pressing down the lever on the right of the apron. Observe the direction of travel and lift the lever again.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Commence the cut by hand and then engage the half nuts. Keep the hand away from the revolving carriage handwheel. Disengage the half nuts in good time before a shoulder and complete the travel by hand. There is no automatic disengagement at the end of the bed screw.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Between cuts remove the long turnings with a chip hook when the spindle has stopped. Do not allow turnings to collect between the apron and the headstock. In this place they are easily carried under the carriage wiper.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.4 Facing and centre drilling",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For facing, set the tool so that the side of the cutting edge clears the finished face by a small angle. Bring the point just outside the circumference. Set the depth by the top slide with its travel parallel to the spindle. Lock the carriage with the carriage locking screw. The half nuts must be open.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Feed evenly with the cross slide from the circumference towards the middle. Reduce the hand feed a little on approaching the middle. Stop the feed when the point has just passed the axis. If a small pin remains in the middle of the face, check once more the height of the tool. Release the carriage lock after facing.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Fig. 11. Direction of feed in turning and facing",
+   "text": "Two small plan views in the same scale with chuck at left and tool below the work. In the upper view show a narrow turned length and an arrow along the work towards the chuck. In the lower view show the tool at the outer corner of the free end and an arrow across the end face ending at the spindle axis. Indicate the clearance behind the cutting edge by a slightly exaggerated gap.",
+   "items": [
+    "Longitudinal turning",
+    "Facing",
+    "Feed"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "To prepare a seat for the revolving centre, fit a centre drill in the tailstock drill chuck. Wipe the taper surfaces dry before fitting the chuck arbor. Draw in the sleeve to leave about 15 mm showing, move the tailstock up to the work and fasten the tailstock to the bed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Advance the drill by the tailstock handwheel. Withdraw frequently to clear the short drill part of chips. Make a sufficient conical bearing for the centre, leaving the bottom of the drilled hole free of the centre point. When exchanging the drill chuck for the centre, support the chuck by hand whilst winding the sleeve fully in.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3.5 Cutting of metric threads",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The following instruction concerns an outside right-hand thread. Turn the blank to slightly below the nominal thread diameter and chamfer the starting end. At the shoulder provide a run-out groove of sufficient width for stopping the feed. Try the stopping distance with the tool clear of the work.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Changing the wheels",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Pull out the mains plug. Open the left end cover and select gears from Fig. 12. The number of teeth is stamped on the flat side of each wheel. Lay the washers and distance bushes on the bench in the order of taking off.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Fig. 12. Change-gear chart for metric threads",
+   "text": "Prepare a single black line illustration of the plate inside the end cover. At left draw three spur wheels in mesh on a sloping banjo, as seen from the open end of the machine. The upper driver is on the spindle take-off shaft, the intermediate wheel is on an adjustable stud in the long slot, and the bottom driven wheel is on the lead screw. Put the identifying letters inside the respective hubs. At right reproduce the ruled grid using the supplied labels in reading order, four entries to each line. Put the pitch heading above the first column and the remaining three headings above the tooth counts. Keep the decimal points aligned. Show the intermediate wheel as a single wheel, with no second toothed rim. Below the drawing show a small outline of the slotted arm with a leader to its clamping nut.",
+   "items": [
+    "A",
+    "B",
+    "C",
+    "Pitch mm",
+    "A",
+    "B",
+    "C",
+    "0.50",
+    "20",
+    "60",
+    "80",
+    "0.60",
+    "24",
+    "60",
+    "80",
+    "0.70",
+    "28",
+    "60",
+    "80",
+    "0.75",
+    "30",
+    "60",
+    "80",
+    "0.80",
+    "32",
+    "60",
+    "80",
+    "1.00",
+    "30",
+    "60",
+    "50",
+    "1.25",
+    "30",
+    "60",
+    "40",
+    "1.50",
+    "36",
+    "60",
+    "40",
+    "1.75",
+    "42",
+    "60",
+    "40",
+    "2.00",
+    "40",
+    "60",
+    "40",
+    "Banjo clamping nut"
+   ],
+   "rows": [],
+   "facts": [
+    "lathe-change-gear-1-25"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Slacken the banjo clamping nut and swing the intermediate wheel away. Fit the wheels with the keys properly in their grooves. Adjust the intermediate stud first for mesh with the lower wheel. Swing the banjo back for mesh with the upper wheel. A strip of ordinary writing paper run between the teeth during adjustment gives suitable clearance. Remove the paper by turning backwards by hand.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Tighten the stud and the clamping nut. Turn several revolutions by hand to feel that the wheels go freely at all positions. Check the retaining screws and close the cover.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Taking the thread cuts",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Set the 60° thread tool at centre height and square to the work by means of a thread setting gauge. Use the lowest convenient spindle speed. Bring the point to touch the blank and set the cross slide ring to zero. Move the carriage to give two or three pitches of free approach at the right end.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Engage the half nuts and leave them engaged until the thread is finished. Take a very light marking cut. At the groove withdraw the tool promptly by the cross slide and stop the spindle. Check the spacing of the marks with a pitch gauge before cutting deeper.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "With the tool withdrawn, reverse the spindle to bring the carriage back to the starting place. Stop, set forward direction and bring the cross slide back to zero plus the required infeed. Repeat with successively smaller additions. For the last cuts an addition of one division is usually sufficient.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Make one further passage without adding feed. Stop the machine, brush the thread clean and try with the mating nut or a ring gauge. Do not force the nut over a tight place. After finishing, open the half nuts and restore the wheels for fine feed before undertaking ordinary turning.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

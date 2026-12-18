@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="Georgia, serif">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9bcb8"/><stop offset="1" stop-color="#8f9490"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3e6e6"/><stop offset="1" stop-color="#c3c9c9"/></linearGradient>
+<linearGradient id="beech" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ead2ae"/><stop offset="1" stop-color="#d4b68a"/></linearGradient>
+<linearGradient id="top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1ddbc"/><stop offset="1" stop-color="#dcc197"/></linearGradient>
+<linearGradient id="leather" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f5a2c"/><stop offset="1" stop-color="#363f1d"/></linearGradient>
+<linearGradient id="brass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a6a22"/><stop offset=".4" stop-color="#e6c262"/><stop offset="1" stop-color="#7a5a1a"/></linearGradient>
+<radialGradient id="knob" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#6a6a6a"/><stop offset=".4" stop-color="#222"/><stop offset="1" stop-color="#050505"/></radialGradient>
+</defs>
+<rect width="800" height="700" fill="#cfd2cf"/>
+<rect x="0" y="0" width="800" height="470" fill="url(#wall)"/>
+<!-- window -->
+<rect x="170" y="40" width="460" height="330" fill="#6f6a60"/>
+<rect x="182" y="52" width="436" height="306" fill="url(#sky)"/>
+<!-- garden wall outside -->
+<rect x="182" y="250" width="436" height="108" fill="#7d8079"/>
+<g stroke="#5d605a" stroke-width="2" fill="#8d9089">
+<rect x="186" y="254" width="70" height="30"/><rect x="258" y="254" width="90" height="30"/><rect x="350" y="254" width="64" height="30"/><rect x="416" y="254" width="96" height="30"/><rect x="514" y="254" width="100" height="30"/>
+<rect x="186" y="286" width="40" height="30"/><rect x="228" y="286" width="96" height="30"/><rect x="326" y="286" width="80" height="30"/><rect x="408" y="286" width="90" height="30"/><rect x="500" y="286" width="114" height="30"/>
+<rect x="186" y="318" width="90" height="36"/><rect x="278" y="318" width="70" height="36"/><rect x="350" y="318" width="110" height="36"/><rect x="462" y="318" width="152" height="36"/>
+</g>
+<path d="M182 250h436v12H182z" fill="#a9ada5"/>
+<g fill="#6b8a62" opacity=".7"><ellipse cx="230" cy="248" rx="30" ry="12"/><ellipse cx="540" cy="246" rx="40" ry="14"/><ellipse cx="400" cy="250" rx="26" ry="8"/></g>
+<!-- leading -->
+<g stroke="#55524a" stroke-width="2" opacity=".8">
+<path d="M400 52V358M182 205H618"/>
+<path d="M182 100l436 0M182 150h436M182 255h436M182 305h436" stroke-width="1"/>
+<path d="M255 52V358M327 52V358M473 52V358M545 52V358" stroke-width="1"/>
+</g>
+<g fill="#fff" opacity=".25"><path d="M200 60l80 0-120 300h-0z"/></g>
+<rect x="156" y="364" width="488" height="14" fill="#b4b6b0"/>
+<rect x="156" y="378" width="488" height="4" fill="#7f827c"/>
+<!-- floor -->
+<rect x="0" y="470" width="800" height="230" fill="#a79c8a"/>
+<path d="M0 470H800" stroke="#7d7466" stroke-width="3"/>
+<!-- shadow -->
+<ellipse cx="400" cy="640" rx="300" ry="18" fill="#000" opacity=".2"/>
+<!-- legs -->
+<path d="M170 470l-4 170h16l8-170z" fill="#c7a97c"/>
+<path d="M618 470l8 170h16l-4-170z" fill="#c7a97c"/>
+<path d="M150 470l-4 170h16l8-170z" fill="#d9bd92"/>
+<path d="M630 470l8 170h16l-4-170z" fill="#d9bd92"/>
+<!-- top -->
+<path d="M110 420L690 420L720 470H80Z" fill="url(#top)"/>
+<path d="M80 470H720v14H80Z" fill="#c4a678"/>
+<path d="M80 484H720v3H80Z" fill="#8f7550" opacity=".6"/>
+<!-- blotter inset -->
+<path d="M200 430H600L624 464H176Z" fill="#8e7650"/>
+<path d="M204 433H596L617 461H183Z" fill="url(#leather)"/>
+<path d="M204 433H596L599 437H209Z" fill="#2a3115" opacity=".6"/>
+<!-- cards -->
+<g>
+<path d="M232 446l62-6 10 14-62 6z" fill="#efe6cf"/>
+<path d="M250 444l62-6 10 14-62 6z" fill="#f7f0dd" stroke="#d8cdb0" stroke-width=".8"/>
+</g>
+<!-- inkwell -->
+<ellipse cx="470" cy="452" rx="24" ry="6" fill="#1e2410" opacity=".6"/>
+<path d="M452 436h36l4 16q-22 8-44 0z" fill="url(#brass)"/>
+<ellipse cx="470" cy="436" rx="18" ry="5" fill="#d9b755"/>
+<ellipse cx="470" cy="436" rx="10" ry="3" fill="#111"/>
+<!-- pen -->
+<path d="M510 454l62-16" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+<path d="M508 455l-10 3" stroke="#c9a64a" stroke-width="3" stroke-linecap="round"/>
+<path d="M512 452l56-14" stroke="#555" stroke-width="1" />
+<!-- apron -->
+<rect x="96" y="487" width="608" height="100" fill="url(#beech)"/>
+<rect x="96" y="487" width="608" height="100" fill="none" stroke="#a88b60" stroke-width="2"/>
+<g>
+<rect x="130" y="505" width="270" height="64" fill="#e2c79d" stroke="#9c7f55" stroke-width="2"/>
+<rect x="410" y="505" width="260" height="64" fill="#e2c79d" stroke="#9c7f55" stroke-width="2"/>
+<g stroke="#a98d62" stroke-width="1.5" fill="#cfae7c">
+<path d="M130 512h10v8h-10zM130 528h10v8h-10zM130 544h10v8h-10zM130 560h10v9h-10z"/>
+<path d="M390 512h10v8h-10zM390 528h10v8h-10zM390 544h10v8h-10zM390 560h10v9h-10z"/>
+<path d="M410 512h10v8h-10zM410 528h10v8h-10zM410 544h10v8h-10zM410 560h10v9h-10z"/>
+<path d="M660 512h10v8h-10zM660 528h10v8h-10zM660 544h10v8h-10zM660 560h10v9h-10z"/>
+</g>
+<path d="M150 512H380M440 512H650" stroke="#f3e2c2" stroke-width="2" opacity=".7"/>
+<circle cx="265" cy="537" r="8" fill="url(#knob)"/><circle cx="540" cy="537" r="8" fill="url(#knob)"/>
+<circle cx="263" cy="535" r="2" fill="#aaa" opacity=".7"/><circle cx="538" cy="535" r="2" fill="#aaa" opacity=".7"/>
+</g>
+<rect x="96" y="587" width="608" height="6" fill="#b89a6c"/>
+<!-- labels -->
+<g font-size="15" fill="#2b2b2b">
+<text x="400" y="34" font-size="22" text-anchor="middle" font-weight="bold">Larkspur Writing Table — Steamed Beech</text>
+<text x="40" y="408" font-size="15">Olive leather blotter panel</text>
+<path d="M200 412L240 438" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="500" y="628" font-size="15">Turned ebony knobs</text>
+<path d="M545 540L560 618M560 618" stroke="#2b2b2b" stroke-width="1.2" fill="none"/>
+</g>
+</svg>

@@ -1,0 +1,372 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "IR-3S Tax Year 2025 (filed copy)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Varrex Revenue Authority. Form IR-3S: Self-Employed Income and Expense Return. For the tax year 1 January to 31 December 2025. All amounts are in credits (Cr). Please write clearly in the boxes provided or complete this form online. Do not staple supporting papers to the return. Keep all records for seven years from the date of filing.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Before you begin, check that you have your taxpayer reference, your records of takings for the year, your expense receipts, your vehicle log if you use a vehicle for the business, and your current trading permit details. If you are unsure whether you must file this return, see the notes booklet IR-3S/N, available from any Revenue counter or from the Authority's website.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Part A – Your details",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Part A printed labels",
+   "text": "Use block capitals if completing by hand. Joint traders must each file a separate return.",
+   "items": [],
+   "rows": [
+    [
+     "Box",
+     "Printed label"
+    ],
+    [
+     "1",
+     "Full name of taxpayer"
+    ],
+    [
+     "2",
+     "Trading name (if any)"
+    ],
+    [
+     "3",
+     "Taxpayer reference"
+    ],
+    [
+     "4",
+     "Business address"
+    ],
+    [
+     "5",
+     "Postal address (if different)"
+    ],
+    [
+     "6",
+     "Daytime telephone"
+    ],
+    [
+     "7",
+     "Main type of trade or activity"
+    ],
+    [
+     "8",
+     "Date trading began (if within this tax year)"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Part B – Income",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Part B printed labels",
+   "text": "Include cash, card and invoiced sales. Do not include tips paid directly to staff.",
+   "items": [],
+   "rows": [
+    [
+     "Box",
+     "Printed label"
+    ],
+    [
+     "9",
+     "Turnover (total takings for the tax year)"
+    ],
+    [
+     "10",
+     "Other business income"
+    ],
+    [
+     "11",
+     "Total income (Box 9 plus Box 10)"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Part C – Allowable expenses",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Enter only costs wholly and exclusively incurred for the business. Where you use a vehicle partly for private journeys, enter only the business share. If you claim by distance, write the distance and the rate per kilometre in the space provided beside the box.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Part C printed labels",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "Box",
+     "Printed label"
+    ],
+    [
+     "12",
+     "Cost of goods bought for resale"
+    ],
+    [
+     "13",
+     "Wages and casual labour"
+    ],
+    [
+     "14",
+     "Vehicle costs (state km and rate)"
+    ],
+    [
+     "15",
+     "Equipment, utensils and small tools"
+    ],
+    [
+     "16",
+     "Fuel for cooking and heating"
+    ],
+    [
+     "17",
+     "Box 17 – adj. code"
+    ],
+    [
+     "18",
+     "Insurance"
+    ],
+    [
+     "19",
+     "Telephone and internet"
+    ],
+    [
+     "20",
+     "Accountancy and bank charges"
+    ],
+    [
+     "21",
+     "Other allowable expenses"
+    ],
+    [
+     "22",
+     "Permit and licence fees"
+    ],
+    [
+     "23",
+     "Total allowable expenses"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Part D – Profit",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Part D printed labels",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "Box",
+     "Printed label"
+    ],
+    [
+     "24",
+     "Net profit (Box 11 minus Box 23)"
+    ],
+    [
+     "25",
+     "Net loss (Box 23 minus Box 11)"
+    ],
+    [
+     "26",
+     "Losses brought forward"
+    ],
+    [
+     "27",
+     "Taxable profit"
+    ],
+    [
+     "28",
+     "Tax due on taxable profit"
+    ],
+    [
+     "29",
+     "Payments already made on account"
+    ],
+    [
+     "30",
+     "Balance payable / refund due"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Part E – Declaration",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I declare that the information given on this return is correct and complete to the best of my knowledge and belief. I understand that giving false information may lead to a penalty and to prosecution. Signature of taxpayer. Date. Capacity in which signed (if signing for someone else).",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Payment of any balance shown in Box 30 is due by the filing deadline printed on your notice. Pay using the reference printed at the top of your notice and the taxpayer reference in Box 3. Cheques should be made payable to the Varrex Revenue Authority. Cash is not accepted by post.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "form",
+   "title": "IR-3S Tax Year 2025 – entered values",
+   "text": "",
+   "items": [
+    "Box 1 Full name of taxpayer = Ines Halloran",
+    "Box 2 Trading name = Halloran's Hot Pies",
+    "Box 3 Taxpayer reference = VX-4471-208",
+    "Box 9 Turnover = Cr 46,900",
+    "Box 14 Vehicle costs = Cr 1,560 (4,000 km at 0.39)",
+    "Box 17 – adj. code = R",
+    "Box 17 amount = Cr 85",
+    "Box 22 Permit and licence fees = Cr 420"
+   ],
+   "rows": [],
+   "facts": [
+    "ff-2025-turnover",
+    "ff-2025-box17",
+    "ff-utr"
+   ]
+  },
+  {
+   "type": "aside",
+   "title": "Stamp annotation",
+   "text": "Filed online 19 Jan 2026",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Handwritten margin note (annotation)",
+   "text": "Pie tin receipts in the blue folder, not the green one. Mileage sheet is stapled behind the diary.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Notes for completing the return",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Round all amounts down to the nearest whole credit, except where a rate is shown.",
+    "If a box does not apply to you, leave it blank. Do not write n/a or a dash.",
+    "Where the form asks for a code, use the code supplied by the Authority in its notes booklet or in a letter to you.",
+    "Attach no receipts. The Authority may ask to see them later.",
+    "If you file on paper, send the completed pages to the address on the back of the form, using a tracked service if possible.",
+    "If you file online, you will be shown a summary before you confirm. Print or save it for your records."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Vehicle log (supporting page)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Complete this page only if you have entered an amount at Box 14. It is not sent in with the return but must be kept with your records. Vehicle registration. Make and model. Engine type. Odometer reading at start of tax year. Odometer reading at end of tax year. Total kilometres driven. Business kilometres driven. Private kilometres driven. Rate per kilometre used. Amount claimed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Handwritten sticky note (annotation)",
+   "text": "Ring accountant's office before the deadline if the 'R' line still looks odd on the summary screen. Ask about the leaflet too.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Office use only",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Date received. Method of receipt. Processed by. Batch number. Query raised. Query cleared. Reviewed by. Do not write below this line.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "IR-3S (Rev. 11/25). This form may be reproduced for personal use only. Information you give is held under the Varrex Revenue Administration Act and may be shared with other public bodies where the law permits.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

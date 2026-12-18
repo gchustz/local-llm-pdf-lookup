@@ -1,0 +1,373 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Lectures 5–6: Waves",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5   What actually goes past you when a wave goes past you?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Reinholt started out w/ everybody doing the wave, including the six people sitting way off by the door. Watch from the front → very easy to see which way the wave went. Pick any one person & follow the top of their head → what did they do? Up & down & sit back down in practically the same spot. Keep the practically. Also in water we get a horizontal motion which we mercifully left out of the demo.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Wind blowing across the surface → little wrinkles → wind has something to push against. Energy goes from air into water. Very first teeny ripples, surface tension important in pulling the surface back smooth. For the bigger waves we're doing today gravity does most of the restoring. Hence the name gravity waves. Yes, even if the wind made them.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Get a ruler out for this bit",
+   "text": "Draw a nice long wavy line. Put a dashed line straight thru the middle at the undisturbed water level. Leave room underneath for the little circles!!",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Crest = high spot, trough = low spot. My spelling trick → there's a rough sea in tROUGH.",
+    "H, wave height → measure vertically from level of trough to level of crest. Can extend a little pencil line out sideways from the trough to do this.",
+    "a, amplitude → middle line up to crest, ½ H for our nice symmetrical wave.",
+    "L, wavelength → measure horizontally from one crest to the very next crest. Trough to trough works just as well.",
+    "T, period → time between successive crests passing ONE place. Underline one place twice. Units sec.",
+    "f, frequency → how many pass per unit time. If T in sec then 1/T gives f in cycles per sec (Hz)."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Speed of a crest = how far it gets in the time it takes to go that far. In one period the following crest has got to where the first one was. So we already have a distance & a time. Sneaky.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "",
+   "text": "C=\\frac{L}{T}=Lf",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Dock example from board → crests 24 m apart, one goes by the piling every 4 sec. Get 6 m/sec. If you're timing w/ your phone, start on crest zero, stop on crest ten & divide elapsed time by ten. Count the spaces on your fingers if in doubt. I got nine spaces the first go.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Still 5   Follow a speck of stuff in the water",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Look sideways thru glass wall of wave tank. Waves going to right. Speck near surface goes → as crest comes over it, then down, then ← under trough, then up again. Join up those arrows in order & you've drawn a clockwise orbit. For small waves in deep water it's very nearly a circle. A little net travel in direction of waves can accumulate over lots of trips round (Stokes drift).",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Now draw specks one below another, all under same crest. Big circle at top, smaller one below, little bitty one below that. Motion dies away awfully fast w/ depth. At a depth of half a wavelength the diameter in the deep-water calculation is down to about 4% of what it was at surface. We take that as a handy practical cutoff.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "★ Wave base",
+   "text": "Waves “feel the bottom” when water depth gets down below about L/2. L for the wave you're looking at!",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "nt-wave-depth-rule"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "So can have a long swell coming in & little short choppy waves riding on it, over the very same patch of ocean, & the swell is already being affected by the seabed while the chop is still behaving like deep-water waves. Reinholt said to quit trying to memorize a depth in feet for deep water.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "What determines how big a wind sea gets? Wind speed, how long it's been blowing, fetch = uninterrupted distance over water that it blows in roughly the same direction. Think blowing down the length of the lake vs across the skinny end. Even a terrific wind has trouble making big waves in the duck pond. [Little duck in margin has lost his hat.]",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Out of the windy area → swell. In deep water the longer waves travel faster & get out ahead. Sorting by speed = dispersion. Can get lovely regular sets arriving on a perfectly still day from weather a long way away. Listen for two speeds in the tank demo. A crest works its way thru a bunch of waves & fades out at the front. The bunch carrying the energy goes along at about half the crest speed in deep water.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "6   Coming in to shore → shoaling, turning, breaking",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Squash those circles into ovals as water gets shallower. Right down at the bed water can slosh back & forth but can't go down thru the floor. In shallow water (depth d less than roughly L/20) there's a very useful shortcut for speed. Put d in metres, g about 9.8 m/sec².",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "",
+   "text": "C\\approx\\sqrt{gd}",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Shallower → slower. Period stays the same as waves come in over a stationary bottom w/ no current. So what has to give in C = L/T? L gets shorter. Crests bunch up. As energy gets carried shoreward more slowly in the shallows, height generally builds up assuming little energy lost & no sideways spreading. Taller AND closer together → steepness H/L goes up. Eventually the top tips over or breaks up into foam.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Tiny side views from the board   ↗ land",
+   "text": "Three thumb-sized blue ballpoint sketches in a row, each with the sea at left and a brown pencil beach line rising to the right. First, draw a long low incline and a rounded crest with a little froth tumbling down its forward face in a ragged white streak. Second, increase the incline and curl a distinct lip forward over an open pocket of air, with a few droplets flying off the lip. Third, draw a sharply rising beach and a smooth bulge of water rushing well up the face in a thin sheet, with a short uphill arrow and very little foam. Tuck each handwritten label immediately under its own beach line. Leave the sketches unframed.",
+   "items": [
+    "spilling (gentle)",
+    "plunging (moderate)",
+    "surging (steep)"
+   ],
+   "rows": [],
+   "facts": [
+    "nt-fig-breaker-sketches"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "These are tendencies. Incoming wave steepness matters too. Watch one stretch of beach for a while & you may see more than one kind.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Refraction → draw a long crest coming in at an angle. End in shallower water slows first, other end swings round. Crest tends to line up w/ depth contours. Reinholt walked a yardstick round the corner of the desk for this. On a map put little direction arrows at RIGHT ANGLES to crests. Arrows crowd together off a headland → energy concentrated there. Spread out going into a bay → energy shared over a longer bit of shore. Save this drawing for beaches.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Lectures 7–8: Beaches",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "7   A beach is a pile of loose stuff that moves",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Opening slide had a perfectly good beach made of pebbles. Apparently half of us put sand in the definition on the little slip of paper. Can have shell bits, gravel, cobbles etc. too. What's available nearby? What can the water move? What gets left behind? Three questions to put down beside any mystery beach picture on the practical.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Walk from parking lot to water in the cross section. First get sand in shoes going over dune. Dune sand has been picked up & moved by wind, often caught round plants. Down onto a fairly level shelf high on beach = berm. Little edge where it starts to slope down distinctly toward water = berm crest. Can have several old ridges farther back up the beach. Pencil in a line of dried weed & bottle caps where the last high wash reached (wrack line).",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Beach face → sloping bit the water runs up & down. Foreshore roughly between ordinary high & low water marks. Backshore above ordinary high water, gets wet w/ big waves, storms etc. Out beyond low water may have a trough running along the shore & then a submerged ridge of sand = bar. Look for waves breaking in a strip way out, dying down & breaking again nearer you.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Vocabulary w/ wet feet",
+   "text": "Swash → rush of water UP the beach after breaking. Backwash → water running back DOWN under gravity. Draw both arrows on the sand part of the picture. I had mine floating out by the bar.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Two ends of the range we used in class. Count arrivals for a whole minute at a fixed spot just outside the wash. Then watch what happens to the line of loose grains round your toes.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Constructive waves → about 6–8 waves/min. Strong swash, weak backwash. Tend to carry material up onto the beach & leave some there. Think CONstruction crew bringing in sand.",
+    "Destructive waves → about 11–15 waves/min. Relatively weak swash, strong backwash. Tend to take material off the beach face & move it seaward."
+   ],
+   "rows": [],
+   "facts": [
+    "nt-constructive-destructive"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Don't try to classify a whole beach on one minute's count. Reinholt said if you really want to know whether it's building up, go back & measure the profile again! Also watch how much water soaks in. Water disappears pretty quickly between big loose pebbles → less left on top to run down the slope. Coarse beaches can maintain quite a steep face.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "7   Where did the beach go over winter?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Trace summer outline in pencil, storm outline in pen over it. Same fixed starting point on land, same vertical scale, same reference level for elevations. Take a bite out of the berm w/ the pen & put a bump offshore. Shade the bite & bump lightly. This was where he stopped & asked us which part we'd include if we were figuring out how much sand the town owns.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "During rough weather sediment stirred up in surf can be carried out by the mean seaward flow below the incoming broken waves (undertow). Can build up an offshore bar. Beach looks narrow, may have a sharp little cliff cut into upper part = scarp. During a long spell of smaller swell some of that sand can work its way back onshore & rebuild the berm. Can take ages compared w/ the one afternoon it took to cut it away.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "In margin beside summer/winter",
+   "text": "Seasons here are shorthand for the local wave climate in the example. Put a big storm in summer & you can get the storm profile in summer. Also some sand can leave the area altogether. No guarantee you get your own particular grains back.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "8   Looking DOWN on the beach this time",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Draw shoreline across top of paper, ocean below. Bring waves in from lower left, still at a bit of an angle when they break. Follow one shell chip. Wash takes it diagonally up & right. Return trip tends to go straight down the local slope. Repeat repeat repeat → sawtooth track to right along beach. [Mine looks like the teeth on the edge of the tape dispenser.]",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There's movement alongshore out in the surf zone too. Waves breaking obliquely drive a longshore current → carries suspended material along w/ it. Both processes contribute to longshore sediment transport. Direction can reverse when waves come in from other side. NET direction over a year → add up how much went each way & take the difference. A few very busy days can count for an awful lot.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Reinholt said put your finger across the sawteeth like a little wall sticking out from shore. That's our groin. Sand piling up against left side in this drawing = updrift side. Less getting thru to right = downdrift beach may get narrower. If all you get on exam is an aerial photo, look for which side has the extra wedge of beach. Check you've got land & water the right way round before drawing your arrow. Yes I did it backwards.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Groin → sticks out across beach to interrupt alongshore transport.",
+    "Jetty → often one on either side of an inlet, helps keep channel in place & open. Can trap sand too.",
+    "Seawall → runs along shore to protect what's behind it. Can still lose the beach out in front.",
+    "Beach nourishment → bring in sediment from somewhere else. Need suitable grain size & usually have to come back w/ more."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Sand budget   $ doodle w/ grains falling out of purse",
+   "text": "Pick boundaries FIRST. Inputs minus outputs = change in storage over the interval. Rivers, eroding bluffs, transport in from next beach → possible credits. Transport out the other end, loss to deep water, sand blown inland → possible debits. If dune is inside your boundary, moving sand from beach to dune is a transfer inside the account. Circle that one. Good trick question.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Last slide → two photos taken from same steps, one w/ a huge wide strip of wet sand & one w/ water almost to bottom step. What else do we want before we announce terrible erosion? Tide stage for each photo! Then get elevations along that same line down the beach. A horizontal distance to the water's edge on its own is a pretty slippery measurement.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

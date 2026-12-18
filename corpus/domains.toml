@@ -1,0 +1,225 @@
+# Twelve personal PDF libraries. Everything here is fictional except documents marked
+# source = "public-domain", which are recorded in PROVENANCE.md.
+#
+# `plant` lists what the planner must build into the collection, because the queries test it.
+# `look` picks a layout family; the renderer maps it to a generator and a PDF condition, and
+# no domain may come from a single generator.
+
+[[domain]]
+id = "ttrpg"
+pack = "ttrpg"
+persona = "A game master the night before a session: rushed, remembers scenes and moods but not names, uses table slang (cr, dc, lvl, npc, bbeg)."
+library = "Small-press fantasy supplements for a homebrew campaign, by different fictional authors who never coordinated."
+rules = "Original monsters, places, spells and names only. Nothing from any published game book. Stat blocks use generic d20-style fields."
+plant = [
+  "Two swamp-dwelling bargain makers in different books with different prices.",
+  "The same port town described in two books that disagree about who rules it.",
+  "Undead across a spread of challenge ratings in at least three books.",
+  "Random tables on overlapping topics (rumours, taverns, weather at sea).",
+  "A lighthouse that appears only as a labelled map, not in the text.",
+]
+docs = [
+  { id = "mire", kind = "adventure set in a drowned fen", pages = 18, look = "two-column-art" },
+  { id = "bestiary", kind = "bestiary of coastal and marsh creatures", pages = 24, look = "two-column-statblocks" },
+  { id = "port", kind = "port town gazetteer with NPC roster", pages = 20, look = "sidebars" },
+  { id = "crypts", kind = "undead and crypt sourcebook with encounter tables", pages = 18, look = "two-column-statblocks" },
+  { id = "tables", kind = "zine of random tables", pages = 10, look = "zine-scan" },
+  { id = "maps", kind = "map folio with short captions", pages = 8, look = "full-page-art" },
+  { id = "relics", kind = "items and spells compendium", pages = 14, look = "single-column" },
+  { id = "handouts", kind = "player handouts: letters, wanted posters, notices", pages = 8, look = "handwritten-scan" },
+]
+
+[[domain]]
+id = "technical"
+persona = "A field technician on site with gloves on: types part numbers, error codes and torque specs, badly."
+library = "Manuals, datasheets and service bulletins for fictional workshop machines and a light truck."
+rules = "Invented manufacturers and model numbers. Values must be plausible and internally consistent."
+plant = [
+  "A torque value that a later service bulletin changes.",
+  "The same error code meaning different things on two machines.",
+  "A wiring diagram whose wire colours appear only in the image.",
+  "A specification table that continues over three pages with its header only on the first.",
+  "A troubleshooting tree drawn as a flowchart.",
+]
+docs = [
+  { id = "compressor", kind = "rotary screw compressor service manual", pages = 30, look = "manual-single" },
+  { id = "truck-brakes", kind = "light truck chassis and brake repair guide", pages = 24, look = "manual-two-column" },
+  { id = "truck-bulletins", kind = "service bulletins that amend the truck guide", pages = 6, look = "fax-scan" },
+  { id = "sensor", kind = "pressure sensor datasheet", pages = 8, look = "datasheet" },
+  { id = "lathe", kind = "bench lathe operator manual with error codes", pages = 20, look = "manual-single" },
+  { id = "wiring", kind = "wiring diagram pack", pages = 8, look = "full-page-art" },
+]
+
+[[domain]]
+id = "academic"
+persona = "A grad student writing related work at 1 am: remembers findings, not titles or authors."
+library = "Papers and a thesis about one fictional research question in soil ecology."
+rules = "Invented authors, journals, sites and data. Do not cite real papers or people."
+plant = [
+  "Three papers report the same baseline effect; two others fail to replicate it, for stated reasons.",
+  "A key number that appears only in a figure.",
+  "A thesis chapter that revises the same author's earlier paper.",
+  "Two papers using one term with different definitions.",
+]
+docs = [
+  { id = "baseline", kind = "paper reporting the original effect", pages = 9, look = "paper-two-column" },
+  { id = "replication", kind = "failed replication", pages = 8, look = "paper-two-column" },
+  { id = "field-trial", kind = "multi-site field trial", pages = 11, look = "paper-two-column" },
+  { id = "methods", kind = "methods paper with equations", pages = 10, look = "paper-math" },
+  { id = "review", kind = "review article", pages = 14, look = "paper-single" },
+  { id = "thesis", kind = "doctoral thesis", pages = 60, look = "thesis" },
+]
+
+[[domain]]
+id = "legal"
+persona = "A tenant and small-business owner in a dispute: plain words, worried, wants to know what they can and can't do."
+library = "Their own leases, amendments, insurance policy, service terms and an association handbook."
+rules = "Invented parties and addresses. Clauses must cross-reference each other correctly."
+plant = [
+  "A lease clause on the deposit that an amendment replaces.",
+  "A defined term that changes what a later clause means.",
+  "An insurance exclusion that an endorsement partly restores.",
+  "Association rules that conflict with the lease on one point.",
+]
+docs = [
+  { id = "lease", kind = "residential lease", pages = 16, look = "contract" },
+  { id = "lease-amendments", kind = "two lease amendments", pages = 4, look = "signed-scan" },
+  { id = "shop-lease", kind = "commercial lease for a small shop", pages = 22, look = "contract" },
+  { id = "insurance", kind = "renter and contents insurance policy with endorsements", pages = 18, look = "two-column-fine-print" },
+  { id = "terms", kind = "payment processor terms of service", pages = 12, look = "web-print" },
+  { id = "handbook", kind = "residents' association handbook", pages = 14, look = "single-column" },
+]
+
+[[domain]]
+id = "finance"
+persona = "A part-time bookkeeper before a meeting: wants one number and where it came from."
+library = "Annual reports, statements and invoices of two fictional companies over three years."
+rules = "Every total must equal the sum of its parts, and the statements must agree with the notes."
+plant = [
+  "A figure restated in the next year's report, with a footnote explaining it.",
+  "A table over several pages whose units (thousands) are stated only once.",
+  "Two companies that define operating margin differently.",
+  "An invoice that doesn't match the amount in the statement.",
+]
+docs = [
+  { id = "annual-y1", kind = "annual report, year one", pages = 24, look = "report" },
+  { id = "annual-y2", kind = "annual report, year two, restating year one", pages = 24, look = "report" },
+  { id = "rival-annual", kind = "annual report of the other company", pages = 20, look = "report-landscape" },
+  { id = "bank", kind = "twelve monthly bank statements", pages = 24, look = "statement" },
+  { id = "invoices", kind = "bundle of supplier invoices", pages = 14, look = "mixed-scan" },
+]
+
+[[domain]]
+id = "medical"
+persona = "A ward nurse checking a detail between patients: terse, clinical abbreviations, needs it exact."
+library = "Guidelines, leaflets and lab reports for entirely fictional drugs and conditions."
+rules = "Every drug, condition and trial is invented, and each document says on its first page that it is fictional test material. Never use a real drug name or real dosing."
+plant = [
+  "A dose that differs by kidney function, given in a table.",
+  "A newer guideline that lowers a maximum dose from the older one.",
+  "A contraindication stated in the leaflet but missing from the guideline.",
+  "Two drug names that differ by one letter.",
+]
+docs = [
+  { id = "guideline-old", kind = "clinical guideline, first edition", pages = 22, look = "single-column" },
+  { id = "guideline-new", kind = "clinical guideline, second edition", pages = 24, look = "two-column-boxes" },
+  { id = "leaflets", kind = "six patient information leaflets", pages = 18, look = "leaflet-three-column" },
+  { id = "formulary", kind = "ward formulary", pages = 16, look = "dense-table" },
+  { id = "labs", kind = "lab reports for fictional patients", pages = 10, look = "fax-scan" },
+]
+
+[[domain]]
+id = "education"
+persona = "A student cramming before an exam: vague, half-remembers a slide or a diagram."
+library = "An introductory textbook, lecture slides, notes and past exams for one course on tides and coasts."
+rules = "The science must be correct at first-year level. Text and figures are original."
+plant = [
+  "A definition that the slides simplify and the textbook qualifies.",
+  "A diagram that is explained only by its labels.",
+  "A past exam question whose method is in the textbook and whose constants are in the slides.",
+  "An error in the notes that the errata sheet corrects.",
+]
+docs = [
+  { id = "textbook", kind = "textbook, four chapters", pages = 60, look = "textbook" },
+  { id = "slides", kind = "slide deck exported to PDF", pages = 40, look = "slides" },
+  { id = "notes", kind = "handwritten-style lecture notes", pages = 14, look = "handwritten-scan" },
+  { id = "exams", kind = "past exams with marking schemes", pages = 12, look = "single-column" },
+  { id = "errata", kind = "errata sheet", pages = 2, look = "web-print" },
+]
+
+[[domain]]
+id = "home"
+persona = "Someone cooking or fixing something right now: remembers pictures, colours and who gave them the recipe."
+library = "Cookbooks, a knitting pattern, a washing machine manual, garden notes and a family recipe collection."
+rules = "Recipes must be safe and cookable. Brands are invented."
+plant = [
+  "A dish remembered only by its photo (a blue pot) and not described in the text.",
+  "Two versions of the same family recipe with different quantities.",
+  "A knitting pattern whose size chart is an image.",
+  "Metric and US measures mixed across books.",
+]
+docs = [
+  { id = "cookbook", kind = "illustrated cookbook", pages = 36, look = "full-page-art" },
+  { id = "family-recipes", kind = "scanned family recipe cards", pages = 16, look = "handwritten-scan" },
+  { id = "baking", kind = "bread and baking booklet", pages = 16, look = "two-column-art" },
+  { id = "knitting", kind = "knitting pattern set", pages = 10, look = "magazine" },
+  { id = "washer", kind = "washing machine manual", pages = 20, look = "manual-two-column" },
+  { id = "garden", kind = "garden calendar and planting notes", pages = 12, look = "dense-table" },
+]
+
+[[domain]]
+id = "historical"
+persona = "A local historian tracing a family and a building: knows rough dates, unsure of spellings."
+library = "Typewritten minutes, letters, a newspaper and a survey about one fictional mill town, plus real public-domain scans."
+rules = "Period-appropriate language without slurs. The fictional town must not match a real one."
+plant = [
+  "One surname spelled three ways across documents.",
+  "A fire dated differently in the newspaper and the minutes.",
+  "A handwritten margin note that changes the meaning of a record.",
+  "Old place names that a later survey renames.",
+]
+docs = [
+  { id = "minutes", kind = "typewritten council minutes, 1921 to 1924", pages = 20, look = "typewriter-scan" },
+  { id = "letters", kind = "family letters", pages = 14, look = "handwritten-scan" },
+  { id = "newspaper", kind = "four issues of a weekly newspaper", pages = 16, look = "newspaper-scan" },
+  { id = "survey", kind = "land survey with a map", pages = 10, look = "degraded-scan" },
+  { id = "real-scans", kind = "two or three real scanned documents", pages = 60, look = "as-is", source = "public-domain" },
+]
+
+[[domain]]
+id = "government"
+persona = "A sole trader filling in forms near a deadline: asks which box, which form and by when."
+library = "Filled forms, instructions and regulations of a fictional province."
+rules = "An invented jurisdiction. Thresholds and deadlines must agree across forms unless planted otherwise."
+plant = [
+  "A threshold that the new year's instructions change.",
+  "A form box whose meaning is only in the instructions.",
+  "An exemption in the regulation that the guide leaves out.",
+  "Filled values in form fields and annotations, not in the page text.",
+]
+docs = [
+  { id = "instructions", kind = "income return instructions, current year", pages = 28, look = "two-column-fine-print" },
+  { id = "instructions-old", kind = "income return instructions, previous year", pages = 24, look = "two-column-fine-print" },
+  { id = "filled-forms", kind = "filled returns and permits", pages = 12, look = "acroform" },
+  { id = "regulation", kind = "small trader regulation", pages = 20, look = "contract" },
+  { id = "permit-guide", kind = "street trading permit guide", pages = 10, look = "web-print" },
+]
+
+[[domain]]
+id = "visual"
+persona = "A collector and designer who remembers what something looked like and little else."
+library = "A wordless comic, a captioned comic, a furniture catalogue, a poster folio and an illustrator's portfolio."
+rules = "Original characters and designs. Pictures must carry facts that no text on the page repeats."
+plant = [
+  "An object that appears in one comic panel only.",
+  "Two similar chairs that differ by colour and leg shape in the pictures.",
+  "A poster whose date and venue are part of the artwork.",
+  "A character recognisable only by appearance, named in another document.",
+]
+docs = [
+  { id = "comic-silent", kind = "wordless comic", pages = 12, look = "comic" },
+  { id = "comic", kind = "comic with speech balloons", pages = 16, look = "comic" },
+  { id = "catalogue", kind = "furniture catalogue", pages = 16, look = "catalogue" },
+  { id = "posters", kind = "gig and theatre poster folio", pages = 12, look = "full-page-art" },
+  { id = "portfolio", kind = "illustrator's portfolio", pages = 12, look = "full-page-art" },
+]

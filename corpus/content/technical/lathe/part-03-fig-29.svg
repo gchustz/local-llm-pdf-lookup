@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680" font-family="Helvetica, Arial, sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f3ea"/><stop offset="1" stop-color="#e8e3d4"/></linearGradient>
+<linearGradient id="work" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9edf0"/><stop offset="0.35" stop-color="#b9c3ca"/><stop offset="1" stop-color="#6f7c86"/></linearGradient>
+<linearGradient id="chuck" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a4f55"/><stop offset="0.5" stop-color="#7d848b"/><stop offset="1" stop-color="#3d4247"/></linearGradient>
+<linearGradient id="jaw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9aa1a8"/><stop offset="1" stop-color="#555b61"/></linearGradient>
+<linearGradient id="tool" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d4a640"/><stop offset="1" stop-color="#8a6420"/></linearGradient>
+<marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker>
+</defs>
+<rect width="800" height="680" fill="#fbfaf5"/>
+<rect x="20" y="15" width="760" height="320" rx="10" fill="url(#bg)" stroke="#8d8774" stroke-width="1.5"/>
+<rect x="20" y="345" width="760" height="320" rx="10" fill="url(#bg)" stroke="#8d8774" stroke-width="1.5"/>
+<text x="50" y="52" font-size="22" font-weight="bold" fill="#2b2b2b">Longitudinal turning</text>
+<text x="50" y="382" font-size="22" font-weight="bold" fill="#2b2b2b">Facing</text>
+
+<!-- upper view -->
+<g>
+<rect x="50" y="100" width="90" height="140" rx="4" fill="url(#chuck)" stroke="#222" stroke-width="1.5"/>
+<rect x="62" y="112" width="66" height="116" rx="3" fill="none" stroke="#2a2e32" stroke-width="1"/>
+<rect x="140" y="125" width="30" height="30" fill="url(#jaw)" stroke="#222" stroke-width="1.2"/>
+<rect x="140" y="185" width="30" height="30" fill="url(#jaw)" stroke="#222" stroke-width="1.2"/>
+<path d="M170,135 H262 V152 H620 V188 H262 V205 H170 Z" fill="url(#work)" stroke="#2a2e32" stroke-width="1.5"/>
+<path d="M262,152 V188" stroke="#2a2e32" stroke-width="1"/>
+<path d="M40,170 H660" stroke="#555" stroke-width="1" stroke-dasharray="14 4 3 4"/>
+<path d="M548,188 L620,188 L620,199 Z" fill="#f2c9c4" stroke="#b3261e" stroke-width="1"/>
+<path d="M548,188 L620,199 L640,290 L575,290 L560,230 Z" fill="url(#tool)" stroke="#3a2a0c" stroke-width="1.5"/>
+<path d="M566,225 L580,285" stroke="#f2deaa" stroke-width="2" fill="none"/>
+<rect x="570" y="290" width="76" height="14" fill="#555b61" stroke="#222"/>
+<path d="M600,118 H305" stroke="#b3261e" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+<text x="452" y="106" font-size="18" text-anchor="middle" fill="#b3261e" font-style="italic">Feed</text>
+</g>
+
+<!-- lower view -->
+<g>
+<rect x="50" y="430" width="90" height="140" rx="4" fill="url(#chuck)" stroke="#222" stroke-width="1.5"/>
+<rect x="62" y="442" width="66" height="116" rx="3" fill="none" stroke="#2a2e32" stroke-width="1"/>
+<rect x="140" y="455" width="30" height="30" fill="url(#jaw)" stroke="#222" stroke-width="1.2"/>
+<rect x="140" y="515" width="30" height="30" fill="url(#jaw)" stroke="#222" stroke-width="1.2"/>
+<path d="M170,465 H262 V482 H560 V518 H262 V535 H170 Z" fill="url(#work)" stroke="#2a2e32" stroke-width="1.5"/>
+<path d="M262,482 V518" stroke="#2a2e32" stroke-width="1"/>
+<path d="M40,500 H680" stroke="#555" stroke-width="1" stroke-dasharray="14 4 3 4"/>
+<path d="M560,518 L560,600 L575,600 Z" fill="#f2c9c4" stroke="#b3261e" stroke-width="1"/>
+<path d="M560,518 L575,600 L670,600 L670,545 Z" fill="url(#tool)" stroke="#3a2a0c" stroke-width="1.5"/>
+<path d="M580,566 L658,566" stroke="#f2deaa" stroke-width="2" fill="none"/>
+<rect x="575" y="600" width="105" height="14" fill="#555b61" stroke="#222"/>
+<path d="M590,518 V506" stroke="#b3261e" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+<text x="610" y="478" font-size="18" fill="#b3261e" font-style="italic">Feed</text>
+</g>
+</svg>

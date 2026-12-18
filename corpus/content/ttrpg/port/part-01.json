@@ -1,0 +1,253 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Welcome to Gullwrack",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\"Every port smells of what keeps it fed. In Gullwrack, that means herring oil, wet alder smoke, and somebody else's oak.\" — Bosun Kelm of the coastal lugger Tallow Finch",
+   "title": "",
+   "type": "quote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "You smell Gullwrack a league before its slate roofs break the fog. Leaning over the bow of the Tallow Finch at damp dusk, I met the boiled brine first, then hot pine tar from the caulking pots, green alder smoke off the curing racks, and the bitter tang of kelp drying along basalt walls. Next came the clamour: hundreds of herring-gulls wheeling through the salt haze, scolding every sail that crossed the bar. Our helmsman brought us through the narrow channel by the lanterns on the breakwater—a double file of iron-caged oil lamps swaying on stout oak posts along the granite mole. Nothing grander lights the harbour mouth; the local pilots maintain that the lanterns on the breakwater are plenty for a sober crew, and anyone needing brighter guidance can stay inland.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Stepping onto the slick flagstones of the Wet Quay reveals the town's temperament in five minutes. Gulls the size of roasting geese patrol the bollards with municipal entitlement, snatching sprats from creels and staring down anyone foolish enough to eat a meat pie uncovered. Behind the salt-streaked warehouses, the smokehouses climb the lower bluff in crooked timber tiers—low, pitch-blackened sheds exhaling thin blue plumes through soot-crusted louvers. On still mornings, grey ash drifts onto your coat lapels until you smell less like a traveller and more like a kipper bound for an inland market. Nobody apologises for the soot; in Gullwrack it is the scent of rent paid on time.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The town's mood matches its weather: brisk, wry, unsentimental, and quietly proud of surviving both. Locals waste no flattery on strangers, nor do they fleece them out of malice. They judge every newcomer by the thickness of their soles, the dryness of their purse, and whether they step clear when a barrow of gutted mackerel rattles past. Talk runs to tide tables, salt weights, and whose chimney caught fire last Tuesday. Pay fair coin and keep your speeches short, and the place proves oddly neighbourly—a cooper will haggle with you for ten minutes over two copper bits, then lend you his oilskin cloak because the squall coming off the bay looks rude.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Buy tallow-greased clogs before quay brine ruins city leather. Hold your bread under your chin when crossing the fish-slips, or the gulls will tax it on the wing. Never hang a pale shirt outdoors to dry unless you favour the shade of smoked haddock.",
+   "title": "First-Hour Notes for New Arrivals",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A Brief History of Salt and Salvage",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Gullwrack began not by royal charter but by stubborn habit. Four centuries back, seasonal herring fleets from the southern firths hauled ashore on this curved spit of shingle to mend nets and boil seawater in iron pans whenever autumn gales pinned them in the bay. A handful of peat-cutters and wreck-pickers wintered over; by the third year someone had raised a barrel-shed and a taproom, and within a generation the fishing families stopped packing up for spring. When inland tax-collectors finally rode down the bog track to demand hearth-silver, they found a town already paved with ballast stone and shrewd enough to settle its dues in casks of salted ling rather than coin.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The port took its present shape ninety years ago after the Storm of the Three Tides smashed the old timber piers and drove six grain-hulks onto the outer shoal. Rather than abandon the cove, the surviving skippers and salters pooled salvaged timbers and quarried stone to raise the curving breakwater that still calms the basin. Deep-water berths drew salt-merchants across the narrow sea, followed swiftly by guild charters, dry-docks, and a fierce resolve never to bow to an inland baron again. Gullwrack remains what that gale hammered it into: a working salt port that regards castles as decorative wastes of good breakwater stone.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Dockside storytellers claim the town took its name from a colossal white gull that nested in the ribs of a wrecked barque; older customs rolls spell it \"Gyl-wrak,\" meaning simply drift-weed washed into a gully. I prefer the bird, though the weed smells more truthful.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Government & Factions",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [
+    "port-ruler-syndic"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Ask a gullwracker who runs the town and they will point at the tide-clock first and the salt-scales second. Press for a name, however, and every tongue gives the same answer: Harbour Syndic Odala Fenn rules Gullwrack through the Council of Nets. There are no hereditary dukes strolling these cobbles and no magistrate sent down from an inland court. Authority here grew out of mooring ropes, curing-house ledgers, and the blunt truth that if the breakwater cracks or the brine-vats foul, everybody starves together. Elected by the trade masters, Fenn holds the Syndic's desk because nobody else wants fourteen-hour days of settling wharf brawls, checking salt weights, and staring down captains whose manifests swear \"turnips\" while their bilges reek of untaxed brandy.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "port-syndic-portrait"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Pen-and-ink traveller's notebook portrait with light grey wash, head and shoulders of Harbour Syndic Odala Fenn in her mid-fifties. She is a weathered, broad-shouldered coastal woman with sun-creased eyes, a steady half-amused mouth, and dark hair streaked with grey pulled back in a neat sailor's braid. She wears a heavy double-breasted greatcoat of dark waxed wool with broad lapels. Draped prominently over the coat across her collar and chest is a distinctive chain of silver fishhooks linked end to end, glinting cleanly against the matte dark cloth. One salt-roughened hand rests on a brass-clasped tally ledger; faint lines behind her suggest oak rafters and tall mullioned windows overlooking harbour masts and rigging.",
+   "title": "Harbour Syndic Odala Fenn, drawn during a morning recess at the Net-Loft",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Fenn is a brisk study in coastal pragmatism. Before taking office six winters ago, she ran the busiest barrel-yard on the east slip, and she still handles civic business like a master cooper testing warped staves: knock once, listen for the hollow note, and discard whatever leaks. Her voice is a dry rasp that cuts through auction noise without ever rising to a shout. Petitioners who open with flattery are shown the stairs before their third adjective; those who bring tidy figures and dry boots usually earn a hearing before noon. Even the tavern grumblers who call her tight-fisted concede that the breakwater mortar has never looked firmer and the harbour watch gets paid on the stroke of Friday.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Council of Nets",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "port-council-nine"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Fenn may hold the gavel, yet she cannot raise wharfage by a single farthing without the floor behind her. The Council of Nets has nine seats, each held by the head of one of Gullwrack's chartered guilds: the Master Salter, the Line-Fishers' Elder, the Chief Boatwright, the Ropemakers' Warden, the Head Cooper, the Smokehouse Factor, the Chandlers' Steward, the Senior Harbour Pilot, and the Kelp-Burners' Foreman. Twice weekly they climb to the timber-raftered Net-Loft above the Salt Exchange, crowding around an octagonal oak table with Fenn's narrow writing-desk wedged at the ninth side. Sessions are loud and redolent of pitch and pickled sprats, as boatwrights demand wider slipways while salters insist every flat yard of shingle belongs to brine-casks.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Alliances turn with the seasons. During the autumn herring glut, salters, coopers, and smokehouse factors vote as an iron bloc to keep curing-salt untaxed and dockside wages steady; when winter gales batter the mole, pilots, ropemakers, and boatwrights rally to push through heavier repair levies. Fenn seldom lectures. She lets the masters wrangle until her half-hour sandglass runs dry, reads back the exact cost of stalling, and calls the roll while tempers stay hot enough to yield a majority.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Levy or Fine",
+     "Rate",
+     "Collector"
+    ],
+    [
+     "Breakwater Anchorage (per 20 ft of keel)",
+     "4 silver marks",
+     "Harbour Pilot's Clerk"
+    ],
+    [
+     "Curing-Salt Tithe (in kind)",
+     "1 barrel in 25",
+     "Salt Exchange Gauger"
+    ],
+    [
+     "Smokehouse Flue Inspection (quarterly)",
+     "6 copper bits",
+     "Net-Ward Bailiff"
+    ],
+    [
+     "Unstamped Herring Cask",
+     "Cask seized + 2 marks",
+     "Cooper's Deputy"
+    ],
+    [
+     "Dumping Ballast Inside the Mole",
+     "15 marks + 3 days' dredging",
+     "Syndic's Court"
+    ],
+    [
+     "Feeding Gulls on the Fish-Slips",
+     "2 copper bits (seldom paid)",
+     "Whoever catches you"
+    ]
+   ],
+   "text": "Anchorage doubles during the ten-day Autumn Herring Fair, when berths are scarce and patience scarcer.",
+   "title": "Posted Harbour Dues & Municipal Levies (Net-Loft Door)",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Travellers may observe Council sessions from the splintered gallery bench so long as they neither cheer nor drop nutshells onto the guild heads below. Carry a cloth dabbed with clove oil if the Kelp-Burners' Foreman has come straight from the kilns.",
+   "title": "From the Gallery Bench",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Smugglers and the Under-Tide",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Any salt port blessed with sea-caves, autumn fog, and an excise board grows a shadow trade as naturally as pilings grow barnacles. Three loose smuggler factions split Gullwrack's night-work by keeping to separate hours and goods. The Cinder-Keels are veteran flat-boatmen who slip into the northern shingle coves on moonless tides, landing untaxed black-peat spirits, tin ingots, and dyestuffs beneath false layers of salted sprats. Closer to the piers work the Salt-Weasels—nimble dockhands, tally-clerks, and net-menders who skim customs-sealed spice tins, swap branded barrel hoops, and circulate forged wharfage receipts past the bailiffs' elbows. Out on the basalt skerries wait the Chalk-Lanterns, a kinship ring of tide-runners and salvage-divers guiding dark skiffs through the kelp beds with shuttered lamps and chalk-daubed oars.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Between these night-traders and the Council lies a practical truce. Fenn knows half the spiced rum poured along the waterfront never met a customs gauger, and she wastes no municipal coin chasing every bolt of contraband lace. Her boundary is plain: tamper with the lanterns on the breakwater, short the curing-salt tithe that pays for stone repairs, or bring armed raiders inside the mole, and the Net-Ward bailiffs arrive before dawn with oak clubs and iron cuffs. Even a brief visitor soon learns the small dockside tells of night-work in motion:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "An overturned lobster creel beside a mooring bollard tells a Cinder-Keel skiff the north cove is clear after midnight ebb.",
+    "Two fresh chalk ticks above a cooper's burn-mark warn friendly loaders not to pry open that particular herring cask.",
+    "A green-glazed shuttered lamp in an attic gable marks a Salt-Weasel clerk buying mislaid cargo manifests.",
+    "A sudden hush of stray dogs and dock-boys along the shingle at dusk means the Chalk-Lanterns have bought an hour of quiet."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Type: Medium humanoid (harbour watch)",
+    "Armour Class: 13 (boiled leather jerkin and tarred wool coat)",
+    "Hit Points: 18 (4d8)",
+    "Speed: 30 ft., swim 20 ft.",
+    "Ability Scores: STR 13, DEX 11, CON 12, INT 10, WIS 12, CHA 10",
+    "Skills: Athletics +3, Insight +3, Perception +3, Seamanship +4",
+    "Attacks: Weighted Boat-Pole (+3 to hit, reach 10 ft., 1d6+1 bludgeoning; target passes a DC 12 Strength check or is pushed or pulled 5 ft.); Oak Belaying Club (+3 to hit, 1d6+1 bludgeoning)",
+    "Traits: Sea-Legs (advantage on checks to keep footing on wet stone or slick decks); Brass Whistle (summons 1d4 nearby bailiffs within 3 rounds)",
+    "Gear: Brass whistle, iron shackles, hooded oil-lamp, waxed tariff book, 1d6 silver marks"
+   ],
+   "rows": [],
+   "text": "Employed by the Council and sworn to the Syndic, Net-Ward bailiffs patrol the quays in pairs. They seldom meddle in tavern brawls unless someone draws steel, lights an open flame near tar-barrels, or cheats the salt-scales.",
+   "title": "Net-Ward Bailiff",
+   "type": "record"
+  }
+ ]
+}

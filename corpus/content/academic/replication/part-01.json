@@ -1,0 +1,401 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "1. Introduction and preregistration",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Priming of soil organic carbon (SOC) decomposition by fresh carbon inputs is widely invoked to explain why deep soil carbon may be less stable than its great age suggests. The idea is simple. Root exudates are energy-rich and easily used, and when they reach subsoil microorganisms that are short of energy, they may stimulate the mineralisation of older, soil-derived carbon. If so, deeper rooting or changes in exudation could drain a store that is otherwise considered slow-cycling. Several lines of evidence support this view, but most of them come from a small number of studies. The incubation protocol that we replicate here was published in 2014 and reported a large positive priming response in a loess subsoil after repeated additions of labelled glucose, used as a stand-in for exudates. The protocol has since been adopted, with modifications, by a number of groups, and its result is often quoted as a reference value.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We think a direct replication is worthwhile for three reasons. First, the original result rests on a single soil and a modest number of replicate columns. Second, incubation studies of this kind are sensitive to details of soil handling that are seldom reported in full, such as drying history and the time allowed between rewetting and the first substrate addition. Third, a preregistered replication with a fixed analysis plan is less open to the flexibility in analysis that can inflate effect sizes in exploratory work. We do not assume that the original finding is wrong. A failure to reproduce it in a different soil, under somewhat different conditions, would be informative mainly about the conditions under which priming can be expected.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The study was preregistered on the Open Soil Registry as OSR-2018-0417 before any soil was collected. The registration specified the hypothesis (that repeated exudate-analogue additions would increase the mineralisation of soil-derived carbon relative to unamended controls), the sampling depth, the number of replicates per treatment, the incubation length, the primary outcome and the statistical test. Where we departed from the registered plan or from the original protocol, we say so in the following sections. The primary outcome was fixed in advance; secondary analyses are labelled as such.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "rep-prereg"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The paper is organised as follows. Section 2 describes the soil and lists the deviations from the original protocol. Section 3 gives the design and defines the priming effect. Section 4 reports the results, and Section 5 discusses them, including the reasons why our result may differ from the original and the limits of what can be concluded from a single replication.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "2. Soils and deviations from the original protocol",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.1 Site and sampling",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The original study used a loess subsoil from a site that was not available to us. We therefore chose a close analogue, a loess-derived soil from Brackwater Ridge, a gently sloping arable and pasture site on a wind-deposited silt mantle. The choice was made on the basis of parent material, texture, depth profile of organic carbon and acidity, all of which were compared with the values reported for the original soil before the registration was filed. The match is close but not exact, and we return to this in the Discussion. Samples were taken from a freshly dug pit face. The layer between 30 and 60 cm was sampled in three adjacent positions along the face and combined, so that all incubation units share one composite sample. Roots visible to the eye were removed by hand. Basic properties of the composite are given in Table 1.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 1. Properties of the Brackwater Ridge subsoil used in the incubation.",
+   "text": "Values are means of three laboratory determinations on the composite sample, measured after sieving. Texture by laser diffraction; pH in 0.01 M CaCl2 (1:2.5 soil to solution).",
+   "items": [],
+   "rows": [
+    [
+     "Property",
+     "Value"
+    ],
+    [
+     "Site",
+     "Brackwater Ridge"
+    ],
+    [
+     "Parent material",
+     "Loess (wind-deposited silt)"
+    ],
+    [
+     "Sampling depth",
+     "30–60 cm"
+    ],
+    [
+     "pH",
+     "5.9"
+    ],
+    [
+     "Clay (%)",
+     "17"
+    ],
+    [
+     "Silt (%)",
+     "71"
+    ],
+    [
+     "Sand (%)",
+     "12"
+    ],
+    [
+     "Organic C (g kg⁻¹)",
+     "4.6"
+    ],
+    [
+     "Total N (g kg⁻¹)",
+     "0.52"
+    ],
+    [
+     "C:N ratio",
+     "8.8"
+    ],
+    [
+     "Bulk density (g cm⁻³)",
+     "1.42"
+    ]
+   ],
+   "facts": [
+    "rep-brackwater"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.2 Soil handling",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The original protocol called for field-moist soil that was kept cool and used soon after collection. We could not follow this. The sampling campaign and the availability of the incubation chambers and the mass spectrometer did not coincide, and the soil had to be stored. We chose to dry it rather than keep it moist, because long storage of moist subsoil at low temperature carries its own risk of changes in the microbial community. Soils were air-dried, sieved to 2 mm and rewetted 7 days before incubation. Air-drying took place in shallow trays at room temperature in a ventilated room and lasted about ten days, until mass was constant. After sieving, the soil was stored in sealed polyethylene bags in the dark until it was needed.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "rep-air-dried"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Rewetting was done by spraying deionised water on thin layers of soil while mixing, to bring the water content to 55% of water-holding capacity. The soil was then packed to the target bulk density in the incubation vessels and kept at the incubation temperature until the first substrate addition. We know that drying and rewetting produce a pulse of carbon dioxide from the mineralisation of material that was made accessible by the treatment, and that they may also change the size and composition of the microbial biomass. The seven-day interval was chosen as a compromise between letting this pulse fade and keeping the delay short enough that the soil remained biologically active. We did not measure microbial biomass before and after drying, and so we cannot say how much of the community was lost.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.3 Summary of deviations",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For transparency we list every departure from the original protocol that we are aware of, whether or not it was registered in advance.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Soil: a loess analogue from a different site rather than the original soil (registered).",
+    "Handling: air-drying, 2 mm sieving and rewetting instead of use of field-moist soil (registered, but the drying duration was not specified).",
+    "Dose: a smaller substrate dose than in the original (not registered; see Section 3).",
+    "Definition of the outcome: an absolute rather than a relative measure of priming (registered; see Section 3).",
+    "Replication: eight replicate vessels per treatment, in place of the original's smaller number (registered).",
+    "Instrument: carbon isotope ratios were measured on a different analyser, calibrated against the same working standards used for the labelled substrate (not registered)."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Some of these departures may matter more than others. We consider the handling history and the dose to be the most likely to influence the outcome, and we discuss them in Section 5. The remaining items are unlikely to affect the result, though we cannot exclude this.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "3. Design",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Two treatments were applied: an unamended control that received water only, and an amended treatment that received 13C-labelled glucose in solution. Each treatment had eight replicate vessels, each holding the equivalent of 50 g of dry soil. Vessels were kept in the dark at 15 °C in a temperature-controlled room, and the water content was checked by mass every week and corrected as needed. Carbon dioxide was collected from the headspace at fixed intervals by flushing the vessels with carbon-dioxide-free air through a closed loop and trapping the gas for analysis. The total amount was measured by infrared gas analysis, and its isotopic composition by isotope-ratio mass spectrometry.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The original study applied a larger dose. We were able to buy only a limited amount of labelled glucose, which was not enough for the registered number of replicates at the original dose, and we judged that reducing the replication would be a worse choice than reducing the dose. We therefore used three pulses of 20 µg C g⁻¹ because of limited labelled glucose, applied at days 1, 20 and 40 of the incubation. Each addition was delivered as a small volume of solution, and the same volume of water was added to the controls. We recognise that a lower dose may produce a smaller response, and that this is a real weakness of the replication as a test of the original claim. We return to it below.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "rep-dose-20"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The source of the carbon dioxide was separated with a two-pool isotopic mixing model. Carbon dioxide derived from the substrate has a known, strongly enriched signature, while soil-derived carbon dioxide has a signature close to natural abundance. The substrate-derived fraction was calculated for each collection and each vessel, and the soil-derived flux was found by subtraction from the total. Cumulative values were obtained by integrating over the sampling intervals with the trapezoid rule.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The original study expressed priming as a percentage change relative to the control. Here the priming effect is defined as absolute excess soil-derived C (mg C kg⁻¹) over 60 days, that is, the cumulative soil-derived carbon released from the amended vessels minus the cumulative carbon released from the controls over the same period. This differs from the original, which was relative. We preferred the absolute form because a percentage becomes unstable when the control flux is small, as it is in a subsoil with little organic carbon, and because the absolute value is easier to compare with the size of the added dose. To allow comparison, we also report the relative value, calculated as the absolute excess divided by the cumulative control release. The primary test was a two-sided Welch t-test of the absolute excess against zero, with the significance level set at 0.05.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "rep-priming-def"
+   ]
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "4. Results",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.1 Priming of soil-derived carbon",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "All vessels completed the 60-day incubation, and no replicate was excluded. The recovery of the added label, calculated as the sum of label found in the respired carbon dioxide and the label remaining in the soil, was close to complete in both the first and later pulses, which gives us confidence in the isotopic partitioning. Most of the added glucose carbon was respired within a few days of each pulse, and the substrate-derived flux returned to a low level well before the next addition.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The primary result is given in Table 2. The amended vessels did not release more soil-derived carbon than the controls. The estimate of the effect is slightly negative in both absolute and relative terms, and the test does not allow us to distinguish it from zero. The confidence interval is wide enough to include small positive effects, and we therefore make no claim that priming is absent. We claim only that it was not detected at this dose, in this soil and with this handling history.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 2. Priming effect of three glucose pulses on soil-derived carbon over 60 days.",
+   "text": "Absolute effect is the cumulative soil-derived C released from amended vessels minus that from controls. Relative effect is the absolute effect as a percentage of the cumulative control release. Test: two-sided Welch t-test against zero.",
+   "items": [],
+   "rows": [
+    [
+     "Measure",
+     "Estimate",
+     "Significance",
+     "Replicates per treatment"
+    ],
+    [
+     "Absolute priming (mg C kg⁻¹)",
+     "−0.8",
+     "Not significant",
+     "8"
+    ],
+    [
+     "Relative priming (%)",
+     "−3",
+     "Not significant",
+     "8"
+    ]
+   ],
+   "facts": [
+    "rep-priming-null"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Secondary analyses agreed with the primary one. When the three pulses were examined separately, none showed a positive excess, and there was no sign of a trend over time, either toward stronger priming after repeated additions or toward weaker priming. Because the sampling intervals were the same for both treatments, a difference in the length of the collection windows cannot explain this. We also checked whether the variation among replicates was related to the position of the vessels in the incubation room, and found no relation.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.2 Respiration of the unamended controls",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The time course of respiration in the controls is shown in Figure 2. The controls are the more informative treatment for judging the state of the soil, because their flux is not affected by the added substrate. The curve does not start at a steady level. It begins high, falls quickly and then settles to a low and nearly constant rate for the rest of the incubation. The size of the early decline can be read only from the figure, since we did not register a separate test for it and it is not part of the primary analysis. The shape is what would be expected if a flush linked to rewetting was still present at the start of the incubation, despite the seven-day interval between rewetting and the first measurement.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Figure 2. Respiration of the unamended control vessels over the 60-day incubation (mean ± standard error, n = 8).",
+   "text": "A single line chart with a white background. The horizontal axis is time in days, running from 0 to 60 with ticks every 10 days. The vertical axis is control CO2-C respiration rate in µg C per g soil per day, running from 0 to 20 with ticks every 5. Plot one dark line with small filled circle markers and thin vertical error bars at days 1, 3, 5, 7, 10, 15, 20, 30, 40, 50 and 60. Approximate values: day 1 about 18.0, day 3 about 14.5, day 5 about 10.5, day 7 about 8.5, day 10 about 7.0, then a nearly flat tail slowly easing from about 6.5 at day 15 to about 5.5 at day 60. The error bars are largest at day 1 (about ±1.2) and very small later. Add a thin dashed vertical guide line at day 10 and a light horizontal bracket or arrow on the left side connecting the day 1 level to the day 10 level, with the annotation text indicating a 61% decline between them. Shade the region from day 0 to day 10 in very light grey and label it as the rewetting flush fading. No gridlines other than light ones, no legend needed as there is only one series.",
+   "items": [
+    "Time (days)",
+    "Control respiration (µg C g⁻¹ d⁻¹)",
+    "0",
+    "10",
+    "20",
+    "30",
+    "40",
+    "50",
+    "60",
+    "−61% (day 1 to day 10)",
+    "Rewetting flush fading"
+   ],
+   "rows": [],
+   "facts": [
+    "rep-rewet-flush"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "After the first ten days the control rate varied little, and the ordering of the replicate vessels stayed much the same. We therefore regard the later part of the incubation as a reasonable baseline against which to compare the amended vessels, although the earlier part, in which the control flux was changing quickly, is a less secure baseline. Any difference between the treatments in the speed at which the flush faded would appear in our data as apparent priming or apparent suppression, and we cannot separate the two with the present design.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "5. Discussion",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "In this preregistered replication we found no evidence of priming of soil-derived carbon by repeated additions of labelled glucose to a loess subsoil. The estimate is close to zero and slightly negative, and it is not significant. This does not match the large positive response reported in the original study. It does not by itself show that the original result was spurious, because our experiment differed from it in several ways. We offer two explanations that we consider the most plausible, and we stress that our design was not built to tell them apart.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The first explanation is that air-drying and rewetting depleted the labile pool. Priming is often thought to depend on a supply of readily available organic matter, or on microorganisms that can respond rapidly to a new energy source, and both may be reduced by drying. The control respiration in Figure 2 suggests that a considerable part of the easily mineralised carbon was respired in the first days of the incubation, before most of the substrate had been added. If the soil had already lost the carbon that could be primed, there would be little left for the added glucose to release. This explanation fits our data, but it is an inference from the shape of the control curve and not a tested result. A field-moist comparison, run in parallel with the same soil, would be the obvious way to test it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The second explanation is the lower dose. A smaller addition gives microorganisms less stimulus to produce the enzymes that attack older organic matter, and the response of priming to dose is not always linear. Our dose may have been below a threshold at which a response appears, or the same dose delivered in fewer, larger pulses might have had a different effect. Because the dose and the handling were changed together, we cannot say how much each contributed. Other possible causes include differences between the two soils that were not captured in our comparison of parent material and texture, such as mineral surface properties or the history of land use, and differences in the microbial community.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Several limits apply. The study used one soil, one depth interval, one temperature and one substrate. Glucose is a convenient tracer, but it is not a faithful copy of the mixture of sugars, organic acids and amino compounds that roots release. The replicates were vessels filled from one composite sample, so they do not represent variation across the landscape. With eight vessels per treatment, the power to detect a small positive effect was limited, and the confidence interval should be read with this in mind.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We think the main value of this work lies in showing how far the outcome of a priming experiment may depend on handling and dose, details that are often treated as secondary. We suggest that future studies of subsoil priming report drying history, the time between rewetting and the first addition, and the control respiration curve, and that they test dose in a graded design with field-moist soil. We have deposited the raw respiration and isotope data with the registration, so that others can reanalyse them, including with the relative definition used in the original.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

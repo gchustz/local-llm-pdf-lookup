@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="Helvetica, Arial, sans-serif"><defs><linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b98a58"/><stop offset="1" stop-color="#8a5f38"/></linearGradient><linearGradient id="cedar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8763f"/><stop offset="1" stop-color="#9a4f28"/></linearGradient><linearGradient id="pale" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1deb8"/><stop offset="1" stop-color="#d8bd8a"/></linearGradient><radialGradient id="brass" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#fff0a0"/><stop offset="1" stop-color="#a77a1c"/></radialGradient><linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+<rect width="800" height="700" fill="#3b2616"/>
+<!-- cabinet interior -->
+<rect x="40" y="30" width="720" height="640" fill="url(#wall)"/>
+<rect x="40" y="30" width="60" height="640" fill="#6e4726"/>
+<rect x="700" y="30" width="60" height="640" fill="#7a5130"/>
+<!-- upper back rail -->
+<rect x="100" y="30" width="600" height="80" fill="#a97444"/>
+<g stroke="#8a5d33" stroke-width="1.5" fill="none"><path d="M100 50H700M100 70H700M100 92H700"/></g>
+<rect x="100" y="104" width="600" height="14" fill="url(#sh)"/>
+<rect x="300" y="45" width="200" height="40" rx="3" fill="#6a3d1c"/>
+<rect x="300" y="45" width="200" height="40" rx="3" fill="none" stroke="#4a2a12" stroke-width="2"/>
+<text x="400" y="73" text-anchor="middle" font-size="24" font-weight="bold" fill="#2c1608">H&amp;D 2024</text>
+<!-- shelf with pins -->
+<rect x="100" y="190" width="600" height="18" fill="#c99a62"/>
+<rect x="100" y="208" width="600" height="8" fill="#6e4726"/>
+<rect x="100" y="216" width="600" height="30" fill="url(#sh)"/>
+<g fill="#4a2a12"><circle cx="130" cy="260" r="7"/><circle cx="670" cy="260" r="7"/><circle cx="130" cy="150" r="7"/><circle cx="670" cy="150" r="7"/></g>
+<g><rect x="118" y="196" width="26" height="10" fill="url(#brass)"/><rect x="656" y="196" width="26" height="10" fill="url(#brass)"/>
+<circle cx="130" cy="210" r="6" fill="url(#brass)"/><circle cx="670" cy="210" r="6" fill="url(#brass)"/></g>
+<!-- runners -->
+<rect x="100" y="440" width="40" height="150" fill="#8d5f34"/><rect x="660" y="440" width="40" height="150" fill="#8d5f34"/>
+<rect x="104" y="470" width="30" height="14" fill="#d2a96c"/><rect x="666" y="470" width="30" height="14" fill="#d2a96c"/>
+<!-- drawer box -->
+<rect x="130" y="400" width="540" height="200" fill="url(#pale)" stroke="#8a6a3a" stroke-width="2"/>
+<rect x="130" y="580" width="540" height="20" fill="#b99a64"/>
+<g stroke="#b59a68" stroke-width="1" fill="none"><path d="M140 560H660M140 545H660M140 575H660"/></g>
+<!-- cedar tray inside -->
+<path d="M155 412H645V545H155Z" fill="url(#cedar)"/>
+<g stroke="#7e3e1c" stroke-width="2"><path d="M155 440H645M155 480H645M155 515H645"/></g>
+<g stroke="#e3a06a" stroke-width="1"><path d="M155 427H645M155 465H645M155 500H645"/></g>
+<path d="M155 412H645V440H155Z" fill="#000" opacity=".3"/>
+<g fill="#7e3e1c" opacity=".7"><rect x="330" y="412" width="6" height="133"/><rect x="480" y="412" width="6" height="133"/></g>
+<!-- cutlery -->
+<g><rect x="190" y="470" width="130" height="9" rx="4" fill="#cfd3d6"/><ellipse cx="335" cy="474" rx="22" ry="9" fill="#e5e8ea"/>
+<rect x="350" y="500" width="110" height="8" rx="4" fill="#bfc4c8"/><ellipse cx="472" cy="504" rx="18" ry="8" fill="#e5e8ea"/>
+<rect x="510" y="460" width="100" height="8" rx="4" fill="#cfd3d6"/></g>
+<!-- dovetails -->
+<g fill="#e8d3a6" stroke="#8a6a3a" stroke-width="1.5"><path d="M130 400h40l-8 28h-32zM130 456h40l-8 28h-32zM130 512h40l-8 28h-32z"/><path d="M670 400h-40l8 28h32zM670 456h-40l8 28h32zM670 512h-40l8 28h32z"/></g>
+<g fill="#a98a56"><path d="M170 428h-8l8-28zM170 484h-8l8-28zM170 540h-8l8-28z"/></g>
+<!-- labels -->
+<g font-size="17" fill="#fff"><rect x="50" y="615" width="270" height="30" rx="4" fill="#2b1a0e"/><text x="60" y="636">Cedar-lined cutlery tray</text>
+<rect x="330" y="340" width="300" height="30" rx="4" fill="#2b1a0e"/><text x="340" y="361">Hand-cut half-blind dovetails</text>
+<rect x="480" y="125" width="270" height="30" rx="4" fill="#2b1a0e"/><text x="490" y="146">H&amp;D 2024 workshop brand</text></g>
+<g stroke="#fff" stroke-width="2" fill="none"><path d="M200 615L230 520"/><path d="M400 370L165 440"/><path d="M560 125L480 82"/></g>
+</svg>

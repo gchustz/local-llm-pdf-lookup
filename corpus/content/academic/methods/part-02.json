@@ -1,0 +1,240 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "4. Worked example: Varnmoor reanalysis",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For an example in which the correction for air in the jar is appreciable we have taken the spring series of the 2014 Varnmoor incubation. The soil was a sandy loam from the upper 10 cm of the grass ley at Lower Varnmoor. Field-moist soil equivalent to 80 g oven-dry soil was weighed into each of twelve wide-mouthed jars. Six received glucose in water at the rate of 400 µg C g⁻¹ dry soil and six received the same volume of water. The glucose was made up from two stocks to give a nominal enrichment of 2 atom % ¹³C. The jars stood in the dark at 18 °C.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The useful feature of the Varnmoor material for our purpose is that the gas analyses have been kept in order of withdrawal, including the analyses made immediately after fitting the lids. There is some temptation to discard the latter as room air determinations. In fact the CO₂ mole fraction on fitting the lid varied by nearly a factor of two across the series, in part owing to the time taken to seat the rubber ring on the older lids.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We took the difference in the amounts of CO₂-C present at the end and beginning of a closure, adding back the carbon removed in intermediate samples. For a jar of free volume V, with withdrawals of volume vᵢ replaced by an equal volume of air, the calculation in mol C is",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "(12)",
+   "text": "q=\\frac{p}{RT}\\left[V(c_n-c_0)+\\sum_{i=1}^{n-1}v_i(c_i-c_{\\mathrm{air},i})\\right].",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Here c is a dry gas mole fraction, expressed as a fraction throughout (12), and p is the dry gas pressure. The subscripts 0 and n refer to observations within a closure. Substitution of cx for c in each term gives q₁₃, where x is the corresponding atom fraction. Thus the composition to enter in the mixing equation is q₁₃/q. We used the volume written on the individual lid card, less the volume of water and solids in the jar. Use of the nominal jar capacity would have increased the carbon yield by about 8%.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A graphical check on this calculation is possible for the longer closures. In Fig. 4 the abscissa has been expanded by a factor of 10³ for convenience in plotting. For the small withdrawals used here the points can be fitted quite well by the straight line",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "(13)",
+   "text": "\\delta_i=\\delta_r+c_0(\\delta_0-\\delta_r)\\frac{1}{c_i},",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "where δᵣ denotes the composition of the respired carbon. We have included the first point in the fit. It has considerable leverage, as can be seen by covering it with a slip of paper and trying to draw the line through the remaining points. For the enriched jars we retain the atom fraction calculation even for this check, since the approximation implicit in writing (13) in δ units becomes less satisfactory with enrichment.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Figure 4. Keeling plot for Varnmoor water control C3, day 4. Open circles give successive gas withdrawals during a single closure. The broken portion of the fitted line is an extrapolation.",
+   "text": "Draw a black and white scatter plot with a horizontal axis from 0 to 2.5 and a vertical axis from −30 to −5. Place open circles at (2.24, −8.8), (1.63, −13.9), (1.16, −17.4), (0.82, −20.4) and (0.61, −22.0). Draw a fine least-squares line rising by approximately 8.06 vertical units per horizontal unit, solid over the observations and dashed back to the ordinate. Mark its meeting with the ordinate by a small solid square. Set the intercept annotation in the lower left of the plotting field, with a short horizontal leader to the square. Keep the annotation clear of the dashed line. Use outward ticks and no grid.",
+   "items": [
+    "δ¹³C of headspace CO₂ (‰)",
+    "10³/c (c in µmol mol⁻¹)",
+    "0",
+    "0.5",
+    "1.0",
+    "1.5",
+    "2.0",
+    "2.5",
+    "−30",
+    "−25",
+    "−20",
+    "−15",
+    "−10",
+    "−5",
+    "Intercept = −26.9‰"
+   ],
+   "rows": [],
+   "facts": [
+    "meth-keeling-intercept"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For the soil end-member we pooled the control estimates with weights proportional to the amount of carbon evolved and used the resulting single value throughout the incubation. For glucose we applied the fractionation correction to the measured stock mixture before calculating the substrate fraction f. As an indication of scale, one amended jar gave q₁₃/q = 0.01632. With effective end-members of 0.01089 and 0.01994 the calculation for this closure reads",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "(14)",
+   "text": "f=\\frac{0.01632-0.01089}{0.01994-0.01089}=0.600,\\qquad q_{\\mathrm{soil}}=0.400q.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We divided each yield by the duration of closure and integrated the resulting rates by trapezoids, first for each jar separately. Let A and B denote the mean integrated soil carbon yields in the glucose and water series respectively. The entry in the last column of Table 3 was calculated as 100(A − B)/B. The denominator is easily confused with the total yield of the glucose series when the two series are set out side by side on a worksheet.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 3. Varnmoor 2014. Headspace observations and cumulative soil-derived CO₂-C yields in the reanalysis. Yields are expressed per g oven-dry soil.",
+   "text": "Day zero denotes application of the solutions. The limits in parentheses are the 2.5 and 97.5 percentiles of 20 000 Monte Carlo estimates. Yields have been rounded after calculation of the treatment contrast.",
+   "items": [],
+   "rows": [
+    [
+     "Headspace sampling days",
+     "Glucose, A (µg C g⁻¹)",
+     "Water, B (µg C g⁻¹)",
+     "Priming (95% CI)"
+    ],
+    [
+     "0, 1, 2, 4, 7, 14 and 21",
+     "152.0",
+     "116.0",
+     "+31% (18–44%)"
+    ]
+   ],
+   "facts": [
+    "meth-headspace-schedule",
+    "meth-priming-31"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "In each Monte Carlo trial we resampled whole jar histories within treatment. The water jars selected in a trial supplied both B and the estimate of the soil end-member for that trial. A single draw for the fractionation factor served all glucose jars made up from the stock mixture. Drawing this quantity afresh for every closure gave a deceptively smooth cumulative curve, particularly over the closely spaced observations early in the incubation.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "5. Recommendations",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The following checklist is arranged roughly in the order in which decisions have to be made at the bench. A useful preliminary exercise is to work one imaginary jar through to the last column of Table 3 using the headings on the proposed recording sheet. We have several times discovered in this way that a quantity readily available on the day of filling would have to be guessed at the time of calculation.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Before adding the label",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Allow at least 5 replicate jars per treatment, including the water treatment. Count independently filled jars here. Duplicate injections from the same gas vial give a useful measure of analytical precision but contribute only one observation to the estimate of variation among jars.",
+    "Distribute the soil in several passes round the set of jars, reversing the order on alternate passes. Allocate treatments after filling and retain the filling order on the bench sheet. A small progressive loss of water from the mixing tray is quite difficult to detect subsequently from the jar weights alone.",
+    "Choose the enrichment by calculating the expected displacement of the gas composition at the smallest substrate contribution of interest. For a contribution fₘᵢₙ the displacement in atom fraction is fₘᵢₙ|xₛ − xᵦ|. Compare this quantity with the standard deviation obtained by carrying a gas standard through the entire sampling procedure.",
+    "Measure the soil respiratory end-member at least once under the moisture and temperature conditions of the experiment. Allow enough time for a measurable increment above the initial CO₂ concentration. The calculation given here assumes that this end-member remains constant over the incubation.",
+    "Keep a portion of the diluted substrate solution for isotope analysis. Record the carbon concentrations of both stocks and the masses of solution mixed. A dilution made up by weight from solutions of unequal strength requires a carbon balance even when the weighing is exact."
+   ],
+   "rows": [],
+   "facts": [
+    "meth-replicates-5"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "At each closure",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Identify lid and jar separately if lids are interchanged. Determine the capacity with the stopper and any projecting fittings in place. A convenient time to measure the volume occupied by a long sampling tube is when the apparatus is first assembled.",
+    "Take an initial gas sample from each jar and enter the actual clock time of both initial and final withdrawals. During a busy round it is worth having a second column for the time at which the lid was fitted. This permits a check on the length of the unsampled interval.",
+    "Enter the volume withdrawn, including gas used to rinse the syringe, and identify the gas admitted in its place. Where room air is used for replacement, fill a reference vial near the inlet at the height of the jars. Keep this vial with the samples from that round.",
+    "Plot concentration against elapsed time while a further closure can still be made. Examine curvature in the fastest jars first. Shortening all closures to suit these jars may leave very little concentration difference for partitioning in the controls."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Calculation and reporting",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Write down the direction of the isotope ratio used to define the fractionation factor. Give the value applied, its uncertainty and the material on which it was determined. As a check, set the factor equal to unity and verify that the uncorrected mixing equation is recovered.",
+    "Retain estimates of f outside the unit interval in the first listing. Mark them on a plot of f against carbon yield. A scatter of such values at very low yield calls for examination of the initial gas subtraction. A whole batch displaced in the same direction warrants a check of the stock calculation.",
+    "Distinguish quantities shared by a batch from quantities measured on individual vials when drawing random errors. Save the random number seed, the number of trials and the rule used for the interval limits. Repeat the calculation with a second seed to establish how many digits of the limits are worth printing.",
+    "Give the two cumulative soil carbon yields alongside their relative difference. Where the control yield is small, also give the interval for A − B in mass units. Readers can then judge the size of the additional carbon loss even when the upper tail of the distribution of the percentage is very long."
+   ],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

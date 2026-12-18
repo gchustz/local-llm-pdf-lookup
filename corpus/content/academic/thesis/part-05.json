@@ -1,0 +1,555 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Chapter 4: Revisiting Varga-Holt and Okafor-Lindqvist (2017)",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.1 Returning to an early publication",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "There is an awkwardness peculiar to the final year of a doctorate when one realises that one's own first-year paper rests on a fragile assumption. In September 2017, Soren Okafor-Lindqvist and I published a short methods-and-results article in the Journal of Subsurface Pedology (Varga-Holt and Okafor-Lindqvist, 2017) proposing a low-cost natural-abundance isotope partitioning protocol for deep subsoil incubations. Our central empirical demonstration used gleyed Btg subsoil (65–85 cm depth) from Plot B4 of the Brackmere Catchment, amended with a modest pulse of C4-derived cellobiose (δ¹³C = −15.40‰). Partitioning respired CO₂ over 28 days with a single Day 1 soil end-member, we reported a cumulative priming effect of +31% (95% CI 19 to 43%, p = 0.004) and concluded that even small inputs of soluble disaccharide could substantially accelerate the turnover of deep mineral-associated carbon. In the closing methods section of that paper, we also offered practical bench guidance for other laboratories adopting the assay, advising that four replicate incubation jars per treatment provided an adequate balance between headspace throughput and statistical precision.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "For nearly two years I treated that paper as settled ground—the methodological scaffold on which the rest of this thesis was supposed to sit. That comfort eroded abruptly in the autumn of 2019 once the unamended drift experiments presented in Chapter 3 came off the Lindner CRS-400 cavity-ring spectrometer. Those runs established that respired CO₂ from unamended Brackmere subsoil does not hold a constant δ¹³C signature over a month-long incubation; instead, it shifts monotonically toward more ¹³C-depleted values by nearly three per mille over four weeks as early respiration of relatively enriched microbial-residue pools yields to slower mineralisation of depleted, mineral-protected substrates. Because our 2017 assay deliberately relied on a narrow natural-abundance isotopic contrast—only 10.44‰ between the Day 1 soil baseline (−25.84‰) and the C4 cellobiose tracer (−15.40‰)—even a modest downward shift in the native end-member would systematically inflate the calculated soil-derived fraction.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "When I brought the Chapter 3 drift curves to Soren Okafor-Lindqvist over coffee in the Kestrel Downs Soils Wing in November 2019, neither of us was eager to dismantle a paper that had already been cited in seven subsequent subsoil incubation studies, including the comparative synthesis by Tarroway, Szabo, and Krenn (2018). Yet leaving the 2017 figures unexamined would have made the second half of this thesis intellectually dishonest. If the end-member drift documented in Chapter 3 was already occurring inside our 2016–2017 Brackmere jars, then our published priming estimate was confounded by an analytical artefact of our own making, and our sample-size guidance had ignored the largest source of experimental variance. The goal of this chapter is therefore candid self-revision: to recover the raw 2016–2017 instrument archive, test whether the original control jars exhibited the same isotopic drift found in Chapter 3, derive and apply a drift-corrected partitioning equation, re-estimate the 2017 Brackmere priming effect with full error propagation, and replace our earlier experimental design recommendation with one grounded in the true variance structure of subsoil isotope partitioning.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Opening one's own three-year-old laboratory binder is a humbling exercise in forensic archaeology. Binder KD-16-04 had been boxed in the Kestrel Downs basement archive alongside the 2016 cold-room logsheets and a labelled thumb drive containing raw .csv chromatogram exports from the CRS-400. My 2016 handwriting was far neater than it is now, and the summary spreadsheets were meticulously formatted—yet tucked in pencil along the right-hand margin of the Day 21 injection sheet was a half-erased note I had completely forgotten writing: \"ctrl jars 2 & 4 reading ~2.5‰ lighter than Day 1—septum bleed? check later.\" I never did check later, because our 2017 analysis script read only the Day 1 control column and used subsequent control-jar headspace pulls solely for total CO₂ concentration. Seeing that forgotten margin note felt less like discovering a hidden error than like catching my younger self looking directly past the most interesting signal in the room.",
+   "title": "Box 4.1: On auditing one's own bench books",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.2 Reconstructing the 2016–2017 Brackmere incubation archive",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Before any mathematical reanalysis could be trusted, I had to verify that the archived 2016–2017 isotope files were complete, properly calibrated, and free of the gas-tightness problems my 2016 margin note had casually suspected. The original Brackmere Catchment experiment (Plot B4, Fenwick Shire; 54°18′ N, 1°42′ W) used composited subsoil collected from the 65–85 cm Btg horizon of a poorly drained silty clay loam developed over glacial till. Basic characterisation carried out in October 2016 recorded a CaCl₂ pH of 6.2, clay content of 34%, total organic carbon of 7.4 mg C g⁻¹ dry soil, total nitrogen of 0.68 mg N g⁻¹ (C:N ratio 10.9), and inorganic carbonate content below the 0.05 mg C g⁻¹ acid-fumigation detection limit. Soil was gently crumbled through a 4 mm sieve at field moisture (21.4% gravimetric water content), stored at 4 °C for eleven days, and weighed into 500 mL borosilicate jars (80.0 g dry-equivalent soil per jar) fitted with twin-port butyl septa.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The full 2016 incubation comprised sixteen jars arranged across four groups of four replicates: unamended controls receiving 2.0 mL of deionised water; a low-rate pilot amendment (20 µg C g⁻¹) omitted from the main 2017 text; the primary cellobiose treatment receiving 80.0 µg C g⁻¹ soil (roughly 1.1% of native organic carbon) as hydrolysed C4 sorghum-pith cellobiose mixed with trace analytical phosphate buffer (bulk δ¹³C = −15.40 ± 0.06‰, n = 6 elemental analyser combustion checks); and four autoclaved blank jars incubated empty to monitor headspace leakage. All jars were maintained at 15.0 ± 0.3 °C in the dark inside Chamber 2 of the Kestrel Downs Soils Wing and flushed with CO₂-free synthetic air after each headspace measurement on Days 1, 3, 7, 14, 21, and 28. Crucially, although the 2017 paper reported only the Day 1 control-jar δ¹³C mean (−25.84‰) as a fixed end-member, the CRS-400 autosampler had recorded both CO₂ concentration and δ¹³C for every control jar at all six sampling days. Those later isotope columns had simply been left unexported in the supplementary workbook as \"routine instrument drift checks.\"",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "With the assistance of senior technician Callum Reid-Pemberton, I re-imported the raw spectral peak files from the archived thumb drive and re-applied the two-point reference-gas calibration logged in the 2016 instrument book. Every analytical sequence began and ended with bracketed injections of two certified working cylinders, allowing an explicit check of whether spectrometer baseline drift could account for the downward trend in control-jar δ¹³C. Across all six sampling campaigns between 14 November and 12 December 2016, the calibration offset never exceeded 0.08‰, and the four autoclaved blank jars exhibited CO₂ leakage rates below 0.14% d⁻¹ with no detectable intrusion of ambient laboratory air (δ¹³C ≈ −9.8‰), which would in any case have pulled control headspace toward heavier rather than lighter values. The recovered control-jar time series is summarised in Table 4.1 alongside the independent Chapter 3 drift benchmark measured three years later on freshly cored Brackmere Plot B4 subsoil.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Sampling day",
+     "Control efflux (µg C g⁻¹ d⁻¹)",
+     "Control δ¹³C-CO₂ (‰, mean ± SD)",
+     "Cumulative Δδ¹³C vs. Day 1 (‰)",
+     "Ch. 3 benchmark Δδ¹³C (‰)",
+     "2017 archived status"
+    ],
+    [
+     "Day 1",
+     "4.6 ± 0.4",
+     "−25.84 ± 0.31",
+     "0.00",
+     "0.00",
+     "Used as static end-member"
+    ],
+    [
+     "Day 3",
+     "4.1 ± 0.3",
+     "−26.58 ± 0.36",
+     "−0.74",
+     "−0.69",
+     "Logged; omitted from 2017 model"
+    ],
+    [
+     "Day 7",
+     "3.4 ± 0.3",
+     "−27.56 ± 0.41",
+     "−1.72",
+     "−1.58",
+     "Logged; omitted from 2017 model"
+    ],
+    [
+     "Day 14",
+     "2.9 ± 0.2",
+     "−28.28 ± 0.44",
+     "−2.44",
+     "−2.31",
+     "Logged; omitted from 2017 model"
+    ],
+    [
+     "Day 21",
+     "2.7 ± 0.2",
+     "−28.64 ± 0.47",
+     "−2.80",
+     "−2.66",
+     "Logged; margin-flagged in bench book"
+    ],
+    [
+     "Day 28",
+     "2.6 ± 0.2",
+     "−28.86 ± 0.43",
+     "−3.02",
+     "−2.84",
+     "Logged; omitted from 2017 model"
+    ]
+   ],
+   "text": "Control efflux represents the mean daily CO₂-C mineralisation rate over the preceding interval (Days 0–1, 1–3, 3–7, 7–14, 14–21, and 21–28), yielding a cumulative 28-day control efflux of 83.8 ± 6.4 µg C g⁻¹. Chapter 3 benchmark Δδ¹³C values come from the independent 2019 unamended Plot B4 incubation (Table 3.2, n = 6 jars) incubated under identical temperature and moisture conditions.",
+   "title": "Table 4.1. Recovered control-jar respired CO₂ δ¹³C anchor values and signal diagnostics from the archived 2016–2017 Brackmere Catchment incubation (Plot B4, 65–85 cm Btg horizon; n = 4 control jars), compared with the independent Chapter 3 drift benchmark.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Working reference gases for the 2016–2017 CRS-400 runs were cylinder Kestrel-Low (certified δ¹³C = −29.10 ± 0.04‰ at 410 ppm CO₂) and cylinder Kestrel-High (certified δ¹³C = −8.42 ± 0.05‰ at 1,850 ppm CO₂). Re-checking the 2016 linear calibration slopes against the 2019 inter-laboratory cross-calibration confirmed an upper bound of 0.08‰ on instrument baseline drift across the 28-day campaign, ruling out analyser instability as a driver of the −3.02‰ trajectory in Table 4.1.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The correspondence in Table 4.1 is striking and, in retrospect, impossible to dismiss. Between Day 1 and Day 28, the archived 2016 control jars shifted by −3.02‰, tracking the independent 2019 Chapter 3 benchmark (−2.84‰) within 0.18‰ at every single sampling interval. Equally telling is the shape of the trajectory: more than half of the total isotopic depletion (−1.72‰) occurred within the first seven days, after which the curve flattened smoothly toward an asymptote near −28.9‰. The between-jar standard deviation of control δ¹³C also widened slightly from 0.31‰ on Day 1 to 0.47‰ on Day 21, reflecting minor core-scale heterogeneity in subsoil aggregate structure rather than a single rogue vessel. Even jar 4—one of the two vessels pencilled into my 2016 margin note—remained within 1.3 standard deviations of the Day 21 control mean once all four jars were plotted together. The drift was real, reproducible across sampling years, and sitting right inside our original dataset.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.3 Replacing the static mixing model with a time-varying soil end-member",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To see how severely a three-per-mille end-member shift distorts a natural-abundance priming calculation, it helps to set the 2017 equations directly beside the revised formulation. In Varga-Holt and Okafor-Lindqvist (2017), we calculated the fraction of total respired CO₂ originating from native soil organic matter at each sampling occasion t_k (k = 1, ..., 6) using the standard two-pool mass-balance equation with a fixed soil baseline:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "f_{\\mathrm{soil}}^{\\mathrm{stat}}(t_k) = \\frac{\\delta^{13}\\mathrm{C}_{\\mathrm{sub}} - \\delta^{13}\\mathrm{C}_{\\mathrm{mix}}(t_k)}{\\delta^{13}\\mathrm{C}_{\\mathrm{sub}} - \\delta^{13}\\mathrm{C}_{\\mathrm{soil}}(t_1)}",
+   "title": "(4.1)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "where δ¹³C_sub = −15.40‰ is the bulk signature of the added cellobiose, δ¹³C_mix(t_k) is the measured signature of headspace CO₂ in an amended jar at day t_k, and δ¹³C_soil(t_1) = −25.84‰ is the mean Day 1 control-jar signature held frozen for the entire incubation. Cumulative relative priming over the 28-day assay was then obtained by summing soil-derived carbon fluxes across all K = 6 measurement intervals and expressing the excess over cumulative unamended control respiration as a percentage:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "P_{\\mathrm{cum}} = \\frac{\\sum_{k=1}^{K} R_{\\mathrm{tot},k}\\, f_{\\mathrm{soil},k} - \\sum_{k=1}^{K} R_{\\mathrm{ctrl},k}}{\\sum_{k=1}^{K} R_{\\mathrm{ctrl},k}} \\times 100\\%",
+   "title": "(4.2)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Inspection of Eq. 4.1 immediately reveals the structural vulnerability of a low-contrast design. Because δ¹³C_sub (−15.40‰) is isotopically heavier than native soil respiration, holding the denominator fixed at δ¹³C_sub − δ¹³C_soil(t_1) = 10.44‰ when the true native end-member has drifted downward to −28.5‰ underestimates the denominator by more than 2.6‰—roughly a quarter of its true magnitude. Every downward shift in native δ¹³C_soil that is left out of the denominator artificially inflates f_soil, reassigning CO₂ that actually came from the added cellobiose into the native soil column and manufacturing positive priming out of thin air.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "th-drift-correction-eq"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "To eliminate this structural bias without imposing an arbitrary parametric curve on six unevenly spaced sampling dates, Eq. 4.3 replaces the constant baseline with a time-varying, linearly interpolated soil end-member constructed directly between consecutive control-jar anchor measurements across each incubation interval:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\\delta^{13}\\mathrm{C}_{\\mathrm{soil}}(t) = \\delta^{13}\\mathrm{C}_{\\mathrm{soil}}(t_k) + \\frac{t - t_k}{t_{k+1} - t_k}\\left[\\delta^{13}\\mathrm{C}_{\\mathrm{soil}}(t_{k+1}) - \\delta^{13}\\mathrm{C}_{\\mathrm{soil}}(t_k)\\right], \\qquad f_{\\mathrm{soil}}(t) = \\frac{\\delta^{13}\\mathrm{C}_{\\mathrm{sub}} - \\delta^{13}\\mathrm{C}_{\\mathrm{mix}}(t)}{\\delta^{13}\\mathrm{C}_{\\mathrm{sub}} - \\delta^{13}\\mathrm{C}_{\\mathrm{soil}}(t)}",
+   "title": "(4.3)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "For each headspace accumulation interval [t_{k-1}, t_k], the model evaluates δ¹³C_soil(t) at the flux-weighted midpoint of the interval (and sets δ¹³C_soil equal to the Day 1 anchor over the initial 0–1 day window before the first flush). I tested two alternative smoothing choices before committing to Eq. 4.3: a three-parameter exponential decay fitted by nonlinear least squares to the six control anchors, and a natural cubic spline. The cubic spline exhibited a slight upward overshoot of +0.22‰ between Days 1 and 3—an unphysical oscillation caused by the abrupt transition from 2-day to 4-day spacing—whereas the exponential fit produced cumulative soil-derived respiration within 0.8 µg C g⁻¹ of Eq. 4.3. Piecewise linear interpolation between empirical anchors therefore offered the cleanest compromise: it requires no assumption that drift obeys first-order kinetics across different soil horizons, preserves exact agreement with measured control values on every sampling day, and can be implemented in any spreadsheet or scripted pipeline without numerical convergence failures.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Replacing a constant baseline with a time-dependent empirical estimator does, however, carry a statistical cost that was invisible in our 2017 treatment. Under first-order variance propagation, the interval-level variance of the soil-derived fraction f_soil(t_k) depends inversely on the squared isotopic contrast and directly on the sampling variance of both the amended and control headspace signatures:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\\mathrm{Var}\\!\\left[f_{\\mathrm{soil}}(t_k)\\right] \\approx \\frac{\\mathrm{Var}\\!\\left[\\delta^{13}\\mathrm{C}_{\\mathrm{mix}}(t_k)\\right] + f_{\\mathrm{soil}}(t_k)^2\\,\\mathrm{Var}\\!\\left[\\delta^{13}\\mathrm{C}_{\\mathrm{soil}}(t_k)\\right] + \\left(1 - f_{\\mathrm{soil}}(t_k)\\right)^2\\,\\mathrm{Var}\\!\\left[\\delta^{13}\\mathrm{C}_{\\mathrm{sub}}\\right]}{\\left[\\delta^{13}\\mathrm{C}_{\\mathrm{sub}} - \\delta^{13}\\mathrm{C}_{\\mathrm{soil}}(t_k)\\right]^2}",
+   "title": "(4.4)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In 2017 we had treated δ¹³C_soil(t_1) as a known constant once measured on Day 1, effectively setting the second numerator term in Eq. 4.4 to zero across all six intervals. Once that term is properly retained, two consequences follow immediately. First, because f_soil typically lies between 0.55 and 0.80 across a 28-day subsoil incubation, the variance of the control-jar end-member enters with a substantial weight (f_soil² ≈ 0.30 to 0.64) at every sampling date. Second, because the control-jar isotope measurements are positively correlated across time within the same replicate jars (mean lag-1 within-jar correlation r = 0.61 in the archived Brackmere controls), interval errors do not cancel out when summed into cumulative 28-day priming. Figure 4.1 illustrates how the static and drift-corrected trajectories diverge over the course of the incubation once Eq. 4.3 is applied to the archived Plot B4 data.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Two-panel stacked scientific figure with clean publication typography (sans-serif axis labels, thin black axes, no chart junk). Top panel (a): time series from Day 0 to Day 28 showing measured control-jar respired CO₂ δ¹³C (solid dark slate circles with ±1 SD error bars connected by a solid line representing Eq. 4.3 piecewise linear interpolation, dropping from −25.84‰ on Day 1 to −28.86‰ on Day 28), alongside a horizontal dashed grey line at −25.84‰ labelled \"2017 static baseline\", and open triangles showing amended-jar δ¹³C_mix(t) starting near −20.4‰ on Day 1 and declining to −25.6‰ by Day 28. Shaded vertical pale-amber band between the static baseline and the solid control curve highlighting the unmodelled drift gap. Bottom panel (b): cumulative soil-derived CO₂ efflux (µg C g⁻¹) from Day 0 to Day 28 showing three curves with shaded ±1 SD ribbons: unamended control CO₂ (dotted black line reaching 83.8 µg C g⁻¹ at Day 28), 2017 static-model soil-derived CO₂ (dashed rust-red line pulling steadily away after Day 3 to reach 109.8 µg C g⁻¹), and Eq. 4.3 drift-corrected soil-derived CO₂ (solid deep-teal line closely shadowing the control curve to reach 91.3 µg C g⁻¹ at Day 28). Small annotation arrow at Day 28 showing the reduction in apparent primed C from +26.0 to +7.5 µg C g⁻¹.",
+   "title": "Figure 4.1. Comparison of static (2017) and drift-corrected (Eq. 4.3) isotopic baselines and cumulative soil-derived CO₂ trajectories across the 28-day Brackmere Catchment Plot B4 incubation (65–85 cm Btg horizon; n = 4 jars per treatment).",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.4 Reanalysing the 2017 priming estimate",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To put the reanalysis on a rigorous inferential footing—and to respect the within-jar temporal autocorrelation noted above—I avoided closed-form normal approximations and instead evaluated cumulative priming and its uncertainty via a 10,000-iteration cluster bootstrap. In each bootstrap replicate, four control jars and four amended jars were resampled with replacement as intact 28-day jar trajectories, preserving the observed temporal covariance between efflux and δ¹³C within individual vessels; small independent Gaussian draws (SD = 0.06‰ for δ¹³C_sub and 0.08‰ for analytical calibration noise) were added at each step. Cumulative soil-derived CO₂, substrate-derived CO₂, and relative priming were then computed via Eqs. 4.2 and 4.3 for every replicate, yielding empirical 95% percentile confidence intervals and two-tailed permutation-calibrated p-values against the null hypothesis of zero cumulative priming. Table 4.2 places the original 2017 published estimate directly alongside the drift-corrected reanalysis and two robustness checks.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "th-priming-9"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Partitioning model",
+     "Control CO₂ (µg C g⁻¹)",
+     "Soil-derived CO₂ (µg C g⁻¹)",
+     "Substrate CO₂ (µg C g⁻¹)",
+     "Cumulative priming (95% CI)",
+     "Significance test"
+    ],
+    [
+     "Original 2017 static model (Eq. 4.1)",
+     "83.8 ± 6.4",
+     "109.8 ± 8.7",
+     "39.4 ± 5.1",
+     "+31% (19 to 43%)",
+     "p = 0.004 (significant)"
+    ],
+    [
+     "Drift-corrected reanalysis (Eq. 4.3)",
+     "83.8 ± 6.4",
+     "91.3 ± 9.6",
+     "57.9 ± 6.8",
+     "+9% (−3 to 21%)",
+     "p = 0.14 (not significant)"
+    ],
+    [
+     "Sensitivity: exponential end-member curve",
+     "83.8 ± 6.4",
+     "92.1 ± 9.4",
+     "57.1 ± 6.6",
+     "+10% (−2 to 22%)",
+     "p = 0.11 (not significant)"
+    ],
+    [
+     "Sensitivity: Day 21 flagged jar omitted",
+     "84.6 ± 5.8",
+     "91.4 ± 9.1",
+     "57.8 ± 6.4",
+     "+8% (−4 to 20%)",
+     "p = 0.18 (not significant)"
+    ]
+   ],
+   "text": "Values are cumulative 28-day means ± 1 SD across n = 4 replicate jars per treatment; total amended respiration was 149.2 ± 9.8 µg C g⁻¹ following addition of 80.0 µg C g⁻¹ C4-derived cellobiose (δ¹³C = −15.40‰). Confidence intervals and two-tailed p-values derive from 10,000-iteration jar-level cluster bootstrap resampling incorporating control-jar end-member uncertainty and calibration precision.",
+   "title": "Table 4.2. Original (2017) and drift-corrected reanalysis estimates of cumulative 28-day subsoil priming at Brackmere Catchment (Plot B4, 65–85 cm depth; n = 4 jars per treatment).",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The verdict in Table 4.2 is sobering and unambiguous. Once the observed drift of the Brackmere control jars is brought into the denominator via Eq. 4.3, more than two-thirds of our 2017 headline priming effect disappears. Cumulative soil-derived respiration drops by 18.5 µg C g⁻¹, pulling the point estimate sharply downward while simultaneously widening the uncertainty bounds because control-jar isotope variance is no longer suppressed. The resulting confidence interval straddles zero comfortably, leaving the cumulative priming signal statistically indistinguishable from zero. Neither switching to a smooth exponential end-member curve nor excluding control jar 4—the most depleted individual vessel on Day 21—rescues statistical significance; all three drift-aware specifications cluster tightly within two percentage points of one another.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Ironically, the reanalysis also resolves an awkward mass-balance puzzle that had drawn sceptical comments from two anonymous referees during peer review of our 2017 manuscript. Under the static model, only 39.4 µg C g⁻¹—barely 49.3% of the 80.0 µg C g⁻¹ of added soluble cellobiose—was recovered as substrate-derived CO₂ over four weeks. At the time, we speculated that subsoil microorganisms at Brackmere must exhibit an unusually high carbon-use efficiency near 0.50, immobilising half the disaccharide into necromass. That speculation had always sat uneasily alongside published subsoil carbon-use efficiencies for soluble sugars, which typically range between 0.20 and 0.35 (Benitez-Chavez et al., 2015; Osei-Bonsu and Vetter, 2019). Under Eq. 4.3, cumulative substrate-derived CO₂ rises to 57.9 µg C g⁻¹, or 72.4% of the added cellobiose—implying a far more plausible apparent carbon-use efficiency near 0.28. In other words, the \"missing\" cellobiose carbon in our 2017 paper was never sequestered in biomass; our fixed end-member had simply misfiled it as primed native soil carbon.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Disaggregating the cumulative numbers across the six sampling intervals makes the mechanism even clearer. During Days 0–3, when control-jar δ¹³C had shifted by less than 0.75‰, the static and drift-corrected estimates agreed closely: both showed a brief, modest burst of extra soil-derived CO₂ (+3.8 µg C g⁻¹ under Eq. 4.1 versus +3.1 µg C g⁻¹ under Eq. 4.3), consistent with short-lived co-metabolism or apparent priming via microbial biomass turnover immediately after substrate entry. Between Days 7 and 28, however, the two trajectories diverged completely. Over that final three-week window, the static model attributed +19.4 µg C g⁻¹ of cumulative primed carbon to the amended jars—nearly three-quarters of the entire 2017 effect—whereas Eq. 4.3 attributed only +2.8 µg C g⁻¹ (p = 0.48), statistically indistinguishable from baseline control mineralisation. Record 4.1 summarises the key diagnostic metrics from this interval-level audit.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Archived dataset: Brackmere Catchment Plot B4 (65–85 cm Btg), 14 Nov – 12 Dec 2016, Binder KD-16-04",
+    "Total amended 28-day CO₂ efflux: 149.2 ± 9.8 µg C g⁻¹ (n = 4 jars)",
+    "Static-model substrate recovery (2017): 49.3% of 80.0 µg C g⁻¹ added cellobiose (implied CUE ≈ 0.51)",
+    "Eq. 4.3 substrate recovery (reanalysis): 72.4% of 80.0 µg C g⁻¹ added cellobiose (implied CUE ≈ 0.28)",
+    "Share of 2017 apparent priming arising during Days 7–28: 74.6% (+19.4 of +26.0 µg C g⁻¹)",
+    "Share of Eq. 4.3 priming variance attributable to control-jar δ¹³C uncertainty: 41.8%",
+    "Within-jar lag-1 autocorrelation of control δ¹³C residuals: r = 0.61 (range 0.48–0.72 across jars)",
+    "Maximum sensitivity to interpolation rule (linear vs. exponential): 0.8 µg C g⁻¹ (1.0 percentage point)"
+   ],
+   "rows": [],
+   "text": "Diagnostic audit compiled from the raw Lindner CRS-400 peak exports and 10,000-iteration cluster bootstrap of the 2016–2017 Brackmere incubation. The dominance of the Days 7–28 window in the static artefact, combined with the normalisation of substrate recovery from 49.3% to 72.4%, provides independent biogeochemical corroboration that Eq. 4.3 corrects a real partitioning bias rather than merely adding noise.",
+   "title": "Record 4.1: Interval-level diagnostic audit of the 2016–2017 Brackmere B4 reanalysis",
+   "type": "record"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.5 Why the 2017 sample-size advice fails under end-member drift",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Revising the Brackmere point estimate addresses only half of what went wrong in 2017. The more consequential legacy of Varga-Holt and Okafor-Lindqvist (2017) was its practical design recommendation: because our static-model 95% confidence interval spanned ±12 percentage points around a large +31% signal, four replicate jars per treatment looked comfortably powered. Indeed, at least three laboratories writing to us between 2018 and 2020 adopted four-jar natural-abundance designs explicitly on the strength of that paragraph. Yet once end-member drift is removed, the signal-to-noise problem flips completely. Not only are realistic subsoil priming responses far smaller than the inflated +30% figures produced by static mixing models—often lying in the 10–15% range where ecological relevance begins—but estimating a time-varying control end-member simultaneously injects an additional 41.8% variance share into the denominator of Eq. 4.3 (Record 4.1). With only four jars per treatment, the experiment is blind to any priming effect smaller than roughly 18%.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To quantify exactly how much replication is required under Eq. 4.3, I ran a Monte Carlo power simulation grounded in the empirical Brackmere B4 variance–covariance structure rather than in an idealised independent-errors formula. Using the archived 2016–2017 control and amended trajectories—augmented with the 2019 Chapter 3 covariance estimates so that six-interval correlation matrices were well conditioned—I simulated 5,000 synthetic 28-day incubations at each of six balanced replicate counts (n = 4, 6, 8, 10, 12, and 16 jars per treatment). Each synthetic jar drew correlated six-day trajectories of CO₂ efflux and headspace δ¹³C matching the observed between-jar standard deviations (0.31–0.47‰ for control δ¹³C; 0.34–0.52‰ for amended δ¹³C; 7.6% coefficient of variation on cumulative efflux), plus 0.08‰ analytical precision per campaign and 0.06‰ substrate-label uncertainty. Synthetic datasets were partitioned via Eq. 4.3 and tested at two-tailed α = 0.05 across true priming magnitudes from 0% to +25%. Table 4.3 reports the resulting 95% confidence-interval half-widths, statistical power for modest (+12%) and moderate (+15%) true subsoil priming effects, and the minimum detectable effect (MDE) at 80% power.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Replicate jars per treatment (n)",
+     "Total jars (2 treatments)",
+     "95% CI half-width (pp)",
+     "Power (+12% true priming)",
+     "Power (+15% true priming)",
+     "MDE at 80% power (%)"
+    ],
+    [
+     "4",
+     "8",
+     "±12.0",
+     "0.44",
+     "0.63",
+     "17.8"
+    ],
+    [
+     "6",
+     "12",
+     "±8.9",
+     "0.68",
+     "0.86",
+     "13.6"
+    ],
+    [
+     "8",
+     "16",
+     "±7.4",
+     "0.84",
+     "0.95",
+     "11.4"
+    ],
+    [
+     "10",
+     "20",
+     "±6.5",
+     "0.92",
+     "0.98",
+     "10.1"
+    ],
+    [
+     "12",
+     "24",
+     "±5.9",
+     "0.96",
+     ">0.99",
+     "9.2"
+    ],
+    [
+     "16",
+     "32",
+     "±5.0",
+     "0.99",
+     ">0.99",
+     "7.9"
+    ]
+   ],
+   "text": "Results from 5,000 Monte Carlo 28-day incubations per replicate level under Eq. 4.3, parameterised from the empirical Brackmere B4 Btg covariance matrix (isotopic contrast Δδ = 10.4–13.5‰ across Days 1–28, calibration noise 0.08‰, substrate δ¹³C SD = 0.06‰). Half-widths are reported in percentage points (pp) of cumulative control respiration; MDE denotes the smallest true cumulative priming effect detectable with 80% power at two-tailed α = 0.05.",
+   "title": "Table 4.3. Simulated 95% confidence-interval half-width, statistical power, and minimum detectable cumulative priming effect (MDE at 80% power, two-tailed α = 0.05) across replicate jar counts under the drift-corrected partitioning model (Eq. 4.3).",
+   "type": "table"
+  },
+  {
+   "facts": [
+    "th-replicates-8"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Table 4.3 exposes how sharply precision improves as replication climbs out of the small-sample regime, and where diminishing returns begin to set in. Moving from four to six jars narrows the 95% confidence interval by 3.1 percentage points, yet power for a realistic +12% priming effect still languishes at 0.68—and a single compromised septum or condensation leak drops the effective design back to five jars, erasing most of the gain. Crossing into eight jars brings the 95% confidence-interval half-width down to ±7.4 percentage points, pushes statistical power to 0.84 for a +12% effect and 0.95 for a +15% effect, and lowers the minimum detectable effect to 11.4%, while leaving enough headroom to absorb one lost jar during a month-long run without collapsing below conventional power thresholds. Beyond ten jars, each additional pair of vessels trims less than a percentage point from the MDE because shared calibration and substrate-lot uncertainty begin to impose an irreducible noise floor. On the basis of this simulation, I now recommend at least 8 replicate jars per treatment for natural-abundance or low-contrast subsoil priming incubations; this recommendation explicitly replaces the four-jar advice published in Varga-Holt and Okafor-Lindqvist (2017).",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "I am acutely aware that doubling the jar count is not costless in a real soil laboratory. In Chamber 2 of the Kestrel Downs Soils Wing, a single shelf holds twenty-four 500 mL jars comfortably, and drawing, diluting, and running headspace samples on the CRS-400 takes roughly seven minutes per vessel once flush cycles and bracketing reference gases are included. Scaling a two-treatment comparison from eight to sixteen jars adds just under an hour to each sampling day, which is entirely manageable; scaling a four-treatment factorial design from sixteen to thirty-two jars pushes a single operator close to four hours of continuous headspace work, introducing a minor risk of sampling-order time drift if jars are not processed in randomised blocks. Where incubator space or analyser time is strictly capped, two partial workarounds emerged from auxiliary runs of the Monte Carlo code. First, if a study compares multiple substrate treatments against one shared unamended control, allocating two extra jars to the control group yields more variance reduction per vessel than spreading them evenly across treatments, because the control end-member enters every pairwise contrast through Eq. 4.3. Second, shifting from a natural-abundance C4 substrate (Δδ ≈ 10–13‰) to a moderately enriched ¹³C-labelled substrate (for instance, δ¹³C ≈ +200‰, Δδ ≈ 225‰) collapses the denominator sensitivity in Eq. 4.4 by more than two orders of magnitude, removing control-jar δ¹³C drift as a dominant error term—though at substantially higher reagent cost and without removing the need to replicate biological efflux variability across heterogeneous subsoil cores. Figure 4.2 synthesises the variance decomposition and power trade-offs across replicate counts.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Two-panel side-by-side publication figure. Left panel (a): stacked vertical bar chart showing percentage contribution to total variance of cumulative priming at n = 4 versus n = 8 replicate jars under the drift-corrected model (Eq. 4.3), partitioned into four muted colour bands from bottom to top: \"Efflux variability (control + amended)\" (~40%), \"Control δ¹³C end-member uncertainty\" (~42% at n = 4, dropping proportionally in absolute variance though holding ~41% relative share), \"Amended δ¹³C_mix variability\" (~14%), and \"Calibration & substrate label noise\" (~4% at n = 4, rising to ~7% share at n = 8 as biological SE shrinks). Right panel (b): line plot of Minimum Detectable Effect (MDE at 80% power, %) on the y-axis (0 to 30%) against Replicate jars per treatment n on the x-axis (4, 6, 8, 10, 12, 16), showing two curves: solid deep-teal curve for Eq. 4.3 drift-corrected model (descending steeply from 17.8% at n = 4 through 11.4% at n = 8 to 7.9% at n = 16) and a fainter dashed grey curve below it for the naive 2017 static model that ignores control-jar δ¹³C error (descending from 12.6% to 5.4%). Horizontal dotted reference line at 12% labelled \"Modest subsoil priming target\" and vertical thin grey guideline at n = 8 intersecting the solid curve just below the target line.",
+   "title": "Figure 4.2. Variance decomposition and minimum detectable cumulative priming effect (MDE at 80% power, two-tailed α = 0.05) across replicate jar counts under the drift-corrected (Eq. 4.3) and naive static partitioning models.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.6 What survives from 2017—and what must change",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In revising a published methods paper within a doctoral thesis, there is a temptation either to soften the blow until the correction reads like a minor refinement, or to swing too far the other way and dismiss the entire earlier study as worthless. Neither extreme is fair to the evidence. What survives from Varga-Holt and Okafor-Lindqvist (2017) is our demonstration that cavity-ring spectroscopy can resolve low-flux subsoil headspace isotopes cleanly without pre-concentration traps, that autoclaved blank monitoring effectively guards against septum leakage over four-week runs, and that Brackmere Btg subsoil does exhibit a brief, reproducible pulse of extra CO₂ release during the first 72 hours after soluble cellobiose enters the pore network. What does not survive—and must be explicitly superseded—is our claim of sustained, statistically significant positive priming across 28 days in Brackmere subsoil, together with the low-replication protocol we printed in Section 4.3 of that paper:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\"Given the stability of the Day 1 unamended CO₂ isotopic baseline and the tight reproducibility of cavity-ring headspace measurements, we advise that four replicate incubation jars per treatment, paired with a single initial control-jar δ¹³C determination, offer a robust and economical standard for 28-day natural-abundance subsoil priming assays.\" — Varga-Holt and Okafor-Lindqvist (2017), Journal of Subsurface Pedology, 14, p. 228.",
+   "title": "",
+   "type": "quote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Reading that sentence back in 2021 makes me wince, chiefly because every confident adjective in it—\"stability\", \"single initial\", \"robust\"—rested on an untested assumption that our own raw data files could have disproved in ten minutes. For readers consulting this thesis alongside the 2017 article, the revised operational protocol for low-contrast subsoil priming assays replaces that advice with four mandatory safeguards beyond raising replication:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Paired control-jar isotope tracking: Measure headspace δ¹³C on unamended control jars at every sampling occasion rather than only at Day 0 or Day 1, treating the control end-member as a dynamic state variable rather than a fixed soil constant.",
+    "Time-varying partitioning and full error propagation: Partition amended fluxes using Eq. 4.3 and estimate confidence intervals via jar-level cluster resampling (or equivalent covariance-aware propagation) so that both between-jar control δ¹³C variance and within-jar temporal autocorrelation are reflected in significance tests.",
+    "Mandatory substrate mass-balance reporting: Publish cumulative substrate-derived CO₂ as a percentage of added substrate carbon alongside soil-derived priming; implausibly low recovery of labile sugars (< 55% over 28 days in mineral subsoil) should immediately trigger an audit for unmodelled end-member drift.",
+    "Randomised sampling order and blank verification: Process control and amended jars in interleaved, randomised blocks on every sampling day and retain sterilised blank jars so that analytical drift or septum leakage can be cleanly separated from biological end-member shifts."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "These revisions also cast a cautious light over the broader subsoil priming literature reviewed in Chapter 2. Several widely cited natural-abundance incubation studies—notably Halvorsen and Mbeki (2014) in Boreal Soil Dynamics, who reported +28% priming in glacial till subsoils using a fixed bulk-SOC end-member and four replicates, and Tarroway, Szabo, and Krenn (2018) in European Pedometrics, who relied on Day 1 control baselines across six European subsoil profiles with three to five jars per treatment—operated inside the exact narrow-contrast window (Δδ = 9–14‰) where a two- to three-per-mille native drift can manufacture apparent priming of twenty percentage points or more. Without access to their archived control-jar chromatograms, I cannot claim that their reported effects are purely artefacts; soil mineralogy, substrate stoichiometry, and C:N status vary widely across sites. Still, the Brackmere reanalysis demonstrates that any low-contrast subsoil priming claim built on a static end-member and fewer than half a dozen jars per treatment should be read with a healthy measure of scepticism until time-resolved control isotopes are shown.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Finally, auditing Binder KD-16-04 left one nagging physical question that Eq. 4.3 corrects mathematically without explaining away operationally. Look again at the first three rows of Table 4.1: well over half of the total −3.02‰ downward drift in the unamended Brackmere control jars occurred between Day 1 and Day 7, immediately after the cold-stored subsoil was sieved, adjusted to target moisture, and warmed to 15 °C. By Day 14, the isotopic trajectory had nearly levelled off. If that steep early drift is largely a disturbance transient triggered by sieving and rewetting—flushing out a burst of relatively ¹³C-enriched microbial necromass before the soil settles back into steady-state basal respiration—then waiting longer between rewetting and substrate addition might flatten the end-member curve before the priming clock ever starts. Testing whether extended pre-incubation can stabilise the soil end-member in rewetted subsoils, and quantifying how long that stabilisation actually takes, is the task of Chapter 5.",
+   "title": "",
+   "type": "para"
+  }
+ ]
+}

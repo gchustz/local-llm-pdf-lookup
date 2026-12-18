@@ -1,0 +1,1019 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Notes to the accounts",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1. Accounting policies and basis of preparation",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Hollin Ridge Joinery Ltd (company number 08419276) is a private company limited by shares, incorporated in England and Wales, with its registered office at Unit 4, Hollin Ridge Industrial Estate, Dewsbury Road, Wakefield, WF2 9QT. These financial statements have been prepared in accordance with Financial Reporting Standard 102 (FRS 102), The Financial Reporting Standard applicable in the United Kingdom and Republic of Ireland, and the requirements of the Companies Act 2006. They are prepared under the historical cost convention and presented in pounds sterling, which is the functional currency of the company. Monetary amounts are rounded to the nearest thousand pounds (£000), except where exact figures are disclosed for precision.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "On my appointment as Finance Director in September 2024, I conducted a line-by-line review of the company's accounting policies, cut-off routines and balance sheet reconciliations so that every judgement recorded in these accounts rests on documented, repeatable calculation methods. The company continues to prepare its accounts on the going concern basis: cash-flow forecasts prepared through 30 June 2026, stress-tested for a 15% contraction in commercial fit-out volume and a 150 basis-point rise in sterling base rates, indicate ample liquidity within existing bank facilities.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The principal accounting policies applied consistently across both periods (subject to the comparative reclassification detailed in Note 2) are summarised below:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Revenue recognition and customer rebates: Turnover represents the fair value of consideration receivable for bespoke and batch architectural joinery manufactured and installed in the United Kingdom, stated net of Value Added Tax, trade discounts and contracted volume rebates. For supply-only orders, revenue is recognised upon dispatch and transfer of significant risks and rewards of ownership. For supply-and-install contracts spanning the reporting date, revenue and attributable profit are recognised on a percentage-of-completion basis determined by independent quantity-surveyor valuations of work certified at the balance sheet date, with foreseeable contract losses provided in full immediately. Volume rebates linked to cumulative annual purchase thresholds are accrued monthly on an expected-value basis and deducted directly from turnover.",
+    "Tangible fixed assets and depreciation: Tangible fixed assets are stated at historical cost less accumulated depreciation and any recognised impairment losses. Depreciation is charged on a straight-line basis to write off the cost of each asset, less its estimated residual value, over its expected useful economic life: leasehold improvements over the shorter of 10 years or the remaining lease term; plant and CNC machinery over 8 to 12 years; motor vehicles over 5 years; and office and IT equipment over 4 years. Residual values and useful lives are reviewed annually.",
+    "Stocks and work in progress: Raw timber, engineered boards and architectural ironmongery are valued at the lower of cost (determined on a first-in, first-out basis) and estimated selling price less costs to complete and sell. Work in progress and finished goods include direct materials, direct workshop labour and a systematic allocation of production overheads based on normal operating capacity of 1,840 machine hours per CNC centre per year. Slow-moving stock lines with no movement for more than 12 months are reviewed item by item and written down to net realisable value.",
+    "Leases: Assets held under finance leases, where substantially all the risks and rewards of ownership transfer to the company, are capitalised at the lower of fair value and the present value of minimum lease payments, and depreciated over the shorter of the lease term and useful life. Rentals under operating leases are charged to the profit and loss account on a straight-line basis over the lease term, even where payments are not made on that basis.",
+    "Taxation: Current tax is provided at amounts expected to be paid or recovered using the tax rates and laws enacted or substantively enacted at the balance sheet date. Deferred tax is recognised in respect of all timing differences that have originated but not reversed at the balance sheet date, measured at the undiscounted tax rates expected to apply when the timing differences reverse."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Key sources of estimation uncertainty relate to the valuation of certified stage completion on multi-month commercial fit-out contracts (where final account variations can alter recognised margins by up to two percentage points), the estimation of year-end customer rebate accruals against tiered volume bands, and the net realisable value of non-standard hardwood billets held for bespoke staircase orders.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2. Prior-year restatement",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "y2-restatement-footnote"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "During the year-end review of commercial trading agreements, the directors determined that retrospective volume rebates payable under the company's framework agreement with Marlow & Pike Developments Limited represent variable consideration linked directly to contracted sales volumes rather than a general selling overhead. Under FRS 102 Section 23 (Revenue), such customer rebates must be presented as a reduction of turnover rather than as an operating expense. In the financial statements for the year ended 31 December 2023 as originally approved, £60k of volume rebates attributable to Marlow & Pike Developments were recorded within administrative expenses. In this footnote 2, the 2023 comparative figures have been restated to reclassify that £60k from administrative expenses to a deduction from revenue; consequently, 2023 revenue decreases from £4,820k to £4,760k, gross profit decreases from £1,685k to £1,625k, and administrative expenses decrease from £1,190k to £1,130k, while operating profit remains unchanged at £495k.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Statement of comprehensive income line item (£000)",
+     "2023 As previously reported",
+     "Reclassification",
+     "2023 Restated"
+    ],
+    [
+     "Revenue",
+     "4,820",
+     "(60)",
+     "4,760"
+    ],
+    [
+     "Cost of sales",
+     "(3,135)",
+     "—",
+     "(3,135)"
+    ],
+    [
+     "Gross profit",
+     "1,685",
+     "(60)",
+     "1,625"
+    ],
+    [
+     "Administrative expenses",
+     "(1,190)",
+     "60",
+     "(1,130)"
+    ],
+    [
+     "Operating profit",
+     "495",
+     "—",
+     "495"
+    ],
+    [
+     "Net interest payable",
+     "(35)",
+     "—",
+     "(35)"
+    ],
+    [
+     "Profit before taxation",
+     "460",
+     "—",
+     "460"
+    ],
+    [
+     "Tax on profit",
+     "(112)",
+     "—",
+     "(112)"
+    ],
+    [
+     "Profit for the financial year",
+     "348",
+     "—",
+     "348"
+    ]
+   ],
+   "text": "The restatement is solely a presentation reclassification within the income statement. It has no impact on 2023 operating profit, profit before taxation, taxation, net cash generated from operating activities, net assets or retained earnings.",
+   "title": "Table 2.1 — Effect of prior-year restatement on the 2023 income statement",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3. Turnover",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "All turnover arises within the United Kingdom from the company's principal activity of designing, manufacturing and installing architectural joinery. For the year ended 31 December 2024, gross invoiced sales before volume rebates amounted to £5,382k; contracted customer volume rebates of £72k were deducted directly in arriving at reported turnover of £5,310k. The disaggregation of turnover by product and service stream agrees with the segment analysis presented earlier in this report.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Product and service stream",
+     "2024 (£000)",
+     "2023 Restated (£000)"
+    ],
+    [
+     "Architectural doorsets and fire-rated frames",
+     "2,140",
+     "1,920"
+    ],
+    [
+     "Bespoke staircases and balustrades",
+     "1,490",
+     "1,355"
+    ],
+    [
+     "Commercial fit-out and reception joinery",
+     "1,185",
+     "1,040"
+    ],
+    [
+     "Site installation and aftercare maintenance",
+     "495",
+     "445"
+    ],
+    [
+     "Total turnover",
+     "5,310",
+     "4,760"
+    ]
+   ],
+   "text": "",
+   "title": "Table 3.1 — Analysis of turnover by activity",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4. Operating profit",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Operating profit of £580k (2023: £495k) is stated after charging or crediting the items set out below. Depreciation of owned and leased plant is allocated between cost of sales and administrative expenses according to functional department, with workshop machinery depreciation absorbed into cost of sales and office equipment depreciation charged to administrative expenses.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Item charged / (credited) to operating profit",
+     "2024 (£000)",
+     "2023 (£000)"
+    ],
+    [
+     "Depreciation of owned tangible fixed assets",
+     "168",
+     "154"
+    ],
+    [
+     "Depreciation of tangible fixed assets held under finance leases",
+     "44",
+     "42"
+    ],
+    [
+     "(Profit) / loss on disposal of tangible fixed assets",
+     "(6)",
+     "4"
+    ],
+    [
+     "Operating lease rentals — land and buildings",
+     "132",
+     "128"
+    ],
+    [
+     "Operating lease rentals — plant and vehicles",
+     "29",
+     "27"
+    ],
+    [
+     "Inventory recognised as an expense in cost of sales",
+     "1,842",
+     "1,668"
+    ],
+    [
+     "Write-down of slow-moving inventories to net realisable value",
+     "18",
+     "12"
+    ],
+    [
+     "Auditor's remuneration — audit of the company's annual accounts",
+     "24",
+     "22"
+    ],
+    [
+     "Auditor's remuneration — taxation compliance services",
+     "6",
+     "5"
+    ]
+   ],
+   "text": "Total remuneration payable to the company's auditor, Hargreaves & Bramwell LLP, was £30k (2023: £27k). No other non-audit services were provided during either period.",
+   "title": "Table 4.1 — Items included in operating profit",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5. Employees and directors' remuneration",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The average monthly number of persons employed by the company during the year, including executive directors, was 52 (2023: 48). Headcount expansion focused on CNC machining capacity and dedicated site installation teams to reduce reliance on external subcontract fitters.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Employee category",
+     "2024 (number)",
+     "2023 (number)"
+    ],
+    [
+     "Workshop joiners and CNC machinists",
+     "32",
+     "30"
+    ],
+    [
+     "Site installation technicians",
+     "10",
+     "9"
+    ],
+    [
+     "Estimating, design and administration",
+     "8",
+     "7"
+    ],
+    [
+     "Executive directors",
+     "2",
+     "2"
+    ],
+    [
+     "Total average monthly employees",
+     "52",
+     "48"
+    ]
+   ],
+   "text": "",
+   "title": "Table 5.1 — Average monthly number of employees",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Aggregate payroll costs",
+     "2024 (£000)",
+     "2023 (£000)"
+    ],
+    [
+     "Wages and salaries",
+     "1,794",
+     "1,618"
+    ],
+    [
+     "Social security costs",
+     "186",
+     "167"
+    ],
+    [
+     "Contributions to defined contribution pension schemes",
+     "88",
+     "79"
+    ],
+    [
+     "Total staff costs",
+     "2,068",
+     "1,864"
+    ]
+   ],
+   "text": "Pension contributions unpaid at the balance sheet date amounted to £11k (2023: £9k) and are included within accruals.",
+   "title": "Table 5.2 — Staff costs",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Included in staff costs above, aggregate directors' remuneration amounted to £240k (2023: £216k), comprising emoluments of £218k (2023: £196k) and company contributions to money purchase pension schemes of £22k (2023: £20k). Retirement benefits were accruing to two directors under money purchase schemes in both years. The highest-paid director received emoluments of £122k (2023: £114k) and pension contributions of £12k (2023: £11k), totalling £134k (2023: £125k).",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "6. Taxation on profit",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The UK main rate of corporation tax applied throughout the year ended 31 December 2024 was 25.0%. For the comparative calendar year ended 31 December 2023, the statutory rate increased from 19.0% to 25.0% with effect from 1 April 2023, resulting in a time-apportioned blended standard rate of 23.5%. Qualifying plant and CNC machinery additions in 2024 attracted 100% first-year full expensing relief, giving rise to accelerated capital allowance timing differences that are provided for in full within deferred taxation.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Analysis of tax charge in the year",
+     "2024 (£000)",
+     "2023 (£000)"
+    ],
+    [
+     "UK corporation tax on profits for the year",
+     "126",
+     "98"
+    ],
+    [
+     "Adjustments in respect of prior periods",
+     "(3)",
+     "2"
+    ],
+    [
+     "Total current tax",
+     "123",
+     "100"
+    ],
+    [
+     "Deferred tax — origination and reversal of timing differences",
+     "12",
+     "9"
+    ],
+    [
+     "Deferred tax — effect of rate change on opening balance",
+     "—",
+     "3"
+    ],
+    [
+     "Total deferred tax",
+     "12",
+     "12"
+    ],
+    [
+     "Total tax on profit",
+     "135",
+     "112"
+    ]
+   ],
+   "text": "",
+   "title": "Table 6.1 — Components of the taxation charge",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Reconciliation of effective tax charge",
+     "2024 (£000)",
+     "2023 (£000)"
+    ],
+    [
+     "Profit before taxation",
+     "548",
+     "460"
+    ],
+    [
+     "Profit multiplied by UK corporation tax rate (2024: 25.0%; 2023: 23.5%)",
+     "137",
+     "108"
+    ],
+    [
+     "Expenses not deductible for tax purposes",
+     "4",
+     "3"
+    ],
+    [
+     "Capital allowance and full expensing permanent adjustments",
+     "(3)",
+     "(4)"
+    ],
+    [
+     "Effect of corporation tax rate change on deferred tax",
+     "—",
+     "3"
+    ],
+    [
+     "Adjustments in respect of prior periods",
+     "(3)",
+     "2"
+    ],
+    [
+     "Total tax charge for the year",
+     "135",
+     "112"
+    ]
+   ],
+   "text": "The effective tax rate for the year ended 31 December 2024 was 24.6% (2023: 24.3%).",
+   "title": "Table 6.2 — Reconciliation of tax charge to profit before taxation",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "7. Tangible fixed assets",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Capital additions of £340k during 2024 comprised principally a five-axis CNC routing centre (£188k), peripheral edge-banding and pressing equipment (£58k), two replacement long-wheelbase delivery vans (£54k), workshop lighting and mezzanine upgrades (£18k), and CAD workstation renewals (£22k). Disposals with an original cost of £90k and accumulated depreciation of £78k (net book value £12k) realised cash proceeds of £18k, generating the net disposal profit of £6k disclosed in Note 4.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "£000",
+     "Leasehold improvements",
+     "Plant and CNC machinery",
+     "Motor vehicles",
+     "Office and IT equipment",
+     "Total"
+    ],
+    [
+     "Cost at 1 January 2024",
+     "210",
+     "1,480",
+     "265",
+     "115",
+     "2,070"
+    ],
+    [
+     "Additions",
+     "18",
+     "246",
+     "54",
+     "22",
+     "340"
+    ],
+    [
+     "Disposals",
+     "—",
+     "(48)",
+     "(32)",
+     "(10)",
+     "(90)"
+    ],
+    [
+     "Cost at 31 December 2024",
+     "228",
+     "1,678",
+     "287",
+     "127",
+     "2,320"
+    ],
+    [
+     "Accumulated depreciation at 1 January 2024",
+     "74",
+     "642",
+     "118",
+     "66",
+     "900"
+    ],
+    [
+     "Charge for the year",
+     "22",
+     "132",
+     "40",
+     "18",
+     "212"
+    ],
+    [
+     "Eliminated on disposals",
+     "—",
+     "(44)",
+     "(24)",
+     "(10)",
+     "(78)"
+    ],
+    [
+     "Accumulated depreciation at 31 December 2024",
+     "96",
+     "730",
+     "134",
+     "74",
+     "1,034"
+    ],
+    [
+     "Net book value at 31 December 2024",
+     "132",
+     "948",
+     "153",
+     "53",
+     "1,286"
+    ],
+    [
+     "Net book value at 31 December 2023",
+     "136",
+     "838",
+     "147",
+     "49",
+     "1,170"
+    ]
+   ],
+   "text": "Included within plant and CNC machinery and motor vehicles are assets held under finance leases with a combined net book value at 31 December 2024 of £224k (2023: £206k). Depreciation charged on finance-leased assets during the year was £44k (2023: £42k).",
+   "title": "Table 7.1 — Movement in tangible fixed assets",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "8. Stocks",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Physical stock counts were conducted across all timber racks, sheet bays and workshop benches on 31 December 2024 under finance-team supervision, with test counts reconciled back to perpetual stock records. Work in progress is valued from job-costing sheets verified against shop-floor routing tickets. Slow-moving write-downs of £18k (2023: £12k) were recognised against aged European oak offcuts and discontinued architectural ironmongery.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Category of stock",
+     "2024 (£000)",
+     "2023 (£000)"
+    ],
+    [
+     "Raw timber, hardwood and sheet materials",
+     "248",
+     "224"
+    ],
+    [
+     "Work in progress",
+     "164",
+     "141"
+    ],
+    [
+     "Finished goods awaiting dispatch",
+     "58",
+     "49"
+    ],
+    [
+     "Total stocks",
+     "470",
+     "414"
+    ]
+   ],
+   "text": "",
+   "title": "Table 8.1 — Analysis of stocks",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "9. Debtors: amounts falling due within one year",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Trade debtors are stated net of a specific impairment allowance of £14k (2023: £11k), established where balances are more than 90 days past due or subject to formal dispute. Amounts recoverable on contracts represent certified work completed prior to the year end for which formal VAT applications had not yet been invoiced. Contract retentions held by principal contractors are typically released within 12 months of practical completion.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Debtors falling due within one year",
+     "2024 (£000)",
+     "2023 (£000)"
+    ],
+    [
+     "Trade debtors",
+     "842",
+     "768"
+    ],
+    [
+     "Amounts recoverable on contracts",
+     "116",
+     "94"
+    ],
+    [
+     "Prepayments and accrued income",
+     "68",
+     "61"
+    ],
+    [
+     "Other debtors (contract retentions)",
+     "52",
+     "45"
+    ],
+    [
+     "Total debtors",
+     "1,078",
+     "968"
+    ]
+   ],
+   "text": "",
+   "title": "Table 9.1 — Analysis of debtors",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "10. Cash at bank and in hand",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To provide complete transparency over year-end liquidity, cash balances are presented below in exact pounds sterling rather than rounded thousands. Every sterling bank account was reconciled directly to third-party bank confirmation certificates issued by Yorkshire Commercial Bank plc as at the close of business on 31 December 2024, with no unpresented cheques older than 14 days. The exact bank balance held across the company's two sterling accounts at 31 December 2024 was £112,906 (2023: £86,500). Including the counted petty cash float of £1,094 maintained for workshop and site consumables, total cash and cash equivalents stood at £114,000, corresponding precisely to the £114k reported in the statement of financial position.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Cash and cash equivalents (exact £)",
+     "2024 (£)",
+     "2023 (£)"
+    ],
+    [
+     "Current account — Yorkshire Commercial Bank plc",
+     "94,412",
+     "71,640"
+    ],
+    [
+     "Sterling deposit reserve account — Yorkshire Commercial Bank plc",
+     "18,494",
+     "14,860"
+    ],
+    [
+     "Total cash at bank",
+     "112,906",
+     "86,500"
+    ],
+    [
+     "Petty cash float (workshop and site offices)",
+     "1,094",
+     "1,500"
+    ],
+    [
+     "Total cash and cash equivalents",
+     "114,000",
+     "88,000"
+    ]
+   ],
+   "text": "At 31 December 2024, the company also maintained an undrawn committed revolving overdraft facility of £250,000 with Yorkshire Commercial Bank plc, renewable annually in October and secured by a fixed and floating debenture over the company's assets.",
+   "title": "Table 10.1 — Composition of cash at bank and in hand (exact sterling)",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "11. Creditors: amounts falling due within one year",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Trade creditors are settled in accordance with negotiated supplier terms, typically 30 to 45 days from month end. Accruals and deferred income include accrued customer volume rebates of £34k (2023: £28k) calculated from year-end customer turnover schedules and customer stage deposits received in advance of workshop fabrication.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Creditors falling due within one year",
+     "2024 (£000)",
+     "2023 (£000)"
+    ],
+    [
+     "Trade creditors",
+     "421",
+     "386"
+    ],
+    [
+     "Bank loans and finance lease obligations",
+     "112",
+     "108"
+    ],
+    [
+     "Corporation tax",
+     "64",
+     "52"
+    ],
+    [
+     "Other taxation and social security",
+     "146",
+     "134"
+    ],
+    [
+     "Accruals and deferred income",
+     "138",
+     "122"
+    ],
+    [
+     "Total creditors falling due within one year",
+     "881",
+     "802"
+    ]
+   ],
+   "text": "Current bank loans and finance lease obligations comprise £70k (2023: £70k) of term loan principal instalments and £42k (2023: £38k) of finance lease capital repayments due within twelve months.",
+   "title": "Table 11.1 — Analysis of current creditors",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "12. Creditors: amounts falling due after more than one year",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The bank term loan is repayable in equal monthly principal instalments through September 2028 and bears variable interest at 2.75% above the Bank of England base rate. It is secured by a first-ranking debenture over the company's fixed and floating assets. Finance lease obligations are secured exclusively on the specific CNC machines and commercial vehicles to which each agreement relates, carry fixed implicit interest rates between 6.1% and 7.4%, and mature between 2026 and 2029.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Creditors falling due after more than one year",
+     "2024 (£000)",
+     "2023 (£000)"
+    ],
+    [
+     "Bank term loan (due between one and five years)",
+     "240",
+     "310"
+    ],
+    [
+     "Finance lease obligations (due between one and five years)",
+     "136",
+     "142"
+    ],
+    [
+     "Total creditors falling due after more than one year",
+     "376",
+     "452"
+    ]
+   ],
+   "text": "No borrowings or finance lease obligations fall due for repayment after more than five years at either reporting date. Total gross debt (current and non-current) at 31 December 2024 was £488k (2023: £560k).",
+   "title": "Table 12.1 — Analysis of non-current creditors",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "13. Provisions for liabilities — deferred taxation",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The provision for deferred taxation represents timing differences measured at the enacted UK corporation tax rate of 25.0%. The net increase of £12k during the year corresponds to the deferred tax charge recorded in Note 6.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Deferred taxation liability",
+     "2024 (£000)",
+     "2023 (£000)"
+    ],
+    [
+     "Accelerated capital allowances",
+     "122",
+     "109"
+    ],
+    [
+     "Short-term timing differences",
+     "(6)",
+     "(5)"
+    ],
+    [
+     "Total provision for deferred taxation",
+     "116",
+     "104"
+    ]
+   ],
+   "text": "Reconciliation of movement: opening liability at 1 January 2024 of £104k plus £12k charged to the profit and loss account equals closing liability at 31 December 2024 of £116k.",
+   "title": "Table 13.1 — Analysis of deferred taxation provision",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "14. Called-up share capital, reserves and dividends",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The company's allotted, called-up and fully paid share capital throughout both years consisted of 100,000 ordinary shares of £1 each (£100k). Each ordinary share carries one vote at general meetings, equal rights to participate in dividends and equal rights to participate in distributions on a winding up. The profit and loss account represents cumulative undistributed realised profits net of dividends paid: opening retained earnings of £1,182k at 1 January 2024, increased by profit for the financial year of £413k and reduced by equity dividends paid of £120k (£1.20 per share; 2023: £100k, or £1.00 per share), give closing retained earnings of £1,475k and total shareholders' funds of £1,575k (2023: £1,282k).",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "15. Financial commitments, related party transactions and post-balance-sheet events",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The company occupies its Wakefield manufacturing premises and adjoining timber storage bay under an institutional lease expiring on 31 March 2030 at an annual passing rent of £132k, together with operating leases over fork-lift trucks and site vans. Total future minimum lease payments under non-cancellable operating leases are set out below.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Minimum operating lease commitments (£000)",
+     "Land and buildings 2024",
+     "Plant and vehicles 2024",
+     "Total 2024",
+     "Land and buildings 2023",
+     "Plant and vehicles 2023",
+     "Total 2023"
+    ],
+    [
+     "Not later than one year",
+     "132",
+     "29",
+     "161",
+     "132",
+     "27",
+     "159"
+    ],
+    [
+     "Later than one year and not later than five years",
+     "528",
+     "46",
+     "574",
+     "528",
+     "53",
+     "581"
+    ],
+    [
+     "Later than five years",
+     "33",
+     "—",
+     "33",
+     "165",
+     "—",
+     "165"
+    ],
+    [
+     "Total operating lease commitments",
+     "693",
+     "75",
+     "768",
+     "825",
+     "80",
+     "905"
+    ]
+   ],
+   "text": "",
+   "title": "Table 15.1 — Non-cancellable operating lease commitments",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "At 31 December 2024, the company had contracted capital commitments not provided for in the financial statements of £62k (2023: £nil), relating to a high-efficiency dust-extraction and wood-waste briquetting system scheduled for installation in the second quarter of 2025. There were no contingent liabilities at either balance sheet date.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "During the year, the company purchased kiln-dried hardwood and engineered sheet materials totalling £84k (2023: £76k) on normal commercial terms from Calder Valley Timber Merchants Ltd, an entity in which a minority non-executive shareholder holds a 30% equity interest. The balance payable to Calder Valley Timber Merchants Ltd at 31 December 2024 was £9k (2023: £7k) and is included within trade creditors. Key management personnel comprise the executive directors and the Finance Director; their aggregate compensation is disclosed within Note 5. On 14 March 2025, the directors proposed a final dividend in respect of the year ended 31 December 2024 of £0.40 per ordinary share (£40k in aggregate). In accordance with FRS 102 Section 32, this non-adjusting event after the reporting period has not been recognised as a liability at 31 December 2024.",
+   "title": "",
+   "type": "para"
+  }
+ ]
+}

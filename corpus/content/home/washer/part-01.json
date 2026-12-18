@@ -1,0 +1,385 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "1. Safety Instructions",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Thank you for choosing the Lumora AquaSpin 7. Before you install or use this appliance, please read this manual completely and keep it in a safe place for future reference. If you pass the washing machine to another person, please pass the manual on with it. Lumora Home Appliances Ltd. accepts no responsibility for damage or injury caused by failure to follow the instructions below.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1.1 General warnings",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "1.1.1 This appliance is intended for normal household use only. It is designed to wash domestic textiles that are marked as machine washable. Do not use it for any other purpose.",
+    "1.1.2 Do not use the appliance outdoors or in any place where it may be exposed to rain, frost or direct sunshine.",
+    "1.1.3 Use only the accessories and spare parts supplied or approved by Lumora. Unapproved parts may affect safety and will invalidate the guarantee.",
+    "1.1.4 Do not wash items that have been in contact with petrol, white spirit, dry-cleaning fluid, cooking oil or other flammable or explosive substances. Such items can ignite or cause an explosion.",
+    "1.1.5 Do not sit or stand on the appliance, and do not lean heavy objects on the door or the top panel."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1.2 Electrical safety",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "1.2.1 WARNING: Risk of electric shock. The appliance must be connected to an earthed socket that complies with local wiring regulations. If you are unsure, ask a qualified electrician to check the socket.",
+    "1.2.2 Do not use extension leads, multi-way adaptors or portable socket outlets. Overloading may cause overheating and fire.",
+    "1.2.3 Never pull on the mains cable to remove the plug. Always grip the plug itself. Do not touch the plug with wet hands.",
+    "1.2.4 If the mains cable is damaged, it must be replaced by Lumora, an authorised service agent or a similarly qualified person in order to avoid a hazard. Do not attempt to repair it yourself.",
+    "1.2.5 Switch off at the socket and withdraw the plug before cleaning the appliance or carrying out any maintenance described in this manual.",
+    "1.2.6 Do not remove the rear or side panels. There are no user-serviceable parts behind them, and live components may be exposed."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1.3 Children and vulnerable persons",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "1.3.1 This appliance may be used by children aged 8 years and above, and by persons with reduced physical, sensory or mental capabilities, provided that they have been given supervision or instruction concerning safe use and understand the hazards involved.",
+    "1.3.2 Children must not play with the appliance. Cleaning and user maintenance must not be carried out by children without supervision.",
+    "1.3.3 Keep children and pets away from the appliance while it is operating. The glass door becomes warm during hot programmes.",
+    "1.3.4 Keep detergents and all other laundry products out of the reach of children. Store them in their original containers.",
+    "1.3.5 Packaging materials such as plastic bags and polystyrene blocks are dangerous to children. Dispose of them promptly and responsibly.",
+    "1.3.6 Before disposing of an old appliance, cut off the mains cable and break the door lock so that children cannot become trapped inside."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1.4 Hot water and draining",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "1.4.1 WARNING: Risk of scalding. Water in the drum and in the drain pump can reach a high temperature during and after a wash. Never open the door or the pump filter cover while the water is still hot.",
+    "1.4.2 Do not attempt to force the door open. The door remains locked while the water level or temperature is above a safe limit. Wait until the door-lock light goes out.",
+    "1.4.3 When draining water manually, place a shallow tray and absorbent cloths beneath the filter cover, and allow the water to cool first. Open the filter slowly and let the water run out in a controlled way.",
+    "1.4.4 The drain hose must be secured so that it cannot slip out of the standpipe or sink while the machine is discharging hot water.",
+    "1.4.5 Wipe up any spilt water at once. A wet floor is a slipping hazard."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Please note",
+   "text": "Safety information is also printed on labels fixed to the appliance. Do not remove these labels.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "2. Installation",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Correct installation is essential for quiet, efficient and safe operation. Please follow each step in the order given. Installation should be carried out by two people, as the appliance is heavy. Do not lift the machine by the door, the top panel or the detergent drawer.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.1 Unpacking",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Carefully remove the outer carton and the polystyrene base and top protectors. Lay the machine gently on its back on a piece of the cardboard only if absolutely necessary to remove the base, and never lay it on its front or side. Inspect the appliance for any signs of transport damage. If you find any damage, do not connect the machine, and contact your supplier immediately.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Check that the following items are included with your washing machine:",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Cold-water inlet hose, with a sealing washer fitted at each end",
+    "Drain hose guide (curved plastic elbow)",
+    "Four plastic hole covers, supplied in a small bag",
+    "Rubber hose washers (2 spare)",
+    "This user manual and the guarantee card"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.2 Removing the transit bolts",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "WARNING: The drum is fixed in place for transport by bolts passing through the back panel. Running the machine with these bolts in place will cause severe vibration and noise, and will damage the machine and possibly the surrounding floor and furniture. Remove all 4 transit bolts from the back before first use and keep them for moving the machine later.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "washer-transit-bolts"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "To remove the bolts, proceed as follows. Stand the machine upright, with enough room behind it to work comfortably. Use the correct spanner, and do not use pliers, which may round off the bolt heads.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "1. Loosen each bolt by turning it anticlockwise with the spanner, a few turns at a time, working across the four positions in turn.",
+    "2. Once the bolts are loose, remove them by hand together with the rubber spacers on each. Pull gently and keep the spacers with their bolts.",
+    "3. Gently rock the drum by hand through the door. It should move slightly on its suspension. If the drum feels locked, check again that every bolt and spacer has been taken out.",
+    "4. Press one plastic hole cover firmly into each of the open holes. This keeps out dust and small objects, and prevents anything from touching the drive components.",
+    "5. Wrap the bolts and spacers in a bag, label it, and store it somewhere safe."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Figure 2-1: Rear view of the appliance showing transit bolt positions",
+   "text": "Technical line drawing of the back panel of a front-loading washing machine as seen from behind, in clean black-and-white manual style. A rectangular back panel with the mains cable at the lower left and a water inlet valve at the upper right. Four transit bolts are drawn near the corners of the panel, each marked with a leader line and a single capital letter A, B, C and D (A upper left, B upper right, C lower left, D lower right). In an inset at the right, a hand holding an open-ended spanner is shown turning one bolt anticlockwise, with a small curved arrow, and the spanner is labelled with its size. Keep the style plain and uncluttered.",
+   "items": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "10 mm spanner",
+    "Mains cable",
+    "Water inlet valve"
+   ],
+   "rows": [],
+   "facts": [
+    "washer-transit-diagram"
+   ]
+  },
+  {
+   "type": "aside",
+   "title": "Keep the bolts",
+   "text": "If you move house, or send the machine for repair, refit the transit bolts first so that the drum is secured. Transport without them may invalidate the guarantee.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.3 Choosing the location",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "2.3.1 Place the machine on a firm, level floor. Timber floors may need to be reinforced with a rigid board, as the machine vibrates during the spin phase.",
+    "2.3.2 Do not install the machine on a carpet or rug that could block the ventilation openings in the base.",
+    "2.3.3 Leave a gap of at least 2 cm at the sides and at the back so that the cabinet does not touch walls or neighbouring units.",
+    "2.3.4 Do not install the appliance in a room where the temperature may fall below freezing. Water remaining in the pump or hoses may freeze and cause damage.",
+    "2.3.5 Keep the appliance away from heat sources such as cookers and radiators.",
+    "2.3.6 The plug must remain accessible after installation."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.4 Levelling",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The AquaSpin 7 has four adjustable feet. Accurate levelling reduces noise and prevents the machine from walking across the floor during spinning. Place a spirit level on the top panel and check both from side to side and from front to back. To adjust a foot, loosen the locknut by turning it clockwise towards the cabinet, then screw the foot in or out by hand until the machine is level. Retighten each locknut firmly against the cabinet base. Finally, try to rock the machine diagonally with both hands. If it moves, adjust the feet again.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.5 Water supply",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The appliance must be connected to a cold-water supply only. Water pressure should be between 0.05 MPa and 0.8 MPa. If your pressure is outside this range, consult a plumber.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "1. Screw the angled end of the inlet hose onto the back of the machine, at the valve connection. Tighten by hand only.",
+    "2. Screw the straight end onto a tap with a 3/4 inch threaded outlet. Make sure the rubber washer is seated flat inside the coupling.",
+    "3. Turn the tap on fully and check both connections for leaks. If water drips, turn off the tap and tighten the coupling a little further.",
+    "4. Use only the new hose set supplied. Do not reuse old hose sets from a previous appliance."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Do not kink, crush or stretch the hose. Keep the tap accessible, and turn it off after each wash day if the machine is to be left unattended for a long period.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.6 Drain connection",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Fit the plastic hose guide to the end of the drain hose and hook it over the edge of a sink, or push it into a standpipe. The discharge point must be between 60 cm and 100 cm above the floor. Make sure that the hose is not bent sharply or trapped beneath the machine, and that it cannot slide out when the machine pumps out. If you extend the hose, use only a Lumora extension of the same internal diameter, up to a total length of 3.2 m.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A standpipe must have an internal diameter of at least 4 cm. A tight seal around the hose can cause siphoning, so leave an air gap around it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.7 Electrical connection",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Check that the supply voltage and frequency shown on the rating plate, located on the inside edge of the door opening, correspond to your household supply. The appliance must be protected by a fuse or circuit breaker of the rating shown on the plate. Insert the plug into the earthed socket and switch on.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.8 First-use checklist",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "All transit bolts removed and hole covers fitted",
+    "Machine level and stable on all four feet",
+    "Inlet hose connected and free of leaks",
+    "Drain hose secured at the correct height",
+    "Plug inserted in an earthed socket",
+    "Door and detergent drawer closed"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Before washing laundry for the first time, run the Drum Clean programme with no load and a small amount of detergent. This rinses away any manufacturing residue and tests the connections. Check again for leaks while the programme is running.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "6. Correspondence and Enquiries",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "6.1 Postal Lodgement of Paper Returns",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "postal-address-2025"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Completed paper copies of Forms IR-3 and IR-3S for the 2025 tax year shall be dispatched by prepaid post to the Revenue Office of Vessmark, PO Box 410, Calder Quay. Postage shall be paid in full by the sender; unstamped or insufficiently stamped packets will be refused by the receiving registry and returned through the postal service. Where a taxpayer posts a return shortly before the statutory filing date, a certificate of posting should be obtained and retained with the taxpayer's working papers as evidence of timely dispatch.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The taxpayer shall fasten any supplementary schedules and computations to the upper left corner of the return with a single staple or brass clip. Adhesive tape, ring binders, plastic wallets, and pins shall not be used, as they impede mechanical opening and filing. Original civil certificates, contracts, title deeds, and bank passbooks shall not be enclosed unless specifically requisitioned in writing by an Assessing Officer; clear photocopies bearing the taxpayer's Tax Reference Number in the upper right margin suffice for routine verification.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Every sheet of accompanying correspondence and the reverse of each outer envelope shall bear the following particulars in block capitals:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "The full name of the taxpayer exactly as recorded on the Assessment Roll;",
+    "The taxpayer's eight-digit Tax Reference Number (TRN);",
+    "The tax year to which the return or letter pertains (2025);",
+    "The form series concerned (IR-3 or IR-3S) and the number of enclosed schedules;",
+    "A complete return postal address for the redirection of undeliverable items."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "6.2 In-Person Lodgement and the Public Counter",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A taxpayer who does not wish to transmit a paper return by post may deliver it by hand at the Revenue Office public counter during the attendance hours set out in Table 6.1. Outside counter hours, a sealed envelope may be placed in the iron drop-box mounted near the outer entrance doors between 07:30 and 19:00 on working days. Packets deposited after 16:30 are date-stamped for the following working day. A dated lodgement receipt is issued solely for returns handed directly to a counter clerk; no receipt is furnished for items placed in the drop-box.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "office-map-2025"
+   ],
+   "items": [
+    "Tallis Square",
+    "Revenue Office — Public Counter",
+    "Public Entrance",
+    "Clock Tower",
+    "Alder Gate",
+    "Bramwell Walk",
+    "Cisterne Row",
+    "Saltwell Lane",
+    "Tram Stop — Market Line",
+    "N",
+    "0  50 m"
+   ],
+   "rows": [],
+   "text": "Black-and-white line-drawn street map in the austere style of an official government tax booklet, with fine ink linework, light stipple shading over pedestrian paving, a simple compass arrow marked N at upper right, and a 50-metre scale bar at lower right. At centre is a rectangular paved plaza labelled 'Tallis Square', bordered on the north by 'Alder Gate', on the south by 'Bramwell Walk', on the west by 'Cisterne Row', and on the east by 'Saltwell Lane'. On the eastern frontage of Tallis Square stands a hatched official building labelled 'Revenue Office — Public Counter' with a small entrance arrow marked 'Public Entrance' opening onto the square. Immediately adjacent to the Revenue Office on Tallis Square stands a square-plan tower with a dial symbol, labelled 'Clock Tower'. A tram stop icon on Bramwell Walk is marked 'Tram Stop — Market Line'.",
+   "title": "Figure 6.1. Street Access Plan for the Revenue Office Public Counter",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Counter Desk",
+     "Days Open",
+     "Attendance Hours",
+     "Permitted Business"
+    ],
+    [
+     "Desk A — Lodgements",
+     "Monday to Friday",
+     "08:30–16:30",
+     "Hand delivery of Forms IR-3 and IR-3S; issue of dated lodgement receipts"
+    ],
+    [
+     "Desk B — General Enquiries",
+     "Monday to Friday",
+     "09:00–15:30",
+     "Supply of blank forms, completion notes, and procedural clarification"
+    ],
+    [
+     "Desk C — Account Statements",
+     "Tuesday and Thursday",
+     "09:30–14:30",
+     "Duplicate notices, payment vouchers, and balance transcripts"
+    ],
+    [
+     "Desk D — Appointed Interviews",
+     "Monday, Wednesday, Friday",
+     "10:00–16:00",
+     "Pre-arranged assessment reviews and estate enquiries"
+    ]
+   ],
+   "text": "Note: All desks close on statutory public holidays of Vessmark and at 12:30 on the final working day of December. The taxpayer shall produce official photographic identification before any duplicate notice or account transcript is released.",
+   "title": "Table 6.1. Public Counter Attendance Hours and Permitted Business",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "6.3 Written and Telephone Enquiries",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Written enquiries regarding the completion of any box on Form IR-3 or Form IR-3S shall be restricted to a single subject per letter and addressed to the Enquiries Desk at the postal box stated in Section 6.1. The taxpayer shall cite the box number concerned, state the factual circumstances concisely, and provide a daytime telephone number. Replies are dispatched by ordinary post in order of receipt, normally within twenty-one working days. During the final month of the filing season, response times may lengthen; an unanswered enquiry does not defer the obligation to lodge a return on time.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Telephone enquiries are received by the Revenue Office Switchboard on (04) 519-2040 between 09:00 and 16:00, Monday to Friday, excluding public holidays. Officers answering telephone calls may confirm whether a return has been logged, verify the posting of remittances, and explain routine completion instructions, but shall not compute liability, check unfiled drafts, or give binding rulings over the line. A taxpayer who acts upon an oral remark in place of a written determination does so without statutory protection.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Revenue Office shall not divulge assessment details, payment balances, or filing status to a spouse, relative, employer, or adviser unless a signed written authority from the taxpayer is held on file. Where a taxpayer appoints an accountant or tax agent, routine correspondence concerning the 2025 return is directed to that representative until the authority is revoked in writing. An unsigned or telegraphed authority is not accepted.",
+   "title": "Authorised Representatives and Confidentiality",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "6.4 Changes of Address, Duplicate Notices, and Undelivered Mail",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A taxpayer who changes residential or postal address after lodging Form IR-3 or Form IR-3S shall notify the Registry in writing without delay, quoting both the former address and the new address together with the Tax Reference Number. A change of address cannot be recorded by telephone. Failure to give written notice does not invalidate any Notice of Assessment, requisition, or demand posted to the last address entered on the Assessment Roll.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Requests for duplicate Notices of Assessment, certified copies of filed returns, or stamped statements of account shall be submitted in writing to the Registry or presented in person at Desk C during the hours shown in Table 6.1. Mail returned to the Revenue Office as undeliverable is retained on the taxpayer's file for administrative record; where an envelope is returned unclaimed, subsequent correspondence may be held for collection at the public counter pending confirmation of a valid address.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Correspondence shall be written in clear ink or typescript on plain white paper of standard size. Facsimile transmissions and unauthenticated electronic messages are not accepted for the lodgement of returns, the revocation of an agent's authority, or the notification of a change of address.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Published by the Forms and Publications Desk, Revenue Office of Vessmark (ed. T. Marrow), 15 September 2025. Additional copies of these notes and blank Forms IR-3 and IR-3S may be obtained without charge upon written application or at the public counter.",
+   "title": "",
+   "type": "footnote"
+  }
+ ]
+}

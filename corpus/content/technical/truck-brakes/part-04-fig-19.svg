@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 880" width="800" height="880">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f2e8"/><stop offset="1" stop-color="#e9e3d3"/></linearGradient>
+<linearGradient id="rail" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d949b"/><stop offset="0.5" stop-color="#d6dadd"/><stop offset="1" stop-color="#6f767d"/></linearGradient>
+<linearGradient id="tyre" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1d1d1f"/><stop offset="0.5" stop-color="#4a4a4e"/><stop offset="1" stop-color="#1d1d1f"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3e6e8"/><stop offset="1" stop-color="#7d848b"/></linearGradient>
+<radialGradient id="diff" cx="0.4" cy="0.35" r="0.8"><stop offset="0" stop-color="#e8eaec"/><stop offset="1" stop-color="#6a7077"/></radialGradient>
+<linearGradient id="cab" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#b9c4cf" stop-opacity="0.35"/></linearGradient>
+</defs>
+<rect width="800" height="880" fill="url(#bg)"/>
+<rect x="12" y="12" width="776" height="856" fill="none" stroke="#9a9484" stroke-width="1"/>
+<!-- centre line -->
+<line x1="400" y1="100" x2="400" y2="860" stroke="#8a8578" stroke-width="0.8" stroke-dasharray="14 4 2 4"/>
+<!-- arrow -->
+<path d="M400 26 L424 62 L408 62 L408 88 L392 88 L392 62 L376 62 Z" fill="#1c1c1c"/>
+<text x="436" y="68" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#1c1c1c">FRONT</text>
+
+<!-- frame rails -->
+<rect x="346" y="300" width="16" height="530" fill="url(#rail)" stroke="#3d4349" stroke-width="1"/>
+<rect x="438" y="300" width="16" height="530" fill="url(#rail)" stroke="#3d4349" stroke-width="1"/>
+<rect x="362" y="316" width="76" height="9" fill="url(#metal)" stroke="#3d4349" stroke-width="0.8"/>
+<rect x="362" y="478" width="76" height="9" fill="url(#metal)" stroke="#3d4349" stroke-width="0.8"/>
+<rect x="362" y="598" width="76" height="9" fill="url(#metal)" stroke="#3d4349" stroke-width="0.8"/>
+<rect x="362" y="780" width="76" height="9" fill="url(#metal)" stroke="#3d4349" stroke-width="0.8"/>
+<rect x="340" y="822" width="120" height="12" rx="3" fill="url(#metal)" stroke="#3d4349" stroke-width="1"/>
+<g fill="#555b61"><circle cx="354" cy="340" r="2"/><circle cx="446" cy="340" r="2"/><circle cx="354" cy="540" r="2"/><circle cx="446" cy="540" r="2"/><circle cx="354" cy="700" r="2"/><circle cx="446" cy="700" r="2"/></g>
+
+<!-- front axle beam -->
+<rect x="225" y="244" width="350" height="14" rx="4" fill="url(#metal)" stroke="#3d4349" stroke-width="1"/>
+<!-- engine/gearbox -->
+<rect x="372" y="335" width="56" height="70" rx="6" fill="#aab1b7" stroke="#3d4349" stroke-width="1"/>
+<rect x="384" y="405" width="32" height="50" rx="4" fill="url(#metal)" stroke="#3d4349" stroke-width="1"/>
+<!-- steering box and linkage -->
+<rect x="318" y="320" width="26" height="22" rx="3" fill="#8b9299" stroke="#3d4349"/>
+<line x1="331" y1="342" x2="331" y2="285" stroke="#2f3438" stroke-width="3"/>
+<line x1="226" y1="266" x2="258" y2="288" stroke="#2f3438" stroke-width="4" stroke-linecap="round"/>
+<line x1="574" y1="266" x2="542" y2="288" stroke="#2f3438" stroke-width="4" stroke-linecap="round"/>
+<line x1="258" y1="288" x2="542" y2="288" stroke="#2f3438" stroke-width="4" stroke-linecap="round"/>
+<circle cx="258" cy="288" r="4" fill="#cfd3d6" stroke="#2f3438"/><circle cx="542" cy="288" r="4" fill="#cfd3d6" stroke="#2f3438"/>
+<circle cx="331" cy="285" r="5" fill="#cfd3d6" stroke="#2f3438"/>
+
+<!-- propeller shaft -->
+<rect x="395" y="450" width="10" height="230" fill="url(#rail)" stroke="#3d4349" stroke-width="0.8"/>
+<rect x="388" y="440" width="24" height="14" rx="3" fill="#9aa1a7" stroke="#3d4349"/>
+<rect x="388" y="540" width="24" height="12" rx="3" fill="#9aa1a7" stroke="#3d4349"/>
+<rect x="388" y="672" width="24" height="14" rx="3" fill="#9aa1a7" stroke="#3d4349"/>
+<line x1="372" y1="546" x2="388" y2="546" stroke="#3d4349" stroke-width="2"/><line x1="412" y1="546" x2="428" y2="546" stroke="#3d4349" stroke-width="2"/>
+
+<!-- rear axle -->
+<rect x="220" y="710" width="360" height="20" rx="5" fill="url(#metal)" stroke="#3d4349" stroke-width="1"/>
+<ellipse cx="400" cy="720" rx="40" ry="32" fill="url(#diff)" stroke="#2f3438" stroke-width="1.5"/>
+<ellipse cx="400" cy="720" rx="26" ry="20" fill="none" stroke="#4b5157" stroke-width="1"/>
+<circle cx="400" cy="720" r="7" fill="#5a6168" stroke="#2f3438"/>
+<g fill="#3d4349"><circle cx="372" cy="705" r="2"/><circle cx="428" cy="705" r="2"/><circle cx="372" cy="735" r="2"/><circle cx="428" cy="735" r="2"/></g>
+<!-- rear springs -->
+<rect x="334" y="705" width="12" height="30" fill="#6e757c" opacity="0.6"/><rect x="454" y="705" width="12" height="30" fill="#6e757c" opacity="0.6"/>
+
+<!-- front wheels -->
+<g>
+<rect x="225" y="226" width="20" height="50" rx="4" fill="#9ea5ab" stroke="#2f3438"/>
+<rect x="175" y="200" width="50" height="100" rx="12" fill="url(#tyre)" stroke="#111" stroke-width="1.5"/>
+<g stroke="#8a8a8e" stroke-width="1"><line x1="180" y1="212" x2="220" y2="212"/><line x1="180" y1="228" x2="220" y2="228"/><line x1="180" y1="244" x2="220" y2="244"/><line x1="180" y1="260" x2="220" y2="260"/><line x1="180" y1="276" x2="220" y2="276"/><line x1="180" y1="290" x2="220" y2="290"/></g>
+<rect x="190" y="225" width="20" height="50" rx="5" fill="#c3c8cc" stroke="#2f3438"/>
+<circle cx="238" cy="268" r="3.5" fill="#d9a21b" stroke="#2f3438"/>
+</g>
+<g>
+<rect x="555" y="226" width="20" height="50" rx="4" fill="#9ea5ab" stroke="#2f3438"/>
+<rect x="575" y="200" width="50" height="100" rx="12" fill="url(#tyre)" stroke="#111" stroke-width="1.5"/>
+<g stroke="#8a8a8e" stroke-width="1"><line x1="580" y1="212" x2="620" y2="212"/><line x1="580" y1="228" x2="620" y2="228"/><line x1="580" y1="244" x2="620" y2="244"/><line x1="580" y1="260" x2="620" y2="260"/><line x1="580" y1="276" x2="620" y2="276"/><line x1="580" y1="290" x2="620" y2="290"/></g>
+<rect x="590" y="225" width="20" height="50" rx="5" fill="#c3c8cc" stroke="#2f3438"/>
+<circle cx="562" cy="268" r="3.5" fill="#d9a21b" stroke="#2f3438"/>
+</g>
+<!-- rear wheels -->
+<g>
+<rect x="220" y="690" width="22" height="60" rx="4" fill="#9ea5ab" stroke="#2f3438"/>
+<rect x="160" y="650" width="60" height="140" rx="14" fill="url(#tyre)" stroke="#111" stroke-width="1.5"/>
+<g stroke="#8a8a8e" stroke-width="1"><line x1="166" y1="666" x2="214" y2="666"/><line x1="166" y1="686" x2="214" y2="686"/><line x1="166" y1="706" x2="214" y2="706"/><line x1="166" y1="726" x2="214" y2="726"/><line x1="166" y1="746" x2="214" y2="746"/><line x1="166" y1="766" x2="214" y2="766"/></g>
+<rect x="176" y="685" width="28" height="70" rx="6" fill="#c3c8cc" stroke="#2f3438"/>
+<circle cx="190" cy="720" r="9" fill="#8b9299" stroke="#2f3438"/>
+<circle cx="234" cy="740" r="3.5" fill="#d9a21b" stroke="#2f3438"/>
+</g>
+<g>
+<rect x="558" y="690" width="22" height="60" rx="4" fill="#9ea5ab" stroke="#2f3438"/>
+<rect x="580" y="650" width="60" height="140" rx="14" fill="url(#tyre)" stroke="#111" stroke-width="1.5"/>
+<g stroke="#8a8a8e" stroke-width="1"><line x1="586" y1="666" x2="634" y2="666"/><line x1="586" y1="686" x2="634" y2="686"/><line x1="586" y1="706" x2="634" y2="706"/><line x1="586" y1="726" x2="634" y2="726"/><line x1="586" y1="746" x2="634" y2="746"/><line x1="586" y1="766" x2="634" y2="766"/></g>
+<rect x="596" y="685" width="28" height="70" rx="6" fill="#c3c8cc" stroke="#2f3438"/>
+<circle cx="610" cy="720" r="9" fill="#8b9299" stroke="#2f3438"/>
+<circle cx="566" cy="740" r="3.5" fill="#d9a21b" stroke="#2f3438"/>
+</g>
+
+<!-- cab, fine outline -->
+<g fill="none" stroke="#2a3a4a" stroke-width="0.9">
+<path d="M296 290 L296 135 Q296 108 322 108 L478 108 Q504 108 504 135 L504 290 Z" fill="url(#cab)"/>
+<path d="M312 148 Q312 124 332 124 L468 124 Q488 124 488 148 L488 168 L312 168 Z"/>
+<line x1="400" y1="124" x2="400" y2="168"/>
+<rect x="312" y="190" width="176" height="86" rx="6"/>
+<line x1="312" y1="233" x2="488" y2="233" stroke-dasharray="3 3"/>
+<rect x="280" y="170" width="14" height="22" rx="3"/><rect x="506" y="170" width="14" height="22" rx="3"/>
+<rect x="296" y="196" width="3" height="56"/><rect x="501" y="196" width="3" height="56"/>
+</g>
+
+<!-- leaders -->
+<g stroke="#1c1c1c" stroke-width="1.4">
+<line x1="120" y1="268" x2="238" y2="268"/>
+<line x1="680" y1="268" x2="562" y2="268"/>
+<line x1="120" y1="740" x2="234" y2="740"/>
+<line x1="680" y1="740" x2="566" y2="740"/>
+</g>
+<!-- circled numbers -->
+<g font-family="Arial, Helvetica, sans-serif" font-size="40" text-anchor="middle" fill="#1c1c1c">
+<circle cx="100" cy="268" r="21" fill="#fff"/><text x="100" y="282">④</text>
+<circle cx="700" cy="268" r="21" fill="#fff"/><text x="700" y="282">③</text>
+<circle cx="100" cy="740" r="21" fill="#fff"/><text x="100" y="754">②</text>
+<circle cx="700" cy="740" r="21" fill="#fff"/><text x="700" y="754">①</text>
+</g>
+</svg>

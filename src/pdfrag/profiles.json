@@ -1,0 +1,201 @@
+{
+  "chat": {
+    "gemma-4-12b-qat": {
+      "name": "Gemma 4 12B",
+      "default": true,
+      "measured": "Tested in December 2026: answers rated 7.5 of 10 on average, about 5 seconds for an answer. Needs a graphics card with 10 GB.",
+      "card_gb": 10,
+      "ctx": {
+        "8": 8192,
+        "10": 16384,
+        "12": 24576
+      },
+      "mute": "<|channel>",
+      "rules": "",
+      "notes": "2026-12-16: mean 7.5 of 10 in eleven domains (Astra), whole answer p50 5 s and p95 under 14 s on a 3080 (estimate), at most 9,491 MiB on the graphics card with the search model",
+      "spare_mib": 500,
+      "levels": [
+        {
+          "name": "sharp",
+          "picture_args": [
+            "--image-max-tokens",
+            840,
+            "-b",
+            2048,
+            "-ub",
+            896
+          ],
+          "need_mib": 9663,
+          "note": "need_mib: our servers' peak while adding and answering (2026-12-16)"
+        },
+        {
+          "name": "light",
+          "ctx": 12288,
+          "picture_args": [
+            "--image-max-tokens",
+            560,
+            "-b",
+            2048,
+            "-ub",
+            512
+          ],
+          "need_mib": 9320,
+          "note": "need_mib: our servers' peak while adding and answering (2026-12-16); quality level with sharp on visual and historical (+0.00 +- 0.39)"
+        },
+        {
+          "name": "kv8",
+          "ctx": 12288,
+          "picture_args": [
+            "--image-max-tokens",
+            560,
+            "-b",
+            2048,
+            "-ub",
+            512
+          ],
+          "args": [
+            "-ctk",
+            "q8_0",
+            "-ctv",
+            "q8_0"
+          ],
+          "need_mib": 9029,
+          "note": "need_mib: our servers' peak while adding and answering (2026-12-16); all on the card, the cache of the context in 8 bits"
+        },
+        {
+          "name": "small",
+          "ctx": 8192,
+          "picture_args": [
+            "--image-max-tokens",
+            560,
+            "-b",
+            2048,
+            "-ub",
+            512
+          ],
+          "args": [
+            "-ctk",
+            "q8_0",
+            "-ctv",
+            "q8_0"
+          ],
+          "need_mib": 8992,
+          "note": "need_mib: our servers' peak while adding and answering (2026-12-16); the cache in 8 bits and half the context"
+        },
+        {
+          "name": "lean",
+          "ctx": 12288,
+          "picture_args": [
+            "--image-max-tokens",
+            560,
+            "-b",
+            2048,
+            "-ub",
+            512,
+            "--no-mmproj-offload"
+          ],
+          "need_mib": 8989,
+          "note": "need_mib: our servers' peak while adding and answering (2026-12-16); the part that reads pictures runs on the processor"
+        },
+        {
+          "name": "iq4",
+          "model": "gemma-4-12b-iq4xs",
+          "picture_args": [
+            "--image-max-tokens",
+            560,
+            "-b",
+            2048,
+            "-ub",
+            512
+          ],
+          "args": [
+            "-ctk",
+            "q8_0",
+            "-ctv",
+            "q8_0"
+          ],
+          "ctx": 12288,
+          "need_mib": 8457,
+          "note": "a smaller file of the same model (IQ4_XS) with the cache in 8 bits; need_mib: our servers' peak while adding and answering (2026-12-16); quality on visual and historical against the reference model +0.02 +- 0.61"
+        },
+        {
+          "name": "q3",
+          "model": "gemma-4-12b-q3km",
+          "picture_args": [
+            "--image-max-tokens",
+            560,
+            "-b",
+            2048,
+            "-ub",
+            512
+          ],
+          "args": [
+            "-ctk",
+            "q8_0",
+            "-ctv",
+            "q8_0"
+          ],
+          "ctx": 12288,
+          "need_mib": 7807,
+          "note": "a smaller file of the same model (Q3_K_M) with the cache in 8 bits; need_mib: our servers' peak while adding and answering (2026-12-16); quality on visual and historical against the reference model -0.06 +- 0.60"
+        },
+        {
+          "name": "q3lean",
+          "model": "gemma-4-12b-q3km",
+          "picture_args": [
+            "--image-max-tokens",
+            560,
+            "-b",
+            2048,
+            "-ub",
+            512,
+            "--no-mmproj-offload"
+          ],
+          "args": [
+            "-ctk",
+            "q8_0",
+            "-ctv",
+            "q8_0"
+          ],
+          "ctx": 12288,
+          "need_mib": 7300,
+          "note": "q3 with the part that reads pictures on the processor, for a small 8 GB card shared with other programs (a T1000, 2026-12-17); need_mib an estimate until measured there"
+        },
+        {
+          "name": "q3swap",
+          "model": "gemma-4-12b-q3km",
+          "picture_args": [
+            "--image-max-tokens",
+            560,
+            "-b",
+            2048,
+            "-ub",
+            512
+          ],
+          "args": [
+            "-ctk",
+            "q8_0",
+            "-ctv",
+            "q8_0"
+          ],
+          "ctx": 12288,
+          "swap": {
+            "ctx": 6144
+          },
+          "need_mib": 7040,
+          "note": "q3 all on the graphics card, nothing on the processor, by taking turns (a small 8 GB card shared with other programs, a T1000, 2026-12-17): while documents wait to be described the server runs with the part that reads pictures and the smaller context of swap.ctx, else without it and with the whole context; chosen only by name (PDFRAG_LEVEL). need_mib measured on a shared 8 GB T1000 (2026-12-17, 61 documents, 882 pages, 22 questions): our servers' peak 7,037 MiB, in the answers turn while pages were read and the search model ran 4 slots (pictures turn 6,667, answering 6,399; the other program's 98 MiB left out). swap.ctx 6,144 rather than 4,096 so that a library card (9,000 characters and 500 tokens) and a close reading of a scan (a picture and up to 3,500 tokens) fit"
+        }
+      ]
+    }
+  },
+  "search": {
+    "embeddinggemma-2": {
+      "name": "EmbeddingGemma 2",
+      "default": true,
+      "measured": "Tested in December 2026: the right page among the first five for 97 of 100 questions.",
+      "document": "title: {title} | text: ",
+      "query": "task: search result | query: ",
+      "notes": "2026-12-15: right page among the first 5 for 0.97 of the technical questions, about 30 ms a search"
+    }
+  }
+}

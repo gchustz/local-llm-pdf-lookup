@@ -1,0 +1,1021 @@
+{
+ "blocks": [
+  {
+   "type": "figure",
+   "title": "",
+   "text": "Master artwork for the statement heading. At the left of the bank name place a blue heron in profile, facing left, standing on one leg in two short ripples of water. The long bill is level with the top of the lettering. A narrow white cut separates the folded wing from the curve of the neck. Print the bird and ripples in solid Wexmoor blue. Set the bank name to the right in dark blue capitals with the division in smaller letters beneath. Keep the account particulars aligned with the right edge of the heading.",
+   "items": [
+    "WEXMOOR BANK",
+    "Business Banking"
+   ],
+   "rows": [],
+   "facts": [
+    "bank-logo"
+   ]
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Business Current Account",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "HOLLIN RIDGE JOINERY LTD\nUnit 6, Hollin Ridge Works\nMill Lane\nOtterby\nNorth Yorkshire\nYO61 8QJ",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Wexmoor Business Current Account ending 4471     Sort code 40-17-62",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "bank-account-number"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1 January to 31 January 2024",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Statement 001",
+   "text": "",
+   "items": [
+    "Statement date: 31 January 2024",
+    "Account name: Hollin Ridge Joinery Ltd",
+    "Account currency: Sterling",
+    "Branch: Otterby Market Place",
+    "Statement frequency: Monthly"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Your account at a glance",
+   "text": "All balances are in credit unless marked DR.",
+   "items": [],
+   "rows": [
+    [
+     "Date",
+     "Summary",
+     "Amount"
+    ],
+    [
+     "01 Jan 2024",
+     "Opening balance",
+     "£86,240.17"
+    ],
+    [
+     "",
+     "Money in",
+     "£52,075.00"
+    ],
+    [
+     "",
+     "Money out",
+     "£38,518.00"
+    ],
+    [
+     "31 Jan 2024",
+     "Closing balance",
+     "£99,797.17"
+    ]
+   ],
+   "facts": [
+    "bank-opening-balance"
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Transactions in January",
+   "text": "The balance shown is the balance after each entry has been applied to your account.",
+   "items": [],
+   "rows": [
+    [
+     "Date",
+     "Type",
+     "Details and reference",
+     "Money out £",
+     "Money in £",
+     "Balance £"
+    ],
+    [
+     "02 Jan",
+     "SO",
+     "HOLLIN RIDGE ESTATES   UNIT 6 RENT",
+     "2,400.00",
+     "",
+     "83,840.17"
+    ],
+    [
+     "02 Jan",
+     "DD",
+     "WEST DALE WATER   00618420",
+     "180.00",
+     "",
+     "83,660.17"
+    ],
+    [
+     "03 Jan",
+     "DD",
+     "MOORLAND MUTUAL   TRADES 67129",
+     "420.00",
+     "",
+     "83,240.17"
+    ],
+    [
+     "04 Jan",
+     "BGC",
+     "BELL & ORDE BUILDING   HRJ 3186",
+     "",
+     "12,540.00",
+     "95,780.17"
+    ],
+    [
+     "05 Jan",
+     "FP",
+     "RYE VALLEY TIMBER LTD   RV 40611",
+     "3,600.00",
+     "",
+     "92,180.17"
+    ],
+    [
+     "08 Jan",
+     "DEB",
+     "OTTERBY SERVICE STN   05 JAN   0926",
+     "75.00",
+     "",
+     "92,105.17"
+    ],
+    [
+     "09 Jan",
+     "DEB",
+     "MILL LANE TOOL HIRE   08 JAN   0926",
+     "125.00",
+     "",
+     "91,980.17"
+    ],
+    [
+     "10 Jan",
+     "FP",
+     "P GARNETT   STAIR DEPOSIT",
+     "",
+     "4,860.00",
+     "96,840.17"
+    ],
+    [
+     "11 Jan",
+     "DD",
+     "PENNINE ASSET FIN   18463 03",
+     "900.00",
+     "",
+     "95,940.17"
+    ],
+    [
+     "12 Jan",
+     "FP",
+     "BRANNOCK HARDWOODS   BH 78114",
+     "8,500.00",
+     "",
+     "87,440.17"
+    ],
+    [
+     "15 Jan",
+     "BGC",
+     "WOLD HOUSE CONTRACTS   REM 00971",
+     "",
+     "9,375.00",
+     "96,815.17"
+    ],
+    [
+     "16 Jan",
+     "FP",
+     "NORTH RIDING GLASS   NRG 0198",
+     "320.00",
+     "",
+     "96,495.17"
+    ],
+    [
+     "17 Jan",
+     "DD",
+     "DALE POWER BUSINESS   33001946",
+     "680.00",
+     "",
+     "95,815.17"
+    ],
+    [
+     "18 Jan",
+     "FP",
+     "A & J WELBURN   LIBRARY FIT OUT",
+     "",
+     "6,250.00",
+     "102,065.17"
+    ],
+    [
+     "22 Jan",
+     "FP",
+     "HMRC CUMBERNAULD   475PL00148216",
+     "4,100.00",
+     "",
+     "97,965.17"
+    ],
+    [
+     "24 Jan",
+     "BGC",
+     "LARCHMERE HOMES LTD   CERT 04",
+     "",
+     "15,840.00",
+     "113,805.17"
+    ],
+    [
+     "26 Jan",
+     "BP",
+     "HOLLIN RIDGE JOINERY   JAN PAY",
+     "15,200.00",
+     "",
+     "98,605.17"
+    ],
+    [
+     "29 Jan",
+     "DD",
+     "WORKSHOP PENSIONS   ER 008416",
+     "1,320.00",
+     "",
+     "97,285.17"
+    ],
+    [
+     "29 Jan",
+     "FP",
+     "TARN END TRANSPORT   TE 1169",
+     "480.00",
+     "",
+     "96,805.17"
+    ],
+    [
+     "30 Jan",
+     "FP",
+     "MRS S DENT   HRJ 3204 BAL",
+     "",
+     "3,210.00",
+     "100,015.17"
+    ],
+    [
+     "31 Jan",
+     "SO",
+     "OTTERBY BOOKKEEPING   MONTHLY",
+     "200.00",
+     "",
+     "99,815.17"
+    ],
+    [
+     "31 Jan",
+     "CHG",
+     "BUSINESS ACCOUNT FEE   DEC 23",
+     "18.00",
+     "",
+     "99,797.17"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Charges taken this month",
+   "text": "The charge for the period 1 December to 31 December 2023 was debited on 31 January. It is included in money out above.",
+   "items": [],
+   "rows": [
+    [
+     "Service",
+     "Number",
+     "Price £",
+     "Charge £"
+    ],
+    [
+     "Business account monthly fee",
+     "1",
+     "18.00",
+     "18.00"
+    ],
+    [
+     "Electronic payments within allowance",
+     "",
+     "",
+     "0.00"
+    ],
+    [
+     "Total charged",
+     "",
+     "",
+     "18.00"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Reading your statement",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "BGC Bank giro credit   BP Bulk payment   CHG Charge   DD Direct Debit   DEB Debit card payment   FP Faster Payment   SO Standing order",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For debit card payments the last four figures in the details column identify the card used. The date alongside the retailer’s name is the transaction date supplied by the retailer. The first column gives the date we put the payment through your account.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Checking an entry",
+   "text": "Please check the entries on this statement and tell us promptly if anything appears wrong. For enquiries about a bulk payment please have the payment date, the total amount and your file reference to hand. Individual payee details are available in Business Online under Payment history.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Your business banking team     Otterby Market Place\nWrite to us at Wexmoor Bank plc, Business Banking, PO Box 84, Otterby, YO61 8WB. Please quote the statement number in correspondence.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1 February to 29 February 2024",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Statement 002",
+   "text": "",
+   "items": [
+    "Statement date: 29 February 2024",
+    "Account name: Hollin Ridge Joinery Ltd",
+    "Account currency: Sterling",
+    "Branch: Otterby Market Place",
+    "Statement frequency: Monthly"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Your account at a glance",
+   "text": "All balances are in credit unless marked DR.",
+   "items": [],
+   "rows": [
+    [
+     "Date",
+     "Summary",
+     "Amount"
+    ],
+    [
+     "01 Feb 2024",
+     "Opening balance",
+     "£99,797.17"
+    ],
+    [
+     "",
+     "Money in",
+     "£47,000.00"
+    ],
+    [
+     "",
+     "Money out",
+     "£45,318.00"
+    ],
+    [
+     "29 Feb 2024",
+     "Closing balance",
+     "£101,479.17"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Transactions in February",
+   "text": "The balance shown is the balance after each entry has been applied to your account.",
+   "items": [],
+   "rows": [
+    [
+     "Date",
+     "Type",
+     "Details and reference",
+     "Money out £",
+     "Money in £",
+     "Balance £"
+    ],
+    [
+     "01 Feb",
+     "SO",
+     "HOLLIN RIDGE ESTATES   UNIT 6 RENT",
+     "2,400.00",
+     "",
+     "97,397.17"
+    ],
+    [
+     "01 Feb",
+     "DD",
+     "WEST DALE WATER   00618420",
+     "180.00",
+     "",
+     "97,217.17"
+    ],
+    [
+     "02 Feb",
+     "DD",
+     "MOORLAND MUTUAL   TRADES 67129",
+     "420.00",
+     "",
+     "96,797.17"
+    ],
+    [
+     "02 Feb",
+     "FP",
+     "MARTON & SONS   HRJ 3210",
+     "",
+     "7,200.00",
+     "103,997.17"
+    ],
+    [
+     "05 Feb",
+     "FP",
+     "RYE VALLEY TIMBER LTD   RV 41092",
+     "5,800.00",
+     "",
+     "98,197.17"
+    ],
+    [
+     "06 Feb",
+     "DEB",
+     "OTTERBY SERVICE STN   05 FEB   0926",
+     "83.46",
+     "",
+     "98,113.71"
+    ],
+    [
+     "07 Feb",
+     "DEB",
+     "DALES ABRASIVES LTD   06 FEB   0926",
+     "116.54",
+     "",
+     "97,997.17"
+    ],
+    [
+     "08 Feb",
+     "BGC",
+     "LARCHMERE HOMES LTD   CERT 05",
+     "",
+     "11,880.00",
+     "109,877.17"
+    ],
+    [
+     "12 Feb",
+     "DD",
+     "PENNINE ASSET FIN   18463 03",
+     "900.00",
+     "",
+     "108,977.17"
+    ],
+    [
+     "13 Feb",
+     "FP",
+     "J LISTER   KITCHEN DOORS",
+     "",
+     "4,120.00",
+     "113,097.17"
+    ],
+    [
+     "14 Feb",
+     "FP",
+     "BRANNOCK HARDWOODS   BH 78809",
+     "12,400.00",
+     "",
+     "100,697.17"
+    ],
+    [
+     "15 Feb",
+     "FP",
+     "NORTH RIDING GLASS   NRG 0281",
+     "287.60",
+     "",
+     "100,409.57"
+    ],
+    [
+     "16 Feb",
+     "BGC",
+     "BELL & ORDE BUILDING   HRJ 3216",
+     "",
+     "15,500.00",
+     "115,909.57"
+    ],
+    [
+     "19 Feb",
+     "DD",
+     "DALE POWER BUSINESS   33001946",
+     "712.40",
+     "",
+     "115,197.17"
+    ],
+    [
+     "21 Feb",
+     "FP",
+     "HMRC CUMBERNAULD   475PL00148216",
+     "4,350.00",
+     "",
+     "110,847.17"
+    ],
+    [
+     "22 Feb",
+     "FP",
+     "OTTERBY HALL TRUST   HRJ 3221",
+     "",
+     "2,350.00",
+     "113,197.17"
+    ],
+    [
+     "23 Feb",
+     "BP",
+     "HOLLIN RIDGE JOINERY   FEB PAY",
+     "15,650.00",
+     "",
+     "97,547.17"
+    ],
+    [
+     "26 Feb",
+     "DD",
+     "WORKSHOP PENSIONS   ER 008416",
+     "1,346.00",
+     "",
+     "96,201.17"
+    ],
+    [
+     "27 Feb",
+     "FP",
+     "TARN END TRANSPORT   TE 1221",
+     "454.00",
+     "",
+     "95,747.17"
+    ],
+    [
+     "28 Feb",
+     "BGC",
+     "FELL COURT INTERIORS   FC 1784",
+     "",
+     "5,950.00",
+     "101,697.17"
+    ],
+    [
+     "29 Feb",
+     "SO",
+     "OTTERBY BOOKKEEPING   MONTHLY",
+     "200.00",
+     "",
+     "101,497.17"
+    ],
+    [
+     "29 Feb",
+     "CHG",
+     "BUSINESS ACCOUNT FEE   JAN 24",
+     "18.00",
+     "",
+     "101,479.17"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Charges taken this month",
+   "text": "The charge for the period 1 January to 31 January 2024 was debited on 29 February. It is included in money out above.",
+   "items": [],
+   "rows": [
+    [
+     "Service",
+     "Number",
+     "Price £",
+     "Charge £"
+    ],
+    [
+     "Business account monthly fee",
+     "1",
+     "18.00",
+     "18.00"
+    ],
+    [
+     "Electronic payments within allowance",
+     "",
+     "",
+     "0.00"
+    ],
+    [
+     "Total charged",
+     "",
+     "",
+     "18.00"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Reading your statement",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "BGC Bank giro credit   BP Bulk payment   CHG Charge   DD Direct Debit   DEB Debit card payment   FP Faster Payment   SO Standing order",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A reference shown against a credit is the information sent to us by the paying bank. Where the reference is too long to fit in the space available we print the first part only. You can view the payment details by selecting the credit in Business Online.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Standing orders and Direct Debits",
+   "text": "When a collection date falls on a Saturday, Sunday or bank holiday the payment will usually appear on the next working day. Please allow for this when checking the payments due to leave your account at the end of a month.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Your business banking team     Otterby Market Place\nWrite to us at Wexmoor Bank plc, Business Banking, PO Box 84, Otterby, YO61 8WB. Please quote the statement number in correspondence.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1 March to 31 March 2024",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Statement 003",
+   "text": "",
+   "items": [
+    "Statement date: 31 March 2024",
+    "Account name: Hollin Ridge Joinery Ltd",
+    "Account currency: Sterling",
+    "Branch: Otterby Market Place",
+    "Statement frequency: Monthly"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Your account at a glance",
+   "text": "All balances are in credit unless marked DR.",
+   "items": [],
+   "rows": [
+    [
+     "Date",
+     "Summary",
+     "Amount"
+    ],
+    [
+     "01 Mar 2024",
+     "Opening balance",
+     "£101,479.17"
+    ],
+    [
+     "",
+     "Money in",
+     "£50,000.00"
+    ],
+    [
+     "",
+     "Money out",
+     "£48,918.00"
+    ],
+    [
+     "31 Mar 2024",
+     "Closing balance",
+     "£102,561.17"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Transactions in March",
+   "text": "The balance shown is the balance after each entry has been applied to your account.",
+   "items": [],
+   "rows": [
+    [
+     "Date",
+     "Type",
+     "Details and reference",
+     "Money out £",
+     "Money in £",
+     "Balance £"
+    ],
+    [
+     "01 Mar",
+     "SO",
+     "HOLLIN RIDGE ESTATES   UNIT 6 RENT",
+     "2,400.00",
+     "",
+     "99,079.17"
+    ],
+    [
+     "01 Mar",
+     "DD",
+     "WEST DALE WATER   00618420",
+     "180.00",
+     "",
+     "98,899.17"
+    ],
+    [
+     "04 Mar",
+     "DD",
+     "MOORLAND MUTUAL   TRADES 67129",
+     "420.00",
+     "",
+     "98,479.17"
+    ],
+    [
+     "04 Mar",
+     "BGC",
+     "WOLD HOUSE CONTRACTS   REM 01046",
+     "",
+     "9,450.00",
+     "107,929.17"
+    ],
+    [
+     "05 Mar",
+     "FP",
+     "RYE VALLEY TIMBER LTD   RV 41638",
+     "7,420.00",
+     "",
+     "100,509.17"
+    ],
+    [
+     "06 Mar",
+     "DEB",
+     "OTTERBY SERVICE STN   05 MAR   0926",
+     "91.28",
+     "",
+     "100,417.89"
+    ],
+    [
+     "07 Mar",
+     "DEB",
+     "MILL LANE TOOL HIRE   06 MAR   0926",
+     "108.72",
+     "",
+     "100,309.17"
+    ],
+    [
+     "08 Mar",
+     "FP",
+     "P GARNETT   STAIR BALANCE",
+     "",
+     "6,550.00",
+     "106,859.17"
+    ],
+    [
+     "11 Mar",
+     "DD",
+     "PENNINE ASSET FIN   18463 03",
+     "900.00",
+     "",
+     "105,959.17"
+    ],
+    [
+     "12 Mar",
+     "BGC",
+     "LARCHMERE HOMES LTD   CERT 06",
+     "",
+     "12,360.00",
+     "118,319.17"
+    ],
+    [
+     "14 Mar",
+     "FP",
+     "FENWRIGHT FIXINGS   FF 240306",
+     "2,580.00",
+     "",
+     "115,739.17"
+    ],
+    [
+     "15 Mar",
+     "FP",
+     "BRANNOCK HARDWOODS   BH 79552",
+     "10,800.00",
+     "",
+     "104,939.17"
+    ],
+    [
+     "18 Mar",
+     "FP",
+     "NORTH RIDING GLASS   NRG 0374",
+     "355.20",
+     "",
+     "104,583.97"
+    ],
+    [
+     "18 Mar",
+     "DD",
+     "DALE POWER BUSINESS   33001946",
+     "644.80",
+     "",
+     "103,939.17"
+    ],
+    [
+     "19 Mar",
+     "FP",
+     "H BAINES   OAK WINDOWS DEP",
+     "",
+     "3,640.00",
+     "107,579.17"
+    ],
+    [
+     "21 Mar",
+     "FP",
+     "HMRC CUMBERNAULD   475PL00148216",
+     "4,500.00",
+     "",
+     "103,079.17"
+    ],
+    [
+     "22 Mar",
+     "BGC",
+     "BELL & ORDE BUILDING   HRJ 3248",
+     "",
+     "13,920.00",
+     "116,999.17"
+    ],
+    [
+     "25 Mar",
+     "BP",
+     "HOLLIN RIDGE JOINERY   MAR PAY",
+     "16,500.00",
+     "",
+     "100,499.17"
+    ],
+    [
+     "26 Mar",
+     "DD",
+     "WORKSHOP PENSIONS   ER 008416",
+     "1,392.00",
+     "",
+     "99,107.17"
+    ],
+    [
+     "27 Mar",
+     "FP",
+     "TARN END TRANSPORT   TE 1284",
+     "408.00",
+     "",
+     "98,699.17"
+    ],
+    [
+     "28 Mar",
+     "FP",
+     "MARTON & SONS   HRJ 3252",
+     "",
+     "4,080.00",
+     "102,779.17"
+    ],
+    [
+     "28 Mar",
+     "SO",
+     "OTTERBY BOOKKEEPING   MONTHLY",
+     "200.00",
+     "",
+     "102,579.17"
+    ],
+    [
+     "28 Mar",
+     "CHG",
+     "BUSINESS ACCOUNT FEE   FEB 24",
+     "18.00",
+     "",
+     "102,561.17"
+    ]
+   ],
+   "facts": [
+    "bank-fenwright-payment"
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Charges taken this month",
+   "text": "The charge for the period 1 February to 29 February 2024 was debited on 28 March. It is included in money out above.",
+   "items": [],
+   "rows": [
+    [
+     "Service",
+     "Number",
+     "Price £",
+     "Charge £"
+    ],
+    [
+     "Business account monthly fee",
+     "1",
+     "18.00",
+     "18.00"
+    ],
+    [
+     "Electronic payments within allowance",
+     "",
+     "",
+     "0.00"
+    ],
+    [
+     "Total charged",
+     "",
+     "",
+     "18.00"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Reading your statement",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "BGC Bank giro credit   BP Bulk payment   CHG Charge   DD Direct Debit   DEB Debit card payment   FP Faster Payment   SO Standing order",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The closing balance includes all entries booked to your account by the close of the statement period. Card purchases awaiting collection by the retailer may already have reduced the amount available to spend. These purchases will appear on your statement when we debit the account.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Copies for your records",
+   "text": "To obtain a copy select Statements in Business Online, choose the account and enter the month and year required. For a paper copy please contact your business banking team. We will tell you of any charge before placing your order.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Your business banking team     Otterby Market Place\nWrite to us at Wexmoor Bank plc, Business Banking, PO Box 84, Otterby, YO61 8WB. Please quote the statement number in correspondence.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

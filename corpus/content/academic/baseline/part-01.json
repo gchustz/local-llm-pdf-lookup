@@ -1,0 +1,231 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "1. Introduction",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Most of the organic carbon below the plough layer is old. Radiocarbon ages of several thousand years are common at depths of half a metre, and the usual reading is that this carbon persists because it is chemically recalcitrant, physically occluded or simply starved of energy. Roots reach into these horizons, though, and they leak low-molecular-weight compounds as they grow. If the energy limitation is real, a small input of easily used carbon might be enough to wake the subsoil microbial community and set it working on the older material around it. This is the priming effect, and it has been studied far more in topsoil than below it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The question matters for budgets. Deep-rooting crops and perennial grasses are often promoted as a way to store carbon at depth. If their exudates also destabilise the carbon already there, part of the gain is lost. We do not know the size of that loss, and we could not find an incubation that tested it in a loess subsoil with a realistic exudate mixture, pulsed as roots would deliver it and not applied in one large dose.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**In this paper, subsoil means the 30–60 cm depth interval.**",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "base-subsoil-def"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We hypothesised that repeated pulses of exudate-like carbon increase the mineralisation of soil-derived carbon in subsoil, but not in topsoil, where energy is not limiting.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "2. Site and soils",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Soils came from the Varnmoor research farm, on a gently dissected loess plateau at about 210 m above sea level. The mean annual temperature is 8.9 °C and annual rainfall is around 640 mm. The sampled field has been under permanent grassland, grazed lightly in summer and never ploughed within farm records, which go back to the 1950s. The vegetation is dominated by perennial ryegrass and meadow fescue with some white clover.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We sampled in autumn 2012 with a hand auger (30 mm diameter) at twelve points along a 40 m transect, taking the 0–15 cm and 30–60 cm layers separately. The 15–30 cm layer was discarded. Cores from each depth were pooled by layer, kept cool in the field and sieved to 2 mm within 48 h, and visible roots and stones were removed by hand. Sieved soil was stored at 4 °C for no more than three weeks before the incubation began. Basic properties are in Table 1.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 1. Properties of the Varnmoor soils used in the incubation (mean of three analytical replicates).",
+   "text": "Texture by laser diffraction; SOC by dry combustion after removal of carbonate (none detected); pH in 0.01 M CaCl2 at 1:2.5.",
+   "items": [],
+   "rows": [
+    [
+     "Property",
+     "0–15 cm",
+     "30–60 cm"
+    ],
+    [
+     "pH",
+     "5.8",
+     "6.1"
+    ],
+    [
+     "SOC (%)",
+     "3.10",
+     "0.42"
+    ],
+    [
+     "Total N (%)",
+     "0.29",
+     "0.05"
+    ],
+    [
+     "C:N",
+     "10.7",
+     "8.4"
+    ],
+    [
+     "Clay (%)",
+     "19",
+     "23"
+    ],
+    [
+     "Silt (%)",
+     "68",
+     "64"
+    ],
+    [
+     "Bulk density (g cm⁻³)",
+     "1.12",
+     "1.41"
+    ]
+   ],
+   "facts": [
+    "base-varnmoor-ph"
+   ]
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "3. Incubation design",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Artificial root exudate (ARE) was made from three compounds chosen to represent the main classes found in grass root exudates: glucose (sugar), trisodium citrate (organic acid) and L-alanine (amino acid). They were combined at a carbon ratio of 5:3:2. All three were purchased uniformly labelled at 99 atom% 13C. The solution was prepared fresh for each dose at a concentration that allowed 1 mL to be added per 10 g of soil, and pH was adjusted to 6.0 with dilute NaOH.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Moist soil equivalent to 50 g dry mass was weighed into 500 mL glass jars. Soils were pre-incubated for seven days at the experimental temperature to let the flush from sieving subside. Each jar then received either ARE or an equal volume of deionised water as a control. Three ARE pulses of 50 µg C g⁻¹ soil were added on days 0, 7 and 14, giving a cumulative addition of 150 µg C g⁻¹. Solutions were applied dropwise with a syringe over the soil surface, and water content was corrected afterwards by weighing.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "base-are-dose"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Jars were incubated in the dark at 15 °C and 60% water-holding capacity, with n = 6 per treatment and depth combination. This gave 24 jars in total. Jars were sealed with gas-tight lids fitted with septa. Headspace was sampled at 1, 2, 4, 7, 8, 10, 14, 15, 17 and 21 days, then flushed with CO2-free air and resealed. CO2 concentration was measured by infrared gas analysis, and the 13C abundance of the CO2 was measured by isotope-ratio mass spectrometry on a subsample.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "base-incubation-conditions"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Total CO2 was split into ARE-derived and soil-derived parts with a two-source mixing model, using the measured 13C abundance of the labelled ARE and of the unlabelled soil CO2 in control jars as end-members. Soil-derived CO2 was summed over time to give a cumulative curve for each jar. Because the ARE is almost fully labelled, uncertainty in the partitioning is dominated by the soil end-member, which varied by less than 0.3‰ among control replicates.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We define the priming effect as a relative quantity measured at a fixed day: the percentage increase in cumulative soil-derived CO2 in ARE-treated jars over the mean of the control jars at day 21. Fixing the day makes values comparable between depths with very different respiration rates. Treatment means were compared by Welch's t-test within each depth, and a priming effect was reported only where the difference in cumulative soil-derived CO2 was significant at P < 0.05.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "base-priming-def"
+   ]
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "4. Results",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Control subsoil respired slowly and steadily, reaching a cumulative 41 µg CO2-C g⁻¹ by day 21. In ARE-treated subsoil, soil-derived CO2 rose within a day of each pulse and stayed above control rates for three to four days before falling back. By day 21 the cumulative soil-derived CO2 was 38% higher than in controls (P = 0.004). Each pulse produced a slightly larger response than the one before it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "In topsoil, ARE-derived CO2 accounted for most of the added carbon within a few days, but soil-derived CO2 did not differ from controls (P = 0.41). Between 58% and 66% of the added label had been respired by day 21 in both layers, so the difference was not caused by the amount of exudate carbon used.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "5. Discussion",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Pulsed exudate carbon increased the loss of old carbon from the subsoil and did nothing measurable in the topsoil. The topsoil result is what one would expect if its microbes already have enough energy and nitrogen. The subsoil is different. Its C:N ratio is lower, but total nitrogen is tiny, and most of it is probably bound to mineral surfaces.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We propose microbial nitrogen mining as the mechanism. Labile carbon supplies energy to microbes that are short of nitrogen, and they respond by breaking down organic matter to release it, with carbon dioxide as a by-product. This fits the growing response to successive pulses and the lack of any effect in the nitrogen-richer topsoil. We have not measured enzyme activities or mineral nitrogen, so the explanation is a proposal, and a test with added nitrogen is the obvious next step.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Caveats are plain. The incubation was short, the soil was disturbed and sieved, and the exudate mixture was simpler than anything a root produces. Even so, the effect is large enough that deep carbon should not be treated as inert when root inputs change.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

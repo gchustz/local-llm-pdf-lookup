@@ -1,0 +1,358 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Management of Orvane Fever in Adult Inpatients — First Edition",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Issuing Body: Northmere Regional Clinical Guidelines Group",
+    "Lead Author: Dr Imelda Faraway-Struan, Consultant in Infectious Pathobiology, Highmere Infirmary",
+    "Publication Date: 2021-03-08",
+    "Edition: First Edition",
+    "Document Reference: NRCGG-CG-2021-014",
+    "Target Audience: Acute physicians, infectious diseases specialists, hospital pharmacists, microbiologists, and inpatient nursing staff across the Northmere Regional Hospital Network"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "Document Control and Publication Details",
+   "type": "record"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "FICTIONAL TEST MATERIAL — all drugs, conditions and trials are invented; not for clinical use.",
+   "title": "Important Notice",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1. Scope and Purpose",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.1 Background and Purpose",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Over the past five years, acute hospital trusts across the Northmere region have documented a steady seasonal rise in adult inpatient admissions attributable to Orvane fever, an endemic tick-borne febrile infection concentrated within the upland parishes and wooded valleys of the regional catchment. A retrospective multi-site service review commissioned by the Northmere Regional Health Board in 2019—the Northmere Regional Acute Audit—identified considerable inter-hospital variation in diagnostic ascertainment, baseline renal assessment, antimicrobial prescribing, laboratory monitoring, and ward infection control practices. In response, the Northmere Regional Clinical Guidelines Group convened a multidisciplinary working party to produce this First Edition clinical guideline. Its purpose is to establish a uniform, auditable standard for the inpatient management of Orvane fever across Northmere, encompassing clinical case definition, initiation of Quenzaprine therapy with renal adjustment based on creatinine clearance (CrCl), therapeutic trough monitoring, supportive care including Ostebrin cooling gel, ward isolation precautions, and regional adverse-event reporting.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.2 Clinical Scope and Exclusions",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "This guideline applies strictly to adult patients aged 16 years and over who are admitted as inpatients to acute medical units, general medical wards, infectious diseases units, or high-dependency facilities within the Northmere Regional Hospital Network with suspected or confirmed Orvane fever. Paediatric patients under 16 years of age are explicitly excluded from the scope of this document; assessment, renal estimation, and inpatient treatment protocols for children and young people fall under the separate remit of the Northmere Regional Paediatric Formulary Committee and must not be extrapolated from these adult recommendations. Equally, this guideline excludes outpatient care, primary care management, community nursing follow-up, and ambulatory assessment pathways for patients suitable for discharge without hospital admission. While designed to standardise routine inpatient care, these recommendations do not replace individualised clinical judgement by senior admitting physicians where patients present with pregnancy, complex multimorbidity, or severe intercurrent organ dysfunction.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.3 Governance, Development Methodology, and Group Membership",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The working party was chaired by Dr Imelda Faraway-Struan and brought together clinical, pharmaceutical, microbiological, nursing, and lay representation from across participating Northmere acute trusts. Recommendations were developed through structured consensus following review of regional surveillance returns, findings from the Moorland-1 Observational Cohort, and case records held in the Alderbridge Inpatient Registry. Where controlled comparative data remain sparse, the Group adopted measured consensus positions prioritising diagnostic consistency and inpatient safety. All members filed written declarations of interest confirming no financial, advisory, or commercial links with the manufacturers or distributors of Quenzaprine or Ostebrin cooling gel. Following a six-week consultation across regional hospital clinical governance committees, this First Edition was formally ratified on 8 March 2021.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Name",
+     "Role and Specialty",
+     "Employing Institution"
+    ],
+    [
+     "Dr Imelda Faraway-Struan",
+     "Chair and Lead Author; Consultant in Infectious Pathobiology",
+     "Highmere Infirmary"
+    ],
+    [
+     "Dr Alasdair Pembrook",
+     "Consultant Physician in Acute Internal Medicine",
+     "Pennworth Royal Hospital"
+    ],
+    [
+     "Dr Mirabel Osei-Tann",
+     "Consultant Medical Microbiologist",
+     "Northmere Regional Microbiology Reference Unit"
+    ],
+    [
+     "Mr Gareth Lindholme",
+     "Principal Antimicrobial Pharmacist",
+     "Calderwick District General Hospital"
+    ],
+    [
+     "Dr Fiona Catterick",
+     "Consultant Nephrologist (Renal Dosing Lead)",
+     "Oakhaven Regional Medical Centre"
+    ],
+    [
+     "Ms Brenda Halstead",
+     "Lead Nurse Specialist in Infection Prevention",
+     "Highmere Infirmary"
+    ],
+    [
+     "Mr Owen Brackenridge",
+     "Lay Member and Regional Patient Representative",
+     "Northmere Patient Advisory Forum"
+    ]
+   ],
+   "text": "All listed members reviewed and endorsed the First Edition text prior to ratification on 2021-03-08.",
+   "title": "Table 1. Membership of the Northmere Regional Clinical Guidelines Group (Orvane Fever Working Party)",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2. Orvane Fever: Definition and Diagnosis",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.1 Aetiology, Vector Ecology, and Regional Epidemiology",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Orvane fever is an acute, tick-borne febrile illness endemic to the upland bracken slopes, heather moorland, and damp deciduous valley margins of the Northmere region. The disease is caused by Orvanella febricosa, a fastidious, slow-growing vector-borne bacterium maintained in enzootic transmission cycles among wild moorland lagomorphs, woodland voles, and grazing hill sheep. Human transmission occurs predominantly via the bite of nymphal or adult stages of the Northmere bracken tick, Vellotarsus hirtipes, which displays peak questing activity between late May and early October, particularly during warm, humid spells following spring rainfall. Admissions recorded in the Alderbridge Inpatient Registry show pronounced seasonality, with more than four fifths of hospitalised cases presenting between June and September. Forestry workers, upland agricultural labourers, rural estate staff, and recreational hill walkers comprise a substantial share of admissions, although wooded peri-urban valley corridors also generate sporadic cases. Approximately one third of adult inpatients with subsequently confirmed infection recall no tick attachment, reflecting the painless nature of nymphal feeding; absence of a remembered bite must therefore never exclude the diagnosis.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.2 Clinical Presentation and Natural Course",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Following inoculation, the incubation period of Orvane fever typically spans 5 to 12 days, though intervals of 3 to 18 days have been recorded in the Moorland-1 Observational Cohort. Illness ordinarily opens with an abrupt, non-specific systemic prodrome featuring marked malaise, recurrent rigors, throbbing frontal headache, deep aching myalgia involving the calves and lumbar musculature, symmetrical large-joint arthralgia, anorexia, and intermittent nausea without prominent diarrhoea. Over the next 24 to 48 hours, fever becomes persistently elevated and poorly responsive to routine ward cooling measures, accompanied by emergence of the characteristic dermatological manifestation of the illness (see Figure 1). In otherwise healthy adults presenting promptly, the acute febrile phase generally stabilises over several days; however, delayed presentation or untreated disease in hospitalised adults is associated with progressive prostration, intravascular volume depletion, transient mild hepatic transaminase elevation, mild-to-moderate reduction in circulating platelets, and reversible impairment of renal excretory function evident on creatinine clearance (CrCl) estimation. Prolonged high pyrexia in older or frail inpatients carries a recognised risk of acute confusion and haemodynamic compromise.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.3 Inpatient Case Definition",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "old-case-definition"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "To ensure consistent clinical ascertainment, regional surveillance, and prompt initiation of inpatient management across all Northmere trusts, the Group defines a clinical inpatient case of Orvane fever as an adult aged 16 years or over presenting with a documented core body temperature of 38.5 °C or greater lasting for more than 24 hours, together with the characteristic cutaneous rash of the condition (illustrated in Figure 1). Both elements are required to fulfil the formal First Edition case definition at initial inpatient diagnosis. Because cutaneous signs occasionally develop several hours after pyrexia becomes established, admitting teams evaluating febrile adults with plausible regional vector exposure should repeat a thorough, well-lit skin inspection at 12-hour intervals during the first day of admission. Where a patient satisfies both elements of this clinical case definition alongside compatible regional exposure within the preceding three weeks, clinicians should classify the illness as a suspected case and commence inpatient management without awaiting reference laboratory confirmation.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "old-rash-salmon-ring"
+   ],
+   "items": [
+    "Salmon-ring rash",
+    "2–4 cm rings",
+    "Pale centres",
+    "Forearm (volar aspect)",
+    "Scale: 0–4 cm"
+   ],
+   "rows": [],
+   "text": "Hand-drawn-style clinical medical illustration in fine black ink line work with restrained pink-orange watercolour wash, depicting the volar surface of an adult human forearm from the wrist crease to just below the antecubital fossa. Scattered across the mid-forearm are five discrete, well-demarcated circular lesions measuring 2–4 cm in diameter, each formed by a distinct salmon-pink outer ring enclosing a clearly demarcated pale centre of normal-appearing skin. A simple hand-drawn centimetre scale bar (0 to 4 cm) is placed horizontally below the limb, with neat ink leader lines pointing from key morphological and anatomical features to the printed labels.",
+   "title": "Figure 1. Clinical illustration of the characteristic cutaneous eruption of Orvane fever.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Perform skin examinations under bright natural daylight or neutral-white clinical overhead lighting, as dim bedside illumination frequently obscures subtle cutaneous colour contrast. Record the earliest time the eruption was observed by the patient or ward staff, note its anatomical distribution in the admission clerking, and reassess at least twice daily during the acute febrile phase. Where clinical photography is obtained for the inpatient record, document patient consent and position a calibrated measurement strip adjacent to the involved skin.",
+   "title": "Practical Guidance on Cutaneous Examination",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.4 Diagnostic Assessment and Microbiological Confirmation",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Every adult admitted with suspected Orvane fever requires a structured baseline clinical and laboratory workup prior to initiating antimicrobial therapy. Admission clerking should document residential postcode, recent occupational or recreational visits to Northmere upland or woodland localities, contact with domestic dogs or livestock harbouring ticks, and any remedies taken prior to hospital attendance. Venous blood samples should be drawn before the first dose of Quenzaprine to establish haematological and biochemical baselines and preserve molecular assay sensitivity. Admitting clinicians must calculate baseline creatinine clearance (CrCl) promptly from admission serum creatinine, age, sex, and measured body weight, as renal dosing band allocation depends directly on this measurement. Confirmatory testing is undertaken centrally by the Northmere Regional Microbiology Reference Unit via two complementary modalities: acute-phase whole-blood Orvanella Polymerase Chain Reaction (O-PCR), which provides highest yield during the first seven days of fever, and paired Orvane Serological Agglutination Assay (OSAA) testing on acute admission serum and convalescent serum collected 14 to 21 days later.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Investigation",
+     "Specimen and Timing",
+     "Expected Findings in Orvane Fever",
+     "Clinical Rationale"
+    ],
+    [
+     "Full blood count",
+     "EDTA blood on admission",
+     "Mild-to-moderate thrombocytopenia; normal or mildly reduced leukocyte count",
+     "Assess haematological involvement and set inpatient baseline"
+    ],
+    [
+     "Renal biochemistry and CrCl",
+     "Serum on admission; repeat every 48 h",
+     "Normal or mild pre-renal rise in urea and creatinine",
+     "Calculate baseline CrCl to guide Quenzaprine renal dosing band"
+    ],
+    [
+     "Liver function panel",
+     "Serum on admission",
+     "Mild transaminase elevation (1.5–3 times upper limit); normal bilirubin",
+     "Screen for transient hepatic involvement prior to treatment"
+    ],
+    [
+     "Inflammatory markers",
+     "Serum C-reactive protein on admission",
+     "Moderately raised C-reactive protein",
+     "Evaluate systemic inflammatory response and track resolution"
+    ],
+    [
+     "Orvanella PCR (O-PCR)",
+     "EDTA blood prior to first Quenzaprine dose",
+     "Positive in 75–85% of confirmed cases sampled within 7 days of onset",
+     "Rapid confirmation; negative late sample does not exclude disease"
+    ],
+    [
+     "Orvane Serological Agglutination Assay (OSAA)",
+     "Clotted serum on admission and day 14–21",
+     "Fourfold or greater titre rise, or single acute titre ≥1:320",
+     "Definitive serological confirmation and regional surveillance"
+    ]
+   ],
+   "text": "Empirical inpatient treatment must not be withheld pending O-PCR or OSAA turnaround when clinical case criteria and exposure history are satisfied.",
+   "title": "Table 2. Recommended Baseline and Confirmatory Laboratory Investigations on Admission",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.5 Differential Diagnosis and Diagnostic Classification",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Because early Orvane fever shares non-specific systemic symptoms with other seasonal infections encountered across Northmere, clinicians should maintain a broad differential diagnosis at triage while reviewing epidemiological exposures and evolving cutaneous signs. For consistent ward handover, regional audit, and public health notification, admitted patients should be grouped into three working diagnostic categories: confirmed cases, where clinical criteria are supported by positive O-PCR or diagnostic OSAA seroconversion; probable cases, where clinical criteria and compatible regional exposure are accompanied by negative workup for alternative aetiologies while convalescent serology remains pending; and cases under investigation, comprising febrile inpatients with plausible tick exposure whose cutaneous findings remain absent or equivocal at admission and who require close observation and scheduled diagnostic re-evaluation.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Condition",
+     "Typical Exposure and Season",
+     "Distinguishing Clinical and Laboratory Features",
+     "Primary Diagnostic Test"
+    ],
+    [
+     "Bramfield relapsing fever",
+     "Rural stone dwellings or barns; year-round",
+     "Cyclical febrile paroxysms separated by 4–6 afebrile days; splenomegaly; no sustained rash",
+     "Dark-field blood smear during febrile peak"
+    ],
+    [
+     "Keldwater spotted erythema",
+     "Lowland river meadows; late spring to autumn",
+     "Fine petechial eruption over lower limbs and flanks; conjunctival suffusion; hyponatraemia",
+     "Keldwater indirect immunofluorescence panel"
+    ],
+    [
+     "Tarnholm seasonal exanthem",
+     "Household or workplace respiratory contact; summer to autumn",
+     "Short-lived moderate fever, pharyngitis, and diffuse truncal flushing; normal platelets",
+     "Nasopharyngeal viral multiplex panel"
+    ],
+    [
+     "Sallowmere febrile myopathy",
+     "Agricultural soil or stagnant water; late summer",
+     "Severe proximal muscle tenderness, markedly raised creatine kinase, and dark urine without rash",
+     "Sallowmere microscopic agglutination serology"
+    ],
+    [
+     "Fellbridge tick-borne lymphadenitis",
+     "Upland woodland; May to September",
+     "Focal necrotic eschar at bite site with tender regional lymphadenopathy; milder systemic illness",
+     "Eschar swab molecular assay"
+    ]
+   ],
+   "text": "Where regional tick-borne infections cannot be differentiated reliably at admission, seek early advice from the on-call Consultant in Infectious Pathobiology.",
+   "title": "Table 3. Principal Regional Differential Diagnoses in Adult Inpatients Presenting with Acute Febrile Illness",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Once an adult inpatient satisfies the clinical case definition and baseline diagnostic investigations—including formal creatinine clearance (CrCl) estimation and pre-treatment microbiological specimens—have been arranged, admitting teams should proceed promptly to the antimicrobial prescribing protocol in Section 3, alongside the monitoring schedule in Section 4 and the supportive care and ward isolation measures in Section 5. All confirmed and probable cases must be notified electronically to the Northmere Health Protection Desk within 48 hours of hospital admission to support ongoing regional vector surveillance.",
+   "title": "",
+   "type": "para"
+  }
+ ]
+}

@@ -1,0 +1,357 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "4. Detergent and Dosing",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The AquaSpin 7 draws detergent and additives from the drawer at the top left of the control panel and flushes them into the drum with fresh water at the correct moment of each programme. Using the right product in the right compartment, and in the right quantity, gives the best wash result, protects your laundry and keeps the machine free of residue.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.1 Warnings for detergent use",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "4.1.1 WARNING: Use only detergents and additives intended for automatic front-loading machines. Products for hand washing foam excessively and may cause leaks or fault codes.",
+    "4.1.2 WARNING: Keep all detergents, softeners and stain removers out of the reach of children and pets. Store them in their original, labelled containers.",
+    "4.1.3 WARNING: Never mix bleach, descaler or solvent-based cleaners in the drawer or the drum. Never wash items that have been treated with flammable solvents such as petrol or white spirit.",
+    "4.1.4 CAUTION: Do not pour undiluted product directly onto laundry in the drum. This can cause staining and fibre damage.",
+    "4.1.5 CAUTION: Wash your hands after handling detergent, and rinse at once with clean water if any product reaches your skin or eyes. Follow the instructions on the product label."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.2 The detergent drawer",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Pull the drawer out gently until it stops. The drawer is divided into three compartments. Each is identified by a symbol moulded into the plastic at the back of the compartment, as shown in the diagram below. Please study the diagram before your first wash and check the symbols on your own machine; the compartments are not labelled with words.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Figure 4-1. Detergent drawer, seen from above with the drawer fully extended",
+   "text": "Top-down technical line drawing of a pulled-out washing machine detergent drawer, in clean black-and-white manual style. The drawer is a rectangular tray with a handle at the front. Behind the handle it has three compartments: a narrow compartment on the left marked with the Roman numeral I, a larger compartment in the middle marked with the Roman numeral II, and a narrow compartment on the right marked with a simple five-petal flower symbol. The symbols are embossed at the back wall of each compartment and are clearly legible. The flower compartment contains a removable siphon insert drawn as a small raised cap. A thin dotted line shows the MAX fill line inside the flower compartment. Thin leader lines point from each symbol to a small enlarged circle of that symbol. Do not add any text other than the printed labels.",
+   "items": [
+    "I",
+    "II",
+    "flower symbol",
+    "MAX"
+   ],
+   "rows": [],
+   "facts": [
+    "washer-drawer-diagram"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Fill each compartment only as far as is needed. The flower compartment has a MAX line; never fill above it, or the softener will drain into the drum at the start of the cycle and be wasted. Close the drawer slowly and fully. If you slam it, detergent may splash into the neighbouring compartment.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.3 Choosing and measuring detergent",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Liquid detergent is recommended for cooler programmes and for coloured fabrics, because it dissolves fully at low temperatures. Powder detergent suits white cotton and hot washes. Capsules and tablets are not designed for the drawer and should be placed in the drum before the laundry is loaded, following the manufacturer's directions.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Always measure detergent with the cap or cup supplied with the product. Do not estimate by eye. The table below gives the starting quantity of liquid detergent for each load size and soil level. It assumes a concentrated liquid detergent of ordinary strength and water of medium hardness. If your product is a concentrate or an ultra-concentrate, follow the label on the pack instead.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 4-1. Recommended dose of liquid detergent (ml) by load and soil level",
+   "text": "Doses are for the main wash compartment. Weigh the dry laundry if you are unsure which load size applies.",
+   "items": [],
+   "rows": [
+    [
+     "Load size",
+     "Lightly soiled",
+     "Normal, moderately soiled",
+     "Heavily soiled"
+    ],
+    [
+     "Small load (up to 2 kg)",
+     "40 ml",
+     "50 ml",
+     "65 ml"
+    ],
+    [
+     "Normal load (2.5 to 5 kg)",
+     "55 ml",
+     "75 ml",
+     "95 ml"
+    ],
+    [
+     "Full load (5.5 to 7 kg)",
+     "70 ml",
+     "95 ml",
+     "120 ml"
+    ]
+   ],
+   "facts": [
+    "washer-dose-2022"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.4 Adjusting the dose",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Soft water: reduce the quantity by about one fifth. Your water supplier can tell you the hardness in your area.",
+    "Hard water: increase the quantity by about one fifth, and consider a suitable water softening product.",
+    "Very dirty or greasy items: pre-treat the stains, and use the pre-wash option only when the programme offers it.",
+    "Sensitive skin or baby clothes: choose a mild, fragrance-free detergent and add an extra rinse (see Section 3).",
+    "Excess suds visible through the door glass: stop the machine, run a Rinse and Spin programme, and use less detergent next time."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Note on over-dosing",
+   "text": "More detergent does not mean cleaner clothes. An excess leaves a film on fabrics and inside the drum, cushions the tumbling action, lengthens the rinse phase and encourages odours. Reduce the dose if laundry feels stiff or smells of product after washing.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.5 Fabric softener and additives",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Pour softener, fabric conditioner or liquid starch into the compartment shown in the diagram with the flower. If the product is thick, dilute it with a little lukewarm water so that it flows freely. Do not use softener together with products that already contain it. Do not add stain remover, colour-catcher liquids or bleach to the softener compartment.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If you are using powder detergent, check that the drawer is dry before you add powder; damp residues cause lumps and blockages. If water remains in the compartments after a programme has finished, see Section 5 for cleaning instructions.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "5. Cleaning and Maintenance",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Regular care keeps your AquaSpin 7 running quietly and efficiently, prevents unpleasant odours and extends its service life. Most of the tasks in this section take only a few minutes and need no tools. Please read the warnings before you begin.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5.1 Warnings for cleaning",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "5.1.1 WARNING: Switch off the machine and disconnect the plug from the socket before any cleaning or maintenance, except where the instructions say otherwise.",
+    "5.1.2 WARNING: Water inside the machine can be hot enough to scald. Never open the drain pump filter immediately after a hot wash.",
+    "5.1.3 WARNING: Do not spray the machine with a hose or steam cleaner, and do not use solvents, abrasive pads or scouring powders on the cabinet or panel.",
+    "5.1.4 CAUTION: Do not tip or lean the machine to drain it. Use the procedure in 5.2.",
+    "5.1.5 CAUTION: Keep children away while the filter is being cleaned and while the machine is open."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5.2 Cleaning the drain pump filter",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The drain pump filter traps coins, buttons, hair clips, fluff and other small objects before they reach the pump. It sits behind a small flap at the lower-right corner of the front of the machine. A blocked filter is the most common cause of slow draining, noisy pumping and drain error codes. Clean it every 3 months, and sooner if you regularly wash pet bedding, towels or items that shed lint. After a hot wash, wait until the water has cooled before you begin.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "washer-filter-clean"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You will need a shallow tray or baking dish, a few old towels, and a soft brush. Proceed as follows.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Switch the machine off and remove the plug from the socket.",
+    "Open the flap by pressing on its upper edge with a fingertip, or by gently levering it with a coin at the notch.",
+    "Lay towels on the floor in front of the machine and place the tray under the filter. Some water will run out.",
+    "If a short emergency drain hose is fitted behind the flap, pull it from its clip, lower the end into the tray and remove its plug. Let the water drain, then replace the plug and clip the hose back in place.",
+    "Turn the filter slowly anticlockwise. Do not remove it completely at first; let the remaining water run into the tray. Empty the tray as often as needed.",
+    "Withdraw the filter and remove any objects, lint and hair. Rinse it under a running tap and clean the threads with the brush.",
+    "Look into the filter housing and check that the pump impeller at the back turns freely. Remove any object that blocks it.",
+    "Insert the filter and turn it clockwise as far as it will go. The handle should sit upright. A filter that is not fully tightened will leak.",
+    "Close the flap. If the flap does not click shut, check that the filter handle is vertical."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Tip",
+   "text": "Keep a small bowl by the machine for objects found in the filter. Check pockets before every wash; it is the best way to keep the filter clear.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5.3 The Drum Clean programme",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Detergent residue, fibres and damp can form a film in the drum, the door seal and the water channels, especially when most washes are run at low temperatures. The Drum Clean programme uses a long, very hot cycle with extra rinsing to dissolve this film and freshen the machine. Run it once a month at 90°C with the drum empty. Do not add laundry. If you use a descaling or drum cleaning product, put it in the main wash compartment according to the label on the product and never use bleach with it.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "washer-drum-clean"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Turn the programme selector to Drum Clean, check that the display shows the correct temperature, and press Start. The programme takes about two hours. The door stays locked during the cycle and for a short time afterwards. When the programme ends, leave the door open so the drum can dry.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5.4 Other regular care",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Detergent drawer: pull the drawer up slightly at the rear and out. Remove the softener insert by pressing the cap and lifting. Wash all parts in warm water with a soft brush, dry them and replace them. Clean the drawer housing with an old toothbrush.",
+    "Door seal: after each wash wipe the rubber seal with a dry cloth and look behind the folds for coins, hair or fabric. Remove mould spots with a cloth dampened in a mild soap solution.",
+    "Door glass: wipe with a soft damp cloth.",
+    "Cabinet and panel: wipe with a soft cloth and a little mild soap. Dry afterwards. Do not use sprays on the control panel.",
+    "Inlet hose filters: if water fills slowly, turn off the tap, unscrew the hose from the back of the machine and rinse the small mesh filter inside the connector. Fit it back and check for leaks.",
+    "Hoses: look at the inlet and drain hoses every six months for cracks, bulges or damp. Replace any that is damaged with a genuine Lumora part."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5.5 Frost protection and moving the machine",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If the machine is to stand in a room where the temperature may fall below freezing, disconnect it from the supply and drain the hoses, the pump and the filter before the cold arrives. Water that freezes inside can damage the pump and valves. Before moving the machine, drain it as in 5.2, remove the inlet and drain hoses and refit the transit bolts as shown in Section 2. Always carry the machine upright with two people.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If the machine will not be used for a long time, close the water tap, leave the door and drawer slightly open and disconnect the plug. When you start using it again, check the hoses for damage.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

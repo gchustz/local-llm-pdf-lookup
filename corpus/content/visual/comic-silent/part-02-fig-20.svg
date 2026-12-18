@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b2a3a"/><stop offset="1" stop-color="#5a4a45"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffd84a" stop-opacity="0.7"/><stop offset="1" stop-color="#ffd84a" stop-opacity="0"/></radialGradient>
+<linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1c3a0"/><stop offset="1" stop-color="#c98d6a"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f4f7"/><stop offset="1" stop-color="#7d8794"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bfe6f0" stop-opacity="0.55"/><stop offset="1" stop-color="#7fb7c8" stop-opacity="0.3"/></linearGradient>
+<g id="hand">
+<path d="M0 40 C-10 10 -8 -20 -2 -40 C4 -45 8 -40 8 -30 L10 -48 C16 -52 20 -46 19 -38 L22 -50 C28 -52 31 -46 29 -36 L32 -42 C38 -42 38 -35 36 -28 C40 0 38 25 30 45 Z" fill="url(#skin)" stroke="#6b3f2a" stroke-width="1.5"/>
+</g>
+</defs>
+<rect width="800" height="700" fill="url(#bg)"/>
+<!-- lens fragmented background copies -->
+<g opacity="0.35">
+<g transform="translate(60,110) scale(.6)"><use href="#hand"/></g>
+<g transform="translate(180,70) scale(.5) rotate(15)"><use href="#hand"/></g>
+<g transform="translate(300,120) scale(.6) rotate(-10)"><use href="#hand"/></g>
+<g transform="translate(450,60) scale(.5) rotate(20)"><use href="#hand"/></g>
+<g transform="translate(600,110) scale(.6) rotate(-15)"><use href="#hand"/></g>
+<g transform="translate(730,70) scale(.5)"><use href="#hand"/></g>
+<g transform="translate(90,620) scale(.6) rotate(10)"><use href="#hand"/></g>
+<g transform="translate(250,650) scale(.5) rotate(-20)"><use href="#hand"/></g>
+<g transform="translate(420,640) scale(.6)"><use href="#hand"/></g>
+<g transform="translate(600,650) scale(.5) rotate(25)"><use href="#hand"/></g>
+<g transform="translate(740,610) scale(.6) rotate(-10)"><use href="#hand"/></g>
+</g>
+<g fill="none" stroke="#e8dcc0" stroke-opacity="0.35" stroke-width="2">
+<path d="M0 180 L800 150"/><path d="M0 330 L800 360"/><path d="M0 520 L800 490"/>
+<path d="M200 0 L240 700"/><path d="M520 0 L480 700"/>
+</g>
+<ellipse cx="560" cy="300" rx="190" ry="210" fill="url(#glow)"/>
+<!-- glass pane -->
+<polygon points="60,200 330,170 360,500 80,540" fill="url(#glass)" stroke="#e8f6fa" stroke-width="3"/>
+<path d="M90 230 L150 224 L110 300 Z" fill="#fff" opacity="0.4"/>
+<path d="M190 440 Q230 410 270 440 Q250 470 200 465 Z" fill="#6a5a50" opacity="0.55"/>
+<!-- candle -->
+<rect x="520" y="400" width="90" height="230" rx="8" fill="#efe3c4"/>
+<rect x="520" y="400" width="30" height="230" fill="#d4c39a" opacity="0.6"/>
+<ellipse cx="565" cy="400" rx="45" ry="10" fill="#f7efd8"/>
+<path d="M565 400 L566 360" stroke="#222" stroke-width="4"/>
+<!-- flame -->
+<path d="M566 360 C530 320 540 280 566 225 C592 280 604 320 566 360 Z" fill="#ffd21f" stroke="#e8a817" stroke-width="2"/>
+<path d="M566 355 C550 330 556 305 566 280 C578 305 582 330 566 355 Z" fill="#fff"/>
+<!-- left hand with cloth -->
+<g transform="translate(230,370) rotate(-20) scale(3.2)"><use href="#hand"/></g>
+<path d="M150 400 Q200 350 270 390 Q300 440 240 470 Q170 480 150 400 Z" fill="#e9eef5" stroke="#8a97a8" stroke-width="3"/>
+<path d="M180 410 Q220 390 260 420" stroke="#8a97a8" fill="none" stroke-width="2"/>
+<!-- right hand with scissors -->
+<g transform="translate(440,420) rotate(25) scale(3.2)"><use href="#hand"/></g>
+<g>
+<path d="M500 320 L575 365" stroke="url(#steel)" stroke-width="9" stroke-linecap="round"/>
+<path d="M500 375 L575 360" stroke="url(#steel)" stroke-width="9" stroke-linecap="round"/>
+<circle cx="535" cy="350" r="5" fill="#444"/>
+<ellipse cx="478" cy="318" rx="22" ry="14" fill="none" stroke="#b02e2e" stroke-width="7"/>
+<ellipse cx="478" cy="385" rx="22" ry="14" fill="none" stroke="#b02e2e" stroke-width="7"/>
+</g>
+<!-- soot curl -->
+<path d="M590 385 q10 -12 18 0 q6 14 -8 18" fill="none" stroke="#111" stroke-width="4"/>
+<circle cx="612" cy="425" r="3" fill="#111"/><circle cx="620" cy="450" r="2" fill="#111"/>
+</svg>

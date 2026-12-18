@@ -1,0 +1,375 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Marsh and Fen Creatures",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The fen is not the shore with the sea removed, a mistake I made for my first two seasons and one that cost me a good pair of boots and, on one occasion, a notebook. The shore announces itself: it roars, it stinks of wrack, it throws things at you. The fen waits. Its creatures are, on the whole, patient, damp, and offended by haste. I have arranged the entries below roughly in the order in which a walker meets them when coming inland from the sea-wall at Harrowmere, that is, from the drier sedge-flats to the black pools at the centre where I do not recommend walking at all.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A note on method. Every creature here was observed by me, or by a person I judged tolerably honest, at a distance of not less than thirty feet unless otherwise stated. Where I have approached more closely, I say so, and I apologise to my knees.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Bog Mosswife",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The mosswife is a small fey of the hummock country, rarely taller than a hay-rake, and clothed from crown to ankle in living moss that changes shade with the weather. In drizzle she is the green of wet slate; in frost she goes the colour of old rust. She is easily taken for a fallen stump, and I am embarrassed to report that I once set my lunch upon one. The stump objected, politely, in a voice like a kettle being reasoned with.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Mosswives are not malicious. They tend the peat as a gardener tends beds, and they resent trampling, burning, and above all the cutting of turf in the wrong season. A trespasser is first misdirected: paths bend, familiar stiles drift a field to the left. Only if he persists does she root him, which is to say that the ground softens at his heels and the moss climbs his legs with surprising speed. It is not painful. It is, by all accounts, extremely boring, and a rooted man may stand for hours.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Fig. 14. The bog mosswife at rest among cotton-grass, drawn from the north bank of the Lessing Drain.",
+   "text": "Pen-and-ink field sketch in the style of a naturalist's notebook, slightly smudged at the edges. A small hunched humanoid figure sits on a hummock, entirely covered in layered moss, with only two pale beads of eyes and a thin nose showing. Tufts of cotton-grass and a few cattail stems surround her. A walking stick lies in the foreground for scale. Fine cross-hatching for shadow, a few annotations with leader lines.",
+   "items": [
+    "Moss mantle",
+    "Eyes, pale",
+    "Hummock of peat",
+    "Cotton-grass",
+    "Walking stick (for scale)"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Bog Mosswife",
+   "items": [
+    "Size/Type: Small fey",
+    "Hit Dice: 3d6+6 (16 hp)",
+    "Initiative: +1",
+    "Speed: 20 ft., burrow 10 ft. (peat only)",
+    "Armor Class: 14 (+1 size, +1 Dex, +2 natural), touch 12, flat-footed 13",
+    "Base Attack/Grapple: +1/-3",
+    "Attack: Slam +2 melee (1d4+1)",
+    "Special Attacks: Rooting touch (DC 13 Reflex or entangled)",
+    "Special Qualities: Moss camouflage, low-light vision, peat-sense",
+    "Saves: Fort +3, Ref +4, Will +4",
+    "Abilities: Str 12, Dex 12, Con 14, Int 10, Wis 14, Cha 11",
+    "Skills: Hide +11 (+19 in fen), Survival +8, Listen +6",
+    "Environment: Temperate fens and raised bogs",
+    "Organization: Solitary or gathering (2-5)",
+    "Challenge Rating: 2",
+    "Alignment: Usually neutral"
+   ],
+   "text": "Moss camouflage grants a +8 bonus to Hide checks in fen terrain. Peat-sense lets her perceive any creature touching the same peat bed within 60 feet.",
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Lantern Eels",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Of all fen creatures, the lantern eel has suffered most from the poets. It is not a spirit, nor a drowned child's soul, nor a lure laid by anything wicked. It is an eel. It is a long, pale, dull-tempered eel with a gland upon a fleshy stalk above the snout that glows a cold greenish-white, and it uses this to attract the small frogs and beetles on which it feeds. The fen-folk of Harrowmere hang lamps on their punts partly in the belief that the eels dislike competition. I tried this and was bitten, so I cannot report either way.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Eels gather in shoals of a dozen or so in still water after dusk. Their light pulses slowly, about the rate of a sleeper's breathing, and travellers who follow it, believing it a cottage window, may walk into a pool up to the chest. The eels themselves are mostly harmless, but a large shoal will bite at anything that stirs the water, and the bite numbs. I have measured my own numbness at about a quarter of an hour, and my handwriting suffered for longer.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Lantern Eel (shoal)",
+   "items": [
+    "Size/Type: Tiny animal (aquatic) swarm",
+    "Hit Dice: 4d8 (18 hp)",
+    "Initiative: +3",
+    "Speed: Swim 30 ft.",
+    "Armor Class: 15 (+2 size, +3 Dex), touch 15, flat-footed 12",
+    "Attack: Swarm (1d4 plus numbing)",
+    "Special Attacks: Distraction, numbing bite (DC 12 Fortitude or -2 Dex for 1d4 rounds), glow lure",
+    "Special Qualities: Swarm traits, low-light vision, light pulse",
+    "Saves: Fort +4, Ref +7, Will +2",
+    "Abilities: Str 3, Dex 17, Con 10, Int 1, Wis 12, Cha 6",
+    "Skills: Hide +9, Swim +11",
+    "Environment: Still fen pools and flooded peat-cuttings",
+    "Organization: Shoal",
+    "Challenge Rating: 2",
+    "Alignment: Always neutral"
+   ],
+   "text": "Glow lure: creatures within 60 feet that can see the shoal must pass a DC 11 Will save or move toward the light at half speed for one round.",
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "A Word on Lamps",
+   "text": "I am regularly asked whether a lantern eel may be kept in a jar as a reading light. It may, for about nine days. After that it will no longer glow, and you will have a jar of sullen eel. The light is a hunting habit and not a possession.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Reed-Stalker",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Here is a beast I can describe with confidence, having been stalked by it for the better part of an afternoon. The reed-stalker is a long-legged wading predator, heron-like in outline but about the height of a man at the shoulder, with a neck that folds in three places and a bill like a pair of shears. It stands motionless in the reeds for hours. Its plumage is the colour of dead stems, banded in ochre and grey, and when it stretches upward it is indistinguishable from a bundle of bulrush.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "It hunts by the ear. A reed-stalker will wait until a creature crosses its listening range, then strike with a lunge of astonishing length. It has no interest in people as such, but it does not distinguish well between a deer and a surveyor with a theodolite. My own theodolite carries a dent to this day. If one is seen, the sensible course is to walk away backward and slowly, singing if possible, since the stalker dislikes continuous noise and cannot judge distance from it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Reed-Stalker",
+   "items": [
+    "Size/Type: Large animal",
+    "Hit Dice: 5d8+10 (32 hp)",
+    "Initiative: +4",
+    "Speed: 40 ft.",
+    "Armor Class: 15 (-1 size, +4 Dex, +2 natural), touch 13, flat-footed 11",
+    "Base Attack/Grapple: +3/+10",
+    "Attack: Bill +6 melee (2d6+4)",
+    "Full Attack: Bill +6 melee (2d6+4) and 2 claws +1 melee (1d4+2)",
+    "Space/Reach: 10 ft./10 ft.",
+    "Special Attacks: Ambush strike, pincer grip",
+    "Special Qualities: Blindsense 30 ft., reed mimicry, low-light vision",
+    "Saves: Fort +6, Ref +8, Will +2",
+    "Abilities: Str 17, Dex 18, Con 14, Int 2, Wis 15, Cha 7",
+    "Skills: Hide +10 (+18 in reeds), Listen +9, Spot +5",
+    "Environment: Reedbeds and shallow fens",
+    "Organization: Solitary",
+    "Challenge Rating: 3",
+    "Alignment: Always neutral"
+   ],
+   "text": "Ambush strike: if the stalker acts in a surprise round, its bill attack deals an additional 1d6 damage.",
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Fig. 15. Reed-stalker, two postures: waiting (left) and striking (right).",
+   "text": "Two side-by-side pen sketches of a tall, thin wading bird with a three-jointed folded neck and shear-like bill. On the left the creature stands upright among reeds, nearly vanishing, with banded plumage rendered in vertical hatching. On the right the neck is extended in a long diagonal strike toward the lower right, wings partly open. A small standing human silhouette at the edge provides scale. A ruled bar marks six feet.",
+   "items": [
+    "Waiting",
+    "Striking",
+    "Bill",
+    "Three-fold neck",
+    "Banded plumage",
+    "Six feet"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Peat-Hound",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Not a hound, not even a dog, though the village children of the fen edge will tell you otherwise. The peat-hound is a low, thick-bodied mammal akin to a badger and a wolverine's quarrelsome cousin, with dark fur permanently caked in brown mud so that it appears carved from the bank itself. It digs tunnels beneath the turf and, in dry summers, these collapse beneath the feet of the unwary, which accounts for the local belief that the ground is hungry.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "It howls, and that is the whole of the resemblance. The sound is a rising moan produced by air passing over a bony crest on the skull, and carries for a mile on still evenings. I record that my landlady in Harrowmere closed her shutters at the first note and refused to discuss it at breakfast.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Peat-Hound",
+   "items": [
+    "Size/Type: Medium animal",
+    "Hit Dice: 3d8+9 (22 hp)",
+    "Initiative: +2",
+    "Speed: 30 ft., burrow 15 ft.",
+    "Armor Class: 14 (+2 Dex, +2 natural), touch 12, flat-footed 12",
+    "Base Attack/Grapple: +2/+4",
+    "Attack: Bite +5 melee (1d6+3)",
+    "Special Attacks: Collapse tunnel, mud-hurl",
+    "Special Qualities: Scent, low-light vision, mud-caked hide (resist cold 5)",
+    "Saves: Fort +6, Ref +5, Will +2",
+    "Abilities: Str 15, Dex 14, Con 17, Int 2, Wis 12, Cha 6",
+    "Skills: Listen +5, Survival +4, Hide +4",
+    "Environment: Fen edges and peat-cuttings",
+    "Organization: Solitary or pair",
+    "Challenge Rating: 2",
+    "Alignment: Always neutral"
+   ],
+   "text": "Collapse tunnel: as a standard action while burrowing beneath a Medium creature, the hound may drop the ground; DC 13 Reflex or the target falls 5 feet into the void and is prone.",
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Tussock Sprite",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The tussock sprite is a hand-high fey, quick and vain, that lives in the crowns of sedge tussocks and decorates its dwelling with whatever it can steal: buttons, snail-shells, a monocle that I am almost certain was mine. Sprites are mischievous but rarely cruel. They enjoy the swapping of boots, the knotting of laces, and the misplacing of one item of every pair. A traveller with a missing left glove should check the nearest tussock before abandoning hope.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "They are social and noisy, chattering in a high ticking speech that sounds, at a distance, like rain on a tin roof. A colony of twenty may share a single meadow. If offered a bright object left on a flat stone, they will often return one stolen item in exchange, and are scrupulous about the rate: one for one, never two.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Tussock Sprite",
+   "items": [
+    "Size/Type: Tiny fey",
+    "Hit Dice: 1d6 (3 hp)",
+    "Initiative: +4",
+    "Speed: 15 ft., fly 30 ft. (good)",
+    "Armor Class: 16 (+2 size, +4 Dex), touch 16, flat-footed 12",
+    "Attack: Dagger-thorn +6 melee (1d2-2)",
+    "Special Attacks: Tangle laces (as a trip attempt, +6 check), prank",
+    "Special Qualities: Low-light vision, spell-like abilities, damage reduction 2/cold iron",
+    "Saves: Fort +0, Ref +6, Will +3",
+    "Abilities: Str 7, Dex 19, Con 10, Int 11, Wis 12, Cha 14",
+    "Skills: Hide +14, Move Silently +8, Sleight of Hand +8",
+    "Environment: Sedge meadows and fen margins",
+    "Organization: Solitary, band (4-12), or colony (13-30)",
+    "Challenge Rating: 1/2",
+    "Alignment: Usually chaotic neutral"
+   ],
+   "text": "Spell-like abilities (caster level 1st): at will, ghost sound and prestidigitation; 1/day, obscuring mist.",
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Mire Leech-Mother",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I include this entry with reluctance, as it is the least agreeable animal in my files and I have only seen it from a punt. The leech-mother is a bloated, pale-bellied annelid the length of a rowing boat, lying half-buried in the silt of deep fen channels. From its flanks hang dozens of lesser leeches, which it releases in clouds when disturbed and calls home with a pulsing vibration. The young are the greater nuisance: they are quick, they find the gap in every gaiter, and they leave a bite that bleeds long after the animal has been removed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The remedy employed at Harrowmere is salt, applied sparingly, followed by a very large tea. I record the second half of the remedy without prejudice.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Mire Leech-Mother",
+   "items": [
+    "Size/Type: Large vermin (aquatic)",
+    "Hit Dice: 6d8+24 (51 hp)",
+    "Initiative: -1",
+    "Speed: 10 ft., swim 30 ft.",
+    "Armor Class: 13 (-1 size, -1 Dex, +5 natural), touch 8, flat-footed 13",
+    "Base Attack/Grapple: +4/+12",
+    "Attack: Bite +7 melee (1d8+5 plus attach)",
+    "Special Attacks: Blood drain (1d4 Con... see text), brood cloud, improved grab",
+    "Special Qualities: Vermin traits, darkvision 60 ft., silt-burrow",
+    "Saves: Fort +9, Ref +1, Will +2",
+    "Abilities: Str 20, Dex 8, Con 18, Int -, Wis 11, Cha 2",
+    "Skills: Hide +2 (+10 in silt), Swim +13",
+    "Environment: Deep fen channels and silted meres",
+    "Organization: Solitary with brood (10-40 lesser leeches)",
+    "Challenge Rating: 4",
+    "Alignment: Always neutral"
+   ],
+   "text": "Brood cloud: once per 1d4 rounds, a swarm of lesser leeches (use a Diminutive swarm, 2d6 hp) emerges and attacks the nearest creature. Blood drain deals 1 point of Constitution damage per round while attached.",
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "\"Mind the quiet channel, sir. Loud water is honest water. It's the still black stretches with a bit of a skin on top that have the mother in them, and she does not like being rowed over.\" — a Harrowmere punt-man, to the author, late October",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "The theodolite has since been repaired at the author's expense. The monocle has not.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

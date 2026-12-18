@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e6c8"/><stop offset="1" stop-color="#fbf3e2"/></linearGradient>
+<linearGradient id="cob" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cbbfa8"/><stop offset="1" stop-color="#e6dcc7"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f7f0e0" stop-opacity="0"/><stop offset="1" stop-color="#f7f0e0" stop-opacity="1"/></linearGradient>
+<linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fb8c0"/><stop offset="1" stop-color="#c9d6d6"/></linearGradient>
+</defs>
+<rect width="800" height="450" fill="#f7f0e0"/>
+<rect width="800" height="450" fill="url(#sky)"/>
+<circle cx="640" cy="70" r="34" fill="#fff6d8" opacity="0.8"/>
+<!-- buildings left -->
+<g stroke="#3a3430" stroke-width="2" stroke-linejoin="round">
+<path d="M0 60 L0 235 L150 235 L150 85 L110 60 Z" fill="#b9a38a"/>
+<path d="M150 235 L150 110 L250 110 L250 235 Z" fill="#c9b79b"/>
+<path d="M250 235 L250 140 L330 140 L330 235 Z" fill="#a8998a"/>
+<path d="M0 60 L110 60 L150 85 L150 100 L0 100Z" fill="#8c6f5c"/>
+<path d="M146 110 L200 90 L254 110 Z" fill="#8c6f5c"/>
+</g>
+<g fill="#4a4a50" opacity="0.75">
+<rect x="20" y="120" width="22" height="34"/><rect x="65" y="120" width="22" height="34"/><rect x="108" y="120" width="22" height="34"/>
+<rect x="20" y="175" width="22" height="34"/><rect x="65" y="175" width="22" height="34"/><rect x="108" y="175" width="22" height="34"/>
+<rect x="170" y="140" width="18" height="30"/><rect x="210" y="140" width="18" height="30"/>
+<rect x="270" y="165" width="16" height="26"/><rect x="298" y="165" width="16" height="26"/>
+</g>
+<!-- sea and far shore -->
+<rect x="330" y="150" width="470" height="90" fill="url(#water)"/>
+<path d="M330 185 L800 175 L800 190 L330 195Z" fill="#b9ccd0"/>
+<path d="M380 168 H520 M560 176 H700 M440 205 H620" stroke="#f4f4ee" stroke-width="2" opacity="0.7"/>
+<path d="M330 150 L800 150" stroke="#8fa5ab" stroke-width="2"/>
+<!-- square ground -->
+<path d="M0 235 L800 235 L800 450 L0 450Z" fill="url(#cob)"/>
+<!-- sloping street -->
+<path d="M330 235 L480 235 L560 262 L400 262 Z" fill="#b7aa95"/>
+<path d="M330 235 L400 262" stroke="#3a3430" stroke-width="2"/>
+<path d="M480 235 L560 262" stroke="#3a3430" stroke-width="2"/>
+<path d="M360 245 L470 245" stroke="#8c7f6c" stroke-width="1.5"/>
+<!-- cobble marks -->
+<g stroke="#9a8d77" stroke-width="1.5" fill="none" opacity="0.7">
+<path d="M20 290 q8 -4 16 0 M90 330 q8 -4 16 0 M180 300 q8 -4 16 0 M260 360 q8 -4 16 0 M350 320 q8 -4 16 0 M430 390 q8 -4 16 0 M520 300 q8 -4 16 0 M600 350 q8 -4 16 0 M60 400 q8 -4 16 0 M200 420 q8 -4 16 0 M330 280 q8 -4 16 0 M480 340 q8 -4 16 0 M140 260 q8 -4 16 0"/>
+</g>
+<!-- pillar box -->
+<g stroke="#3a3430" stroke-width="2">
+<ellipse cx="58" cy="298" rx="19" ry="5" fill="#8a7d68" stroke="none" opacity="0.6"/>
+<path d="M44 296 L44 262 Q44 252 58 252 Q72 252 72 262 L72 296 Q58 302 44 296Z" fill="#c4261f"/>
+<path d="M44 262 Q58 268 72 262" fill="none"/>
+<rect x="51" y="270" width="14" height="3" fill="#2a1a18"/>
+<path d="M65 255 Q72 258 72 266 L72 296 Q68 298 65 298Z" fill="#8f1a16" stroke="none"/>
+</g>
+<path d="M72 298 L180 310 L170 316 L70 304Z" fill="#7d705f" opacity="0.4"/>
+<!-- shadow -->
+<path d="M466 372 L400 392 L300 402 L215 410 L205 405 L300 392 L390 372 L440 362Z" fill="#6f6556" opacity="0.55"/>
+<path d="M450 372 L340 398 L240 408" stroke="#6f6556" stroke-width="7" stroke-linecap="round" opacity="0.4"/>
+<!-- woman -->
+<g stroke="#3a3430" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<path d="M468 358 L464 392 L458 394 L462 358Z" fill="#2c2a30"/>
+<path d="M480 358 L488 388 L496 388 L490 358Z" fill="#2c2a30"/>
+<path d="M455 394 L466 394 M488 388 L498 388" />
+<path d="M456 270 Q474 262 492 270 L500 362 Q478 372 452 362 Z" fill="#4f6a78"/>
+<path d="M480 268 Q494 272 500 362 Q490 366 484 366Z" fill="#3b5260" stroke="none"/>
+<path d="M474 266 L474 366" stroke="#2c3e48" stroke-width="1.5" fill="none"/>
+<path d="M458 290 Q452 318 462 334 M494 290 Q500 318 492 334" fill="none" stroke="#2c3e48"/>
+<circle cx="474" cy="250" r="12" fill="#6b4a3a"/>
+<path d="M461 248 Q462 236 476 236 Q488 238 487 252 Q486 266 478 268 Q470 262 462 256Z" fill="#3b2a22"/>
+<path d="M466 276 Q452 300 468 322" fill="none" stroke-width="7" stroke="#4f6a78"/>
+<path d="M486 276 Q502 300 486 322" fill="none" stroke-width="7" stroke="#3b5260"/>
+</g>
+<!-- pigeons -->
+<g fill="#8b8a92" stroke="#3a3430" stroke-width="1.5" stroke-linejoin="round">
+<path d="M250 330 q10 -14 22 -6 q-6 6 -12 8 q-6 4 -10 -2Z"/>
+<path d="M262 322 q4 -16 14 -14 q-2 8 -6 14Z"/>
+<path d="M330 360 q10 -14 22 -6 q-6 6 -12 8 q-6 4 -10 -2Z"/>
+<path d="M342 352 q4 -16 14 -14 q-2 8 -6 14Z"/>
+<path d="M200 350 q8 -4 16 0 q-2 6 -8 6 q-6 0 -8 -6Z"/>
+<path d="M385 330 q8 -12 18 -6 q-4 5 -10 7 q-5 3 -8 -1Z"/>
+</g>
+<!-- right pale fade -->
+<rect x="530" y="0" width="270" height="450" fill="#f7f0e0" opacity="0"/>
+<rect x="540" y="0" width="260" height="450" fill="url(#fade)" opacity="0.85"/>
+<rect x="0" y="0" width="800" height="450" fill="none" stroke="#3a3430" stroke-width="4"/>
+</svg>

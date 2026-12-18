@@ -1,0 +1,351 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "2. Diagnosis and severity",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.1 Scope of this section",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "This section applies to adults (18 years and over) admitted to any Northmere inpatient unit with suspected or confirmed Orvane fever. It covers who should be counted as a case, how severity is scored on admission and at each review, and what the score should prompt the team to do. Paediatric and obstetric presentations are outside its scope and are managed under local specialist pathways.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Orvane fever is caused by Orvane virus, a tick-borne agent endemic along the Northmere estuary and its southern marshland. Most patients present between late spring and early autumn. The illness is usually self-limiting in the community but can progress over 24–48 hours to hypotension, confusion and renal impairment, which is why early recognition and a reproducible severity score matter.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.2 Case definition",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A patient is a case of Orvane fever for the purposes of this guideline, of treatment decisions and of local surveillance if both of the following are met:",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "a temperature of 38.3 °C or above (any site, measured by a calibrated device and recorded on the observation chart); and",
+    "either the salmon-ring rash on examination, or a positive Orvane antigen test on a blood or throat-swab sample."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "No minimum duration of fever is needed. A patient who meets the definition on the day of admission is a case on that day; do not wait for the fever to persist before sending the antigen sample, starting isolation or calculating the severity score. Patients who meet only one limb (for example, a rash without a recorded temperature of 38.3 °C or above) are classed as possible cases. Repeat temperature measurement at least four-hourly and send an antigen test if one has not been done.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "new-case-definition"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.3 Recognising the rash",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Salmon-ring lesions are flat, pink-orange macules 5–20 mm across with a paler centre, giving the ring appearance.",
+    "They begin on the flexor surfaces of the forearms and the lower abdomen and may spread to the trunk and thighs.",
+    "They blanch on pressure. A non-blanching rash is not typical of Orvane fever and should prompt a separate work-up.",
+    "The rash can be faint on darker skin. Examine in good natural or bright white light and look at the palms, the axillae and the waistband line.",
+    "Absence of rash does not exclude the disease; send the antigen test."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Practice point",
+   "text": "Record the rash site, size and distribution in the notes at first examination. A photograph, taken with consent through the approved clinical imaging application, helps later reviewers judge progression.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.4 Antigen testing",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Use the point-of-care Orvane antigen cassette on the ward where available; the result is read at 20 minutes.",
+    "A positive result is sufficient to meet the case definition when the temperature criterion is also met.",
+    "A negative cassette result in a febrile patient with the rash still meets the definition. Send a confirmatory laboratory sample in all cases of doubt.",
+    "Label the sample as 'suspected Orvane' so that the laboratory handles it at the appropriate containment level.",
+    "Do not delay the first dose of treatment while awaiting a laboratory result if the case definition is met."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.5 Differential diagnosis",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Consider and, where appropriate, exclude the following in every febrile patient with a rash or a recent history of tick exposure:",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "bacterial sepsis of any source, including meningococcal disease;",
+    "drug eruption, particularly in patients started on a new medicine in the past two weeks;",
+    "other tick-borne or marshland-associated infections;",
+    "viral exanthems;",
+    "autoimmune and vasculitic causes of fever with rash."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Orvane fever can coexist with another infection. A positive antigen test does not remove the need for blood cultures where sepsis is suspected.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.6 The Orvane Severity Score (OSS)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The OSS is a bedside score that combines five routinely available measurements. It is calculated for every case on admission, again at six hours, and then at every scheduled observation round until the patient has had two consecutive scores in the lowest band. It replaces clinician gestalt as the trigger for escalation; it does not replace clinical judgement, and any member of staff who is worried about a patient may escalate irrespective of the score.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Score each component using the worst value in the preceding hour, then add the five component scores. Table 2.1 gives the points for each component.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 2.1 Orvane Severity Score components",
+   "text": "Use the most abnormal value recorded in the preceding hour. If a value is unavailable, score it as 0 but document why, and obtain it at the next opportunity.",
+   "items": [],
+   "rows": [
+    [
+     "Component",
+     "0 points",
+     "1 point",
+     "2 points",
+     "3 points"
+    ],
+    [
+     "Temperature (°C)",
+     "38.3–38.9",
+     "39.0–39.4",
+     "39.5–40.0",
+     "above 40.0"
+    ],
+    [
+     "Respiratory rate (breaths/min)",
+     "12–20",
+     "21–24",
+     "25–29",
+     "30 or more"
+    ],
+    [
+     "Systolic blood pressure (mmHg)",
+     "110 or more",
+     "100–109",
+     "90–99",
+     "below 90"
+    ],
+    [
+     "Rash extent",
+     "Limbs only",
+     "Limbs and abdomen",
+     "Trunk and limbs",
+     "Confluent or with mucosal lesions"
+    ],
+    [
+     "Alertness (AVPU)",
+     "Alert",
+     "New mild drowsiness",
+     "Responds to voice",
+     "Responds to pain or unresponsive"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Possible totals range from 0 to 15. For convenience, scores are grouped into bands on the algorithm: a low band for routine ward care, a middle band for increased observation and medical review, and a high band for urgent senior involvement. Figure 1 sets out the steps from calculation to action, including the timeframe within which a senior clinician must see the patient.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Figure 1. Orvane Severity Score (OSS) algorithm for adult inpatients",
+   "text": "A vertical flowchart on a white background, in a restrained clinical style with thin dark-grey lines and three accent colours (green, amber, red). At the top, a rounded box: 'Adult inpatient meets Orvane case definition'. An arrow leads down to a rectangular box: 'Calculate OSS (five components, Table 2.1)'. Below it a diamond decision node splits into three branches. Left branch (green): 'OSS 0–3' leading to a green box 'Routine ward care; repeat OSS at next observation round'. Centre branch (amber): 'OSS 4–6' leading to an amber box 'Increase observations to hourly; medical review within 2 hours; repeat OSS in 1 hour'. Right branch (red): 'OSS 7 or more' leading to a bold red box 'Senior review within 30 minutes', with a further arrow to a red box 'Consider critical care outreach; repeat OSS every 30 minutes'. At the bottom, a thin grey bar spanning all branches: 'Any staff concern: escalate regardless of score'. The red branch should be visually most prominent, with the '7 or more' and '30 minutes' labels in bold.",
+   "items": [
+    "Adult inpatient meets Orvane case definition",
+    "Calculate OSS (five components, Table 2.1)",
+    "OSS 0–3",
+    "Routine ward care; repeat OSS at next observation round",
+    "OSS 4–6",
+    "Increase observations to hourly; medical review within 2 hours; repeat OSS in 1 hour",
+    "OSS 7 or more",
+    "Senior review within 30 minutes",
+    "Consider critical care outreach; repeat OSS every 30 minutes",
+    "Any staff concern: escalate regardless of score"
+   ],
+   "rows": [],
+   "facts": [
+    "new-oss-escalation-7"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.7 Using the score in practice",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Record the total and each component in the electronic observation chart; the chart calculates the total automatically once all five fields are completed.",
+    "Where the electronic chart is unavailable, use the paper OSS card kept in the ward observation folder and transcribe the result afterwards.",
+    "A rising score across two consecutive readings matters even when each total sits within the same band. Tell the nurse in charge.",
+    "Do not average scores. Always act on the most recent total.",
+    "Document the time of escalation, the name and grade of the clinician called, and the time they attended.",
+    "Antipyretics may lower the temperature component without changing the underlying illness. Score from the worst value in the hour, not from the post-dose reading."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.8 Baseline investigations",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Send the following on admission for every case. Results should be available before the first review of dose, but treatment is not to be held for them.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "full blood count, urea, creatinine and electrolytes, with eGFR reported by the laboratory;",
+    "liver function tests and C-reactive protein;",
+    "venous lactate and blood gas where the patient looks unwell;",
+    "blood cultures before any antibiotic, where bacterial co-infection is possible;",
+    "Orvane antigen test as described in 2.4;",
+    "urinalysis and, for women of child-bearing potential, a pregnancy test;",
+    "12-lead ECG."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The eGFR from the admission sample determines the renal band used for dosing in the next section. If the result is not back within two hours, discuss with the duty pharmacist.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2.9 Documentation and handover",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "State in the admission note whether the patient is a confirmed case, a possible case or a case under exclusion.",
+    "Record the date and time of symptom onset when known, even though duration is not part of the definition; it is useful for surveillance.",
+    "Include the latest OSS and its trend in every medical and nursing handover.",
+    "Notify the infection prevention team the same day for every patient meeting the case definition."
+   ],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

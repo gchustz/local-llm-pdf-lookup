@@ -1,0 +1,302 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Welcome from the Committee",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Dear neighbour,",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Welcome to Linnet Street, and welcome to the 2025 edition of our little handbook. Whether you have lived here for thirty years and remember when the courtyard was a car park, or you collected your keys last Tuesday and are still looking for the box with the kettle in it, this booklet is for you. It has been put together by the volunteer committee of the Linnet Street Residents' Association, over a good many cups of tea in the back room of number 12, and it is meant to be read in an armchair, not filed in a drawer.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A word about who we are. The association is not the landlord, the council or the management company. We are simply neighbours who got tired of grumbling at the bus stop and decided to do something about it. We meet on the first Wednesday of every month, we keep the minutes short and the biscuits plentiful, and anybody is welcome to come along, whether or not they have anything to complain about. Our committee this year is Hollis Abernethy (Secretary, and the person who wrote most of what follows), Priya Venkataraman (Treasurer), Desmond Oyelaran (Chair), and Marguerite Dalloway, who looks after the courtyard planters with a ferocity we all admire.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Why a handbook? Because a street of this size, with its three blocks, shared courtyard and one temperamental gate, only works if we all have a rough idea of what to expect from one another. Most of what is in these pages is common sense, and you will probably find that you already do nearly all of it. Where we have written something down, it is because someone, at some point, wished it had been written down sooner.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Please note that these rules apply to every resident regardless of the terms of individual tenancy agreements. That is the whole point of having one set of house rules: nobody should have to wonder whether the person across the landing is playing by a different book. Harrowgate Residential, who manage the buildings, have been kind enough to say they are happy with the handbook and generally support what we are trying to do, and we are grateful to them for that.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If something in here seems unclear, or unfair, or simply out of date, please tell us. The handbook is revised every year and the best improvements have always come from residents knocking on the door of number 12 with a suggestion. Until then, we hope you will be very happy on Linnet Street.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "With warm wishes,\nHollis Abernethy\nSecretary, Linnet Street Residents' Association\n15 January 2025",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Quiet Hours and Noise",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Our buildings are lovely, but they are not new, and sound travels through them in ways the original builders clearly never worried about. A dropped saucepan in 3B can be heard in 2B as though it were in the room. Rule 2 is therefore about giving each other a little peace at the times when it matters most.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Rule 2.1: Quiet hours",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Quiet hours are 22:00–07:00 Sunday to Thursday and 23:00–08:00 on Friday and Saturday nights. During these hours, please keep music, television, voices and the general business of living at a level that cannot be heard in neighbouring homes or in the stairwells. We are not asking for silence, only for consideration.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "hb-quiet-hours"
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Quiet hours at a glance",
+   "text": "Times are the same in all three blocks.",
+   "items": [],
+   "rows": [
+    [
+     "Night",
+     "Quiet from",
+     "Quiet until"
+    ],
+    [
+     "Sunday to Thursday",
+     "22:00",
+     "07:00"
+    ],
+    [
+     "Friday and Saturday",
+     "23:00",
+     "08:00"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Rule 2.2: Parties and gatherings",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We love a celebration. If you are planning something larger than a dinner, a note through the neighbouring doors a few days beforehand works wonders. People are remarkably forgiving of a birthday they were warned about, and remarkably unforgiving of one they were not. Whatever the occasion, the quiet hours in Rule 2.1 still apply, and guests leaving late should be reminded gently that the courtyard echoes.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Rule 2.3: Everyday noise",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Noise outside quiet hours is part of shared living, but there is still such a thing as a reasonable level. Drilling, hammering and other DIY are best kept to between 09:00 and 18:00 on weekdays and Saturdays, and avoided on Sundays where you can. If you are having building work done, please tell your immediate neighbours what is planned and for how long.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "Small things that make a big difference",
+   "text": "",
+   "items": [
+    "Rugs and runners. Bare floorboards carry footsteps straight down to the flat below. A thick rug with an underlay in the main living areas and hallway is the single best thing you can do, and your downstairs neighbour will quietly love you for it.",
+    "Felt pads. Stick them under chair and table legs. They cost very little and save a great deal of scraping.",
+    "Slippers. Heavy heels and hard-soled shoes are surprisingly loud indoors, especially late in the evening.",
+    "Doors. Close cupboards and the front door gently. A slammed door is felt through the whole stairwell.",
+    "Speakers. Please don't place them directly on shared walls or floors; a shelf or stand helps a lot."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Washing machines and other appliances",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Washing machines and tumble dryers, particularly on a spin cycle, can make a flat sound like a small aircraft. Try to run them in the daytime or early evening, and avoid setting a delayed start that will have them spinning at dawn. If you are tempted by cheap overnight electricity, do check that the machine stands level, preferably on an anti-vibration mat, and well away from a party wall. The same goes for dishwashers and vacuum cleaners: lovely in the afternoon, less so at a quarter to midnight.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "If you are disturbed",
+   "text": "A friendly knock is nearly always more effective than a formal letter. Most people have no idea they are being noisy. If a quiet word does not help, see Section 7 for how the association can step in.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Using Your Home: Rule 6",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "More of us than ever spend our working days at home, and the committee knows this very well; several of us are typing this handbook between video calls. Rule 6 tries to set out, simply, what works for everyone in buildings like ours. Please read it kindly, in the spirit in which it is offered.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Rule 6.1: Working from home",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Working from home is welcome on Linnet Street. Writers, accountants, designers, translators, people who spend all day on the telephone to far-off offices: you are very much part of our community, and many of you are the ones who can sign for a parcel at 11 a.m. when the rest of us are out. You do not need to ask the association's permission to set up a desk in the spare room.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Rule 6.2: Considerate working",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Working from home should not change the character of the building. Please keep any equipment noise within the limits in Rule 2, do not store stock or materials in the stairwells or on landings, and bear in mind that frequent courier deliveries add to the traffic through the main door. If you expect a large delivery, a note on the notice board saves everyone's patience.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Rule 6.3: Business visitors",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Rule 6.3 is the one that people ask us about most, so we would like to explain it properly. No resident may receive customers, clients or business visitors at their unit.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "hb-no-business-visitors"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Why? It comes down to the security of the building and to our buzzer system. Our entrance relies on a shared buzzer panel and a door that is only as secure as the people who answer it. Every time someone is let in who does not live here, we all depend on the resident to judge that the person is who they say they are. Where a steady stream of unfamiliar faces is arriving for appointments, neighbours understandably become unsure which buzz is a guest and which is a stranger, and they start to let people in without a second thought, or stop answering altogether. That is how doors get propped open and how things go missing from the bike store. We have had one or two uncomfortable episodes in the past, and the committee would far rather prevent than apologise.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "None of this is a comment on you or your trade. It is simply that a building with one front door has to be careful about how many people are coming through it who nobody knows. If you need to meet clients, there are plenty of good alternatives: the café on the corner of Linnet Street and Orchard Lane is very tolerant of laptops, the library has bookable rooms, and many residents find that a video call does just as well.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Rule 6.4: Friends, family and tradespeople",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Rule 6.3 concerns business callers only. It has no bearing on your friends, family, carers, babysitters, or the plumber you have invited to fix the boiler. Welcome them as you always have, and please do come down to the door to collect them rather than leaving the entrance on the latch.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Not sure whether something counts?",
+   "text": "Write to the Secretary or come along to a monthly meeting. We would much rather talk it over with you at the start than hear about it from a neighbour later. See Section 7 for how questions and complaints are handled.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

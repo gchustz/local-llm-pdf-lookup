@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540">
+<defs>
+<radialGradient id="paper" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#f6ecd4"/><stop offset="0.75" stop-color="#eddfbf"/><stop offset="1" stop-color="#d9c79f"/></radialGradient>
+<radialGradient id="wash" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#c9ced3" stop-opacity="0.6"/><stop offset="1" stop-color="#c9ced3" stop-opacity="0"/></radialGradient>
+<g id="hook" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0,6 L0,80 C0,108 8,118 22,118 C36,118 43,104 42,84" stroke="#26221e" stroke-width="5"/>
+<path d="M0,6 L0,80 C0,108 8,118 22,118 C36,118 43,104 42,84" stroke="#c3c8cd" stroke-width="3"/>
+<path d="M-0.8,12 L-0.8,74" stroke="#ffffff" stroke-width="1.2"/>
+<path d="M42,86 L34,97 L42,95 Z" fill="#c3c8cd" stroke="#26221e" stroke-width="1.2"/>
+<circle cx="0" cy="0" r="6" stroke="#26221e" stroke-width="4.2"/>
+<circle cx="0" cy="0" r="6" stroke="#c3c8cd" stroke-width="2"/>
+<g stroke="#1c1916" stroke-width="0.7">
+<path d="M6,124 L2,131"/><path d="M12,127 L7,135"/><path d="M18,128 L13,137"/><path d="M24,128 L19,137"/><path d="M30,127 L25,135"/><path d="M36,124 L31,131"/><path d="M41,119 L37,125"/>
+</g></g>
+</defs>
+<rect width="800" height="540" fill="url(#paper)"/>
+<ellipse cx="400" cy="270" rx="380" ry="250" fill="url(#wash)"/>
+<path d="M60,120 Q400,540 740,120" fill="none" stroke="#3a3530" stroke-width="5" stroke-dasharray="13 13" stroke-dashoffset="-13" stroke-linecap="round"/>
+<path d="M60,120 Q400,540 740,120" fill="none" stroke="#25221f" stroke-width="8" stroke-dasharray="13 13" stroke-linecap="round"/>
+<path d="M60,120 Q400,540 740,120" fill="none" stroke="#ede0c2" stroke-width="3.5" stroke-dasharray="9 17" stroke-dashoffset="-2"/>
+<g transform="translate(60,120) rotate(231)"><rect x="0" y="-6" width="34" height="12" rx="4" fill="#b9bec3" stroke="#25221f" stroke-width="2"/><path d="M8,-6 V6 M26,-6 V6" stroke="#25221f" stroke-width="1"/><path d="M2,-3 H32" stroke="#fff" stroke-width="1.2"/></g>
+<g transform="translate(740,120) rotate(-51)"><rect x="0" y="-6" width="34" height="12" rx="4" fill="#b9bec3" stroke="#25221f" stroke-width="2"/><path d="M8,-6 V6 M26,-6 V6" stroke="#25221f" stroke-width="1"/><path d="M2,-3 H32" stroke="#fff" stroke-width="1.2"/></g>
+<use href="#hook" x="100" y="171.5"/>
+<use href="#hook" x="150" y="221.4"/>
+<use href="#hook" x="200" y="262.3"/>
+<use href="#hook" x="250" y="294.1"/>
+<use href="#hook" x="300" y="316.8"/>
+<use href="#hook" x="350" y="330.5"/>
+<use href="#hook" x="400" y="335"/>
+<use href="#hook" x="450" y="330.5"/>
+<use href="#hook" x="500" y="316.8"/>
+<use href="#hook" x="550" y="294.1"/>
+<use href="#hook" x="600" y="262.3"/>
+<use href="#hook" x="650" y="221.4"/>
+<use href="#hook" x="700" y="171.5"/>
+</svg>

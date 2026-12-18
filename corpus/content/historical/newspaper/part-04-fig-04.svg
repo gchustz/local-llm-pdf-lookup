@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a9a9a"/><stop offset="1" stop-color="#d8d8d8"/></linearGradient>
+<linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#777"/><stop offset="1" stop-color="#bbb"/></linearGradient>
+<linearGradient id="con" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c8c8c8"/><stop offset="1" stop-color="#8e8e8e"/></linearGradient>
+<pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="2" cy="2" r="1" fill="#000" opacity="0.28"/></pattern>
+<pattern id="grain" width="7" height="5" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".5" fill="#000" opacity=".25"/><circle cx="5" cy="3" r=".5" fill="#fff" opacity=".3"/><circle cx="3" cy="4.5" r=".4" fill="#000" opacity=".2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="#eee"/>
+<rect width="800" height="330" fill="url(#sky)"/>
+<path d="M0 200 Q100 150 200 190 T400 180 T600 170 T800 190 V330 H0Z" fill="#666"/>
+<path d="M0 230 Q80 170 160 220 T330 215 V330 H0Z" fill="#4a4a4a"/>
+<g fill="#333"><ellipse cx="60" cy="200" rx="60" ry="45"/><ellipse cx="170" cy="215" rx="50" ry="35"/><ellipse cx="700" cy="180" rx="70" ry="50"/><ellipse cx="600" cy="205" rx="45" ry="30"/></g>
+<g stroke="#222" stroke-width="3"><path d="M30 260 L40 160 M90 260 L80 170 M740 250 L730 150 M650 250 L660 170"/></g>
+<rect y="330" width="800" height="150" fill="url(#wat)"/>
+<path d="M0 380 H800" stroke="#eee" stroke-width="1" opacity=".5"/>
+<g fill="#999" stroke="#444"><ellipse cx="120" cy="420" rx="22" ry="8"/><ellipse cx="200" cy="445" rx="30" ry="9"/><ellipse cx="620" cy="410" rx="26" ry="8"/><ellipse cx="700" cy="440" rx="34" ry="10"/><ellipse cx="450" cy="455" rx="28" ry="8"/></g>
+<path d="M0 470 Q200 440 400 480 T800 470 V600 H0Z" fill="#8a8a8a"/>
+<g fill="#555"><circle cx="60" cy="520" r="8"/><circle cx="150" cy="550" r="10"/><circle cx="300" cy="530" r="7"/><circle cx="500" cy="560" r="11"/><circle cx="680" cy="530" r="9"/><circle cx="760" cy="570" r="8"/><circle cx="400" cy="585" r="9"/></g>
+<path d="M60 330 H740 V350 H60Z" fill="#555"/>
+<path d="M110 350 H690 V440 H600 Q560 330 400 330 Q240 330 200 440 H110Z" fill="url(#con)" stroke="#333" stroke-width="2"/>
+<path d="M200 440 Q240 340 400 340 Q560 340 600 440 H565 Q535 370 400 370 Q265 370 235 440Z" fill="#444"/>
+<path d="M235 440 Q265 370 400 370 Q535 370 565 440Z" fill="#333"/>
+<path d="M60 300 H740 V335 H60Z" fill="#aaa" stroke="#222" stroke-width="2"/>
+<path d="M60 300 H740" stroke="#eee" stroke-width="3"/>
+<path d="M60 300 H740 V312 H60Z" fill="#ddd"/>
+<g stroke="#555" stroke-width="1"><path d="M100 312 V335 M200 312 V335 M300 312 V335 M500 312 V335 M600 312 V335 M700 312 V335"/></g>
+<rect x="340" y="312" width="120" height="20" fill="#777" stroke="#222" stroke-width="2"/>
+<rect x="343" y="315" width="114" height="14" fill="#c9c9c9" stroke="#333"/>
+<text x="400" y="327" font-family="serif" font-weight="bold" font-size="14" text-anchor="middle" fill="#222" letter-spacing="2">1925</text>
+<path d="M60 280 H740 V300 H60Z" fill="#666"/>
+<!-- car -->
+<g transform="translate(200,0)"><path d="M0 285 H110 L108 262 H70 L62 248 H35 L28 262 H0Z" fill="#111"/><rect x="30" y="250" width="30" height="12" fill="#555"/><circle cx="25" cy="288" r="12" fill="#000"/><circle cx="25" cy="288" r="5" fill="#bbb"/><circle cx="90" cy="288" r="12" fill="#000"/><circle cx="90" cy="288" r="5" fill="#bbb"/></g>
+<!-- wagon -->
+<g transform="translate(560,0)"><rect x="0" y="262" width="70" height="20" fill="#222"/><path d="M0 262 Q35 240 70 262" fill="none" stroke="#222" stroke-width="3"/><circle cx="12" cy="288" r="14" fill="none" stroke="#111" stroke-width="3"/><circle cx="58" cy="288" r="14" fill="none" stroke="#111" stroke-width="3"/><ellipse cx="100" cy="268" rx="20" ry="11" fill="#2a2a2a"/><path d="M112 262 L125 248 L130 254 L118 275Z" fill="#2a2a2a"/><path d="M85 278 V298 M110 278 V298" stroke="#2a2a2a" stroke-width="3"/><path d="M70 270 L85 268" stroke="#111" stroke-width="2"/></g>
+<!-- willows -->
+<g fill="#2e2e2e" opacity=".9"><path d="M0 300 Q40 330 20 460 L0 470Z"/><path d="M730 300 Q780 340 770 470 H800 V300Z"/></g>
+<rect width="800" height="600" fill="url(#dots)"/>
+<rect width="800" height="600" fill="url(#grain)"/>
+<rect x="2" y="2" width="796" height="596" fill="none" stroke="#111" stroke-width="4"/>
+</svg>

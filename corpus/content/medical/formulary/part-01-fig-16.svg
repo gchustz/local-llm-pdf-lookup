@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="Arial, Helvetica, sans-serif"><defs><linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe9ee"/><stop offset="1" stop-color="#b9c8d0"/></linearGradient><linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d99a1"/><stop offset=".5" stop-color="#c9d2d8"/><stop offset="1" stop-color="#8d99a1"/></linearGradient><linearGradient id="inner" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef1"/><stop offset="1" stop-color="#c3ccd2"/></linearGradient><linearGradient id="rail" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6ebee"/><stop offset=".5" stop-color="#a9b4bb"/><stop offset="1" stop-color="#7d8a92"/></linearGradient><linearGradient id="blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f8fd6"/><stop offset="1" stop-color="#2a5fa3"/></linearGradient><linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect width="800" height="640" fill="url(#wall)"/>
+<rect x="0" y="610" width="800" height="30" fill="#8e9ba3"/>
+<rect x="250" y="8" width="300" height="12" rx="3" fill="#f6fbff"/><rect x="250" y="20" width="300" height="20" fill="url(#glow)"/>
+<rect x="18" y="38" width="764" height="568" rx="6" fill="#5f6b73"/>
+<rect x="26" y="44" width="748" height="556" rx="4" fill="url(#steel)"/>
+<rect x="40" y="56" width="720" height="532" fill="#6f7b83"/>
+<rect x="46" y="84" width="348" height="498" fill="url(#inner)"/><rect x="406" y="84" width="348" height="498" fill="url(#inner)"/>
+<rect x="394" y="56" width="12" height="532" fill="url(#steel)"/>
+<text x="220" y="76" text-anchor="middle" font-size="16" font-weight="bold" fill="#fff">BAY A</text>
+<text x="580" y="76" text-anchor="middle" font-size="16" font-weight="bold" fill="#fff">BAY B</text>
+<!-- rails -->
+<g><rect x="46" y="222" width="348" height="24" fill="url(#rail)"/><rect x="46" y="382" width="348" height="24" fill="url(#rail)"/><rect x="46" y="542" width="348" height="24" fill="url(#rail)"/><rect x="406" y="222" width="348" height="24" fill="url(#rail)"/><rect x="406" y="382" width="348" height="24" fill="url(#rail)"/><rect x="406" y="542" width="348" height="24" fill="url(#rail)"/></g>
+<g fill="#000" opacity=".12"><rect x="46" y="246" width="348" height="6"/><rect x="46" y="406" width="348" height="6"/><rect x="406" y="246" width="348" height="6"/><rect x="406" y="406" width="348" height="6"/></g>
+<!-- A1 -->
+<rect x="62" y="116" width="170" height="70" fill="#f4f6f8" stroke="#6a7a88"/><rect x="62" y="116" width="170" height="14" fill="#2e9a6a"/><rect x="226" y="116" width="6" height="70" fill="#000" opacity=".12"/>
+<text x="147" y="154" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#14304a">HalVORine 12 mg tabs — Antiemetic</text>
+<rect x="56" y="170" width="182" height="52" rx="3" fill="url(#blue)" stroke="#1d4577"/><rect x="62" y="178" width="170" height="6" fill="#fff" opacity=".25"/>
+<rect x="248" y="150" width="60" height="72" rx="3" fill="url(#blue)" stroke="#1d4577"/><rect x="254" y="120" width="48" height="50" fill="#f2c14e" stroke="#8a6a1a"/><rect x="254" y="120" width="48" height="10" fill="#d6572f"/>
+<rect x="316" y="138" width="64" height="84" fill="#e9eef2" stroke="#6a7a88"/><rect x="316" y="138" width="64" height="16" fill="#7a5fb5"/><rect x="326" y="170" width="44" height="30" fill="#c9d7e3"/>
+<!-- A2 -->
+<rect x="58" y="300" width="70" height="82" fill="#d6572f" stroke="#703018"/><rect x="58" y="300" width="70" height="14" fill="#f4f6f8"/><rect x="128" y="300" width="6" height="82" fill="#000" opacity=".15"/>
+<rect x="140" y="288" width="82" height="94" fill="#e8f1f6" stroke="#5a7a90"/><rect x="140" y="288" width="82" height="18" fill="#3a8fb8"/><circle cx="181" cy="340" r="14" fill="#3a8fb8" opacity=".6"/>
+<rect x="234" y="310" width="66" height="72" fill="#f2c14e" stroke="#8a6a1a"/><rect x="234" y="310" width="66" height="12" fill="#8a3a8c"/>
+<rect x="310" y="296" width="70" height="86" fill="#5aa86e" stroke="#2d6a40"/><rect x="310" y="296" width="70" height="14" fill="#f4f6f8"/>
+<!-- A3 -->
+<rect x="60" y="440" width="52" height="102" rx="6" fill="#dff0f8" stroke="#4a7a94"/><rect x="60" y="440" width="52" height="16" fill="#3a8fb8"/>
+<rect x="120" y="440" width="52" height="102" rx="6" fill="#dff0f8" stroke="#4a7a94"/><rect x="120" y="440" width="52" height="16" fill="#3a8fb8"/>
+<rect x="180" y="440" width="52" height="102" rx="6" fill="#dff0f8" stroke="#4a7a94"/><rect x="180" y="440" width="52" height="16" fill="#3a8fb8"/>
+<rect x="250" y="462" width="124" height="80" fill="#f4f6f8" stroke="#6a7a88"/><rect x="250" y="462" width="124" height="16" fill="#c0392b"/><rect x="262" y="492" width="100" height="10" fill="#c9d7e3"/><rect x="262" y="510" width="70" height="10" fill="#c9d7e3"/>
+<!-- B1 -->
+<rect x="418" y="290" width="1" height="1" fill="none"/>
+<rect x="420" y="130" width="90" height="92" fill="#8a7bc4" stroke="#463a7a"/><rect x="420" y="130" width="90" height="16" fill="#f4f6f8"/><rect x="510" y="130" width="6" height="92" fill="#000" opacity=".15"/>
+<rect x="526" y="144" width="80" height="78" fill="#f2c14e" stroke="#8a6a1a"/><rect x="526" y="144" width="80" height="14" fill="#d6572f"/>
+<rect x="618" y="120" width="60" height="102" fill="#e9eef2" stroke="#6a7a88"/><rect x="618" y="120" width="60" height="18" fill="#2e9a6a"/>
+<rect x="686" y="150" width="56" height="72" fill="#4f8fd6" stroke="#1d4577"/><rect x="686" y="150" width="56" height="12" fill="#f4f6f8"/>
+<!-- B2 -->
+<rect x="420" y="300" width="64" height="82" fill="#e9eef2" stroke="#6a7a88"/><rect x="420" y="300" width="64" height="14" fill="#c0762f"/>
+<rect x="494" y="290" width="76" height="92" fill="#5aa86e" stroke="#2d6a40"/><rect x="494" y="290" width="76" height="16" fill="#f4f6f8"/>
+<rect x="580" y="312" width="78" height="70" fill="#d8e8f2" stroke="#4a7a94"/><rect x="580" y="312" width="78" height="12" fill="#3a8fb8"/>
+<rect x="668" y="298" width="74" height="84" fill="#f2c14e" stroke="#8a6a1a"/><rect x="668" y="298" width="74" height="14" fill="#7a5fb5"/>
+<!-- B3 -->
+<rect x="660" y="466" width="80" height="76" fill="#f4f6f8" stroke="#e0b81c" stroke-width="4"/><rect x="670" y="478" width="60" height="10" fill="#c9d7e3"/>
+<rect x="580" y="466" width="72" height="76" fill="#f4f6f8" stroke="#e0b81c" stroke-width="4"/><rect x="590" y="478" width="52" height="10" fill="#c9d7e3"/>
+<rect x="418" y="450" width="152" height="92" fill="#f8f9fa" stroke="#e0b81c" stroke-width="5"/>
+<rect x="424" y="456" width="140" height="14" fill="#f2c14e"/>
+<text x="494" y="500" text-anchor="middle" font-size="8" font-weight="bold" fill="#14304a">HalVERine 25 g sachets — K+ Binder</text>
+<rect x="438" y="510" width="110" height="10" fill="#c9d7e3"/>
+<!-- tags -->
+<g font-weight="bold" text-anchor="middle" fill="#14304a">
+<rect x="56" y="224" width="38" height="20" rx="2" fill="#fff" stroke="#7a8890"/><text x="75" y="239" font-size="13">A1</text>
+<rect x="56" y="384" width="38" height="20" rx="2" fill="#fff" stroke="#7a8890"/><text x="75" y="399" font-size="13">A2</text>
+<rect x="56" y="544" width="38" height="20" rx="2" fill="#fff" stroke="#7a8890"/><text x="75" y="559" font-size="13">A3</text>
+<rect x="416" y="224" width="38" height="20" rx="2" fill="#fff" stroke="#7a8890"/><text x="435" y="239" font-size="13">B1</text>
+<rect x="416" y="384" width="38" height="20" rx="2" fill="#fff" stroke="#7a8890"/><text x="435" y="399" font-size="13">B2</text></g>
+<rect x="414" y="540" width="178" height="28" rx="3" fill="#d4121a" stroke="#7a0a10" stroke-width="1.5"/><rect x="414" y="540" width="178" height="8" rx="3" fill="#fff" opacity=".2"/>
+<text x="432" y="559" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">B3</text>
+<text x="515" y="559" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#fff">RED TAG — HIGH-ALERT LASA</text>
+<rect x="598" y="544" width="150" height="20" fill="#ffe14a" stroke="#6b5a00"/>
+<text x="673" y="557" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#111">CHECK INDICATION BEFORE PICKING</text>
+<!-- hinges and doors edges -->
+<rect x="26" y="44" width="14" height="556" fill="#4d585f"/><rect x="760" y="44" width="14" height="556" fill="#4d585f"/>
+<rect x="30" y="120" width="6" height="30" fill="#c9d2d8"/><rect x="30" y="480" width="6" height="30" fill="#c9d2d8"/><rect x="764" y="120" width="6" height="30" fill="#c9d2d8"/><rect x="764" y="480" width="6" height="30" fill="#c9d2d8"/>
+</svg>

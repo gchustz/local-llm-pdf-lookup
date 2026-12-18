@@ -1,0 +1,454 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Chapter 5: Rewetting and pre-incubation",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.1 The quiet assumption behind archived soils",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "When I finished reworking our 2017 dataset in Chapter 4—where allowing the soil end-member to drift pulled our published priming estimate down from +31% to a non-significant +9% and convinced me that fewer than eight replicates per treatment left too much to chance—I hoped I had isolated the main fragility in subsoil isotope partitioning. I had not. Reading back through my bench notebooks from the first two years at Kestrel Downs, I noticed a pattern that had nothing to do with mass spectrometer calibration. Almost every incubation that had yielded noisy baselines or erratic isotope traces used air-dried subsoil drawn from our storage drums and rewetted a few days beforehand; the calmer runs used fresh cores brought straight from the field.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In topsoil carbon work, air-drying, sieving, and rewetting before an assay is so routine that it rarely earns more than two lines in a methods section. Archiving simplifies multi-site logistics, and convention holds that a brief pre-incubation lets the post-rewetting respiration flush subside before tracers are added. Among the twenty-four subsoil priming papers I surveyed in Chapter 2, nineteen used air-dried and rewetted material, and fourteen of those pre-incubated for seven days or fewer—half for only three days (Lindholm et al., 2012; Sahu and Kowalski, 2015). That timetable was borrowed from fertile topsoils with large, resilient microbial communities. Subsoils at 30–50 cm depth hold sparse carbon, carry far smaller microbial biomass, and recover sluggishly from drying shock (Vermeer, 2014). After watching unamended respired δ13C drift in Chapter 3, I wanted to test whether dosing a rewetted subsoil too early distorts both the mixing model and the biological priming response.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.2 Experimental design and laboratory methods",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.2.1 Soil preparation and pre-incubation schedule",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "I used the same Alderfen grassland subsoil examined in Chapters 3 and 4, sampled from the Bw horizon (30–50 cm) of a clay-loam profile formed over calcareous glacial drift at the University of Kestrel Downs field station. The bulk soil contained 9.4 g organic C kg⁻¹, 0.91 g total N kg⁻¹ (C:N ratio 10.3), and 34% clay, with a pH of 6.4 in 0.01 M CaCl2 and an acid-fumigated bulk organic carbon δ13C of −27.1‰ against VPDB. Collected in autumn 2019, the soil was parted along natural ped faces, air-dried at 20 °C for ten days to 3.8% gravimetric moisture, sieved to < 2 mm, and stored in dark polyethylene drums for twelve weeks to replicate standard archive handling.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "th-pre-incubation"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "I weighed 40.0 g dry-weight equivalent of archived subsoil into 250 mL borosilicate microcosm jars and rewetted each jar dropwise with deionised water to 55% water-holding capacity (24.6% gravimetric moisture). I tested pre-incubation durations of 3, 7, 14 and 21 days after rewetting at 15 °C in the dark prior to substrate addition, assigning eight replicate jars to each treatment and control group in line with the replicate threshold from Chapter 4. Rewetting dates were staggered backwards from a single dosing morning so that all four cohorts received glucose from the same freshly prepared stock and shared identical calibration sequences.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Incubating at 15 °C matched the mean late-summer temperature at 40 cm depth logged by my buried thermistor probes at Alderfen across 2019–2020 (range 13.8–16.1 °C). Staggering the rewetting schedule added three weeks of bench choreography, but avoided confounding equilibration length with week-to-week instrument drift.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Alongside the sixty-four isotope-assay microcosms (four regimes × two amendments × eight replicates), I prepared sixteen extra unamended jars—four per regime—for destructive biochemical sampling immediately before dosing, plus four empty blanks per batch to check ambient CO2 ingress. During pre-incubation, jars were closed with gas-permeable silicone foam stoppers and sealed with butyl-rubber septa only during headspace accumulation windows.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.2.2 Substrate addition, gas sampling, and partitioning",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "At the end of each holding window, amended jars received 1.0 mL of uniformly 13C-labelled D-glucose solution supplying 150 µg C g⁻¹ dry soil (approximately 35% of equilibrated microbial biomass carbon), blended to a working δ13C of +485.0 ± 1.4‰. Unamended controls received 1.0 mL of deionised water, raising moisture identically to 58% water-holding capacity. Headspace gas (12 mL) was sampled into pre-evacuated exetainers at 6, 12, 24, 48, 72, 120, and 168 h post-dosing, followed by a three-minute flush with CO2-free synthetic air. Carbon dioxide concentration and δ13C were measured by continuous-flow isotope ratio mass spectrometry bracketed every twelve samples by certified reference gases.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Following Chapter 3, I partitioned total respired CO2 in each interval t using the time-matched mean δ13C of the eight unamended controls from the corresponding cohort rather than a static baseline. The substrate-derived fraction was calculated as:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "f_{\\text{sub}, t} = \\frac{\\delta^{13}\\text{C}_{\\text{total}, t} - \\delta^{13}\\text{C}_{\\text{soil}, t}}{\\delta^{13}\\text{C}_{\\text{sub}} - \\delta^{13}\\text{C}_{\\text{soil}, t}}",
+   "title": "(5.1)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Cumulative seven-day native soil-derived carbon efflux was summed across all seven intervals as (1 − f_sub,t) × C_total,t, and the relative priming effect (PE, %) was expressed against the mean cumulative respiration of the time-matched unamended controls:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\\text{PE} = \\frac{C_{\\text{soil, amended}} - C_{\\text{soil, control}}}{C_{\\text{soil, control}}} \\times 100",
+   "title": "(5.2)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To assess the cost of ignoring end-member drift, I ran a parallel sensitivity calculation using a single static end-member measured on the final pre-incubation day, mirroring our earlier method (Varga-Holt and Okafor-Lindqvist, 2017). Pre-dosing harvests were assayed for 0.05 M K2SO4-extractable dissolved organic carbon (DOC) and chloroform fumigation–extraction microbial biomass carbon (MBC; extraction factor 0.45; Dahlstrom and Perera, 1994), yielding the metabolic quotient (qCO2). Treatment effects were evaluated using one-way linear models after checking residual normality and variance homogeneity, with family-wise error-adjusted pairwise contrasts and two-tailed one-sample t-tests against zero (α = 0.05).",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.3 Decay of the rewetting flush and isotopic relaxation",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Before any glucose touched the soil, the unamended microcosms showed how slowly Alderfen subsoil recovers from rewetting. Within six hours of adding water, CO2 efflux surged to 4.92 ± 0.41 µg C g⁻¹ h⁻¹—more than twelve times the eventual steady-state rate—before dropping steeply across the first seventy-two hours (Figure 5.1a). Glancing only at that opening decline, one could easily conclude that the flush had ended by day five. Instead, basal respiration kept sliding downward throughout the second week and only settled onto a plateau of 0.37–0.39 µg C g⁻¹ h⁻¹ during the third week. At the shortest holding period, respiration still stood more than threefold above baseline; even after a full week, efflux remained roughly 75% above the equilibrated level (Table 5.1).",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The isotopic composition of respired CO2 relaxed even more slowly (Figure 5.1b). On day one, respired CO2 was strongly enriched in 13C (−24.2 ± 0.35‰), nearly three per mil heavier than the bulk organic matter—consistent with lysed microbial cytoplasm and soluble carbohydrates mobilised from disrupted aggregates (Vermeer, 2014). As that pulse exhausted itself, respired δ13C drifted downward through −25.02‰ after three days and −25.68‰ after one week, still changing at −0.16‰ per day. Only in the third week did the signature flatten near −26.4‰, bringing daily drift inside the ±0.08‰ repeatability of our continuous-flow instrument.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Time since rewetting (days)",
+    "0",
+    "3",
+    "7",
+    "14",
+    "21",
+    "(a) Basal respiration (µg C g⁻¹ h⁻¹)",
+    "0.0",
+    "1.0",
+    "2.0",
+    "3.0",
+    "4.0",
+    "5.0",
+    "(b) Respired δ13C (‰ vs VPDB)",
+    "-27.5",
+    "-26.5",
+    "-25.5",
+    "-24.5",
+    "-23.5",
+    "Bulk SOC δ13C (-27.1‰)",
+    "Mean ± 1 SD (n = 8)",
+    "Substrate-addition endpoints"
+   ],
+   "rows": [],
+   "text": "A two-panel vertically stacked time-series plot sharing a common horizontal axis titled 'Time since rewetting (days)' from 0 to 21, with major ticks at 0, 3, 7, 14, and 21. Four vertical dotted grey reference lines span both panels at days 3, 7, 14, and 21, labelled in a compact legend as 'Substrate-addition endpoints'. Panel (a), top, has vertical axis '(a) Basal respiration (µg C g⁻¹ h⁻¹)' from 0.0 to 5.5; a solid dark navy curve with a pale blue shaded ±1 SD ribbon (n = 8) peaks at 4.92 at 0.25 days, drops steeply to 1.24 at day 3 and 0.66 at day 7, tapers to 0.44 at day 14, and flattens at 0.38 by day 21. Panel (b), bottom, has vertical axis '(b) Respired δ13C (‰ vs VPDB)' from -27.5 to -23.5; a solid dark teal curve with a light teal shaded ±1 SD ribbon starts at -24.2‰ on day 1, descends steadily through -25.02‰ at day 3 and -25.68‰ at day 7, slows through -26.21‰ at day 14, and plateaus near -26.43‰ by day 21. A horizontal dashed grey line at -27.1‰ across panel (b) is labelled 'Bulk SOC δ13C (-27.1‰)'. Clean publication styling with crisp sans-serif typography.",
+   "title": "Figure 5.1: Post-rewetting trajectories of (a) basal CO2 efflux and (b) unamended respired CO2 δ13C in rewetted Alderfen Bw subsoil incubated at 15 °C prior to substrate addition. Solid lines and shaded ribbons show means ± 1 SD (n = 8); vertical dotted lines mark the four substrate-addition endpoints.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Pre-incubation",
+     "Basal respiration (µg C g⁻¹ h⁻¹)",
+     "Respired δ13C (‰)",
+     "δ13C drift rate (‰ d⁻¹)",
+     "Extractable DOC (µg C g⁻¹)",
+     "Microbial biomass C (µg C g⁻¹)",
+     "qCO2 (µg C mg⁻¹ MBC h⁻¹)"
+    ],
+    [
+     "3 d",
+     "1.24 ± 0.14 a",
+     "−25.02 ± 0.28 a",
+     "−0.31 ± 0.06",
+     "86.4 ± 7.2 a",
+     "368 ± 29 a",
+     "3.37 ± 0.34 a"
+    ],
+    [
+     "7 d",
+     "0.66 ± 0.08 b",
+     "−25.68 ± 0.21 b",
+     "−0.16 ± 0.04",
+     "61.2 ± 5.1 b",
+     "412 ± 24 ab",
+     "1.60 ± 0.19 b"
+    ],
+    [
+     "14 d",
+     "0.44 ± 0.05 c",
+     "−26.21 ± 0.15 c",
+     "−0.06 ± 0.02",
+     "44.8 ± 3.8 c",
+     "431 ± 21 b",
+     "1.02 ± 0.11 c"
+    ],
+    [
+     "21 d",
+     "0.38 ± 0.04 c",
+     "−26.43 ± 0.11 c",
+     "−0.02 ± 0.02",
+     "39.5 ± 3.2 c",
+     "426 ± 19 b",
+     "0.89 ± 0.09 c"
+    ]
+   ],
+   "text": "Values are means ± 1 SD (n = 8 for gas fluxes and δ13C; n = 4 destructive harvests for DOC, MBC, and qCO2). Different lowercase letters within a column denote statistically significant pairwise differences (p < 0.05, family-wise error adjusted). Drift rate was estimated as the linear slope of unamended respired δ13C over the preceding 48 h.",
+   "title": "Table 5.1: Physiological and isotopic state of rewetted Alderfen Bw subsoil immediately before substrate addition across pre-incubation durations.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The destructive harvests confirmed that this slow isotopic settling tracked genuine physiological recovery rather than sluggish gas diffusion through wet clay. Extractable DOC stood at 86.4 µg C g⁻¹ after three days—more than twice the equilibrated level—and fell steadily across the first fortnight as microbes consumed the soluble flush. Microbial biomass carbon rebounded between the first and second weeks before levelling near 430 µg C g⁻¹, while qCO2 fell almost fourfold over the full sequence. By any physiological indicator, a rewetted subsoil dosed during its first week is still an agitated, carbon-flooded system burning through its own desiccation debris.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Long pre-incubations carry a practical nuisance rarely mentioned in methods sections: slow evaporative drying. Even inside a 15 °C incubator lined with trays of deionised water, jars fitted with breathable silicone stoppers lost 0.15–0.22 g of water every forty-eight hours. Left unchecked, three weeks of holding would have pulled moisture below 48% WHC and created a moisture gradient across cohorts. Weighing every jar on alternate mornings and replacing lost mass dropwise by syringe was tedious, but held gravimetric moisture within ±1.1% of target across all sixty-four microcosms.",
+   "title": "Box 5.1: Keeping moisture steady over three weeks",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.4 Priming recovery after glucose addition",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Once 13C-labelled glucose was added, mineralisation of the sugar itself proved surprisingly insensitive to pre-incubation history. Across all four regimes, between 39.4% and 43.8% of added glucose carbon was respired over the seven-day assay, peaking within twenty-four hours and tapering rapidly thereafter. Jars dosed after the shortest holding period oxidised glucose slightly faster during the first twelve hours—consistent with an already active copiotrophic community—yet cumulative seven-day glucose mineralisation showed no significant treatment effect (F = 1.84, p = 0.16). Whatever separated the cohorts, it was not an inability to metabolise incoming sugar.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Native subsoil carbon mineralisation told a starkly different story (Figure 5.2). After the shortest pre-incubation, soil-derived CO2 in amended jars averaged slightly below unamended controls, yielding a small, non-significant negative priming response (mean −4%, p = 0.24). Holding the soil for one week nudged the mean barely past zero (+1%, p = 0.71), and even after two weeks the positive shift remained modest and statistically indistinguishable from zero (+5%, p = 0.14), clouded by wide jar-to-jar spread. Only after the longest pre-incubation duration did native soil respiration rise decisively above the controls (p < 0.001), restoring a consistent positive priming response across all eight replicates (Figure 5.2). Pairwise contrasts confirmed that priming in the longest pre-incubation cohort exceeded every shorter regime (all p < 0.01), whereas the three shorter regimes did not differ from one another.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "th-rewet-recovery"
+   ],
+   "items": [
+    "Pre-incubation duration after rewetting (days)",
+    "3",
+    "7",
+    "14",
+    "21",
+    "Relative priming effect (%)",
+    "-15",
+    "-10",
+    "-5",
+    "0",
+    "+5",
+    "+10",
+    "+15",
+    "+20",
+    "+25",
+    "+30",
+    "Zero priming",
+    "-4% (ns)",
+    "+1% (ns)",
+    "+5% (ns)",
+    "+17%*",
+    "Mean ± 95% CI (n = 8)",
+    "Individual microcosms",
+    "* p < 0.05 vs zero"
+   ],
+   "rows": [],
+   "text": "A clean publication-grade dot-and-interval plot on a white background with crisp black bottom and left axes. The horizontal axis is titled 'Pre-incubation duration after rewetting (days)' with four evenly spaced ticks labelled '3', '7', '14', and '21'. The vertical axis is titled 'Relative priming effect (%)' spanning -15 to +30 with ticks every 5 units labelled '-15', '-10', '-5', '0', '+5', '+10', '+15', '+20', '+25', and '+30'. A horizontal dashed grey reference line runs across the plot at 0%, labelled 'Zero priming' near the right edge. For each duration, plot eight horizontally jittered small open grey circles representing individual replicate microcosms, overlaid with a bold filled circle for the treatment mean and vertical black error bars showing the 95% confidence interval, connected across means by a faint thin grey line. At 3 days: dark slate circle at mean -4% (CI -11% to +3%), with direct text label '-4% (ns)' above the upper whisker. At 7 days: dark slate circle at mean +1% (CI -5% to +7%), with direct text label '+1% (ns)' above the upper whisker. At 14 days: dark slate circle at mean +5% (CI -2% to +12%), with direct text label '+5% (ns)' above the upper whisker. At 21 days: warm terracotta filled circle clearly elevated at mean +17% (CI +11% to +23%, with all eight individual replicate points falling between +9% and +25%), with bold direct text label '+17%*' printed prominently above the upper whisker so that it is visually unmistakable that priming recovered to +17% only after a 21-day pre-incubation. Include a compact borderless legend in the upper-left corner reading 'Mean ± 95% CI (n = 8)', 'Individual microcosms', and '* p < 0.05 vs zero'.",
+   "title": "Figure 5.2: Cumulative seven-day relative priming effect (%) of native Alderfen subsoil carbon following 13C-glucose addition across four post-rewetting pre-incubation durations. Filled circles denote treatment means (n = 8) with 95% confidence intervals; open circles show individual microcosms. Dashed line marks zero priming; 'ns' denotes non-significant responses and the asterisk indicates a significant departure from zero (p < 0.05).",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Before running the numbers, I had half-expected this chapter to replay Chapter 4—showing that brief pre-incubations manufacture inflated priming because the soil end-member is still drifting. When I recalculated the dataset using a static pre-dosing end-member, that artefact did appear, and it was stark (Table 5.2). Because unamended respired δ13C fell by more than a full per mil during the week following the shortest holding period, fixing the end-member misassigned depleted soil CO2 and inflated apparent priming by +13.4 percentage points, turning a slight negative response into an illusory positive signal near +9%. As end-member drift subsided over successive weeks, that bias shrank until static and time-matched estimates agreed within 1.2 percentage points at the longest holding period. Yet fixing the isotope math did not restore priming at short durations; it exposed genuine biological suppression underneath.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Pre-incubation",
+     "7-day control δ13C shift (‰)",
+     "Control respiration CV (%)",
+     "Static vs time-matched bias ΔPE (percentage points)",
+     "Replicate SD of time-matched PE (percentage points)"
+    ],
+    [
+     "3 d",
+     "−1.08 ± 0.19",
+     "14.8",
+     "+13.4 ± 2.9",
+     "8.6"
+    ],
+    [
+     "7 d",
+     "−0.59 ± 0.14",
+     "11.2",
+     "+6.8 ± 1.8",
+     "7.4"
+    ],
+    [
+     "14 d",
+     "−0.22 ± 0.09",
+     "8.1",
+     "+2.5 ± 1.1",
+     "8.1"
+    ],
+    [
+     "21 d",
+     "−0.09 ± 0.06",
+     "6.4",
+     "+1.2 ± 0.7",
+     "6.9"
+    ]
+   ],
+   "text": "Control δ13C shift is the change in unamended respired δ13C between 6 h and 168 h after dosing. Bias ΔPE equals PE calculated with a static pre-dosing end-member minus PE calculated with the time-matched control end-member (Equation 5.1); positive values indicate upward overestimation by the static model. Control respiration CV is the coefficient of variation across the eight unamended microcosms.",
+   "title": "Table 5.2: Sensitivity of seven-day isotope partitioning to unamended end-member drift across pre-incubation durations.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.5 Why premature dosing masks subsoil priming",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Why did holding a rewetted subsoil for three or seven days erase a priming response that returned cleanly after three weeks? Reading Table 5.1 alongside Figure 5.2 points to a simpler, more humbling answer than I expected. Standard laboratory manuals treat rewetting as a brief physical disturbance whose only nuisance is an initial CO2 burst:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\"Once the sharp respiration peak following rewetting has fallen below roughly twice basal efflux—typically within forty-eight to seventy-two hours in temperate loams—the soil may be regarded as metabolically equilibrated and ready for isotopic tracer addition.\" — Breckenridge (2009), Handbook of Soil Carbon Incubation Protocols",
+   "title": "",
+   "type": "quote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In Alderfen clay-loam subsoil, that heuristic fails because three coupled processes remain unsettled long after the steepest part of the respiration spike passes:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Resource saturation and preferential substrate use: Drying fractures microaggregates and lyses microbial cells, flooding the soil solution with soluble carbon and nitrogen upon rewetting (Marchetti and Solberg, 2016). While extractable DOC stays elevated across the first fortnight, microbes face little stoichiometric incentive to synthesise extracellular oxidative enzymes to mine mineral-bound subsoil carbon; adding glucose merely deepens an existing surplus, favouring preferential consumption of fresh sugar and rewetting necromass over native organic matter.",
+    "Delayed recovery of oligotrophic decomposers: High qCO2 during the first week marks a community dominated by stress repair, osmolyte turnover, and fast-growing opportunists that consume simple sugars readily but contribute little to older carbon depolymerisation (Okonkwo et al., 2018). Only once soluble rewetting debris is drawn down and qCO2 drops toward maintenance levels do slower-growing oligotrophs resume the co-metabolic activity required to prime native subsoil carbon.",
+    "Inflated biological and isotopic variance: Microcosms recover from desiccation at uneven speeds. Elevated inter-jar variance in control respiration (CV approaching 15% at the shortest duration; Table 5.2) combined with rapid end-member movement widens confidence intervals around soil-derived fluxes, eroding statistical power even at eight replicates."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Putting those mechanisms together forced me to reconsider the contradictory subsoil priming literature reviewed in Chapter 2. Several widely cited studies reporting zero or negative priming in deep B-horizons—often interpreted as evidence that mineral-associated carbon is intrinsically resistant to fresh inputs—air-dried their cores and added substrate within three to five days of rewetting (Lindholm et al., 2012; Sahu and Kowalski, 2015). Conversely, studies using similarly brief holding windows without time-matched control end-members courted the static-model bias in Table 5.2, risking phantom positive priming where biological priming was actually suppressed. Dosing an unrelaxed rewetted subsoil is thus a double trap: depending on the mixing equation, the experimenter can either hide a real priming effect or invent a fake one.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.6 Practical guidance and trade-offs for laboratory incubations",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "It is tempting to conclude this chapter by replacing one rigid rule—pre-incubate for three days—with another—pre-incubate for three weeks. That would repeat the same mistake. Equilibration time varies with clay mineralogy, carbon availability, storage history, and temperature. Rather than adopting a fixed day count from a manual, investigators working with rewetted subsoils should monitor unamended sentinel jars and delay dosing until two operational criteria are met: basal CO2 efflux has fallen within 10% of an asymptotic plateau, and daily drift in unamended respired δ13C sits below analytical repeatability (here, roughly 0.1‰ d⁻¹). Even then, long pre-incubation is a compromise. Over three weeks at 15 °C, my unamended Alderfen jars respired roughly 240 µg C g⁻¹—about 2.5% of total subsoil organic carbon—drawn disproportionately from the most accessible fractions. Fresh, field-moist subsoils remain preferable whenever logistics allow; where archiving is unavoidable, a long, monitored pre-incubation is the minimum condition for seeing whether priming is present at all.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Stepping back across the past three chapters, one thread connects them. In Chapter 3, the soil end-member refused to stay constant; in Chapter 4, respecting its movement overturned my own 2017 claim of strong priming and demanded heavier replication; and here in Chapter 5, rewetting proved capable of both destabilising that end-member and silencing the microbial priming response unless the soil was granted weeks to recover. Subsoil priming is real in Alderfen clay loam, yet far more fragile to routine laboratory handling than our field has liked to admit. In Chapter 6, I bring these strands together to ask what such methodological fragility implies for estimating deep soil carbon vulnerability at the landscape scale.",
+   "title": "",
+   "type": "para"
+  }
+ ]
+}

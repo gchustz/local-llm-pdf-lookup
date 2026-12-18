@@ -1,0 +1,1210 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "July–September statements",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Business Current Account   1 July to 31 July 2024",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Wexmoor Bank plc   Business Banking",
+   "text": "",
+   "items": [
+    "Account name: HOLLIN RIDGE JOINERY LTD",
+    "Sort code: 23-84-16",
+    "Account number: 60441827",
+    "Statement number: 043",
+    "Statement date: 31 July 2024",
+    "Currency: Pounds sterling"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "HOLLIN RIDGE JOINERY LTD\nUNIT 4 MILL FOLD WORKS\nLOWER BECK LANE\nKELDINGTON\nKD7 3LP",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Your account at a glance",
+   "text": "All balances are in credit unless marked DR.",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "£"
+    ],
+    [
+     "Opening balance",
+     "86,542.62"
+    ],
+    [
+     "Money in",
+     "58,960.00"
+    ],
+    [
+     "Money out",
+     "51,275.40"
+    ],
+    [
+     "Closing balance",
+     "94,227.22"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Transactions in sterling",
+   "text": "The date shown is the date we put the entry through your account. For debit card purchases the date of purchase is included in the details where supplied.",
+   "items": [],
+   "rows": [
+    [
+     "Date",
+     "Details",
+     "Money out £",
+     "Money in £",
+     "Balance £"
+    ],
+    [
+     "01 Jul",
+     "Balance brought forward",
+     "",
+     "",
+     "86,542.62"
+    ],
+    [
+     "01 Jul",
+     "SO MILL FOLD ESTATES   UNIT 4 RENT",
+     "2,850.00",
+     "",
+     "83,692.62"
+    ],
+    [
+     "01 Jul",
+     "DD KELDINGTON BC   NNDR 4007162",
+     "486.00",
+     "",
+     "83,206.62"
+    ],
+    [
+     "01 Jul",
+     "DD WEXMOOR ASSET FIN   008412/03",
+     "765.40",
+     "",
+     "82,441.22"
+    ],
+    [
+     "02 Jul",
+     "BGC GREAVE & SONS LTD   HRJ 24061",
+     "",
+     "6,480.00",
+     "88,921.22"
+    ],
+    [
+     "02 Jul",
+     "DEB 4821   BECK LANE SERVICE STN   01 JUL",
+     "118.60",
+     "",
+     "88,802.62"
+    ],
+    [
+     "03 Jul",
+     "FPO DALE EDGE FIXINGS   A/C HOLL04",
+     "1,236.00",
+     "",
+     "87,566.62"
+    ],
+    [
+     "04 Jul",
+     "DD NORTH COUNTIES WATER   61004418",
+     "96.00",
+     "",
+     "87,470.62"
+    ],
+    [
+     "05 Jul",
+     "FPI MRS J E LOFT   OAK STAIR DEPOSIT",
+     "",
+     "2,400.00",
+     "89,870.62"
+    ],
+    [
+     "05 Jul",
+     "FPO H RIDGE WAGES   WK 27",
+     "3,460.00",
+     "",
+     "86,410.62"
+    ],
+    [
+     "08 Jul",
+     "DEB 4821   TOWN END BUILDERS MERCH   05 JUL",
+     "284.40",
+     "",
+     "86,126.22"
+    ],
+    [
+     "08 Jul",
+     "DD FOLD TELECOM LTD   774612",
+     "84.00",
+     "",
+     "86,042.22"
+    ],
+    [
+     "09 Jul",
+     "BGC WEST MERE CONSTRUCTION   VAL 03",
+     "",
+     "12,600.00",
+     "98,642.22"
+    ],
+    [
+     "10 Jul",
+     "FPO BRANNOCK HARDWOODS   HRJ JUL 01",
+     "7,920.00",
+     "",
+     "90,722.22"
+    ],
+    [
+     "10 Jul",
+     "FPO PENNINE GLASS WORKS   PG 76114",
+     "1,440.00",
+     "",
+     "89,282.22"
+    ],
+    [
+     "11 Jul",
+     "DEB 4821   KELDINGTON POST OFFICE   10 JUL",
+     "26.00",
+     "",
+     "89,256.22"
+    ],
+    [
+     "12 Jul",
+     "FPO H RIDGE WAGES   WK 28",
+     "3,460.00",
+     "",
+     "85,796.22"
+    ],
+    [
+     "12 Jul",
+     "FPI TARN HOUSE INTERIORS   24065 24066",
+     "",
+     "4,320.00",
+     "90,116.22"
+    ],
+    [
+     "15 Jul",
+     "DD EAST FELL ENERGY   MF4 006185",
+     "672.00",
+     "",
+     "89,444.22"
+    ],
+    [
+     "15 Jul",
+     "DD WAYMARK VEHICLE LEASE   03419",
+     "414.00",
+     "",
+     "89,030.22"
+    ],
+    [
+     "16 Jul",
+     "FPO LOW GARTH SAWMILL   18374",
+     "2,160.00",
+     "",
+     "86,870.22"
+    ],
+    [
+     "17 Jul",
+     "BGC HARTWELL SCHOOL TRUST   HRJ 24058",
+     "",
+     "8,160.00",
+     "95,030.22"
+    ],
+    [
+     "18 Jul",
+     "FPO R BELL HAULAGE   JUNE DELS",
+     "540.00",
+     "",
+     "94,490.22"
+    ],
+    [
+     "19 Jul",
+     "FPO H RIDGE WAGES   WK 29",
+     "3,460.00",
+     "",
+     "91,030.22"
+    ],
+    [
+     "19 Jul",
+     "FPO HMRC CUMBERNAULD   371PX00482119",
+     "4,620.00",
+     "",
+     "86,410.22"
+    ],
+    [
+     "22 Jul",
+     "DD WORKPLACE PENSIONS   114706",
+     "1,128.00",
+     "",
+     "85,282.22"
+    ],
+    [
+     "22 Jul",
+     "DEB 4821   BECK LANE SERVICE STN   19 JUL",
+     "132.00",
+     "",
+     "85,150.22"
+    ],
+    [
+     "23 Jul",
+     "FPI LIME COURT HOMES LTD   PLOT 6 FIT",
+     "",
+     "9,600.00",
+     "94,750.22"
+    ],
+    [
+     "24 Jul",
+     "FPO ESKDALE COATINGS   EC 44910",
+     "1,080.00",
+     "",
+     "93,670.22"
+    ],
+    [
+     "25 Jul",
+     "FPO MILL FOLD TOOLING   CUTTERS 713",
+     "648.00",
+     "",
+     "93,022.22"
+    ],
+    [
+     "26 Jul",
+     "FPO H RIDGE WAGES   WK 30",
+     "3,460.00",
+     "",
+     "89,562.22"
+    ],
+    [
+     "29 Jul",
+     "BGC GREAVE & SONS LTD   HRJ 24071",
+     "",
+     "7,800.00",
+     "97,362.22"
+    ],
+    [
+     "29 Jul",
+     "DD BROOK MUTUAL INS   BIZ 181764",
+     "366.00",
+     "",
+     "96,996.22"
+    ],
+    [
+     "30 Jul",
+     "FPI P W AND A L BIRCH   LIBRARY BAL",
+     "",
+     "3,600.00",
+     "100,596.22"
+    ],
+    [
+     "30 Jul",
+     "FPO HOLLIN RIDGE JOINERY   SALARIES JUL",
+     "5,940.00",
+     "",
+     "94,656.22"
+    ],
+    [
+     "31 Jul",
+     "FPO KELD SKIP SERVICES   2 X 8YD",
+     "396.00",
+     "",
+     "94,260.22"
+    ],
+    [
+     "31 Jul",
+     "CHG BUSINESS ACCOUNT   01 JUN TO 30 JUN",
+     "33.00",
+     "",
+     "94,227.22"
+    ],
+    [
+     "31 Jul",
+     "Balance carried forward",
+     "",
+     "",
+     "94,227.22"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Charges debited on 31 July",
+   "text": "Charging period 1 June to 30 June 2024. The account fee includes the first 25 automated payments out in the charging period.",
+   "items": [],
+   "rows": [
+    [
+     "Service",
+     "Number",
+     "Rate £",
+     "Amount £"
+    ],
+    [
+     "Business account fee",
+     "1",
+     "15.00",
+     "15.00"
+    ],
+    [
+     "Automated payments out above allowance",
+     "20",
+     "0.30",
+     "6.00"
+    ],
+    [
+     "Cash paid in, per £100",
+     "20",
+     "0.60",
+     "12.00"
+    ],
+    [
+     "Total",
+     "",
+     "",
+     "33.00"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There was no debit interest to pay for the charging period. We do not pay credit interest on this account. Your next charging period ends on 31 July 2024.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Checking payments",
+   "text": "For a payment made using Business Online, the reference in the details column is usually the reference you gave the payee. To see who set up or authorised the payment, select the account in Business Online and choose Payment history. You will need the appropriate user permissions.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "BGC Bank giro credit   CHG Charge   DD Direct Debit   DEB Debit card   FPI Faster Payment received   FPO Faster Payment sent   SO Standing order",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Business Current Account   1 August to 31 August 2024",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Wexmoor Bank plc   Business Banking",
+   "text": "",
+   "items": [
+    "Account name: HOLLIN RIDGE JOINERY LTD",
+    "Sort code: 23-84-16",
+    "Account number: 60441827",
+    "Statement number: 044",
+    "Statement date: 31 August 2024",
+    "Currency: Pounds sterling"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "HOLLIN RIDGE JOINERY LTD\nUNIT 4 MILL FOLD WORKS\nLOWER BECK LANE\nKELDINGTON\nKD7 3LP",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Your account at a glance",
+   "text": "All balances are in credit unless marked DR.",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "£"
+    ],
+    [
+     "Opening balance",
+     "94,227.22"
+    ],
+    [
+     "Money in",
+     "55,440.00"
+    ],
+    [
+     "Money out",
+     "54,618.40"
+    ],
+    [
+     "Closing balance",
+     "95,048.82"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Transactions in sterling",
+   "text": "Where several payments have been made together we may show a single debit for the full amount. Individual items can be viewed in the payment run in Business Online.",
+   "items": [],
+   "rows": [
+    [
+     "Date",
+     "Details",
+     "Money out £",
+     "Money in £",
+     "Balance £"
+    ],
+    [
+     "01 Aug",
+     "Balance brought forward",
+     "",
+     "",
+     "94,227.22"
+    ],
+    [
+     "01 Aug",
+     "SO MILL FOLD ESTATES   UNIT 4 RENT",
+     "2,850.00",
+     "",
+     "91,377.22"
+    ],
+    [
+     "01 Aug",
+     "DD KELDINGTON BC   NNDR 4007162",
+     "486.00",
+     "",
+     "90,891.22"
+    ],
+    [
+     "01 Aug",
+     "DD WEXMOOR ASSET FIN   008412/03",
+     "765.40",
+     "",
+     "90,125.82"
+    ],
+    [
+     "02 Aug",
+     "FPO H RIDGE WAGES   WK 31",
+     "3,460.00",
+     "",
+     "86,665.82"
+    ],
+    [
+     "02 Aug",
+     "FPI M R DENTON   DOORS 24074",
+     "",
+     "1,920.00",
+     "88,585.82"
+    ],
+    [
+     "05 Aug",
+     "DD NORTH COUNTIES WATER   61004418",
+     "96.00",
+     "",
+     "88,489.82"
+    ],
+    [
+     "05 Aug",
+     "DEB 4821   BECK LANE SERVICE STN   02 AUG",
+     "126.00",
+     "",
+     "88,363.82"
+    ],
+    [
+     "06 Aug",
+     "BGC LIME COURT HOMES LTD   PLOTS 7 8",
+     "",
+     "14,400.00",
+     "102,763.82"
+    ],
+    [
+     "06 Aug",
+     "FPO LOW GARTH SAWMILL   18513 18529",
+     "4,680.00",
+     "",
+     "98,083.82"
+    ],
+    [
+     "07 Aug",
+     "DD HMRC VAT   284610937",
+     "6,240.00",
+     "",
+     "91,843.82"
+    ],
+    [
+     "08 Aug",
+     "DD FOLD TELECOM LTD   774612",
+     "84.00",
+     "",
+     "91,759.82"
+    ],
+    [
+     "09 Aug",
+     "FPO H RIDGE WAGES   WK 32",
+     "3,460.00",
+     "",
+     "88,299.82"
+    ],
+    [
+     "09 Aug",
+     "FPI TARN HOUSE INTERIORS   HRJ 24077",
+     "",
+     "3,840.00",
+     "92,139.82"
+    ],
+    [
+     "12 Aug",
+     "DEB 4821   TOWN END BUILDERS MERCH   09 AUG",
+     "192.00",
+     "",
+     "91,947.82"
+    ],
+    [
+     "12 Aug",
+     "FPO DALE EDGE FIXINGS   A/C HOLL04",
+     "1,356.00",
+     "",
+     "90,591.82"
+    ],
+    [
+     "13 Aug",
+     "BGC WEST MERE CONSTRUCTION   VAL 04",
+     "",
+     "10,800.00",
+     "101,391.82"
+    ],
+    [
+     "14 Aug",
+     "FPO PENNINE GLASS WORKS   PG 76702",
+     "1,872.00",
+     "",
+     "99,519.82"
+    ],
+    [
+     "15 Aug",
+     "DD EAST FELL ENERGY   MF4 006185",
+     "618.00",
+     "",
+     "98,901.82"
+    ],
+    [
+     "15 Aug",
+     "DD WAYMARK VEHICLE LEASE   03419",
+     "414.00",
+     "",
+     "98,487.82"
+    ],
+    [
+     "16 Aug",
+     "FPO H RIDGE WAGES   WK 33",
+     "3,460.00",
+     "",
+     "95,027.82"
+    ],
+    [
+     "16 Aug",
+     "FPI MRS J E LOFT   STAIR BALANCE",
+     "",
+     "3,240.00",
+     "98,267.82"
+    ],
+    [
+     "19 Aug",
+     "FPO HMRC CUMBERNAULD   371PX00482119",
+     "4,620.00",
+     "",
+     "93,647.82"
+    ],
+    [
+     "19 Aug",
+     "DEB 4821   KELD TYRE & BATTERY   16 AUG",
+     "348.00",
+     "",
+     "93,299.82"
+    ],
+    [
+     "20 Aug",
+     "BGC GREAVE & SONS LTD   HRJ 24079",
+     "",
+     "6,960.00",
+     "100,259.82"
+    ],
+    [
+     "21 Aug",
+     "FPO BRANNOCK HARDWOODS   HOLLIN RIDGE",
+     "4,320.00",
+     "",
+     "95,939.82"
+    ],
+    [
+     "22 Aug",
+     "DD WORKPLACE PENSIONS   114706",
+     "1,128.00",
+     "",
+     "94,811.82"
+    ],
+    [
+     "23 Aug",
+     "FPO H RIDGE WAGES   WK 34",
+     "3,460.00",
+     "",
+     "91,351.82"
+    ],
+    [
+     "23 Aug",
+     "FPO R BELL HAULAGE   JULY DELS",
+     "684.00",
+     "",
+     "90,667.82"
+    ],
+    [
+     "27 Aug",
+     "FPI NORTH RIGG FARM LTD   BARN SCREENS",
+     "",
+     "5,280.00",
+     "95,947.82"
+    ],
+    [
+     "27 Aug",
+     "DEB 4821   BECK LANE SERVICE STN   23 AUG",
+     "138.00",
+     "",
+     "95,809.82"
+    ],
+    [
+     "28 Aug",
+     "FPO ESKDALE COATINGS   EC 45281",
+     "936.00",
+     "",
+     "94,873.82"
+    ],
+    [
+     "29 Aug",
+     "DD BROOK MUTUAL INS   BIZ 181764",
+     "366.00",
+     "",
+     "94,507.82"
+    ],
+    [
+     "29 Aug",
+     "BGC HARTWELL SCHOOL TRUST   HRJ 24082",
+     "",
+     "9,000.00",
+     "103,507.82"
+    ],
+    [
+     "30 Aug",
+     "FPO H RIDGE WAGES   WK 35",
+     "3,460.00",
+     "",
+     "100,047.82"
+    ],
+    [
+     "30 Aug",
+     "FPO HOLLIN RIDGE JOINERY   SALARIES AUG",
+     "4,980.00",
+     "",
+     "95,067.82"
+    ],
+    [
+     "30 Aug",
+     "CHG BUSINESS ACCOUNT   01 JUL TO 31 JUL",
+     "19.00",
+     "",
+     "95,048.82"
+    ],
+    [
+     "31 Aug",
+     "Balance carried forward",
+     "",
+     "",
+     "95,048.82"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Charges debited on 30 August",
+   "text": "Charging period 1 July to 31 July 2024. The account fee includes the first 25 automated payments out in the charging period.",
+   "items": [],
+   "rows": [
+    [
+     "Service",
+     "Number",
+     "Rate £",
+     "Amount £"
+    ],
+    [
+     "Business account fee",
+     "1",
+     "15.00",
+     "15.00"
+    ],
+    [
+     "Paper statement by post",
+     "1",
+     "4.00",
+     "4.00"
+    ],
+    [
+     "Total",
+     "",
+     "",
+     "19.00"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There was no debit interest to pay for the charging period. We do not pay credit interest on this account. Your next charging period ends on 31 August 2024.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Your statement preferences",
+   "text": "We send one copy to the correspondence address held for the account. If you have asked for other copies to go to a branch or to your accountant, these may arrive on a different day. To check the addresses we hold, please contact your usual business banking team.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "BGC Bank giro credit   CHG Charge   DD Direct Debit   DEB Debit card   FPI Faster Payment received   FPO Faster Payment sent   SO Standing order",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Business Current Account   1 September to 30 September 2024",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Wexmoor Bank plc   Business Banking",
+   "text": "",
+   "items": [
+    "Account name: HOLLIN RIDGE JOINERY LTD",
+    "Sort code: 23-84-16",
+    "Account number: 60441827",
+    "Statement number: 045",
+    "Statement date: 30 September 2024",
+    "Currency: Pounds sterling"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "HOLLIN RIDGE JOINERY LTD\nUNIT 4 MILL FOLD WORKS\nLOWER BECK LANE\nKELDINGTON\nKD7 3LP",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Your account at a glance",
+   "text": "All balances are in credit unless marked DR.",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "£"
+    ],
+    [
+     "Opening balance",
+     "95,048.82"
+    ],
+    [
+     "Money in",
+     "62,280.00"
+    ],
+    [
+     "Money out",
+     "53,546.40"
+    ],
+    [
+     "Closing balance",
+     "103,782.42"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Transactions in sterling",
+   "text": "The date shown is the date we put the entry through your account. For debit card purchases the date of purchase is included in the details where supplied.",
+   "items": [],
+   "rows": [
+    [
+     "Date",
+     "Details",
+     "Money out £",
+     "Money in £",
+     "Balance £"
+    ],
+    [
+     "01 Sep",
+     "Balance brought forward",
+     "",
+     "",
+     "95,048.82"
+    ],
+    [
+     "02 Sep",
+     "SO MILL FOLD ESTATES   UNIT 4 RENT",
+     "2,850.00",
+     "",
+     "92,198.82"
+    ],
+    [
+     "02 Sep",
+     "DD KELDINGTON BC   NNDR 4007162",
+     "486.00",
+     "",
+     "91,712.82"
+    ],
+    [
+     "02 Sep",
+     "DD WEXMOOR ASSET FIN   008412/03",
+     "765.40",
+     "",
+     "90,947.42"
+    ],
+    [
+     "02 Sep",
+     "DEB 4821   BECK LANE SERVICE STN   30 AUG",
+     "114.00",
+     "",
+     "90,833.42"
+    ],
+    [
+     "03 Sep",
+     "BGC GREAVE & SONS LTD   HRJ 24084",
+     "",
+     "8,640.00",
+     "99,473.42"
+    ],
+    [
+     "04 Sep",
+     "DD NORTH COUNTIES WATER   61004418",
+     "96.00",
+     "",
+     "99,377.42"
+    ],
+    [
+     "04 Sep",
+     "FPO DALE EDGE FIXINGS   A/C HOLL04",
+     "1,584.00",
+     "",
+     "97,793.42"
+    ],
+    [
+     "05 Sep",
+     "FPI TARN HOUSE INTERIORS   24085",
+     "",
+     "4,680.00",
+     "102,473.42"
+    ],
+    [
+     "06 Sep",
+     "FPO H RIDGE WAGES   WK 36",
+     "3,520.00",
+     "",
+     "98,953.42"
+    ],
+    [
+     "09 Sep",
+     "DD FOLD TELECOM LTD   774612",
+     "84.00",
+     "",
+     "98,869.42"
+    ],
+    [
+     "09 Sep",
+     "DEB 4821   TOWN END BUILDERS MERCH   06 SEP",
+     "246.00",
+     "",
+     "98,623.42"
+    ],
+    [
+     "10 Sep",
+     "BGC LIME COURT HOMES LTD   PLOTS 9 10",
+     "",
+     "15,600.00",
+     "114,223.42"
+    ],
+    [
+     "10 Sep",
+     "FPO BRANNOCK HARDWOODS   HRJ SEPT 01",
+     "8,280.00",
+     "",
+     "105,943.42"
+    ],
+    [
+     "11 Sep",
+     "FPO MILL FOLD TOOLING   MF 8963",
+     "792.00",
+     "",
+     "105,151.42"
+    ],
+    [
+     "12 Sep",
+     "FPI A D MILNER   WINDOW DEPOSIT",
+     "",
+     "2,760.00",
+     "107,911.42"
+    ],
+    [
+     "13 Sep",
+     "FPO H RIDGE WAGES   WK 37",
+     "3,520.00",
+     "",
+     "104,391.42"
+    ],
+    [
+     "13 Sep",
+     "FPO R BELL HAULAGE   AUG DELS",
+     "612.00",
+     "",
+     "103,779.42"
+    ],
+    [
+     "16 Sep",
+     "DD EAST FELL ENERGY   MF4 006185",
+     "654.00",
+     "",
+     "103,125.42"
+    ],
+    [
+     "16 Sep",
+     "DD WAYMARK VEHICLE LEASE   03419",
+     "414.00",
+     "",
+     "102,711.42"
+    ],
+    [
+     "17 Sep",
+     "BGC WEST MERE CONSTRUCTION   VAL 05",
+     "",
+     "11,400.00",
+     "114,111.42"
+    ],
+    [
+     "18 Sep",
+     "FPO PENNINE GLASS WORKS   PG 77380",
+     "2,016.00",
+     "",
+     "112,095.42"
+    ],
+    [
+     "19 Sep",
+     "FPO HMRC CUMBERNAULD   371PX00482119",
+     "5,148.00",
+     "",
+     "106,947.42"
+    ],
+    [
+     "20 Sep",
+     "FPO H RIDGE WAGES   WK 38",
+     "3,520.00",
+     "",
+     "103,427.42"
+    ],
+    [
+     "20 Sep",
+     "FPO OSTLER PLANT HIRE   HOLLIN RIDGE",
+     "4,080.00",
+     "",
+     "99,347.42"
+    ],
+    [
+     "23 Sep",
+     "DD WORKPLACE PENSIONS   114706",
+     "1,260.00",
+     "",
+     "98,087.42"
+    ],
+    [
+     "23 Sep",
+     "DEB 4821   BECK LANE SERVICE STN   20 SEP",
+     "144.00",
+     "",
+     "97,943.42"
+    ],
+    [
+     "24 Sep",
+     "FPI NORTH RIGG FARM LTD   NR BARN FINAL",
+     "",
+     "6,240.00",
+     "104,183.42"
+    ],
+    [
+     "25 Sep",
+     "FPO LOW GARTH SAWMILL   18904",
+     "3,240.00",
+     "",
+     "100,943.42"
+    ],
+    [
+     "26 Sep",
+     "BGC FELL VIEW PARTNERS   24091 24093",
+     "",
+     "7,920.00",
+     "108,863.42"
+    ],
+    [
+     "27 Sep",
+     "FPO H RIDGE WAGES   WK 39",
+     "3,520.00",
+     "",
+     "105,343.42"
+    ],
+    [
+     "27 Sep",
+     "FPO KELD SKIP SERVICES   MILL FOLD",
+     "396.00",
+     "",
+     "104,947.42"
+    ],
+    [
+     "30 Sep",
+     "DD BROOK MUTUAL INS   BIZ 181764",
+     "366.00",
+     "",
+     "104,581.42"
+    ],
+    [
+     "30 Sep",
+     "FPI J AND C WARDE   ALCOVE UNITS",
+     "",
+     "5,040.00",
+     "109,621.42"
+    ],
+    [
+     "30 Sep",
+     "FPO HOLLIN RIDGE JOINERY   SALARIES SEP",
+     "5,820.00",
+     "",
+     "103,801.42"
+    ],
+    [
+     "30 Sep",
+     "CHG BUSINESS ACCOUNT   01 AUG TO 31 AUG",
+     "19.00",
+     "",
+     "103,782.42"
+    ],
+    [
+     "30 Sep",
+     "Balance carried forward",
+     "",
+     "",
+     "103,782.42"
+    ]
+   ],
+   "facts": [
+    "bank-ostler-payment"
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Charges debited on 30 September",
+   "text": "Charging period 1 August to 31 August 2024. The account fee includes the first 25 automated payments out in the charging period.",
+   "items": [],
+   "rows": [
+    [
+     "Service",
+     "Number",
+     "Rate £",
+     "Amount £"
+    ],
+    [
+     "Business account fee",
+     "1",
+     "15.00",
+     "15.00"
+    ],
+    [
+     "Paper statement by post",
+     "1",
+     "4.00",
+     "4.00"
+    ],
+    [
+     "Total",
+     "",
+     "",
+     "19.00"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There was no debit interest to pay for the charging period. We do not pay credit interest on this account. Your next charging period ends on 30 September 2024.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "If you need to query an entry",
+   "text": "Please have your sort code, account number and statement date to hand when you call. For a card entry we will also ask for the last four digits shown beside the payment. If you think somebody has used a card or your online banking details without permission, call us straight away on the number on the back of your card.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "BGC Bank giro credit   CHG Charge   DD Direct Debit   DEB Debit card   FPI Faster Payment received   FPO Faster Payment sent   SO Standing order",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

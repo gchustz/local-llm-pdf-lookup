@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3ebdc"/><stop offset="1" stop-color="#d9cdb6"/></linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a98960"/><stop offset="1" stop-color="#6e5334"/></linearGradient>
+<linearGradient id="oak" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9a06a"/><stop offset="1" stop-color="#8d6536"/></linearGradient>
+<linearGradient id="wool" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9e0cc"/><stop offset="1" stop-color="#c4b79c"/></linearGradient>
+<linearGradient id="light" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8dc" stop-opacity=".8"/><stop offset="1" stop-color="#fff8dc" stop-opacity="0"/></linearGradient>
+<radialGradient id="fire" cx=".5" cy=".8" r=".7"><stop offset="0" stop-color="#ffd34d"/><stop offset=".5" stop-color="#f07a1c"/><stop offset="1" stop-color="#7a2a0a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="1000" fill="url(#wall)"/>
+<rect y="700" width="800" height="300" fill="url(#floor)"/>
+<g stroke="#5a4328" stroke-opacity=".35" stroke-width="2"><path d="M0 760H800M0 830H800M0 920H800"/><path d="M200 700L120 1000M420 700L400 1000M640 700L700 1000"/></g>
+<rect y="690" width="800" height="14" fill="#fff" opacity=".8"/>
+<!-- window -->
+<rect x="60" y="90" width="230" height="340" fill="#cfe6f2" stroke="#fff" stroke-width="14"/>
+<path d="M175 90V430M60 260H290" stroke="#fff" stroke-width="8"/>
+<path d="M60 430L290 90" stroke="#fff" stroke-opacity=".4" stroke-width="2"/>
+<polygon points="60,430 290,430 560,900 200,900" fill="url(#light)" opacity=".6"/>
+<!-- hearth -->
+<rect x="450" y="230" width="300" height="470" fill="#b9aa91"/>
+<g stroke="#8f806a" stroke-width="2"><path d="M450 300H750M450 370H750M450 440H750M450 510H750M450 580H750M450 650H750"/></g>
+<rect x="430" y="210" width="340" height="32" fill="#7d5a33"/>
+<rect x="500" y="440" width="200" height="260" fill="#2a2220"/>
+<ellipse cx="600" cy="650" rx="85" ry="110" fill="url(#fire)"/>
+<path d="M570 690Q560 620 600 560Q610 620 640 650Q650 680 630 690Z" fill="#ffc53d"/>
+<rect x="540" y="682" width="120" height="16" rx="8" fill="#4a2f1a"/>
+<!-- mantel items -->
+<rect x="480" y="160" width="40" height="50" rx="6" fill="#5f7d8c"/>
+<rect x="640" y="140" width="60" height="70" fill="#c28c5a"/><rect x="648" y="150" width="44" height="50" fill="#e8dcc0"/>
+<!-- rug -->
+<ellipse cx="400" cy="860" rx="360" ry="90" fill="#9c7b55"/>
+<ellipse cx="400" cy="860" rx="320" ry="72" fill="#c9b690"/>
+<ellipse cx="400" cy="860" rx="260" ry="55" fill="none" stroke="#8a6f4a" stroke-width="3" stroke-dasharray="10 8"/>
+<!-- chair shadow -->
+<ellipse cx="330" cy="885" rx="230" ry="38" fill="#2b1d10" opacity=".35"/>
+<!-- chair back legs -->
+<rect x="150" y="780" width="26" height="100" fill="#7a5328"/>
+<rect x="450" y="780" width="26" height="90" fill="#7a5328"/>
+<!-- back frame -->
+<polygon points="140,420 170,410 215,770 180,780" fill="url(#oak)"/>
+<polygon points="260,410 290,405 300,770 265,775" fill="url(#oak)"/>
+<g fill="#b48a55" stroke="#6d4a22" stroke-width="2">
+<polygon points="168,470 270,462 272,490 172,498"/>
+<polygon points="175,540 275,534 277,562 180,570"/>
+<polygon points="182,610 280,606 282,634 187,642"/>
+<polygon points="190,680 285,677 287,705 195,712"/>
+</g>
+<polygon points="136,405 296,395 296,425 140,435" fill="#a87b45"/>
+<!-- back cushion -->
+<path d="M165 450Q150 560 180 690L290 685Q300 560 280 445Z" fill="url(#wool)" stroke="#a89a7d" stroke-width="2"/>
+<g stroke="#a89a7d" stroke-width="1.2" opacity=".6"><path d="M175 480H282M172 520H284M174 560H286M178 600H288M182 640H290"/></g>
+<path d="M170 540l-20 20M280 540l20 20" stroke="#8d7c5a" stroke-width="3"/>
+<!-- seat cushion -->
+<path d="M170 740Q160 705 200 700L470 715Q500 725 485 748L190 770Z" fill="url(#wool)" stroke="#a89a7d" stroke-width="2"/>
+<path d="M180 745L480 735" stroke="#fff" opacity=".6" stroke-width="3"/>
+<circle cx="330" cy="728" r="5" fill="#8d7c5a"/>
+<!-- seat rail -->
+<polygon points="150,770 500,770 505,805 148,810" fill="url(#oak)"/>
+<g stroke="#6d4a22" stroke-opacity=".5" stroke-width="1.2" fill="none"><path d="M160 785H495M158 796H498"/></g>
+<g stroke="#fbe3b0" stroke-opacity=".8" stroke-width="2"><path d="M200 776l8 22M260 777l6 20M330 778l8 22M400 778l6 20M450 778l8 22"/></g>
+<!-- armrest -->
+<polygon points="190,690 560,700 600,730 215,725" fill="#c9a06a" stroke="#6d4a22" stroke-width="2"/>
+<polygon points="215,725 600,730 600,748 215,744" fill="#8d6536"/>
+<g stroke="#fbe3b0" stroke-opacity=".8" stroke-width="1.5"><path d="M280 705l10 15M360 707l8 16M440 710l10 15M510 714l8 14"/></g>
+<!-- arm support & legs -->
+<polygon points="520,735 560,735 565,885 525,890" fill="url(#oak)"/>
+<polygon points="190,805 235,805 230,890 185,890" fill="url(#oak)"/>
+<polygon points="440,810 485,810 490,885 445,890" fill="url(#oak)"/>
+<polygon points="135,770 150,770 150,812 135,812" fill="#8d6536"/>
+<!-- highlights -->
+<polygon points="140,420 170,410 215,770 180,780" fill="url(#light)" opacity=".5"/>
+<!-- plant -->
+<path d="M730 900Q700 780 740 720M740 900Q770 800 760 740" stroke="#4d6b3a" stroke-width="6" fill="none"/>
+<path d="M705 900h60l-8 70h-44z" fill="#a0583a"/>
+</svg>

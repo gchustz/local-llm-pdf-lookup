@@ -1,0 +1,245 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4. Monitoring and escalation",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The clinical trajectory of adult inpatients admitted with confirmed or suspected Orvane fever is characteristically variable during the opening week of hospital care, and premature relaxation of bedside vigilance has repeatedly emerged in regional mortality and morbidity reviews as a primary contributor to avoidable deterioration. Accordingly, the Northmere Regional Clinical Guidelines Group recommends a structured, multidisciplinary surveillance programme commencing immediately upon administration of the initial dose of Quenzaprine (QZP) under the two-band creatinine clearance (CrCl) dosing schedule set out in Section 3. Responsibility for executing this monitoring framework is shared across ward nursing staff, junior medical officers, clinical pharmacists, and the admitting consultant physician; explicit handover of review tasks at each shift change is essential so that subtle physiological or biochemical shifts are acted upon promptly.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.1 Routine clinical observations and physiological surveillance",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Standard physiological observations—comprising core body temperature, pulse rate, blood pressure, respiratory rate, peripheral oxygen saturation, and level of consciousness—should be recorded every four hours throughout the acute febrile phase and entered contemporaneously onto the Northmere Inpatient Acuity Index (NIAI) chart. Because Orvane fever frequently induces peripheral vasomotor instability, forehead strip thermometers and skin probes are unreliable and must not be used; core temperature should instead be obtained by calibrated tympanic or oral measurement, keeping the anatomical site consistent for each patient so longitudinal trends remain interpretable. Data collated during the Northmere Regional Orvane Pharmacokinetic Audit (NROPA-18) demonstrate that transient nocturnal temperature excursions and intermittent rigours commonly occur during the first thirty-six hours of therapy even in patients progressing towards an uncomplicated recovery. Isolated readings should therefore be appraised alongside pulse trends, respiratory effort, and overall comfort rather than prompting premature abandonment of baseline therapy.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Alongside four-hourly nursing observations, every adult inpatient receiving Quenzaprine should undergo a focused daily medical examination by a ward doctor of at least senior house officer grade. Particular attention should be directed to cumulative twenty-four-hour fluid balance, mucous membrane hydration, postural haemodynamic stability where mobilisation is safe, cardiopulmonary auscultation, and bedside neurological clarity, given the propensity of severe Orvane fever to produce subtle encephalopathic slowing before overt confusion appears. Clinicians should also inspect the trunk, forearms, and palms daily to distinguish the benign, self-limiting Orvane palmoplantar blush from early maculopapular drug exanthema attributable to Quenzaprine. Progressive resting tachycardia, narrowing pulse pressure, or declining urine output must be communicated verbally to the on-call medical registrar rather than recorded passively in the chart.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Surveillance Domain",
+     "Baseline (Pre-QZP)",
+     "Acute Phase (Early Therapy)",
+     "Consolidation Phase",
+     "Clinical Remarks"
+    ],
+    [
+     "Core temperature, pulse, BP, RR, SpO2, NIAI score",
+     "Full set prior to first dose",
+     "Every 4 hours continuously",
+     "Every 6 to 8 hours once afebrile",
+     "Use consistent tympanic or oral route; escalate upward NIAI trends"
+    ],
+    [
+     "Fluid balance and body weight",
+     "Admission weight and baseline chart",
+     "Strict 24-hour chart; weigh every second day",
+     "Daily hydration review",
+     "Marked insensible losses occur during high pyrexia"
+    ],
+    [
+     "Full blood count and differential",
+     "Required",
+     "Every second day",
+     "Twice weekly until discharge",
+     "Watch for Orvane-associated lymphopenia or marrow suppression"
+    ],
+    [
+     "Serum creatinine and calculated CrCl",
+     "Required for Section 3 band allocation",
+     "Every second day (daily if unstable)",
+     "Twice weekly",
+     "Recalculate CrCl whenever creatinine shifts by over 15%"
+    ],
+    [
+     "Hepatic panel (transaminases, ALP, bilirubin)",
+     "Required",
+     "Every second day",
+     "Once weekly",
+     "Distinguish mild Orvane hepatic drift from cholestatic injury"
+    ],
+    [
+     "Serum orvanin titre and Vellic-4 antigen screen",
+     "Required (see Section 2)",
+     "Repeat if response is delayed",
+     "Not routinely required if recovering",
+     "Declining antigen load supports regimen adequacy"
+    ],
+    [
+     "Quenzaprine (QZP) trough assay",
+     "Not applicable",
+     "Scheduled pre-dose assay (see Section 4.2)",
+     "Repeat only after dose change or suspected toxicity",
+     "Record exact times of preceding dose and venepuncture"
+    ]
+   ],
+   "text": "Note: Frequencies represent minimum standards for stable ward patients. Patients exhibiting physiological instability, fluctuating renal function, or suspected Quenzaprine toxicity require intensified clinical and laboratory surveillance at the discretion of the senior physician.",
+   "title": "Table 3. Routine Inpatient Clinical and Laboratory Surveillance Schedule for Adult Orvane Fever",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.2 Therapeutic drug monitoring of Quenzaprine",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "old-qzp-trough-target"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Although the initial two-band CrCl dosing schedule in Section 3 provides broadly adequate early exposure for most hospitalised adults, Quenzaprine displays substantial inter-individual pharmacokinetic variability during acute febrile illness owing to shifting extracellular fluid volumes and altered plasma protein binding. Routine therapeutic drug monitoring is therefore mandatory for all inpatients maintained on QZP beyond the opening two days of treatment. Ward clinicians must obtain a venous blood sample for a QZP trough concentration on day 3 of therapy, collected immediately before administration of the scheduled morning dose, aiming for a target trough range of 4–8 mg/L. Specimens should be drawn into plain evacuated tubes containing no separator gel, as bench testing in the Bramblegate Phase IIb Dose-Ranging Study (BPD-202) showed appreciable adsorption of unbound Quenzaprine onto polymeric gel barriers. Samples must reach the regional clinical biochemistry laboratory within forty-five minutes of collection, accompanied by a request slip recording the exact clock times of both the prior dose and venepuncture.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Returned Quenzaprine trough results must always be interpreted alongside bedside clinical progress, the medication administration chart, and concurrent renal indices. Where the measured concentration lies below the recommended therapeutic window, the team should first verify that no preceding doses were missed, delayed, or compromised by Orvane-related emesis or interrupted intravenous access; if delivery is confirmed, the clinical pharmacist should advise on a measured upward dose adjustment, followed by a repeat pre-dose assay two to three days later once a new steady state is approached. Conversely, a concentration above the upper therapeutic boundary requires immediate assessment for dose-dependent toxicity—particularly vestibular disequilibrium, transient blurring of near vision, or rising hepatic transaminases—together with prompt recalculation of CrCl. Where supra-therapeutic exposure accompanies symptomatic toxicity, the next scheduled dose should be withheld pending consultant review and reported in accordance with Section 6.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A Quenzaprine specimen drawn more than thirty minutes before the end of the dosing interval, or inadvertently collected after administration of the morning dose, cannot be interpreted as a valid trough concentration. Ward staff must not adjust dosing from an artefactual reading; instead, the laboratory should be contacted to cancel the assay and a correctly timed pre-dose specimen obtained at the next eligible dosing window.",
+   "title": "Practice Point: Managing Mistimed Trough Specimens",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.3 Renal function surveillance and CrCl band reassessment",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Because Quenzaprine and its principal active glucuronide metabolite rely predominantly on glomerular filtration for systemic clearance, kidney function in adult Orvane fever must be treated as a dynamic parameter rather than a static baseline value. Sustained pyrexia, diminished oral intake, and vascular fluid shifts frequently precipitate prerenal impairment early in admission, whereas effective fluid resuscitation and subsiding systemic inflammation often restore filtration rapidly thereafter. Accordingly, creatinine clearance (CrCl) should be recalculated every second day in stable ward patients and daily in anyone exhibiting hypotension, oliguria, or baseline renal impairment. Whenever an inpatient crosses the boundary between the two CrCl dosing bands established in Section 3, the Quenzaprine regimen must be realigned with the appropriate band from the next scheduled dose onwards, and a confirmatory trough assay arranged after re-equilibration to verify that systemic exposure remains within the intended therapeutic window.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.4 Escalation for persistent pyrexia and clinical deterioration",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Although gradual defervescence over the first several days of Quenzaprine therapy is the expected pattern in uncomplicated adult Orvane fever, a notable minority of inpatients fail to settle promptly or develop secondary clinical decline. When an adult inpatient remains persistently febrile following initiation of Quenzaprine, ward medical and nursing teams must not rely on informal ad hoc interventions; instead, they should follow the standardised escalation pathway established by the Guidelines Group (see Figure 2). Every escalation event should also prompt a structured bedside review to confirm that the working diagnosis of Orvane fever remains well founded (Section 2), that Quenzaprine has been administered accurately according to the patient's current CrCl band (Section 3), and that no focal complication or concurrent secondary bacterial infection has supervened.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "old-ostebrin-48h-flowchart"
+   ],
+   "items": [
+    "First dose of Quenzaprine (QZP) administered",
+    "4-hourly ward observations, NIAI score & fluid balance",
+    "48 h after first QZP dose: Temp > 38.9 °C?",
+    "NO",
+    "Continue scheduled QZP; routine ward monitoring",
+    "YES",
+    "Add Ostebrin cooling gel (see Section 5)",
+    "Review CrCl band, repeat blood cultures & Vellic-4 antigen",
+    "Scheduled clinical review & QZP trough check",
+    "Red-flag deterioration? (SBP < 90 mmHg, SpO2 < 92%, new confusion, or oliguria)",
+    "Maintain ward management; adjust QZP if CrCl band or trough indicates",
+    "Urgent Senior Registrar / Consultant review within 30 min; consider HDU transfer"
+   ],
+   "rows": [],
+   "text": "A vertical, hand-drawn-style monochrome ink clinical flowchart on a plain off-white background, matching the hand-ruled line illustrations used elsewhere in this first-edition guideline. Action steps sit inside slightly organic hand-ruled rectangular boxes, start and terminal states in rounded pill frames, and decision points in sharp-cornered diamonds connected by hand-drawn black arrows with open triangular arrowheads and clear YES / NO labels beside the diverging branches. All labels are neatly hand-lettered in dark charcoal sans-serif text. From the top rounded pill ('First dose of Quenzaprine (QZP) administered'), a downward arrow leads to a rectangular box ('4-hourly ward observations, NIAI score & fluid balance'), which descends into the first decision diamond: '48 h after first QZP dose: Temp > 38.9 °C?'. The left branch, labelled 'NO', leads to a box reading 'Continue scheduled QZP; routine ward monitoring', which flows downward to a central merge box. The right branch, labelled 'YES', leads to a bold-bordered rectangular box reading 'Add Ostebrin cooling gel (see Section 5)', followed by a downward arrow to a box reading 'Review CrCl band, repeat blood cultures & Vellic-4 antigen', which then joins the central merge box reading 'Scheduled clinical review & QZP trough check'. From that merge box, an arrow descends into a second decision diamond: 'Red-flag deterioration? (SBP < 90 mmHg, SpO2 < 92%, new confusion, or oliguria)'. Its left branch, labelled 'NO', terminates in a rounded box reading 'Maintain ward management; adjust QZP if CrCl band or trough indicates'. Its right branch, labelled 'YES', leads to a double-bordered box with light diagonal corner hatching reading 'Urgent Senior Registrar / Consultant review within 30 min; consider HDU transfer'.",
+   "title": "Figure 2. Stepwise clinical escalation flowchart for adult inpatients treated with Quenzaprine for Orvane fever.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Escalation is not confined to persistent fever alone. Adult inpatients with Orvane fever occasionally undergo abrupt haemodynamic or neurological decline—sometimes termed the Orvane vasoplegic dip—even while core temperature appears to be moderating. Any patient exhibiting acute physiological instability, progressive end-organ dysfunction, or suspected severe Quenzaprine toxicity must be escalated immediately to the on-call medical registrar and admitting consultant without awaiting routine laboratory batches or scheduled ward rounds. Senior bedside assessment should occur within thirty minutes of referral, with early critical care outreach involvement whenever High Dependency Unit (HDU) transfer is contemplated for closer monitoring or sustained intravenous fluid resuscitation. The specific triggers mandating urgent senior escalation are listed below.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Systolic blood pressure persistently below 90 mmHg, or a drop exceeding 30 mmHg from baseline, despite initial intravenous fluid resuscitation.",
+    "Peripheral oxygen saturation below 92% on room air, or a rising respiratory rate exceeding 24 breaths per minute.",
+    "New confusion, marked somnolence, agitation, or focal neurological signs suggesting Orvane central-nervous involvement or Quenzaprine neurotoxicity.",
+    "Urine output below 0.5 mL/kg/hour for two consecutive hours, or an acute creatinine rise shifting the patient across CrCl dosing bands.",
+    "Hepatic transaminases exceeding three times the upper limit of normal, or new clinical jaundice.",
+    "Widespread blistering, mucosal involvement, or rapidly progressive cutaneous rash following Quenzaprine initiation (report immediately under Section 6)."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.5 Step-down surveillance and readiness for discharge",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Once an adult inpatient has maintained a normal core temperature for at least two consecutive full calendar days alongside stable haemodynamics, improving inflammatory indices, and steady renal function within a single CrCl band, bedside observations may be stepped down from four-hourly to six- or eight-hourly intervals at the discretion of the senior ward clinician. Routine phlebotomy may likewise be spaced out unless a recent Quenzaprine dose adjustment awaits confirmation. Before discharge, the ward team must verify adequate oral fluid tolerance, confirm that the supportive care and infection-control clearance criteria in Section 5 have been met, and ensure that any suspected adverse events are documented under Section 6. A written discharge summary detailing the final CrCl band and pertinent laboratory results should be transmitted to the general practitioner on the day of departure.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Northmere Regional Clinical Biochemistry Laboratory processes routine Quenzaprine trough assays in two daily analytical batches (11:00 and 16:00, Monday to Saturday). Specimens arriving after 15:30 are held under refrigeration for the next morning run unless urgent toxicity analysis is agreed directly with the duty biochemist.",
+   "title": "",
+   "type": "footnote"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 630" width="800" height="630">
+<rect width="800" height="630" fill="white"/>
+<g fill="none" stroke="black" stroke-width="1.7" stroke-linecap="square">
+<path d="M110 40V540H760"/>
+<path d="M110 540v9 M240 540v9 M370 540v9 M500 540v9 M630 540v9 M760 540v9"/>
+<path d="M110 540h-9 M110 440h-9 M110 340h-9 M110 240h-9 M110 140h-9 M110 40h-9"/>
+</g>
+<g fill="black" font-family="serif" font-size="20">
+<g text-anchor="middle">
+<text x="110" y="574">0</text>
+<text x="240" y="574">0.5</text>
+<text x="370" y="574">1.0</text>
+<text x="500" y="574">1.5</text>
+<text x="630" y="574">2.0</text>
+<text x="760" y="574">2.5</text>
+</g>
+<g text-anchor="end">
+<text x="91" y="547">−30</text>
+<text x="91" y="447">−25</text>
+<text x="91" y="347">−20</text>
+<text x="91" y="247">−15</text>
+<text x="91" y="147">−10</text>
+<text x="91" y="47">−5</text>
+</g>
+<g text-anchor="middle" font-size="23">
+<text x="435" y="612">10³/c (c in µmol mol⁻¹)</text>
+<text transform="translate(30 290) rotate(-90)">δ¹³C of headspace CO₂ (‰)</text>
+</g>
+</g>
+<g fill="none" stroke="black" stroke-width="1.35">
+<path d="M110 478L268.6 379.668" stroke-dasharray="7 5"/>
+<path d="M268.6 379.668L692.4 116.912"/>
+</g>
+<g fill="white" stroke="black" stroke-width="1.9">
+<circle cx="692.4" cy="116" r="6.2"/>
+<circle cx="533.8" cy="218" r="6.2"/>
+<circle cx="411.6" cy="288" r="6.2"/>
+<circle cx="323.2" cy="348" r="6.2"/>
+<circle cx="268.6" cy="380" r="6.2"/>
+</g>
+<path d="M110 478H164" fill="none" stroke="black" stroke-width="1.1"/>
+<rect x="106" y="474" width="8" height="8" fill="black"/>
+<text x="173" y="485" fill="black" font-family="serif" font-size="20">Intercept = −26.9‰</text>
+</svg>

@@ -1,0 +1,536 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Chapter 3: Re-measuring the soil end-member",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.1 Reconsidering the fixed-end-member assumption",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "When I finished the laboratory incubations that formed the basis of Varga-Holt and Okafor-Lindqvist (2017), I was far more worried about the precision of our substrate labelling and the calibration of our infrared gas analyser than I was about the unamended control jars. Like most researchers running short-term priming assays, I treated the isotopic composition of CO₂ respired by bare, unamended soil—the soil end-member, denoted δ¹³C_soil—as a background property of the horizon itself. We measured it at the start of the experiment, verified that replicate vials agreed closely, and carried that single baseline value forward through three weeks of partitioning calculations. Looking back through the literature reviewed in Chapter 2, it is striking how routine that shortcut has become: Křenek et al. (2016) found that nearly three-quarters of published subsoil priming incubations either relied on a single Day 0 control measurement or substituted the bulk solid-phase δ¹³C of the soil outright.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The fragility of that convention becomes obvious as soon as one writes down the standard two-source isotope mixing model used to partition total respired CO₂ into substrate-derived and native soil-derived fractions at any harvest time t:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "f_{\\text{soil}}(t) = \\frac{\\delta^{13}\\text{C}_{\\text{total}}(t) - \\delta^{13}\\text{C}_{\\text{sub}}}{\\delta^{13}\\text{C}_{\\text{soil}}(t) - \\delta^{13}\\text{C}_{\\text{sub}}}",
+   "title": "(3.1)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "where δ¹³C_total(t) is the measured isotopic signature of CO₂ respired from an amended jar during harvest interval t, δ¹³C_sub is the known signature of the added carbon substrate, and δ¹³C_soil(t) is the signature of CO₂ respired concurrently by native soil organic matter. Multiplying f_soil(t) by the total respiration rate R_total(t) and subtracting the unamended control respiration rate R_ctrl(t) yields the apparent priming flux P(t):",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "P(t) = R_{\\text{total}}(t)\\, f_{\\text{soil}}(t) - R_{\\text{ctrl}}(t)",
+   "title": "(3.2)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Notice that Equation (3.1) treats δ¹³C_soil(t) as a function of time, yet in practice most studies—my own 2017 paper included—freeze it at δ¹³C_soil(0). Halvorsen and Patel-Mendoza (2014) warned that even modest unmeasured shifts in the control end-member propagate directly into f_soil(t), especially in subsoils where basal respiration is low and the isotopic separation between substrate and native carbon is narrow. In Chapter 1 I argued that subsoil priming estimates appear unusually sensitive to small procedural choices. The aim of this chapter is therefore straightforward, if slightly humbling: to return to the exact same subsoil horizon used in Varga-Holt and Okafor-Lindqvist (2017), set up a dedicated series of unamended microcosms with fresh jars harvested destructively across 21 days, and measure whether δ¹³C_soil(t) actually stays still.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Bulk solid-phase δ¹³C is an unreliable substitute for respired δ¹³C_soil because heterotrophic microbes rarely oxidise all soil carbon fractions in proportion to their bulk abundance; selective consumption of soluble compounds and biochemical fractionation during decarboxylation routinely offset respired CO₂ from the whole-soil signature (Lindholm, 2011).",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.2 Field sampling and subsoil preparation",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To keep this re-measurement directly comparable with my earlier work, I returned to the Bracken Moor upland pasture site in Fenwickshire on 18 October 2018 and excavated a fresh sampling pit (Pit BM-04) four metres upslope of the original 2016 trench, well clear of the old backfilled spoil. Bracken Moor sits on gently rolling glacial till under rough unimproved fescue-bent grass, with a sharp morphological transition between the dark organic-rich topsoil, a thin bleached eluvial band, and a firm ochre-brown Bw subsoil beginning near 30 cm depth. After shaving back the freshly exposed pit face with a cleaned stainless-steel trowel to remove any topsoil smeared downward by the spade, I collected approximately 14 kg of moist Bw material from the 35–55 cm depth interval into double-lined polyethylene bags, sealed them against evaporative loss, and transported them to the Alderwick Earth Sciences Annex in insulated cool-boxes packed with chilled gel bricks.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Site: Bracken Moor, Fenwickshire (54.42° N, 2.61° W; 310 m a.s.l.)",
+    "Pit and horizon: Pit BM-04, Bw subsoil horizon (35–55 cm depth)",
+    "Parent material: Sandstone-derived stony glacial till",
+    "Sampling date: 18 October 2018 (mean soil temperature at 45 cm: 9.4 °C)",
+    "Texture (sand / silt / clay): 58% / 29% / 13% (sandy loam)",
+    "Bulk density: 1.38 g cm⁻³",
+    "pH (1:2.5 soil:deionised water): 5.14",
+    "Total organic carbon: 6.4 mg C g⁻¹ dry soil (dry combustion; inorganic C < 0.05 mg g⁻¹)",
+    "Total nitrogen: 0.52 mg N g⁻¹ dry soil (C:N = 12.3)",
+    "Bulk solid-phase δ¹³C: −26.9‰ (international carbonate reference scale)",
+    "Water-holding capacity (WHC): 0.34 g H₂O g⁻¹ dry soil"
+   ],
+   "rows": [],
+   "text": "Baseline physicochemical characterisation of the composite 35–55 cm Bw horizon sample collected at Pit BM-04 prior to incubation. All analytical values are means of three homogenised laboratory subsamples.",
+   "title": "Site and Horizon Record: Bracken Moor Pit BM-04 (Bw Horizon)",
+   "type": "record"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Depth (cm)",
+    "0",
+    "20",
+    "40",
+    "60",
+    "80",
+    "Ah (0–18 cm): Dark brown fibrous turf and dense fine roots",
+    "E (18–31 cm): Pale grey-brown leached sandy loam",
+    "Bw (31–62 cm): Ochre-brown subangular blocky subsoil",
+    "Sampling window (35–55 cm)",
+    "C (62–85+ cm): Compact stony glacial till",
+    "Pit BM-04 — Bracken Moor"
+   ],
+   "rows": [],
+   "text": "A clean vertical soil-profile diagram (single-column scientific figure, black ink line art with muted stippling and cross-hatching) representing Pit BM-04 from 0 to 85 cm depth. On the left is a vertical depth axis labelled \"Depth (cm)\" with ticks at 0, 20, 40, 60, and 80. Four soil horizons are drawn with wavy natural boundaries: Ah (0–18 cm) shaded darkly with fine root lines; E (18–31 cm) lightly stippled; Bw (31–62 cm) medium stippled with subtle blocky peds; and C (62–85+ cm) showing angular stone outlines. A highlighted dashed rectangular bracket spans 35–55 cm inside the Bw horizon, labelled \"Sampling window (35–55 cm)\". Callout text for each horizon sits neatly to the right of the column.",
+   "title": "Figure 3.1. Schematic soil profile of Pit BM-04 at Bracken Moor, showing horizon boundaries and the 35–55 cm Bw sampling window used for the end-member incubation.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Back in the laboratory, the subsoil was kept at 4 °C and processed within 48 hours of collection. I gently crumbled the clods by hand along natural fracture planes and passed the moist soil through a 2 mm stainless-steel mesh, taking care not to grind aggregates through the screen. Every visible root fragment, earthworm cast, and sandstone pebble retained on or slipping through the sieve was picked out with fine forceps—a tedious evening's work that yielded nearly 190 g of stone and 1.4 g of fine dead rootlets from the bulk bag. After thorough mixing by quartering on a clean acrylic tray, three 50 g aliquots were oven-dried at 105 °C for 24 hours to establish gravimetric water content (0.162 g H₂O g⁻¹ dry soil, corresponding to 47.6% WHC). Using a fine-mist atomiser and deionised water, I raised the composite bulk moisture evenly to 55% WHC (0.187 g H₂O g⁻¹ dry soil) to match the moisture regime of the 2017 experiment, sealed the tray inside a humidified plastic tub, and allowed the wetted soil to equilibrate overnight at 15 °C before weighing it into jars.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Even while picking out root fragments at the bench, I was acutely aware of the circularity built into every sieved-soil incubation. Sieving is almost unavoidable if one wants four replicate jars to contain comparable substrate pools, yet breaking natural peds exposes occluded organic matter that intact subsoil microbes might not encounter for years. In this chapter I deliberately preserved the exact handling and overnight equilibration sequence from Varga-Holt and Okafor-Lindqvist (2017) so that the end-member measurement would diagnose our earlier protocol rather than a different soil state. The separate question of how long a rewetted and disturbed soil needs before its respiratory baseline settles is one I defer to Chapter 5.",
+   "title": "Methodological note: the disturbance built into sieving",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.3 Microcosm design and destructive harvest schedule",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A crucial design change separated this experiment from my 2017 incubation. Previously, we had sampled the same small set of control jars repeatedly by piercing their septa, flushing the headspace, and returning them to the incubator for the next interval. As Solberg, Taniguchi, and Cho (2018) demonstrated in a comparison of closed-vessel protocols, repeated flushing introduces cumulative moisture loss, sharp pulses of oxygen and drying around the upper millimetres of the soil bed, and erratic CO₂ accumulation histories whenever sampling intervals differ in length. To eliminate those carry-over artifacts—and to ensure that each harvest yielded an uncompromised, independent measure of the soil end-member—I set up entirely new jars for every harvest point and sampled each jar destructively once.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Each microcosm consisted of a 500 mL thick-walled borosilicate glass jar containing 60.0 g dry-weight-equivalent subsoil (71.2 g moist soil at 55% WHC), gently tapped on the bench three times to achieve a uniform loose bed roughly 3.2 cm deep without compacting the lower layer. Jars were fitted with threaded polypropylene collars holding thick chlorobutyl rubber septa pierced by two miniature stainless-steel stopcocks for flush-and-fill gas exchange. Prior to each jar's designated accumulation window, the headspace was flushed for four minutes at 400 mL min⁻¹ with humidified CO₂-free synthetic air (21% O₂, 79% N₂) passed through a soda-lime scrubbing column and a deionised water bubbler, bringing initial headspace CO₂ below 8 ppm while preventing soil desiccation. Between sealing and their scheduled accumulation windows, future-harvest jars were kept loosely covered with gas-permeable polytetrafluoroethylene membrane film inside the incubators so that ambient oxygen exchange continued while evaporative water loss remained below 0.3% per week; jars were weighed every fourth day and misted back to target mass if needed.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "CO₂-free synthetic air in (400 mL min⁻¹)",
+    "Exhaust / pressure gauge port",
+    "Chlorobutyl septum and threaded collar",
+    "Evacuated 12 mL sampling vial",
+    "Gas-tight glass syringe (25 mL)",
+    "500 mL borosilicate jar",
+    "60 g dry-equiv. Bw subsoil (55% WHC)",
+    "Headspace volume: 455 mL"
+   ],
+   "rows": [],
+   "text": "A technical cross-section line drawing of the microcosm jar and headspace sampling setup. At centre stands a 500 mL cylindrical borosilicate jar with a Stippled layer of subsoil along the bottom labelled \"60 g dry-equiv. Bw subsoil (55% WHC)\" and open headspace labelled \"Headspace volume: 455 mL\". A threaded collar secures a thick chlorobutyl septum at the top with two miniature stainless-steel Luer stopcocks. The left stopcock connects via tubing to a gas supply arrow labelled \"CO₂-free synthetic air in (400 mL min⁻¹)\". The right stopcock splits to an outlet labelled \"Exhaust / pressure gauge port\" and, during harvest, a gas-tight glass syringe (\"Gas-tight glass syringe (25 mL)\") injecting through a needle into an adjacent sealed vial labelled \"Evacuated 12 mL sampling vial\". Clean black vector lines on white background, no shading clutter.",
+   "title": "Figure 3.2. Schematic of the 500 mL borosilicate microcosm jar, dual-stopcock septum assembly, and headspace transfer configuration used at each destructive harvest.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Seven destructive harvests (H0 through H6) were spaced across 21 days, with denser sampling during the first week when microbial readjustment is fastest and wider spacing thereafter (Table 3.1). Because basal respiration in subsoil slows markedly after the first few days, I lengthened the closed-headspace accumulation window progressively from 12 hours at Day 0 to 48 hours at Day 21 so that every harvested jar accumulated enough CO₂ for clean isotope-ratio mass spectrometry while staying comfortably below 1.2% headspace CO₂ (the threshold above which elevated pCO₂ can suppress heterotrophic activity or bias aqueous carbonate partitioning; Marchetti et al., 2019). To guard against chamber position effects, the 56 soil jars and 14 empty reagent-blank jars were divided symmetrically between two identical Moray-600 dark cooled incubators (Cabinet A and Cabinet B), both set to 15.0 °C and fitted with calibrated Kestrel-Temp PT100 internal temperature loggers recording at 10-minute intervals.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Harvest ID",
+     "Nominal day",
+     "Closed accumulation window (h)",
+     "Planned control jars (Cabinet A / B)",
+     "Empty blank jars (Cabinet A / B)"
+    ],
+    [
+     "H0",
+     "0",
+     "0–12 (12 h)",
+     "4 / 4",
+     "1 / 1"
+    ],
+    [
+     "H1",
+     "2",
+     "36–48 (12 h)",
+     "4 / 4",
+     "1 / 1"
+    ],
+    [
+     "H2",
+     "4",
+     "78–96 (18 h)",
+     "4 / 4",
+     "1 / 1"
+    ],
+    [
+     "H3",
+     "7",
+     "144–168 (24 h)",
+     "4 / 4",
+     "1 / 1"
+    ],
+    [
+     "H4",
+     "11",
+     "228–264 (36 h)",
+     "4 / 4",
+     "1 / 1"
+    ],
+    [
+     "H5",
+     "16",
+     "342–384 (42 h)",
+     "4 / 4",
+     "1 / 1"
+    ],
+    [
+     "H6",
+     "21",
+     "456–504 (48 h)",
+     "4 / 4",
+     "1 / 1"
+    ]
+   ],
+   "text": "Note: Closed accumulation windows ended at the nominal harvest day shown. Jars were sealed and flushed with CO₂-free synthetic air at the start of their assigned window and sampled destructively at its close. Total planned design: 56 soil jars and 14 blank jars.",
+   "title": "Table 3.1. Destructive harvest schedule, headspace accumulation windows, and planned microcosm allocation across the two cooled incubators.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Before opening the first harvest vials, I wrote five explicit exclusion criteria into my bench protocol so that any decision to drop a jar or analytical run would be anchored to pre-set thresholds rather than post-hoc inspection of the isotopic trend:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Seal integrity: any jar whose pre-sampling headspace gauge differed from atmospheric pressure by more than ±1.5 kPa after thermal equilibration, or whose crimp septum showed visible tear marks, was rejected for suspected leakage.",
+    "Minimum analytical signal: headspace CO₂ concentration had to exceed 450 ppm at harvest so that the Bramwell-240 mass spectrometer operated within its linear peak-amplitude range without carrier-gas dilution artifacts.",
+    "Blank contamination ceiling: empty blank jars incubated alongside each harvest had to remain below 35 ppm CO₂; higher readings triggered an immediate check of the scrubbing column and septum batch.",
+    "Spectrometer stability: working CO₂ reference standards injected after every sixth unknown had to remain within ±0.10‰ of their certified value across each analytical batch.",
+    "Thermal stability: continuous incubator logger traces had to remain within ±0.5 °C of the 15.0 °C setpoint throughout the incubation up to the jar's harvest time."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.4 Gas sampling, isotope analysis, and blank correction",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "At the close of each accumulation window, jars were transferred quickly to the adjacent bench, checked for seal pressure, and sampled via the outlet stopcock using a 25 mL gas-tight glass syringe purged twice with nitrogen. I drew two paired aliquots from every jar: a 10 mL sample injected directly into a Solvik IR-900 infrared gas analyser for total CO₂ concentration, and a 25 mL sample over-pressurised into a pre-evacuated 12 mL borosilicate vial capped with a double-wadded butyl septum for isotopic determination. All isotopic vials were stored inverted under deionised water at 12 °C until analysis, which took place within six days of the final harvest. Crucially, rather than analysing harvests in chronological order—where subtle day-to-day drift in the mass spectrometer ion source could masquerade as a temporal trend in the soil—I randomised the vial sequence across four analytical batches on the Bramwell-240 continuous-flow isotope-ratio mass spectrometer, ensuring that every batch contained jars from all seven harvests.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Although synthetic-air flushing removed nearly all ambient CO₂ at the start of each accumulation window, trace residual gas and minor septum off-gassing still appeared in the empty blank jars. To prevent that small background pool from pulling measured values toward ambient air—especially during the later, lower-flux harvests—every soil jar's raw isotopic signature (δ¹³C_meas) was corrected by mass balance using the mean concentration (C_blk) and isotopic composition (δ¹³C_blk) of the matched empty blank jar for that harvest:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\\delta^{13}\\text{C}_{\\text{soil}} = \\frac{C_{\\text{meas}}\\,\\delta^{13}\\text{C}_{\\text{meas}} - C_{\\text{blk}}\\,\\delta^{13}\\text{C}_{\\text{blk}}}{C_{\\text{meas}} - C_{\\text{blk}}}",
+   "title": "(3.3)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "IRMS batch",
+     "Working CO₂ gas SD (‰)",
+     "Secondary check standard offset (‰)",
+     "Mean empty-jar blank [CO₂] (ppm)",
+     "Mean blank fraction of jar [CO₂] (%)",
+     "Max blank correction applied (‰)"
+    ],
+    [
+     "Batch 1",
+     "0.05",
+     "+0.02",
+     "18.4",
+     "0.94",
+     "0.06"
+    ],
+    [
+     "Batch 2",
+     "0.06",
+     "−0.03",
+     "21.1",
+     "1.12",
+     "0.08"
+    ],
+    [
+     "Batch 3",
+     "0.04",
+     "+0.01",
+     "19.7",
+     "1.05",
+     "0.07"
+    ],
+    [
+     "Batch 4",
+     "0.05",
+     "−0.02",
+     "22.3",
+     "1.21",
+     "0.09"
+    ]
+   ],
+   "text": "Note: Working CO₂ reference gas was measured eight times per batch; secondary check standards were calibrated carbonate-derived CO₂ aliquots prepared independently of the jar manifold. All batches passed pre-registered stability and blank-ceiling criteria.",
+   "title": "Table 3.2. Analytical precision, check-standard repeatability, and blank-correction diagnostics across the four randomised Bramwell-240 IRMS runs.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Analytical performance across all four batches was reassuringly tight (Table 3.2). Reference-gas standard deviations remained at or below 0.06‰, secondary check-standard offsets showed no directional trend from Batch 1 to Batch 4, and empty-jar blanks stayed well under the 35 ppm threshold, contributing roughly 1% of measured headspace CO₂ and shifting raw δ¹³C values by less than 0.09‰ even in the lowest-flux jars. None of the retained jars tripped the seal-integrity or minimum-concentration rules.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.5 Incubator malfunction and jar exclusions",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "th-cabinet-b"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "The fifth quality-control criterion—thermal stability—did not survive the run intact. During my routine mid-morning inspection of the logger readouts on day 11, I discovered that Incubator Cabinet B had risen to 21 °C overnight after a sticking compressor relay left its internal circulation fan running without active refrigeration. Because an unplanned warming of that magnitude accelerates microbial respiration, alters the relative consumption of labile versus recalcitrant carbon pools, and introduces temperature-dependent isotopic fractionation, every jar housed in Incubator Cabinet B was excluded from the end-member dataset.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\"Opened the lower door to pull the mid-run check vials and felt the wire rack warm against my knuckles. The relay housing at the back smelled faintly of hot varnish, and Callum Merrick confirmed the solenoid contacts had welded shut. It is infuriating to lose half the experiment halfway through, but I would rather live with fewer replicates than try to stitch together a split thermal history.\" — Laboratory notebook entry, Alderwick Annex, 2 November 2018.",
+   "title": "",
+   "type": "quote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In principle, I could have retained the first three harvests from that second chamber, since they had been sampled before the fault occurred, and relied on a single incubator only from the middle of the run onward. After discussing the matter with my supervisor, I decided against a mixed-design compromise: keeping half the dataset drawn from two cabinets and the other half from one would have confounded chamber identity with incubation time at precisely the midpoint of the experiment. Fortunately, Cabinet A ran on an independent circuit and refrigeration loop, and its continuous PT100 trace held within 15.0 ± 0.2 °C from Day 0 through the final harvest on Day 21. Excluding the failed unit reduced the final dataset to four independent control jars and one blank jar at each of the seven harvests (28 soil microcosms and 7 blanks in total). While that loss cut our planned replication in half and removed our ability to estimate a between-cabinet variance term, four independent destructive replicates per harvest remained tightly clustered and more than sufficient to resolve the temporal behaviour of the soil end-member.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.6 Respiration rates and end-member drift over 21 days",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Before examining the isotopic signal, it is helpful to look at how rapidly the retained Cabinet A microcosms were respiring across the three-week run (Figure 3.3). Soil respiration followed the classic deceleration curve seen in freshly sieved subsoils (Bamidele, 2012). Fluxes were highest during the initial 12-hour window immediately following jar setup (mean 14.8 ± 0.6 μg C g⁻¹ dry soil day⁻¹), dropped sharply between Day 0 and Day 7 (reaching 6.1 ± 0.3 μg C g⁻¹ day⁻¹), and then settled onto a shallow, slowly declining plateau over the second and third weeks, ending at 3.4 ± 0.2 μg C g⁻¹ day⁻¹ on Day 21. Total cumulative carbon mineralised over the 21-day period amounted to roughly 132 μg C g⁻¹ dry soil—barely 2.1% of the horizon's total organic carbon stock, yet still large enough to exhaust the small fraction of readily accessible dissolved and physically unprotected carbon exposed during preparation.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Incubation time (days)",
+    "0",
+    "3",
+    "6",
+    "9",
+    "12",
+    "15",
+    "18",
+    "21",
+    "Respiration rate (μg C g⁻¹ dry soil day⁻¹)",
+    "0",
+    "4",
+    "8",
+    "12",
+    "16",
+    "Cabinet A control jars (mean ± 1 SE, n = 4)"
+   ],
+   "rows": [],
+   "text": "A clean two-axis scientific line-and-point plot showing mean soil respiration rate over 21 days for the retained Cabinet A unamended control jars. X-axis: \"Incubation time (days)\" from 0 to 22 with major ticks at 0, 3, 6, 9, 12, 15, 18, 21. Y-axis: \"Respiration rate (μg C g⁻¹ dry soil day⁻¹)\" from 0 to 17 with ticks at 0, 4, 8, 12, 16. Seven filled black circles with ±1 SE error bars connected by a solid thin line are plotted at: Day 0 (14.8 ± 0.6), Day 2 (11.4 ± 0.5), Day 4 (8.5 ± 0.4), Day 7 (6.1 ± 0.3), Day 11 (4.6 ± 0.3), Day 16 (3.8 ± 0.2), and Day 21 (3.4 ± 0.2). A small legend in the upper right reads \"Cabinet A control jars (mean ± 1 SE, n = 4)\". Light grey horizontal gridlines at y = 4, 8, 12, 16.",
+   "title": "Figure 3.3. Mean CO₂ respiration rate of unamended Bracken Moor Bw subsoil control microcosms across seven destructive harvests over 21 days at 15 °C (Cabinet A; n = 4 per harvest). Error bars represent ±1 SE.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The central finding of this chapter is that the isotopic composition of that respired CO₂ did not remain stationary as respiration slowed. As shown in Figure 3.4, the unamended control soil end-member shifted steadily toward more ¹³C-depleted (more negative) values across the seven destructive harvests. The trajectory was conspicuously non-linear and mirrored the respiration curve in reverse: isotopic depletion proceeded fastest across the first ten days, when the initial respiratory flush was subsiding most rapidly, and then tapered off into a flatter tail over the final week of the incubation. Replicate jars harvested on the same day agreed tightly throughout the run, so within-harvest scatter was far smaller than the systematic downward progression between early and late harvests. A one-way analysis of variance across harvest days confirmed a highly significant effect of incubation time on respired δ¹³C_soil (F₆,₂₁ = 34.8, p < 0.001), and a non-parametric rank-based trend test likewise rejected stationarity with high confidence (p < 0.001).",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "th-endmember-drift"
+   ],
+   "items": [
+    "Incubation time (days)",
+    "0",
+    "3",
+    "6",
+    "9",
+    "12",
+    "15",
+    "18",
+    "21",
+    "Respired CO₂ δ¹³C (‰)",
+    "−25.0",
+    "−25.5",
+    "−26.0",
+    "−26.5",
+    "−27.0",
+    "Day 0 mean: −25.2‰",
+    "Day 21 mean: −26.7‰",
+    "Net 21-day drift: −1.5‰",
+    "Cabinet A control jars (mean ± 1 SE, n = 4)",
+    "Exponential decay fit"
+   ],
+   "rows": [],
+   "text": "A high-precision scientific scatter-and-curve plot illustrating the temporal drift of the control soil end-member over 21 days in Cabinet A. X-axis: \"Incubation time (days)\" spanning −0.5 to 24.5 (leaving clean margin on the right for the drift bracket) with ticks at 0, 3, 6, 9, 12, 15, 18, 21. Y-axis: \"Respired CO₂ δ¹³C (‰)\" spanning −27.2 to −24.8 with ticks and pale grey horizontal gridlines at −25.0, −25.5, −26.0, −26.5, and −27.0. Seven filled dark-navy circles with vertical ±1 SE error bars are plotted at exact coordinates: Day 0 (−25.20 ± 0.08), Day 2 (−25.38 ± 0.09), Day 4 (−25.68 ± 0.11), Day 7 (−26.05 ± 0.10), Day 11 (−26.36 ± 0.08), Day 16 (−26.58 ± 0.09), and Day 21 (−26.70 ± 0.07). A smooth dashed slate-grey exponential decay curve passes closely through the seven means. Thin dotted horizontal guide lines extend rightward from the Day 0 mean (−25.20‰) and Day 21 mean (−26.70‰) to a vertical double-headed arrow bracket positioned at x = 22.2, clearly labelled to its right or alongside the shaft as \"Net 21-day drift: −1.5‰\". Direct callout annotations with short leader lines mark the first point (\"Day 0 mean: −25.2‰\") and the final point (\"Day 21 mean: −26.7‰\"). A compact legend in the lower-left corner identifies the filled circles (\"Cabinet A control jars (mean ± 1 SE, n = 4)\") and dashed curve (\"Exponential decay fit\").",
+   "title": "Figure 3.4. Temporal trajectory of the unamended control soil end-member (respired CO₂ δ¹³C) across seven destructive harvests over the 21-day incubation at 15 °C (Cabinet A; n = 4 per harvest). Error bars represent ±1 SE, and the dashed curve represents a non-linear exponential fit.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Before accepting this curve as a genuine biogeochemical feature of the Bracken Moor subsoil, I checked three mundane laboratory artifacts that can manufacture apparent isotopic trends. First, because vials from all seven harvests were randomised across the four Bramwell-240 analytical batches and working standards showed no batch-to-batch drift (Table 3.2), spectrometer instability cannot explain the progression. Second, empty-jar blank concentrations were small and stable across harvests, and applying Equation (3.3) altered individual jar signatures only minimally; the unadjusted raw data displayed virtually the same downward curvature. Third, I inspected whether slow inward diffusion of laboratory air (whose CO₂ is much more ¹³C-enriched than subsoil respiration) could be biasing the lower-flux harvests—an effect that would actually pull later harvests upward rather than downward. Plotting measured δ¹³C against the reciprocal of headspace CO₂ concentration (1/[CO₂]) showed no mixing line pointing toward ambient room air (r² = 0.04 across jars within the final three harvests), ruling out atmospheric leakage as a driver.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.7 Biogeochemical mechanisms and consequences for priming calculations",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "If the drift in Figure 3.4 is neither an instrumental quirk nor a leaky septum, what is happening inside the unamended subsoil over three weeks? Two complementary biogeochemical processes provide a coherent explanation, and both align closely with the parallel decline in respiration rate shown in Figure 3.3. The first is preferential exhaustion of relatively ¹³C-enriched labile organic pools exposed when the subsoil was sampled, sieved, and brought to 55% WHC. In temperate mineral subsoils, physically occluded microbial necromass, soluble amino sugars, and simple polysaccharides tend to be noticeably enriched in ¹³C relative to older, aromatic-rich humic substances and plant-derived lipids (Marchetti et al., 2019). During the first few days of incubation, heterotrophic microbes rapidly oxidise that newly accessible labile fraction, yielding both a high initial respiration rate and a comparatively heavy (less negative) early CO₂ signature. As that flush burns out over the first ten days, microbial respiration is forced progressively back onto older, more depleted subsoil carbon fractions, pulling respired δ¹³C downward toward the bulk solid-phase signature of the Bw horizon.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The second process is microbial community succession and associated metabolic shifts. Fast-growing opportunistic bacteria dominate the immediate post-disturbance flush, whereas slower-growing oligotrophic bacteria and filamentous fungi take on a larger share of total respiration once dissolved substrates run low (Delacroix and Nair, 2015). Because these functional groups differ in their carbon-use efficiency and in the enzymatic pathways governing pyruvate decarboxylation and tricarboxylic-acid-cycle branching, a shift in active community composition can alter net respiratory fractionation even on chemically similar substrates. A third theoretical candidate—dissolution of pedogenic carbonates releasing heavy inorganic carbon early in the run—can be set aside here: the Bracken Moor Bw horizon is strongly acidic (pH 5.14) and contains negligible inorganic carbon (< 0.05 mg C g⁻¹), leaving heterotrophic organic-matter turnover as the clear dominant control.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Returning to Equation (3.1), the algebraic consequence of an unmeasured downward drift in δ¹³C_soil(t) is immediate and directional. Consider an incubation in which a ¹³C-enriched substrate (δ¹³C_sub > δ¹³C_soil) is added to measure priming—precisely the design used in Varga-Holt and Okafor-Lindqvist (2017) and in most natural-abundance C4-into-C3 or low-enrichment tracer experiments. Because the true soil end-member becomes more negative over time, the true isotopic separation between substrate and native soil, |δ¹³C_soil(t) − δ¹³C_sub|, widens over the course of the incubation. If an analyst ignores that drift and holds δ¹³C_soil fixed at its less-negative Day 0 value, the denominator of Equation (3.1) is artificially too small. To account for the observed mixed signature δ¹³C_total(t), the fixed-baseline equation must assign a larger-than-actual fraction of total CO₂ to the native soil pool, systematically overestimating f_soil(t) and inflating apparent positive priming in Equation (3.2). The narrower the isotopic gap between added substrate and native soil, the more severe that phantom priming becomes.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Writing that conclusion down felt oddly unsettling. I had set out at the start of my doctorate hoping to extend our 2017 priming framework to deeper soil profiles, not to dismantle its baseline assumptions. Yet the Cabinet A measurements left no room for wishful thinking: treating the control soil end-member as a fixed constant over a 21-day incubation is demonstrably invalid for the Bracken Moor Bw subsoil, and the direction of the drift acts specifically to exaggerate positive priming whenever a ¹³C-enriched substrate is used. Having quantified the time-resolved end-member trajectory here, I carry these harvest-specific values directly into Chapter 4 to re-partition our 2017 dataset and see how much of the priming signal we originally reported actually survives.",
+   "title": "",
+   "type": "para"
+  }
+ ]
+}

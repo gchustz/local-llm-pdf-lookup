@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f4f1ea"/><stop offset="0.5" stop-color="#fbfaf6"/><stop offset="1" stop-color="#ece8df"/></linearGradient>
+<linearGradient id="chest" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a8703a"/><stop offset="0.5" stop-color="#c48a4c"/><stop offset="1" stop-color="#9a6330"/></linearGradient>
+<linearGradient id="ash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6d3ae"/><stop offset="1" stop-color="#c9b084"/></linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b99568"/><stop offset="1" stop-color="#8d6c45"/></linearGradient>
+<linearGradient id="copper" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e4a22"/><stop offset="0.4" stop-color="#e59a62"/><stop offset="1" stop-color="#9c5429"/></linearGradient>
+<linearGradient id="inside" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5e3d20"/><stop offset="1" stop-color="#7a5230"/></linearGradient>
+<radialGradient id="light" cx="0.5" cy="0.35" r="0.7"><stop offset="0" stop-color="#fff" stop-opacity="0.5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="640" fill="#fff"/>
+<rect width="800" height="525" fill="url(#wall)"/>
+<g stroke="#d3cdc0" stroke-width="1.5" fill="none">
+<path d="M0 20H800M0 40H800M0 60H800M0 80H800M0 100H800M0 120H800M0 140H800M0 160H800M0 180H800M0 200H800M0 220H800M0 240H800M0 260H800M0 280H800M0 300H800M0 320H800M0 340H800M0 360H800M0 380H800M0 400H800M0 420H800M0 440H800M0 460H800M0 480H800M0 500H800"/>
+<path stroke-dasharray="20 20" d="M0 0V520M50 0V520M100 0V520M150 0V520M200 0V520M250 0V520M300 0V520M350 0V520M400 0V520M450 0V520M500 0V520M550 0V520M600 0V520M650 0V520M700 0V520M750 0V520M800 0V520"/>
+<path stroke-dasharray="20 20" stroke-dashoffset="20" d="M25 0V520M75 0V520M125 0V520M175 0V520M225 0V520M275 0V520M325 0V520M375 0V520M425 0V520M475 0V520M525 0V520M575 0V520M625 0V520M675 0V520M725 0V520M775 0V520"/>
+</g>
+<rect width="800" height="525" fill="url(#light)"/>
+<!-- floor -->
+<rect y="520" width="800" height="45" fill="url(#floor)"/>
+<path d="M0 536H800M0 551H800M130 520V536M520 536V551M300 551V565M650 520V536" stroke="#6f5233" stroke-width="1.2" fill="none"/>
+<rect y="520" width="800" height="5" fill="#000" opacity="0.18"/>
+<!-- bookcase shadow -->
+<ellipse cx="195" cy="524" rx="150" ry="6" fill="#000" opacity="0.25"/>
+<!-- bookcase -->
+<rect x="70" y="92" width="250" height="414" fill="url(#inside)"/>
+<!-- shelf contents -->
+<g>
+<!-- shelf 1 top y=180 -->
+<rect x="92" y="136" width="14" height="44" fill="#7a2f2f"/><rect x="106" y="130" width="12" height="50" fill="#2f5a4a"/><rect x="118" y="140" width="15" height="40" fill="#d1a64a"/><rect x="133" y="132" width="12" height="48" fill="#35507a"/><rect x="145" y="138" width="14" height="42" fill="#8a4b2a"/>
+<path d="M200 180 Q200 150 235 150 Q270 150 270 180Z" fill="#d9cfbd"/><ellipse cx="235" cy="150" rx="35" ry="5" fill="#a89a82"/><path d="M200 170H270" stroke="#4a6a8a" stroke-width="3"/>
+<!-- shelf 2 y=260 -->
+<rect x="94" y="218" width="13" height="42" fill="#4a3a6a"/><rect x="107" y="212" width="14" height="48" fill="#b5532f"/><rect x="121" y="220" width="12" height="40" fill="#e0d3a8"/><rect x="133" y="214" width="15" height="46" fill="#2f4f3a"/><rect x="148" y="222" width="12" height="38" fill="#7a2f2f"/><rect x="160" y="216" width="14" height="44" fill="#35507a"/>
+<path d="M228 260 Q228 236 252 236 Q276 236 276 260Z" fill="#cdbfa6"/><ellipse cx="252" cy="236" rx="24" ry="4" fill="#9a8c74"/>
+<!-- shelf 3 y=340 -->
+<path d="M100 340 Q100 306 140 306 Q180 306 180 340Z" fill="#d9cfbd"/><ellipse cx="140" cy="306" rx="40" ry="6" fill="#a89a82"/><path d="M100 328H180" stroke="#8a5a3a" stroke-width="3"/>
+<path d="M192 340 Q192 320 214 320 Q236 320 236 340Z" fill="#cdbfa6"/><ellipse cx="214" cy="320" rx="22" ry="4" fill="#9a8c74"/>
+<rect x="246" y="296" width="14" height="44" fill="#a63f3f"/><rect x="260" y="302" width="13" height="38" fill="#3f6a5a"/><rect x="273" y="294" width="14" height="46" fill="#c99a3f"/>
+<!-- shelf 4 y=420 -->
+<rect x="92" y="376" width="14" height="44" fill="#35507a"/><rect x="106" y="382" width="13" height="38" fill="#8a4b2a"/><rect x="119" y="374" width="15" height="46" fill="#5a3a6a"/><rect x="134" y="380" width="12" height="40" fill="#d1a64a"/><rect x="146" y="376" width="14" height="44" fill="#2f5a4a"/><rect x="160" y="384" width="13" height="36" fill="#a63f3f"/><rect x="173" y="378" width="14" height="42" fill="#e0d3a8"/>
+<path d="M218 420 Q218 392 252 392 Q286 392 286 420Z" fill="#d9cfbd"/><ellipse cx="252" cy="392" rx="34" ry="5" fill="#a89a82"/>
+<!-- shelf 5 y=500 -->
+<path d="M96 500 Q96 466 138 466 Q180 466 180 500Z" fill="#cdbfa6"/><ellipse cx="138" cy="466" rx="42" ry="6" fill="#9a8c74"/><path d="M96 488H180" stroke="#4a6a8a" stroke-width="3"/>
+<path d="M190 500 Q190 480 212 480 Q234 480 234 500Z" fill="#d9cfbd"/><ellipse cx="212" cy="480" rx="22" ry="4" fill="#a89a82"/>
+<rect x="246" y="456" width="14" height="44" fill="#7a2f2f"/><rect x="260" y="462" width="13" height="38" fill="#35507a"/><rect x="273" y="454" width="14" height="46" fill="#2f5a4a"/>
+</g>
+<g fill="url(#chest)">
+<rect x="86" y="180" width="218" height="10"/><rect x="86" y="260" width="218" height="10"/><rect x="86" y="340" width="218" height="10"/><rect x="86" y="420" width="218" height="10"/><rect x="86" y="500" width="218" height="10"/>
+</g>
+<g stroke="#5e3a1a" stroke-width="1" opacity="0.6"><path d="M86 190H304M86 270H304M86 350H304M86 430H304M86 510H304"/></g>
+<!-- uprights -->
+<rect x="68" y="88" width="20" height="432" fill="url(#chest)"/><rect x="302" y="88" width="20" height="432" fill="url(#chest)"/>
+<path d="M78 100V515M312 100V515" stroke="#7a4a22" stroke-width="1" opacity="0.5"/>
+<g fill="#e0b57a" stroke="#5e3a1a" stroke-width="1">
+<circle cx="78" cy="185" r="3.2"/><circle cx="78" cy="265" r="3.2"/><circle cx="78" cy="345" r="3.2"/><circle cx="78" cy="425" r="3.2"/><circle cx="78" cy="505" r="3.2"/>
+<circle cx="312" cy="185" r="3.2"/><circle cx="312" cy="265" r="3.2"/><circle cx="312" cy="345" r="3.2"/><circle cx="312" cy="425" r="3.2"/><circle cx="312" cy="505" r="3.2"/>
+</g>
+<rect x="66" y="508" width="258" height="12" fill="#8a5628"/>
+<!-- cornice -->
+<rect x="52" y="66" width="286" height="16" fill="url(#chest)"/>
+<rect x="58" y="82" width="274" height="6" fill="#8a5628"/>
+<rect x="62" y="88" width="266" height="5" fill="#b27a42"/>
+<rect x="52" y="66" width="286" height="3" fill="#e0b57a"/>
+<rect x="62" y="93" width="266" height="5" fill="#000" opacity="0.25"/>
+<!-- larder shelves -->
+<g id="brackets" fill="none" stroke="#1c1c1f" stroke-linecap="round">
+<g stroke-width="5"><path d="M432 200V245Q432 262 448 262"/><path d="M432 232Q452 232 460 204"/><path d="M722 200V245Q722 262 706 262"/><path d="M722 232Q702 232 694 204"/>
+<path d="M432 360V405Q432 422 448 422"/><path d="M432 392Q452 392 460 364"/><path d="M722 360V405Q722 422 706 422"/><path d="M722 392Q702 392 694 364"/></g>
+<g stroke-width="3"><circle cx="452" cy="262" r="5"/><circle cx="702" cy="262" r="5"/><circle cx="452" cy="422" r="5"/><circle cx="702" cy="422" r="5"/></g>
+</g>
+<path d="M408 186 Q430 180 470 186 T560 185 T650 187 T742 184 L744 198 Q720 204 680 199 T590 200 T500 199 T410 200Z" fill="url(#ash)" stroke="#8a7550" stroke-width="1.2"/>
+<path d="M408 346 Q430 340 470 346 T560 345 T650 347 T742 344 L744 358 Q720 364 680 359 T590 360 T500 359 T410 360Z" fill="url(#ash)" stroke="#8a7550" stroke-width="1.2"/>
+<g stroke="#a58c5e" stroke-width="0.8" fill="none"><path d="M430 192H520M580 191H700M440 352H540M600 351H710"/></g>
+<!-- upper board items -->
+<rect x="440" y="140" width="34" height="46" rx="4" fill="#d9e6e2" stroke="#8aa49e"/><rect x="438" y="134" width="38" height="8" fill="#b08a4a"/>
+<rect x="486" y="152" width="30" height="34" rx="4" fill="#e8c26a" stroke="#a8843a"/><rect x="484" y="146" width="34" height="8" fill="#8a6a3a"/>
+<path d="M550 186 Q550 154 592 154 Q634 154 634 186Z" fill="#d9cfbd" stroke="#9a8c74"/><ellipse cx="592" cy="154" rx="42" ry="6" fill="#a89a82"/>
+<rect x="654" y="146" width="28" height="40" rx="4" fill="#c9594a" stroke="#8a3a30"/><rect x="652" y="140" width="32" height="8" fill="#e0d3a8"/>
+<rect x="692" y="156" width="28" height="30" rx="4" fill="#9ab88a" stroke="#5e7a52"/><rect x="690" y="150" width="32" height="8" fill="#b08a4a"/>
+<!-- S-hooks and cups -->
+<g>
+<g id="h1"><path d="M485 360V368Q485 378 493 378Q500 378 500 371" fill="none" stroke="#d9a93a" stroke-width="2.5"/><path d="M485 360Q485 354 479 354" fill="none" stroke="#d9a93a" stroke-width="2.5"/><path d="M472 386H512L508 424Q492 430 476 424Z" fill="url(#copper)" stroke="#6b3516"/><ellipse cx="492" cy="386" rx="20" ry="3.5" fill="#f0b888"/><path d="M512 394Q526 396 524 410Q522 416 510 414" fill="none" stroke="#9c5429" stroke-width="3"/></g>
+<g><path d="M555 360V368Q555 378 563 378Q570 378 570 371" fill="none" stroke="#d9a93a" stroke-width="2.5"/><path d="M555 360Q555 354 549 354" fill="none" stroke="#d9a93a" stroke-width="2.5"/><path d="M542 386H582L578 424Q562 430 546 424Z" fill="url(#copper)" stroke="#6b3516"/><ellipse cx="562" cy="386" rx="20" ry="3.5" fill="#f0b888"/><path d="M582 394Q596 396 594 410Q592 416 580 414" fill="none" stroke="#9c5429" stroke-width="3"/></g>
+<g><path d="M625 360V368Q625 378 633 378Q640 378 640 371" fill="none" stroke="#d9a93a" stroke-width="2.5"/><path d="M625 360Q625 354 619 354" fill="none" stroke="#d9a93a" stroke-width="2.5"/><path d="M612 386H652L648 424Q632 430 616 424Z" fill="url(#copper)" stroke="#6b3516"/><ellipse cx="632" cy="386" rx="20" ry="3.5" fill="#f0b888"/><path d="M652 394Q666 396 664 410Q662 416 650 414" fill="none" stroke="#9c5429" stroke-width="3"/></g>
+<g><path d="M672 360V368Q672 378 680 378Q687 378 687 371" fill="none" stroke="#d9a93a" stroke-width="2.5"/><path d="M672 360Q672 354 666 354" fill="none" stroke="#d9a93a" stroke-width="2.5"/><path d="M660 386H678" stroke="none"/></g>
+</g>
+<!-- fourth cup placed clear of third -->
+<path d="M682 400H714L711 432Q698 437 685 432Z" fill="url(#copper)" stroke="#6b3516"/><ellipse cx="698" cy="400" rx="16" ry="3" fill="#f0b888"/>
+<path d="M672 378Q678 392 690 400" fill="none" stroke="#d9a93a" stroke-width="1.5"/>
+<!-- panel and labels -->
+<rect x="30" y="565" width="740" height="62" fill="#fffdf8" stroke="#bfb49e"/>
+<g font-family="Georgia, serif" fill="#2b2118">
+<text x="50" y="590" font-size="15" font-weight="bold">Hedgerow Bookcase — Sweet Chestnut</text>
+<text x="50" y="611" font-size="13" font-style="italic">Five pegged shelves</text>
+<text x="400" y="590" font-size="12" font-weight="bold">Larder Wall Shelves — Wrought-iron brackets &amp; brass S-hooks</text>
+</g>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1048">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dcecf7"/><stop offset="1" stop-color="#f8fbfd"/></linearGradient>
+<linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fb3dd"/><stop offset="1" stop-color="#1d5f93"/></linearGradient>
+<linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9c08a"/><stop offset="1" stop-color="#a88a52"/></linearGradient>
+<linearGradient id="land" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a8f94"/><stop offset="1" stop-color="#b4b8bb"/></linearGradient>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#555" stroke-width="1"/></pattern>
+<marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#222"/></marker>
+<marker id="ahr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#b3261e"/></marker>
+<g id="base">
+<rect x="4" y="0" width="792" height="245" rx="8" fill="url(#sky)" stroke="#333" stroke-width="1.5"/>
+<path d="M4,245 L4,225 L40,225 L110,190 L690,190 L690,245 Z" fill="url(#sand)"/>
+<path d="M110,190 L690,190 M40,225 L110,190" stroke="#7a6038" stroke-width="2" fill="none"/>
+<rect x="690" y="45" width="106" height="200" fill="url(#land)"/>
+<rect x="690" y="45" width="106" height="200" fill="url(#hatch)" opacity="0.35"/>
+<path d="M690,45 L690,190" stroke="#333" stroke-width="4"/>
+<line x1="4" y1="100" x2="690" y2="100" stroke="#444" stroke-width="1" stroke-dasharray="6 5"/>
+</g>
+<g id="pause"><rect x="0" y="0" width="7" height="22" fill="#fff"/><rect x="14" y="0" width="7" height="22" fill="#fff"/></g>
+<path id="arL" d="M0,0 L22,-14 L22,-6 L180,-6 L180,6 L22,6 L22,14 Z" fill="#f4c430" stroke="#6b4e00" stroke-width="1.5"/>
+<path id="arR" d="M180,0 L158,-14 L158,-6 L0,-6 L0,6 L158,6 L158,14 Z" fill="#f4c430" stroke="#6b4e00" stroke-width="1.5"/>
+</defs>
+<rect width="800" height="1048" fill="#fff"/>
+
+<g transform="translate(0,8)">
+<use href="#base"/>
+<path d="M4,100 L110,100 C270,82 480,63 690,70 L690,190 L110,190 L40,225 L4,225 Z" fill="url(#wat)"/>
+<path d="M4,100 L110,100 C270,82 480,63 690,70" fill="none" stroke="#e9f6ff" stroke-width="3"/>
+<circle cx="110" cy="100" r="7" fill="#fff" stroke="#b3261e" stroke-width="3"/>
+<path d="M670,98 L670,76" stroke="#b3261e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<circle cx="670" cy="70" r="6" fill="#fff" stroke="#b3261e" stroke-width="3"/>
+<g transform="translate(390,135)" opacity="0.9"><use href="#pause"/></g>
+<path d="M110,215 L690,215" stroke="#222" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<path d="M110,205 L110,225 M690,205 L690,225" stroke="#222" stroke-width="2"/>
+<path d="M150,103 L150,187" stroke="#fff" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<path d="M140,100 L160,100 M140,190 L160,190" stroke="#fff" stroke-width="2"/>
+</g>
+
+<g transform="translate(0,266)">
+<use href="#base"/>
+<path d="M4,100 L690,100 L690,190 L110,190 L40,225 L4,225 Z" fill="url(#wat)"/>
+<path d="M4,100 L690,100" stroke="#e9f6ff" stroke-width="3"/>
+<use href="#arL" x="200" y="135"/><use href="#arL" x="440" y="135"/>
+<use href="#arL" x="320" y="168"/>
+<circle cx="110" cy="100" r="7" fill="#fff" stroke="#b3261e" stroke-width="3"/>
+</g>
+
+<g transform="translate(0,524)">
+<use href="#base"/>
+<path d="M4,100 L110,100 C270,118 480,137 690,130 L690,190 L110,190 L40,225 L4,225 Z" fill="url(#wat)"/>
+<path d="M4,100 L110,100 C270,118 480,137 690,130" fill="none" stroke="#e9f6ff" stroke-width="3"/>
+<circle cx="110" cy="100" r="7" fill="#fff" stroke="#b3261e" stroke-width="3"/>
+<path d="M670,102 L670,124" stroke="#b3261e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<circle cx="670" cy="130" r="6" fill="#fff" stroke="#b3261e" stroke-width="3"/>
+<g transform="translate(390,152)" opacity="0.9"><use href="#pause"/></g>
+</g>
+
+<g transform="translate(0,782)">
+<use href="#base"/>
+<path d="M4,100 L690,100 L690,190 L110,190 L40,225 L4,225 Z" fill="url(#wat)"/>
+<path d="M4,100 L690,100" stroke="#e9f6ff" stroke-width="3"/>
+<use href="#arR" x="200" y="135"/><use href="#arR" x="440" y="135"/>
+<use href="#arR" x="320" y="168"/>
+<circle cx="110" cy="100" r="7" fill="#fff" stroke="#b3261e" stroke-width="3"/>
+</g>
+</svg>

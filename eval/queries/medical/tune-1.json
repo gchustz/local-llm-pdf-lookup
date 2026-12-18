@@ -1,0 +1,441 @@
+{
+ "queries": [
+  {
+   "query": "qzp adverse event form where does it go now",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "new-ae-form-of2"
+   ],
+   "answer": "Under Ed.2, adverse events are reported on online Form OF-2 within 12 h. The paper Form OF-1, which used to go to the ward pharmacist within 24 h, has been withdrawn.",
+   "id": "medical-tune-1-01"
+  },
+  {
+   "query": "when can i switch qzp iv to po",
+   "before": [],
+   "type": "contradiction",
+   "hard": false,
+   "facts": [
+    "new-qzp-iv-oral-switch"
+   ],
+   "answer": "The Orvane guideline Ed.2 (22 Sep 2025, §4.5) requires 48 h afebrile and safe swallowing. §3.5 says to consider switching once afebrile, stable and reliably taking oral medicines. Ward 7 formulary v3.2 (10 Nov 2025, §3 and Table 3.1) specifies ≥24 h afebrile, haemodynamic stability, enteral tolerance, falling WCC and CRP, and NBM lifted. The sources differ on timing.",
+   "id": "medical-tune-1-02",
+   "proof": [
+    "Intravenous to oral switch should be considered as soon as the patient is afebrile, haemodynamically stable and able to take oral medicines reliably.",
+    "Change QZP from the IV to the oral route once the patient has been afebrile for 48 hours and is able to swallow safely. Both conditions must be met.",
+    "supporting prompt IV-to-PO switch once afebrile ≥24 h, haemodynamically steady, and tolerating enteral intake.",
+    "Switch to PO once afebrile ≥24 h, WCC falling, CRP trending down, and NBM lifted."
+   ]
+  },
+  {
+   "query": "lunvetide pen out of fridge how long ok",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "leaflet-lunvetide-storage"
+   ],
+   "answer": "Store the Lunvetide pen at 2–8 °C. Once it has been opened, it can be kept at room temperature for up to 21 days.",
+   "id": "medical-tune-1-03"
+  },
+  {
+   "query": "omission code 6 drug chart - initials needed?",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "formulary-omission-codes"
+   ],
+   "answer": "Code 6 means the dose was held for a pulse or lab result. Codes 4 and 6 both need the nurse's initials and the time recorded (code 5 = refused).",
+   "id": "medical-tune-1-04"
+  },
+  {
+   "query": "qzp egfr <15 ok to start? dialysis pt",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "new-qzp-egfr15-renal-pharm"
+   ],
+   "answer": "With eGFR <15, do not start QZP until the renal pharmacist has signed off. On dialysis days, give the dose after dialysis.",
+   "id": "medical-tune-1-05"
+  },
+  {
+   "query": "halvorine max mg per 24h",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "formulary-halvorine-dose"
+   ],
+   "answer": "Halvorine is 4 mg PO/IV q8h PRN, up to a maximum of 12 mg in 24 h.",
+   "id": "medical-tune-1-06"
+  },
+  {
+   "query": "qzp max daily dose still 900mg?",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "new-qzp-max-600",
+    "formulary-qzp-max-600",
+    "old-qzp-max-900"
+   ],
+   "answer": "No. The current maximum is 600 mg/24 h (Ed.2 guideline and Ward 7 formulary v3.2). The 900 mg/24 h limit (300 mg TDS) comes from the superseded 1st edition.",
+   "id": "medical-tune-1-07"
+  },
+  {
+   "query": "qzp iv vial strength",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "formulary-qzp-strengths"
+   ],
+   "answer": "The IV vial is 400 mg in 20 mL. QZP tablets come as 100 mg and 200 mg.",
+   "id": "medical-tune-1-08"
+  },
+  {
+   "query": "tp044 d3 trough",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "labs-tp044-trough-7-4"
+   ],
+   "answer": "TP-044 (Maren Quill) had a day-3 QZP trough of 7.4 mg/L, flagged H.",
+   "id": "medical-tune-1-09"
+  },
+  {
+   "query": "ostebrin gel max times a day",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "leaflet-ostebrin-max-4"
+   ],
+   "answer": "No more than 4 applications in 24 h. Do not apply it to broken skin or to the rash.",
+   "id": "medical-tune-1-10"
+  },
+  {
+   "query": "which doc has consultant note re holding halverine oren blythe",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "labs-tp052-comment-hold"
+   ],
+   "answer": "It's in the Pathology Reports for Ward 7 Test Patients (Batch 2026-02), on TP-052 Oren Blythe's report. The consultant wrote: hold Halverine (NOT Halvorine), recheck K+ in 24 h.",
+   "id": "medical-tune-1-11"
+  },
+  {
+   "query": "where's the OSS escalation flowchart",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "new-oss-escalation-7"
+   ],
+   "answer": "It's Fig 1 in the 2nd edition Orvane fever guideline (2025). An OSS of 7 or more triggers senior review within 30 min.",
+   "id": "medical-tune-1-12"
+  },
+  {
+   "query": "halvorine no driving advice which leaflet/doc",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "leaflet-halvorine-drowsy"
+   ],
+   "answer": "It's in the Halvorine leaflet in Patient Information Leaflets – Ward Medicines Set B. Patients should not drive or use machinery for 12 h after a dose.",
+   "id": "medical-tune-1-13"
+  },
+  {
+   "query": "pallacor qzp interaction - which guideline says never together",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "new-qzp-pallacor-interaction"
+   ],
+   "answer": "The 2nd edition Orvane fever guideline. It says Pallacor raises QZP levels, so the two must never be given together, and it lists concurrent Pallacor as a contraindication.",
+   "id": "medical-tune-1-14"
+  },
+  {
+   "query": "halvorine tab what does it look like",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "leaflet-halvorine-tablet-look"
+   ],
+   "answer": "The picture in the Halvorine leaflet shows a round, pale blue tablet embossed 'HV4'.",
+   "id": "medical-tune-1-15"
+  },
+  {
+   "query": "halverine sachet colour",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "leaflet-halverine-sachet-look"
+   ],
+   "answer": "The picture in the leaflet shows an orange sachet with a white diagonal stripe, printed 'HLV 15'.",
+   "id": "medical-tune-1-16"
+  },
+  {
+   "query": "which shelf is halverine on in clean util",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "formulary-halverine-shelf-b3"
+   ],
+   "answer": "The LASA storage photo in the formulary shows Halverine on red-tagged shelf B3. Halvorine is kept separately on shelf A1.",
+   "id": "medical-tune-1-17"
+  },
+  {
+   "query": "ostebrin flowchart add at 48h temp >38.9?",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "new-ostebrin-24h",
+    "old-ostebrin-48h-flowchart"
+   ],
+   "answer": "In the current Ed.2 flowchart (Fig 2), you add Ostebrin if temp is >38.9 °C at 24 h. The 48 h timing is from the 1st edition flowchart, which has been replaced.",
+   "id": "medical-tune-1-18"
+  },
+  {
+   "query": "arlo venn qzp dose for his egfr now",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "labs-tp031-egfr-28",
+    "new-qzp-renal-table"
+   ],
+   "answer": "Ward 7 Pathology Reports, TP-031, gives Arlo's eGFR as 28 mL/min/1.73 m² on 14 Feb 2026 and requests a QZP dose review. Orvane guideline Ed.2, Table 3, lists 100 mg BD for eGFR 15–29. §3.3 specifies the lower of the last two values if renal function is changing quickly. His dose is for the prescriber to determine.",
+   "id": "medical-tune-1-19",
+   "proof": [
+    "eGFR | 28 | mL/min/1.73 m² | L | 60 or above",
+    "Review QZP dose against renal table.",
+    "eGFR (mL/min/1.73 m²) | Dose and frequency\n≥60 | 200 mg TDS\n30–59 | 200 mg BD\n15–29 | 100 mg BD\n<15 or on RRT | 100 mg OD",
+    "Treat the lower of the last two values as the working figure and repeat the test daily."
+   ]
+  },
+  {
+   "query": "oren blythe K 3.8 give halverine sachet or hold",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "labs-tp052-k-3-8",
+    "formulary-halverine-dose",
+    "formulary-lasa-halv",
+    "labs-tp052-comment-hold"
+   ],
+   "answer": "Ward 7 Pathology Reports, TP-052, records K+ 3.8 mmol/L (L). The consultant explicitly says to hold Halverine, not Halvorine, and recheck in 24 h. Ward 7 formulary Table 4.2 gives a Halverine hold threshold of K+ <4.0 mmol/L.",
+   "id": "medical-tune-1-20",
+   "proof": [
+    "Potassium (K+) | 3.8 | L | mmol/L | 4.0 - 5.2",
+    "Below 4.0 — hold Halverine (NOT Halvorine) and recheck in 24 h.",
+    "Hold if K+ <4.0 mmol/L."
+   ]
+  },
+  {
+   "query": "iv qzp how to give - dilute in what, over how long, flush",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "formulary-qzp-iv-dilution",
+    "new-qzp-iv-infusion-45min"
+   ],
+   "answer": "Ward 7 formulary v3.2 (10 Nov 2025, Tables 3.1 and 3.3) specifies a 100 mL bag of 0.9% NaCl, a 45 min infusion and 10 mL 0.9% NaCl before and after. Orvane guideline Ed.2 (22 Sep 2025, §4.2 and Fig. 3) specifies 0.9% NaCl to a final volume of 100 mL, a 45 min infusion and a 20 mL 0.9% NaCl flush afterwards. The flush instructions differ.",
+   "id": "medical-tune-1-21",
+   "proof": [
+    "Withdraw ordered dose from vial and dilute in 100 mL sodium chloride 0.9% bag; invert gently 6–8 times (do not shake). Infuse IV over 45 min via volumetric pump.",
+    "Pre-/post-flush | 10 mL NaCl 0.9% slow push before starting and immediately on completion.",
+    "Dilute the reconstituted dose in sodium chloride 0.9% to a final volume of 100 mL.",
+    "Line check | QZP infusion: 45 min | Flush: 20 mL NaCl 0.9% | 0 min | 45 min"
+   ]
+  },
+  {
+   "query": "halvorine vs halverine whats the diff",
+   "before": [],
+   "type": "comparison",
+   "hard": false,
+   "facts": [
+    "formulary-lasa-halv"
+   ],
+   "answer": "They are a LASA pair one letter apart. HalVORine is an antiemetic and HalVERine is a potassium binder.",
+   "id": "medical-tune-1-22"
+  },
+  {
+   "query": "orvane case def ed1 v ed2",
+   "before": [],
+   "type": "comparison",
+   "hard": false,
+   "facts": [
+    "old-case-definition",
+    "new-case-definition"
+   ],
+   "answer": "Ed.1 (8 Mar 2021, §2.3) required age ≥16, core temperature ≥38.5 °C for >24 h and the characteristic rash. Ed.2 (22 Sep 2025, §§2.1–2.2) covers age ≥18 and requires recorded temperature ≥38.3 °C at any site plus either the salmon-ring rash or a positive Orvane antigen test, with no minimum fever duration.",
+   "id": "medical-tune-1-23",
+   "proof": [
+    "an adult aged 16 years or over presenting with a documented core body temperature of 38.5 °C or greater lasting for more than 24 hours, together with the characteristic cutaneous rash of the condition",
+    "This section applies to adults (18 years and over) admitted to any Northmere inpatient unit with suspected or confirmed Orvane fever.",
+    "a temperature of 38.3 °C or above (any site, measured by a calibrated device and recorded on the observation chart)",
+    "either the salmon-ring rash on examination, or a positive Orvane antigen test on a blood or throat-swab sample.\nNo minimum duration of fever is needed."
+   ]
+  },
+  {
+   "query": "pallacor withhold pulse <55 or <50??",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "formulary-pallacor-dose",
+    "leaflet-pallacor-pulse-55"
+   ],
+   "answer": "Ward 7 formulary v3.2 (10 Nov 2025, Table 5.1) says withhold if HR <50 bpm. The Pallacor patient leaflet (Leaflet 4, undated) says skip the dose and call the ward if pulse <55 bpm. The documents leave the difference unresolved.",
+   "id": "medical-tune-1-24",
+   "proof": [
+    "Pallacor (25 mg, 50 mg tabs) | PNS, SWAD | 50 mg PO OD (morning round) | Withhold if HR <50 bpm; inform SHO if symptomatic or systolic BP <95 mmHg",
+    "If your pulse is below 55 beats per minute, skip that dose of Pallacor and call the ward.",
+    "Document Code: W7-PF-3.2 | Version: 3.2 (Ward Pocket Reference) | Issue Date: 2025-11-10"
+   ]
+  },
+  {
+   "query": "fenwicks syndrome - qzp contraindicated?",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "leaflet-qzp-fenwick",
+    "new-qzp-contraindications"
+   ],
+   "answer": "The Quenzaprine patient leaflet (3 Jun 2024, ‘Do not take Quenzaprine if...’) says not to take it with Fenwick's syndrome. The Orvane guideline Ed.2 (22 Sep 2025, Contraindications) explicitly says Fenwick's syndrome is not on its list of absolute contraindications. The sources disagree.",
+   "id": "medical-tune-1-25",
+   "proof": [
+    "you are allergic to Quenzaprine or any of the other ingredients in your tablets | you are in the early stages of pregnancy | you have Fenwick's syndrome.",
+    "These three are the only absolute contraindications in this edition. Fenwick's syndrome is not on the list."
+   ]
+  },
+  {
+   "query": "what changed in 2nd ed orvane guideline",
+   "before": [],
+   "type": "overview",
+   "hard": true,
+   "facts": [
+    "new-qzp-max-600",
+    "new-qzp-renal-table",
+    "new-qzp-trough-target",
+    "new-isolation-48h",
+    "new-ae-form-of2",
+    "new-ostebrin-24h",
+    "new-case-definition"
+   ],
+   "answer": "Compared with Ed.1 (8 Mar 2021), Ed.2 (22 Sep 2025, §§2–3, Monitoring and infection control, Fig. 2 and Appendix) changes the case definition, introduces OSS, cuts the QZP maximum from 900 to 600 mg/24 h, replaces two CrCl bands with four eGFR bands and changes the trough target from 4–8 to 3–6 mg/L. Isolation may end at 48 h instead of 72 h after the first effective dose if clinically improving. The >38.9 °C Ostebrin trigger moves from 48 to 24 h. Online OF-2 within 12 h replaces paper OF-1 within 24 h.",
+   "id": "medical-tune-1-26",
+   "proof": [
+    "Isolation can end 48 hours after the first effective dose, provided the patient is clinically improving.",
+    "Temperature above 38.9 °C at 24 hours?'. The 'Yes' branch leads to a box reading 'Add Ostebrin'",
+    "Contact isolation must remain continuously in force for 72 hours after the administration of the patient's first effective dose of Quenzaprine.",
+    "48 h after first QZP dose: Temp > 38.9 °C? | NO | Continue scheduled QZP; routine ward monitoring | YES | Add Ostebrin cooling gel (see Section 5)"
+   ]
+  },
+  {
+   "query": "is that above target? peak too",
+   "before": [
+    "tp044 d3 trough"
+   ],
+   "type": "follow-up",
+   "hard": true,
+   "facts": [
+    "labs-tp044-trough-7-4",
+    "labs-ref-qzp-trough",
+    "labs-tp044-peak-curve"
+   ],
+   "answer": "Yes. The TP-044 report (17 Feb 2026, Table 1 and Fig. 1) flags 7.4 mg/L high against 2.0–6.0 mg/L and shows a peak of 14.2 mg/L at 2 h. The batch reference Table 1 (17 Feb 2026) and Orvane guideline Ed.2 (22 Sep 2025, Trough level) give 3–6 mg/L. No separate peak target is stated.",
+   "id": "medical-tune-1-27",
+   "proof": [
+    "QZP trough, day 3 | 7.4 | H | mg/L | 2.0 - 6.0",
+    "QZP trough (Quenzaprine) | mg/L | 3–6 | Therapeutic range, aligned to guideline ed. 2",
+    "Take a QZP trough sample on day 3, immediately before the scheduled dose. The target is 3–6 mg/L.",
+    "Peak 14.2 mg/L at 2 h | Target trough range 2.0 - 6.0 mg/L"
+   ]
+  },
+  {
+   "query": "what was it few days before, dose then?",
+   "before": [
+    "arlo venn qzp dose for his egfr now"
+   ],
+   "type": "follow-up",
+   "hard": true,
+   "facts": [
+    "labs-tp031-egfr-trend",
+    "new-qzp-renal-table"
+   ],
+   "answer": "Ward 7 Pathology Reports, TP-031 Fig. 1, shows eGFR 64, 57, 49, 41, 34 and 28 mL/min/1.73 m² on 9–14 Feb 2026 respectively. Orvane guideline Ed.2, Table 3, lists ≥60 as 200 mg TDS, 30–59 as 200 mg BD and 15–29 as 100 mg BD. His actual doses aren't recorded here. Applying the table is for the prescriber.",
+   "id": "medical-tune-1-28",
+   "proof": [
+    "09 Feb | 10 Feb | 11 Feb | 12 Feb | 13 Feb | 14 Feb | 64 | 57 | 49 | 41 | 34 | 28",
+    "eGFR (mL/min/1.73 m²) | Dose and frequency\n≥60 | 200 mg TDS\n30–59 | 200 mg BD\n15–29 | 100 mg BD\n<15 or on RRT | 100 mg OD",
+    "Review QZP dose against renal table."
+   ]
+  },
+  {
+   "query": "qzp breastfeeding ok?",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [],
+   "answer": "Orvane guideline Ed.2, §3.6, says breastfeeding data are limited, advises discussing feeding with the neonatal team and says not to stop treatment on this ground alone. The Quenzaprine leaflet asks patients to tell ward staff if breastfeeding. Neither gives a blanket assurance of safety.",
+   "id": "medical-tune-1-29",
+   "proof": [
+    "Data on use in breastfeeding are limited. Advise the mother to discuss feeding with the neonatal team; do not stop treatment on this ground alone.",
+    "Please tell them if you think you might be pregnant, are trying for a baby or are breastfeeding."
+   ]
+  },
+  {
+   "query": "halvorine paeds dose mg/kg",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "There's no paediatric dosing in the library. The guideline is for adult inpatients, and the formulary gives only the adult dose of 4 mg q8h PRN, max 12 mg/24 h.",
+   "id": "medical-tune-1-30"
+  },
+  {
+   "query": "lunvetide missed weekly dose what to do",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [],
+   "answer": "Lunvetide Leaflet 5, ‘What if I miss an injection?’, says to mark ‘missed’ on the treatment card and call the marrow nurse with the card to agree when to use the pen again. Ward 7 formulary Table 6.1 gives a 24 h catch-up window for extended-interval SC doses, then confirmation with the prescriber or pharmacist.",
+   "id": "medical-tune-1-31",
+   "proof": [
+    "Write ‘missed’ against the day on your card. Ring your marrow nurse with the card in front of you so you can work out together when to use your pen again.",
+    "Extended-interval SC (≥7-day cycle) | Up to 24 h | Confirm with prescriber or pharmacist whether to administer late or defer to next cycle | Update administration date on SC rotation grid"
+   ]
+  },
+  {
+   "query": "orvane discharge criteria / f/u clinic",
+   "before": [],
+   "type": "synthesis",
+   "hard": false,
+   "facts": [],
+   "answer": "Orvane guideline Ed.2 (22 Sep 2025, Purpose and scope) excludes outpatient follow-up and gives no discharge checklist. It directs staff to discard Ed.1. The superseded Ed.1 (8 Mar 2021, §4.5) required adequate oral fluid tolerance, supportive-care and infection-control clearance, adverse-event documentation and a same-day GP summary. No routine follow-up clinic schedule is given.",
+   "id": "medical-tune-1-32",
+   "proof": [
+    "Before discharge, the ward team must verify adequate oral fluid tolerance, confirm that the supportive care and infection-control clearance criteria in Section 5 have been met, and ensure that any suspected adverse events are documented under Section 6.",
+    "A written discharge summary detailing the final CrCl band and pertinent laboratory results should be transmitted to the general practitioner on the day of departure.",
+    "Does not cover children, pregnancy or outpatient follow-up; see local pathways.",
+    "Discard printed copies of edition 1, including laminated bedside cards and the old creatinine clearance wall chart."
+   ]
+  }
+ ]
+}

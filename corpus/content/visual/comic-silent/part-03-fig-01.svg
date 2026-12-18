@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#b9c7d3"/>
+<stop offset="0.6" stop-color="#d3dce2"/>
+<stop offset="1" stop-color="#dfe4e6"/>
+</linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#9fb2c0"/>
+<stop offset="1" stop-color="#7f95a6"/>
+</linearGradient>
+<linearGradient id="cliff" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#4a5866"/>
+<stop offset="1" stop-color="#6a7885"/>
+</linearGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<rect width="800" height="450" fill="url(#sky)"/>
+<!-- streaky wash -->
+<g fill="#ffffff" opacity="0.28">
+<rect x="0" y="30" width="520" height="4" rx="2"/>
+<rect x="120" y="58" width="600" height="3" rx="1.5"/>
+<rect x="40" y="86" width="400" height="5" rx="2.5"/>
+<rect x="300" y="112" width="500" height="3" rx="1.5"/>
+<rect x="0" y="140" width="360" height="4" rx="2"/>
+</g>
+<g fill="#8fa2b3" opacity="0.25">
+<rect x="200" y="20" width="580" height="5" rx="2.5"/>
+<rect x="0" y="70" width="300" height="4" rx="2"/>
+<rect x="400" y="95" width="400" height="6" rx="3"/>
+<rect x="60" y="125" width="500" height="3" rx="1.5"/>
+</g>
+<!-- distant sea -->
+<rect x="0" y="170" width="800" height="70" fill="url(#sea)"/>
+<g stroke="#c5d1da" stroke-width="1.5" opacity="0.6">
+<path d="M0 185H300M380 195H800M100 210H500M560 222H800"/>
+</g>
+<!-- far hills -->
+<path d="M0 175 Q100 150 200 170 T420 168 T640 165 T800 172 V185 H0Z" fill="#9aabb8" opacity="0.7"/>
+<!-- harbour town rooftops -->
+<g fill="#6b7c8b">
+<path d="M330 200 l20 -16 l20 16z M375 204 l16 -14 l18 14z M420 198 l22 -18 l20 18z M470 204 l18 -13 l18 13z M520 200 l20 -17 l22 17z M570 205 l16 -12 l18 12z"/>
+<rect x="334" y="200" width="32" height="30"/>
+<rect x="378" y="204" width="28" height="26"/>
+<rect x="424" y="198" width="34" height="32"/>
+<rect x="473" y="204" width="28" height="26"/>
+<rect x="524" y="200" width="34" height="30"/>
+<rect x="573" y="205" width="26" height="25"/>
+</g>
+<g fill="#55646f" opacity="0.6"><rect x="340" y="208" width="6" height="8"/><rect x="430" y="206" width="6" height="8"/><rect x="530" y="208" width="6" height="8"/></g>
+<rect x="0" y="228" width="800" height="10" fill="#8294a3" opacity="0.5"/>
+<!-- cliff with lighthouse top right -->
+<path d="M620 0 H800 V200 Q740 180 700 150 Q660 90 620 0Z" fill="url(#cliff)" opacity="0.85"/>
+<!-- lighthouse -->
+<g>
+<path d="M712 108 L720 40 H744 L752 108Z" fill="#aab6c0"/>
+<path d="M730 40 H744 L752 108 H738Z" fill="#8896a3"/>
+<rect x="718" y="30" width="30" height="5" fill="#4a5866"/>
+<rect x="722" y="14" width="22" height="16" fill="#3e4b57"/>
+<rect x="725" y="17" width="16" height="10" fill="#6d7c89"/>
+<path d="M720 14 L733 3 L746 14Z" fill="#46535f"/>
+<rect x="716" y="108" width="40" height="4" fill="#4a5866"/>
+</g>
+<!-- gull -->
+<path d="M668 40 Q678 32 686 40 Q694 32 704 40" fill="none" stroke="#3b4752" stroke-width="2" stroke-linecap="round"/>
+<!-- stairs descending left side of lane -->
+<path d="M560 450 V300 L610 240 L650 240 V450Z" fill="#56646f"/>
+<g fill="#6f7e8a">
+<path d="M500 320 H640 V332 H490Z"/>
+<path d="M520 300 H640 V310 H512Z"/>
+<path d="M540 282 H640 V291 H532Z"/>
+<path d="M556 266 H640 V274 H548Z"/>
+</g>
+<path d="M490 332 H640 V345 H482Z" fill="#3f4c57" opacity="0.7"/>
+<!-- railing -->
+<path d="M650 240 V320 M630 245 V320" stroke="#2f3a44" stroke-width="2"/>
+<path d="M545 270 L650 240" stroke="#2f3a44" stroke-width="3"/>
+<!-- lane -->
+<path d="M0 300 H480 L400 450 H0Z" fill="#6c7b88"/>
+<path d="M0 330 H800 V450 H0Z" fill="#76858f"/>
+<path d="M0 340 H800 V450 H0Z" fill="#6a7985"/>
+<!-- cobbles -->
+<g fill="none" stroke="#4f5d69" stroke-width="1.2" opacity="0.7">
+<path d="M0 360 H800 M0 390 H800 M0 424 H800"/>
+<path d="M40 340 V360 M110 340 V360 M190 340 V360 M280 340 V360 M360 340 V360 M450 340 V360 M540 340 V360 M650 340 V360 M740 340 V360 M70 360 V390 M150 360 V390 M240 360 V390 M330 360 V390 M420 360 V390 M510 360 V390 M600 360 V390 M700 360 V390 M20 390 V424 M100 390 V424 M190 390 V424 M280 390 V424 M370 390 V424 M470 390 V424 M570 390 V424 M670 390 V424 M760 390 V424 M60 424 V450 M160 424 V450 M260 424 V450 M360 424 V450 M460 424 V450 M560 424 V450 M660 424 V450 M750 424 V450"/>
+</g>
+<!-- wet sheen -->
+<g fill="#b4c3ce" opacity="0.35">
+<ellipse cx="200" cy="375" rx="90" ry="5"/>
+<ellipse cx="620" cy="410" rx="110" ry="6"/>
+<ellipse cx="420" cy="345" rx="60" ry="3"/>
+</g>
+<!-- footprints -->
+<g fill="#4c5a66" opacity="0.5">
+<ellipse cx="560" cy="396" rx="6" ry="3"/>
+<ellipse cx="530" cy="408" rx="6" ry="3"/>
+<ellipse cx="506" cy="392" rx="6" ry="3"/>
+<ellipse cx="480" cy="404" rx="6" ry="3"/>
+</g>
+<!-- woman -->
+<g>
+<ellipse cx="410" cy="428" rx="50" ry="6" fill="#3d4a55" opacity="0.4"/>
+<path d="M392 380 L388 424 H404 L406 392Z" fill="#2e3943"/>
+<path d="M418 384 L424 420 H440 L430 388Z" fill="#2e3943"/>
+<path d="M384 422 H406 V430 H382Z M420 418 H444 V427 H420Z" fill="#1f2830"/>
+<path d="M386 262 Q410 250 434 262 L446 384 Q410 394 380 384Z" fill="#d6a31f"/>
+<path d="M410 258 L414 388 L420 388 L418 258Z" fill="#b2830f" opacity="0.6"/>
+<path d="M380 384 Q410 394 446 384 L448 392 Q410 402 378 392Z" fill="#b2830f"/>
+<path d="M388 270 Q360 300 372 336 L386 334 Q380 304 398 280Z" fill="#c4931a"/>
+<path d="M432 270 Q452 300 440 340 L428 338 Q436 304 424 280Z" fill="#c4931a"/>
+<circle cx="372" cy="340" r="6" fill="#d8c2b0"/>
+<circle cx="438" cy="344" r="6" fill="#d8c2b0"/>
+<path d="M396 262 Q410 276 426 262 L424 252 H398Z" fill="#b2830f"/>
+<rect x="404" y="244" width="12" height="12" fill="#d8c2b0"/>
+<circle cx="410" cy="232" r="15" fill="#dcc6b4"/>
+<path d="M394 230 Q392 206 412 206 Q432 208 426 232 Q430 256 424 266 Q420 246 418 236 Q406 226 398 238 Q396 256 392 262 Q388 246 394 230Z" fill="#3a3f48"/>
+</g>
+</svg>

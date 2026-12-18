@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 910" width="800" height="910" font-family="Arial Narrow, Helvetica Neue Condensed, Arial, sans-serif" font-size="12" fill="#000">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#000"/></marker></defs>
+<rect width="800" height="910" fill="#fff"/>
+<rect x="8" y="8" width="784" height="894" fill="none" stroke="#000" stroke-width="0.75"/>
+<rect x="14" y="14" width="772" height="882" fill="none" stroke="#000" stroke-width="0.4"/>
+<g fill="#ddd">
+<rect x="174" y="24" width="300" height="40" rx="12"/>
+<polygon points="114,146 324,86 534,146 324,206"/>
+<polygon points="114,296 324,236 534,296 324,356"/>
+<polygon points="114,446 324,386 534,446 324,506"/>
+<polygon points="114,596 324,536 534,596 324,656"/>
+<polygon points="114,746 324,686 534,746 324,806"/>
+<rect x="174" y="834" width="300" height="50"/>
+<rect x="654" y="834" width="120" height="50"/>
+</g>
+<g fill="#fff" stroke="#000" stroke-width="1.5">
+<rect x="170" y="20" width="300" height="40" rx="12"/>
+<polygon points="110,142 320,82 530,142 320,202"/>
+<polygon points="110,292 320,232 530,292 320,352"/>
+<polygon points="110,442 320,382 530,442 320,502"/>
+<polygon points="110,592 320,532 530,592 320,652"/>
+<polygon points="110,742 320,682 530,742 320,802"/>
+<rect x="170" y="830" width="300" height="50"/>
+<rect x="650" y="830" width="120" height="50"/>
+</g>
+<g stroke="#000" stroke-width="1" fill="none" marker-end="url(#a)">
+<path d="M320 60V82"/><path d="M320 202V232"/><path d="M320 352V382"/><path d="M320 502V532"/><path d="M320 652V682"/><path d="M320 802V830"/>
+<path d="M530 142H710"/><path d="M530 292H710"/><path d="M530 442H710"/><path d="M530 592H710"/><path d="M530 742H710"/>
+</g>
+<path d="M710 142V830" stroke="#000" stroke-width="1" fill="none" marker-end="url(#a)"/>
+<g font-size="12" text-anchor="middle">
+<text x="320" y="44">Start: Individual Taxpayer (Tax Year 2025)</text>
+<text x="320" y="138">Ordinary resident of Vessmark</text><text x="320" y="154">for the full tax year?</text>
+<text x="320" y="274">Sole proprietor or single-source</text><text x="320" y="290">trade only (no partnership,</text><text x="320" y="306">trust, or foreign income)?</text>
+<text x="320" y="438">Turnover not exceeding</text><text x="320" y="454">Cr 48,000?</text>
+<text x="320" y="588">No more than 2 employees</text><text x="320" y="604">during the tax year?</text>
+<text x="320" y="738">No capital loss carry-forward or</text><text x="320" y="754">special statutory relief claimed?</text>
+<text x="320" y="852">May complete Form IR-3S</text><text x="320" y="868">(or elect Form IR-3)</text>
+<text x="710" y="860">Complete Form IR-3</text>
+</g>
+<g font-size="11" font-weight="bold">
+<text x="328" y="220">Yes</text><text x="328" y="370">Yes</text><text x="328" y="520">Yes</text><text x="328" y="670">Yes</text><text x="328" y="820">Yes</text>
+<text x="590" y="136">No</text><text x="590" y="286">No</text><text x="590" y="436">No</text><text x="590" y="586">No</text><text x="590" y="736">No</text>
+</g>
+</svg>

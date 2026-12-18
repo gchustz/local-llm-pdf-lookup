@@ -1,0 +1,196 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "The Drowned & Restless",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I confess that I came to the study of the coastal dead reluctantly, and only after the third winter in which my own boots were found, set neatly side by side, on a tideline where I had certainly not left them. The living creatures of the shore are at least courteous enough to keep to their habits. The dead keep habits too, but they are the habits of the lives they have lost, and these are far harder to predict than any gull's. A reader who has followed me through the shingle and the fen will therefore forgive a change of tone in what follows. I have tried to be exact. I have not always managed to be calm.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Two kinds of restless drowned are treated here. The first, the Drowned Lamplighter, is common on any coast where a harbour light was once tended by hand. The second, the Brine Wight, is rarer, older, and in every respect less forgiving. I have met each of them in the field, and I have the notes, the scars and the one ruined hat to prove it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Drowned Lamplighter",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Lamplighter is the remains of a keeper, or sometimes a keeper's apprentice, who died in the water while still bound to the duty of the lamp. It is a tall, stooped, dripping figure, usually still wearing the sodden remnants of an oilskin, and it carries a lantern whose flame burns a pale green-white regardless of wind, rain or immersion. The lantern is not a possession so much as a limb. I have seen one struck from a Lamplighter's hand and the creature fumble after it with an expression I can only describe as professional embarrassment.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The light is the danger. A traveller who sees it across a mudflat feels, quite sincerely, that it marks a safe path, a warm door, a friend's window. Those who yield to this feeling walk toward it without hurry and without fear, and they do not notice the water rising about their knees. The Lamplighter does not attack with any great vigour. It does not need to. It waits, lantern raised, for the tide to do the arithmetic.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Drowned Lamplighter",
+   "items": [
+    "Type: Medium undead",
+    "Speed: 30 ft., swim 20 ft.",
+    "Senses: darkvision 60 ft.; sees lit lamps at any distance",
+    "Immunities: poison; exhaustion",
+    "Attack: Slam +5 (1d8+3 bludgeoning, plus 1d4 cold)",
+    "Habitat: Estuaries, harbour mouths, abandoned lighthouses"
+   ],
+   "rows": [],
+   "text": "The Lamplighter prefers to remain at the edge of a mudflat or causeway and let its victims come to it. If its lantern is extinguished or taken, it withdraws sullenly and will follow the bearer at a distance for several nights.",
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 4.1: Drowned Lamplighter, essentials",
+   "rows": [
+    [
+     "Creature",
+     "CR",
+     "AC",
+     "HP",
+     "Lure light"
+    ],
+    [
+     "Drowned Lamplighter",
+     "3",
+     "13",
+     "45",
+     "DC 13 Wis save or charmed"
+    ]
+   ],
+   "text": "A creature charmed in this way moves toward the lantern by the most direct route and does not perceive hazards on the way. A fresh save is permitted whenever the creature takes damage.",
+   "items": [],
+   "facts": [
+    "best-lamplighter-cr3"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "My own encounter occurred at the abandoned station at Hollin Spit, in the autumn of my forty-first year. I had gone out at dusk to measure the sand-hoppers' burrows and was, I believe, perfectly attentive. I remember noting a light to the north and thinking how kind it was of the harbour board to have restored the beacon. I remember nothing of the next hour, except that my notebook, later recovered, contains a very neat sketch of a doorway I have never seen, and a note beneath it reading, 'Lovely, must call again.' A fisherman named Odo Tamsett hauled me out by the collar. He charged me for the rope.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "On Remedies",
+   "text": "Country wisdom holds that a Lamplighter may be put to rest by relighting the true beacon it served. I have tried this once, with a borrowed lamp and a great deal of faith. The Lamplighter regarded the new flame, bowed very slightly, and walked into the sea. It has not been seen since, though I cannot swear that the two events are related.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Brine Wight",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Where the Lamplighter is pitiable, the Brine Wight is simply cold. It is the remnant of a person drowned in grievance as well as in water: a wrecker's victim, a cheated salt-boiler, a sailor thrown over by his own crew. Over many years the sea works into such a body, salting it, hollowing it, and leaving a grey, glistening figure rimed with crystals at the joints. It moves quietly. It smells of low tide and of old cellars.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Its method is touch. Those it lays hands upon describe a sensation of being dried out from within, as though the body were being cured like a fish. The victim grows thirsty, weak and slow, and a person so treated for a few encounters may be unable to climb a flight of stairs. I have interviewed three survivors. All three still drink an alarming quantity of water, and one will not sit beside a salt cellar.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Brine Wight",
+   "items": [
+    "Type: Medium undead",
+    "Speed: 30 ft.",
+    "Senses: darkvision 60 ft.; tremorsense 30 ft. in wet sand",
+    "Resistances: cold; bludgeoning, piercing and slashing from nonmagical weapons",
+    "Vulnerabilities: fresh running water (1d6 damage per round of immersion)",
+    "Habitat: Wreck-strewn headlands, salt pans, sea caves"
+   ],
+   "rows": [],
+   "text": "A Brine Wight that reduces a victim's Constitution to zero does not kill it outright. The victim lies down, dries, and rises some days later in the wight's service, so the wight's company grows by slow degrees. I advise early departure from any salt pan where the footprints lead in and not out.",
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 4.2: Brine Wight, essentials",
+   "rows": [
+    [
+     "Creature",
+     "CR",
+     "AC",
+     "HP",
+     "Touch"
+    ],
+    [
+     "Brine Wight",
+     "6",
+     "15",
+     "90",
+     "Drains 1d4 Constitution"
+    ]
+   ],
+   "text": "Lost Constitution returns after a long rest only if the creature has first drunk its fill of fresh water.",
+   "items": [],
+   "facts": [
+    "best-brine-wight-cr6"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "My anecdote concerns the salt pans at Garrow Reach, where I spent a long and unrewarding week in pursuit of a rumoured rare plover. On the fourth evening I noticed that one of the evaporation beds contained a figure standing quite still in the shallow brine, facing the wall. I took it for a labourer. I greeted it. It turned with great deliberation, and I observed that it had, without question, been dead for some time. I retired at a speed I had not attained since boyhood. My assistant, Pell, who had remained with the cart, reports that I was shouting about the plover. I do not recall this, but I do not dispute it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "\"It stood so still that I took it for a post. Then the post asked after my health, and I was not certain I had one.\" — from a letter of Pell Ostrander, assistant, to his sister",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "Pell's recollection and mine differ on the matter of the plover, which I maintain was a genuine specimen and not, as he suggests, a gull.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

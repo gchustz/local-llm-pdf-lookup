@@ -1,0 +1,645 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Chapter 4: Coastal processes and landforms",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In the preceding three chapters we treated the ocean largely as a body of water bounded by fixed, passive walls. We derived the astronomical forces that drive the tides, examined how real ocean basins modify those tides into amphidromic systems and regional tidal ranges, and followed wind-generated waves from deep water into the shallows where they shoal, refract and eventually break. At the margin of the continents, however, the boundary is neither rigid nor passive. Every day, the mechanical energy carried ashore by waves and tidal currents is expended against bedrock, glacial drift and loose mineral grains. Over a single afternoon storm, a beach may lose a metre of elevation; over centuries, whole headlands are trimmed back and estuaries are partly sealed by migrating accumulations of sand and shingle.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Coastal geomorphology is the study of this two-way exchange between fluid motion and solid topography. Fluid motion erodes, transports and deposits sediment, reshaping the coastal boundary; yet the altered boundary immediately modifies how the next wave refracts, where it breaks and how far the tide penetrates. Because of this continuous feedback, coastal landforms are rarely static. Rather, they tend towards states of dynamic equilibrium in which the overall shape persists even while individual grains are constantly arriving, pausing and moving on. In practice, equilibrium is an ideal that real coasts only ever approach, because wave climates vary from week to week, sediment supplies fluctuate over decades, and relative sea level itself shifts over centuries and millennia.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "By the end of this chapter you should be able to: (1) read a standard cross-sectional profile of a sandy beach and explain how profile geometry responds to constructive and destructive wave regimes; (2) explain the physical mechanisms that drive sediment transport along the shore, and distinguish between gross and net transport volumes; (3) classify coastal sediments using the Wentworth scale and the Krumbein phi transformation, and relate grain size to entrainment and beach slope; (4) distinguish principal erosional and depositional coastal landforms; and (5) apply the concept of a sediment cell and a quantitative sediment budget to interpret both natural change and the consequences of coastal engineering.",
+   "title": "Chapter 4 objectives",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.1 The beach as a dynamic system",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To the casual visitor a beach is simply a pleasant strip of sand or pebbles beside the sea. To the coastal scientist it is an active, self-adjusting energy buffer: an accumulation of unconsolidated sediment extending from the upper limit of storm wave reach down to the depth at which surface waves can no longer move bed material appreciably. That seaward limit, often called the depth of closure, lies in roughly 6 to 12 metres of water on moderately exposed coasts, though during exceptional winter gales wave-induced orbital motion can disturb the seabed well beyond 20 metres. Sediment within this active envelope moves simultaneously along two orthogonal axes: cross-shore (between the upper beach and the submerged nearshore) and alongshore (parallel to the coastline). We begin with the cross-shore profile, because it records the immediate balance between incoming wave energy and the resisting sediment.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A wave-dominated sandy beach can be divided from land to sea into a sequence of morphological and hydrodynamic divisions, reflecting both the shape of the sediment surface and the state of the waves passing over it. The standard nomenclature for these divisions is set out in Figure 4.1. Readers should examine the figure carefully from left to right before proceeding, noting how the dry, storm-worked upper platform gives way across a distinct break in slope to the seaward-sloping intertidal face, and how the submerged nearshore is organised according to where waves pitch forward, dissipate as turbulent bores and interact with submerged topography.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-fig-beach-profile"
+   ],
+   "items": [
+    "Land",
+    "Sea",
+    "Mean High Water",
+    "Mean Low Water",
+    "Backshore",
+    "Berm crest",
+    "Foreshore",
+    "Swash zone",
+    "Surf zone",
+    "Breaker zone",
+    "Trough",
+    "Longshore bar"
+   ],
+   "rows": [],
+   "text": "A clean, textbook-style cross-sectional line diagram of a sandy, wave-dominated beach oriented from land on the left to open sea on the right. On the far left, a low vegetated dune edge drops onto a nearly flat, slightly landward-sloping dry sand platform above the Mean High Water line; a horizontal bracket above it is labelled \"Backshore\". At the seaward edge of this platform is a distinct convex break in slope marked by a leader line labelled \"Berm crest\". Seaward of this crest, the sandy beach face slopes smoothly downward between two dashed horizontal reference lines labelled \"Mean High Water\" and \"Mean Low Water\"; a bracket spanning this intertidal slope is labelled \"Foreshore\". Overlapping the waterline on the sloping face, where a thin sheet of water runs up and drains back, a bracket is labelled \"Swash zone\". Moving further right into shallow water where broken, foaming turbulent bores travel shoreward, a horizontal bracket is labelled \"Surf zone\". Seaward of this, directly beneath a steepening, plunging wave crest, a bracket is labelled \"Breaker zone\". Continuing right into slightly deeper water beneath an unbroken shoaling wave, the sandy seabed dips into a distinct concave depression marked with a leader line labelled \"Trough\", immediately landward of a prominent submerged rounded sand ridge marked with a leader line labelled \"Longshore bar\", beyond which the seabed slopes gently seaward. Include small directional labels \"Land\" at the upper left and \"Sea\" at the upper right. Keep all eight zone and feature labels clearly legible and arranged strictly in land-to-sea (left-to-right) order: Backshore, Berm crest, Foreshore, Swash zone, Surf zone, Breaker zone, Trough, Longshore bar.",
+   "title": "Figure 4.1. Schematic cross-sectional profile of a sandy, wave-dominated beach from land to sea.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The upper platform shown on the landward side of Figure 4.1 remains dry during ordinary fair-weather tides and is reworked chiefly by spring high waters, storm surges and onshore winds, which winnow fine dry grains landward to nourish coastal dunes. Below the break in slope, the intertidal face is swept twice daily on semi-diurnal coasts by the rising and falling tide, so its gradient adjusts rapidly to changes in wave conditions. Further seaward, shoaling waves (Chapter 3) reach a critical ratio of height to water depth—typically around 0.78 on gentle slopes—and break, converting organised orbital wave motion into intense turbulence. That turbulence suspends large quantities of bed sediment, while the shoreward-moving bores drive water up the beach face until gravity reverses the flow.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Because wave energy rarely stays constant for more than a few days at a time, the cross-sectional profile shown in Figure 4.1 is never fixed. It oscillates between two end-member states controlled primarily by incident wave steepness, H/L, where H is wave height and L is wavelength. During periods of long-period, low-steepness swell (commonly H/L < 0.025, with wave periods of 10 to 15 seconds), the shoreward surge of water up the beach face carries more sediment landward than the weaker, partly infiltrated return flow can pull back. The beach therefore accretes: the intertidal face steepens, the upper depositional platform widens seaward, and submerged offshore ridges migrate shoreward and weld onto the lower beach. Such waves are termed constructive.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Under steep, short-period storm waves (commonly H/L > 0.035, with periods of 5 to 8 seconds), the balance reverses. Waves arrive in rapid succession, so each incoming surge collides with the returning sheet of water from the preceding wave, preventing full percolation into the sand and keeping the beach face saturated. At the same time, water piled against the shore by breaking waves generates a strong near-bed seaward return flow known as undertow. Sediment is combed off the upper platform and intertidal face and carried seaward, where it settles just beyond the breaking line to build or enlarge a submerged sand ridge. Paradoxically, this storm-time erosion acts as a protective mechanism: the newly built submerged ridge trips incoming large waves further offshore, forcing them to expend much of their energy before reaching the upper beach. Once calmer swell returns, the stored sand is gradually pushed back onshore.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, although introductory accounts often refer to \"summer\" (swell) and \"winter\" (storm) profiles, the seasonal labels can be misleading. They describe mid-latitude coasts such as western Europe or California reasonably well on average, yet the profile responds to individual meteorological events rather than the calendar. A single three-day autumn depression can remove sediment accumulated over four quiet months, whereas a fortnight of anticyclonic swell in January can rebuild a prominent upper terrace. Moreover, on macrotidal coasts—where tidal range exceeds 4 metres—the zone of wave breaking migrates rapidly up and down a wide profile every six hours, smearing wave energy over a broad intertidal plain and suppressing the development of sharp submerged ridges. Where a beach is backed by a concrete seawall or promenade, the upper platform cannot retreat naturally during a storm; wave reflection off the wall then increases scour at its base and can lower the entire beach face.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "When averaged over many wave cycles and simplified to neglect submerged ridges, the submerged portion of a sandy beach profile often follows a remarkably consistent concave-upward curve, originally observed empirically by Per Bruun and given a physical basis in terms of uniform wave-energy dissipation per unit water volume by Robert Dean:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "h(x) = A \\, x^{2/3}",
+   "title": "(4.1)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Here h(x) is the water depth at an offshore distance x measured seaward from the shoreline, and A is a dimensional profile scale parameter (with units of m^{1/3}) that depends primarily on sediment grain size and settling velocity. Coarser sediments correspond to larger values of A—roughly 0.15 m^{1/3} for coarse sand compared with 0.07 m^{1/3} for fine sand—reflecting the familiar field observation that coarse beaches drop into deeper water much more steeply than fine beaches. For instance, with A = 0.12 m^{1/3}, Equation (4.1) predicts a water depth of h = 0.12 × 100^{2/3} ≈ 2.59 m at 100 metres offshore. In practice, Equation (4.1) breaks down very close to the waterline, where the theoretical slope dh/dx approaches infinity, and wherever underlying bedrock outcrops or cohesive muds prevent the seabed from adjusting freely.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Note that the phrase \"dynamic equilibrium\" in coastal geomorphology does not imply that sediment ceases to move; rather, it denotes a statistical balance in which opposing fluxes cancel when averaged over a chosen period, leaving the time-averaged morphology nearly unchanged.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.2 Wave refraction, nearshore currents and longshore drift",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Cross-shore adjustment determines whether a beach is momentarily wide or narrow, steep or flat, but over years and decades the larger-scale planform of a coastline is governed principally by sediment moving parallel to the shore. To understand why sediment travels alongshore, we must return to the shallow-water wave mechanics established in Chapter 3. As waves enter water shallower than roughly half their deep-water wavelength, their phase speed decreases with depth, approaching c = √(gh) in very shallow water. Consequently, when a train of waves approaches a straight coastline at an oblique angle, the inshore end of each crest slows down while the offshore end continues faster, causing the crest to bend—or refract—towards parallelism with the depth contours.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Refraction reduces the angle of approach considerably, yet on most open coasts it is incomplete by the time the waves break. Breakers therefore strike the coast at a small but finite acute angle, α_b, commonly between 5° and 15° to the shoreline. That residual obliquity drives two linked transport mechanisms: beach drifting on the sloping face and a shore-parallel longshore current in the shallow breaking-wave water.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-longshore-drift"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "The beach-drifting mechanism is central to longshore drift: when waves break obliquely, the incoming swash surges up the beach slope at an angle, carrying sand and pebbles both landward and along the coast, whereas the subsequent backwash drains under gravity straight down the steepest line of the slope, perpendicular to the shoreline. Because each grain is displaced slightly further along the beach during its oblique ascent than during its direct descent, repeated wave cycles move sediment in a continuous zigzag path along the shore.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Simultaneously, the alongshore component of momentum flux (radiation stress) released by obliquely breaking waves drives a steady shore-parallel current—the longshore current—flowing in the same direction as the alongshore component of wave propagation. Typical longshore currents attain velocities of 0.2 to 1.0 m s^{-1} during moderate wave conditions and can exceed 2 m s^{-1} in heavy gales. On its own, a modest current of 0.3 m s^{-1} would barely disturb medium sand on a flat bed, but inside the breaking-wave region the intense turbulence of plunging crests and passing bores repeatedly lifts grains into suspension, allowing even a gentle shore-parallel current to carry substantial volumes of sediment downdrift. Together, swash-driven beach drifting and suspended transport in the longshore current constitute littoral transport. On steep shingle beaches, where waves collapse abruptly near the waterline, beach drifting dominates; on broad, gently sloping sandy beaches, suspended transport within the longshore current typically carries the larger share of the load.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, wind and wave directions rarely remain fixed from one quadrant throughout the year. A beach may experience eastward transport during autumn and winter storms, followed by westward transport during spring and summer winds from the opposite sector. Coastal scientists therefore distinguish carefully between gross longshore transport—the sum of sediment volumes moved in both directions regardless of sign—and net longshore transport, which is the vector difference between the two directions over a year. Failing to separate the two quantities is a classic error in coastal planning, as Box 4.1 illustrates.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A straight sandy beach faces due south. Wave-gauge records and transport modelling over a ten-year period indicate an average eastward littoral transport of 1.40 × 10^5 m^3 yr^{-1} during westerly and south-westerly winds, and an average westward transport of 9.5 × 10^4 m^3 yr^{-1} during easterly and south-easterly winds. Calculate (a) the gross annual transport and (b) the net annual transport, and comment on the implication for dredging a proposed marina entrance on this coast.\n\nSolution:\n(a) The gross transport sums both opposing fluxes without regard to direction:\nQ_gross = 1.40 × 10^5 + 9.5 × 10^4 = 2.35 × 10^5 m^3 yr^{-1}.\n\n(b) Taking eastward as positive, the net transport is the algebraic difference:\nQ_net = 1.40 × 10^5 − 9.5 × 10^4 = +4.5 × 10^4 m^3 yr^{-1} (eastward).\n\nInterpretation: Although the net drift is a modest 45,000 m^3 yr^{-1} to the east, a newly dredged navigation channel cut across the nearshore can intercept sediment arriving from both directions—acting as a trap for a large fraction of the 235,000 m^3 yr^{-1} gross flux. Estimating maintenance dredging costs from the net figure alone would therefore understate the operational commitment by more than a factor of five.",
+   "title": "Box 4.1. Worked example: Gross versus net longshore transport",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Figure 4.2 summarises the plan-view geometry of oblique wave approach and nearshore alongshore circulation. Alongshore flow is not, however, the only organised current generated by breaking waves. Where breaker height varies along a beach—for example, because wave refraction focuses energy on some stretches and spreads it on others, or because gaps cut through submerged offshore ridges—water piles up to a slightly higher mean level (wave set-up) behind the larger breakers. The resulting alongshore pressure gradient drives shore-parallel feeder currents that converge at the lows in set-up and turn sharply seaward as narrow, fast-flowing rip currents. Rip currents commonly reach 0.5 to 1.5 m s^{-1}, extend tens to hundreds of metres seaward beyond the breaking line, and then disperse into a mushroom-shaped head. Besides posing a well-known hazard to swimmers, rip currents serve as a major conduit exporting suspended sand from the inner beach to the outer nearshore during storms.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A clean plan-view schematic diagram of a straight coastline oriented horizontally, with land shaded lightly at the top and sea below. Parallel curved lines representing incoming wave crests approach from the lower left and refract gently as they enter shallower water, reaching the breaking line at an acute angle marked \"Breaking angle (αb)\". A long dashed line parallel to the shore indicates the breaking line, with a bold horizontal arrow pointing left-to-right labelled \"Longshore current\". Near the water's edge, a solid horizontal line is labelled \"Shoreline\", and a separate bold summary arrow at the right side points rightward labelled \"Net transport direction\". Keep the illustration simple and uncluttered; do not add cross-sectional zone labels. Label the upper shaded region \"Land\" and the incoming wave lines \"Incoming wave crests\".",
+   "title": "Figure 4.2. Plan-view schematic of oblique wave approach, refraction and nearshore alongshore circulation.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.3 Coastal sediments, grain size and mobility",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Every coastal landform is built from whatever loose material is locally available, and the origin of that material varies markedly from region to region. Globally, rivers provide the largest single supply of clastic coastal sediment—roughly three-quarters of the total flux reaching continental margins—delivering weathered quartz, feldspar, rock fragments and clay minerals from inland catchments. Along cliffed coasts, direct marine erosion of bedrock and unconsolidated glacial deposits provides a vital local source, while on tropical and warm-temperate margins, biogenic production of calcium carbonate shells, coral debris and calcareous algae can supply almost the entire beach volume. In addition, post-glacial sea-level rise has pushed relict Pleistocene sand sheets landward across many continental shelves, feeding modern beaches from offshore. In practice, human alteration of river catchments during the past century—principally reservoir impoundment behind dams and gravel extraction from riverbeds—has sharply curtailed fluvial sediment delivery to many coasts, exposing deltas and neighbouring beaches to chronic sediment starvation.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Among the physical properties of coastal sediment—composition, grain shape, density and size—grain size exerts the strongest control over hydrodynamic behaviour. Because natural coastal sediments span more than five orders of magnitude in diameter, from microscopic clay platelets to massive boulders, a linear classification scale would be unwieldy. Coastal scientists instead rely on the geometric classification devised by Chester Wentworth in 1922, in which successive grade boundaries increase or decrease by factors of two. Table 4.1 presents the principal Wentworth classes, their subdivisions and their characteristic coastal settings.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-wentworth-sand"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Major class",
+     "Diameter range (mm)",
+     "Krumbein phi (φ) range",
+     "Subdivisions",
+     "Typical coastal setting"
+    ],
+    [
+     "Gravel",
+     "> 2",
+     "< -1",
+     "Granule (2–4 mm), pebble (4–64 mm), cobble (64–256 mm), boulder (> 256 mm)",
+     "Shingle spits, storm ridges, high-energy pocket beaches"
+    ],
+    [
+     "Sand",
+     "0.0625–2",
+     "-1 to 4",
+     "Very coarse (1–2 mm), coarse (0.5–1 mm), medium (0.25–0.5 mm), fine (0.125–0.25 mm), very fine (0.0625–0.125 mm)",
+     "Open wave-dominated beaches, coastal dunes, barrier islands"
+    ],
+    [
+     "Silt",
+     "0.0039–0.0625",
+     "4 to 8",
+     "Coarse, medium, fine and very fine silt",
+     "Sheltered estuaries, lower tidal flats, outer nearshore mud belts"
+    ],
+    [
+     "Clay",
+     "< 0.0039",
+     "> 8",
+     "Not further subdivided on standard Wentworth scale",
+     "Upper salt marshes, protected mudflats, quiet coastal lagoons"
+    ]
+   ],
+   "text": "Note: Boundaries follow a base-2 geometric progression; the exact sand–silt boundary is 1/16 mm (0.0625 mm) and the exact silt–clay boundary is 1/256 mm (0.00390625 mm).",
+   "title": "Table 4.1. Summary of the Wentworth grain-size classification for coastal sediments, with corresponding Krumbein phi (φ) values.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "For statistical analysis of beach samples, working directly with base-2 fractions is awkward, and natural grain-size distributions plotted against linear millimetre diameter are strongly skewed. In 1934 William Krumbein introduced a logarithmic transformation, the phi (φ) scale, that converts every Wentworth grade boundary into a whole integer:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\\phi = -\\log_2\\!\\left(\\frac{d}{d_0}\\right)",
+   "title": "(4.2)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "where d is the grain diameter in millimetres and d_0 = 1 mm is the reference diameter ensuring that the argument of the logarithm is dimensionless. The minus sign is a deliberate convention: it assigns positive phi values to the finer sediments that make up most sandy and muddy samples, and negative values to coarser deposits. Box 4.2 demonstrates the conversion for two contrasting beach samples.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Sieve analysis yields a median grain diameter d_50 = 0.25 mm for a sandy beach sample and d_50 = 16 mm for a neighbouring shingle ridge. Express both median diameters in phi units and state their Wentworth subdivisions.\n\nSolution:\nFor the sandy sample, d_50 = 0.25 mm = 2^{-2} mm:\nφ = −log_2(0.25 / 1) = −(−2) = +2.0 φ.\nFrom Table 4.1, 0.25 mm lies at the boundary between fine and medium sand.\n\nFor the shingle ridge, d_50 = 16 mm = 2^4 mm:\nφ = −log_2(16 / 1) = −4.0 φ.\nFrom Table 4.1, 16 mm falls squarely within the pebble subdivision.\n\nNote: On a frequency histogram plotted against φ, a well-sorted beach sample exhibits a narrow, nearly symmetrical peak (low standard deviation in φ), whereas a poorly sorted glacial deposit shows a broad, flat spread spanning many phi units.",
+   "title": "Box 4.2. Worked example: Converting grain diameter to the phi scale",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Grain size governs coastal behaviour in two fundamental ways: first through the threshold of fluid motion required to move a particle, and second through sediment permeability. Intuition might suggest that the smallest particles are always the easiest to erode, yet experimental measurements—summarised classically in the Hjulström diagram—show a pronounced minimum in critical erosion velocity near fine-to-medium sand (around 0.2 to 0.3 mm). Coarser grains resist entrainment because of their greater submerged weight and inertia. Finer cohesive muds, however, also require surprisingly high flow speeds to erode once consolidated, because electrostatic charges on platy clay minerals and sticky organic biofilms bind neighbouring particles tightly together. Once those cohesive bonds are broken and fine particles enter suspension, their settling velocities are so tiny (often less than 0.1 mm s^{-1}) that even sluggish tidal currents can transport them for kilometres before slack water permits deposition. In practice, suspended mud rarely settles as single mineral grains; in brackish estuarine water, dissolved salts compress the electrical double layer around clay particles, promoting flocculation into larger, faster-settling aggregates.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Permeability explains the striking contrast in gradient between shingle and fine sandy beaches noted earlier in Equation (4.1). When a sheet of water rushes up a coarse, highly permeable pebble beach, a large fraction of the water volume drains downward through the open pore spaces between stones. The returning surface flow is correspondingly weak, unable to drag all the pebbles back seaward, so the beach builds up to a steep equilibrium slope—commonly 8° to 15°—until the downslope component of gravity offsets the asymmetry of the water flow. On a fine sandy beach, pore spaces are tiny and remain water-filled between successive waves; almost all the water that runs up returns over the surface, producing a smooth, gentle beach face with a slope of only 1° to 3°.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.4 Erosional and depositional coastal landforms",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Over timescales of centuries to millennia, the interplay of wave attack, tidal range, rock structure and sediment supply carves out distinctive suites of landforms. Where resistant or moderately coherent rocks meet an energetic wave climate and sediment supply is limited, erosional landforms predominate. Breaking waves attack the base of rocky slopes through hydraulic action (shock pressures from impacting water and the rapid compression of air trapped inside joints and crevices), abrasion (the grinding action of entrained sand and pebbles hurled against the rock) and, on soluble limestones, chemical dissolution. Erosion concentrates in a narrow vertical band around high-water mark, excavating a wave-cut notch. As the notch deepens, the unsupported rock above loses stability and collapses along pre-existing bedding planes or fractures, causing the cliff face to retreat landward in episodic rockfalls or rotational slumps.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Behind the retreating cliff lies a gently seaward-sloping rock surface known as a shore platform (or wave-cut platform), extending across the intertidal zone and often terminating seaward in a low step. In practice, cliff retreat and platform widening are partly self-limiting. As a shore platform grows wider, incoming waves must travel further across shallow, rough rock before reaching the cliff foot, dissipating an increasing share of their energy through bed friction and breaking offshore. Unless relative sea level rises or the platform surface itself is steadily lowered by abrasion, salt weathering and biological grazing (bioerosion by limpets, urchins and boring algae), cliff recession slows markedly once platform width reaches several hundred metres. Where geology alternates along the coast between resistant and weaker strata, differential erosion leaves the tougher rocks projecting seaward as headlands while carving recessed bays into the softer beds. Wave refraction then bends incoming crests to focus energy onto the headlands and diverge it inside the bays, gradually wearing down the headlands and filling the bays with crescentic pocket beaches—a classic negative feedback that tends to straighten irregular coasts over geological time.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Where sediment is abundant and wave energy is moderate, depositional landforms dominate. Along coastlines with a strong net alongshore flux, a sudden change in shoreline orientation—such as an estuary mouth or an embayment—causes transported sediment to build out into open water as a narrow, elongated ridge attached to the land at one end: a spit. As the spit lengthens into deeper water, wave refraction bends incoming crests around its distal tip, driving sediment slightly landward and curving the end into a characteristic recurved hook; successive phases of growth often leave a series of older curved ridges stranded behind the active tip. Because the spit acts as a natural breakwater, the quiet water in its lee accumulates fine silt and clay delivered by tidal currents, colonised progressively by salt-tolerant vegetation to form tidal mudflats and salt marshes. If a spit grows entirely across the mouth of a shallow bay that lacks a strong river outflow to keep an inlet scoured, it seals the embayment as a baymouth barrier, impounding a brackish coastal lagoon behind it.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Other major depositional forms arise where wave diffraction and sea-level history organise sand on a broader scale. When an island lies close offshore, waves refract and diffract around both flanks of the island, creating a low-energy wave shadow between the island and the mainland; sediment converging from both sides accumulates in this sheltered zone until a connecting neck of sand or shingle—a tombolo—links island to shore. Along low-gradient coastal plains with ample sand and microtidal to low-mesotidal ranges (typically below 3 metres), long, narrow ridges of sand separated from the mainland by lagoons and backed by coastal dunes form barrier islands, broken at intervals by tidal inlets that exchange water with the back-barrier lagoon on each flood and ebb tide. Table 4.2 summarises these principal coastal landforms and their controlling regimes.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Landform",
+     "Primary setting",
+     "Dominant process",
+     "Typical sediment or substrate"
+    ],
+    [
+     "Cliff and shore platform",
+     "Exposed rocky or glacial-drift coasts",
+     "Hydraulic action, abrasion, mass wasting and intertidal weathering",
+     "Bedrock, glacial till or soft mudstone; thin veneer of coarse debris"
+    ],
+    [
+     "Pocket beach",
+     "Embayments between rocky headlands",
+     "Wave refraction diverging into bay; cross-shore seasonal adjustment",
+     "Locally derived sand, shell hash or pebbles"
+    ],
+    [
+     "Recurved spit",
+     "Downdrift of abrupt coastal re-entrants or estuary mouths",
+     "Net alongshore sediment transport with wave refraction around distal tip",
+     "Well-sorted sand or shingle, sheltering muds in its lee"
+    ],
+    [
+     "Tombolo",
+     "Lee of nearshore islands or sea stacks",
+     "Wave refraction and diffraction creating converging drift in wave shadow",
+     "Sand or pebble ridge linking island to mainland"
+    ],
+    [
+     "Barrier island",
+     "Low-gradient coastal plains, microtidal to low-mesotidal ranges",
+     "Onshore reworking during sea-level rise, alongshore drift and overwash",
+     "Fine to medium quartz or carbonate sand with aeolian dunes"
+    ],
+    [
+     "Mudflat and salt marsh",
+     "Sheltered estuaries, lagoons and lee of spits or barriers",
+     "Tidal slack-water settling, flocculation and vegetation trapping",
+     "Cohesive silt and clay enriched with organic matter"
+    ]
+   ],
+   "text": "",
+   "title": "Table 4.2. Principal coastal landforms, dominant formative processes and characteristic sediment regimes.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.5 Sediment cells and coastal budgets",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Because alongshore transport links adjacent stretches of beach into a continuous conveyor, no single frontage can be understood—or managed—in isolation from its neighbours. To analyse coastal systems at a regional scale, geomorphologists and coastal engineers divide coastlines into discrete functional units known as sediment cells (sometimes termed littoral cells).",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-sediment-cell"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "A sediment cell is a stretch of coastline within which sediment movement is largely self-contained, bounded by prominent natural features such as major headlands that impede alongshore transfer into neighbouring reaches. Other effective cell boundaries include deep submarine canyons cutting close to the shore and wide estuarine inlets with strong tidal currents, both of which intercept beach sediment and divert it offshore or landward rather than allowing it to pass along the open coast.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Within each cell, sediment moves through a linked sequence of sources, transport pathways, temporary stores and sinks. Sources supply new material to the active beach system—chiefly eroding cliffs, river discharge, onshore shelf transfer and biogenic shell production. Pathways carry the sediment alongshore by littoral transport or cross-shore by wave and wind action. Stores, such as active beaches, coastal dunes and spits, hold sediment temporarily while remaining available to rejoin the transport system during storms. Sinks remove sediment from the active littoral zone for long periods, either into sheltered estuarine shoals, landward-migrating dune fields, deep offshore basins or submarine canyons. Treating a cell—or a clearly defined sub-cell within it—as a control volume allows us to write a quantitative sediment budget over a time interval Δt:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\\Delta V = \\left(Q_{\\text{in}} + Q_{\\text{river}} + Q_{\\text{cliff}} + Q_{\\text{on}}\\right) - \\left(Q_{\\text{out}} + Q_{\\text{off}} + Q_{\\text{wind}} + Q_{\\text{dredge}}\\right)",
+   "title": "(4.3)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Here ΔV is the net change in sediment volume stored within the active beach system, the first bracketed group represents volumetric inputs (alongshore inflow across an open sub-cell boundary Q_in, fluvial bedload Q_river, cliff erosion Q_cliff and onshore feed Q_on), and the second group represents outputs (alongshore outflow Q_out, offshore storm loss Q_off, net landward wind-blown transfer into stabilised dunes Q_wind, and artificial removal such as aggregate dredging Q_dredge). When inputs exceed outputs, ΔV > 0 and the shoreline progrades seaward; when outputs exceed inputs, ΔV < 0 and the coast experiences chronic erosion; when ΔV ≈ 0, the cell maintains dynamic equilibrium.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, sediment cell boundaries are rarely completely watertight, and this qualification is essential when interpreting Equation (4.3). A bold rocky headland extending into 20 metres of water may completely block coarse shingle and medium sand moving along the beach face, so that Q_in and Q_out are effectively zero for bedload. Yet fine suspended silt and clay stirred up during winter gales can sweep right around the headland in strong tidal streams and settle in a neighbouring cell. Even for sand, an exceptionally large storm can occasionally push grains around a headland via submerged bypass shoals. Sediment cells are therefore best regarded as closed or nearly closed for coarse beach-grade material, and semi-closed for fine suspended sediment. Furthermore, coastal managers often subdivide major cells into operational sub-cells bounded by smaller headlands or engineering structures; while convenient administratively, sub-cell boundaries are permeable, meaning that a decision to halt cliff erosion or trap drift in one sub-cell inevitably reduces Q_in for every downdrift sub-cell in the same parent cell.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.6 Case study: The Halverton Bay sediment cell",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To see how beach profiles, grain-size sorting, alongshore transport and sediment budgets operate together on a real-world scale, consider the Halverton Bay coast—a 34-kilometre crescentic bay facing south-southwest along a temperate, storm-influenced continental margin. The bay forms a single well-defined sediment cell bounded on the west by Bracken Head, a resistant Devonian sandstone headland projecting 2.2 kilometres seaward into 18 metres of water, and on the east by Carrow Point, a steep granite promontory flanked by deep tidal scour. The coast is mesotidal, with a mean spring tidal range of 3.8 metres and a mean neap range of 1.7 metres. Prevailing swell and winter storm waves arrive predominantly from the southwest, intersecting the curving shoreline at an oblique angle that drives a persistent net eastward littoral transport across nearly the entire bay.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Sediment enters the cell primarily along its western third, where 11 kilometres of unconsolidated Pleistocene glacial till form the 12-metre-high Redscaur Cliffs. Historic ordnance surveys and modern cliff-top laser scanning show that the Redscaur Cliffs have retreated at an average rate of 0.65 m yr^{-1} over the past century, yielding roughly 85,800 m^3 yr^{-1} of eroded till. Grain-size analysis of cliff samples shows that about 44 per cent of this till consists of fine silt and clay, which is rapidly dispersed offshore in suspension and leaves the cell altogether; the remaining 56 per cent—approximately 48,000 m^3 yr^{-1}—is beach-grade sand and gravel that enters the active coastal system. Two secondary inputs supplement this supply: the River Aldmere, draining an upland catchment into the eastern end of the bay, contributes roughly 14,000 m^3 yr^{-1} of coarse bedload during winter floods, while crushed molluscan shell debris and minor onshore shelf reworking add an estimated 6,000 m^3 yr^{-1}.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Moving eastward along the bay from Bracken Head to Carrow Point reveals a textbook progression in both sediment texture and landform style. Immediately beneath Redscaur Cliffs, the beaches are narrow, steep and poorly sorted, composed of cobbles, pebbles and coarse sand freshly liberated from the till. Over the central 16 kilometres—known locally as Halverton Sands—selective sorting and abrasion progressively leave the coarsest pebbles behind while carrying medium-to-fine sand eastward, producing a wide, gently sloping sandy beach backed by a belt of vegetated foredunes that intercepts roughly 11,000 m^3 yr^{-1} of wind-blown sand. At the eastern end of the bay, the coastline turns sharply northward into the mouth of the Aldmere Estuary. Here, the eastward littoral stream projects across the estuary entrance as Tarn Spit, a 3.8-kilometre recurved sand-and-shingle spit whose sheltered northern margin supports extensive tidal mudflats and salt marsh. Accretion on the distal hooks of Tarn Spit and within the flood-tidal shoals of the estuary traps roughly 49,000 m^3 yr^{-1} of beach-grade material, while severe storms export an estimated 8,000 m^3 yr^{-1} offshore past Carrow Point. As Table 4.3 shows, prior to late-twentieth-century engineering works the cell operated very close to volumetric balance.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Budget component",
+     "Category",
+     "Estimated flux (m^3 yr^{-1})",
+     "Primary mechanism"
+    ],
+    [
+     "Redscaur Cliffs erosion (beach-grade fraction)",
+     "Input (Q_cliff)",
+     "+48,000",
+     "Wave undercutting and slumping of glacial till"
+    ],
+    [
+     "River Aldmere bedload",
+     "Input (Q_river)",
+     "+14,000",
+     "Winter flood discharge into eastern bay"
+    ],
+    [
+     "Biogenic shell and minor onshore shelf feed",
+     "Input (Q_on)",
+     "+6,000",
+     "Mollusc shell fragmentation and swell transport"
+    ],
+    [
+     "Transfer into Halverton Sands dune belt",
+     "Output (Q_wind)",
+     "-11,000",
+     "Onshore aeolian transport from dry upper beach"
+    ],
+    [
+     "Tarn Spit growth and Aldmere Estuary shoals",
+     "Output (sink)",
+     "-49,000",
+     "Eastward littoral drift and tidal inlet trapping"
+    ],
+    [
+     "Offshore storm export past Carrow Point",
+     "Output (Q_off)",
+     "-8,000",
+     "Storm undertow and tidal-stream bypassing"
+    ],
+    [
+     "Net cell balance (ΔV)",
+     "Balance",
+     "≈ 0",
+     "Long-term dynamic equilibrium (pre-1984 baseline)"
+    ]
+   ],
+   "text": "Note: Figures represent long-term averages for beach-grade sand and gravel only; roughly 38,000 m^3 yr^{-1} of fine suspended mud eroded from Redscaur Cliffs leaves the bay as wash load and is excluded from the active beach budget.",
+   "title": "Table 4.3. Estimated annual beach-grade sediment budget for the Halverton Bay sediment cell (pre-1984 baseline).",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "That balance was abruptly disturbed in 1984, when the small fishing and yachting town of Port Melvern, situated midway along Halverton Sands, extended its western stone breakwater by 180 metres into deeper water to calm wave agitation inside the harbour. The lengthened breakwater acted as a near-total barrier to the eastward littoral transport. Within a decade, a broad triangular wedge of sand had accreted against the updrift (western) face of the breakwater, advancing the shoreline seaward by nearly 70 metres and eventually threatening to spill around the breakwater tip into the navigation channel. Meanwhile, the beaches immediately east of Port Melvern—deprived of their accustomed upstream supply—lost up to 1.4 metres of vertical sand thickness, exposing underlying clay substrates during winter storms and accelerating erosion along a three-kilometre stretch of coastal dunes and roadway.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Early proposals to protect the eroding eastern frontage with rock revetments and timber groynes were rejected once a cell-wide sediment budget study demonstrated that trapping sand further east would merely displace the erosion closer to the neck of Tarn Spit, risking a breach into the Aldmere Estuary. Instead, since 2006 the local coastal authority has operated an annual sediment-bypassing scheme, pumping roughly 35,000 m^3 of sand each autumn from the over-full fillet west of Port Melvern breakwater through a buried pipeline across the harbour entrance onto the starved downdrift beach. In practice, such bypassing schemes are never a permanent \"fit-and-forget\" remedy: pumping volumes must be adjusted after unusually stormy winters, pipeline maintenance is costly, and any future proposal to armour the eroding Redscaur Cliffs further west would reduce the primary sediment source feeding the entire bay. The Halverton Bay experience illustrates a guiding principle of modern coastal management: working with the natural pathways of a sediment cell is almost always more sustainable than attempting to hold every kilometre of shoreline rigidly in place.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.7 Chapter summary",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [
+    "A beach is an active sediment buffer whose cross-sectional profile (Figure 4.1) adjusts continuously to wave steepness, tidal range and grain size, oscillating between steeper constructive profiles under long-period swell and flatter storm profiles accompanied by offshore sediment storage.",
+    "Obliquely breaking waves drive alongshore sediment transport through both beach drifting and turbulent suspension in the longshore current; practical coastal assessment requires measuring both gross and net annual transport volumes.",
+    "Coastal sediments are organised on a base-2 geometric scale (Table 4.1) and commonly analysed using the logarithmic Krumbein phi transformation; grain size strongly controls entrainment thresholds, flocculation, permeability and equilibrium beach slope.",
+    "Erosional landforms such as sea cliffs and shore platforms develop where wave attack outpaces sediment supply, whereas depositional landforms such as spits, baymouth barriers, tombolos and barrier islands form where sediment is abundant and wave energy is moderated or redirected.",
+    "Evaluating coastal change at a regional scale requires accounting for sediment sources, pathways, stores and sinks within coherent budget units, recognising that engineering interventions updrift carry predictable consequences downdrift, as demonstrated by the Halverton Bay case study."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Review questions",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "1. Examine Figure 4.1 carefully and explain how the cross-sectional geometry of a sandy beach changes during the transition from a fortnight of calm, long-period swell to a three-day autumn gale. Why does storm-induced offshore deposition partly protect the upper beach from further damage?",
+    "2. A coastal gauge study estimates northward littoral transport of 1.85 × 10^5 m^3 yr^{-1} during winter and southward transport of 1.60 × 10^5 m^3 yr^{-1} during summer. Calculate both the gross and net annual transport rates, and explain why a harbour authority could not rely on the net figure alone when planning channel maintenance.",
+    "3. Using Equation (4.2), convert grain diameters of d = 0.125 mm and d = 8 mm into Krumbein phi (φ) units, and identify their subdivisions using Table 4.1. Why does consolidated estuarine mud commonly require higher current speeds to erode than medium sand, despite its much smaller grain size?",
+    "4. Using the Bruun–Dean relation (Equation 4.1), compare the predicted water depth 150 metres offshore for a fine sandy beach (A = 0.08 m^{1/3}) and a coarse sandy beach (A = 0.15 m^{1/3}). Explain physically, in terms of sediment permeability, why coarser beaches sustain steeper slopes.",
+    "5. Returning to the Halverton Bay budget in Table 4.3, suppose a new sea wall were constructed along half the length of Redscaur Cliffs, reducing cliff-derived beach sediment by 50 per cent. Calculate the resulting annual deficit in the cell budget and discuss two likely geomorphic consequences for Halverton Sands and Tarn Spit over the following two decades."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  }
+ ]
+}

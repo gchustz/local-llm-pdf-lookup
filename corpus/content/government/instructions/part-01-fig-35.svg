@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" width="800" height="720">
+<defs>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffefa"/><stop offset="1" stop-color="#f5f6f3"/></linearGradient>
+<linearGradient id="decision" x1="0" y1="0" x2="0.25" y2="1"><stop stop-color="#fffdf4"/><stop offset="1" stop-color="#f1e7cc"/></linearGradient>
+<linearGradient id="neutral" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#e0e7e8"/></linearGradient>
+<linearGradient id="green" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#bce6c5"/><stop offset="1" stop-color="#78c496"/></linearGradient>
+<linearGradient id="blue" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b9ddf6"/><stop offset="1" stop-color="#78b6e4"/></linearGradient>
+</defs>
+<rect width="800" height="720" fill="url(#paper)"/>
+<g fill="#25343b" opacity="0.12">
+<ellipse cx="402" cy="52" rx="101" ry="32"/>
+<path d="M402 122 611 204 402 286 193 204Z"/>
+<path d="M402 340 559 405 402 470 245 405Z"/>
+<rect x="266" y="521" width="272" height="58" rx="4"/>
+<rect x="40" y="642" width="248" height="64" rx="9"/>
+<rect x="516" y="642" width="248" height="64" rx="9"/>
+</g>
+<g fill="none" stroke="#202d34" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M400 80V105"/>
+<path d="M609 200H710V623"/>
+<path d="M400 282V322"/>
+<path d="M243 401H90V623"/>
+<path d="M400 466V503"/>
+<path d="M400 575V601H234V623M400 601H566V623"/>
+</g>
+<g fill="#202d34">
+<path d="M392 101H408L400 118Z"/>
+<path d="M392 319H408L400 336Z"/>
+<path d="M392 500H408L400 517Z"/>
+<path d="M82 620H98L90 638Z"/>
+<path d="M226 620H242L234 638Z"/>
+<path d="M558 620H574L566 638Z"/>
+<path d="M702 620H718L710 638Z"/>
+<circle cx="400" cy="601" r="4.3"/>
+</g>
+<g stroke="#202d34" stroke-width="3" stroke-linejoin="round">
+<ellipse cx="400" cy="48" rx="101" ry="32" fill="url(#neutral)"/>
+<path d="M400 118 609 200 400 282 191 200Z" fill="url(#decision)"/>
+<path d="M400 336 557 401 400 466 243 401Z" fill="url(#decision)"/>
+<rect x="264" y="517" width="272" height="58" rx="4" fill="url(#neutral)"/>
+<rect x="38" y="638" width="248" height="64" rx="9" fill="url(#green)"/>
+<rect x="514" y="638" width="248" height="64" rx="9" fill="url(#blue)"/>
+</g>
+<g fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" opacity="0.85">
+<path d="M308 44C318 14 481 14 492 44"/>
+<path d="M207 200 400 124 593 200M258 401 400 342 542 401"/>
+<path d="M270 569V523H530"/>
+<path d="M44 691V648Q44 644 49 644H275M520 691V648Q520 644 525 644H751"/>
+</g>
+<g font-family="sans-serif" text-anchor="middle" fill="#17262d">
+<g font-weight="bold" font-size="22">
+<text x="400" y="56">Start here</text>
+<text x="400" y="207" font-size="20">Turnover Cr 55,000 or less?</text>
+<text x="400" y="408" font-size="21">Any employees?</text>
+<text x="400" y="553" font-size="20">Count your employees</text>
+</g>
+<g font-size="19" font-weight="bold">
+<text x="649" y="186">No</text>
+<text x="433" y="313">Yes</text>
+<text x="205" y="387">No</text>
+<text x="433" y="496">Yes</text>
+<text x="317" y="626">1 or 2</text>
+<text x="483" y="626">3 or more</text>
+</g>
+<g font-size="25" font-weight="bold">
+<text x="162" y="679">File IR-3S</text>
+<text x="638" y="679">File IR-3</text>
+</g>
+</g>
+</svg>

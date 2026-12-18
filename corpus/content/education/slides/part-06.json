@@ -1,0 +1,235 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Useful constants",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Data sheet, part 1 of 2. This sheet is supplied in the exam. Do not memorise it; do learn what each symbol means and which units go with it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Constants for OCN 1140",
+   "text": "Values are rounded for exam use. Keep your units in every line of working.",
+   "items": [],
+   "rows": [
+    [
+     "Quantity",
+     "Symbol",
+     "Value",
+     "Unit"
+    ],
+    [
+     "Gravitational acceleration at the Earth's surface",
+     "g",
+     "9.81",
+     "m/s²"
+    ],
+    [
+     "Density of seawater",
+     "ρ",
+     "1025",
+     "kg/m³"
+    ],
+    [
+     "Mean radius of the Earth",
+     "R",
+     "6371",
+     "km"
+    ],
+    [
+     "Mean Earth–Moon distance",
+     "d",
+     "384 400",
+     "km"
+    ],
+    [
+     "Length of a lunar day (Moon crosses the same meridian twice)",
+     "",
+     "24 h 50 min",
+     "time"
+    ],
+    [
+     "Period of the main lunar semidiurnal tide",
+     "T",
+     "12 h 25 min",
+     "time"
+    ],
+    [
+     "Seconds in one hour",
+     "",
+     "3600",
+     "s"
+    ]
+   ],
+   "facts": [
+    "sl-constants-g",
+    "sl-constants-rho"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Before you use a constant",
+   "text": "",
+   "items": [
+    "Convert km to m before putting numbers into a formula.",
+    "Convert hours to seconds. Waves are in seconds, tides are in hours.",
+    "Write the unit after every number, every time.",
+    "Round only at the end. Two or three significant figures is plenty."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Exam tip",
+   "text": "If your answer for a wave speed comes out in the thousands of metres per second, you have almost certainly used kilometres or minutes somewhere. Stop and check.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Unit check",
+   "text": "A simple cartoon of a surfer holding a clipboard and frowning at a number written on it, with a tiny wave behind him and a tall wave in a thought bubble. A ruler and a stopwatch float beside him. Light, friendly line style, two colours.",
+   "items": [
+    "Check your units!",
+    "m",
+    "s",
+    "km?"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Formula sheet",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Data sheet, part 2 of 2. Three relations cover every wave calculation in this course. Each one is only valid under the conditions given beside it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Wave formulas",
+   "text": "All lengths in metres, all times in seconds, all speeds in metres per second.",
+   "items": [],
+   "rows": [
+    [
+     "Formula",
+     "Use it for",
+     "Condition"
+    ],
+    [
+     "c = √(gh)",
+     "Speed of a shallow-water wave, including a tsunami and the tide wave",
+     "Water depth much less than wavelength"
+    ],
+    [
+     "L = gT²/2π",
+     "Wavelength from period",
+     "Deep water only"
+    ],
+    [
+     "c = L/T",
+     "Speed from wavelength and period",
+     "Any wave"
+    ]
+   ],
+   "facts": [
+    "sl-formula-sheet"
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Symbols",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "Symbol",
+     "Meaning",
+     "Unit"
+    ],
+    [
+     "c",
+     "Wave speed (phase speed)",
+     "m/s"
+    ],
+    [
+     "g",
+     "Gravitational acceleration",
+     "m/s²"
+    ],
+    [
+     "h",
+     "Water depth",
+     "m"
+    ],
+    [
+     "L",
+     "Wavelength, crest to crest",
+     "m"
+    ],
+    [
+     "T",
+     "Wave period, time between crests",
+     "s"
+    ],
+    [
+     "ρ",
+     "Density",
+     "kg/m³"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "Working order for a typical question",
+   "text": "",
+   "items": [
+    "Write down what you are given and what you want.",
+    "Pick the formula whose condition matches the water depth.",
+    "Rearrange first, then substitute.",
+    "Calculate, then state the answer with its unit.",
+    "Ask: does this number make sense for an ocean wave?"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Reminder",
+   "text": "The sheet gives you the tools, not the judgement. Deciding whether a wave is in deep or shallow water is your job, and it is worth marks. Bring a calculator with a square-root key. Phones are not allowed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Questions on this sheet go to the Week 8 drop-in session, or to the course forum. Good luck!",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

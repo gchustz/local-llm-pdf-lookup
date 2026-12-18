@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" width="800" height="620">
+  <rect width="800" height="620" fill="#ffffff"/>
+  <g fill="none" stroke="#15191c" stroke-width="1.8" stroke-linecap="square">
+    <path d="M110 40V520H786"/>
+    <path d="M102 40H110 M102 160H110 M102 280H110 M102 400H110 M102 520H110"/>
+    <path d="M194 520V527 M362 520V527 M530 520V527 M698 520V527"/>
+  </g>
+  <path d="M110 400H786" fill="none" stroke="#515b62" stroke-width="1.4" stroke-dasharray="7 5"/>
+  <g stroke="#303b44" stroke-width="1.2" stroke-linejoin="miter">
+    <rect x="144" y="154" width="100" height="246" fill="#40515f"/>
+    <rect x="312" y="196" width="100" height="204" fill="#687985"/>
+    <rect x="480" y="286" width="100" height="114" fill="#a3afb8"/>
+    <rect x="648" y="400" width="100" height="36" fill="#e5e9ec"/>
+  </g>
+  <g fill="none" stroke="#7b8993" stroke-width="1.35">
+    <path d="M648 408L656 400 M648 416L664 400 M648 424L672 400 M648 432L680 400 M652 436L688 400 M660 436L696 400 M668 436L704 400 M676 436L712 400 M684 436L720 400 M692 436L728 400 M700 436L736 400 M708 436L744 400 M716 436L748 404 M724 436L748 412 M732 436L748 420 M740 436L748 428"/>
+  </g>
+  <rect x="648" y="400" width="100" height="36" fill="none" stroke="#303b44" stroke-width="1.2"/>
+  <g fill="none" stroke="#101416" stroke-width="2.2" stroke-linecap="square">
+    <path d="M194 118V190 M182 118H206 M182 190H206"/>
+    <path d="M362 166V226 M350 166H374 M350 226H374"/>
+    <path d="M530 256V316 M518 256H542 M518 316H542"/>
+    <path d="M698 412V460 M686 412H710 M686 460H710"/>
+  </g>
+  <g font-family="sans-serif" fill="#14191d">
+    <g font-size="19" text-anchor="end">
+      <text x="92" y="47">+60</text>
+      <text x="92" y="167">+40</text>
+      <text x="92" y="287">+20</text>
+      <text x="92" y="407">0</text>
+      <text x="92" y="527">−20</text>
+    </g>
+    <g font-size="22" font-weight="bold" text-anchor="middle">
+      <text x="194" y="104">+41%</text>
+      <text x="362" y="152">+34%</text>
+      <text x="530" y="242">+19%</text>
+      <text x="698" y="488">−6%</text>
+    </g>
+    <g font-size="17" text-anchor="middle">
+      <text x="194" y="552">Corrach Fell</text>
+      <text x="362" y="552">Tarnbeck Rigg</text>
+      <text x="530" y="552">Glenvannoch Bank</text>
+      <text x="698" y="552">Ostergaard Heath</text>
+    </g>
+    <g font-size="22" text-anchor="middle">
+      <text transform="translate(30 280) rotate(-90)">Subsoil priming effect (%)</text>
+      <text x="448" y="599">Experimental site</text>
+    </g>
+  </g>
+</svg>

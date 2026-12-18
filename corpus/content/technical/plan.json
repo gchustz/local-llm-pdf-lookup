@@ -1,0 +1,710 @@
+{
+ "summary": "A fictional workshop library for a field technician. It holds six PDFs: a Halvorsen HSR-22 rotary screw compressor service manual, a Korvane T350 light truck brake and chassis guide, a pack of Korvane service bulletins that amend that guide, a Mettrix PX-416 pressure sensor datasheet, a Talvik BL-1840 bench lathe operator manual, and a Ferrow Electrical wiring diagram pack for the same workshop. The documents refer to each other: the wiring pack connects the PX-416 sensor to the compressor controller, and the bulletins change values in the truck guide. The required features are placed as follows. Bulletin SB-T350-22-04 raises the caliper bracket bolt torque from 115 to 128 N·m. E07 means phase fault on the compressor but chuck guard open on the lathe. The wiring colours appear only in the drawings. The truck torque table runs over three pages with its header on the first page only. The compressor troubleshooting tree is drawn as a flowchart. There are 48 facts, and 13 of them can be seen only in figures.",
+ "docs": [
+  {
+   "id": "compressor",
+   "title": "HSR-22 Rotary Screw Compressor – Service Manual (Rev. 4)",
+   "author": "Halvorsen Airtech AB, Technical Documentation Department",
+   "date": "2023-03-14",
+   "synopsis": "A formal, numbered service manual in Scandinavian style for the 22 kW HSR-22 oil-injected rotary screw compressor with the HC-3 controller. It uses boxed WARNING/CAUTION notices and numbered paragraphs (e.g. 4.2.3), and its specifications are in SI units. It covers safety, specifications, controller fault codes, the maintenance schedule, a flowchart-based troubleshooting section and airend/drive service.",
+   "sections": [
+    {
+     "title": "1. Safety and Identification",
+     "brief": "Pages 1–3. Cover with the model name, a nameplate illustration with serial number format HSR22-YYNNNNN, and boxed general warnings about stored pressure, hot oil and automatic restart. State the blowdown rule in a WARNING box: after stopping, wait at least 5 minutes and confirm that the sump gauge reads 0 bar before opening the oil fill plug or any pressurised component.",
+     "pages": 3,
+     "facts": [
+      "compressor-blowdown-rule"
+     ]
+    },
+    {
+     "title": "2. Technical Specifications",
+     "brief": "Pages 4–7. A main specification table: model HSR-22, motor 22 kW 400 V 3~ 50 Hz, maximum working pressure 10 bar, free air delivery 3.6 m³/min at 7.5 bar, oil capacity 14 L of Halvorsen AirLube S46, ambient range 2–45 °C, noise 68 dB(A). Add a dimension drawing (1650 x 900 x 1250 mm, 620 kg) and a short paragraph on the pressure transducer input (4–20 mA, 0–16 bar range sensor expected on AI1).",
+     "pages": 4,
+     "facts": [
+      "compressor-model-rating",
+      "compressor-oil-capacity"
+     ]
+    },
+    {
+     "title": "3. HC-3 Controller and Fault Codes",
+     "brief": "Pages 8–12. Describe the HC-3 display, its keys and the menus. Give a fault code table with columns Code / Meaning / Action / Reset type. Include E01 emergency stop, E04 motor overload, E07 phase sequence error or phase loss on the 400 V supply (trip, swap two phases at the main isolator only if it is a new installation), E09 pressure sensor signal out of range (<3.8 or >20.5 mA), and E12 discharge temperature above 110 °C (trip; check oil level and cooler). Note that a warning W12 appears at 103 °C. Keep the tone terse and procedural.",
+     "pages": 5,
+     "facts": [
+      "compressor-e07-phase",
+      "compressor-e12-discharge-temp"
+     ]
+    },
+    {
+     "title": "4. Maintenance Schedule and Lubrication",
+     "brief": "Pages 13–18. A maintenance schedule table with columns for interval (daily, 500 h, 2000 h, 4000 h/12 months, 8000 h) and task. Oil and oil filter change at 4000 h or 12 months, whichever comes first, using filter HA-OF-118. Add a text procedure for the separator element: replace part HA-SEP-220 when the separator differential pressure shown in the controller menu exceeds 1.0 bar, or every 4000 h. Include an oil level sight glass illustration.",
+     "pages": 6,
+     "facts": [
+      "compressor-oil-change-interval",
+      "compressor-separator-dp"
+     ]
+    },
+    {
+     "title": "5. Troubleshooting",
+     "brief": "Pages 19–23. A one-page intro, then a full-page flowchart titled 'Fig. 5-1 Compressor does not build pressure'. Its decision boxes contain values that do not appear in the body text. The first box asks: line pressure below 5 bar after 60 s loaded? If yes, measure 24 V DC across inlet valve solenoid Y1 at terminal X1:14. If there is no voltage, check fuse F3; if there is voltage but no movement, replace the coil. A second branch asks: is sump pressure above 4 bar while line pressure is low? If yes, replace minimum pressure valve kit HA-MPV-4. Finish with a symptom/cause/remedy table for noise, oil carry-over and frequent cycling.",
+     "pages": 5,
+     "facts": [
+      "compressor-flowchart-inlet-solenoid",
+      "compressor-flowchart-mpv"
+     ]
+    },
+    {
+     "title": "6. Airend and Drive Service",
+     "brief": "Pages 24–30. Belt removal and tensioning, illustrated by Fig. 6-2. That figure alone shows the tension check: 6 mm deflection at mid-span under a 45 N force, and the body text only says 'tension as shown in Fig. 6-2'. Airend removal is covered in text: the four M12 airend mounting bolts are torqued to 85 N·m in a cross pattern. Include an exploded view of the drive and a parts list.",
+     "pages": 7,
+     "facts": [
+      "compressor-belt-tension",
+      "compressor-airend-bolt-torque"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "truck-brakes",
+   "title": "Korvane T350 Light Truck – Chassis and Brake Repair Guide",
+   "author": "R. Okonkwo-Lind, Korvane Motor Works Service Training Centre",
+   "date": "2021-08-02",
+   "synopsis": "A friendly, step-by-step dealer training guide written in the second person ('you will need…'). It covers the Korvane T350 (3,500 kg GVW) front disc brakes, rear drum brakes, hydraulics and chassis fasteners, and ends with a consolidated fastener torque table that runs over three pages.",
+   "sections": [
+    {
+     "title": "Vehicle Overview and Safe Lifting",
+     "brief": "Pages 1–2. Introduce the Korvane T350 light truck (GVW 3,500 kg, front disc/rear drum, ABS) and general safety. Include a figure of the underside with arrows at the lifting points: the front crossmember centre pad and the rear axle tubes just outside the spring seats, with a red X on the differential housing. The text only says 'use the lift points shown'.",
+     "pages": 2,
+     "facts": [
+      "truck-model-gvw",
+      "truck-lift-points"
+     ]
+    },
+    {
+     "title": "Front Disc Brakes",
+     "brief": "Pages 3–8. Pad and rotor replacement written as friendly numbered steps. State the rotor nominal thickness of 26.0 mm and the minimum thickness of 24.0 mm (also stamped on the rotor hat), and the pad lining minimum of 3.0 mm. When torques are mentioned, refer the reader to the table at the end; do not repeat the values here.",
+     "pages": 6,
+     "facts": [
+      "truck-rotor-min-thickness",
+      "truck-pad-min"
+     ]
+    },
+    {
+     "title": "Rear Drum Brakes",
+     "brief": "Pages 9–13. Shoe replacement and adjustment. Include a figure of the star-wheel adjuster. Its labels show that the left-side adjuster has a left-hand thread and that you rotate it upward with a brake spoon to expand the shoes. The text does not state the thread direction.",
+     "pages": 5,
+     "facts": [
+      "truck-shoe-adjuster"
+     ]
+    },
+    {
+     "title": "Hydraulics and Bleeding",
+     "brief": "Pages 14–17. State the brake fluid specification: DOT 4, system capacity approx. 1.0 L, and replace every 2 years. A chassis outline figure numbers the bleeding order with circled digits: 1 right rear, 2 left rear, 3 right front, 4 left front. The text only says 'bleed in the order shown'. Mention that the ABS modulator does not normally need bleeding.",
+     "pages": 4,
+     "facts": [
+      "truck-brake-fluid-spec",
+      "truck-bleed-sequence"
+     ]
+    },
+    {
+     "title": "Chassis and Suspension",
+     "brief": "Pages 18–21. Leaf spring, shock absorber and front hub service in prose. Refer to the torque table for all values and give no numbers here.",
+     "pages": 4,
+     "facts": []
+    },
+    {
+     "title": "Fastener Torque Specifications",
+     "brief": "Pages 22–24. A single table with columns Item / Thread / Torque N·m / Notes. The header row and title appear on p.22 only; pp.23 and 24 continue the rows with no header and no 'continued' label. P.22 holds brake items, including caliper guide pins M10 at 32 N·m. P.23 holds the caliper bracket bolts M14 at 115 N·m, the front hub nut at 250 N·m (stake after tightening) and more rows. P.24 holds wheel nuts M14x1.5 at 140 N·m (all wheels), rear spring U-bolts M14 at 95 N·m (tighten diagonally) and other chassis rows.",
+     "pages": 3,
+     "facts": [
+      "truck-caliper-guide-pin-torque",
+      "truck-caliper-bracket-torque",
+      "truck-hub-nut-torque",
+      "truck-wheel-nut-torque",
+      "truck-ubolt-torque"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "truck-bulletins",
+   "title": "Korvane T350 Service Bulletins – Brake System (Compiled Pack)",
+   "author": "Korvane Motor Works Field Quality Group",
+   "date": "2024-02-20",
+   "synopsis": "Three short, terse bulletins compiled into one PDF. Each starts with a boxed header form (bulletin no., date, models, production range, labour time) and then gives the change in clipped imperative language. Together they amend the 2021 brake guide.",
+   "sections": [
+    {
+     "title": "SB-T350-22-04 Front Caliper Bracket Bolt Torque Revision",
+     "brief": "Pages 1–2. The header form, dated 2022-09-12, applies to T350 vehicles built 2019-03 through 2022-06 (production range field). The body says the caliper bracket bolt torque is revised from 115 N·m to 128 N·m, and that the bolts are now single-use with pre-applied threadlocker and must be replaced whenever removed. A small parts table lists the new bolt part number KMW-40218-B (qty 4 per vehicle).",
+     "pages": 2,
+     "facts": [
+      "bulletin-applicability-22-04",
+      "bulletin-caliper-bracket-torque",
+      "bulletin-caliper-bolt-part"
+     ]
+    },
+    {
+     "title": "SB-T350-23-11 Brake Fluid Specification Change",
+     "brief": "Pages 3–4. The header form is dated 2023-11-06. DOT 4 LV (low viscosity) fluid is now required in place of standard DOT 4 to improve ABS performance at low temperature. Capacity is unchanged at approx. 1.0 L. Do not mix with standard DOT 4: flush completely. The bleed sequence is unchanged.",
+     "pages": 2,
+     "facts": [
+      "bulletin-fluid-dot4lv"
+     ]
+    },
+    {
+     "title": "SB-T350-24-02 Wheel Nut Torque – Alloy Wheels",
+     "brief": "Pages 5–6. The header form is dated 2024-02-05. For vehicles fitted with optional alloy wheels, wheel nut torque is 150 N·m (not 140 N·m), and nuts must be re-torqued after 50–100 km. Steel wheels remain at 140 N·m. Include a tightening star-pattern diagram.",
+     "pages": 2,
+     "facts": [
+      "bulletin-wheel-nut-alloy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sensor",
+   "title": "Mettrix PX-416 Industrial Pressure Transmitter – Datasheet",
+   "author": "Mettrix Sensortechnik GmbH",
+   "date": "2022-05-09",
+   "synopsis": "A dense, spec-sheet style datasheet with short fragments rather than sentences. It covers the ordering code, electrical and performance specifications, a dimension drawing with the M12 pinout, and brief installation notes for the PX-416 stainless pressure transmitter.",
+   "sections": [
+    {
+     "title": "Overview and Ordering Code",
+     "brief": "Pages 1–2. Product photo, feature bullets and an ordering-code breakdown table. Worked example: PX-416-016-G-A4 means 0–16 bar gauge, G1/4 male port, 4–20 mA 2-wire output. Other ranges are 0–6, 0–10, 0–25 and 0–40 bar.",
+     "pages": 2,
+     "facts": [
+      "sensor-ordering-code"
+     ]
+    },
+    {
+     "title": "Electrical and Performance Specifications",
+     "brief": "Pages 3–5. Specification tables. Accuracy ±0.25 % FS BFSL. Supply voltage 10–30 V DC for the 4–20 mA version. Max load resistance (Vs − 10 V)/0.02 A. Response time <2 ms. Overpressure: proof 2 x FS and burst 4 x FS for ranges up to 40 bar. Operating temperature −25 to +85 °C, IP67.",
+     "pages": 3,
+     "facts": [
+      "sensor-accuracy",
+      "sensor-supply-voltage",
+      "sensor-overpressure"
+     ]
+    },
+    {
+     "title": "Mechanical Drawing and Pinout",
+     "brief": "Pages 6–7. A dimension drawing whose dimension lines show a 27 mm hex across flats and an overall length of 62 mm; these appear nowhere in the text. A pinout figure of the M12 A-coded 4-pin connector, viewed from the sensor side, labels pin 1 +Vs (brown), pin 2 Iout (white), and pins 3 and 4 n.c. There is no pin table in the text.",
+     "pages": 2,
+     "facts": [
+      "sensor-wrench-size",
+      "sensor-pinout"
+     ]
+    },
+    {
+     "title": "Installation Notes",
+     "brief": "Page 8. Brief notes: maximum tightening torque on the G1/4 port is 25 N·m, applied to the hex only and never to the housing. Use a bonded seal. Connect the shield at one end only.",
+     "pages": 1,
+     "facts": [
+      "sensor-install-torque"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lathe",
+   "title": "Talvik BL-1840 Bench Lathe – Operator's Manual",
+   "author": "Talvik Tools Oy (English translation)",
+   "date": "2020-11-23",
+   "synopsis": "An operator manual translated from Finnish, with slightly stilted English ('Please to ensure the guard is closed'). It covers safety, setup and specifications, operation including threading, an error code list for the digital speed controller, and routine maintenance of the 180 x 400 mm variable-speed bench lathe.",
+   "sections": [
+    {
+     "title": "Safety and Controls",
+     "brief": "Pages 1–4. Safety rules in translated style. Include a labelled control panel figure that shows the red mushroom emergency stop at the lower right, the FWD/REV switch at the upper left, the speed knob in the centre and the RESET key beside the display. The text names the controls but does not give their positions.",
+     "pages": 4,
+     "facts": [
+      "lathe-control-panel"
+     ]
+    },
+    {
+     "title": "Setup and Specifications",
+     "brief": "Pages 5–8. Unpacking, levelling and a specification table: swing over bed 180 mm, distance between centres 400 mm, spindle bore 21 mm, MT3 spindle taper, speed 50–2500 rpm in two belt ranges (low 50–1100, high 100–2500), 600 W brushless DC motor, 230 V single phase, maximum tool shank 10 mm.",
+     "pages": 4,
+     "facts": [
+      "lathe-swing-centres",
+      "lathe-spindle-speed"
+     ]
+    },
+    {
+     "title": "Operation and Threading",
+     "brief": "Pages 9–13. Turning, facing and threading. Include a change-gear chart figure (Fig. 12) showing that a metric 1.25 mm pitch needs gears A=30, B=60 and C=40, along with other pitches. The text only says 'select gears from Fig. 12'.",
+     "pages": 5,
+     "facts": [
+      "lathe-change-gear-1-25"
+     ]
+    },
+    {
+     "title": "Error Codes",
+     "brief": "Pages 14–17. An error code table with columns Code / Description / Remedy. E01 undervoltage. E03 spindle motor overcurrent: reduce the cut depth and wait 30 s. E05 controller overtemperature. E07 chuck guard open (guard interlock switch SQ1). E11 spindle speed sensor signal lost. Text below the table: after E07, close the guard and hold RESET for 2 seconds; switching the power off is not necessary.",
+     "pages": 4,
+     "facts": [
+      "lathe-e07-guard",
+      "lathe-e03-overcurrent",
+      "lathe-e07-reset-rule"
+     ]
+    },
+    {
+     "title": "Maintenance",
+     "brief": "Pages 18–20. Daily oiling of ways and oil points with ISO VG 68 way oil. Gib adjustment in text: adjust the cross-slide gib screws until backlash is no more than 0.05 mm, then lock the nuts. Belt change and a lubrication chart.",
+     "pages": 3,
+     "facts": [
+      "lathe-gib-backlash"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wiring",
+   "title": "Workshop Wiring Diagram Pack – Compressor, Sensor Loop and Lathe Supply",
+   "author": "Dana Ferrow, Ferrow Electrical Services Ltd",
+   "date": "2024-06-03",
+   "synopsis": "An installer's drawing pack for this workshop. It is mostly drawings, with sparse engineering notes in capitals. It shows the 400 V supply to the HSR-22 compressor, the PX-416 sensor loop into the HC-3 controller and the lathe's single-phase supply and e-stop. Every wire colour appears only inside the drawings; the notes refer to terminal numbers alone.",
+   "sections": [
+    {
+     "title": "Index, Legend and Title Block",
+     "brief": "Page 1. Drawing index, symbol legend and a title block form giving drawing number FES-2024-117 Rev C, drawn by D. Ferrow, checked by M. Akhtar, dated 2024-06-03. The legend explains symbols only and does not mention colours.",
+     "pages": 1,
+     "facts": [
+      "wiring-drawing-number"
+     ]
+    },
+    {
+     "title": "Compressor Power and Control",
+     "brief": "Pages 2–4. A drawing of the 400 V supply from distribution board DB2 to the compressor isolator Q1. Wire colours are drawn only on the image: L1 brown, L2 black, L3 grey, PE green/yellow. Notes in text: supply cable 5G16 mm² Cu, main fuses 63 A aM at DB2. Correct phase rotation is required, otherwise the controller trips on E07.",
+     "pages": 3,
+     "facts": [
+      "wiring-compressor-supply-colours",
+      "wiring-compressor-fuse"
+     ]
+    },
+    {
+     "title": "Sensor Loop to HC-3 Controller",
+     "brief": "Pages 5–6. A drawing of the PX-416 sensor M12 cable to controller terminal strip X2. The image alone shows brown to X2:5 (+24 V DC) and white to X2:6 (AI1), with the shield bonded to PE at the panel end only. Text note: 2-wire 4–20 mA loop powered from the controller, and a signal below 3.8 mA triggers E09.",
+     "pages": 2,
+     "facts": [
+      "wiring-sensor-loop-colours"
+     ]
+    },
+    {
+     "title": "Lathe Supply and Emergency Stop",
+     "brief": "Pages 7–8. A drawing of the 230 V lathe supply and the external wall-mounted e-stop added in series with the lathe's internal e-stop. In the image only: the e-stop loop is wired in two red cores to lathe terminals 11 and 12, with the supply in brown/blue/green-yellow. The text notes give the 16 A Type C MCB.",
+     "pages": 2,
+     "facts": [
+      "wiring-lathe-estop-colours"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "compressor-blowdown-rule",
+   "doc": "compressor",
+   "statement": "After stopping the HSR-22, wait at least 5 minutes and confirm that the sump gauge reads 0 bar before opening the oil fill plug.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "compressor-model-rating",
+   "doc": "compressor",
+   "statement": "HSR-22: 22 kW, 400 V 3~ 50 Hz, max working pressure 10 bar, free air delivery 3.6 m³/min at 7.5 bar.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "compressor-oil-capacity",
+   "doc": "compressor",
+   "statement": "The HSR-22 holds 14 L of Halvorsen AirLube S46 compressor oil.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "compressor-e07-phase",
+   "doc": "compressor",
+   "statement": "On the HSR-22 HC-3 controller, fault E07 means a phase sequence error or phase loss on the 400 V supply (trip).",
+   "where": "table",
+   "conflicts_with": [
+    "lathe-e07-guard"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "compressor-e12-discharge-temp",
+   "doc": "compressor",
+   "statement": "HC-3 fault E12 trips the compressor when discharge temperature exceeds 110 °C; warning W12 appears at 103 °C.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "compressor-oil-change-interval",
+   "doc": "compressor",
+   "statement": "Change the compressor oil and oil filter HA-OF-118 every 4000 h or 12 months, whichever comes first.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "compressor-separator-dp",
+   "doc": "compressor",
+   "statement": "Replace separator element HA-SEP-220 when separator differential pressure exceeds 1.0 bar, or every 4000 h.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "compressor-flowchart-inlet-solenoid",
+   "doc": "compressor",
+   "statement": "Flowchart Fig. 5-1: if line pressure stays below 5 bar after 60 s loaded, check for 24 V DC at inlet valve solenoid Y1, terminal X1:14. With no voltage check fuse F3; with voltage but no movement replace the coil.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "compressor-flowchart-mpv",
+   "doc": "compressor",
+   "statement": "Flowchart Fig. 5-1: if sump pressure is above 4 bar but line pressure is low, replace minimum pressure valve kit HA-MPV-4.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "compressor-belt-tension",
+   "doc": "compressor",
+   "statement": "Fig. 6-2: correct drive belt tension is 6 mm deflection at mid-span under a 45 N force.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "compressor-airend-bolt-torque",
+   "doc": "compressor",
+   "statement": "The four M12 airend mounting bolts are torqued to 85 N·m in a cross pattern.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "truck-model-gvw",
+   "doc": "truck-brakes",
+   "statement": "The Korvane T350 light truck has a 3,500 kg GVW, front disc and rear drum brakes, and ABS.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "truck-lift-points",
+   "doc": "truck-brakes",
+   "statement": "Underside figure: lift the T350 at the front crossmember centre pad and the rear axle tubes just outside the spring seats, never at the differential housing.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "truck-rotor-min-thickness",
+   "doc": "truck-brakes",
+   "statement": "T350 front rotor: nominal thickness 26.0 mm, minimum thickness 24.0 mm.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "truck-pad-min",
+   "doc": "truck-brakes",
+   "statement": "Replace T350 front pads when the lining is below 3.0 mm.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "truck-shoe-adjuster",
+   "doc": "truck-brakes",
+   "statement": "Star-wheel figure: the left-side rear brake adjuster has a left-hand thread and is rotated upward with a brake spoon to expand the shoes.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "truck-brake-fluid-spec",
+   "doc": "truck-brakes",
+   "statement": "The 2021 guide specifies DOT 4 brake fluid, system capacity approx. 1.0 L, replaced every 2 years.",
+   "where": "text",
+   "conflicts_with": [
+    "bulletin-fluid-dot4lv"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "truck-bleed-sequence",
+   "doc": "truck-brakes",
+   "statement": "Chassis figure: bleed the T350 brakes in the order right rear, left rear, right front, left front.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "truck-caliper-guide-pin-torque",
+   "doc": "truck-brakes",
+   "statement": "Torque table p.22: caliper guide pins M10 are torqued to 32 N·m.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "truck-caliper-bracket-torque",
+   "doc": "truck-brakes",
+   "statement": "Torque table p.23 (no header row): caliper bracket bolts M14 are torqued to 115 N·m.",
+   "where": "table",
+   "conflicts_with": [
+    "bulletin-caliper-bracket-torque"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "truck-hub-nut-torque",
+   "doc": "truck-brakes",
+   "statement": "Torque table p.23 (no header row): the front hub nut is torqued to 250 N·m and then staked.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "truck-wheel-nut-torque",
+   "doc": "truck-brakes",
+   "statement": "Torque table p.24 (no header row): wheel nuts M14x1.5 are torqued to 140 N·m on all wheels.",
+   "where": "table",
+   "conflicts_with": [
+    "bulletin-wheel-nut-alloy"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "truck-ubolt-torque",
+   "doc": "truck-brakes",
+   "statement": "Torque table p.24 (no header row): rear spring U-bolts M14 are torqued to 95 N·m, tightened diagonally.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "bulletin-applicability-22-04",
+   "doc": "truck-bulletins",
+   "statement": "SB-T350-22-04 (dated 2022-09-12) applies to T350 vehicles built 2019-03 through 2022-06; warranty labour 0.8 h.",
+   "where": "form",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "bulletin-caliper-bracket-torque",
+   "doc": "truck-bulletins",
+   "statement": "SB-T350-22-04 revises the caliper bracket bolt torque from 115 N·m to 128 N·m; the bolts are now single-use with pre-applied threadlocker.",
+   "where": "text",
+   "conflicts_with": [
+    "truck-caliper-bracket-torque"
+   ],
+   "replaces": [
+    "truck-caliper-bracket-torque"
+   ]
+  },
+  {
+   "id": "bulletin-caliper-bolt-part",
+   "doc": "truck-bulletins",
+   "statement": "Replacement caliper bracket bolt part number KMW-40218-B, qty 4 per vehicle.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "bulletin-fluid-dot4lv",
+   "doc": "truck-bulletins",
+   "statement": "SB-T350-23-11 requires DOT 4 LV brake fluid in place of standard DOT 4. Capacity is unchanged at approx. 1.0 L, and the system must be flushed fully rather than mixed.",
+   "where": "text",
+   "conflicts_with": [
+    "truck-brake-fluid-spec"
+   ],
+   "replaces": [
+    "truck-brake-fluid-spec"
+   ]
+  },
+  {
+   "id": "bulletin-wheel-nut-alloy",
+   "doc": "truck-bulletins",
+   "statement": "SB-T350-24-02: on alloy wheels, torque wheel nuts to 150 N·m and re-torque after 50–100 km; steel wheels stay at 140 N·m.",
+   "where": "text",
+   "conflicts_with": [
+    "truck-wheel-nut-torque"
+   ],
+   "replaces": [
+    "truck-wheel-nut-torque"
+   ]
+  },
+  {
+   "id": "sensor-ordering-code",
+   "doc": "sensor",
+   "statement": "PX-416-016-G-A4 = 0–16 bar gauge, G1/4 port, 4–20 mA 2-wire output.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "sensor-accuracy",
+   "doc": "sensor",
+   "statement": "PX-416 accuracy is ±0.25 % FS BFSL; response time <2 ms.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "sensor-supply-voltage",
+   "doc": "sensor",
+   "statement": "The PX-416 4–20 mA version needs 10–30 V DC supply; max load resistance (Vs − 10 V)/0.02 A.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "sensor-overpressure",
+   "doc": "sensor",
+   "statement": "PX-416 proof pressure is 2 x FS and burst pressure 4 x FS for ranges up to 40 bar.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "sensor-wrench-size",
+   "doc": "sensor",
+   "statement": "Dimension drawing: the PX-416 has a 27 mm hex across flats and an overall length of 62 mm.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "sensor-pinout",
+   "doc": "sensor",
+   "statement": "M12 pinout figure: pin 1 +Vs (brown), pin 2 Iout (white), pins 3 and 4 not connected.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "sensor-install-torque",
+   "doc": "sensor",
+   "statement": "Tighten the PX-416 G1/4 port to no more than 25 N·m, applied on the hex only.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "lathe-control-panel",
+   "doc": "lathe",
+   "statement": "Control panel figure: on the BL-1840 the red mushroom e-stop is at the lower right, the FWD/REV switch at the upper left and the RESET key beside the display.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "lathe-swing-centres",
+   "doc": "lathe",
+   "statement": "BL-1840: swing over bed 180 mm, 400 mm between centres, 21 mm spindle bore, MT3 taper.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "lathe-spindle-speed",
+   "doc": "lathe",
+   "statement": "BL-1840 spindle speed is 50–2500 rpm: low belt range 50–1100, high range 100–2500.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "lathe-change-gear-1-25",
+   "doc": "lathe",
+   "statement": "Change-gear chart Fig. 12: a metric 1.25 mm pitch uses gears A=30, B=60, C=40.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "lathe-e07-guard",
+   "doc": "lathe",
+   "statement": "On the BL-1840 lathe, E07 means chuck guard open (guard interlock switch SQ1).",
+   "where": "table",
+   "conflicts_with": [
+    "compressor-e07-phase"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "lathe-e03-overcurrent",
+   "doc": "lathe",
+   "statement": "Lathe E03 = spindle motor overcurrent: reduce the cut depth and wait 30 s.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "lathe-e07-reset-rule",
+   "doc": "lathe",
+   "statement": "After lathe E07, close the guard and hold RESET for 2 seconds; switching the power off is not needed.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "lathe-gib-backlash",
+   "doc": "lathe",
+   "statement": "Adjust the cross-slide gib screws until backlash is no more than 0.05 mm, then lock the nuts.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "wiring-drawing-number",
+   "doc": "wiring",
+   "statement": "Wiring pack drawing FES-2024-117 Rev C, drawn by D. Ferrow, checked by M. Akhtar, 2024-06-03.",
+   "where": "form",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "wiring-compressor-supply-colours",
+   "doc": "wiring",
+   "statement": "Compressor supply drawing: L1 brown, L2 black, L3 grey, PE green/yellow from DB2 to isolator Q1.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "wiring-compressor-fuse",
+   "doc": "wiring",
+   "statement": "Compressor supply: cable 5G16 mm² Cu, main fuses 63 A aM at DB2; wrong phase rotation trips E07.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "wiring-sensor-loop-colours",
+   "doc": "wiring",
+   "statement": "Sensor loop drawing: PX-416 brown to X2:5 (+24 V DC), white to X2:6 (AI1), shield to PE at panel end only.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "wiring-lathe-estop-colours",
+   "doc": "wiring",
+   "statement": "Lathe e-stop drawing: the external e-stop loop uses two red cores to lathe terminals 11 and 12, with the supply in brown/blue/green-yellow.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  }
+ ]
+}

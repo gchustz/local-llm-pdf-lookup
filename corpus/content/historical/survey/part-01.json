@@ -1,0 +1,267 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Survey and Plat of the Town of Corriwen Falls, Pellam County",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Surveyor's Certificate and Methods",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I, Ezra M. Lindqvist, Civil Engineer, do hereby certify that the accompanying plat and the schedules annexed to it were prepared by me from an actual survey made upon the ground between the fourth day of May and the twenty-first day of June, 1926, under the commission of the Town Council of Corriwen Falls, and that the survey was conducted by me or under my immediate direction. The courses, distances and areas shown are, to the best of my knowledge and belief, correct within the limits of closure stated below.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Linear measurements were taken with a steel chain of one hundred feet, divided into links of one foot, which was tested before the commencement of the work and again at its close against a standard tape lodged with the County Surveyor at the courthouse. No correction was found necessary for length. Corrections for temperature were applied to all measurements made when the air exceeded eighty degrees Fahrenheit. Measurements on slopes exceeding three degrees were reduced to the horizontal, either by holding the chain level with the aid of plumb bobs or by applying the calculated reduction to the slope distance. Every line of the principal traverse was chained twice, once in each direction, and the two results were accepted only where they differed by less than one part in three thousand.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Angles were read with a transit reading to one minute by vernier, set up over a tack in the head of a wooden hub at each station. Each angle was turned twice, direct and reversed, and the mean adopted. The principal traverse, consisting of thirty-one stations, was carried about the built-up portion of the town and closed upon its point of beginning with an error of 0.41 foot in a total perimeter of 14,862 feet. This error was distributed by the compass rule. Side traverses along the river bank and the several highways were closed upon stations of the principal traverse, and were adjusted in the same manner.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The meridian was determined by observation upon Polaris at elongation, and the bearings given in the schedules and upon the plat are referred to the true meridian. The variation of the magnetic needle, as observed at Station 1 on the tenth day of May, 1926, was found to be a little more than eight degrees west, and is noted for the convenience of those who may hereafter use a compass upon the old deeds of record.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Levels were run with a dumpy level and a self-reading rod graduated to hundredths of a foot, with backsight and foresight distances kept as nearly equal as the ground allowed. Bench Mark No. 1 is a cross chiselled upon the stone door sill of the mill formerly called Mill No. 2, on its river face, and its elevation is 412.7 feet above datum. From this mark a circuit of levels was run through the town and closed upon it with a discrepancy of less than 0.02 foot. Secondary bench marks, being spikes driven in the roots of trees or in the faces of utility poles, are described in the field notes deposited with the Town Clerk.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "survey-benchmark"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Permanent monuments of concrete, six inches square and thirty inches long, with a brass pin in the centre of the top, were set at the angles of the principal traverse wherever the position was not likely to be disturbed by traffic. Where this was not possible, iron pipes of one inch diameter were driven flush with the surface. The positions of all monuments are shown upon the plat by a small circle enclosing a dot.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Lot lines have been laid down from the deeds of record, from the plats previously filed in the office of the Register of Deeds, and from the evidence of fences, walls and long occupation found upon the ground. Where these sources disagreed, the discrepancy has been noted in the schedule of lots and owners, and no opinion is given as to title. This survey is not to be taken as a determination of any boundary in dispute between adjoining owners.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Dated at Corriwen Falls this thirtieth day of June, 1926.\n\nEzra M. Lindqvist, C.E.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Schedule of Renamed Streets and Places",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The names set out in the first column below were in use upon the earlier maps and in the common speech of the town. Throughout the plat and the schedule of lots that follows, the names in the second column are employed, and the former names are retained here for identification only.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Schedule of Renamed Streets and Places",
+   "items": [],
+   "rows": [
+    [
+     "Former Name",
+     "New Name",
+     "Authority"
+    ],
+    [
+     "Gallows Lane",
+     "Elm Street",
+     "Council Resolution No. 14, 1925"
+    ],
+    [
+     "Tanner's Bottom",
+     "Riverside Ward",
+     "Council Resolution No. 15, 1925"
+    ],
+    [
+     "Pellam Ford",
+     "Mill Street Crossing",
+     "Council Resolution No. 16, 1925"
+    ],
+    [
+     "Back Road",
+     "Harcourt Avenue",
+     "Council Resolution No. 17, 1925"
+    ],
+    [
+     "Old Pound Street",
+     "Chapel Street",
+     "Council Resolution No. 18, 1925"
+    ],
+    [
+     "The Commons",
+     "Corriwen Green",
+     "Council Resolution No. 19, 1925"
+    ],
+    [
+     "Sawpit Alley",
+     "Cooper Place",
+     "Council Resolution No. 20, 1925"
+    ],
+    [
+     "North Turnpike",
+     "Falls Road",
+     "Council Resolution No. 21, 1925"
+    ]
+   ],
+   "text": "The council adopted this schedule after the public hearing held in October 1925, at which owners abutting the several streets were given opportunity to be heard.",
+   "facts": [
+    "survey-rename-elm",
+    "survey-rename-riverside",
+    "survey-rename-mill-street"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Where a street is named in a deed of record by its former name, the deed is to be read as referring to the street bearing the new name at the same location. No change of name alters the width, the course or the ownership of any way.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Folded Plat Map",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Plat of the Town of Corriwen Falls, Pellam County. Scale 1 inch = 200 feet. Surveyed June 1926.",
+   "text": "Folded survey plat in black ink on pale linen-toned paper, drawn in a neat draughtsman's hand. A river runs from the upper left to the lower right with hatched banks. A grid of streets with numbered rectangular lots, a mill beside the river, a bridge or crossing, a green near the centre. Small circles with dots mark monuments. A north arrow in the upper right, a scale bar at the lower left, and a title cartouche at the lower right with the surveyor's name.",
+   "items": [
+    "Elm Street",
+    "Riverside Ward",
+    "Mill Street Crossing",
+    "Harcourt Avenue",
+    "Chapel Street",
+    "Corriwen Green",
+    "Falls Road",
+    "Scale 1 inch = 200 feet",
+    "N"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Schedule of Lots and Owners",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Schedule of Lots and Owners (Extract)",
+   "items": [],
+   "rows": [
+    [
+     "Lot",
+     "Street",
+     "Owner of Record",
+     "Frontage (ft.)",
+     "Area (sq. ft.)"
+    ],
+    [
+     "1",
+     "Elm Street",
+     "Hendrik Vandermeulen",
+     "60.0",
+     "6,600"
+    ],
+    [
+     "2",
+     "Elm Street",
+     "Estate of Ada Pruett",
+     "50.0",
+     "5,500"
+    ],
+    [
+     "3",
+     "Elm Street",
+     "J. Tolliver Marsh",
+     "50.0",
+     "5,500"
+    ],
+    [
+     "4",
+     "Chapel Street",
+     "Corriwen Methodist Society",
+     "82.5",
+     "9,075"
+    ],
+    [
+     "5",
+     "Chapel Street",
+     "Anna Vandermeulen",
+     "45.0",
+     "4,950"
+    ],
+    [
+     "6",
+     "Mill Street Crossing",
+     "Corriwen Mill Company",
+     "210.0",
+     "38,400"
+    ],
+    [
+     "7",
+     "Harcourt Avenue",
+     "Walter and Edith Lund",
+     "66.0",
+     "7,260"
+    ]
+   ],
+   "text": "Areas are computed from the closed traverse and are given to the nearest five square feet. Frontages are measured along the street line.",
+   "facts": []
+  }
+ ]
+}

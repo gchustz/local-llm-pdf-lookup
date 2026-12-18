@@ -1,0 +1,409 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Ward 7 Pocket Formulary, v3.2",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Document Code: W7-PF-3.2",
+    "Version: 3.2 (Ward Pocket Reference)",
+    "Issue Date: 2025-11-10",
+    "Scheduled Review: 2026-11-10",
+    "Clinical Area: Ward 7 (Acute General Medicine & Short-Stay), Alderbrook Infirmary",
+    "Authors: Dafydd Merriweather (Senior Charge Nurse); Anjali Coombe-Ruiz (Ward Pharmacist)",
+    "Distribution: Drug-round folders, treatment-room bench copy, registered Ward 7 nursing and pharmacy staff"
+   ],
+   "rows": [],
+   "text": "Pocket reference for Ward 7 medicines stock, dosing bands, look-alike/sound-alike safeguards, and drug-chart omission codes. Keep with the active drug-round trolley; do not detach pages for individual bedside charts.",
+   "title": "Document Control",
+   "type": "record"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "This document is fictional test material prepared solely for testing document search systems. Every drug, clinical condition, monograph, protocol, hospital, and committee named in this formulary is invented. Nothing in this text reflects real medicines, real dosing, or valid clinical practice, and it must never be used to prescribe, dispense, or administer treatment to any person.",
+   "title": "Fictional Test Material Notice",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Scope and Ward 7 Prescribing Notes",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "This pocket formulary summarises high-turnover medicines stocked on Ward 7 across anti-infectives, antiemetics and electrolytes, and cardiac and haematology lines. It is designed for rapid bedside and treatment-room checking during scheduled rounds, acute admissions, and out-of-hours cover. Where a patient's presentation falls outside routine Ward 7 stock or standard dose bands, consult the full Alderbrook Trust Electronic Formulary or contact the on-call pharmacist before administering the first dose.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "QZP entries in this formulary follow guideline 2nd edition (2025).",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Confirm allergy status, current weight, and same-day renal function (eGFR or CrCl) before giving any loading or maintenance dose.",
+    "Use exact clock-spaced intervals (q6h, q8h, q12h) for time-critical anti-infectives rather than aligning them to routine ward rounds.",
+    "Check baseline observations (BP, HR, SpO2) and same-day electrolytes before administering rate-limiting cardiac agents or electrolyte modifiers.",
+    "Record every missed or delayed administration on the drug chart using the standard Ward 7 omission codes and escalate two consecutive omissions to the medical team.",
+    "Do not borrow non-stock packs from neighbouring wards without pharmacy sign-off and a documented stock transfer entry."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Abbreviations and Symbols",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Only the abbreviations listed in Table 1 are approved for use in Ward 7 formulary tables, drug-round checklists, and nursing handover notes. Avoid unapproved shorthand on handwritten charts: always write \"units\" and \"micrograms\" in full, never place a trailing zero after a whole number (write \"5 mg\", not \"5.0 mg\"), and always include a leading zero before a decimal dose (write \"0.5 mg\", not \".5 mg\").",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Abbreviation",
+     "Full Term",
+     "Ward 7 Usage Note"
+    ],
+    [
+     "PO",
+     "By mouth (per os)",
+     "Tablets, capsules, oral liquids, or dispersed oral sachets."
+    ],
+    [
+     "IV",
+     "Intravenous",
+     "Slow bolus or infusion via patent peripheral or central line; verify diluent compatibility."
+    ],
+    [
+     "SC",
+     "Subcutaneous",
+     "Rotate abdominal or outer-thigh injection sites and chart site code."
+    ],
+    [
+     "IM",
+     "Intramuscular",
+     "Use only when specified in monograph; confirm clotting screen before injection."
+    ],
+    [
+     "NG / PEG",
+     "Nasogastric / percutaneous endoscopic gastrostomy",
+     "Verify tube position and check pharmacy enteral-feeding chart before crushing or dispersing."
+    ],
+    [
+     "OD",
+     "Once daily",
+     "Default 08:00 round unless monograph specifies evening dosing (ON)."
+    ],
+    [
+     "ON",
+     "At night (omni nocte)",
+     "Scheduled for the 22:00 drug round."
+    ],
+    [
+     "BD",
+     "Twice daily",
+     "Routine 08:00 and 20:00 rounds unless strict q12h spacing is required."
+    ],
+    [
+     "TDS",
+     "Three times daily",
+     "Routine 08:00, 14:00, and 20:00 rounds."
+    ],
+    [
+     "QDS",
+     "Four times daily",
+     "08:00, 12:00, 18:00, and 22:00 rounds; review step-down at 48 h."
+    ],
+    [
+     "q4h / q6h / q8h / q12h",
+     "Every 4, 6, 8, or 12 hours",
+     "Strict clock-spaced intervals; mandatory for time-critical anti-infectives and infusions."
+    ],
+    [
+     "STAT",
+     "Immediately (single dose)",
+     "Administer within 30 min of prescribing; sign dedicated once-only section."
+    ],
+    [
+     "PRN",
+     "As required (pro re nata)",
+     "Prescription must specify indication, dose, minimum interval, and 24-hour ceiling."
+    ],
+    [
+     "LASA",
+     "Look-alike / sound-alike",
+     "High-risk confusion pair; requires tall-man check and indication verification before picking."
+    ],
+    [
+     "QZP",
+     "Quenzaprine",
+     "Ward 7 anti-infective; entries follow guideline 2nd edition (2025)."
+    ],
+    [
+     "eGFR / CrCl",
+     "Estimated glomerular filtration rate / creatinine clearance",
+     "Use weight-adjusted CrCl at weight extremes (<50 kg or >110 kg) or in acute kidney injury."
+    ],
+    [
+     "K+ / Na+ / Mg2+",
+     "Serum potassium / sodium / magnesium",
+     "Review same-day laboratory results before giving binders or replacement infusions."
+    ],
+    [
+     "BP / HR / SpO2",
+     "Blood pressure / heart rate / oxygen saturation",
+     "Record pre-dose observations prior to haemodynamic or sedating medicines."
+    ],
+    [
+     "NBM",
+     "Nil by mouth",
+     "Clarify with prescriber whether essential PO doses may be taken with a sip of water or switched to IV."
+    ],
+    [
+     "EPMA / MAR",
+     "Electronic prescribing / medication administration record",
+     "Downtime paper charts use the same omission codes and tall-man spellings."
+    ],
+    [
+     "CD",
+     "Controlled drug",
+     "Stored in dual-lock cupboard; two-registrant check and running register entry mandatory."
+    ]
+   ],
+   "text": "Drug names must not be abbreviated on prescriptions or handover sheets, except where QZP is pre-printed alongside the full name in Ward 7 formulary tables.",
+   "title": "Table 1. Approved Ward 7 Formulary Abbreviations",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Look-Alike / Sound-Alike (LASA) Alerts",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Look-alike and sound-alike selection errors are among the most frequent preventable medication incidents on acute medical wards, particularly during rapid admissions turnover, agency cover, and night-shift rounds. Similarity in spelling, phonetic cadence, or outer carton design makes automatic reach-and-pick habits unsafe. On Ward 7, every LASA pair in Table 2 is printed with tall-man lettering (capitalised distinguishing letters) across formulary entries, EPMA screens, and shelf-edge labels. Staff must never pick a medicine solely by pack outline, shelf familiarity, or opening syllable; always read the tall-man segment aloud and double-check the selected product against the clinical indication documented on the prescription chart before preparation or administration.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1. Read the full generic name letter-by-letter against the chart, speaking the capitalised tall-man letters aloud during double checks. 2. Verify that the drug class matches the patient's stated indication before opening any blister, vial, or sachet. 3. Confirm strength, dosage form, and route independently of pack colour. 4. Never place loose or returned packs back into an adjacent bin; use the pharmacy returns tray for daily technician restocking.",
+   "title": "Ward 7 LASA Picking Protocol",
+   "type": "aside"
+  },
+  {
+   "facts": [
+    "formulary-lasa-halv"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "LASA Pair (Tall-Man)",
+     "Drug A — Class & Use",
+     "Drug B — Class & Use",
+     "Confusion Risk & Mandatory Check"
+    ],
+    [
+     "HalVORine / HalVERine",
+     "HalVORine: Antiemetic (PO/IV) for acute nausea and vomiting.",
+     "HalVERine: Oral potassium (K+) binder (sachet, PO/NG) for elevated serum K+.",
+     "Names differ by one letter (O vs E) and sound nearly identical on verbal handover. Double-check the product against the clinical indication (antiemetic vs K+ lowering) and confirm dosage form before picking."
+    ],
+    [
+     "PallaCOR / PallaZOR",
+     "PallaCOR: Cardiac rate-limiting agent (PO) for rapid supraventricular rhythm control.",
+     "PallaZOR: Gastric acid suppressant and mucosal protectant (PO/IV).",
+     "Shared prefix and similar white-foil blisters. Double-check against the indication (cardiac rate control vs gastric protection) and verify pre-dose HR and BP before giving PallaCOR."
+    ],
+    [
+     "QuenZAPrine / QuenZOLine",
+     "QuenZAPrine (QZP): Broad-spectrum anti-infective (IV/PO) for severe respiratory or urinary infection.",
+     "QuenZOLine: Short-acting skeletal muscle relaxant (PO) for acute paraspinal spasm.",
+     "Shared opening stem and suffix; frequent autocomplete mis-selection on EPMA. Double-check against indication and confirm anti-infective review date and q8h/q12h schedule."
+    ],
+    [
+     "BramOTex / BramATex",
+     "BramOTex: Loop-acting diuretic (PO/IV) for acute fluid overload.",
+     "BramATex: Oral mucolytic (PO) for thick bronchial secretions.",
+     "Single-letter difference (O vs A) with near-identical tablet strengths. Double-check against indication (diuresis vs sputum clearance) and review daily fluid balance chart."
+    ],
+    [
+     "VelDRINe / VelDRONe",
+     "VelDRINe: Factor-inhibiting anticoagulant (SC/PO) for clot prevention and treatment.",
+     "VelDRONe: Sedating oral agent (PO) for acute allergic rash and pruritus.",
+     "Single-letter difference (I vs O); accidental substitution risks severe bleeding or untreated thrombosis. Double-check against indication and obtain a second-person check for VelDRINe initiation."
+    ],
+    [
+     "CalvORa / CalvURa",
+     "CalvORa: Oral phosphate binder (PO with meals) in chronic renal impairment.",
+     "CalvURa: Oral urate-lowering agent (PO OD) for crystal joint flare prophylaxis.",
+     "Single-letter difference (O vs U) and similar large uncoated tablets. Double-check against indication and meal-timing instructions before dispensing."
+    ],
+    [
+     "NorFENix / NorTANix",
+     "NorFENix: Non-opioid visceral analgesic (PO/IV) for moderate acute pain.",
+     "NorTANix: Peripheral vasodilator (PO) for digital vasospasm.",
+     "Shared prefix and suffix; commonly confused during verbal handover. Double-check against indication and confirm baseline BP before administering NorTANix."
+    ],
+    [
+     "TrezAMide / TrezOLide",
+     "TrezAMide: Oral anticonvulsant (PO BD) for seizure prophylaxis.",
+     "TrezOLide: Narrow-spectrum anti-infective (IV/PO) for resistant Gram-positive soft-tissue infection.",
+     "Shared stem and similar 250 mg / 500 mg dose numbers. Double-check against indication and verify microbiology approval code for TrezOLide."
+    ],
+    [
+     "SolvETin / SolvITin",
+     "SolvETin: Oral iron-replacement tablet (PO) for iron-deficiency anaemia.",
+     "SolvITin: Osmotic stool-softening liquid or sachet (PO) for constipation.",
+     "Single-letter difference (E vs I) with overlapping OD/BD frequencies. Double-check against indication and check bowel chart or recent FBC before giving."
+    ],
+    [
+     "DornEVex / DornAVex",
+     "DornEVex: Nocturnal oral bronchodilator (PO ON) for chronic airway tightness.",
+     "DornAVex: Concentrated vasopressor infusion ampoule (IV via central line only).",
+     "Single-letter difference (E vs A) with extreme harm potential if confused. Confirm indication and route immediately; DornAVex requires critical-care escalation and two-registrant preparation."
+    ],
+    [
+     "KeltROpin / KeltRApin",
+     "KeltROpin: Smooth-muscle antispasmodic (PO/IV) for acute abdominal cramp.",
+     "KeltRApin: Low-dose sleep-cycle adjunct (PO ON) for nocturnal agitation.",
+     "Single-letter difference (O vs A) and similar small scored tablets. Double-check against indication and chart timing (PRN/TDS vs ON)."
+    ]
+   ],
+   "text": "Table 2 reflects active Ward 7 stock as of 2025-11-10. Any new drug added to the Ward 7 stock list must undergo LASA screening by the Ward Pharmacist before shelf allocation.",
+   "title": "Table 2. Ward 7 Look-Alike / Sound-Alike (LASA) Pairs",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Treatment-Room Segregation and Storage Controls",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Tall-man lettering alone does not eliminate picking errors under time pressure. Ward 7 therefore enforces physical segregation inside the main treatment-room medicines cupboard. Partner drugs in Table 2 are never placed in neighbouring bins, stacked on the same tier, or housed in matching container colours. High-risk electrolyte modifiers, anticoagulants, and narrow-margin agents are separated from routine oral antiemetics and general stock and flagged with high-visibility coloured shelf-edge warning tags. Staff must not shift bins during busy rounds or wedge overflow boxes onto adjacent tiers; report cramped bays or detached shelf tags on the daily pharmacy top-up sheet so stock placement matches Figure 1.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "formulary-halverine-shelf-b3"
+   ],
+   "items": [
+    "BAY A",
+    "BAY B",
+    "A1",
+    "HalVORine 12 mg tabs — Antiemetic",
+    "A2",
+    "A3",
+    "B1",
+    "B2",
+    "B3",
+    "RED TAG — HIGH-ALERT LASA",
+    "HalVERine 25 g sachets — K+ Binder",
+    "CHECK INDICATION BEFORE PICKING"
+   ],
+   "rows": [],
+   "text": "Straight-on documentary photograph of the open double-door steel medicines cupboard inside the Ward 7 treatment room under cool overhead fluorescent lighting. Two shelving bays sit side by side separated by a vertical steel divider: Bay A on the left (labelled 'BAY A' at top, with three shelves labelled 'A1', 'A2', 'A3' top to bottom) and Bay B on the right (labelled 'BAY B' at top, with three shelves labelled 'B1', 'B2', 'B3' top to bottom). On the upper-left shelf, bearing a plain white shelf-edge code tag reading 'A1', blue plastic storage bins hold cartons of HalVORine clearly facing forward with tall-man print reading 'HalVORine 12 mg tabs — Antiemetic' beside other routine oral antiemetic boxes. Far away on the lower-right shelf, clearly marked with a bright red plastic warning tag clipped prominently to the front shelf rail reading 'B3' and 'RED TAG — HIGH-ALERT LASA', yellow-bordered boxes of oral sachets sit cleanly aligned with legible front labels reading 'HalVERine 25 g sachets — K+ Binder' and a small rail sticker reading 'CHECK INDICATION BEFORE PICKING'. Intermediate shelves (A2, A3, B1, B2) hold neatly separated unrelated ward stock cartons (such as PallaZOR, BramOTex, SolvETin, and standard diluent packs) so the wide physical separation between shelf A1 and the red-tagged shelf B3 is immediately unmistakable. Keep all shelf codes, the bright red tag on shelf B3, and both tall-man carton fronts sharply in focus and completely readable.",
+   "title": "Figure 1. Ward 7 treatment-room medicines cupboard illustrating physical bay segregation and warning tags for LASA stock (ward audit photograph, October 2025).",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Prescribing, Handover, and EPMA Safeguards",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Safe picking begins with unambiguous prescribing and handover. On EPMA, prescribers must type at least five characters of a medicine name before selecting from the drop-down list and must populate the mandatory indication field for every Table 2 agent. Paper contingency charts during system downtime must reproduce tall-man capitalisation legibly in block capitals for the distinguishing letters. Verbal orders are discouraged outside acute emergencies; where unavoidable, the receiving nurse must read back the drug name, spell the tall-man letters individually, state the dose and route, and confirm the clinical indication before preparation.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Show all newly rotated, bank, and agency nurses the treatment-room bay layout and tall-man shelf tags during first-shift orientation.",
+    "Keep no more than one patient's medication cup or tray on the preparation bench at a time.",
+    "During nursing handover, state both the drug name and its therapeutic purpose for any LASA agent prescribed that shift.",
+    "Cross-check patient's own drugs (PODs) brought from home against Table 2 before locking them into the bedside locker; relabel unclear dispensary boxes via pharmacy.",
+    "Escalate any ambiguous prescription or missing indication directly to the prescriber rather than inferring intent from previous charts."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Audits and Near-Miss Reporting",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Senior Charge Nurse (or delegated band-6 deputy) and the Ward Pharmacist conduct a joint LASA cupboard audit on the first Tuesday of each month, verifying bay separation, intact colour-coded shelf tags, and legible tall-man bin labels. Any mis-shelved pack, near-miss pick, or labelling defect must be corrected immediately, recorded in the treatment-room audit binder, and logged on the hospital incident reporting portal within 24 hours so trends can be reviewed at the monthly Ward 7 Medicines Governance meeting.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Tall-man conventions in this booklet highlight local Ward 7 distinguishing syllables and do not denote shared chemical class or interchangeability.",
+   "title": "",
+   "type": "footnote"
+  }
+ ]
+}

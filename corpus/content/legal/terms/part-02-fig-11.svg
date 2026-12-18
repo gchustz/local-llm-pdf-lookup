@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 510" width="800" height="510">
+  <defs>
+    <linearGradient id="clearing" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#edf2f7"/>
+      <stop offset="1" stop-color="#e1f4f1"/>
+    </linearGradient>
+    <linearGradient id="progress" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#263e58"/>
+      <stop offset="1" stop-color="#07877e"/>
+    </linearGradient>
+    <linearGradient id="reserve" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e6a136"/>
+      <stop offset="0.333" stop-color="#269b91"/>
+      <stop offset="1" stop-color="#07877e"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#13a397"/>
+      <stop offset="1" stop-color="#00786f"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4b74d"/>
+      <stop offset="1" stop-color="#d98a18"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="510" fill="#ffffff"/>
+  <g font-family="sans-serif" fill="#20364e">
+    <g>
+      <rect x="34" y="31" width="5" height="24" rx="2.5" fill="#07877e"/>
+      <text x="51" y="51" font-size="22" font-weight="700" letter-spacing="-0.45">Standard Payout Timeline</text>
+      <path d="M100 114H565" fill="none" stroke="#e1e9ee" stroke-width="8" stroke-linecap="round"/>
+      <path d="M100 113H565" fill="none" stroke="url(#progress)" stroke-width="3.5" stroke-linecap="round"/>
+      <rect x="195" y="95" width="258" height="40" rx="10" fill="#dce8eb" opacity="0.55"/>
+      <rect x="195" y="93" width="258" height="40" rx="10" fill="url(#clearing)" stroke="#d5e5e8"/>
+      <path d="M206 95H442" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" opacity="0.9"/>
+      <text x="324" y="118" font-size="14" font-weight="600" text-anchor="middle" fill="#38566a">Batching &amp; ACH Clearing</text>
+      <path d="M502 107L509 113L502 119" fill="none" stroke="#13877f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="100" cy="113" r="17" fill="#eef2f6"/>
+      <circle cx="100" cy="113" r="12" fill="#ffffff" stroke="#d2dfe8"/>
+      <circle cx="100" cy="113" r="9.5" fill="#263e58"/>
+      <circle cx="100" cy="113" r="3.5" fill="#ffffff"/>
+      <circle cx="565" cy="113" r="25" fill="#e9f8f5"/>
+      <circle cx="565" cy="113" r="19" fill="#cbede7"/>
+      <circle cx="565" cy="113" r="15" fill="url(#teal)" stroke="#ffffff" stroke-width="2"/>
+      <path d="M558.5 113L563 117.5L571.5 108.5" fill="none" stroke="#ffffff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="100" y="158" font-size="14" font-weight="600" text-anchor="middle">Sale Captured (T)</text>
+      <text x="565" y="158" font-size="14" font-weight="600" text-anchor="middle"><tspan x="565">Standard Payout Arrives:</tspan><tspan x="565" dy="23" fill="#007b72" font-size="17" font-weight="700">T+2 Business Days</tspan></text>
+    </g>
+    <path d="M34 211H766" fill="none" stroke="#dce5eb" stroke-width="1.3"/>
+    <g>
+      <rect x="34" y="239" width="5" height="24" rx="2.5" fill="#e3a039"/>
+      <text x="51" y="259" font-size="22" font-weight="700" letter-spacing="-0.45">Reserve Release Schedule</text>
+      <path d="M100 313H700" fill="none" stroke="#e8efef" stroke-width="8" stroke-linecap="round"/>
+      <path d="M100 312H700" fill="none" stroke="url(#reserve)" stroke-width="3.5" stroke-linecap="round"/>
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4">
+        <path d="M196 307L202 312L196 317" stroke="#8ea883"/>
+        <path d="M396 307L402 312L396 317M596 307L602 312L596 317" stroke="#138e84"/>
+      </g>
+      <circle cx="100" cy="312" r="19" fill="#fff4df"/>
+      <circle cx="100" cy="312" r="14" fill="#fbe3b6"/>
+      <circle cx="100" cy="312" r="11.5" fill="url(#amber)" stroke="#ffffff" stroke-width="2"/>
+      <path d="M96.5 310V308.5A3.5 3.5 0 0 1 103.5 308.5V310" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+      <rect x="95" y="310" width="10" height="7.5" rx="1.8" fill="#ffffff"/>
+      <circle cx="100" cy="313.5" r="1.1" fill="#dc901c"/>
+      <g>
+        <circle cx="300" cy="312" r="19" fill="#e4f6f2"/>
+        <circle cx="300" cy="312" r="14" fill="#c3eae3"/>
+        <circle cx="300" cy="312" r="11.5" fill="url(#teal)" stroke="#ffffff" stroke-width="2"/>
+        <path d="M295 312L298.5 315.5L305 308.5" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g>
+        <circle cx="500" cy="312" r="19" fill="#e4f6f2"/>
+        <circle cx="500" cy="312" r="14" fill="#c3eae3"/>
+        <circle cx="500" cy="312" r="11.5" fill="url(#teal)" stroke="#ffffff" stroke-width="2"/>
+        <path d="M495 312L498.5 315.5L505 308.5" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g>
+        <circle cx="700" cy="312" r="19" fill="#e4f6f2"/>
+        <circle cx="700" cy="312" r="14" fill="#c3eae3"/>
+        <circle cx="700" cy="312" r="11.5" fill="url(#teal)" stroke="#ffffff" stroke-width="2"/>
+        <path d="M695 312L698.5 315.5L705 308.5" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g text-anchor="middle" font-size="14" font-weight="600">
+        <text x="100" y="355"><tspan x="100">Reserve Imposed</tspan><tspan x="100" dy="21" font-size="13" font-weight="500" fill="#805515">(Day 0)</tspan></text>
+        <text x="300" y="355"><tspan x="300">Day 30: 1/3 Released</tspan><tspan x="300" dy="21" font-size="13" font-weight="400" fill="#536b7e">(First Equal Part)</tspan></text>
+        <text x="500" y="355"><tspan x="500">Day 60: 1/3 Released</tspan><tspan x="500" dy="21" font-size="13" font-weight="400" fill="#536b7e">(Second Equal Part)</tspan></text>
+        <text x="700" y="355"><tspan x="700">Day 90: 1/3 Released</tspan><tspan x="700" dy="21" font-size="13" font-weight="400" fill="#536b7e">(Final Equal Part)</tspan></text>
+      </g>
+      <path d="M300 396V403Q300 411 308 411H488Q496 411 500 419Q504 411 512 411H692Q700 411 700 403V396" fill="none" stroke="#77bdb5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M500 419V430" fill="none" stroke="#77bdb5" stroke-width="1.7"/>
+      <rect x="287" y="431" width="426" height="40" rx="20" fill="#dbeeea" opacity="0.6"/>
+      <rect x="287" y="429" width="426" height="40" rx="20" fill="#e9f7f4" stroke="#b9e3dc"/>
+      <text x="500" y="454" text-anchor="middle" font-size="14" font-weight="600" fill="#086d66">100% of Held Reserve Released in Three Equal Parts</text>
+    </g>
+  </g>
+</svg>

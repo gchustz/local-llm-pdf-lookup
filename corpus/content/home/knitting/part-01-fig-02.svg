@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" width="800" height="1100">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8d6cf"/><stop offset="0.5" stop-color="#bfb7a4"/><stop offset="1" stop-color="#9a7a55"/></linearGradient>
+<linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d8468"/><stop offset="1" stop-color="#a0683a"/></linearGradient>
+<linearGradient id="brk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8693a"/><stop offset="1" stop-color="#7d4524"/></linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9b5a6"/><stop offset="1" stop-color="#7f7b6c"/></linearGradient>
+<linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d7340"/><stop offset="1" stop-color="#3f4a28"/></linearGradient>
+<linearGradient id="plum" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a1636"/><stop offset="0.5" stop-color="#74294f"/><stop offset="1" stop-color="#47122f"/></linearGradient>
+<linearGradient id="setter" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b8341c"/><stop offset="1" stop-color="#6e1408"/></linearGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="blur2"><feGaussianBlur stdDeviation="2"/></filter>
+<linearGradient id="fadeT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3efe6" stop-opacity="0.75"/><stop offset="1" stop-color="#f3efe6" stop-opacity="0"/></linearGradient>
+<linearGradient id="fadeB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2016" stop-opacity="0"/><stop offset="1" stop-color="#2a2016" stop-opacity="0.85"/></linearGradient>
+</defs>
+<rect width="800" height="1100" fill="url(#sky)"/>
+<g filter="url(#blur)">
+<path d="M0 330 Q150 250 300 310 T560 280 T800 320 V700 H0Z" fill="url(#hill)"/>
+<path d="M0 420 Q200 360 400 420 T800 400 V760 H0Z" fill="url(#brk)"/>
+<ellipse cx="120" cy="520" rx="140" ry="70" fill="#8a4a6a" opacity="0.5"/>
+<ellipse cx="660" cy="540" rx="160" ry="80" fill="#9a5a72" opacity="0.5"/>
+<ellipse cx="400" cy="470" rx="200" ry="50" fill="#c8864a" opacity="0.5"/>
+</g>
+<g filter="url(#blur2)" stroke="#8a4a22" stroke-width="3" opacity="0.5">
+<path d="M40 640 l40 -120 M90 640 l30 -140 M700 640 l-40 -130 M760 640 l-30 -110 M200 640 l-20 -100 M600 640 l20 -110"/>
+</g>
+<!-- wall -->
+<rect x="0" y="640" width="800" height="230" fill="url(#wall)"/>
+<g fill="none" stroke="#5c594c" stroke-width="2">
+<path d="M0 700 H800 M0 765 H800 M0 820 H800"/>
+<path d="M80 700 v65 M230 700 v65 M380 700 v65 M560 700 v65 M710 700 v65 M30 765 v55 M160 765 v55 M310 765 v55 M470 765 v55 M640 765 v55 M760 765 v55"/>
+</g>
+<path d="M0 640 H800 V672 H0Z" fill="#cfcbbc"/>
+<path d="M0 672 H800 V680 H0Z" fill="#6b685a"/>
+<path d="M-10 640 Q100 625 200 640 T420 640 T800 636 V650 H-10Z" fill="#6f7f3c" opacity="0.8"/>
+<ellipse cx="90" cy="730" rx="50" ry="14" fill="#5f7a38" opacity="0.7"/>
+<ellipse cx="600" cy="790" rx="60" ry="12" fill="#5f7a38" opacity="0.7"/>
+<!-- verge -->
+<path d="M0 860 Q200 840 400 860 T800 850 V1100 H0Z" fill="url(#grass)"/>
+<g stroke="#8a9a4a" stroke-width="2" opacity="0.6"><path d="M50 900 l-6 -22 M120 940 l5 -22 M300 980 l-5 -20 M700 930 l6 -22 M760 990 l-6 -20 M500 1000 l5 -20"/></g>
+<!-- woman -->
+<g>
+<path d="M200 880 Q190 700 250 600 Q300 560 360 575 Q420 600 430 700 Q440 800 430 880Z" fill="#3b3a46"/>
+<!-- legs on wall -->
+<path d="M260 700 Q330 690 400 700 L420 800 Q330 840 270 810Z" fill="#2f3040"/>
+<path d="M255 810 Q300 800 330 840 L300 870 L250 860Z" fill="#3a2a22"/>
+<!-- torso -->
+<path d="M240 470 Q270 430 340 425 Q410 430 440 480 L460 680 Q340 710 230 690Z" fill="url(#plum)"/>
+<!-- left arm (viewer's right) resting to hat -->
+<path d="M430 480 Q480 540 500 620 L520 660 L480 670 Q440 600 410 530Z" fill="url(#plum)"/>
+<rect x="478" y="640" width="46" height="28" rx="8" fill="#5a1d3f"/>
+<g stroke="#2e0a1f" stroke-width="1.5"><path d="M484 642 v24 M492 642 v24 M500 642 v24 M508 642 v24 M516 642 v24"/></g>
+<ellipse cx="535" cy="662" rx="20" ry="12" fill="#e2b898"/>
+<!-- right arm -->
+<path d="M245 480 Q200 540 210 620 L225 680 L275 665 Q270 590 290 530Z" fill="url(#plum)"/>
+<rect x="212" y="650" width="58" height="30" rx="8" fill="#5a1d3f"/>
+<g stroke="#2e0a1f" stroke-width="1.5"><path d="M220 652 v26 M228 652 v26 M236 652 v26 M244 652 v26 M252 652 v26 M260 652 v26"/></g>
+<ellipse cx="290" cy="690" rx="20" ry="12" fill="#e2b898"/>
+<!-- welt -->
+<path d="M232 672 Q340 700 458 664 L460 696 Q340 726 230 700Z" fill="#5a1d3f"/>
+<g stroke="#2e0a1f" stroke-width="1.5"><path d="M250 682 v24 M270 686 v24 M290 690 v24 M310 692 v24 M330 694 v24 M350 694 v24 M370 692 v24 M390 690 v24 M410 686 v24 M430 680 v24 M448 674 v24"/></g>
+<!-- stocking stitch V lines -->
+<g stroke="#8c3d68" stroke-width="1.2" opacity="0.6" fill="none">
+<path d="M270 500 l8 14 l8 -14 M300 500 l8 14 l8 -14 M370 500 l8 14 l8 -14 M400 505 l8 14 l8 -14 M265 540 l8 14 l8 -14 M300 540 l8 14 l8 -14 M375 540 l8 14 l8 -14 M405 545 l8 14 l8 -14 M270 580 l8 14 l8 -14 M300 585 l8 14 l8 -14 M375 585 l8 14 l8 -14 M405 585 l8 14 l8 -14 M280 625 l8 14 l8 -14 M400 625 l8 14 l8 -14"/>
+</g>
+<!-- front opening -->
+<path d="M335 440 L350 700" stroke="#2e0a1f" stroke-width="3"/>
+<!-- collar -->
+<path d="M290 435 L340 500 L335 430Z" fill="#efe6d2"/>
+<path d="M395 435 L345 500 L350 430Z" fill="#e6dcc4"/>
+<path d="M290 435 Q340 410 395 435 L380 425 Q340 405 300 425Z" fill="#d9ceb4"/>
+<g fill="#1e1216"><circle cx="343" cy="540" r="6"/><circle cx="344" cy="590" r="6"/><circle cx="345" cy="640" r="6"/></g>
+<g fill="#555"><circle cx="341" cy="538" r="1.5"/><circle cx="342" cy="588" r="1.5"/><circle cx="343" cy="638" r="1.5"/></g>
+<!-- neck head -->
+<rect x="326" y="392" width="28" height="42" fill="#dcae8c"/>
+<ellipse cx="340" cy="350" rx="42" ry="52" fill="#e6bd9c"/>
+<path d="M296 350 Q290 280 345 278 Q400 285 388 350 Q380 310 340 305 Q310 310 296 350Z" fill="#7a4a2c"/>
+<path d="M296 340 Q280 400 305 440 L318 400 Q300 370 304 340Z" fill="#7a4a2c"/>
+<path d="M382 340 Q400 400 378 440 L366 400 Q384 370 380 340Z" fill="#6a3e24"/>
+<circle cx="324" cy="355" r="3" fill="#3a2418"/><circle cx="358" cy="355" r="3" fill="#3a2418"/>
+<path d="M326 385 Q341 395 356 385" stroke="#a5503f" stroke-width="3" fill="none"/>
+<path d="M341 360 v14" stroke="#c4977a" stroke-width="2"/>
+</g>
+<!-- hat on coping -->
+<g>
+<ellipse cx="610" cy="650" rx="55" ry="10" fill="#3a382c" opacity="0.4"/>
+<path d="M560 645 Q560 585 610 580 Q662 585 662 645Z" fill="url(#plum)"/>
+<rect x="556" y="626" width="110" height="24" rx="8" fill="#5a1d3f"/>
+<g stroke="#2e0a1f" stroke-width="1.5"><path d="M566 628 v20 M576 628 v20 M586 628 v20 M596 628 v20 M606 628 v20 M616 628 v20 M626 628 v20 M636 628 v20 M646 628 v20 M656 628 v20"/></g>
+</g>
+<!-- setter -->
+<g>
+<ellipse cx="620" cy="1000" rx="110" ry="14" fill="#1e2a12" opacity="0.5"/>
+<path d="M520 1000 Q510 860 560 780 Q600 740 650 760 Q700 820 700 920 L705 1000Z" fill="url(#setter)"/>
+<path d="M690 900 Q770 940 780 1010 Q730 960 690 960Z" fill="#8a2210"/>
+<rect x="540" y="940" width="30" height="62" rx="12" fill="#8a2210"/>
+<rect x="600" y="950" width="30" height="52" rx="12" fill="#7a1c0c"/>
+<path d="M545 800 Q580 830 620 810" stroke="#d65a3a" stroke-width="4" fill="none" opacity="0.5"/>
+<path d="M560 860 Q600 900 580 960" stroke="#d65a3a" stroke-width="3" fill="none" opacity="0.4"/>
+<!-- neck/head -->
+<path d="M545 790 Q540 700 575 665 L640 665 Q655 720 650 790Z" fill="url(#setter)"/>
+<ellipse cx="598" cy="685" rx="42" ry="38" fill="#a82a14"/>
+<path d="M590 695 Q600 740 570 745 Q545 745 545 715 Q555 700 590 695Z" fill="#8f2210"/>
+<ellipse cx="566" cy="728" rx="14" ry="10" fill="#1a0e0c"/>
+<path d="M556 700 Q540 690 555 678" stroke="#1a0e0c" stroke-width="0" fill="none"/>
+<circle cx="582" cy="672" r="5" fill="#1a0e0c"/><circle cx="581" cy="671" r="1.5" fill="#fff"/>
+<circle cx="614" cy="672" r="5" fill="#1a0e0c"/><circle cx="613" cy="671" r="1.5" fill="#fff"/>
+<path d="M630 660 Q660 700 650 770 Q620 740 625 690Z" fill="#6e1408"/>
+<path d="M566 650 Q600 640 636 655" stroke="#6e1408" stroke-width="6" fill="none"/>
+</g>
+<!-- type fades -->
+<rect width="800" height="260" fill="url(#fadeT)"/>
+<rect y="880" width="800" height="220" fill="url(#fadeB)"/>
+<g text-anchor="middle" font-family="Georgia, serif">
+<text x="400" y="62" font-size="20" letter-spacing="8" fill="#4a1636" font-weight="bold">FERNHOLLOW YARNS</text>
+<text x="400" y="90" font-size="14" letter-spacing="5" fill="#4a3a30" font-family="Helvetica, Arial, sans-serif">LEAFLET FH-214</text>
+<text x="400" y="160" font-size="48" fill="#3a0f28" font-weight="bold">Hearthside Cardigan</text>
+<text x="400" y="208" font-size="32" fill="#3a0f28" font-style="italic">&amp; Matching Hat</text>
+<text x="215" y="1030" font-size="24" fill="#f3efe6" text-anchor="middle">By Ingrid Solberg-Marsh</text>
+<text x="215" y="1062" font-size="15" letter-spacing="4" fill="#e8c9a0" font-family="Helvetica, Arial, sans-serif">Autumn Knitwear Collection</text>
+</g>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800"><defs><radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#ffc468"/><stop offset=".6" stop-color="#e8812e"/><stop offset="1" stop-color="#8a3a14"/></radialGradient><linearGradient id="glove" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6b3a22"/><stop offset="1" stop-color="#2e1710"/></linearGradient><linearGradient id="sleeve" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b4a5a"/><stop offset="1" stop-color="#1e2733"/></linearGradient><pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#1c0f0a" stroke-width="2"/></pattern><radialGradient id="vig" cx="50%" cy="50%" r="75%"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#1c0f0a" stop-opacity=".6"/></radialGradient></defs>
+<rect width="800" height="800" fill="url(#bg)"/>
+<g stroke="#5a2410" stroke-width="3" opacity=".35"><path d="M120 0V800M250 0V800M560 0V800M690 0V800"/></g>
+<!-- back herb bunches -->
+<g opacity=".8"><g stroke="#4a2a14" stroke-width="3"><path d="M150 0V150M300 0V120M480 0V140M640 0V160"/></g>
+<g fill="#7a5aa0"><ellipse cx="150" cy="200" rx="22" ry="60"/><ellipse cx="480" cy="190" rx="20" ry="55"/></g>
+<g fill="#6a7a3a"><ellipse cx="300" cy="180" rx="30" ry="55"/><ellipse cx="640" cy="215" rx="28" ry="60"/></g></g>
+<!-- left curtain -->
+<g>
+<path d="M0 0H330L300 120L320 300L280 480L300 800H0Z" fill="#a8541c"/>
+<g stroke="#4a2a14" stroke-width="4"><path d="M40 0V140M110 0V120M180 0V150M250 0V130M320 0V100"/></g>
+<g fill="#6d3d96"><ellipse cx="40" cy="190" rx="16" ry="55"/><ellipse cx="110" cy="170" rx="16" ry="55"/><ellipse cx="180" cy="200" rx="17" ry="60"/><ellipse cx="250" cy="180" rx="16" ry="55"/></g>
+<g fill="#9a7ac0"><ellipse cx="36" cy="170" rx="6" ry="35"/><ellipse cx="176" cy="180" rx="6" ry="38"/></g>
+<g fill="#5a6b2a"><path d="M60 320q40-20 70 0q-10 50-40 120q-30-70-30-120z"/><path d="M180 300q40-20 70 0q-10 50-40 130q-30-70-30-130z"/><path d="M0 330q30-10 45 10q-10 60-30 100q-15-60-15-110z"/></g>
+<g fill="#7a8a3a"><path d="M95 330q10 50-5 100q-10-50 5-100z"/><path d="M215 310q10 50-5 110q-10-50 5-110z"/></g>
+<g fill="#c2181a"><path d="M40 520q15-10 20 10q0 50-10 90q-15-40-10-100z"/><path d="M110 540q15-10 20 10q0 50-10 90q-15-40-10-100z"/><path d="M180 510q15-10 20 10q0 50-10 90q-15-40-10-100z"/><path d="M240 560q15-10 20 10q0 50-10 90q-15-40-10-100z"/></g>
+<g stroke="#4a2a14" stroke-width="3"><path d="M50 440V520M120 440V540M190 440V510M250 440V560"/></g>
+</g>
+<!-- right curtain -->
+<g>
+<path d="M800 0H560L590 150L560 320L600 520L580 800H800Z" fill="#9a4a18"/>
+<g stroke="#4a2a14" stroke-width="4"><path d="M620 0V120M690 0V140M760 0V120"/></g>
+<g fill="#5a6b2a"><ellipse cx="620" cy="180" rx="22" ry="60"/><ellipse cx="690" cy="190" rx="22" ry="65"/><ellipse cx="765" cy="175" rx="22" ry="60"/></g>
+<g fill="#6d3d96"><ellipse cx="650" cy="400" rx="16" ry="55"/><ellipse cx="730" cy="420" rx="16" ry="55"/></g>
+<g stroke="#4a2a14" stroke-width="3"><path d="M650 330V350M730 340V365"/></g>
+<g fill="#c2181a"><path d="M620 560q15-10 20 10q0 50-10 90q-15-40-10-100z"/><path d="M700 580q15-10 20 10q0 50-10 90q-15-40-10-100z"/><path d="M770 560q15-10 20 10q0 50-10 90q-15-40-10-100z"/></g>
+</g>
+<!-- face sliver -->
+<g><path d="M395 120Q470 140 480 300Q470 440 410 520L380 400Z" fill="#e8b48a"/><path d="M440 160Q480 240 470 380Q440 300 430 200Z" fill="#c98a62" opacity=".6"/>
+<path d="M395 260Q430 240 460 262" stroke="#2a140c" stroke-width="5" fill="none"/>
+<path d="M398 296Q430 318 462 298" stroke="#2a140c" stroke-width="4" fill="none"/>
+<g stroke="#2a140c" stroke-width="2.5"><path d="M410 306l-6 12M430 311l-2 14M450 306l4 13"/></g>
+<path d="M400 238Q430 215 462 238" stroke="#3a1c10" stroke-width="7" fill="none"/>
+<path d="M404 222l14 8M440 222l10 10" stroke="#3a1c10" stroke-width="3"/>
+<ellipse cx="450" cy="370" rx="18" ry="12" fill="#e08a70" opacity=".6"/>
+<path d="M380 100Q420 60 480 100L490 200Q440 130 390 180Z" fill="#2a1710"/></g>
+<!-- arm and glove -->
+<path d="M240 800L330 560L420 470L500 540L470 800Z" fill="url(#sleeve)"/>
+<path d="M330 560L420 470L440 500L350 600Z" fill="#0f1620" opacity=".5"/>
+<g><path d="M320 480Q300 400 330 340L370 330Q390 380 380 440L420 480Q400 540 340 540Z" fill="url(#glove)"/>
+<g fill="url(#glove)" stroke="#1a0c08" stroke-width="2"><rect x="300" y="250" width="26" height="130" rx="13" transform="rotate(-8 313 380)"/><rect x="330" y="230" width="26" height="140" rx="13" transform="rotate(-3 343 370)"/><rect x="360" y="245" width="25" height="130" rx="12" transform="rotate(4 372 370)"/><rect x="388" y="275" width="23" height="110" rx="11" transform="rotate(12 400 380)"/></g>
+<path d="M330 460Q350 420 380 440" stroke="#1a0c08" stroke-width="3" fill="none"/>
+<path d="M310 280v80M342 260v90" stroke="#a06a44" stroke-width="3" opacity=".6"/></g>
+<!-- herbs pushed by hand -->
+<g stroke="#4a2a14" stroke-width="3"><path d="M270 0L280 90M340 0L335 100"/></g>
+<g fill="#6d3d96"><ellipse cx="282" cy="140" rx="14" ry="50" transform="rotate(8 282 140)"/><ellipse cx="333" cy="150" rx="14" ry="50" transform="rotate(-8 333 150)"/></g>
+<!-- falling leaves -->
+<g fill="#6f7f2c" stroke="#33400f" stroke-width="1.5"><path d="M420 40q20 8 14 30q-22-6-14-30z"/><path d="M520 300q20 8 14 30q-22-6-14-30z" transform="rotate(30 520 300)"/><path d="M540 560q18 7 12 26q-20-5-12-26z" transform="rotate(-40 540 560)"/><path d="M500 120q16 6 11 24q-17-4-11-24z" transform="rotate(60 500 120)"/><path d="M300 640q16 6 11 24q-17-4-11-24z"/></g>
+<!-- ink hatching corners -->
+<g fill="url(#hatch)"><path d="M0 0H200Q60 60 0 200Z"/><path d="M800 0H600Q740 60 800 200Z"/><path d="M0 800H240Q80 740 0 580Z"/><path d="M800 800H560Q720 740 800 580Z"/></g>
+<rect width="800" height="800" fill="url(#vig)"/>
+<rect x="6" y="6" width="788" height="788" fill="none" stroke="#1c0f0a" stroke-width="8"/>
+</svg>

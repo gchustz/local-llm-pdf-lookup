@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#010403"/><stop offset="0.33" stop-color="#03100c"/><stop offset="0.6" stop-color="#0f3a2e"/><stop offset="1" stop-color="#0a2219"/>
+</linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#14382c"/><stop offset="1" stop-color="#2a3a2a"/>
+</linearGradient>
+<linearGradient id="bronze" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#3b2a10"/><stop offset="0.3" stop-color="#9a7022"/><stop offset="0.5" stop-color="#d7a845"/><stop offset="0.75" stop-color="#7a5518"/><stop offset="1" stop-color="#2c1e0c"/>
+</linearGradient>
+<linearGradient id="eel" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#4a5a3a"/><stop offset="0.5" stop-color="#1e2a1c"/><stop offset="1" stop-color="#0b120d"/>
+</linearGradient>
+<radialGradient id="light" cx="0.5" cy="0" r="0.8">
+<stop offset="0" stop-color="#e8f4c8" stop-opacity="0.55"/><stop offset="1" stop-color="#e8f4c8" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="win" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#ffffff"/><stop offset="0.7" stop-color="#d6ecc0"/><stop offset="1" stop-color="#7fa88a"/>
+</radialGradient>
+<radialGradient id="eye" cx="0.4" cy="0.4" r="0.6">
+<stop offset="0" stop-color="#fff2a0"/><stop offset="0.6" stop-color="#f0a010"/><stop offset="1" stop-color="#8a4a05"/>
+</radialGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#2a1a0e"/><stop offset="1" stop-color="#5a3c22"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1000" fill="url(#bg)"/>
+<!-- high window -->
+<circle cx="400" cy="70" r="46" fill="url(#win)" opacity="0.9"/>
+<circle cx="400" cy="70" r="46" fill="none" stroke="#1a2a20" stroke-width="5"/>
+<path d="M400 24V116M354 70H446M367 37L433 103M433 37L367 103" stroke="#1a2a20" stroke-width="3"/>
+<!-- light shaft -->
+<path d="M360 100L440 100L640 700L160 700Z" fill="url(#light)" opacity="0.6"/>
+<!-- distant pews -->
+<g fill="#06150f" stroke="#0d2a20" stroke-width="2">
+<rect x="380" y="470" width="14" height="60"/><rect x="410" y="470" width="14" height="60"/>
+<rect x="355" y="480" width="14" height="70"/><rect x="435" y="480" width="14" height="70"/>
+<rect x="325" y="490" width="16" height="85"/><rect x="465" y="490" width="16" height="85"/>
+<rect x="285" y="500" width="20" height="105"/><rect x="505" y="500" width="20" height="105"/>
+</g>
+<!-- floor -->
+<path d="M0 560L800 560L800 1000L0 1000Z" fill="url(#floor)"/>
+<g stroke="#0a1d15" stroke-width="2" fill="none" opacity="0.8">
+<path d="M0 600H800M0 650H800M0 720H800M0 810H800M0 930H800"/>
+<path d="M400 560L300 1000M400 560L560 1000M400 560L100 1000M400 560L760 1000M400 560L-100 1000M400 560L900 1000"/>
+</g>
+<!-- foreground pews left -->
+<path d="M0 520L120 540L110 700L0 740Z" fill="#0a1a12"/>
+<path d="M0 540L110 560L108 580L0 560Z" fill="url(#wood)" opacity="0.7"/>
+<!-- pew end propping bell -->
+<path d="M590 640L690 600L720 700L650 740L600 720L610 690Z" fill="url(#wood)" stroke="#120a05" stroke-width="2"/>
+<path d="M600 650L625 640L615 670L640 665L630 700" stroke="#c9a070" stroke-width="2" fill="none"/>
+<path d="M650 740L700 700L704 730L660 760Z" fill="#2a1a0e"/>
+<!-- bell -->
+<g>
+<path d="M230 300C240 220 340 190 430 205C520 220 610 260 640 330L660 640L200 660Z" fill="url(#bronze)" stroke="#1d1306" stroke-width="3"/>
+<path d="M260 330C300 270 420 250 500 290" stroke="#f0d080" stroke-width="4" fill="none" opacity="0.5"/>
+<path d="M205 660L660 640L690 690C600 730 300 740 190 705Z" fill="#6a4a16" stroke="#1d1306" stroke-width="3"/>
+<ellipse cx="440" cy="700" rx="250" ry="20" fill="#0a0704" opacity="0.5"/>
+<!-- lip band -->
+<path d="M205 600L660 580L662 640L202 660Z" fill="#a67a28" opacity="0.8"/>
+<path d="M205 600L660 580M202 660L662 640" stroke="#3b2a10" stroke-width="3"/>
+<!-- verdigris -->
+<g fill="#4f8a6a" opacity="0.4"><ellipse cx="260" cy="420" rx="20" ry="40"/><ellipse cx="600" cy="450" rx="14" ry="50"/><ellipse cx="330" cy="560" rx="30" ry="12"/></g>
+<text x="432" y="630" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="40" fill="#2a1a06" stroke="#f3d78a" stroke-width="0.8" letter-spacing="3" textLength="400" lengthAdjust="spacingAndGlyphs" transform="rotate(-2 432 620)">RING FOR THE LOST</text>
+</g>
+<!-- broken waist -->
+<path d="M300 440L360 470L340 500L410 480L400 540L330 520L290 540Z" fill="#050805" stroke="#d7a845" stroke-width="2"/>
+<!-- clapper -->
+<path d="M440 470L470 470L475 590C480 610 430 610 435 590Z" fill="#2b2b2b" stroke="#0a0a0a" stroke-width="2"/>
+<path d="M448 475L452 590" stroke="#777" stroke-width="2"/>
+<!-- eel -->
+<path d="M355 480C300 470 270 430 330 410C400 395 450 450 420 500C400 540 520 530 470 600C440 640 400 600 440 585C500 560 460 520 500 520C560 520 580 600 540 650C500 700 560 740 620 720" fill="none" stroke="#0b120d" stroke-width="44" stroke-linecap="round"/>
+<path d="M355 480C300 470 270 430 330 410C400 395 450 450 420 500C400 540 520 530 470 600C440 640 400 600 440 585C500 560 460 520 500 520C560 520 580 600 540 650C500 700 560 740 620 720" fill="none" stroke="url(#eel)" stroke-width="36" stroke-linecap="round"/>
+<path d="M355 475C300 465 275 432 332 414C395 400 440 450 412 495" fill="none" stroke="#8aa070" stroke-width="4" opacity="0.5"/>
+<!-- head -->
+<path d="M180 500C200 450 280 455 340 480C330 520 240 540 180 520Z" fill="url(#eel)" stroke="#0b120d" stroke-width="3"/>
+<path d="M185 508C240 520 300 515 335 495" stroke="#c0b070" stroke-width="2" fill="none" opacity="0.6"/>
+<circle cx="250" cy="478" r="14" fill="url(#eye)"/><ellipse cx="250" cy="478" rx="3" ry="9" fill="#100800"/>
+<path d="M186 508L215 506" stroke="#050805" stroke-width="3"/>
+<!-- tail wrap on clapper -->
+<path d="M430 500Q460 490 480 505M430 525Q460 515 485 530M432 550Q462 540 484 555" stroke="#0b120d" stroke-width="12" fill="none" stroke-linecap="round"/>
+<!-- silt & hand -->
+<ellipse cx="130" cy="860" rx="140" ry="40" fill="#3a4a38" opacity="0.7"/>
+<g transform="translate(130 850) rotate(-15)">
+<path d="M-40 10C-45-10-40-25-25-30L-24-60C-22-68-15-68-14-60L-13-35L-10-70C-8-78-1-78 0-70L0-35L6-68C8-75 15-74 15-66L12-30L22-52C26-58 32-55 30-48L20-15C30 0 25 25 0 32C-20 36-38 30-40 10Z" fill="#f1ede0" stroke="#8a8a78" stroke-width="2"/>
+<path d="M-20-10Q0 5 18-10" stroke="#b8b4a0" fill="none"/>
+</g>
+<ellipse cx="150" cy="885" rx="70" ry="10" fill="#2a3a2a" opacity="0.8"/>
+<!-- air flecks -->
+<g fill="#bfe8d0" opacity="0.8"><circle cx="150" cy="60" r="3"/><circle cx="170" cy="130" r="2"/><circle cx="600" cy="90" r="3"/><circle cx="640" cy="170" r="2"/><circle cx="520" cy="40" r="2"/><circle cx="260" cy="200" r="2.5"/><circle cx="700" cy="40" r="2"/><circle cx="90" cy="250" r="2"/></g>
+</svg>

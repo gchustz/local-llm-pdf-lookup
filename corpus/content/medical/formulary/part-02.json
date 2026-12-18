@@ -1,0 +1,467 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3. Anti-infectives: Quenzaprine monograph",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Quenzaprine (QZP) is a broad-spectrum azapyridone anti-infective stocked on Ward 7 for culture-proven or high-suspicion infections caused by Brevicoccus pallidus, Stenosporangium wardii, and Cairnella ferox. Courses >72 h require a Microbiology authorisation code in the top-right box of the drug chart. Oral bioavailability approaches 88% in fasted or lightly fed adults, supporting prompt IV-to-PO switch once afebrile ≥24 h, haemodynamically steady, and tolerating enteral intake. Prescribe by full generic name; restrict 'QZP' to handover notes and tables.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "formulary-qzp-strengths",
+    "formulary-qzp-max-600",
+    "formulary-qzp-iv-dilution"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Field",
+     "Ward 7 Specification & Nursing Action"
+    ],
+    [
+     "Generic / Stock code",
+     "Quenzaprine (QZP); azapyridone anti-infective. Ward stock code: AI-074."
+    ],
+    [
+     "Forms & strengths",
+     "100 mg and 200 mg film-coated tablets (14-tab blister); 400 mg/20 mL IV concentrate vial (single-use amber glass, preservative-free)."
+    ],
+    [
+     "Permitted routes",
+     "PO or IV infusion only. Never give IM, SC, or as an undiluted IV bolus."
+    ],
+    [
+     "Maximum daily dose",
+     "600 mg/24 h (PO and IV combined). Pharmacist sign-off mandatory if route changeover risks exceeding the 24-hour ceiling across shifts."
+    ],
+    [
+     "IV dilution & infusion",
+     "Withdraw ordered dose from vial and dilute in 100 mL sodium chloride 0.9% bag; invert gently 6–8 times (do not shake). Infuse IV over 45 min via volumetric pump."
+    ],
+    [
+     "Renal dosing",
+     "Do not use standard adult doses in renal impairment. Refer to Anti-infective Guideline, Table 3 for CrCl-adjusted dosing and intervals; renal table is omitted here."
+    ],
+    [
+     "Hepatic impairment",
+     "Mild–moderate impairment: standard dosing; check LFTs twice weekly. Severe impairment: avoid unless Microbiology consultant authorises."
+    ],
+    [
+     "Storage & stability",
+     "Tabs: Trolley Drawer 2 (<25 °C, dry). IV vials: Treatment Room Bay B, Shelf 1 (keep in outer carton away from light). Diluted bag: infuse immediately; discard after 4 h at room temp."
+    ],
+    [
+     "IV-to-PO switch",
+     "Prompt team at 48 h ward round. Switch to PO once afebrile ≥24 h, WCC falling, CRP trending down, and NBM lifted."
+    ]
+   ],
+   "text": "Verify vial expiry and solution clarity pre-draw; discard if amber tint deepens or particulate haze appears.",
+   "title": "Table 3.1: Quenzaprine (QZP) — Ward 7 Monograph Summary",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Check baseline U&Es and calculated CrCl before dose 2 of QZP. For any patient with impaired renal function, acute creatinine rise, or renal replacement therapy, dose strictly per Anti-infective Guideline, Table 3 (laminated copy in Ward 7 Prescribing Folder, tab 3). The renal table is intentionally omitted from this pocket formulary so staff consult the controlled guideline copy. Never halve tablets to improvise intermediate doses.",
+   "title": "Renal Impairment — Refer to Guideline Table 3",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.1 Standard Adult Regimens (Normal Renal Function)",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Ward 7 Indication",
+     "Dose & Route",
+     "Usual Course",
+     "Ward Review & Micro Notes"
+    ],
+    [
+     "Alderwick pulmonary consolidation (moderate)",
+     "200 mg PO BD",
+     "5–7 d",
+     "Send sputum MC&S pre-dose 1; step down from IV once oral intake reliable."
+    ],
+    [
+     "Cairnwood febrile syndrome (severe inpatient)",
+     "200 mg IV q8h",
+     "7–10 d",
+     "Micro code required past 72 h; baseline ECG if QTc >450 ms or K+ low."
+    ],
+    [
+     "Gorsefield febrile nephritis",
+     "200 mg IV BD, then 200 mg PO BD",
+     "7 d",
+     "Check U&Es OD; repeat MSU at 48 h if fever persists."
+    ],
+    [
+     "Pelagic biliary fever",
+     "200 mg IV q8h",
+     "5–7 d",
+     "Daily surgical review; LFTs every 48 h; pair with anaerobic cover per surgical plan."
+    ],
+    [
+     "Brampton dermal phlegmon (second-line)",
+     "100 mg PO TDS",
+     "7 d",
+     "Outline erythema margin in skin pen on admission; review at 48 h."
+    ],
+    [
+     "Tarnwell enterocolitis (proven S. wardii)",
+     "100 mg PO BD",
+     "5 d",
+     "Strict stool and fluid balance chart; correct K+ and Mg2+ early (Section 4)."
+    ]
+   ],
+   "text": "Applies to adults ≥50 kg with normal renal function only. In renal impairment, refer to Guideline Table 3.",
+   "title": "Table 3.2: QZP Standard Regimens by Indication",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.2 IV Compatibility, Line Care & Missed Doses",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Item",
+     "Ward 7 Protocol",
+     "Rationale / Common Pitfall"
+    ],
+    [
+     "Line choice",
+     "Dedicated 20G (or wider) peripheral cannula or dedicated CVC lumen.",
+     "QZP irritates small dorsal veins and precipitates on contact with incompatible buffers."
+    ],
+    [
+     "Y-site incompatibilities",
+     "Do not co-infuse with Phosbren, Calcivex, Halvorine IV bolus, or alkaline infusions.",
+     "White haze forms within 90 s; pause secondary line and flush between agents."
+    ],
+    [
+     "Pre-/post-flush",
+     "10 mL NaCl 0.9% slow push before starting and immediately on completion.",
+     "Clears lumen residue and reduces infusion-related phlebitis."
+    ],
+    [
+     "Infusion rate",
+     "Pump over 45 min; never compress below 30 min during busy rounds.",
+     "Rapid infusion provokes facial flushing, metallic taste, and transient hypotension."
+    ],
+    [
+     "Site check",
+     "Record VIP score pre-dose; resite immediately if VIP ≥2 or blanching occurs.",
+     "Extravasation causes local induration; apply cold compress and alert SHO."
+    ],
+    [
+     "Delayed / missed dose",
+     "If >2 h late, give STAT and shift subsequent times; chart non-administration with Appendix omission codes.",
+     "Maintains trough exposure against B. pallidus and C. ferox."
+    ]
+   ],
+   "text": "",
+   "title": "Table 3.3: QZP Parenteral Administration and Line Checks",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.3 Monitoring, Adverse Effects & Drug Interactions",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Domain",
+     "Detail / Interacting Agent",
+     "Ward 7 Action"
+    ],
+    [
+     "Routine labs",
+     "FBC, U&Es, CrCl, LFTs at baseline, then Mon and Thu.",
+     "Flag eosinophils >0.8 × 10⁹/L or ALT >3× ULN to Ward Pharmacist same day."
+    ],
+    [
+     "Cardiac / QTc",
+     "Baseline 12-lead ECG if age >70, K+ <3.8 mmol/L, or co-prescribed Pallacor (Section 5).",
+     "Repeat ECG at 48 h; hold and call SHO if QTc >480 ms or rise >60 ms."
+    ],
+    [
+     "Oral chelation",
+     "Trelavex, Magnecor-O, Halverine, and oral mineral supplements.",
+     "Space PO QZP ≥2 h before or ≥4 h after divalent/trivalent cations to preserve absorption."
+    ],
+    [
+     "Antithrombotics",
+     "Mardovin (Section 5).",
+     "QZP slows Mardovin clearance; check coagulation screen at 72 h for dose adjustment."
+    ],
+    [
+     "Common ADRs",
+     "Nausea, loose stools, transient metallic taste, mild photophobia.",
+     "Give PO dose with a light non-dairy snack; use Section 4 antiemetic if needed."
+    ],
+    [
+     "Stop & escalate ADRs",
+     "Morbilliform rash with fever, acute wrist/ankle arthralgia, confusion, or rigors.",
+     "Withhold next dose, enter Appendix omission code, and request urgent SHO review."
+    ]
+   ],
+   "text": "",
+   "title": "Table 3.4: QZP Clinical Monitoring and Key Interactions",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Course reconciliation: Confirm inpatient days plus TTO supply match the Micro-approved stop date.",
+    "Packaging: Dispense intact blister strips only; never decant into loose pots (moisture-sensitive).",
+    "Counselling: Space doses evenly across waking hours, finish full course, and separate PO QZP from Trelavex, Halverine, or mineral tablets.",
+    "Red flags: Seek urgent review for widespread rash, jaundice, severe watery diarrhoea, or sudden joint pain.",
+    "GP summary: Document organism (if isolated), IV-to-PO switch date, and latest CrCl."
+   ],
+   "rows": [],
+   "text": "Submit QZP TTOs for pharmacist screening before 15:30 Mon–Fri; weekend discharges use pre-labelled 5-day ward packs in Bay B.",
+   "title": "Ward 7 QZP Discharge (TTO) Checklist",
+   "type": "record"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4. Antiemetics and electrolytes",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Ward 7 dosing, monitoring, and nursing checks for inpatient antiemetics and serum electrolyte agents. Before adding antiemetics, assess for reversible drivers including bowel obstruction, postural hypotension, uraemia, or QZP intolerance. For electrolyte therapy, check the latest validated U&Es before signing every dose and review fluid balance. Always check whether K+ or Mg2+ depletion reflects concurrent potassium-wasting therapy such as Fenvoril.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Halvorine (antiemetic) and Halverine (oral potassium-binding sachet) are a Category A Look-Alike/Sound-Alike pair on Ward 7. Never accept unspelled verbal orders or store both in the same drawer. Stress the fifth letter at handover: Halv-O-rine for emesis, Halv-E-rine for electrolytes. Check Section 2 for shelf separation rules and the red-bin storage photograph before dispensing.",
+   "title": "LASA Alert — Halvorine vs Halverine",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.1 Antiemetics",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "formulary-halvorine-dose"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Drug & Class",
+     "Forms Stocked",
+     "Dose & Route",
+     "Max / 24 h",
+     "Ward Notes & Cautions"
+    ],
+    [
+     "Halvorine (pyro-oxazine central blocker)",
+     "4 mg tab; 4 mg/2 mL IV ampoule",
+     "4 mg PO/IV q8h PRN (slow IV over 2–3 min)",
+     "12 mg/24 h",
+     "First-line for post-procedural and drug-induced emesis. Caution if QTc >450 ms or with QZP/Pallacor; may cause headache or constipation."
+    ],
+    [
+     "Dornalene (motil-azepine prokinetic)",
+     "15 mg tab; 15 mg/1.5 mL SC/IV ampoule",
+     "15 mg PO/SC BD PRN or regular (max 5 d)",
+     "30 mg/24 h",
+     "Preferred for gastric stasis. Avoid in mechanical bowel obstruction; monitor patients <25 y for acute dystonia."
+    ],
+    [
+     "Brametol (vestibulo-pyrane blocker)",
+     "12.5 mg oral wafer; 25 mg/2 mL IV ampoule",
+     "12.5 mg PO/IV BD PRN (dilute IV in 10 mL NaCl 0.9% over 5 min)",
+     "25 mg/24 h",
+     "Choice for labyrinthine or motion-triggered emesis. Sedating with dry mouth; avoid in acute delirium or urinary retention."
+    ],
+    [
+     "Kestravil (octa-indolone rescue agent)",
+     "3 mg/1 mL SC ampoule",
+     "3 mg SC OD PRN, or 6 mg/24 h CSCI in NaCl 0.9%",
+     "6 mg/24 h",
+     "Third-line rescue when two prior classes fail. Causes postural hypotension; check lying/standing BP before mobilising."
+    ]
+   ],
+   "text": "Review PRN antiemetics at 48 h; if >2 PRN doses/24 h are required, escalate to medical team and consider regular charting.",
+   "title": "Table 4.1: Ward 7 Adult Antiemetic Dosing Table",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Stepwise escalation: Start single-agent first-line; when adding a second antiemetic, pick a different pharmacological class rather than doubling within one mechanism.",
+    "Route discipline: Use PO whenever tolerating sips; reserve IV/SC for active vomiting, NBM orders, or poor absorption, reverting to PO once emesis ceases ≥12 h.",
+    "Chart timing: Record exact administration times on the PRN section so incoming shifts can verify minimum intervals and 24-hour totals.",
+    "Omission coding: Leave PRN boxes blank when unneeded; use Appendix omission codes only when regular charted antiemetics are withheld or refused."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.2 Electrolytes and Potassium-Modulating Agents",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Every parenteral electrolyte infusion requires an independent two-nurse check of drug chart, bag label, expiry, and pump rate pre-connection. Concentrated K+ ampoules are prohibited on Ward 7; use pharmacy premix bags only. If hypokalaemia persists after two replacement doses, check serum Mg2+—uncorrected hypomagnesaemia drives ongoing renal K+ loss.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "formulary-halverine-dose"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Agent & Role",
+     "Presentation",
+     "Ward 7 Dose & Route",
+     "Hold Threshold & Monitoring",
+     "Administration & Storage"
+    ],
+    [
+     "Halverine (K+-lowering poly-tartrate granules)",
+     "15 g foil sachet",
+     "1 sachet (15 g) PO BD",
+     "Hold if K+ <4.0 mmol/L. Check U&Es OD (BD if K+ >6.0 mmol/L); stop once K+ stays 4.2–4.8 mmol/L for 48 h.",
+     "Stir 1 sachet in 60 mL cold water, drink promptly, rinse glass with 20 mL water. Space ≥2 h from PO QZP and Mardovin. Drawer 4 red LASA bin."
+    ],
+    [
+     "Kalibren (oral K+ supplement)",
+     "18 mmol K+ dispersible tab",
+     "1–2 tabs PO BD (max 72 mmol/24 h)",
+     "Hold if K+ >4.8 mmol/L or urine output <30 mL/h. Recheck U&Es next morning.",
+     "Dissolve in 120 mL water after meals to limit gastric upset; never swallow whole."
+    ],
+    [
+     "Veltak (IV K+ premix)",
+     "30 mmol K+ in 750 mL NaCl 0.9% bag",
+     "1 bag IV over 4 h via pump (7.5 mmol/h); max 2 bags/24 h on Ward 7",
+     "Hold if K+ >4.5 mmol/L or eGFR <30 mL/min without senior review. Repeat U&Es 2 h post-bag.",
+     "Premix only (Bay B High-Alert Shelf). Continuous ECG required if K+ <2.8 mmol/L."
+    ],
+    [
+     "Magnecor (IV/PO Mg2+ replacement)",
+     "IV: 6 mmol/10 mL vial; Magnecor-O: 5 mmol cap",
+     "IV: 6 mmol in 50 mL NaCl 0.9% over 45 min OD–BD. PO: 1–2 caps BD",
+     "Hold IV if Mg2+ >1.1 mmol/L, RR <12/min, or reflexes diminished. Recheck Mg2+ 6 h post-IV.",
+     "Prefer IV if Mg2+ <0.5 mmol/L or arrhythmia present. Reduce PO to OD if loose stools occur."
+    ],
+    [
+     "Phosbren (oral/IV PO4 replacement)",
+     "12 mmol sachet PO; 10 mmol/10 mL IV vial",
+     "PO: 1 sachet BD. IV: 10 mmol in 250 mL NaCl 0.9% over 3 h OD",
+     "Hold if PO4 >1.3 mmol/L or corrected Ca2+ <2.0 mmol/L. Check Ca2+, PO4, Mg2+ at 24 h.",
+     "Incompatible in same lumen with Calcivex or QZP (immediate precipitate); use dedicated line."
+    ],
+    [
+     "Calcivex (cardiac membrane stabiliser)",
+     "1.8 mmol Ca2+ in 15 mL prefilled syringe",
+     "15 mL slow IV over 10 min STAT (repeat once at 10 min if ECG changes persist)",
+     "For hyperkalaemic ECG changes (peaked T waves, wide QRS) only; does not lower serum K+.",
+     "Continuous 3-lead ECG mandatory. Confirm cannula patency pre-push—extravasation causes tissue necrosis."
+    ]
+   ],
+   "text": "General Ward 7 K+ target: 4.0–5.0 mmol/L. Cardiac cohort targets may differ; check Section 5.",
+   "title": "Table 4.2: Ward 7 Electrolyte Replacement and Potassium-Lowering Agents",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Serum Threshold",
+     "Immediate Nursing Action",
+     "Escalation & Repeat Bloods"
+    ],
+    [
+     "K+ ≥6.0 mmol/L (or ≥5.5 with ECG change)",
+     "12-lead ECG within 5 min; attach monitor; confirm non-haemolysed sample.",
+     "Urgent Registrar bleep; prepare Calcivex STAT and verify K+-lowering chart; repeat VBG K+ at 1 h."
+    ],
+    [
+     "K+ ≤2.9 mmol/L",
+     "12-lead ECG; check Mg2+ and pause K+-lowering or K+-wasting orders pending review.",
+     "SHO review within 15 min; start Veltak premix via pump; repeat U&Es 2 h post-bag."
+    ],
+    [
+     "Mg2+ ≤0.45 mmol/L",
+     "Check ECG QTc and flag concurrent QZP or Pallacor to prescriber.",
+     "Request IV Magnecor; repeat serum Mg2+ 6 h post-infusion."
+    ],
+    [
+     "PO4 ≤0.40 mmol/L",
+     "Assess refeeding risk, respiratory effort, and days NBM.",
+     "SHO review for IV Phosbren; monitor corrected Ca2+ and PO4 OD."
+    ]
+   ],
+   "text": "Inspect lab comments for haemolysis before treating isolated hyperkalaemia in an asymptomatic patient with a normal ECG.",
+   "title": "Table 4.3: Ward 7 Electrolyte Escalation Triggers",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Ward 7 Electrolyte Stock Control: Veltak premix bags and Calcivex syringes are audited weekly by the Ward Pharmacist (Thursdays 14:00). Log low stock or short-dated sachets in the Pharmacy Replenishment Book before 11:00 for same-day restock.",
+   "title": "",
+   "type": "footnote"
+  }
+ ]
+}

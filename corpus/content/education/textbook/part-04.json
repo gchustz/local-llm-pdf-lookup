@@ -1,0 +1,761 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Chapter 3: Waves in Deep and Shallow Water",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.1 Introduction: Waves as Oscillations of a Free Surface",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In Chapters 1 and 2 we treated the astronomical tides first as an equilibrium response to the gravitational attraction of the Moon and Sun, and then as basin-scale oscillations shaped by continental boundaries, bathymetry, and the rotation of the Earth. Throughout those chapters we referred in passing to the tide as a wave—specifically, a wave of planetary dimensions that sweeps around amphidromic points and progresses across continental shelves. To understand why a tidal crest travels at a particular speed across a shelf, why ocean swell arriving from a distant storm separates cleanly by period, and why the same surf zone can produce gentle foam on one beach and violent curling breakers on another, we must now examine the physics of surface waves in a more general framework.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A wave on the ocean surface is a disturbance that propagates along the boundary between air and water, transferring energy and momentum across great distances without transporting the water itself along with the disturbance. Once a disturbing force—most commonly wind blowing over the sea, though also submarine earthquakes, landslides, passing vessels, or astronomical tide-generating forces—displaces the free surface away from its flat equilibrium level, a restoring force acts to pull the displaced water back toward rest. Inertia carries the fluid past equilibrium, setting up an oscillation that spreads outward through adjacent water. For the very smallest ripples, with wavelengths shorter than about 1.7 cm, the dominant restoring force is surface tension, and the waves are termed capillary waves. For all longer ocean waves, from short wind chop of a few metres to ocean swell, tsunamis, and the astronomical tides, the restoring force is gravity. These surface gravity waves form the subject of the present chapter.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Before considering the messy reality of a wind-tossed sea, it is customary—and mathematically necessary—to begin with an idealised wave of simple sinusoidal form advancing steadily in one direction over a flat, horizontal bed. This linearised description, developed by George Biddell Airy in the mid-nineteenth century, assumes that the water is incompressible and inviscid, that the motion is irrotational, and that the wave height is small compared both with the wavelength and with the water depth. Under these assumptions, a snapshot of the sea surface at a fixed instant traces a regular cosine curve, while a recorder anchored at a single point measures a sinusoidal rise and fall of water level over time. Figure 3.1 defines the basic geometric quantities used throughout coastal oceanography to describe such a progressive wave.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Airy published his systematic treatment of waves in canals and open water in 1845 (\"Tides and Waves\", Encyclopaedia Metropolitana). Although higher-order theories by Stokes, Boussinesq, and Korteweg and de Vries later accounted for finite amplitude and steepness, linear Airy theory remains the working starting point for almost all introductory analyses of wave propagation.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Still-water level (SWL)",
+    "Crest",
+    "Trough",
+    "Wave height H",
+    "Amplitude a = H/2",
+    "Wavelength L",
+    "Direction of propagation (phase speed c)",
+    "Water depth h",
+    "Horizontal seabed"
+   ],
+   "rows": [],
+   "text": "A clean cross-sectional textbook diagram of a sinusoidal progressive surface gravity wave travelling from left to right over a flat horizontal seabed. A dashed horizontal line represents the still-water level (SWL) passing through the midpoint of the wave. Above it is the smooth sinusoidal water surface showing two complete cycles, with a peak labelled Crest and a dip labelled Trough. A horizontal double-headed arrow between two adjacent crests is labelled Wavelength L. A vertical double-headed arrow spanning from the elevation of a trough to the elevation of a crest is labelled Wave height H, and a shorter vertical arrow from the still-water level to a crest is labelled Amplitude a = H/2. A bold horizontal arrow above the surface points rightward and is labelled Direction of propagation (phase speed c). A vertical double-headed arrow from the still-water level down to the shaded horizontal floor at the bottom is labelled Water depth h, with the floor itself labelled Horizontal seabed.",
+   "title": "Figure 3.1: Geometric parameters of an idealised sinusoidal progressive surface wave travelling over a flat seabed.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The highest points of the profile are the crests and the lowest points are the troughs. The vertical distance from trough to crest is the wave height, H, which equals twice the wave amplitude, a = H/2, measured from the undisturbed still-water level. The horizontal distance between two successive crests—or between any two consecutive points in the same phase—is the wavelength, L. The time elapsed between the passage of two successive crests past a fixed point is the wave period, T, and its reciprocal f = 1/T is the wave frequency, expressed in hertz (cycles per second). In mathematical derivations it is usually cleaner to work with the angular frequency, ω = 2π/T (in radians per second), and the wavenumber, k = 2π/L (in radians per metre). The dimensionless ratio H/L is called the wave steepness, and it measures how sharp the wave profile is. Finally, the speed at which an individual crest advances across the water—known as the phase speed, or celerity, c—is simply the distance of one wavelength divided by the time of one period:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "c = \\frac{L}{T} = \\frac{\\omega}{k}",
+   "title": "(3.1)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, the sea surface observed from a ship or a pier seldom resembles a single neat sine wave. Wind transfers energy across a broad range of frequencies and directions simultaneously, and waves arriving from distant weather systems cross through locally generated seas. The resulting surface is a complex, irregular pattern of shifting peaks and troughs. Remarkably, however, so long as the individual wave slopes remain small, linear wave theory allows any complicated sea state to be decomposed into a sum of independent sinusoidal components—each with its own height, period, wavelength, and direction—that pass through one another without permanent alteration. Understanding a single monochromatic wave is therefore not an artificial academic exercise; it provides the building blocks from which realistic sea spectra are constructed.",
+   "title": "In practice: from single sine waves to real sea states",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.2 Classifying Waves by Relative Depth and the Dispersion Relation",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "One of the most important insights in physical oceanography is that \"deep water\" and \"shallow water\" are not fixed geographic regions measured in metres on a nautical chart. A water column of 50 m on a continental shelf is deep water to a short wind wave with a wavelength of 20 m, yet the Mariana Trench—nearly 11,000 m deep—is shallow water to a semidiurnal tide. What determines the dynamical behaviour of a surface gravity wave is not the absolute water depth h alone, nor the wavelength L alone, but the dimensionless ratio of the two: the relative depth, h/L. Equivalently, analysts frequently write this ratio in radian form as the dimensionless depth kh = 2πh/L.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To see precisely how relative depth governs wave motion, we turn to the central result of linear Airy wave theory: the dispersion relation. When the equations of fluid conservation of mass and momentum are solved subject to two boundary conditions—first, that water cannot flow through the rigid seabed at depth z = −h, and second, that pressure remains atmospheric along the moving free surface—the angular frequency ω and the wavenumber k are not free to take arbitrary independent values. Instead, they are linked by the equation:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\\omega^2 = g k \\tanh(kh)",
+   "title": "(3.2)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "where g is the acceleration due to gravity (taken as approximately 9.8 m/s² or 9.81 m/s² near the Earth's surface) and tanh denotes the hyperbolic tangent function. Because the phase speed satisfies c = ω/k, we may divide both sides of Equation (3.2) by k² and take the square root, then substitute k = 2π/L to express the phase speed directly in terms of wavelength and water depth:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "c = \\sqrt{\\frac{g}{k}\\tanh(kh)} = \\sqrt{\\frac{gL}{2\\pi}\\tanh\\!\\left(\\frac{2\\pi h}{L}\\right)}",
+   "title": "(3.3)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Notice that Equation (3.3) is implicit in L when period T and depth h are the known quantities, because L = cT appears both on the outside of the hyperbolic tangent and inside its argument. In the general case, finding the wavelength for a specified period and depth requires iterative numerical solution or a graphical approximation. Fortunately, the hyperbolic tangent has two extraordinarily convenient limiting behaviours at large and small values of its argument kh, as shown in Figure 3.2. When kh is large, tanh(kh) approaches unity rapidly and becomes virtually insensitive to further increases in depth. When kh is small, tanh(kh) tracks its argument linearly, so that tanh(kh) ≈ kh. Between these two asymptotes lies a transitional band where the full hyperbolic tangent must be retained.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "tanh(kh)",
+    "kh = 2πh/L",
+    "Shallow water (h/L < 1/20)",
+    "Intermediate water (1/20 ≤ h/L ≤ 1/2)",
+    "Deep water (h/L > 1/2)",
+    "Asymptote: tanh(kh) → 1",
+    "Linear tangent: tanh(kh) ≈ kh",
+    "kh = π/10 (≈ 0.314)",
+    "kh = π (≈ 3.142)"
+   ],
+   "rows": [],
+   "text": "A clean mathematical graph plotting the function y = tanh(kh) on the vertical axis (from 0 to 1.2) against dimensionless depth kh = 2πh/L on the horizontal axis (from 0 to 5, with a secondary scale or tick marks showing h/L). The solid curve of tanh(kh) rises steeply from the origin along a dashed straight line labelled Linear tangent: tanh(kh) ≈ kh, bends smoothly through the middle region, and flattens just below a horizontal dashed line at y = 1 labelled Asymptote: tanh(kh) → 1. Two vertical dotted lines divide the horizontal axis into three shaded or tinted zones: to the left of kh = π/10 (≈ 0.314) is labelled Shallow water (h/L < 1/20); the middle zone between kh = π/10 and kh = π (≈ 3.142) is labelled Intermediate water (1/20 ≤ h/L ≤ 1/2); and to the right of kh = π is labelled Deep water (h/L > 1/2).",
+   "title": "Figure 3.2: Behaviour of the hyperbolic tangent function tanh(kh) across the shallow-water, intermediate-water, and deep-water regimes.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "These mathematical limits provide the standard three-fold classification of surface gravity waves summarised in Table 3.1. Rather than dividing waves by the mechanism that generated them—wind, earthquakes, or lunar gravity—classification by relative depth groups waves according to whether the seabed plays no role, a partial role, or the controlling role in setting their speed. A single swell train generated in the Southern Ocean begins its journey as a deep-water wave, enters the intermediate regime as it crosses the outer continental shelf, and finishes its life as a shallow-water wave immediately before breaking on a beach.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Wave Regime",
+     "Relative Depth (h/L)",
+     "Dimensionless Depth (kh)",
+     "Approximation to tanh(kh)",
+     "Primary Control on Phase Speed"
+    ],
+    [
+     "Deep-water waves (short waves)",
+     "h/L > 1/2",
+     "kh > π",
+     "tanh(kh) ≈ 1",
+     "Wave period (or wavelength) only; independent of water depth"
+    ],
+    [
+     "Intermediate / transitional waves",
+     "1/20 ≤ h/L ≤ 1/2",
+     "π/10 ≤ kh ≤ π",
+     "Full tanh(kh) retained",
+     "Both wave period and water depth"
+    ],
+    [
+     "Shallow-water waves (long waves)",
+     "h/L < 1/20",
+     "kh < π/10",
+     "tanh(kh) ≈ kh",
+     "Water depth only; independent of wave period and wavelength"
+    ]
+   ],
+   "text": "The cutoff values 1/2 and 1/20 are practical engineering conventions chosen so that the simplified asymptotic formulas reproduce the exact linear phase speed within roughly 1–2%.",
+   "title": "Table 3.1: Classification of surface gravity waves by the ratio of water depth h to wavelength L.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, students occasionally mistake the boundaries h/L = 1/2 and h/L = 1/20 for abrupt physical thresholds where waves suddenly change character. They are nothing of the sort. At h/L = 1/2, the exact value of tanh(π) is 0.9963, meaning that replacing tanh(kh) with 1 introduces an error of less than 0.2% in phase speed. At h/L = 1/20, kh = π/10 ≈ 0.3142 whereas tanh(π/10) ≈ 0.3042; replacing the hyperbolic tangent with kh overestimates tanh(kh) by about 3.2%, which translates into an overestimate of roughly 1.6% in phase speed after taking the square root. When greater precision is required in the transitional zone—for example, when modelling swell transformation across a broad continental shelf—oceanographers solve Equation (3.2) directly by iteration rather than forcing the wave into either limiting formula.",
+   "title": "In practice: how sharp are the regime boundaries?",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.3 Deep-Water Waves: Wavelength, Speed, and Dispersion",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "We now examine the deep-water limit in detail. Whenever water is sufficiently deep relative to the wavelength that tanh(kh) may be set equal to 1, the general dispersion relation in Equation (3.2) simplifies immediately to ω² = gk. This compact expression contains a striking physical consequence: the water depth h has vanished altogether. A deep-water wave does not sense the seabed below it, so its wavelength and speed are completely unaffected by submarine ridges, trenches, or abyssal plains far beneath the surface.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To find how wavelength depends on wave period in this limit, we substitute ω = 2π/T and k = 2π/L into ω² = gk:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\\left(\\frac{2\\pi}{T}\\right)^2 = g\\left(\\frac{2\\pi}{L}\\right) \\quad \\Longrightarrow \\quad \\frac{4\\pi^2}{T^2} = \\frac{2\\pi g}{L}",
+   "title": "(3.4)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Cancelling a common factor of 2π and rearranging for L yields the fundamental deep-water wavelength formula:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "L = \\frac{g T^2}{2\\pi}",
+   "title": "(3.5)",
+   "type": "equation"
+  },
+  {
+   "facts": [
+    "tb-deep-water-wavelength"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Thus, whenever the water depth exceeds half the wavelength (h > L/2), the wave lies in the deep-water regime and its wavelength is given uniquely by L = gT²/2π. Because g/(2π) is close to 1.56 m/s² for standard terrestrial gravity, a deep-water wave's wavelength in metres is roughly 1.56 times the square of its period in seconds. Doubling the period of an open-ocean wave therefore quadruples its wavelength: a 5 s wind wave spans barely 39 m from crest to crest, whereas a 10 s swell stretches across 156 m, and a 20 s storm forerunner exceeds 620 m.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Substituting Equation (3.5) into the kinematic relation c = L/T gives the corresponding deep-water phase speed in terms of either period or wavelength:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "c = \\frac{g T}{2\\pi} = \\sqrt{\\frac{g L}{2\\pi}}",
+   "title": "(3.6)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Worked Example 3.1: Wavelength and Speed of an Open-Ocean Swell",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A mature swell train radiating out of a North Atlantic storm has a measured period T = 12 s and travels across an abyssal plain where the water depth is 4,200 m. Taking g = 9.8 m/s², determine its wavelength and phase speed, and verify that the deep-water assumption is justified. Applying Equation (3.5), we compute L = (9.8 m/s² × (12 s)²) / (2π) = 1,411.2 / 6.2832 ≈ 224.6 m, or 225 m to three significant figures. The phase speed follows from c = L/T = 224.6 m / 12 s ≈ 18.7 m/s (equivalent to about 67 km/h, or 36 knots). To check the validity of the calculation, we compare the local depth with half the calculated wavelength: L/2 ≈ 112 m, whereas the abyssal plain is 4,200 m deep. Because the depth exceeds half the wavelength by more than a factor of thirty-seven, the deep-water formulas are essentially exact.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Equation (3.6) reveals a fundamental property of deep-water gravity waves: their phase speed increases in direct proportion to their period (and to the square root of their wavelength). Waves whose speed depends on wavelength or period are said to be dispersive. Dispersion accounts for the familiar transformation of ocean waves with distance from a storm. Inside an active storm region—the fetch—gusting winds generate a chaotic jumble of waves covering a wide range of periods. Once the waves leave the generating area and travel outward across the open basin, the longest-period waves move fastest and pull ahead of the shorter ones. A distant coastline therefore receives not a sudden arrival of mixed storm chop, but an orderly sequence of long, low, smooth swells whose period gradually shortens over the following day or two as slower components catch up.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "When waves are dispersive, an important distinction arises between the speed of an individual wave crest, c, and the speed at which a packet—or group—of waves carries energy across the sea. That energy-propagation speed is the group speed, cg, defined mathematically as the derivative of angular frequency with respect to wavenumber, cg = dω/dk. For the general dispersion relation of Equation (3.2), differentiation gives cg = nc, where the factor n = ½[1 + 2kh/sinh(2kh)]. In the deep-water limit, sinh(2kh) grows exponentially large, so the second term inside the brackets vanishes and n approaches ½:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "c_g = \\frac{d\\omega}{dk} = \\frac{d}{dk}\\!\\left(\\sqrt{gk}\\right) = \\frac{1}{2}\\sqrt{\\frac{g}{k}} = \\frac{c}{2}",
+   "title": "(3.7)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Anyone who has dropped a pebble into a deep pond or watched a boat wake cross a calm harbour has observed this result directly. Individual crests appear at the rear edge of the spreading wave group, advance steadily through the packet, reach maximum height near its centre, and fade away at the leading edge. Each crest moves at speed c, yet the visible envelope of energy advances at only half that rate, cg = c/2. For swell forecasting across an ocean basin, it is the group speed—not the phase speed—that determines when the storm's energy will reach a distant shore. Returning to Worked Example 3.1, although each individual 12 s crest advances at 18.7 m/s, the swell group as a whole crosses the North Atlantic at roughly 9.4 m/s (about 34 km/h), taking roughly 30 hours to cover 1,000 km.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, deep-water waves also experience small departures from the linear dispersion relation whenever their steepness becomes appreciable. Finite-amplitude waves—described by Stokes's expansion in powers of wave steepness—travel slightly faster than Equation (3.6) predicts, by a fractional amount proportional to (πH/L)². Even for a fairly steep storm wave, this nonlinear correction amounts to only a few percent, though over multi-day trans-oceanic journeys it can shift arrival times measurably. Surface currents exert a much larger practical effect: a wave propagating over a steady ocean current such as the Gulf Stream or the Agulhas Current is advected by the flow, so its speed relative to the seabed equals its intrinsic speed plus or minus the component of the current along the wave direction. Waves running against a strong opposing current shorten and steepen sharply, creating notoriously hazardous sea states.",
+   "title": "In practice: steepness corrections and wave–current interaction",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.4 Shallow-Water Waves and the Propagation of Tides",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "We turn next to the opposite extreme, in which the water depth is very small compared with the wavelength. Mathematically, when kh is small, the hyperbolic tangent may be expanded in a Maclaurin series as tanh(kh) = kh − ⅓(kh)³ + ⋯. Retaining only the leading linear term, tanh(kh) ≈ kh, transforms the general dispersion relation in Equation (3.2) into:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\\omega^2 \\approx g k (kh) = g k^2 h",
+   "title": "(3.8)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Dividing both sides by k² immediately gives the square of the phase speed, c² = (ω/k)² = gh, and taking the positive square root produces the shallow-water wave speed equation:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "c = \\sqrt{gh}",
+   "title": "(3.9)",
+   "type": "equation"
+  },
+  {
+   "facts": [
+    "tb-shallow-speed-method"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "In the shallow-water limit, which is valid whenever h < L/20, the wave speed is given by c = √(gh) and depends solely on water depth and gravity, with neither period nor wavelength appearing in the result. Because all periods travel at the same speed in a given depth, shallow-water waves are non-dispersive, and their group speed equals their phase speed (cg = c). Crucially, astronomical tides count as shallow-water waves everywhere on Earth—even across the deepest abyssal plains—because their wavelengths span hundreds of kilometres on continental shelves and thousands of kilometres in the open ocean, always vastly exceeding twenty times the water depth. When a shallow-water crest traverses a stretch of roughly uniform depth, its travel time is found directly as distance divided by wave speed (travel time = distance / c).",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Notice how profoundly this connects Chapter 2 to the present chapter. When we examined cotidal charts in Chapter 2, we observed that high water does not occur simultaneously along a coastline; instead, the tidal wave requires hours to sweep across marginal seas and continental shelves. Equation (3.9) provides the quantitative key to those phase lags. In the open ocean, where depths average roughly 4,000 m, a tidal crest travels at √(9.8 × 4,000) ≈ 198 m/s, or more than 700 km/h. Upon climbing the continental slope onto a shallow shelf, however, the wave slows dramatically, its wavelength contracts in proportion to its speed (since L = cT and the tidal period T is fixed by astronomical forcing), and its progress across the shelf can be tracked hour by hour. The following worked example illustrates the calculation for a representative shelf.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Worked Example 3.2: A Tidal Crest Crossing a Continental Shelf",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "tb-worked-example-shelf"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "In Worked Example 3.2, we estimate how long a tidal crest takes to cross a wide continental shelf 200 km across with a uniform water depth of 40 m, using g = 9.8 m/s². First, we determine the propagation speed of the crest from the shallow-water formula: c = √(gh) = √(9.8 m/s² × 40 m) = √(392 m²/s²) ≈ 19.799 m/s, which rounds to c ≈ 19.8 m/s. Next, we convert the shelf width into metres (200 km = 2.00 × 10⁵ m) and divide the distance by the wave speed to obtain the transit time: t = (2.00 × 10⁵ m) / (19.799 m/s) ≈ 10,102 s, or t ≈ 1.01 × 10⁴ s. Dividing by 3,600 s/h converts this duration into hours, giving t ≈ 2.8 h. As a final sanity check, a semidiurnal tide with period T ≈ 12.42 h (4.47 × 10⁴ s) moving at 19.8 m/s has a wavelength on this shelf of L = cT ≈ 885 km, so the relative depth is h/L = 40 m / 885,000 m ≈ 4.5 × 10⁻⁵, confirming by more than three orders of magnitude that the shallow-water calculation is justified.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, observed tidal propagation times across real continental shelves—such as the Celtic and North Seas or the wide Patagonian Shelf—often depart from the simple uniform-depth estimate by 20% or more. Four real-world complications account for most of the discrepancy. First, actual shelves rarely have a constant depth; where depth varies gradually with distance x, the travel time must be evaluated by summing or integrating dx/√(gh(x)) across successive depth bands. Second, seabed friction extracts energy from the tidal currents and slows the crest slightly, especially in water shallower than 20 m. Third, partial reflection from the coastline superposes an outgoing wave onto the incoming wave, creating a mixed progressive-and-standing oscillation whose apparent crest speed differs from √(gh). Fourth, on shelves wide enough for Earth's rotation to matter, the Coriolis force deflects the tidal flow and binds the wave to the coast as a Kelvin wave, whose speed remains √(gh) in the inviscid limit but whose amplitude decays exponentially offshore.",
+   "title": "In practice: real tidal transit times across continental shelves",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Tides are not the only planetary-scale shallow-water waves in the ocean. Tsunamis—generated by sudden vertical displacement of the seafloor during subduction-zone earthquakes, or less frequently by submarine landslides and volcanic collapses—typically have periods between 10 and 60 minutes and wavelengths of 100 to 500 km in the open ocean. Because 4,000 m is still well below one-twentieth of such wavelengths, a tsunami behaves as a shallow-water wave from the moment it forms. Across the deep Pacific it races at roughly 700 km/h—comparable to a commercial jet airliner—while standing barely half a metre high at the surface, passing almost unnoticed beneath ships at sea. As it reaches a continental shelf and enters water 10 m deep, its speed plunges to √(9.8 × 10) ≈ 9.9 m/s (about 36 km/h). Because the rear of the wave continues to catch up with the decelerating front, the wave's length compresses sharply and its energy piles upward into a towering bore or surging wall of water along the shore.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.5 Water-Particle Motion Beneath Progressive Waves",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "It is easy, when standing on a headland watching orderly lines of crests march endlessly toward a beach, to imagine that the ocean itself is streaming shoreward at the phase speed c. Yet a simple observation refutes this impression: a gull resting on the sea surface, or a floating marker buoy anchored with slack line, bobs up and down and rocks forward and backward as each wave passes, returning very nearly to its starting point once the trough has gone by. What travels across the basin at speed c is the waveform—the phase of elevation and pressure—not the water molecules themselves.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Note the terminology carefully: throughout wave mechanics, the phase speed c (celerity) refers to the speed of the advancing wave profile, whereas the orbital velocity components (u horizontal, w vertical) denote the instantaneous velocity of individual water parcels. Even in large ocean swell, orbital speeds are ordinarily much smaller than the phase speed until the wave approaches breaking.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Within linear Airy theory, each fluid parcel executes a closed periodic trajectory as a wave passes overhead. Beneath a crest, water parcels move forward in the direction of wave advance; as the crest passes and the water surface falls, they move downward; beneath the trough, they move backward against the direction of wave propagation; and as the next crest approaches, they rise again to complete the cycle. What changes dramatically between wave regimes—and with depth beneath the free surface—is the shape and size of these water-parcel paths. Figure 3.3 contrasts the vertical structure of particle motion in deep water with that in shallow water.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-fig-orbital-motion"
+   ],
+   "items": [
+    "Deep water (h > L/2)",
+    "Shallow water (h < L/20)",
+    "Wave direction",
+    "Circular particle orbits",
+    "Surface orbit diameter = H",
+    "Depth = L/2: orbits shrink to ~4% of surface size",
+    "Wave base (depth L/2): negligible motion below",
+    "Flattened elliptical orbits",
+    "Horizontal back-and-forth oscillation at seabed",
+    "Seabed"
+   ],
+   "rows": [],
+   "text": "A two-panel side-by-side textbook cross-section diagram comparing water-particle orbital motion with depth beneath progressive waves travelling from left to right. The left panel represents deep water (h > L/2): a sinusoidal wave of height H and wavelength L moves rightward along the top surface. Beneath the surface, vertical columns of particle trajectories are drawn as exact circles with small clockwise arrows indicating motion (forward under the crest, downward on the back face, backward under the trough, upward on the front face). At the free surface, the circles have diameter equal to the wave height H. Moving downward with depth, the circles shrink rapidly in an exponential progression; at a horizontal dashed line marking depth L/2 (wave base), the circular orbits are very small, about 4% of their surface diameter, and the deeper water below L/2 is shaded calmly to show virtually no wave motion. The right panel represents shallow water (h < L/20): a long wave travels rightward over a nearby flat seabed. Here the particle paths are drawn as horizontally stretched, flattened ellipses with clockwise directional arrows. From the surface down toward the seabed, the horizontal width of these flattened ellipses remains nearly constant while their vertical height diminishes steadily, flattening completely at the bottom into purely horizontal back-and-forth double-headed arrows sliding along the seabed.",
+   "title": "Figure 3.3: Variation of water-particle motion with depth beneath progressive waves in deep water and in shallow water.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The physical contrast illustrated in Figure 3.3 explains why the relative depth ratio h/L governs whether a wave \"feels the bottom\". In deep water, the pressure fluctuations created by the alternating weight of crests and troughs die away rapidly downward through the water column. Long before reaching the seafloor, the oscillatory currents have faded to insignificance; the level below which wave disturbance becomes negligible is known in coastal geology as the wave base. Because storm waves have much longer wavelengths than fair-weather chop, the storm wave base lies far deeper than the fair-weather wave base—a distinction that plays a major role in interpreting continental-shelf sediments, as we shall see in Chapter 4.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Once a wave moves into shallower water where the seafloor intersects the zone of active wave motion, the impermeable bed enforces a strict kinematic boundary condition: vertical velocity must vanish at the seabed. Water parcels near the bottom can no longer rise and fall freely; instead, their motion is constrained to surge back and forth parallel to the bed with every passing crest and trough. This oscillating bottom boundary layer has two major consequences for coastal oceanography. First, friction between the oscillating water and the seabed dissipates mechanical energy from the wave, reducing its height over broad, shallow shelves. Second, when the peak near-bed orbital velocity exceeds the threshold required to dislodge sediment grains, waves begin to form sand ripples, lift silt into suspension, and drive nearshore sediment transport.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, particle trajectories in real waves of finite amplitude do not quite close. Because a water parcel sits slightly higher in the water column during the forward half of its cycle (under the crest) than during the backward half (under the trough), and because orbital speeds decay with depth, the parcel experiences a slightly stronger forward velocity at the top of its path than backward velocity at the bottom. After each complete wave period, it ends up displaced a small distance forward in the direction of wave travel. This slow residual transport, discovered by George Gabriel Stokes in 1847, is called Stokes drift. Although Stokes drift is typically only a few percent of the orbital velocity, it acts continuously over hours and days and makes an important contribution to the onshore movement of buoyant debris, larval organisms, and surface oil slicks. In a closed basin or against an impermeable coast, the onshore Stokes drift near the surface must be balanced by a weak offshore return flow—often called undertow—deeper in the water column.",
+   "title": "In practice: unclosed paths and Stokes drift",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.6 Wave Shoaling, Refraction, and Energy Conservation",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Having established the behaviour of waves in uniform deep water and uniform shallow water, we can now follow a swell train as it leaves the open ocean and crosses a gently sloping continental shelf toward the shore. This progressive adjustment of wave properties to decreasing water depth is known as wave shoaling. One quantity remains strictly conserved throughout steady shoaling over a static seabed: the wave period T. Because wave crests are neither created nor destroyed in transit, the rate at which crests enter any region must equal the rate at which they leave it, so T (and hence angular frequency ω) remains fixed at its deep-water value T₀.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Every other wave parameter, however, must adjust. As depth h diminishes, the dispersion relation (Equation 3.3) dictates that the phase speed c decreases steadily from its deep-water value c₀ toward the shallow-water limit √(gh). Because L = cT and T is invariant, the wavelength L contracts in direct proportion to the falling phase speed. An observer watching swell from a cliff top sees the spacing between successive crests grow visibly tighter as the waves march into the shallows.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "What happens to the wave height H during shoaling? To answer that question we must track the mechanical energy carried by the wave. In linear theory, a progressive wave possesses both potential energy—stored in lifting water above the still-water level at the crests and lowering it at the troughs—and kinetic energy associated with the oscillatory motion of water parcels throughout the water column. Averaged over one full wavelength and one full period, these two contributions are exactly equal, and the total mean wave energy per unit horizontal area of sea surface, E (in joules per square metre), is proportional to the square of the wave height:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "E = \\frac{1}{8}\\rho g H^2",
+   "title": "(3.10)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "where ρ is the density of seawater (roughly 1,025 kg/m³). Because wave energy is transported forward at the group speed cg, the rate at which energy crosses a line parallel to the wave crests—the wave energy flux, or wave power per unit crest length, P (in watts per metre)—equals P = Ecg. If waves advance straight toward a straight, gently sloping coastline without losing energy to bottom friction or reflection, then energy flux must be conserved between deep water (subscript 0) and any shallower depth: Ecg = E₀cg₀. Substituting Equation (3.10) and cancelling the constant factor ⅛ρg yields the linear shoaling relation:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\\frac{H}{H_0} = \\sqrt{\\frac{c_{g0}}{c_g}}",
+   "title": "(3.11)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Equation (3.11) produces a subtle and often surprising result in intermediate water. Recall that the group speed is cg = nc, where n rises from ½ in deep water to 1 in shallow water. As a wave first begins to feel the bottom in intermediate water, the factor n increases slightly faster than the phase speed c declines. Consequently, the product cg = nc initially rises a few percent above its deep-water value cg₀, causing the wave height H to dip modestly—reaching a minimum of roughly 0.91 H₀ near h/L₀ ≈ 0.16—before beginning to grow. Once the wave moves into still shallower water, n approaches its ceiling of 1 and cg drops relentlessly alongside c = √(gh). Because cg ∝ h^(1/2) in shallow water, Equation (3.11) predicts that wave height grows in proportion to h^(−1/4)—a classical result known as Green's law. Simultaneously, wavelength shrinks as h^(1/2), so wave steepness H/L escalates rapidly in proportion to h^(−3/4), driving the wave steadily toward instability.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "So far we have assumed that crests approach the shoreline head-on. In nature, deep-water swell usually approaches a coast at an oblique angle, or encounters submarine shoals, canyons, and curving bays. Whenever different segments of a single wave crest lie over different water depths in intermediate or shallow water, the portion of the crest in shallower water moves more slowly than the portion in deeper water. Just as a beam of light bends upon entering glass of higher refractive index, the wave crest swings around toward alignment with the underwater depth contours. This bending of waves by variations in seabed depth is wave refraction. Over straight, parallel depth contours, the local angle θ between a wave crest and the bottom contour obeys Snell's law:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\\frac{\\sin\\theta_1}{c_1} = \\frac{\\sin\\theta_2}{c_2}",
+   "title": "(3.12)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To visualise how refraction redistributes wave energy along an irregular coastline, oceanographers draw wave orthogonals—also called wave rays—everywhere perpendicular to the wave crests, spaced equally in deep water so that the same amount of wave power flows between every adjacent pair of rays. Figure 3.4 illustrates the result along a coast alternating between a projecting headland and recessed bays. Because water is shallower off the headland than at the same offshore distance in the adjacent bays, crests bend inward around the headland and rays converge onto its flanks and tip. The same deep-water energy flux is squeezed into a narrower strip of shoreline, raising local wave heights and intensifying coastal erosion. Conversely, over the deeper troughs leading into the bays, rays fan outward and diverge, spreading the energy across a broader expanse of beach and producing calmer water conducive to sediment deposition. Over geological timescales, this differential focus of wave energy acts to wear back headlands and fill embayments, gradually straightening irregular coasts.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Deep-water wave crests",
+    "Wave orthogonals (rays)",
+    "Headland (energy convergence)",
+    "Bay (energy divergence)",
+    "Submerged depth contours",
+    "Higher breakers",
+    "Lower breakers"
+   ],
+   "rows": [],
+   "text": "A plan-view (map-view) textbook diagram of a coastline featuring a prominent central rocky headland flanked on both sides by gentle sandy bays. Dashed curves parallel to the shore indicate submerged depth contours shoaling toward land. Near the top (offshore in deep water), parallel solid lines represent incoming deep-water wave crests, crossed at right angles by equally spaced thin arrowed lines labelled Wave orthogonals (rays). As the wave crests approach the submerged contours around the headland, they bend so that they wrap partially around the headland and become nearly parallel to the shore inside the bays. The arrowed wave orthogonals converge tightly onto the tip and sides of the headland (labelled Headland (energy convergence) and Higher breakers) while spreading widely apart inside the two bays (labelled Bay (energy divergence) and Lower breakers).",
+   "title": "Figure 3.4: Refraction of progressive wave crests and orthogonal wave rays along an indented coastline, concentrating energy on headlands and dispersing it within bays.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, refraction is seldom the only process modifying waves near a coast. When waves pass the tip of a rocky island, a jetty, or a harbour breakwater, energy spreads laterally along the crests into the sheltered geometric shadow zone—a phenomenon called wave diffraction—which explains why swell still reaches moored boats tucked behind a sea wall, albeit with diminished height. Furthermore, the frictionless assumption behind Equation (3.11) breaks down noticeably on very wide, gently sloping continental shelves, especially where the bed is rough with coral rubble, coarse ripples, or dense kelp forests. On such shelves, bottom friction can sap a large fraction of the incoming energy flux before the waves ever reach the surf zone, so that actual breaking heights remain substantially lower than the frictionless shoaling curve would predict. Conversely, when steep underwater shoals cause wave rays to cross—forming a caustic—linear refraction theory breaks down and nonlinear interactions must be invoked.",
+   "title": "In practice: diffraction, bottom friction, and real shoaling heights",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.7 Wave Breaking and the Surf Zone",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "As shoaling continues to heighten a wave while shortening its wavelength, the wave profile departs markedly from a gentle sine curve: the crests sharpen into narrow ridges separated by broad, flat troughs, and the water-parcel speed at the crest grows rapidly while the phase speed of the wave slows. Clearly this process cannot proceed indefinitely. Eventually the wave reaches a hydrodynamic limit of stability, loses its coherent form, and breaks, converting organised mechanical wave energy into turbulent kinetic energy, entrained air bubbles, heat, nearshore currents, and sediment motion.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Two distinct physical limits govern wave breaking. Far from shore, in deep water where the seabed plays no role, a wave breaks when its steepness H/L grows too large—specifically, theoretical analysis by Stokes and Michell showed that a steady deep-water wave attains a sharpest possible crest with an included interior angle of 120° at a steepness of roughly H/L ≈ 1/7 (about 0.142). Beyond this limit, wind-driven crests topple forward into the familiar whitecaps of a stormy sea. Near a coastline, however, most ocean swell breaks long before its steepness reaches 1/7, because the local water depth itself imposes a stricter ceiling on wave height. As the crest becomes high relative to the dwindling water depth h, the forward orbital velocity of water at the crest catches up with and overtakes the decelerating phase speed c = √(gh); unable to remain supported by the water column underneath, the upper crest surges ahead of the wave base and collapses.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-breaker-index"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "For depth-limited breaking in shallow water, first-year coastal analysis relies on a simple empirical and theoretical ratio linking the wave height at the point of breaking to the local water depth: a wave breaks when H/h is approximately 0.78, a dimensionless threshold known as the breaker index. Denoted γb = Hb/hb, this criterion emerged originally from J. McCowan's 1894 theoretical analysis of the maximum stable height of a solitary wave over a horizontal bed, and it remains a remarkably serviceable rule of thumb on ordinary sandy beaches. Thus, an approaching swell whose shoaled height reaches 1.5 m will ordinarily begin to break once it enters water roughly 1.9 m deep, whereas a 3 m storm wave will break farther offshore in water close to 3.8 m deep.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, the depth at which waves actually break varies noticeably around the standard horizontal-bed estimate. Laboratory flume experiments and field measurements show that steeper beaches allow waves to shoal slightly further before collapsing, raising the observed height-to-depth ratio at breaking to 0.9 or even above 1.1 on steep shingle shores, whereas very gentle, dissipative sand beaches often see waves begin to crumble at ratios closer to 0.6. Local wind direction also shifts the break point: a stiff offshore breeze pushes against the advancing crest and holds it upright longer into shallower water, producing clean, hollow breakers, whereas a strong onshore wind blows the tops off crests prematurely in deeper water. On barred beaches, large waves commonly break across an outer submerged sandbar, lose a portion of their height, reform into smaller unbroken waves across the deeper trough landward of the bar, and break a second time closer to the water's edge.",
+   "title": "In practice: what shifts the break point on a real beach?",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Once breaking begins, the nearshore region extending from the outermost line of breakers to the shoreline—the surf zone—becomes one of the most energetic environments on Earth. Even casual beachgoers notice that breaking waves do not all behave in the same way. Some crumble gently across hundreds of metres of shallow foam; others arch into dramatic hollow tubes that slam violently onto a narrow band of sand; still others scarcely curl at all, instead sliding swiftly up a steep pebble bank. Coastal scientists classify breakers into four principal types according to their geometry and mode of energy release. While both the slope of the seabed (tan β) and the offshore steepness of the incoming waves (H₀/L₀) influence which form develops—a combination expressed quantitatively by the surf similarity parameter, or Iribarren number, ξ₀ = tan β / √(H₀/L₀)—for typical ocean swell the dominant control is the gradient of the beach itself. Table 3.2 summarises the four breaker types against beach slope.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-breaker-types-table"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Breaker Type",
+     "Beach Slope",
+     "Characteristic Profile and Breaking Motion",
+     "Surf-Zone Energy Dissipation"
+    ],
+    [
+     "Spilling",
+     "Gentle slopes",
+     "Unstable foam and air bubbles form at the top of the crest and cascade steadily down the forward face as the wave continues shoreward.",
+     "Gradual dissipation across a broad surf zone; negligible reflection of wave energy."
+    ],
+    [
+     "Plunging",
+     "Moderate-to-steep slopes",
+     "The shoreward face steepens past vertical and the crest curls forward as a coherent jet, trapping a pocket of air before plunging into the trough.",
+     "Intense, abrupt energy release over a narrow band, generating strong turbulence and sediment suspension."
+    ],
+    [
+     "Collapsing",
+     "Steeper slopes",
+     "Transitional form in which the upper crest does not fully curl over; instead, the lower portion of the steepened wave front buckles and collapses in a burst of foam.",
+     "Rapid energy dissipation very close to the beach face, accompanied by modest seaward reflection."
+    ],
+    [
+     "Surging",
+     "Very steep slopes",
+     "The advancing wave front remains mostly intact and slides smoothly up the steep beach face as a foaming surge without toppling forward.",
+     "Little or no true surf zone; a large share of the incident wave energy is reflected back out to sea."
+    ]
+   ],
+   "text": "Slope categories reflect typical ocean swell steepness. For a fixed seabed gradient, unusually steep local wind waves shift breaking toward the spilling end of the sequence, whereas very long, low-steepness swell shifts breaking toward the surging end.",
+   "title": "Table 3.2: Classification of surf-zone breaker types by beach slope.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Wave breaking does not simply destroy wave motion; it also redistributes momentum in ways that alter the mean sea level right along the shore. Just outside the break point, where waves are still growing by shoaling, the excess momentum flux carried by the waves—known as radiation stress—slightly depresses the mean water surface by a few centimetres, a phenomenon called wave set-down. Inside the surf zone, however, as breaking rapidly reduces wave height and wave momentum flux, the remaining momentum is transferred to the water column as a shoreward force balanced by a landward tilt of the mean water surface. This rise in mean water level toward the beach is wave set-up, and during severe storms it can add tens of centimetres—occasionally more than a metre—to the coastal water level on top of the astronomical tide and wind-driven storm surge. Because incoming ocean swell arrives in alternating groups of higher and lower waves, set-up itself oscillates over timescales of one to several minutes, exciting low-frequency infragravity oscillations known as surf beat that run far up the beach face. Together, breaking waves, set-up, and oblique wave approach generate the longshore currents and rip currents that shape coastlines, setting the stage directly for the coastal processes and landforms examined in Chapter 4.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.8 Chapter Summary and Review Exercises",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Linear wave theory provides a unified physical framework connecting ripples, wind seas, ocean swell, tsunamis, and the astronomical tides of Chapters 1 and 2. Rather than absolute water depth, it is the dimensionless relative depth h/L that separates waves into deep-water, intermediate, and shallow-water regimes via the general dispersion relation ω² = gk tanh(kh). In deep water, the seabed has no dynamical influence, phase speed grows with period, waves disperse into orderly swell trains, and energy travels at half the phase speed. In shallow water, phase speed is fixed purely by local depth, dispersion vanishes, and wave crests and wave energy advance together. As ocean waves migrate onto continental shelves, period remains conserved while shoaling and refraction shorten wavelengths, redirect crests toward the contours, focus energy onto headlands, and drive waves to depth-limited breaking across a surf zone whose character depends on beach gradient and wave steepness. Real coasts invariably add friction, currents, finite-amplitude drift, and irregular bathymetry to this clean baseline, yet the fundamental linear principles developed here remain indispensable for interpreting every wave-dominated shore.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "1. A wind-generated wave train in the central Pacific has a period of 8.0 s where the ocean depth is 4,800 m. Taking g = 9.8 m/s², calculate its wavelength, phase speed, and group speed. Verify that the deep-water approximation holds, and determine how long the wave energy takes to travel 1,200 km toward a distant island chain.",
+    "2. An undersea earthquake off the coast of Chile generates a tsunami that crosses an abyssal plain of average depth 4,000 m. Using g = 9.8 m/s², estimate the speed of the tsunami in metres per second and kilometres per hour, and find its approximate transit time across a 6,000 km span of open ocean. Discuss two physical reasons why an operational tsunami warning centre would refine this uniform-depth calculation.",
+    "3. Explain in physical terms why a single wave train entering an embayment flanked by rocky headlands produces taller breakers at the headlands than at the head of the bay, even if the offshore wave height is uniform everywhere. Sketch the expected pattern of wave crests and orthogonals.",
+    "4. A long-period swell with a deep-water height of 1.2 m and a period of 14 s approaches a straight, gently sloping coastline at an offshore angle of 30° to the depth contours. Explain qualitatively how its period, wavelength, phase speed, direction of travel, and height change as it moves from 500 m depth into 10 m depth. Why does wave height dip slightly in intermediate water before rising strongly near the surf zone?",
+    "5. Contrast the surf-zone energy dissipation and beach-face conditions expected when identical 1.5 m ocean swell breaks on (a) a broad, gently sloping fine-sand beach and (b) a steep coarse-gravel shingle beach. How would an increase in the period of the incoming swell alter the tendency of waves to reflect from the steeper beach?"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  }
+ ]
+}

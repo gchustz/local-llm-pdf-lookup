@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<defs>
+<radialGradient id="paper" cx="50%" cy="50%" r="75%"><stop offset="0" stop-color="#f4ead2"/><stop offset="0.8" stop-color="#e8d9b4"/><stop offset="1" stop-color="#cdb98a"/></radialGradient>
+<radialGradient id="moss" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#8a9a56"/><stop offset="0.6" stop-color="#5d6e3a"/><stop offset="1" stop-color="#363f22"/></radialGradient>
+<radialGradient id="peat" cx="50%" cy="20%" r="90%"><stop offset="0" stop-color="#7a6244"/><stop offset="1" stop-color="#3e2f20"/></radialGradient>
+<filter id="smudge" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="0.6"/></filter>
+<radialGradient id="vig" cx="50%" cy="50%" r="70%"><stop offset="0.7" stop-color="#7a5a2a" stop-opacity="0"/><stop offset="1" stop-color="#5a4020" stop-opacity="0.45"/></radialGradient>
+</defs>
+<rect width="800" height="600" fill="url(#paper)"/>
+<g filter="url(#smudge)" stroke="#2a2418" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- ground wash -->
+<ellipse cx="400" cy="470" rx="340" ry="60" fill="#b9a878" opacity="0.35" stroke="none"/>
+<!-- hummock -->
+<path d="M150 470 Q180 380 300 360 Q400 345 500 360 Q620 380 660 470 Q500 500 400 498 Q250 500 150 470Z" fill="url(#peat)" stroke-width="2"/>
+<g stroke-width="0.8" opacity="0.7">
+<path d="M190 450 l40 -30 M210 462 l50 -38 M240 470 l50 -40 M270 478 l50 -40 M520 400 l40 30 M550 395 l50 40 M580 410 l40 35 M500 430 l40 35 M300 485 l60 -30 M420 490 l50 -35"/>
+</g>
+<!-- ground tufts -->
+<path d="M120 480 Q300 520 450 505 Q620 520 700 480" stroke-width="1.2"/>
+<!-- figure body -->
+<path d="M300 375 Q290 300 330 255 Q345 215 400 210 Q455 215 468 260 Q505 305 500 375 Q400 400 300 375Z" fill="url(#moss)" stroke-width="2.2"/>
+<!-- head hood -->
+<path d="M345 262 Q350 205 400 200 Q450 205 455 262 Q400 285 345 262Z" fill="#6b7c42" stroke-width="1.8"/>
+<!-- moss layers -->
+<g fill="#7f9150" stroke-width="1.2">
+<path d="M310 360 Q325 335 345 350 Q360 330 380 350 Q400 330 420 350 Q440 330 455 350 Q475 335 492 360 Q400 385 310 360Z"/>
+<path d="M318 325 Q335 300 352 318 Q372 298 390 318 Q410 298 430 318 Q450 300 478 325 Q400 345 318 325Z"/>
+<path d="M335 290 Q350 270 368 285 Q388 265 405 285 Q425 265 442 285 Q455 275 462 295 Q400 310 335 290Z"/>
+</g>
+<!-- face -->
+<ellipse cx="400" cy="250" rx="30" ry="20" fill="#4a5630" stroke="none"/>
+<circle cx="388" cy="247" r="4.5" fill="#f3efd8" stroke-width="1"/>
+<circle cx="412" cy="247" r="4.5" fill="#f3efd8" stroke-width="1"/>
+<circle cx="388" cy="247" r="1.2" fill="#222" stroke="none"/><circle cx="412" cy="247" r="1.2" fill="#222" stroke="none"/>
+<path d="M400 250 L397 263 L403 263" stroke-width="1.4" fill="#c9bb90"/>
+<!-- hatching shadow on body -->
+<g stroke-width="0.8" opacity="0.8">
+<path d="M440 300 l-30 40 M450 305 l-30 45 M460 312 l-30 50 M470 322 l-30 52 M480 335 l-30 45 M490 350 l-25 30"/>
+<path d="M305 340 l15 25 M315 330 l15 30 M325 322 l12 28"/>
+</g>
+<!-- texture tufts -->
+<g stroke-width="0.9"><path d="M350 240 q5 -12 10 0 M440 238 q5 -12 10 0 M380 215 q5 -10 10 0 M410 212 q5 -10 10 0 M330 300 q4 -9 9 0 M470 300 q4 -9 9 0"/></g>
+<!-- cattails -->
+<g stroke-width="1.6">
+<path d="M580 480 Q585 380 575 280"/><path d="M610 485 Q620 390 640 310"/><path d="M555 485 Q540 400 520 340"/>
+<g fill="#5a3a22"><rect x="571" y="262" width="9" height="40" rx="4"/><rect x="636" y="292" width="9" height="38" rx="4" transform="rotate(12 640 310)"/><rect x="515" y="322" width="9" height="36" rx="4" transform="rotate(-15 520 340)"/></g>
+<path d="M575 262 l0 -18 M642 292 l4 -16 M518 322 l-4 -14"/>
+<path d="M570 480 Q540 430 530 400 M600 485 Q590 440 600 410" stroke-width="1"/>
+</g>
+<!-- cotton-grass -->
+<g stroke-width="1">
+<path d="M200 480 Q195 430 185 395 M225 485 Q230 440 240 410 M170 485 Q160 450 140 430 M255 488 Q265 450 290 440"/>
+<g fill="#fbf8ee"><circle cx="185" cy="392" r="7"/><circle cx="240" cy="407" r="6.5"/><circle cx="140" cy="427" r="6"/><circle cx="291" cy="437" r="6"/></g>
+<path d="M180 388 l-5 -3 M190 387 l5 -4 M236 403 l-5 -3 M246 402 l5 -3" stroke-width="0.6"/>
+<path d="M660 490 Q665 450 680 430" /><circle cx="680" cy="426" r="6" fill="#fbf8ee"/>
+</g>
+<!-- grass blades -->
+<g stroke-width="0.9"><path d="M100 500 l8 -30 l6 30 M330 505 l10 -25 l4 25 M470 508 l-6 -28 l14 28 M700 500 l6 -26 l6 26 M60 510 l6 -24 l6 24"/></g>
+<!-- walking stick -->
+<path d="M110 548 L560 528 L563 535 L113 556Z" fill="#8a6a40" stroke-width="1.6"/>
+<path d="M110 548 Q95 546 96 558 Q100 568 113 556" fill="#8a6a40" stroke-width="1.6"/>
+<g stroke-width="0.7"><path d="M180 553 l60 -3 M300 545 l80 -4 M400 548 l100 -5 M250 538 l-3 14 M420 533 l-3 12"/></g>
+<!-- ruler ticks for scale -->
+<g stroke-width="1"><path d="M200 566 v8 M300 562 v8 M400 558 v8 M500 554 v8 M200 570 H500"/></g>
+<!-- leader lines -->
+<g stroke-width="1" stroke="#3a2a18">
+<path d="M330 300 L230 200 L200 200"/>
+<path d="M412 246 L520 170 L545 170"/>
+<path d="M270 440 L150 360 L120 360"/>
+<path d="M185 390 L120 300 L100 300"/>
+<path d="M300 546 L300 585 L330 585"/>
+</g>
+</g>
+<g font-family="Georgia, serif" font-style="italic" font-size="17" fill="#2a2418">
+<text x="100" y="195" text-anchor="start">Moss mantle</text>
+<text x="550" y="175">Eyes, pale</text>
+<text x="40" y="355">Hummock of peat</text>
+<text x="60" y="295">Cotton-grass</text>
+<text x="340" y="590">Walking stick (for scale)</text>
+</g>
+<rect width="800" height="600" fill="url(#vig)"/>
+</svg>

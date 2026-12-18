@@ -1,0 +1,56 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Return at dawn",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "",
+   "text": "Page one, top tier, a wide panel. Pale grey-blue dawn over the harbour town, brush wash left deliberately streaky. The woman in the mustard raincoat comes down the last of the lighthouse steps and onto a cobbled lane, hood down, hair damp. Her boots leave faint prints on the wet stones. Behind her, small and high in the corner, the lighthouse lamp is dark and a single gull crosses its gallery. Keep the mustard as the only warm note on the page; everything else is cool ink and thinned gouache. Leave generous empty sky so the page feels quiet.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "",
+   "text": "Page one, middle tier, three narrow vertical panels of equal width, read left to right. First: the shuttered market, awnings rolled, crates stacked and tied with rope, a cat asleep on a barrel. Second: a long empty street seen from behind her, lamp-posts still lit but paling, puddles holding the sky. Third: her hand, close up, brushing a wet iron railing as she passes, drops running down the sleeve cuff. No figures other than hers and the cat. The streets should feel emptied, not abandoned: a lit upstairs window, a milk crate on a step.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "",
+   "text": "Page one, bottom tier, a medium panel. She stops at a street corner and takes the letter from inside her coat. Show the envelope clearly: cream paper, a slightly crooked fold, a wax seal in dark red. She holds it in both hands and looks at it a moment before looking up. Her face is in three-quarter profile, tired but calm, eyes slightly lowered. Raindrops on the shoulders of the coat catch light. A faint corner of red is visible at the panel's right edge, hinting at what she is walking toward.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "",
+   "text": "Page two, large panel filling the upper two thirds. A squat red pillar box stands against a salt-stained brick wall at the corner of a small square, its paint chipped at the edges and flecked with rust near the base. The woman stands at its side, arm raised, the letter half-way into the slot, her fingers still pinching the corner. On the cast plate below the slot the number 17 is painted in white, in thick, slightly uneven brush numerals, large enough to be read at a glance. A thin line of early sunlight touches the top of the box and her hood. Paint the red with heavy gouache so it is the richest colour in the comic's last pages, set beside the mustard of her coat.",
+   "items": [
+    "17"
+   ],
+   "rows": [],
+   "facts": [
+    "silent-postbox-17"
+   ]
+  },
+  {
+   "type": "figure",
+   "title": "",
+   "text": "Page two, bottom third, a wide short panel that closes the story. Seen from behind and from a distance, she walks away across the square toward a street that slopes down to the water, hands in her pockets, coat swinging. The pillar box is small and red on the left; the sun has fully cleared the rooftops and her shadow runs long beside her. A few pigeons lift from the cobbles. Nothing else happens. Leave the right third of the panel as open, pale paper and let her figure be the last mark on the page, still walking.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

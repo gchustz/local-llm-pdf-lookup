@@ -1,0 +1,352 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "3. Rear Drum Brakes",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Getting acquainted with the rear brake",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You will find a pair of internally expanding shoes at each end of the rear axle. A double-ended wheel cylinder operates the upper ends of the shoes. The lower ends bear against a slotted abutment on the backplate. The drum fits over the wheel studs and comes away separately, so you can do a complete shoe job without disturbing the hub bearings.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The parking brake cable enters the backplate below the axle tube. It pulls on a long lever carried on the rear shoe. Look just below the wheel cylinder and you will see the telescopic strut which transfers the effort of the lever to the front shoe. This strut also takes up lining wear.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For convenience we'll call the shoe nearest the cab the front shoe throughout this job. Left and right are as you see them from the driver's seat. It's surprisingly easy to get turned round when you're sitting on a low stool facing the end of an axle!",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "What you will need",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "A rear shoe set and a fitting kit for the T350 3,500 kg axle application",
+    "Return spring pliers, a hold-down cup tool and a narrow brake spoon",
+    "A drum micrometer and a shoe setting gauge with a range of at least 310 mm",
+    "A small pair of long-nose pliers and two M8 × 1.25 forcing screws with plain ends",
+    "Brake cleaning equipment, a shallow catch tray and a tube of Korvane B17 brake assembly grease"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Allow yourself room to lay out two sets of parts. The shoe set serves the whole axle and the little bags in the fitting kit each serve one wheel. Leave the second bag closed until you come to the second wheel.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Before you lift",
+   "text": "Park on a firm, level surface and chock both front wheels in both directions. You will need to leave the parking brake fully released while the truck is on stands. Use the rear lifting and support points described in Section 1.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Taking off the drums",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "1. Slacken the rear wheel nuts, raise and support the truck and remove the rear wheels. Run a piece of chalk across the end of one stud and on to the face of the drum. Give the other drum two chalk marks. You'll now be able to put both drums back in their original positions even if they make a trip together to the wash bench.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "2. Check for slack in the two short cables at the parking brake equaliser. If either cable is tight, back off the equaliser locknut and adjusting nut until both cables hang free. Have a look at the cable casings where they sit in the brackets on the axle. A casing pulled part way out of its seat can keep a brake applied.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "3. Remove the two countersunk drum screws. Try drawing the drum towards you with a hand on either side of the rim. If it sticks at the centre, clean the exposed edge of the hub register and fit the forcing screws in the two vacant threaded holes. Give each screw half a turn in succession until the drum breaks free of the register.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "4. If the drum comes out a little way and springs back when you let go, the shoes are catching on a wear ridge. Take out the forcing screws. Pull the oval rubber plug from the backplate and use a small screwdriver to hold the adjuster pawl clear of the teeth. Use the spoon to shorten the strut a few teeth at a time. Try the drum again after each movement.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Keep the dust down",
+   "text": "Put the tray under the brake before you ease the drum off. Use a low-pressure wet brake cleaning system to collect the dust inside the drum and on the brake assembly. Leave the air line on its hook. Dry brushing will put the dust into the air too.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "A few checks while everything is in place",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Once the brake is clean, take a moment to follow the upper return spring from hook to hook. Notice how it clears the strut and which hole in the front shoe web takes the short pawl spring. Leave one brake assembled for reference while you strip and rebuild the other.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Lift the lower lip of each wheel cylinder boot just enough to see inside. A little assembly paste may be present. If liquid brake fluid runs out, attend to the cylinder before fitting the new shoes. Check also for an oily track running down from the bottom of the hub. Find and correct the source of any oil or fluid on the linings. Discard contaminated shoes as an axle set.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Rear brake inspection dimensions",
+   "text": "Measure lining thickness clear of the chamfer at each end. The thickness quoted excludes the steel shoe table.",
+   "items": [],
+   "rows": [
+    [
+     "Item",
+     "New",
+     "Service limit"
+    ],
+    [
+     "Drum internal diameter",
+     "305.0 mm",
+     "307.0 mm maximum"
+    ],
+    [
+     "Drum out-of-round",
+     "—",
+     "0.10 mm maximum"
+    ],
+    [
+     "Bonded lining thickness",
+     "6.5 mm",
+     "2.0 mm minimum"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Measure across the drum in three directions at the open end of the swept surface and repeat close to the closed end. Keep the anvils off the ridge. At each depth the difference between the largest and smallest readings gives you the out-of-round. Use the largest of all six readings when checking the diameter against the limit. Replace a cracked drum whatever the readings.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Removing the shoes",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "5. Fit a wheel cylinder retaining clamp over the ends of the cylinder. Keep the pads of the clamp clear of the rubber boots. From here until both drums are back on, make sure nobody operates the foot brake.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "6. Unhook the small pawl spring with the long-nose pliers. Slide the pawl and its thin dished washer off the pivot on the front shoe. Lay the washer down the way it came off. Use the spring pliers to release the upper return spring at the front shoe, then lift out the strut complete with its forked ends.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "7. Reach behind the backplate and put a finger on the head of the front hold-down pin. Press the cup in against the spring and turn it a quarter turn until the pin comes through the slot. Remove the cup, spring and pin. Repeat at the rear shoe.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "8. Bring the lower ends of the shoes out of the abutment and let them come together to relax the lower spring. Remove the spring. Draw the rear shoe out just far enough to slide the cable nipple out of the parking brake lever. You can now take both shoes to the bench.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Preparing the new assembly",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "9. Lay each old shoe beside its replacement with the lining uppermost. Match the holes in the webs and check the position of the pawl pivot. Transfer the parking brake lever to the new rear shoe. Fit the wave washer and a new horseshoe clip to the lever pin. Squeeze the open ends of the clip together and check that the lever swings freely through its travel.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "10. Unscrew the strut on a clean cloth. Wipe the screw and socket clean and examine the teeth in a good light. Pay particular attention to the narrow edge of each tooth where the pawl bears. Renew the strut if the edges have rounded off or if the screw binds anywhere along its working length.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Fig. 3.1   Star-wheel adjuster viewed through the backplate opening",
+   "text": "Draw an enlarged cutaway of the left rear brake as seen by a mechanic looking outboard from beneath the truck. Retain the outline of the oval inspection opening in the foreground. Show the horizontal strut, the toothed wheel integral with the screw, the exposed helical thread and the cutaway socket. Draw the helix to agree with the thread callout. Lead the thread callout to the exposed portion of the screw. Show the bent blade of a brake spoon engaged between two teeth on the near face of the wheel. Place a heavy curved arrow beside the near face, with its head at the top, and key the movement label to this arrow. Show the pawl in fine outline behind the wheel. Use two small outward arrows at the forked ends to illustrate the resulting travel.",
+   "items": [
+    "LEFT REAR",
+    "Left-hand thread",
+    "Brake spoon",
+    "Rotate star wheel UP to expand shoes",
+    "Pawl",
+    "Front shoe web"
+   ],
+   "rows": [],
+   "facts": [
+    "truck-shoe-adjuster"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "11. Work a trace of B17 into the clean screw and wipe away the surplus. Run the screw home by hand and back it out just enough to line up the forks. Keep the strut with the brake it came from. The small L or R stamped into the flat on the socket will help if the parts get mixed on the bench.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "12. Clean the six raised shoe contact pads on the backplate. Run a fingernail across each pad to check for a groove. A shoe can hang up in quite a shallow groove as it returns. Renew a badly worn backplate. Put a thin smear of B17 on the pads and in the slots of the lower abutment. Keep grease well away from the linings and drum.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Fitting and setting the shoes",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "13. Connect the cable to the lever and make sure the nipple seats fully in the rounded end of the slot. Hook the new lower spring into both webs. Spread the shoes over the abutment and guide their upper ends into the piston slots. Fit the hold-down pins, springs and cups. Check that each pin head lies across the slot in its cup.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "14. Slip the deep fork of the strut over the rear shoe web and parking brake lever together. Seat the other fork on the front web. Fit the upper return spring, remove the cylinder clamp and refit the dished washer and pawl. Hook in the new pawl spring. Lift the pawl gently and release it. The tip should drop neatly between two teeth.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "15. Set the inside fingers of your shoe gauge to the smallest diameter you measured in this drum. Lock the gauge and offer the outside fingers across the centre of the linings. Centre the shoes on the backplate and extend the strut until you have 0.4 to 0.6 mm total clearance across the diameter. With one finger touching a lining you should have the full clearance at the opposite finger.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "16. Clean the mating faces, line up your chalk marks and slide the drum home. Fit and tighten the retaining screws. Turn the drum by hand. An occasional light whisper is quite usual. If you feel a steady pull all the way round, take the drum off and check the seating of the forks and the position of the parking brake lever against its stop.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Finishing the job",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "17. Complete the other brake and refit both inspection plugs. Press and release the foot brake slowly several times until the pedal height settles. Check that both drums turn freely with the pedal released. You can now take up the slack at the cable equaliser. Stop as soon as either drum begins to drag, then back off until both turn freely. Hold the adjusting nut while you tighten the locknut.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "18. Apply and release the parking brake twice and check both drums again. Refit the wheels and lower the truck. Tighten the wheel nuts in a crossing sequence to the figure in Section 6. Check for a firm pedal before moving off. On the brake rollers, check service brake balance and parking brake effort separately. Enter both sets of readings on the job card.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

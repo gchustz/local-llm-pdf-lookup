@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Helvetica, Arial, sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef1f3"/><stop offset="1" stop-color="#cfd6db"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9dde0"/><stop offset=".5" stop-color="#9aa2a8"/><stop offset="1" stop-color="#6c747a"/></linearGradient>
+<linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6369"/><stop offset="1" stop-color="#2f3539"/></linearGradient>
+<linearGradient id="brass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0d98a"/><stop offset="1" stop-color="#b08d2e"/></linearGradient>
+<linearGradient id="cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eceff1"/><stop offset=".45" stop-color="#a5adb3"/><stop offset="1" stop-color="#5d666c"/></linearGradient>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b737a" stroke-width="1.2"/></pattern>
+<marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<rect width="800" height="560" fill="url(#bg)"/>
+<!-- tool post body -->
+<rect x="90" y="330" width="420" height="150" fill="url(#dark)" stroke="#1d2226" stroke-width="2"/>
+<rect x="90" y="330" width="420" height="10" fill="#7d868c"/>
+<!-- cut wall section -->
+<path d="M90 190 L90 480 L510 480 L510 190 L470 190 L470 300 L130 300 L130 190 Z" fill="#8c949a" stroke="#1d2226" stroke-width="2"/>
+<path d="M90 190 L90 480 L510 480 L510 190 L470 190 L470 300 L130 300 L130 190 Z" fill="url(#hatch)"/>
+<path d="M130 190 L130 300 L470 300 L470 190" fill="none" stroke="#1d2226" stroke-width="2"/>
+<!-- cavity interior -->
+<rect x="131" y="200" width="338" height="99" fill="#dfe3e6"/>
+<rect x="131" y="200" width="338" height="99" fill="#b9c0c5" opacity=".35"/>
+<!-- base block of cavity -->
+<rect x="131" y="268" width="338" height="31" fill="url(#dark)"/>
+<!-- plates -->
+<rect x="140" y="256" width="320" height="6" fill="url(#brass)" stroke="#6e5614" stroke-width="1"/>
+<rect x="140" y="262" width="320" height="6" fill="url(#brass)" stroke="#6e5614" stroke-width="1"/>
+<!-- shank -->
+<rect x="150" y="212" width="300" height="44" fill="url(#steel)" stroke="#1d2226" stroke-width="2"/>
+<line x1="150" y1="218" x2="450" y2="218" stroke="#fff" stroke-opacity=".6" stroke-width="2"/>
+<!-- tool bit extending right -->
+<path d="M450 212 L560 212 L600 232 L600 256 L450 256 Z" fill="url(#steel)" stroke="#1d2226" stroke-width="2"/>
+<path d="M560 212 L600 232 L600 256 L568 256 Z" fill="#7b838a" stroke="#1d2226" stroke-width="1.5"/>
+<!-- clamp screws -->
+<g><rect x="190" y="150" width="26" height="62" fill="url(#steel)" stroke="#1d2226" stroke-width="1.5"/><rect x="180" y="136" width="46" height="18" rx="3" fill="url(#dark)" stroke="#1d2226"/>
+<rect x="384" y="150" width="26" height="62" fill="url(#steel)" stroke="#1d2226" stroke-width="1.5"/><rect x="374" y="136" width="46" height="18" rx="3" fill="url(#dark)" stroke="#1d2226"/></g>
+<!-- tailstock centre -->
+<path d="M800 200 L800 270 L740 270 L740 200 Z" fill="url(#steel)" stroke="#1d2226" stroke-width="2"/>
+<path d="M740 200 L740 270 L690 262 L640 240 L640 232 L690 208 Z" fill="url(#cone)" stroke="#1d2226" stroke-width="2"/>
+<path d="M640 232 L606 243 L640 240 Z" fill="url(#cone)" stroke="#1d2226" stroke-width="1.5"/>
+<path d="M606 243 L640 232 L640 240 Z" fill="#8a9298" stroke="#1d2226" stroke-width="1.2"/>
+<rect x="740" y="190" width="60" height="90" fill="url(#dark)" opacity=".0"/>
+<!-- centre line -->
+<line x1="40" y1="244" x2="780" y2="244" stroke="#c2272d" stroke-width="1.3" stroke-dasharray="22 4 3 4"/>
+<circle cx="600" cy="244" r="3" fill="none" stroke="#c2272d" stroke-width="1.2"/>
+<text x="40" y="232" font-size="15" fill="#c2272d">Centre height</text>
+<!-- arrow -->
+<path d="M250 430 L250 420 L250 272" stroke="#222" stroke-width="2" fill="none" marker-end="url(#ah)" display="none"/>
+<path d="M250 392 L250 270" stroke="#222" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<rect x="188" y="500" width="130" height="0" fill="none"/>
+<text x="250" y="512" font-size="16" fill="#111" text-anchor="middle">Packing plates</text>
+<path d="M250 498 L250 396" stroke="#222" stroke-width="2" fill="none"/>
+<rect x="0" y="545" width="800" height="15" fill="#aab2b8"/>
+</svg>

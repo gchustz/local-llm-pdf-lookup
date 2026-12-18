@@ -1,0 +1,304 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1. Preliminary Notes",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.1 Authority and Scope",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "These notes are issued by the Forms and Publications Desk of the Revenue Office of Vessmark (Publication IR-3N/2025, dated 15 September 2025, ed. T. Marrow) under Section 14 of the Income Assessment Act 1998. They provide administrative instruction to natural persons required to submit an annual personal income return for tax year 2025. The guidance herein is explanatory only and does not amend, extend, or displace any provision of the Act, the Revenue Administration Ordinance, or any statutory regulation made thereunder. Where a discrepancy arises between these notes and the enacted legislation, the statutory text shall prevail.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "simplified-threshold-2025"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Two individual return formats are prescribed for tax year 2025: the Standard Individual Return (Form IR-3) and the Simplified Individual Return (Form IR-3S). For tax year 2025, a taxpayer whose gross annual turnover does not exceed Cr 48,000 may complete Form IR-3S, provided that every supplementary condition specified in Section 2 is also satisfied. All other individuals subject to the filing obligation shall complete Form IR-3.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.2 Persons Required to Make a Return",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Every individual ordinarily resident in Vessmark who derived assessable income from any trade, profession, employment, property, or investment during tax year 2025 shall deliver a true and complete return to the Revenue Office. The same obligation applies to any non-resident individual deriving income from sources situated within Vessmark. A return shall likewise be lodged by any person who held an active commercial registration during the year, who received a formal Notice to File from an assessing officer, or who incurred a trading loss intended for carry-forward, notwithstanding that no net tax is payable. Where no assessable income was received, the taxpayer shall enter the word NIL across the summary total boxes and execute the declaration in the ordinary manner. Filing dates and statutory penalties for late or omitted returns are set forth in Section 3.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.3 Manner of Completion and Currency Rules",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Revenue Office processes paper returns through optical character inspection and clerical verification. To prevent rejection or delay in assessment, the taxpayer shall observe the following technical requirements when completing Form IR-3 or Form IR-3S:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Entries shall be written legibly in black or dark blue permanent ink using block capitals. Pencil, erasable ink, and correction fluid shall not be used.",
+    "All monetary amounts shall be expressed in Vessmark Crowns (Cr). Fractional units shall be disregarded; each monetary figure shall be rounded down to the nearest whole Crown (for instance, Cr 1,428.95 shall be entered as Cr 1,428).",
+    "Where a clerical error occurs, the erroneous entry shall be struck through with a single horizontal line, the corrected figure written clearly alongside, and the alteration initialled by the taxpayer.",
+    "Boxes inapplicable to the taxpayer's circumstances shall be left blank unless Section 4 specifically directs that a zero be entered.",
+    "Any supplementary schedule attached to the return shall display the taxpayer's Tax Identification Number (TIN), surname, initials, and the heading Tax Year 2025 in the upper right corner of each page."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.4 Books, Vouchers, and Retention of Records",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The taxpayer shall not transmit original invoices, till rolls, wage books, bank statements, or expense receipts with Form IR-3 or Form IR-3S unless expressly directed to do so in Section 4 or by written requisition from the Revenue Office. Unsolicited vouchers will not be returned. Nevertheless, the taxpayer shall retain all primary books of account, ledgers, payroll sheets, sales invoices, and supporting evidence in good order for not less than five years following the close of the 2025 assessment period. An assessing officer may require production of any record necessary to verify figures declared on the return, and inability to substantiate a claimed deduction shall result in its disallowance under Section 5.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A taxpayer may engage a registered tax practitioner or legal representative to prepare the return, but statutory liability for every statement, omission, and calculation remains solely with the taxpayer. Form IR-3 and Form IR-3S shall be signed personally by the taxpayer. Where the taxpayer is deceased or legally incapacitated, the return shall be signed by the appointed executor, administrator, or guardian, accompanied by a certified copy of the instrument of appointment. An unsigned return is invalid and shall be returned unassessed.",
+   "title": "Signature and Responsibility of the Taxpayer",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2. Selection of Form",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.1 Distinction Between Form IR-3 and Form IR-3S",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Revenue Office issues two individual return forms to distinguish between comprehensive and small-scale tax affairs. Form IR-3 is the standard return applicable by default; it accommodates multiple sources of income, itemised business profit-and-loss schedules, foreign tax credits, and capital adjustments. Form IR-3S is a condensed return restricted to resident individuals conducting small-scale activities whose affairs require no specialised schedules. Before completing any numbered box, the taxpayer shall ascertain eligibility by tracing the decision sequence in Figure 1 and verifying each statutory condition set out in subsections 2.2 through 2.4.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "old-flowchart-figure"
+   ],
+   "items": [
+    "Start: Individual Taxpayer (Tax Year 2025)",
+    "Ordinary resident of Vessmark for the full tax year?",
+    "Sole proprietor or single-source trade only (no partnership, trust, or foreign income)?",
+    "Turnover not exceeding Cr 48,000?",
+    "No more than 2 employees during the tax year?",
+    "No capital loss carry-forward or special statutory relief claimed?",
+    "Complete Form IR-3",
+    "May complete Form IR-3S (or elect Form IR-3)",
+    "Yes",
+    "No"
+   ],
+   "rows": [],
+   "text": "Black-and-white monochrome line-art flowchart in an austere official publication style, framed within a thin 0.75 pt rectangular border. Solid black 1.5 pt outlines on white fill; 1 pt orthogonal connector lines with solid triangular arrowheads; condensed sans-serif black typography throughout. A rounded start rectangle at the top centre contains 'Start: Individual Taxpayer (Tax Year 2025)' and connects vertically downward through five centred decision diamonds stacked in order: (1) 'Ordinary resident of Vessmark for the full tax year?', (2) 'Sole proprietor or single-source trade only (no partnership, trust, or foreign income)?', (3) 'Turnover not exceeding Cr 48,000?', (4) 'No more than 2 employees during the tax year?', and (5) 'No capital loss carry-forward or special statutory relief claimed?'. Each diamond has a downward exit arrow labelled 'Yes' leading to the next diamond, and a horizontal rightward exit arrow labelled 'No' joining a single vertical trunk line on the right side that terminates in a rectangular box labelled 'Complete Form IR-3'. The downward 'Yes' arrow from the fifth diamond terminates in a rectangular box at the bottom centre labelled 'May complete Form IR-3S (or elect Form IR-3)'.",
+   "title": "Figure 1. Form Selection Flowchart for Individual Taxpayers (Tax Year 2025)",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.2 Determination of Gross Turnover",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "For the purpose of applying the turnover ceiling established in Section 1, gross turnover comprises the total receipts accruing to the taxpayer from sales of merchandise, fees for professional or manual services, commissions, and ancillary trading charges attributable to tax year 2025, measured before any deduction for business expenditure, cost of goods sold, depreciation, or personal reliefs. Sums received strictly as an agent on behalf of a third party, proceeds from the isolated sale of a fixed business asset, and bona fide trade discounts deducted on the face of an invoice shall be excluded. Where a taxpayer carries on two or more distinct trades or vocations as a sole proprietor, the gross turnover of all undertakings shall be combined; activities may not be divided across separate returns to bring gross receipts within the qualifying limit.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Where a trade commenced or permanently ceased during tax year 2025 so that trading occurred for fewer than twelve calendar months, eligibility for Form IR-3S shall be tested using annualised turnover. The taxpayer shall multiply actual gross receipts realised during the active trading period by 365 and divide the result by the exact number of calendar days during which the undertaking was open for business. If the annualised sum exceeds the Section 1 ceiling, the taxpayer shall complete Form IR-3 regardless of the unadjusted part-year total.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.3 The Employee Test",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In addition to the turnover condition, a taxpayer may use Form IR-3S only if the undertaking employed no more than two (2) employees during tax year 2025. The statutory test is strictly a headcount test and is not calculated on a full-time-equivalent basis. A taxpayer who concurrently employs three part-time workers exceeds the threshold even if their combined weekly hours are fewer than those of one full-time worker. Furthermore, the limit is measured against the maximum number of persons employed simultaneously on any single day of the tax year rather than an annual average. Engaging a third employee for even a single day disqualifies the taxpayer from Form IR-3S for the entirety of tax year 2025.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Full-time, part-time, and fixed-term workers engaged under a contract of service count as one employee each.",
+    "Paid seasonal hands, holiday reliefs, and casual day labourers count as employees on every day on which they perform paid work.",
+    "A spouse, child, or other relative drawing a wage, salary, or regular stipend from the business counts as an employee.",
+    "Unpaid family members assisting occasionally without contractual remuneration are excluded from the headcount, provided no wage deduction is claimed for their services under Section 5.",
+    "Independent contractors trading on their own account and issuing commercial invoices for specific tasks are not counted, provided they are not subject to the taxpayer's direct employment supervision."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Indentured apprentices receiving a statutory training allowance under the Vocational Trades Ordinance are counted as employees for the purposes of the headcount test where their allowance is claimed as a deductible business expense.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.4 Mandatory Exclusions from Form IR-3S",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Satisfaction of the turnover ceiling and the employee test does not alone establish eligibility for Form IR-3S. A taxpayer falling within any disqualifying category summarised in Table 1 shall submit Form IR-3 and attach the relevant schedules described in Section 4. Where any doubt exists as to whether an exclusion applies, the taxpayer shall default to Form IR-3.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Criterion",
+     "Form IR-3S Permitted",
+     "Form IR-3 Mandatory"
+    ],
+    [
+     "Residency status",
+     "Ordinarily resident in Vessmark for the full tax year",
+     "Non-resident, part-year resident, or treaty-relief claimant"
+    ],
+    [
+     "Gross annual turnover",
+     "Within the Section 1 ceiling (annualised for part-year trade)",
+     "Exceeds the Section 1 ceiling, individually or across aggregated trades"
+    ],
+    [
+     "Workforce headcount",
+     "No more than 2 employees concurrently on any day",
+     "3 or more employees concurrently on any day of the tax year"
+    ],
+    [
+     "Capacity and structure",
+     "Individual sole proprietor or salaried earner with single trade",
+     "Partner in a partnership, syndicate member, trustee, or executor"
+    ],
+    [
+     "Foreign-source income",
+     "None",
+     "Any trade, rental, dividend, pension, or wage income arising abroad"
+    ],
+    [
+     "Losses and special reliefs",
+     "No loss carry-forward or special statutory relief claimed",
+     "Claiming capital loss carry-forward, income averaging, or asset rollover"
+    ],
+    [
+     "Accounting records",
+     "Cash receipts or simplified single-entry ledger",
+     "Statutory accrual accounts required by sectoral regulation"
+    ]
+   ],
+   "text": "Note: Compliance with every condition in the middle column permits, but does not require, the use of Form IR-3S.",
+   "title": "Table 1. Summary of Form Selection Criteria for Tax Year 2025",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.5 Voluntary Election of Form IR-3 and Incorrect Submissions",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "An individual who satisfies every requirement for Form IR-3S may nevertheless elect voluntarily to submit Form IR-3. Voluntary election is commonly exercised where the taxpayer intends to substantiate itemised business deductions under Section 5, establish an assessable trading loss for subsequent years, or preserve uniform accounting presentation across consecutive periods. Once the return has been lodged and a notice of assessment issued for tax year 2025, the taxpayer's choice of form is binding for that year and shall not be reversed by amended submission solely to alter the tax computation. Conversely, if an ineligible individual lodges Form IR-3S, the Revenue Office shall treat the filing as defective and issue a written requisition requiring resubmission on Form IR-3. Failure to comply within the stated time renders the taxpayer liable to the default measures detailed in Section 3. Enquiries concerning form eligibility may be directed to the Office in accordance with Section 6.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Vessmark operates a system of separate individual assessment. Spouses and civil partners shall each determine eligibility independently by reference to their own turnover, workforce, and income sources. Where spouses operate a business jointly as partners, neither party may use Form IR-3S; each partner shall submit Form IR-3 accompanied by the Partnership Allocation Schedule.",
+   "title": "Spouses and Joint Enterprises",
+   "type": "aside"
+  }
+ ]
+}

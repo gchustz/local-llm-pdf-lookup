@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1ede4"/><stop offset="0.6" stop-color="#e3ddd0"/><stop offset="1" stop-color="#d4cdbd"/></linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfc9bc"/><stop offset="1" stop-color="#e6e1d6"/></linearGradient>
+<linearGradient id="och" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c58a22"/><stop offset="0.5" stop-color="#d9a13a"/><stop offset="1" stop-color="#a86f17"/></linearGradient>
+<linearGradient id="ochD" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8f5c12"/><stop offset="1" stop-color="#b57a1c"/></linearGradient>
+<linearGradient id="rush" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d8c58a"/><stop offset="1" stop-color="#b9a161"/></linearGradient>
+<radialGradient id="sh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2a2318" stop-opacity="0.45"/><stop offset="1" stop-color="#2a2318" stop-opacity="0"/></radialGradient>
+<radialGradient id="light" cx="0.2" cy="0.1" r="0.9"><stop offset="0" stop-color="#fff" stop-opacity="0.5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<pattern id="weave" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><rect width="8" height="8" fill="none"/><path d="M0 2H8M0 6H8" stroke="#8f7a40" stroke-width="1" opacity="0.5"/><path d="M2 0V8" stroke="#f0e2b0" stroke-width="0.8" opacity="0.5"/></pattern>
+</defs>
+<rect width="800" height="1000" fill="url(#wall)"/>
+<g opacity="0.25" fill="#fff"><ellipse cx="200" cy="150" rx="160" ry="90"/><ellipse cx="620" cy="320" rx="130" ry="70"/></g>
+<g opacity="0.12" fill="#8a8068"><ellipse cx="500" cy="100" rx="200" ry="40"/><ellipse cx="120" cy="450" rx="110" ry="50"/></g>
+<rect width="800" height="1000" fill="url(#light)"/>
+<path d="M0 640H800V1000H0Z" fill="url(#floor)"/>
+<path d="M0 640H800" stroke="#a9a293" stroke-width="3"/>
+<g stroke="#a9a293" stroke-width="2" fill="none">
+<path d="M0 720H800M0 820H800M0 940H800"/>
+<path d="M130 640L40 720M360 640L330 720M600 640L640 720M780 640L800 700"/>
+<path d="M200 720L120 820M470 720L450 820M700 720L760 820"/>
+<path d="M60 820L0 940M330 820L300 940M600 820L640 940"/>
+</g>
+<g fill="#fff" opacity="0.18"><path d="M130 640L360 640L330 720L40 720Z"/><path d="M470 720L700 720L760 820L450 820Z"/></g>
+<ellipse cx="420" cy="860" rx="270" ry="55" fill="url(#sh)"/>
+<polygon points="520,830 760,850 700,780 560,770" fill="#2a2318" opacity="0.12"/>
+<!-- back legs -->
+<polygon points="300,610 322,610 316,840 306,840" fill="url(#ochD)"/>
+<polygon points="530,600 552,600 546,820 538,820" fill="url(#ochD)"/>
+<!-- back posts -->
+<polygon points="296,170 322,172 326,620 298,620" fill="url(#och)"/>
+<polygon points="528,180 552,182 556,610 530,610" fill="url(#ochD)"/>
+<!-- spindles -->
+<g fill="url(#och)">
+<rect x="345" y="235" width="9" height="360"/><rect x="383" y="235" width="9" height="360"/><rect x="421" y="235" width="9" height="360"/><rect x="459" y="235" width="9" height="360"/><rect x="497" y="235" width="9" height="360"/>
+</g>
+<g fill="#7a4e0e" opacity="0.35"><rect x="351" y="235" width="3" height="360"/><rect x="389" y="235" width="3" height="360"/><rect x="427" y="235" width="3" height="360"/><rect x="465" y="235" width="3" height="360"/><rect x="503" y="235" width="3" height="360"/></g>
+<!-- crest rail -->
+<path d="M290 170Q425 120 560 178L558 232Q425 188 292 228Z" fill="url(#och)"/>
+<path d="M290 170Q425 120 560 178L560 188Q425 140 291 182Z" fill="#edc169" opacity="0.7"/>
+<path d="M292 228Q425 188 558 232L558 240Q425 198 292 238Z" fill="#7a4e0e" opacity="0.5"/>
+<!-- lower back rail -->
+<path d="M298 570Q425 590 556 574L556 598Q425 614 298 596Z" fill="url(#och)"/>
+<!-- far side rail & stretcher -->
+<polygon points="322,640 530,630 530,650 322,660" fill="url(#ochD)"/>
+<!-- seat apron -->
+<polygon points="190,640 420,700 640,650 640,690 420,745 190,685" fill="url(#och)"/>
+<polygon points="190,640 420,700 420,745 190,685" fill="#e0aa48" opacity="0.6"/>
+<polygon points="420,700 640,650 640,690 420,745" fill="#8f5c12" opacity="0.5"/>
+<!-- seat envelope -->
+<polygon points="215,625 400,575 620,610 640,650 420,700 190,640" fill="url(#rush)"/>
+<polygon points="215,625 400,575 620,610 640,650 420,700 190,640" fill="url(#weave)"/>
+<path d="M215 625L420 640L620 610M420 640L420 700M400 575L420 640" stroke="#7d6a34" stroke-width="2" fill="none"/>
+<path d="M190 640L420 700L640 650" stroke="#f0e2b0" stroke-width="2" fill="none" opacity="0.7"/>
+<!-- front legs: square tapered -->
+<polygon points="190,685 245,693 232,885 218,883" fill="url(#och)"/>
+<polygon points="245,693 262,690 238,886 232,885" fill="#8f5c12"/>
+<polygon points="218,883 232,885 238,886 224,890" fill="#6e450c"/>
+<polygon points="390,742 450,738 436,905 422,908" fill="url(#och)"/>
+<polygon points="390,742 420,745 422,908 408,905" fill="#e6b455"/>
+<polygon points="420,745 640,690 450,738" fill="#8f5c12" opacity="0"/>
+<polygon points="420,745 450,738 436,905 422,908" fill="#8f5c12"/>
+<polygon points="596,690 640,688 618,862 606,860" fill="url(#och)"/>
+<polygon points="624,686 640,688 618,862 612,861" fill="#8f5c12"/>
+<!-- highlights -->
+<path d="M196 690L222 880M396 746L412 900" stroke="#f3cf82" stroke-width="2" opacity="0.7"/>
+<g fill="#2a2318" opacity="0.4"><ellipse cx="228" cy="889" rx="16" ry="4"/><ellipse cx="428" cy="909" rx="16" ry="4"/><ellipse cx="612" cy="865" rx="13" ry="3"/></g>
+</svg>

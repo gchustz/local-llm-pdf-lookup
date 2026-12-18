@@ -1,0 +1,1089 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Business Current Account statement",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1 October to 31 October 2024",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "HOLLIN RIDGE JOINERY LTD\nUNIT 6 MILL GARTH WORKS\nLOWER MILL LANE\nSKIPTON\nBD23 2LP",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Your account details",
+   "text": "",
+   "items": [
+    "Account name: Hollin Ridge Joinery Ltd",
+    "Sort code: 40-76-31",
+    "Account number: 31680427",
+    "Statement number: 022",
+    "Statement date: 31 October 2024",
+    "Currency: Sterling",
+    "Account holding branch: Skipton Market Place"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Your account at a glance",
+   "text": "The figures above include all entries booked to your account during the statement period.",
+   "items": [],
+   "rows": [
+    [
+     "Account summary",
+     "£"
+    ],
+    [
+     "Balance brought forward",
+     "89,605.62"
+    ],
+    [
+     "Total money in",
+     "51,500.00"
+    ],
+    [
+     "Total money out",
+     "40,250.00"
+    ],
+    [
+     "Balance carried forward",
+     "100,855.62"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Money in and out of your account",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The date in the first column is the date we put the entry through your account. Where we have a separate date for a card purchase we show it in the payment details. All amounts are in pounds sterling.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Transactions for October 2024",
+   "text": "CR after a balance means you are in credit. An overdrawn balance is marked DR.",
+   "items": [],
+   "rows": [
+    [
+     "Date",
+     "Type",
+     "Payment details",
+     "Money out £",
+     "Money in £",
+     "Balance £"
+    ],
+    [
+     "1 Oct",
+     "",
+     "Balance brought forward",
+     "",
+     "",
+     "89,605.62 CR"
+    ],
+    [
+     "1 Oct",
+     "SO",
+     "MILL GARTH ESTATES LTD UNIT 6 RENT",
+     "2,400.00",
+     "",
+     "87,205.62 CR"
+    ],
+    [
+     "1 Oct",
+     "DD",
+     "PENNINE COMMERCIAL INS BQ716408",
+     "186.00",
+     "",
+     "87,019.62 CR"
+    ],
+    [
+     "2 Oct",
+     "DD",
+     "MOORLINE TELECOM 0127641 BUS",
+     "54.00",
+     "",
+     "86,965.62 CR"
+    ],
+    [
+     "3 Oct",
+     "BGC",
+     "CALDER FOLD HOMES LTD HRJ 24118",
+     "",
+     "12,800.00",
+     "99,765.62 CR"
+    ],
+    [
+     "4 Oct",
+     "FP",
+     "AIRE VALLEY BOARD CO INV 78816 HRJ",
+     "3,860.00",
+     "",
+     "95,905.62 CR"
+    ],
+    [
+     "7 Oct",
+     "CPT",
+     "WEXMOOR BANK SKIPTON 07OCT 09.16 CARD 0642",
+     "500.00",
+     "",
+     "95,405.62 CR"
+    ],
+    [
+     "8 Oct",
+     "FP",
+     "DENTON AND LEIGH THE OLD SCHOOL 2",
+     "",
+     "6,500.00",
+     "101,905.62 CR"
+    ],
+    [
+     "10 Oct",
+     "DD",
+     "WEXMOOR ASSET FINANCE 00841672",
+     "1,250.00",
+     "",
+     "100,655.62 CR"
+    ],
+    [
+     "11 Oct",
+     "DD",
+     "DALES BUSINESS ENERGY E 4610839",
+     "714.00",
+     "",
+     "99,941.62 CR"
+    ],
+    [
+     "14 Oct",
+     "FP",
+     "R SUTCLIFFE INSTALLATIONS SEPT FIT",
+     "3,000.00",
+     "",
+     "96,941.62 CR"
+    ],
+    [
+     "15 Oct",
+     "BGC",
+     "HARTLEY BECK CONSTRUCTION APPLICATION 6",
+     "",
+     "18,250.00",
+     "115,191.62 CR"
+    ],
+    [
+     "18 Oct",
+     "FP",
+     "HMRC CUMBERNAULD 475PH00168429X2506",
+     "4,650.00",
+     "",
+     "110,541.62 CR"
+    ],
+    [
+     "21 Oct",
+     "DEB",
+     "19OCT CRAVEN VAN AND TRUCK SKIPTON CARD 0642",
+     "202.00",
+     "",
+     "110,339.62 CR"
+    ],
+    [
+     "22 Oct",
+     "FP",
+     "MRS J E RIDDING HALL STAIRS FINAL",
+     "",
+     "4,200.00",
+     "114,539.62 CR"
+    ],
+    [
+     "24 Oct",
+     "FP",
+     "BRANNOCK HARDWOODS LTD HRJ OCT A/C",
+     "6,800.00",
+     "",
+     "107,739.62 CR"
+    ],
+    [
+     "25 Oct",
+     "DD",
+     "NORTH RIDING TRADE WASTE 600184",
+     "120.00",
+     "",
+     "107,619.62 CR"
+    ],
+    [
+     "28 Oct",
+     "BGC",
+     "WEST BANK SHOPFITTING LTD HRJ 24127",
+     "",
+     "9,750.00",
+     "117,369.62 CR"
+    ],
+    [
+     "30 Oct",
+     "BP",
+     "HOLLIN RIDGE JOINERY PAYROLL OCT 24",
+     "16,500.00",
+     "",
+     "100,869.62 CR"
+    ],
+    [
+     "31 Oct",
+     "CHG",
+     "BUSINESS ACCOUNT FEE 01SEP TO 30SEP",
+     "14.00",
+     "",
+     "100,855.62 CR"
+    ],
+    [
+     "31 Oct",
+     "",
+     "Balance carried forward",
+     "",
+     "",
+     "100,855.62 CR"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "About the entries on this statement",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "BGC Bank giro credit • BP Bulk payment • CHG Charge • CPT Cash machine withdrawal • DD Direct Debit • DEB Debit card purchase • FP Faster Payment • SO Standing order",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A bulk payment appears as one debit for the value of the payments made. To see individual items select the payment date in the bulk payments section of Business Online and open the batch using the reference shown on your statement.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Charges taken from your account this month",
+   "text": "Charging period 1 September to 30 September 2024. The amount shown was debited on 31 October.",
+   "items": [],
+   "rows": [
+    [
+     "Service",
+     "Quantity",
+     "Rate £",
+     "Amount £"
+    ],
+    [
+     "Business Current Account monthly fee",
+     "1",
+     "14.00",
+     "14.00"
+    ],
+    [
+     "Total charges",
+     "",
+     "",
+     "14.00"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Paying in at a branch",
+   "text": "Please use a separate credit slip for each account. Write your sort code and account number on the reverse of each cheque and keep the counterfoil. If you use a paying-in book printed with your account details, check that the number on the slip is the one you want to credit.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Checking your statement",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Please check the entries against your records. If you need details of a payment, send us a message through Business Online or telephone Business Banking on 0345 808 7640. Have your sort code, account number and the date and amount of the entry to hand. Please tell us straight away if you think a payment has been made without your authority.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "Wexmoor Bank plc. Business Banking, PO Box 146, Leeds LS1 9WX. Please quote your account number on correspondence. Do not send cash to this address.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Business Current Account statement",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1 November to 30 November 2024",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "HOLLIN RIDGE JOINERY LTD\nUNIT 6 MILL GARTH WORKS\nLOWER MILL LANE\nSKIPTON\nBD23 2LP",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Your account details",
+   "text": "",
+   "items": [
+    "Account name: Hollin Ridge Joinery Ltd",
+    "Sort code: 40-76-31",
+    "Account number: 31680427",
+    "Statement number: 023",
+    "Statement date: 30 November 2024",
+    "Currency: Sterling",
+    "Account holding branch: Skipton Market Place"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Your account at a glance",
+   "text": "The figures above include all entries booked to your account during the statement period.",
+   "items": [],
+   "rows": [
+    [
+     "Account summary",
+     "£"
+    ],
+    [
+     "Balance brought forward",
+     "100,855.62"
+    ],
+    [
+     "Total money in",
+     "45,000.00"
+    ],
+    [
+     "Total money out",
+     "46,000.00"
+    ],
+    [
+     "Balance carried forward",
+     "99,855.62"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Money in and out of your account",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The date in the first column is the date we put the entry through your account. Where we have a separate date for a card purchase we show it in the payment details. All amounts are in pounds sterling.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Transactions for November 2024",
+   "text": "CR after a balance means you are in credit. An overdrawn balance is marked DR.",
+   "items": [],
+   "rows": [
+    [
+     "Date",
+     "Type",
+     "Payment details",
+     "Money out £",
+     "Money in £",
+     "Balance £"
+    ],
+    [
+     "1 Nov",
+     "",
+     "Balance brought forward",
+     "",
+     "",
+     "100,855.62 CR"
+    ],
+    [
+     "1 Nov",
+     "SO",
+     "MILL GARTH ESTATES LTD UNIT 6 RENT",
+     "2,400.00",
+     "",
+     "98,455.62 CR"
+    ],
+    [
+     "1 Nov",
+     "DD",
+     "PENNINE COMMERCIAL INS BQ716408",
+     "186.00",
+     "",
+     "98,269.62 CR"
+    ],
+    [
+     "4 Nov",
+     "DD",
+     "MOORLINE TELECOM 0127641 BUS",
+     "54.00",
+     "",
+     "98,215.62 CR"
+    ],
+    [
+     "4 Nov",
+     "FP",
+     "DENTON AND LEIGH THE OLD SCHOOL 3",
+     "",
+     "8,400.00",
+     "106,615.62 CR"
+    ],
+    [
+     "5 Nov",
+     "FP",
+     "AIRE VALLEY BOARD CO INV 79248 79301",
+     "5,360.00",
+     "",
+     "101,255.62 CR"
+    ],
+    [
+     "6 Nov",
+     "CPT",
+     "WEXMOOR BANK SKIPTON 06NOV 12.43 CARD 0642",
+     "500.00",
+     "",
+     "100,755.62 CR"
+    ],
+    [
+     "7 Nov",
+     "BGC",
+     "CALDER FOLD HOMES LTD HRJ 24132",
+     "",
+     "15,200.00",
+     "115,955.62 CR"
+    ],
+    [
+     "7 Nov",
+     "DD",
+     "HMRC VAT 318604275",
+     "8,000.00",
+     "",
+     "107,955.62 CR"
+    ],
+    [
+     "11 Nov",
+     "DD",
+     "WEXMOOR ASSET FINANCE 00841672",
+     "1,250.00",
+     "",
+     "106,705.62 CR"
+    ],
+    [
+     "12 Nov",
+     "DD",
+     "DALES BUSINESS ENERGY E 4610839",
+     "750.00",
+     "",
+     "105,955.62 CR"
+    ],
+    [
+     "14 Nov",
+     "FP",
+     "J AND M HESLOP BARN DOORS HRJ133",
+     "",
+     "6,600.00",
+     "112,555.62 CR"
+    ],
+    [
+     "18 Nov",
+     "FP",
+     "HMRC CUMBERNAULD 475PH00168429X2507",
+     "4,700.00",
+     "",
+     "107,855.62 CR"
+    ],
+    [
+     "19 Nov",
+     "DEB",
+     "18NOV WHARFE TOOL HIRE ILKLEY CARD 0642",
+     "200.00",
+     "",
+     "107,655.62 CR"
+    ],
+    [
+     "21 Nov",
+     "BGC",
+     "HARTLEY BECK CONSTRUCTION APPLICATION 7",
+     "",
+     "10,800.00",
+     "118,455.62 CR"
+    ],
+    [
+     "22 Nov",
+     "FP",
+     "BRANNOCK HARDWOODS LTD HRJ NOV A/C",
+     "6,000.00",
+     "",
+     "112,455.62 CR"
+    ],
+    [
+     "25 Nov",
+     "DD",
+     "NORTH RIDING TRADE WASTE 600184",
+     "120.00",
+     "",
+     "112,335.62 CR"
+    ],
+    [
+     "27 Nov",
+     "FP",
+     "EAST PARADE DENTAL LTD RECEPTION DEP",
+     "",
+     "4,000.00",
+     "116,335.62 CR"
+    ],
+    [
+     "28 Nov",
+     "BP",
+     "HOLLIN RIDGE JOINERY PAYROLL NOV 24",
+     "16,466.00",
+     "",
+     "99,869.62 CR"
+    ],
+    [
+     "29 Nov",
+     "CHG",
+     "BUSINESS ACCOUNT FEE 01OCT TO 31OCT",
+     "14.00",
+     "",
+     "99,855.62 CR"
+    ],
+    [
+     "30 Nov",
+     "",
+     "Balance carried forward",
+     "",
+     "",
+     "99,855.62 CR"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "About the entries on this statement",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "BGC Bank giro credit • BP Bulk payment • CHG Charge • CPT Cash machine withdrawal • DD Direct Debit • DEB Debit card purchase • FP Faster Payment • SO Standing order",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For a payment into your account we print the name and reference supplied by the sending bank. There is limited space for the reference. You may find more information by selecting the credit in your transaction list in Business Online.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Charges taken from your account this month",
+   "text": "Charging period 1 October to 31 October 2024. The amount shown was debited on 29 November.",
+   "items": [],
+   "rows": [
+    [
+     "Service",
+     "Quantity",
+     "Rate £",
+     "Amount £"
+    ],
+    [
+     "Business Current Account monthly fee",
+     "1",
+     "14.00",
+     "14.00"
+    ],
+    [
+     "Total charges",
+     "",
+     "",
+     "14.00"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Payments over the Christmas period",
+   "text": "Wednesday 25 December, Thursday 26 December and Wednesday 1 January are bank holidays. Please take these days into account when arranging wages and payments to suppliers. If you use the three-day bulk payments service, allow a working day for processing between the day you submit your file and the day the payments are due.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Your business debit cards",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The four digits printed beside a card entry are the last four digits of the card used. The trading name on a receipt may differ from the name on your statement. Please check with the cardholder if you do not recognise an entry. To report a card lost or stolen call 0345 808 7641 at any time.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For all other account enquiries telephone Business Banking on 0345 808 7640. Lines are open 8am to 6pm Monday to Friday and 9am to 1pm Saturday, excluding bank holidays. We may record calls for training and to help settle queries.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "Wexmoor Bank plc. Business Banking, PO Box 146, Leeds LS1 9WX. Please quote your account number on correspondence. Do not send cash to this address.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Business Current Account statement",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1 December to 31 December 2024",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "HOLLIN RIDGE JOINERY LTD\nUNIT 6 MILL GARTH WORKS\nLOWER MILL LANE\nSKIPTON\nBD23 2LP",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Your account details",
+   "text": "",
+   "items": [
+    "Account name: Hollin Ridge Joinery Ltd",
+    "Sort code: 40-76-31",
+    "Account number: 31680427",
+    "Statement number: 024",
+    "Statement date: 31 December 2024",
+    "Currency: Sterling",
+    "Account holding branch: Skipton Market Place"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Your account at a glance",
+   "text": "The balance at the end of the statement period is shown below the last transaction.",
+   "items": [],
+   "rows": [
+    [
+     "Account summary",
+     "£"
+    ],
+    [
+     "Balance brought forward",
+     "99,855.62"
+    ],
+    [
+     "Total money in",
+     "53,000.00"
+    ],
+    [
+     "Total money out",
+     "39,950.00"
+    ],
+    [
+     "Net increase this month",
+     "13,050.00"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Money in and out of your account",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The date in the first column is the date we put the entry through your account. Where we have a separate date for a card purchase we show it in the payment details. All amounts are in pounds sterling.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Transactions for December 2024",
+   "text": "CR after a balance means you are in credit. An overdrawn balance is marked DR.",
+   "items": [],
+   "rows": [
+    [
+     "Date",
+     "Type",
+     "Payment details",
+     "Money out £",
+     "Money in £",
+     "Balance £"
+    ],
+    [
+     "1 Dec",
+     "",
+     "Balance brought forward",
+     "",
+     "",
+     "99,855.62 CR"
+    ],
+    [
+     "2 Dec",
+     "SO",
+     "MILL GARTH ESTATES LTD UNIT 6 RENT",
+     "2,400.00",
+     "",
+     "97,455.62 CR"
+    ],
+    [
+     "2 Dec",
+     "DD",
+     "PENNINE COMMERCIAL INS BQ716408",
+     "186.00",
+     "",
+     "97,269.62 CR"
+    ],
+    [
+     "2 Dec",
+     "DD",
+     "MOORLINE TELECOM 0127641 BUS",
+     "54.00",
+     "",
+     "97,215.62 CR"
+    ],
+    [
+     "3 Dec",
+     "BGC",
+     "CALDER FOLD HOMES LTD HRJ 24141 24142",
+     "",
+     "18,000.00",
+     "115,215.62 CR"
+    ],
+    [
+     "5 Dec",
+     "FP",
+     "AIRE VALLEY BOARD CO INV 79863 HRJ",
+     "4,360.00",
+     "",
+     "110,855.62 CR"
+    ],
+    [
+     "6 Dec",
+     "CPT",
+     "WEXMOOR BANK SKIPTON 06DEC 10.02 CARD 0642",
+     "500.00",
+     "",
+     "110,355.62 CR"
+    ],
+    [
+     "9 Dec",
+     "FP",
+     "EAST PARADE DENTAL LTD RECEPTION BAL",
+     "",
+     "7,200.00",
+     "117,555.62 CR"
+    ],
+    [
+     "10 Dec",
+     "DD",
+     "WEXMOOR ASSET FINANCE 00841672",
+     "1,250.00",
+     "",
+     "116,305.62 CR"
+    ],
+    [
+     "11 Dec",
+     "DD",
+     "DALES BUSINESS ENERGY E 4610839",
+     "850.00",
+     "",
+     "115,455.62 CR"
+    ],
+    [
+     "12 Dec",
+     "FP",
+     "R SUTCLIFFE INSTALLATIONS NOV FIT",
+     "3,000.00",
+     "",
+     "112,455.62 CR"
+    ],
+    [
+     "13 Dec",
+     "BGC",
+     "WEST BANK SHOPFITTING LTD HRJ 24145",
+     "",
+     "12,600.00",
+     "125,055.62 CR"
+    ],
+    [
+     "17 Dec",
+     "FP",
+     "HMRC CUMBERNAULD 475PH00168429X2508",
+     "4,800.00",
+     "",
+     "120,255.62 CR"
+    ],
+    [
+     "18 Dec",
+     "DEB",
+     "17DEC CRAVEN VAN AND TRUCK SKIPTON CARD 0642",
+     "200.00",
+     "",
+     "120,055.62 CR"
+    ],
+    [
+     "19 Dec",
+     "FP",
+     "DENTON AND LEIGH THE OLD SCHOOL FINAL",
+     "",
+     "8,400.00",
+     "128,455.62 CR"
+    ],
+    [
+     "20 Dec",
+     "BP",
+     "HOLLIN RIDGE JOINERY PAYROLL DEC 24",
+     "17,216.00",
+     "",
+     "111,239.62 CR"
+    ],
+    [
+     "23 Dec",
+     "FP",
+     "BRANNOCK HARDWOODS LTD HRJ DEC A/C",
+     "5,000.00",
+     "",
+     "106,239.62 CR"
+    ],
+    [
+     "24 Dec",
+     "BGC",
+     "HARTLEY BECK CONSTRUCTION APPLICATION 8",
+     "",
+     "6,800.00",
+     "113,039.62 CR"
+    ],
+    [
+     "27 Dec",
+     "DD",
+     "NORTH RIDING TRADE WASTE 600184",
+     "120.00",
+     "",
+     "112,919.62 CR"
+    ],
+    [
+     "31 Dec",
+     "CHG",
+     "BUSINESS ACCOUNT FEE 01NOV TO 30NOV",
+     "14.00",
+     "",
+     ""
+    ],
+    [
+     "31 Dec 2024",
+     "",
+     "Closing balance",
+     "",
+     "",
+     "112,905.62 CR"
+    ]
+   ],
+   "facts": [
+    "bank-closing-balance"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "About the entries on this statement",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "BGC Bank giro credit • BP Bulk payment • CHG Charge • CPT Cash machine withdrawal • DD Direct Debit • DEB Debit card purchase • FP Faster Payment • SO Standing order",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Standing orders due on a Saturday, Sunday or bank holiday are usually paid on the next working day. For Direct Debits the organisation collecting the payment supplies the collection date. Please contact the organisation if you need to change the day on which you pay.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Charges taken from your account this month",
+   "text": "Charging period 1 November to 30 November 2024. The amount shown was debited on 31 December.",
+   "items": [],
+   "rows": [
+    [
+     "Service",
+     "Quantity",
+     "Rate £",
+     "Amount £"
+    ],
+    [
+     "Business Current Account monthly fee",
+     "1",
+     "14.00",
+     "14.00"
+    ],
+    [
+     "Total charges",
+     "",
+     "",
+     "14.00"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Keeping your business records",
+   "text": "You can download a statement by choosing Statements in Business Online, selecting the account and then the month you need. To save a list of transactions for use in your accounts package, choose Export from the account screen. Enter both the first and last dates you want to include.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Items awaiting payment",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Your statement includes payments we have taken from your account up to the end of the last day shown. A debit card payment authorised in December may reach us in January. While we are waiting for the retailer to collect it, the amount may be deducted from the balance available to spend in Business Online.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Getting in touch",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For questions about this statement call Business Banking on 0345 808 7640 or use the secure message service in Business Online. Please give us the statement number and the payment reference as it appears here. If you suspect someone else has used your card, call 0345 808 7641 straight away. This line is open 24 hours a day, including bank holidays.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "Wexmoor Bank plc. Business Banking, PO Box 146, Leeds LS1 9WX. Please quote your account number on correspondence. Do not send cash to this address.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

@@ -1,0 +1,561 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Folded Plat Map",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The plat of the Town of Corriwen Falls follows on three sheets, joined along their long edges and folded to the size of this volume. It was drawn in india ink upon linen-backed paper at a scale of four hundred feet to the inch, from the field notes, traverse computations and compass bearings set out in the Surveyor's Certificate. Sheet 1 contains the northern third of the corporate limits, Sheet 2 the central portion including the Main Street frontage and the river crossing, and Sheet 3 the southern portion and the outlying farm lots. Match marks are printed at the joins, and each sheet repeats the north arrow.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Plat of the Town of Corriwen Falls, Pellam County. Scale 400 feet to one inch.",
+   "text": "A large hand-drawn survey map in black ink on aged cream linen paper, presented as three joined sheets read from north (top) to south (bottom). A double-ruled border with a title cartouche in the lower right. In the upper left corner a plain north arrow with a fleur-point. Beneath the cartouche a graduated scale bar in black and white alternating segments, marked in feet. A winding river crosses the central sheet from the northwest to the southeast, with a short dam and a bridge drawn at the falls. Streets are drawn as parallel double lines with their new names lettered along them in a slanting copperplate hand; lots are drawn as thin-ruled rectangles with small numerals. Near the river at the northern third stands a large rectangular mill building drawn in plan, with a hand-lettered label running along its length. The northern end of that building is covered by dense diagonal cross-hatching in a rectangular footprint, annotated in small italic lettering that says it was burnt and not rebuilt. Smaller outlines show a church, a school and the railway depot. Dotted lines mark the corporate boundary, and short ticks mark section corners and iron monuments.",
+   "items": [
+    "Corriwen Woolen Co. — Bldg. B (formerly Mill No. 2)",
+    "burnt ruin 1922, not rebuilt",
+    "N",
+    "SCALE OF FEET",
+    "0  200  400  800",
+    "Main Street",
+    "Mill Street",
+    "Water Street",
+    "Elm Street",
+    "Church Street",
+    "Orchard Street",
+    "Bridge Street",
+    "Depot Road",
+    "Quarry Lane",
+    "Pellam Road",
+    "Corriwen River",
+    "Corriwen Falls",
+    "Ezra M. Lindqvist, C.E."
+   ],
+   "rows": [],
+   "facts": [
+    "survey-map-mill-label",
+    "survey-map-ruin-hatch"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Conventions. Solid lines denote street lines as established by the survey; broken lines denote lot lines; a dotted line denotes the corporate limit. Small circles mark iron pipe monuments set by the undersigned, and small squares mark stone monuments found and accepted. Street names are those of the Schedule of Renamed Streets and Places and no others are used upon the sheets. Lot numbers correspond to the Schedule of Lots and Owners which follows.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Note to the reader",
+   "text": "The plat is a record of boundaries and not a record of buildings. Structures are shown only where they assist in locating a lot or a monument, and their outlines are drawn from sight and taping, not from instrument survey. No reliance should be placed upon them in fixing a line.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Schedule of Lots and Owners",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The following schedule lists each numbered lot within the corporate limits, with its area in acres to the nearest hundredth, the name of the owner of record as given in the Pellam County Register of Deeds at the date of the survey, and the street upon which the lot fronts. Where an owner is shown by initial only, the initial is given as it appears upon the deed. Lots held by the Town, the County, or a religious body are so designated. Areas have been computed by the method of double meridian distances from the closed traverses, and are exclusive of any portion lying within the bed of a public way.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Schedule of lots, owners, areas and fronting streets",
+   "text": "Areas are given in acres. Lots numbered 1 to 98 lie within the platted village; no lot bears the number 13 in the survey series, the number having been passed over in the original numbering.",
+   "items": [],
+   "rows": [
+    [
+     "Lot",
+     "Area (acres)",
+     "Owner",
+     "Street"
+    ],
+    [
+     "1",
+     "0.42",
+     "Town of Corriwen Falls",
+     "Main Street"
+    ],
+    [
+     "2",
+     "0.31",
+     "J. A. Pettibone",
+     "Main Street"
+    ],
+    [
+     "3",
+     "0.29",
+     "Estate of S. Orne",
+     "Main Street"
+    ],
+    [
+     "4",
+     "0.33",
+     "R. T. Halloran",
+     "Main Street"
+    ],
+    [
+     "5",
+     "0.28",
+     "Corriwen Savings Bank",
+     "Main Street"
+    ],
+    [
+     "6",
+     "0.35",
+     "M. Fensterwald",
+     "Main Street"
+    ],
+    [
+     "7",
+     "0.51",
+     "Pellam County",
+     "Main Street"
+    ],
+    [
+     "8",
+     "0.27",
+     "C. B. Ashgrove",
+     "Water Street"
+    ],
+    [
+     "9",
+     "0.30",
+     "L. Dunmore",
+     "Water Street"
+    ],
+    [
+     "10",
+     "0.26",
+     "A. Toivonen",
+     "Water Street"
+    ],
+    [
+     "11",
+     "0.34",
+     "W. G. Redfern",
+     "Water Street"
+    ],
+    [
+     "12",
+     "0.38",
+     "Mrs. E. Calloway",
+     "Water Street"
+    ],
+    [
+     "14",
+     "0.40",
+     "P. Lindgard",
+     "Water Street"
+    ],
+    [
+     "15",
+     "0.62",
+     "Corriwen Grange No. 9",
+     "Elm Street"
+    ],
+    [
+     "16",
+     "0.47",
+     "T. R. Wickersham",
+     "Elm Street"
+    ],
+    [
+     "17",
+     "1.84",
+     "H. Vandermeulen",
+     "Elm Street"
+    ],
+    [
+     "18",
+     "0.55",
+     "D. Okonkwo-Hale",
+     "Elm Street"
+    ],
+    [
+     "19",
+     "0.44",
+     "F. S. Brannigan",
+     "Elm Street"
+    ],
+    [
+     "20",
+     "0.39",
+     "G. Pruitt",
+     "Elm Street"
+    ],
+    [
+     "21",
+     "0.41",
+     "N. Abelard",
+     "Elm Street"
+    ],
+    [
+     "22",
+     "0.36",
+     "Estate of J. Marchetti",
+     "Elm Street"
+    ],
+    [
+     "23",
+     "0.48",
+     "V. L. Stoddard",
+     "Elm Street"
+    ],
+    [
+     "24",
+     "0.32",
+     "B. Harkness",
+     "Church Street"
+    ],
+    [
+     "25",
+     "0.77",
+     "First Congregational Church",
+     "Church Street"
+    ],
+    [
+     "26",
+     "0.29",
+     "O. Sandvik",
+     "Church Street"
+    ],
+    [
+     "27",
+     "0.31",
+     "E. M. Tolliver",
+     "Church Street"
+    ],
+    [
+     "28",
+     "0.33",
+     "H. K. Ballantyne",
+     "Church Street"
+    ],
+    [
+     "29",
+     "0.30",
+     "I. Rosenthal",
+     "Church Street"
+    ],
+    [
+     "30",
+     "0.28",
+     "J. D. Quillfeather",
+     "Church Street"
+    ],
+    [
+     "31",
+     "1.12",
+     "Corriwen School District",
+     "Church Street"
+    ],
+    [
+     "32",
+     "0.37",
+     "A. W. Cuthbertson",
+     "Orchard Street"
+    ],
+    [
+     "33",
+     "0.42",
+     "M. Delacroix-Ames",
+     "Orchard Street"
+    ],
+    [
+     "34",
+     "0.46",
+     "R. Kowalczyk",
+     "Orchard Street"
+    ],
+    [
+     "35",
+     "0.50",
+     "S. P. Winterbourne",
+     "Orchard Street"
+    ],
+    [
+     "36",
+     "0.53",
+     "Mrs. L. Farnsworth",
+     "Orchard Street"
+    ],
+    [
+     "37",
+     "0.61",
+     "T. Eklund",
+     "Orchard Street"
+    ],
+    [
+     "38",
+     "0.58",
+     "C. H. Mulgrave",
+     "Orchard Street"
+    ],
+    [
+     "39",
+     "0.72",
+     "Estate of D. Penhallow",
+     "Orchard Street"
+    ],
+    [
+     "40",
+     "0.35",
+     "K. Natarajan",
+     "Bridge Street"
+    ],
+    [
+     "41",
+     "0.27",
+     "W. F. Lockridge",
+     "Bridge Street"
+    ],
+    [
+     "42",
+     "0.25",
+     "P. Oyelaran",
+     "Bridge Street"
+    ],
+    [
+     "43",
+     "0.30",
+     "H. G. Thibodeaux",
+     "Bridge Street"
+    ],
+    [
+     "44",
+     "0.29",
+     "A. Vesterlund",
+     "Bridge Street"
+    ],
+    [
+     "45",
+     "0.33",
+     "Town of Corriwen Falls",
+     "Bridge Street"
+    ],
+    [
+     "46",
+     "0.38",
+     "E. J. Carraway",
+     "Mill Street"
+    ],
+    [
+     "47",
+     "0.41",
+     "M. Brightwater",
+     "Mill Street"
+    ],
+    [
+     "48",
+     "0.26",
+     "Z. Holloway",
+     "Mill Street"
+    ],
+    [
+     "49",
+     "0.27",
+     "D. P. Ingersoll",
+     "Mill Street"
+    ],
+    [
+     "50",
+     "0.24",
+     "L. Fairbairn",
+     "Mill Street"
+    ],
+    [
+     "51",
+     "0.31",
+     "J. Szymanski",
+     "Mill Street"
+    ],
+    [
+     "52",
+     "0.28",
+     "R. A. Greaves",
+     "Mill Street"
+    ],
+    [
+     "53",
+     "0.30",
+     "O. Brandvold",
+     "Mill Street"
+    ],
+    [
+     "54",
+     "0.43",
+     "S. T. Merriweather",
+     "Depot Road"
+    ],
+    [
+     "55",
+     "0.69",
+     "Pellam & Northern Railway Co.",
+     "Depot Road"
+    ],
+    [
+     "56",
+     "0.35",
+     "G. Ostrander",
+     "Depot Road"
+    ],
+    [
+     "57",
+     "0.32",
+     "U. Featherstonehaugh",
+     "Depot Road"
+    ],
+    [
+     "58",
+     "0.40",
+     "B. L. Dacosta",
+     "Depot Road"
+    ],
+    [
+     "59",
+     "0.37",
+     "F. Kimura",
+     "Depot Road"
+    ],
+    [
+     "60",
+     "0.46",
+     "N. R. Applegarth",
+     "Depot Road"
+    ],
+    [
+     "61",
+     "0.52",
+     "C. Lindahl",
+     "Quarry Lane"
+    ],
+    [
+     "62",
+     "0.88",
+     "Estate of A. Rutherford",
+     "Quarry Lane"
+    ],
+    [
+     "63",
+     "1.35",
+     "Corriwen Lime & Stone Co.",
+     "Quarry Lane"
+    ],
+    [
+     "64",
+     "2.10",
+     "Corriwen Lime & Stone Co.",
+     "Quarry Lane"
+    ],
+    [
+     "65",
+     "0.64",
+     "H. Vandersloot",
+     "Quarry Lane"
+    ],
+    [
+     "66",
+     "3.20",
+     "J. T. Wainwright",
+     "Pellam Road"
+    ],
+    [
+     "67",
+     "4.45",
+     "M. Aldous",
+     "Pellam Road"
+    ],
+    [
+     "68",
+     "2.76",
+     "Estate of T. Gallagher",
+     "Pellam Road"
+    ],
+    [
+     "69",
+     "5.02",
+     "R. E. Beaumont",
+     "Pellam Road"
+    ],
+    [
+     "70",
+     "3.88",
+     "W. Nyquist",
+     "Pellam Road"
+    ],
+    [
+     "71",
+     "6.31",
+     "K. Ferrante",
+     "Pellam Road"
+    ],
+    [
+     "72",
+     "2.54",
+     "P. S. Hollingworth",
+     "Pellam Road"
+    ],
+    [
+     "73",
+     "1.97",
+     "A. Duquesne",
+     "Pellam Road"
+    ],
+    [
+     "74",
+     "7.40",
+     "C. Van Allsburgh",
+     "Pellam Road"
+    ]
+   ],
+   "facts": [
+    "survey-lot-17"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Lots 63 and 64 are held under a single deed and are separated upon the plat only by the line of Quarry Lane as laid out. Lot 55 is held subject to the right of way of the railway company as recorded, and the area stated is that outside the fenced right of way. Lots 66 to 74 are farm lots of irregular outline, and their courses are given in the field notes at the end of the Surveyor's Certificate.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "The spelling of each owner's name is taken from the deed of record. Where the survey party found a differing spelling upon a mailbox, gatepost or tax bill, the deed has been followed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Total area of lots scheduled, exclusive of public ways and the bed of the Corriwen River, 76.9 acres more or less. Respectfully submitted to the Council of the Town of Corriwen Falls, this thirtieth day of June, 1926.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

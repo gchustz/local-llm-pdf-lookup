@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1050">
+<defs>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbf5e2"/><stop offset="1" stop-color="#f1e8cc"/></linearGradient>
+<radialGradient id="vig" cx="0.5" cy="0.5" r="0.75"><stop offset="0.65" stop-color="#8a6a30" stop-opacity="0"/><stop offset="1" stop-color="#8a6a30" stop-opacity="0.22"/></radialGradient>
+<linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b98f5e" stop-opacity="0.55"/><stop offset="1" stop-color="#8d6a42" stop-opacity="0.5"/></linearGradient>
+<linearGradient id="butt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f66b8"/><stop offset="0.35" stop-color="#6aa0e0"/><stop offset="1" stop-color="#1f4a92"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d6ecf2" stop-opacity="0.85"/><stop offset="1" stop-color="#9fcad6" stop-opacity="0.7"/></linearGradient>
+<radialGradient id="smudge" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#6b6b6b" stop-opacity="0.35"/><stop offset="1" stop-color="#6b6b6b" stop-opacity="0"/></radialGradient>
+<radialGradient id="puddle" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#9cc3dd"/><stop offset="1" stop-color="#6e9cbd"/></radialGradient>
+</defs>
+<rect width="800" height="1050" fill="url(#paper)"/>
+<path d="M20 0V1050M40 0V1050M60 0V1050M80 0V1050M100 0V1050M120 0V1050M140 0V1050M160 0V1050M180 0V1050M200 0V1050M220 0V1050M240 0V1050M260 0V1050M280 0V1050M300 0V1050M320 0V1050M340 0V1050M360 0V1050M380 0V1050M400 0V1050M420 0V1050M440 0V1050M460 0V1050M480 0V1050M500 0V1050M520 0V1050M540 0V1050M560 0V1050M580 0V1050M600 0V1050M620 0V1050M640 0V1050M660 0V1050M680 0V1050M700 0V1050M720 0V1050M740 0V1050M760 0V1050M780 0V1050M0 20H800M0 40H800M0 60H800M0 80H800M0 100H800M0 120H800M0 140H800M0 160H800M0 180H800M0 200H800M0 220H800M0 240H800M0 260H800M0 280H800M0 300H800M0 320H800M0 340H800M0 360H800M0 380H800M0 400H800M0 420H800M0 440H800M0 460H800M0 480H800M0 500H800M0 520H800M0 540H800M0 560H800M0 580H800M0 600H800M0 620H800M0 640H800M0 660H800M0 680H800M0 700H800M0 720H800M0 740H800M0 760H800M0 780H800M0 800H800M0 820H800M0 840H800M0 860H800M0 880H800M0 900H800M0 920H800M0 940H800M0 960H800M0 980H800M0 1000H800M0 1020H800M0 1040H800" stroke="#9db7c9" stroke-opacity="0.35" stroke-width="0.6" fill="none"/>
+<rect width="800" height="1050" fill="url(#vig)"/>
+
+<!-- plot ground -->
+<path d="M150 120L650 110L690 890L490 892L410 896L110 900Z" fill="#a9c98a" fill-opacity="0.35"/>
+<!-- grass cross hatching -->
+<g stroke="#5e8f45" stroke-width="1" stroke-opacity="0.6" fill="none">
+<path d="M385 262l-3 8M392 280l-3 9M400 300l-3 8M408 322l-3 9M416 345l-3 8M388 380l-3 9M398 410l-3 8M410 440l-3 8M392 480l-3 8M300 485l6-3M330 515l6-3M470 490l6-3M520 505l6-3M560 515l6-3M395 545l-3 8M406 580l-3 9M392 620l-3 8M412 660l-3 9M398 700l-3 8M410 725l-3 8M240 495l5-3M270 520l5-3M380 810l-3 8M520 800l-3 8M560 850l-3 8M300 760l-3 8"/>
+</g>
+
+<!-- beds -->
+<g>
+<path d="M205 262L375 260L377 470L206 472Z" fill="url(#soil)"/>
+<path d="M435 260L585 261L586 470L436 469Z" fill="url(#soil)"/>
+<path d="M205 530L375 531L374 740L206 738Z" fill="url(#soil)"/>
+<path d="M435 531L586 530L587 740L436 741Z" fill="url(#soil)"/>
+<g stroke="#6b4a2a" stroke-opacity="0.45" stroke-width="0.8" fill="none">
+<path d="M212 440l12 -10M222 450l12 -10M232 460l12 -10M350 275l12 -10M360 285l12 -10M445 450l12 -10M455 460l12 -10M560 275l12 -10M212 710l12 -10M222 720l12 -10M350 545l12 -10M360 555l12 -10M445 715l12 -10M455 725l12 -10M560 545l12 -10"/>
+</g>
+<g fill="none" stroke="#555" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M205 262L375 260L377 470L206 472Z"/>
+<path d="M435 260L585 261L586 470L436 469Z"/>
+<path d="M205 530L375 531L374 740L206 738Z"/>
+<path d="M435 531L586 530L587 740L436 741Z"/>
+</g>
+<g fill="none" stroke="#2a4fa0" stroke-width="0.9" stroke-opacity="0.8" stroke-linecap="round">
+<path d="M204 264L376 261L378 468M435 262L586 263L587 468M205 532L376 533M436 533L587 532L588 738"/>
+</g>
+</g>
+
+<!-- boundary -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M150 120L650 110L690 890L490 892M410 896L110 900L150 120" stroke="#505055" stroke-width="2.2"/>
+<path d="M152 123L648 113L687 887M112 897L152 124" stroke="#505055" stroke-width="0.9" stroke-opacity="0.6"/>
+<path d="M150 120L400 117L650 110L668 300M110 900L130 700" stroke="#2a4fa0" stroke-width="0.9" stroke-opacity="0.8"/>
+</g>
+
+<!-- compass -->
+<g stroke="#4a4a50" fill="none" stroke-width="1.8" stroke-linecap="round">
+<path d="M58 104V50"/>
+<path d="M58 40L50 58L58 54L66 58Z" fill="#4a4a50"/>
+<path d="M58 104L48 118M58 98L48 112M58 92L48 106M58 104L68 118M58 98L68 112M58 92L68 106"/>
+<path d="M58 104L58 120" stroke="#2a4fa0" stroke-width="1"/>
+</g>
+<text x="72" y="55" font-family="Bradley Hand, Segoe Script, Comic Sans MS, cursive" font-size="22" font-weight="bold" fill="#2a4fa0">N</text>
+
+<!-- key -->
+<path d="M172 70Q188 48 212 62" stroke="#2f8a3c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M217 65L205 66L210 56Z" fill="#2f8a3c"/>
+<text x="226" y="70" font-family="Bradley Hand, Segoe Script, Comic Sans MS, cursive" font-size="19" fill="#2f8a3c">↻ Move round each year</text>
+<path d="M170 78Q300 83 430 77" stroke="#2f8a3c" stroke-width="0.8" fill="none" stroke-opacity="0.7"/>
+
+<!-- margin numbers -->
+<g font-family="Bradley Hand, Segoe Script, Comic Sans MS, cursive" fill="#4a4a50">
+<text x="22" y="305" font-size="20">No. 13</text>
+<text x="705" y="205" font-size="20">No. 15</text>
+</g>
+<g stroke="#4a4a50" stroke-width="1" fill="none"><path d="M22 312Q50 316 80 310M705 212Q735 216 765 210"/></g>
+
+<!-- compost bays -->
+<g>
+<rect x="180" y="152" width="56" height="68" fill="#6e5236" fill-opacity="0.5"/>
+<rect x="246" y="152" width="56" height="68" fill="#6e5236" fill-opacity="0.5"/>
+<g stroke="#555" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M178 222V150H238V222M244 222V150H304V222"/></g>
+<g stroke="#8a6a40" stroke-width="1.5"><path d="M178 165H238M178 180H238M178 195H238M178 210H238M244 165H304M244 180H304M244 195H304M244 210H304"/></g>
+<g stroke="#2a4fa0" stroke-width="0.8" fill="none"><path d="M178 222V150H238M244 150H304V222"/></g>
+</g>
+<g font-family="Bradley Hand, Segoe Script, Comic Sans MS, cursive" font-size="13" fill="#4a4a50">
+<text x="176" y="242">Compost 1</text><text x="246" y="242">Compost 2</text></g>
+
+<!-- shed -->
+<g>
+<rect x="326" y="164" width="108" height="62" fill="#c9a674"/>
+<path d="M326 164V226M342 164V226M358 164V226M374 164V226M390 164V226M406 164V226M422 164V226" stroke="#7a5a35" stroke-width="0.7" opacity="0.6"/>
+<path d="M314 166L332 138H428L446 166Z" fill="#8c6b4a"/>
+<path d="M322 160H438" stroke="#5c432b" stroke-width="1"/>
+<rect x="364" y="182" width="32" height="44" fill="#a8844f" stroke="#444" stroke-width="1.6"/>
+<path d="M372 192L388 216M388 192L372 216" stroke="#2a4fa0" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M314 166L332 138H428L446 166Z M326 164V226H434V164" fill="none" stroke="#444" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="330" y="205" font-family="Bradley Hand, Segoe Script, Comic Sans MS, cursive" font-size="14" fill="#2c2c30">Shed</text>
+
+<!-- rain pipe -->
+<path d="M440 154H485V180" stroke="#5a6672" stroke-width="3.5" fill="none" stroke-linejoin="round"/>
+<path d="M440 154H485V180" stroke="#cfd8df" stroke-width="1" fill="none"/>
+<path d="M485 168q4 4 0 8" stroke="#2a4fa0" stroke-width="1" fill="none"/>
+
+<!-- water butt -->
+<g>
+<rect x="468" y="228" width="64" height="16" fill="#b4573b" stroke="#444" stroke-width="1.3"/>
+<path d="M468 236H532M480 228V236M498 228V236M516 228V236M489 236V244M507 236V244M525 236V244M475 236V244" stroke="#6a2f1e" stroke-width="0.8"/>
+<path d="M475 182V226Q500 236 525 226V182Z" fill="url(#butt)" stroke="#233a6e" stroke-width="1.5"/>
+<ellipse cx="500" cy="182" rx="25" ry="7" fill="#8dbbea" stroke="#233a6e" stroke-width="1.5"/>
+<ellipse cx="500" cy="182" rx="12" ry="3" fill="#2f66b8" opacity="0.6"/>
+<path d="M475 196Q500 204 525 196M475 212Q500 220 525 212" stroke="#173266" stroke-width="1.4" fill="none"/>
+<path d="M477 232h-8v-3" stroke="#555" stroke-width="2" fill="none"/>
+</g>
+
+<!-- rhubarb -->
+<g>
+<path d="M600 230L572 186M600 230L603 158M600 230L627 192M596 230L585 178" stroke="#d1566e" stroke-width="5" stroke-linecap="round"/>
+<path d="M600 230L572 186M600 230L603 158M600 230L627 192" stroke="#f1a0b2" stroke-width="1.6" stroke-linecap="round"/>
+<g fill="#5e9a3a" stroke="#2d5a22" stroke-width="1.4" stroke-linejoin="round">
+<path transform="translate(570 180) scale(0.95)" d="M-24 0Q-22 -14 -10 -18Q-4 -26 6 -20Q20 -22 22 -8Q28 0 20 10Q16 22 4 18Q-8 26 -16 14Q-28 8 -24 0Z"/>
+<path transform="translate(604 150) scale(1.05)" d="M-24 0Q-22 -14 -10 -18Q-4 -26 6 -20Q20 -22 22 -8Q28 0 20 10Q16 22 4 18Q-8 26 -16 14Q-28 8 -24 0Z"/>
+<path transform="translate(626 186) scale(0.9)" d="M-24 0Q-22 -14 -10 -18Q-4 -26 6 -20Q20 -22 22 -8Q28 0 20 10Q16 22 4 18Q-8 26 -16 14Q-28 8 -24 0Z"/>
+</g>
+<g stroke="#2d5a22" stroke-width="0.9" fill="none" stroke-linecap="round">
+<path d="M570 190L570 178M570 182L558 174M570 182L582 176M604 160V148M604 152L590 142M604 152L618 144M626 194V184M626 186L616 180M626 186L637 181"/>
+</g>
+</g>
+<g stroke="#555" stroke-width="1" fill="none"><path d="M480 98L492 138M606 100L604 124"/></g>
+<g font-family="Bradley Hand, Segoe Script, Comic Sans MS, cursive" font-size="16" fill="#3a3a40">
+<text x="480" y="95" text-anchor="middle">Blue water butt</text>
+<text x="610" y="95" text-anchor="middle">Rhubarb</text></g>
+
+<!-- raspberries -->
+<g>
+<path d="M168 258V812M186 258V812" stroke="#8a6a40" stroke-width="2"/>
+<path d="M165 300H189M165 360H189M165 420H189M165 480H189M165 540H189M165 600H189M165 660H189M165 720H189M165 780H189" stroke="#555" stroke-width="0.8"/>
+<g stroke="#4f8a38" stroke-width="1.6" fill="none" stroke-linecap="round">
+<path d="M172 806Q176 770 174 740Q178 700 172 660Q176 620 174 580Q178 540 172 500Q176 460 174 420Q178 380 172 340Q176 300 174 264"/>
+<path d="M182 806Q178 770 181 740Q177 700 182 660Q178 620 181 580Q177 540 182 500Q178 460 181 420Q177 380 182 340Q178 300 181 264"/>
+</g>
+<g fill="#5e9a3a"><path d="M169 290l-5 -3l4 -3zM185 330l5 -3l-4 -3zM169 390l-5 -3l4 -3zM185 450l5 -3l-4 -3zM169 520l-5 -3l4 -3zM185 590l5 -3l-4 -3zM169 650l-5 -3l4 -3zM185 710l5 -3l-4 -3zM169 770l-5 -3l4 -3z"/></g>
+<g fill="#c0304a"><circle cx="176" cy="320" r="2.2"/><circle cx="178" cy="410" r="2.2"/><circle cx="175" cy="500" r="2.2"/><circle cx="179" cy="620" r="2.2"/><circle cx="176" cy="730" r="2.2"/></g>
+</g>
+<path d="M104 686L166 692" stroke="#555" stroke-width="1" fill="none"/>
+<text x="20" y="684" font-family="Bradley Hand, Segoe Script, Comic Sans MS, cursive" font-size="15" fill="#3a3a40">Raspberries</text>
+
+<!-- cold frame -->
+<g>
+<rect x="608" y="268" width="40" height="64" fill="url(#glass)" stroke="#444" stroke-width="1.6"/>
+<rect x="608" y="334" width="40" height="64" fill="url(#glass)" stroke="#444" stroke-width="1.6"/>
+<path d="M614 276L630 318M618 340L636 384" stroke="#fff" stroke-width="2" opacity="0.7"/>
+<path d="M628 268V332M628 334V398" stroke="#6a7a80" stroke-width="0.8"/>
+<path d="M608 268H648V398H608Z" fill="none" stroke="#2a4fa0" stroke-width="0.8"/>
+</g>
+<path d="M676 332L652 332" stroke="#555" stroke-width="1"/>
+<text x="680" y="337" font-family="Bradley Hand, Segoe Script, Comic Sans MS, cursive" font-size="15" fill="#3a3a40">Cold frame</text>
+
+<!-- strawberries -->
+<g>
+<g fill="#5e9a3a" stroke="#2d5a22" stroke-width="0.8">
+<path d="M614 430l8 -6l8 6l-8 6zM634 430l8 -6l8 6l-8 6zM614 452l8 -6l8 6l-8 6zM634 452l8 -6l8 6l-8 6zM614 474l8 -6l8 6l-8 6zM634 474l8 -6l8 6l-8 6z"/>
+</g>
+<g fill="#d22a3c"><circle cx="617" cy="438" r="2.3"/><circle cx="645" cy="436" r="2.3"/><circle cx="626" cy="458" r="2.3"/><circle cx="640" cy="480" r="2.3"/><circle cx="618" cy="482" r="2.3"/></g>
+<path d="M608 418H654V494H608Z" fill="none" stroke="#555" stroke-width="1.2" stroke-dasharray="5 3"/>
+</g>
+<path d="M676 458L656 458" stroke="#555" stroke-width="1"/>
+<text x="679" y="463" font-family="Bradley Hand, Segoe Script, Comic Sans MS, cursive" font-size="14" fill="#3a3a40">Strawberries</text>
+
+<!-- apple -->
+<g>
+<path d="M275 835A11 11 0 0 1 269.6 855A11 11 0 0 1 255 869.6A11 11 0 0 1 235 875A11 11 0 0 1 215 869.6A11 11 0 0 1 200.4 855A11 11 0 0 1 195 835A11 11 0 0 1 200.4 815A11 11 0 0 1 215 800.4A11 11 0 0 1 235 795A11 11 0 0 1 255 800.4A11 11 0 0 1 269.6 815A11 11 0 0 1 275 835Z" fill="#7fb35c" fill-opacity="0.55" stroke="#444" stroke-width="1.7"/>
+<path d="M277 835A12 12 0 0 1 271 857A12 12 0 0 1 255 872A12 12 0 0 1 235 878" stroke="#2a4fa0" stroke-width="0.8" fill="none"/>
+<circle cx="235" cy="835" r="5" fill="#6b4a2a" stroke="#444" stroke-width="1"/>
+<g fill="#c8372f"><circle cx="216" cy="822" r="3"/><circle cx="252" cy="820" r="3"/><circle cx="222" cy="852" r="3"/><circle cx="250" cy="852" r="3"/></g>
+</g>
+<path d="M277 835L292 840" stroke="#555" stroke-width="1" fill="none"/>
+<text x="294" y="845" font-family="Bradley Hand, Segoe Script, Comic Sans MS, cursive" font-size="16" fill="#3a3a40">Apple</text>
+
+<!-- gate -->
+<g>
+<path d="M410 896L412 826" stroke="#7a5a35" stroke-width="4" stroke-linecap="round"/>
+<path d="M410 896L412 826" stroke="#444" stroke-width="1" />
+<path d="M412 836H424M411 850H423M411 866H423" stroke="#7a5a35" stroke-width="1.5"/>
+<path d="M412 826A70 70 0 0 1 480 894" stroke="#555" stroke-width="1" fill="none" stroke-dasharray="4 3"/>
+<circle cx="410" cy="897" r="3" fill="#444"/><circle cx="490" cy="892" r="3" fill="#444"/>
+</g>
+<text x="496" y="868" font-family="Bradley Hand, Segoe Script, Comic Sans MS, cursive" font-size="17" fill="#3a3a40">Gate</text>
+
+<!-- main path -->
+<g>
+<path d="M30 914L770 912V958L30 960Z" fill="#cdbf9f" fill-opacity="0.8"/>
+<path d="M30 914L770 912M30 960L770 958" stroke="#555" stroke-width="1.4" fill="none"/>
+<g stroke="#8a7a58" stroke-width="0.8" stroke-opacity="0.8"><path d="M60 925l4 4M100 945l4 4M330 930l4 4M360 948l4 4M600 925l4 4M660 946l4 4M720 930l4 4"/></g>
+<g stroke="#444" stroke-width="2" stroke-linecap="round"><path d="M200 926l8 14M214 924l8 16M228 927l8 13M242 925l8 15M256 927l7 13"/></g>
+<path d="M200 944Q228 952 262 944" stroke="#444" stroke-width="1.2" fill="none"/>
+<path d="M290 918L288 942" stroke="#2a4fa0" stroke-width="6" stroke-linecap="round"/>
+<circle cx="288" cy="951" r="3.6" fill="#2a4fa0"/>
+</g>
+<text x="520" y="942" font-family="Bradley Hand, Segoe Script, Comic Sans MS, cursive" font-size="18" fill="#3a3a40">Main path</text>
+<text x="196" y="985" font-family="Bradley Hand, Segoe Script, Comic Sans MS, cursive" font-size="16" fill="#2a4fa0">Mind the dip!</text>
+
+<!-- tap -->
+<g>
+<path d="M560 1010V988H548" stroke="#555" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560 1010V988H548" stroke="#cfd5d9" stroke-width="1.4" fill="none"/>
+<rect x="554" y="976" width="12" height="5" fill="#b33" stroke="#444" stroke-width="0.8"/>
+<ellipse cx="548" cy="1026" rx="22" ry="7" fill="url(#puddle)" stroke="#456" stroke-width="1"/>
+<path d="M548 992V1018" stroke="#6e9cbd" stroke-width="1.5" stroke-dasharray="2 3"/>
+</g>
+<text x="580" y="1000" font-family="Bradley Hand, Segoe Script, Comic Sans MS, cursive" font-size="16" fill="#3a3a40">Tap</text>
+
+<!-- grass label -->
+<text x="272" y="510" font-family="Bradley Hand, Segoe Script, Comic Sans MS, cursive" font-size="17" fill="#2f6a2a">Grass</text>
+
+<!-- bed letters -->
+<g font-family="Bradley Hand, Segoe Script, Comic Sans MS, cursive">
+<g font-size="48" font-weight="bold" fill="#2a4fa0" stroke="#1c3a80" stroke-width="0.6">
+<text x="290" y="362" text-anchor="middle">A</text>
+<text x="510" y="362" text-anchor="middle">B</text>
+<text x="510" y="632" text-anchor="middle">C</text>
+<text x="290" y="632" text-anchor="middle">D</text></g>
+<g font-size="21" fill="#3a3a40" font-style="italic">
+<text x="290" y="398" text-anchor="middle">Legumes</text>
+<text x="510" y="398" text-anchor="middle">Brassicas</text>
+<text x="510" y="668" text-anchor="middle">Roots</text>
+<text x="290" y="668" text-anchor="middle">Potatoes</text></g>
+</g>
+
+<!-- rotation arrows -->
+<g stroke="#2f8a3c" stroke-width="4.5" fill="none" stroke-linecap="round">
+<path d="M340 290Q405 240 462 285"/>
+<path d="M545 430Q620 500 551 564"/>
+<path d="M470 700Q405 750 346 703"/>
+<path d="M240 570Q180 500 236 436"/>
+</g>
+<g fill="#2f8a3c" stroke="#2f8a3c" stroke-width="1" stroke-linejoin="round">
+<polygon points="474,293 458.7,290 467.3,279"/>
+<polygon points="543,573 557.8,568.6 548.2,558.4"/>
+<polygon points="336,697 342.7,711 351.3,700"/>
+<polygon points="242,427 238.2,442.1 227.6,433.1"/>
+</g>
+
+<!-- blemishes -->
+<g stroke="#8a8a8a" stroke-width="1.2" stroke-opacity="0.35" stroke-linecap="round" fill="none">
+<path d="M700 560L765 590M705 572L760 598"/>
+<path d="M230 500L330 478"/>
+<path d="M455 800L560 790"/>
+</g>
+<ellipse cx="62" cy="830" rx="34" ry="24" fill="url(#smudge)"/>
+<ellipse cx="55" cy="826" rx="18" ry="12" fill="url(#smudge)"/>
+<path d="M738 760Q739 780 737 792" stroke="#8a5a2a" stroke-width="2" stroke-opacity="0.6" fill="none"/>
+<path d="M738 790q-6 8 0 14q6 -6 0 -14z" fill="#7a4a22" fill-opacity="0.85"/>
+<circle cx="738" cy="806" r="1.2" fill="#7a4a22"/>
+</svg>

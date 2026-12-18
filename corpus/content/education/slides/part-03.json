@@ -1,0 +1,545 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Weeks 3–4: Tidal patterns and amphidromes",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Where we are",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Weeks 1–2: the pull. Moon, Sun, bulges, spring and neap",
+    "Weeks 3–4: the pattern. Why your harbour does what it does",
+    "Today's question: same Moon, same Sun, so why are tides so different from place to place?",
+    "Short answer: the ocean basins, not the sky",
+    "Long answer: the next nine pages of slides, plus the lab"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "",
+   "text": "Cartoon, two panels side by side. Left panel: a smiling cartoon Moon in the sky labelled with a speech bubble 'Same for everybody!' above a globe. Right panel: three cartoon harbours in a row, each with a different shaped bathtub-like basin and a tiny stick figure with a bucket looking confused at different water levels. Simple thick line style, flat pastel colours, lecture-slide feel.",
+   "items": [
+    "Same Moon!",
+    "Same Sun!",
+    "Different harbour, different tide"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Reading a tide curve",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Tide curve = water height against time at one spot",
+    "High water (HW): the top of the curve",
+    "Low water (LW): the bottom of the curve",
+    "Tidal range: HW minus the next LW",
+    "Period: time from one HW to the next HW",
+    "Datum: the zero level you measure from. Always check which one!"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Tidal range = vertical distance between consecutive high and low water.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Watch out",
+   "text": "Range is a difference, so it does not depend on the datum. Height is not a difference, so it does. Mixing them up is the most common lab mistake.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Three tidal types",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Semidiurnal tide: two highs and two lows a day, of about the same size.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Period about 12 h 25 min",
+    "Successive highs nearly equal",
+    "Typical of the Atlantic coasts of Europe and the east coast of Canada",
+    "Dominant constituent: M2, the main lunar semidiurnal term"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Diurnal tide: one high and one low a day.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Period about 24 h 50 min, one lunar day",
+    "Typical of parts of the Gulf of Mexico and some South-East Asian seas",
+    "Driven mainly by constituents K1 and O1",
+    "Often small range"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Mixed tide: two highs and two lows a day, but unequal in height, time or both.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Semidiurnal and diurnal parts both matter",
+    "Typical of the Pacific coast of North America",
+    "Look for the 'higher high' and 'lower high' in the same day",
+    "Can switch character through the month as the Moon's declination changes"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Three tide curves, one day and a half each",
+   "text": "Three stacked line graphs sharing one horizontal time axis of 36 hours, each a smooth sine-like curve in dark blue on a light grid. Top graph: semidiurnal, three highs of equal height roughly evenly spaced. Middle graph: diurnal, one smooth wave with a single high and single low per day, so only about one and a half cycles shown. Bottom graph: mixed, two highs per day where the second high is clearly lower than the first and the lows are also unequal. Each graph has a small label on the left. Vertical axis unlabelled with tick marks only.",
+   "items": [
+    "Semidiurnal",
+    "Diurnal",
+    "Mixed",
+    "Time (hours)",
+    "0",
+    "12",
+    "24",
+    "36"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Why 12 h 25 and not 12 h 00?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Earth spins once in about 24 h relative to the stars",
+    "The Moon moves on in its orbit in the same direction",
+    "So a spot needs about 24 h 50 min to face the Moon again",
+    "Two tides per lunar day gives half of that: 12 h 25 min",
+    "Result: tides arrive about 50 minutes later each day"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Lunar day = time between successive Moon transits, about 24 h 50 min.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Sorting coasts by range: Davies classes",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Davies (1964) grouped coasts by spring range",
+    "Why spring range? It is the biggest routine range, so it shapes the coast most",
+    "Class names come from Greek: micro, meso, macro = small, middle, large",
+    "Class affects beach shape, estuaries, salt marsh, even shipping"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Davies tidal-range classes",
+   "text": "Boundaries are a guide, not a law. Coasts near a boundary often show features of both classes.",
+   "items": [],
+   "rows": [
+    [
+     "Class",
+     "Spring range",
+     "Typical coast feature"
+    ],
+    [
+     "Microtidal",
+     "< 2 m",
+     "Wave-dominated beaches, barrier islands"
+    ],
+    [
+     "Mesotidal",
+     "2–4 m",
+     "Mixed wave and tide influence"
+    ],
+    [
+     "Macrotidal",
+     "> 4 m",
+     "Wide tidal flats, funnel estuaries, strong currents"
+    ]
+   ],
+   "facts": [
+    "sl-davies-classes"
+   ]
+  },
+  {
+   "type": "aside",
+   "title": "Quick check",
+   "text": "Which class has the largest tidal flats? Which has barrier islands? Write down your guess before the next slide.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Case file: Harrowmere Bay",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Our lab site. A gauge sits on the harbour wall",
+    "Fifteen days of 10-minute readings",
+    "Semidiurnal pattern with clear spring–neap swing",
+    "Task: read off the ranges, then place the bay in a Davies class",
+    "Hint: use the spring figure, not the neap one"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Harrowmere Bay tide gauge, 15 days",
+   "text": "Line graph of water level against time for 15 days. A fast-oscillating dark blue curve with two highs per day whose amplitude gently swells and shrinks over the fortnight: wide swings near the beginning and end, narrow swings in the middle. Draw one double-headed vertical arrow at a wide-swing moment, bracketed between a high and a low, and attach to it the first printed label. Draw a second, shorter double-headed vertical arrow in the narrow-swing section with the second printed label. Light grid, horizontal axis in days, vertical axis in metres above chart datum with ticks at 0, 1, 2, 3, 4, 5.",
+   "items": [
+    "spring range 4.6 m",
+    "neap range 2.1 m",
+    "Time (days)",
+    "Water level (m above chart datum)",
+    "Harrowmere Bay"
+   ],
+   "rows": [],
+   "facts": [
+    "sl-fig-harrowmere-gauge"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**The North Sea has three amphidromic points.**",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "sl-north-sea-three-amphidromes"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Amphidromic point: a spot in the sea where the tide range is essentially zero",
+    "The tide wave turns around it like a spoke on a wheel",
+    "Next slide: the map",
+    "Count them yourself and compare with your notes"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Tides of the North Sea: cotidal lines and rotation",
+   "text": "Outline map of the North Sea seen from above, with Great Britain on the left (west), the Scandinavian coast on the upper right and the continental coast (Netherlands, Germany, Denmark) on the lower right, in flat beige land and pale blue sea. Place three amphidromic points as small black dots: one in the southern North Sea off the Dutch coast, one in the central-western North Sea, and one off the southern tip of Norway. Around each dot draw several thin straight cotidal lines radiating like spokes, and a ring of curved arrows circling the dot. Draw every one of these curved arrows so that, on the left side of its ring, the arrowhead points up; on the top of the ring it points right; on the right side it points down; on the bottom it points left. Keep the same circulation on all three rings. Add faint concentric corange rings, wider range further out. Clean cartoon-cartographic style.",
+   "items": [
+    "North Sea",
+    "Great Britain",
+    "Norway",
+    "Netherlands",
+    "Denmark",
+    "Amphidromic point",
+    "Cotidal line"
+   ],
+   "rows": [],
+   "facts": [
+    "sl-fig-amphidrome-clockwise"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Amphidrome: the rules",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Amphidromic point = the still centre of a rotating tide wave, where the range is zero.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Cotidal lines: join places where high water happens at the same time. They radiate from the point",
+    "Corange lines: join places with the same range. They form rings around the point",
+    "Range grows with distance from the centre",
+    "Highest ranges are at the coast, far from the point",
+    "Think of coffee swirled in a cup: a dead spot in the middle, big slosh at the rim"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Coffee-cup model of an amphidrome",
+   "text": "Cartoon top-down view of a round coffee cup. In the cup a tilted tide crest drawn as a thick wedge that sweeps around the cup, a small dot at the exact middle, and wavy lines near the rim to show a big slosh. A cartoon steam curl and a smiling face on the cup. Annotation arrows point to the middle and to the rim.",
+   "items": [
+    "No rise or fall here",
+    "Biggest slosh",
+    "Crest sweeps round the cup"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "What makes the wave turn?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Tide wave in a basin is a very long wave: wavelength of hundreds of km",
+    "It is a shallow-water wave, so it travels at a speed set by depth",
+    "The Coriolis effect deflects moving water: to the right in the Northern Hemisphere, to the left in the Southern",
+    "The coast blocks the water and sets up a slope against it",
+    "Sum: a wave that travels along the coast and bends round the basin",
+    "Southern Hemisphere: the sense of rotation is reversed"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Coriolis effect = apparent sideways push on moving things, caused by Earth's rotation.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Not a force you can feel in a bathtub",
+   "text": "The plughole-swirl story is a myth. Coriolis matters when distances and times are big. A tide wave crossing a sea is big enough.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Shallow water speed",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Long waves in shallow water travel at a speed that depends only on depth.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "3.1",
+   "text": "c = \\sqrt{g\\,h}",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "c: wave speed (m/s)",
+    "g: gravitational acceleration, 9.81 m/s²",
+    "h: water depth (m)",
+    "Example: h = 40 m gives c ≈ 20 m/s, about 72 km/h",
+    "Deeper basin, faster tide. Shallower shelf, slower tide"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Why the tide is bigger in some bays",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Funnelling: a narrowing bay squeezes the wave, so the range grows",
+    "Shoaling: shallower water slows the wave and piles it up",
+    "Resonance: if the basin's natural sloshing time is close to the tidal period, the range is boosted",
+    "Friction: rough, shallow seabed eats energy and lowers the range",
+    "Real coasts do all four at once"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Resonance = a basin responding strongly because the forcing matches its natural period.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Spring and neap, one more time",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Spring tides: Sun, Earth, Moon lined up at new and full Moon. Biggest range",
+    "Neap tides: Moon at first and last quarter, Sun's pull at right angles to the Moon's. Smallest range",
+    "Cycle length: about 14.8 days between springs",
+    "Springs often arrive a day or two after the Moon phase. Called the age of the tide",
+    "Every gauge shows this swell and shrink, as in the Harrowmere plot"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Week 3–4 recap",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Three types: semidiurnal, diurnal, mixed",
+    "Lunar day 24 h 50 min, so tides run about 50 min later daily",
+    "Davies classes use the spring range",
+    "Amphidromic points are no-range centres of rotating tide waves",
+    "Cotidal lines radiate, corange lines ring",
+    "Basin shape, Coriolis, depth and friction decide the local tide",
+    "Lab 2: pull the Harrowmere figures, classify, and write two sentences"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Reading and homework",
+   "text": "Skim the tides chapter in the course text before Week 5. Bring a ruler and a sharp pencil to the lab. Office hours are Thursday afternoons, room 214.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" font-family="Georgia, 'Times New Roman', serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf9f4"/><stop offset="1" stop-color="#f1ede4"/></linearGradient>
+<linearGradient id="pa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef1f4"/></linearGradient>
+<linearGradient id="dr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c2714f" stop-opacity="0.65"/><stop offset="1" stop-color="#c2714f" stop-opacity="0.3"/></linearGradient>
+<linearGradient id="rw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d85a2" stop-opacity="0.6"/><stop offset="1" stop-color="#6d85a2" stop-opacity="0.28"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c2714f" stop-opacity="0.1"/><stop offset="1" stop-color="#c2714f" stop-opacity="0.4"/></linearGradient>
+</defs>
+<rect width="800" height="540" fill="url(#bg)"/>
+<rect x="8" y="8" width="784" height="524" fill="none" stroke="#222" stroke-width="0.8"/>
+
+<!-- Panel A -->
+<rect x="70" y="90" width="350" height="300" fill="url(#pa)" stroke="#222" stroke-width="1"/>
+<g stroke="#d5d9de" stroke-width="0.6">
+<line x1="70" y1="150" x2="420" y2="150"/><line x1="70" y1="210" x2="420" y2="210"/><line x1="70" y1="270" x2="420" y2="270"/><line x1="70" y1="330" x2="420" y2="330" stroke="none"/>
+<line x1="157.5" y1="90" x2="157.5" y2="390"/><line x1="245" y1="90" x2="245" y2="390"/><line x1="332.5" y1="90" x2="332.5" y2="390"/>
+</g>
+<polygon points="70,282 95,216 120,180 157.5,168 195,198 245,234 295,264 345,282 420,294 420,330 345,324 295,324 245,318 195,312 157.5,306 120,312 95,318 70,324" fill="url(#rw)"/>
+<polygon points="70,282 95,210 120,168 157.5,144 195,162 245,186 295,204 345,216 420,222 420,294 345,282 295,264 245,234 195,198 157.5,168 120,180 95,216" fill="url(#dr)"/>
+<polygon points="70,306 95,300 120,291 157.5,282 195,285 245,288 295,291 345,288 420,294 420,366 345,360 295,357 245,348 195,339 157.5,330 120,333 95,336 70,342" fill="#3f5873" fill-opacity="0.28"/>
+<line x1="70" y1="330" x2="420" y2="330" stroke="#555" stroke-width="0.9" stroke-dasharray="2 3"/>
+<polyline points="70,282 95,210 120,168 157.5,144 195,162 245,186 295,204 345,216 420,222" fill="none" stroke="#111" stroke-width="1.8" stroke-dasharray="6 4"/>
+<polyline points="70,324 95,318 120,312 157.5,306 195,312 245,318 295,324 345,324 420,330" fill="none" stroke="#3f5873" stroke-width="2"/>
+<circle cx="157.5" cy="144" r="3" fill="#111"/>
+<g stroke="#111" stroke-width="1">
+<line x1="70" y1="90" x2="66" y2="90"/><line x1="70" y1="150" x2="66" y2="150"/><line x1="70" y1="210" x2="66" y2="210"/><line x1="70" y1="270" x2="66" y2="270"/><line x1="70" y1="330" x2="66" y2="330"/><line x1="70" y1="390" x2="66" y2="390"/>
+<line x1="70" y1="390" x2="70" y2="394"/><line x1="157.5" y1="390" x2="157.5" y2="394"/><line x1="245" y1="390" x2="245" y2="394"/><line x1="332.5" y1="390" x2="332.5" y2="394"/><line x1="420" y1="390" x2="420" y2="394"/>
+</g>
+<text x="245" y="64" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#111">Panel A: Partitioned Priming Trajectory</text>
+<text x="245" y="415" font-size="11" text-anchor="middle" fill="#111">Incubation Time (days)</text>
+<text transform="translate(30,240) rotate(-90)" font-size="11" text-anchor="middle" fill="#111">Priming (% of basal CO2)</text>
+
+<!-- Panel B -->
+<rect x="500" y="90" width="270" height="300" fill="url(#pa)" stroke="#222" stroke-width="1"/>
+<g stroke="#d5d9de" stroke-width="0.6">
+<line x1="500" y1="210" x2="770" y2="210"/><line x1="500" y1="270" x2="770" y2="270"/><line x1="500" y1="330" x2="770" y2="330"/>
+<line x1="567.5" y1="90" x2="567.5" y2="390"/><line x1="635" y1="90" x2="635" y2="390"/><line x1="702.5" y1="90" x2="702.5" y2="390"/>
+</g>
+<polygon points="500,150 519,160 539,175 567,200 596,218 635,238 674,252 712,262 770,270 770,150" fill="url(#bd)"/>
+<line x1="500" y1="150" x2="770" y2="150" stroke="#111" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="500,150 519,160 539,175 567,200 596,218 635,238 674,252 712,262 770,270" fill="none" stroke="#b5593a" stroke-width="2.2"/>
+<g fill="#b5593a"><circle cx="500" cy="150" r="2.8"/><circle cx="567" cy="200" r="2.8"/><circle cx="635" cy="238" r="2.8"/><circle cx="712" cy="262" r="2.8"/><circle cx="770" cy="270" r="2.8"/></g>
+<g stroke="#111" stroke-width="1" fill="none">
+<line x1="745" y1="153" x2="745" y2="267"/><polyline points="741,159 745,153 749,159"/><polyline points="741,261 745,267 749,261"/>
+</g>
+<text x="508" y="142" font-size="10.5" fill="#111">Day-0 fixed baseline</text>
+<text x="560" y="305" font-size="10.5" fill="#7a3a22">Observed control δ13C(t)</text>
+<line x1="610" y1="296" x2="620" y2="246" stroke="#7a3a22" stroke-width="0.8"/>
+<g stroke="#111" stroke-width="1">
+<line x1="500" y1="90" x2="496" y2="90"/><line x1="500" y1="150" x2="496" y2="150"/><line x1="500" y1="210" x2="496" y2="210"/><line x1="500" y1="270" x2="496" y2="270"/><line x1="500" y1="330" x2="496" y2="330"/><line x1="500" y1="390" x2="496" y2="390"/>
+<line x1="500" y1="390" x2="500" y2="394"/><line x1="567.5" y1="390" x2="567.5" y2="394"/><line x1="635" y1="390" x2="635" y2="394"/><line x1="702.5" y1="390" x2="702.5" y2="394"/><line x1="770" y1="390" x2="770" y2="394"/>
+</g>
+<text x="635" y="64" font-size="12" font-weight="bold" text-anchor="middle" fill="#111">Panel B: Unamended Control End-Member Drift</text>
+<text x="635" y="415" font-size="11" text-anchor="middle" fill="#111">Incubation Time (days)</text>
+<text transform="translate(466,240) rotate(-90)" font-size="11" text-anchor="middle" fill="#111">Respired δ13C (‰)</text>
+
+<!-- Legend -->
+<rect x="30" y="440" width="740" height="76" fill="#fff" stroke="#222" stroke-width="0.8"/>
+<line x1="44" y1="466" x2="80" y2="466" stroke="#111" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="88" y="470" font-size="10" fill="#111">Conventional protocol (fixed baseline, 48 h pre-incubation)</text>
+<rect x="44" y="485" width="36" height="14" fill="#3f5873" fill-opacity="0.28"/>
+<line x1="44" y1="492" x2="80" y2="492" stroke="#3f5873" stroke-width="2"/>
+<text x="88" y="496" font-size="10" fill="#111">Corrected protocol (time-matched control, 21 d pre-incubation)</text>
+<rect x="470" y="459" width="30" height="14" fill="url(#rw)" stroke="#6d85a2" stroke-width="0.6"/>
+<text x="508" y="470" font-size="10" fill="#111">Rewetting disequilibrium artefact</text>
+<rect x="470" y="485" width="30" height="14" fill="url(#dr)" stroke="#c2714f" stroke-width="0.6"/>
+<text x="508" y="496" font-size="10" fill="#111">End-member drift artefact</text>
+</svg>

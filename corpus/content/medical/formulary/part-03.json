@@ -1,0 +1,330 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5. Cardiac and haematology",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Stock listed in this section is held in the Ward 7 Treatment Room (Cupboard C2 and Refrigerated Bay R1). Prescribers must enter indication, route and review date on the drug chart using standard ward abbreviations (PO, IV, SC, OD, BD, TDS, q8h). Before administering a first inpatient dose of any agent below, confirm baseline observations (HR, lying/standing BP, 12-lead ECG where indicated) and check recent full blood count, coagulation screen and renal clearance. Non-formulary cardiac or clotting agents require consultant countersignature and Pharmacy confirmation before the 15:00 cut-off.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.1 Cardiac agents",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "formulary-pallacor-dose"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Drug (ward stock)",
+     "Indication",
+     "Standard dose & route",
+     "Hold / review criteria",
+     "Monitoring & ward notes"
+    ],
+    [
+     "Pallacor (25 mg, 50 mg tabs)",
+     "PNS, SWAD",
+     "50 mg PO OD (morning round)",
+     "Withhold if HR <50 bpm; inform SHO if symptomatic or systolic BP <95 mmHg",
+     "Check radial pulse for full 60 s if irregular before every dose; swallow whole, do not crush; avoid concurrent high-dose QZP (see Section 3)"
+    ],
+    [
+     "Cadrilox (35 mg, 70 mg tabs)",
+     "NPS, IAS",
+     "35–70 mg PO BD (08:00, 20:00)",
+     "Hold if standing systolic BP <100 mmHg or postural drop >25 mmHg",
+     "Lying/standing BP on days 1–3; advise patient to sit on bed edge before standing"
+    ],
+    [
+     "Trelovex (140 mg tabs; 70 mg/5 mL amp)",
+     "Acute or recurrent JFD",
+     "PO: 140 mg TDS; IV load: 70 mg over 10 min then 70 mg q8h (max 48 h)",
+     "Hold if S-V interval >490 ms or HR <55 bpm",
+     "Continuous 3-lead telemetry mandatory during IV phase; switch to PO once stable for 12 h"
+    ],
+    [
+     "Vesperil (15 mg scored tabs)",
+     "DPB fluid overload",
+     "15 mg PO OD (08:00); severe bogging 15 mg BD (08:00, 14:00)",
+     "Hold if renal clearance falls >25% from admission or urine output <0.4 mL/kg/h for 4 h",
+     "No routine doses after 15:00; record daily morning weight and electrolyte panel (see Section 4)"
+    ],
+    [
+     "Ombroxin (45 mg/3 mL vial)",
+     "Refractory LOS (monitored bay only)",
+     "45 mg IV q8h over 30 min via central or dedicated peripheral line",
+     "Stop infusion immediately if sustained ectopic bursts or chest tightness occur",
+     "Dilute in 50 mL compatible ward diluent; registrar or consultant initiation only; formal review at 24 h"
+    ],
+    [
+     "Zelmidor (18 mg caps)",
+     "IAS maintenance",
+     "18 mg PO OD (20:00 round)",
+     "Hold if dependent oedema worsens acutely or transaminases >3× ULN",
+     "Baseline liver panel on initiation and at week 4; keep capsules in original foil blister"
+    ]
+   ],
+   "text": "Give oral cardiac doses with 100 mL water unless fluid-restricted. For shelf separation of Pallacor and Plaqor, see Section 2 (LASA alerts). Abbreviations: PNS, paroxysmal nodal surge; SWAD, slow-wave atrial drift; NPS, nocturnal pressure surge; IAS, idiopathic arterial stiffness; JFD, sustained junctional flutter-drift; DPB, dependent pulmonary bogging; LOS, refractory low-output slump.",
+   "title": "Table 5.1 — Ward 7 Cardiac Formulary Dosing and Hold Criteria",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Count radial pulse manually for a full 60 seconds before morning rate-limiting doses whenever rhythm is irregular; do not rely solely on a finger-probe readout. If a reading breaches a hold limit, repeat once after 5 minutes at rest with the cuff level with the heart. Write the numerical observation directly in the pre-dose observation box above the signature line. Never split an unscored film-coated tablet; request the lower stock strength from Pharmacy instead.",
+   "title": "Bedside pulse and BP discipline",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Bay requirement: Monitored Bays 1–4 with continuous 3-lead telemetry",
+    "IV dilution: Draw 70 mg (5 mL) into 50 mL compatible ward diluent; infuse via volumetric pump",
+    "Observations: BP, HR and rhythm strip at 0, 10 and 30 min after IV load, then pre-dose q8h",
+    "Step-down trigger: 12 h free of JFD runs and S-V interval <460 ms on 12-lead ECG",
+    "First oral dose: Give 140 mg PO 4 h after final IV infusion; discontinue telemetry 6 h later if stable",
+    "Escalation: Bleep cardiology registrar (ext. 4188) if rhythm recurs within 24 h of oral switch"
+   ],
+   "rows": [],
+   "text": "Do not exceed 48 h of IV Trelovex without documented registrar review. Keep a spare infusion line patent throughout the loading period and verify baseline serum electrolytes (Section 4) before starting the pump.",
+   "title": "Protocol 5.1 — Trelovex IV-to-PO Step-Down",
+   "type": "record"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.2 Haematology and clotting agents",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "formulary-lunvetide-dose"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Drug (ward stock)",
+     "Indication",
+     "Standard dose & route",
+     "Hold / adjustment rules",
+     "Storage & administration notes"
+    ],
+    [
+     "Lunvetide (40 units/0.4 mL pre-filled pen)",
+     "MTS prophylaxis",
+     "40 units SC once weekly, same day each week",
+     "Hold if platelets <60 ×10⁹/L or active bleeding; prescriber review if renal clearance <25 mL/min",
+     "Store unopened pens at 2–8 °C; warm at room temperature 20 min before injection; rotate lower abdomen / outer thigh sites and log fixed weekday on SC grid"
+    ],
+    [
+     "Kaldoren (12 mg, 24 mg tabs)",
+     "DVS treatment",
+     "24 mg PO BD (08:00, 20:00); reduce to 12 mg BD if weight <50 kg or renal clearance 30–45 mL/min",
+     "Hold if CDR >3.2 or unexplained bruising or epistaxis; notify prescriber same shift",
+     "Check Clotting Drift Ratio (CDR; target 1.8–2.4) on day 3 and weekly; never double up a missed dose"
+    ],
+    [
+     "Plaqor (120 mg tabs)",
+     "PSSR prevention",
+     "120 mg PO OD (morning round)",
+     "Hold only on consultant instruction before invasive procedures (typically 5 days pre-op)",
+     "Give with or after breakfast; confirm LASA tray label (distinct from Pallacor; see Section 2)"
+    ],
+    [
+     "Brimovex (25 mg/0.3 mL syringe)",
+     "Peri-procedural bridging",
+     "25 mg SC BD (08:00, 20:00)",
+     "Omit evening dose before planned morning theatre list; hold if Hb drops >15 g/L in 24 h",
+     "Do not expel air bubble prior to SC injection; do not rub site post-injection"
+    ],
+    [
+     "Ferravane (160 mg/4 mL amp; 85 mg tabs)",
+     "LRPS",
+     "PO: 85 mg BD; IV: 320 mg in 100 mL compatible ward diluent over 60 min (single dose)",
+     "Hold IV if febrile (>38.0 °C) or active systemic infection",
+     "Confirm Marrow Reserve Index (MRIx <18 units) before prescribing; check BP and pulse at 0, 15 and 60 min during IV infusion"
+    ],
+    [
+     "Trespiron (180 mg tabs)",
+     "OCF mucosal bleeding",
+     "180 mg PO TDS for up to 5 days",
+     "Avoid in active DVS or recent vascular stent (<6 months)",
+     "Review daily at morning ward round; stop once mucosal oozing settles for 24 h"
+    ],
+    [
+     "Relactane (35 mg/2 mL vial)",
+     "Kaldoren reversal / AHD",
+     "35 mg slow IV bolus over 5 min; repeat once at 30 min if CDR remains >2.5",
+     "Emergency bay stock only; log batch number in Ward 7 Emergency Register",
+     "Recheck CDR at 30 min and 4 h post-bolus; haematology registrar notification mandatory"
+    ]
+   ],
+   "text": "Verify measured (not estimated) patient weight and a full blood count within 72 h before initiating Kaldoren, Brimovex or Lunvetide. Abbreviations: MTS, micro-thrombotic stasis; DVS, deep venous sludging; PSSR, post-stent shear reactivity; LRPS, low-reserve pallor syndrome; OCF, oozing capillary fragility; AHD, acute haemorrhagic drift.",
+   "title": "Table 5.2 — Ward 7 Haematology and Antithrombotic Dosing",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Record every SC injection site (abdomen quadrants L1–L4, outer thigh R/L) on the bedside SC rotation grid to prevent lipo-induration.",
+    "Dispose of used pre-filled pens and syringes directly into the bedside yellow sharps bin without resheathing needles.",
+    "Check Refrigerated Bay R1 min/max thermometer at 07:00 and 19:00; quarantine cold-chain stock and notify Pharmacy if out of 2–8 °C range for >15 min.",
+    "Escalate promptly to the registrar for any unexplained Hb fall >15 g/L, new haematuria, dark stool or expanding haematoma.",
+    "Keep the Relactane reversal tray sealed in Treatment Room Drawer B3; breaking the tamper tag requires same-shift restock via Pharmacy ext. 4412."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "6. Appendix: drug-chart omission codes",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Every scheduled administration square on the Ward 7 Medication Administration Record (MAR) must contain either the administering nurse's signature or an approved omission code from the chart key below. Leaving a scheduled square blank is treated as an unverified administration error at monthly audit. Reproduce the numeric code clearly inside the box and complete any required supporting entry before moving to the next bedside.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "formulary-omission-codes"
+   ],
+   "items": [
+    "Code 1 = Nil by mouth",
+    "Code 2 = Patient away from ward",
+    "Code 3 = Drug unavailable",
+    "Code 4 = Clinical hold",
+    "Code 5 = Patient refused",
+    "Code 6 = Dose held for pulse or lab result",
+    "Code 7 = Other (document)",
+    "Additional requirement for Codes 4 and 6 = Record nurse's initials and exact time (24-hour clock) alongside the code",
+    "Charting ink standard = Black ballpoint only; no correction fluid",
+    "Specimen entry (pulse/lab hold) = 6 / DM 08:12",
+    "Specimen entry (clinical hold) = 4 / ACR 13:55",
+    "Form reference = Ward 7 MAR v3.2 (2025-11-10)"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "Ward 7 Drug Chart — Omission Code Box (Form W7-MAR-04)",
+   "type": "form"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Charting mechanics and escalation",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Enter all MAR annotations in black ink within the scheduled round column. If a wrong digit is written, draw a single horizontal line through the error, add initials beside it, and place the correct entry in the remaining space; never overwrite figures or apply correction tape. Whenever a non-administration calls for narrative documentation, record the clinical context, the person notified and the planned reassessment window in the nursing notes before signing off the round. Where a patient cannot swallow oral doses due to fasting or sudden dysphagia, ask the prescriber whether a temporary IV or SC substitute is required rather than simply deferring consecutive rounds.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Time-critical cardiac or antithrombotic lines: inform the ward SHO or registrar within 30 min of any missed administration so an alternative route or bridging plan can be agreed.",
+    "Consecutive omissions: two missed doses within 24 h for any regular prescription must be highlighted at the 09:00 ward huddle and carried onto the shift handover sheet.",
+    "Stock shortfalls: check the Ward 7 emergency cupboard list and Ward 8 shared stock ledger first; for urgent medicines bleep the on-call pharmacist (ext. 4412), and for routine lines lodge a green stock slip before 14:30.",
+    "Repeated patient decline: document capacity and the patient's stated reason, then request a joint prescriber and ward pharmacist review to consider dose timing or formulation changes.",
+    "Incident logging: submit a Ward 7 safety report (W7-IR) whenever a missed critical dose stems from an uncommunicated fasting instruction, an uncollected lab result or an avoidable supply failure."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Catch-up windows for deferred doses",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Prescribed schedule",
+     "Maximum delay from round time",
+     "Action once window has passed",
+     "Charting note"
+    ],
+    [
+     "OD (once daily)",
+     "Up to 4 h",
+     "Omit and resume at next day's standard round unless prescriber advises otherwise",
+     "Write actual time given inside box if administered late"
+    ],
+    [
+     "BD (twice daily)",
+     "Up to 2 h",
+     "Omit; never bring forward the subsequent round to compensate",
+     "Confirm at least 8 h interval before next BD dose"
+    ],
+    [
+     "TDS (three times daily)",
+     "Up to 90 min",
+     "Omit and continue standard round schedule",
+     "Maintain ≥4 h spacing between consecutive doses"
+    ],
+    [
+     "q8h (strict 8-hourly)",
+     "Up to 60 min",
+     "Confirm with prescriber whether to give late and shift subsequent clock times",
+     "Annotate revised times in chart margin and handover sheet"
+    ],
+    [
+     "Extended-interval SC (≥7-day cycle)",
+     "Up to 24 h",
+     "Confirm with prescriber or pharmacist whether to administer late or defer to next cycle",
+     "Update administration date on SC rotation grid"
+    ]
+   ],
+   "text": "Use this table when a patient returns late from imaging, endoscopy or theatre, or when delayed stock arrives on the ward. Always check whether the medicine is time-critical before omitting.",
+   "title": "Table 6.1 — Ward 7 Deferred-Dose Catch-Up Windows",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "All permanent, bank and agency nurses administering medicines on Ward 7 must enter their printed name, grade, initials and full signature in the Ward 7 Signature Register (Treatment Room Binder 1) before their first drug round. On the final Tuesday of each month, the Senior Charge Nurse and Ward Pharmacist audit ten active charts at random; blank squares, illegible initials or unescalated critical omissions are fed back to the shift lead within 48 hours.",
+   "title": "Monthly MAR audit and signature register",
+   "type": "aside"
+  }
+ ]
+}

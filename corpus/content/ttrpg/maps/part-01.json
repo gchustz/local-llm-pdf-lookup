@@ -1,0 +1,373 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Gullwrack Harbour",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [
+    "maps-corrow-light",
+    "maps-teeth-reef",
+    "maps-harbour-scale"
+   ],
+   "items": [
+    "GULLWRACK HARBOUR",
+    "Surveyed by Ines Calloway",
+    "N",
+    "Corrow Light",
+    "Teeth — 3 fathoms",
+    "1 inch = 200 ft",
+    "East Breakwater",
+    "West Mole",
+    "Outer Roadstead — 8 fathoms",
+    "Main Channel — 6 fathoms",
+    "Inner Basin — 4 fathoms",
+    "Silt Bank — 1 fathom",
+    "Soundings in Fathoms",
+    "Herring Row",
+    "The Tarworks",
+    "Old Rope-Walk",
+    "The Saltings",
+    "Customhouse Quarter",
+    "Cooper's Hill",
+    "Brine Dock",
+    "Old Fish Quay",
+    "Customhouse Wharf",
+    "Pitch & Oakum Slip",
+    "Careening Hard",
+    "Salt-Barge Basin",
+    "Netmakers' Jetty",
+    "Coal Wharf",
+    "Bell-Foundry Pier",
+    "Pilots' Landing",
+    "Harbourmaster's Stairs",
+    "Dry-Dock No. 1",
+    "Dry-Dock No. 2",
+    "Kettle Creek",
+    "Curing Sheds",
+    "Tallow House",
+    "Weighbridge Yard",
+    "Cask Alley",
+    "Spars & Cordage Lane",
+    "Chandlers' Arcade",
+    "Sail-Loft Row",
+    "Gale Steps",
+    "Warden's Gate",
+    "Ballast Tip",
+    "Brackish Well",
+    "Chain Boom",
+    "Low-Water Mud",
+    "High-Water Mark"
+   ],
+   "rows": [],
+   "text": "A wide hand-inked coastal harbour map drawn in sepia and iron-gall ink on laid cream paper, oriented with north at the top and marked by a sixteen-point compass rose in the upper-left open water. The map shows the curving crescent basin of Gullwrack Harbour enclosed by a stubby timber-and-stone west mole and a long dressed-stone east breakwater extending north-west into the outer channel. At the seaward tip of the east breakwater stands a round stone lighthouse rendered in small isometric elevation with a domed lantern gallery and fine ink rays, labelled 'Corrow Light'. Immediately north of Corrow Light across the harbour approach lies a cluster of jagged stippled crags ringed by broken wave-lines marking a submerged reef, labelled 'Teeth — 3 fathoms'. In the lower-right corner inside the ruled cartographic border sits a double-barred linear scale bar divided into five equal segments and labelled '1 inch = 200 ft'. Along the waterfront, ink timber wharves, ashlar quays, slipways, twin dry-docks, a careening beach, and a chain boom across the inner harbour mouth, with depth soundings scattered across the roadstead and inner basin and fine stippling along low-water mudflats. Landward, render dense hatched building blocks for the working districts: Herring Row behind the western fish quays, the Tarworks and Old Rope-Walk along the southern yards, the Saltings across narrow Kettle Creek, Customhouse Quarter framing the central quay, and Cooper's Hill rising in stepped hachures to the south-east. Set a scrolled title cartouche in the lower-left corner bearing 'GULLWRACK HARBOUR' and 'Surveyed by Ines Calloway', with tiny anchor marks showing holding ground.",
+   "title": "Plate I — Gullwrack Harbour",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Gullwrack is divided into five working districts ringing its inner wharves. Herring Row occupies the western curve behind Old Fish Quay and Netmakers' Jetty, packed with curing sheds and salting vats. South of it lie the Tarworks and Old Rope-Walk, serving Pitch & Oakum Slip, the Careening Hard, and both dry-docks. Across Kettle Creek, the low-lying Saltings front Salt-Barge Basin and Coal Wharf, where flat-bottomed coasters unload peat and coal. Customhouse Quarter anchors the centre around Customhouse Wharf, Brine Dock, Pilots' Landing, and the Weighbridge Yard. Behind the central quays, Cooper's Hill rises in steep cobbled lanes above Bell-Foundry Pier and Harbourmaster's Stairs, housing barrel-makers, chandlers, and sail-lofts.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "District or Dock",
+     "Frontage & Berth",
+     "Primary Trade & Notes"
+    ],
+    [
+     "Herring Row / Old Fish Quay",
+     "West timber apron; 14 smack berths",
+     "Fresh catch landing, curing sheds, net-tarring yards."
+    ],
+    [
+     "Netmakers' Jetty",
+     "Short spruce pier off Herring Row",
+     "Drying frames, seine repair, bait-barrels."
+    ],
+    [
+     "The Tarworks & Pitch & Oakum Slip",
+     "Gravel slipway and two timber dry-docks",
+     "Caulking, pitch-boiling, hull refitting; heavy smoke when wind backs south."
+    ],
+    [
+     "Careening Hard",
+     "Shelving shingle beach by Old Rope-Walk",
+     "Graving and scraping coastal brigs between tides."
+    ],
+    [
+     "The Saltings & Salt-Barge Basin",
+     "Silt-choked creek mouth; shallow berths",
+     "Evaporated salt loading, reed-bales, flat-hulled barge traffic."
+    ],
+    [
+     "Coal Wharf",
+     "East bank of Kettle Creek",
+     "Timber shoots and barrow-runs for sea-coal sacks."
+    ],
+    [
+     "Customhouse Quarter & Customhouse Wharf",
+     "Dressed ashlar quay; deep berths",
+     "Bonded warehouses, excise balances, Weighbridge Yard, Pilots' Landing."
+    ],
+    [
+     "Brine Dock",
+     "Stone-lined slip beside Customhouse Wharf",
+     "Pickled fish casks, barreled kelp ash, salt-beef stores."
+    ],
+    [
+     "Cooper's Hill & Bell-Foundry Pier",
+     "Steep cobbled lanes to stone pier",
+     "Cask Alley, Chandlers' Arcade, bronze-casting shed, Sail-Loft Row."
+    ]
+   ],
+   "text": "Berth counts reflect summer neap moorings observed during the April survey.",
+   "title": "Gullwrack Districts and Docks",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Wagons descending from Cooper's Hill must use Gale Steps or the Weighbridge Yard ramp; Cask Alley is too narrow for two-wheeled drays. Salt-Barge Basin silts quickly after spring freshets from Kettle Creek and is routinely hand-dredged by scoop-barges before autumn herring runs. All dues for Customhouse Wharf, Brine Dock, and Bell-Foundry Pier are assessed at the Weighbridge Yard before cargo leaves the stone apron.",
+   "title": "Wharfage and District Notes",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Hollowmere Fen",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [
+    "maps-chapel-southwest"
+   ],
+   "items": [
+    "HOLLOWMERE FEN",
+    "Surveyed by Ines Calloway",
+    "N",
+    "50 paces",
+    "Chapel",
+    "Main Stilt-Walk",
+    "North Boardwalk",
+    "East Trestle",
+    "Broken Planks",
+    "Reed-Cutters' Hummock",
+    "Eel-Weir Pool",
+    "Peat-Stacks",
+    "Smokehouse",
+    "Punt Landing",
+    "Old Turf-Kiln",
+    "Willow Holt",
+    "Sedge-Marsh",
+    "Black Mere",
+    "Duck-Decoy Channel",
+    "Osier Beds",
+    "Wicker Causeway",
+    "Ferryman's Post",
+    "Cistern Hummock",
+    "Drying Racks",
+    "Mud-Flat (Impassable)",
+    "Sunken Punt",
+    "Alder Copse",
+    "Tussock Run",
+    "Eel-Baskets",
+    "Bramble Bank",
+    "Reed-Store",
+    "Bog-Iron Pit",
+    "Soft Peat",
+    "Drainage Ditch",
+    "Sagging Piles",
+    "Willow Hurdles",
+    "Deep Cut"
+   ],
+   "rows": [],
+   "text": "A wide hand-inked village map of a marshland settlement drawn in dark iron-gall ink with pale sepia wash for open water, oriented with north at the top and marked by a spare compass arrow in the upper-right reedbed. Hollowmere Fen consists of irregular peat hummocks and willow-anchored islets scattered across black cross-hatched meres, tussock flats, and narrow punt channels. Linking the hummocks are elevated timber stilt-walks drawn as narrow parallel dashed lines with frequent broken-plank ticks, sagging trestle marks, and short gaps where boards have dropped into the mire. At the south-west edge of the village, standing on a slightly firmer turf bank bordered by narrow drainage ditches, draw a small rectangular stone-and-turf chapel in crisp plan-and-elevation hybrid with a steep pitched roof, low doorway, and stubby bell-cote, clearly labelled 'Chapel'. Across the central and eastern hummocks, ink clusters of low turf-roofed reed-cutters' dwellings, woven eel-weirs spanning the deeper cuts, stacked peat-ricks, a lean-to smokehouse, osier beds, a wicker causeway, duck-decoy channels, timber punt-landings, an old turf-kiln, a half-sunken flat-bottomed skiff, and a flooded bog-iron pit. Stipple impassable mud-flats bordering Black Mere and tuft the surrounding sedge-marsh with fine vertical reed strokes. Place a modest ruled title cartouche in the upper-left corner reading 'HOLLOWMERE FEN' and 'Surveyed by Ines Calloway', and a short distance bar in the lower-right labelled '50 paces'.",
+   "title": "Plate II — Hollowmere Fen",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The stilt-walks are rotten. Salt-damp and standing peat-water have softened the alder pilings right at the waterline, and the cross-planks give way without warning under a booted heel. Every timber span marked in dashed ink should be prodded with a pole before trusting it with full weight.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Freshly split alder lasts barely three winters in stagnant fen-water before the heartwood turns spongy. Where the stilt-walks sag into the dark silt, locals lay loose willow hurdles across the stringers rather than driving new piles; those hurdles slide sideways as soon as rain slicks the bark, dropping an unwary traveller straight into waist-deep mire.",
+   "title": "Note on Timber Footing",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Size & Type: Small vermin (aquatic)",
+    "Armor Class: 13 (chitinous plates)",
+    "Hit Points: 14 (3d6 + 3)",
+    "Speed: 10 ft., swim 25 ft., climb 15 ft. (wet timber only)",
+    "Attacks: Mandible nip +3 melee (1d6 + 1 piercing)",
+    "Saving Throws: Fortitude +4, Reflex +2, Will -1",
+    "Special Traits: Timber-Sense (detects vibrations along connected wooden walkways within 30 ft.); Splinter Grip (deals double damage to waterlogged wood and timber supports)",
+    "Challenge: 1/2"
+   ],
+   "rows": [],
+   "text": "A pale, segmented crustacean the length of a forearm that colonises waterlogged pilings beneath rotten stilt-walks. Its chalky mandibles rasp submerged alder into honeycomb, weakening timber spans until a passerby punches through into the mire below, where waiting borers snap at boots and ankles.",
+   "title": "Piling-Borer",
+   "type": "record"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Lychgate Crypts",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [
+    "maps-crypt-four-levels"
+   ],
+   "items": [
+    "THE LYCHGATE CRYPTS",
+    "I. Calloway",
+    "N",
+    "1 square = 10 ft",
+    "Level 1",
+    "Level 2",
+    "Level 3",
+    "Level 4",
+    "S",
+    "Lychgate Entry Stair",
+    "Narthex Hall",
+    "Ossuary Alcoves",
+    "Sexton's Vestibule",
+    "Collapsed North Gallery",
+    "Robing Niche",
+    "Reliquary Closet",
+    "Spiral Stair Down",
+    "Ambulatory Ring",
+    "Central Air-Well",
+    "Tomb of the Wardens",
+    "Brine-Seepage Passage",
+    "Flooded Niche",
+    "Salt-Crust Vault",
+    "Tidal Sluice Chamber",
+    "Smugglers' Steps",
+    "Square Shaft",
+    "Hall of Chained Urns",
+    "Dripping Cistern",
+    "Vigil Hall",
+    "Mouldering Scriptorium",
+    "East Bier",
+    "Dry-Bone Crawl",
+    "Iron-Grated Sump",
+    "Sunken Charnel Basin",
+    "Basalt Antechamber",
+    "Pillar-Hall of the Ferrymen",
+    "Tide-Riven Sump",
+    "Sealed Ossuary",
+    "Bricked-Up Sea-Tunnel",
+    "Portcullis",
+    "Rubble",
+    "Standing Water (3 ft)",
+    "Stairs Up",
+    "Stairs Down"
+   ],
+   "rows": [],
+   "text": "A hand-inked architectural crypt map rendered in dense iron-gall ink on a faint square drafting grid, arranged as four stacked horizontal panels separated by crisp double ink rules and labelled from top to bottom as 'Level 1', 'Level 2', 'Level 3', and 'Level 4'. Draw solid masonry walls with tight diagonal cross-hatching, staircases with directional descent arrows, iron portcullises as crossed bars, stone sarcophagi as bevelled rectangles, rubble piles as irregular stippled polygons, and flooded chambers with fine horizontal ripple-lines. Place a single bold serif 'S' cleanly against the masonry seam of each hidden doorway across the map, without printing any legend or note explaining the symbol inside the drawing. In the top panel, 'Level 1', draw the Lychgate Entry Stair leading down into the Narthex Hall, flanked by Ossuary Alcoves, a Sexton's Vestibule, a Collapsed North Gallery, a Robing Niche with an 'S' seam opening into a narrow Reliquary Closet, and a Spiral Stair Down. In the second panel, 'Level 2', draw an Ambulatory Ring circling a Central Air-Well, bordered by the Tomb of the Wardens, Brine-Seepage Passage, Flooded Niche, and Salt-Crust Vault, with an 'S' doorway on the seaward masonry wall opening onto the Tidal Sluice Chamber and Smugglers' Steps, plus a Square Shaft descending deeper. In the third panel, 'Level 3', draw chalk-cut galleries comprising the Hall of Chained Urns, Dripping Cistern, Vigil Hall, Mouldering Scriptorium, an East Bier concealing an 'S' doorway into the Dry-Bone Crawl, and an Iron-Grated Sump. In the bottom panel, 'Level 4', draw the deepest flooded chambers: Sunken Charnel Basin, Basalt Antechamber, Pillar-Hall of the Ferrymen, Tide-Riven Sump, a Sealed Ossuary behind an 'S' slab, and a Bricked-Up Sea-Tunnel. Add a small title cartouche reading 'THE LYCHGATE CRYPTS' and 'I. Calloway', a north arrow, and the grid legend '1 square = 10 ft'.",
+   "title": "Plate III — The Lychgate Crypts",
+   "type": "figure"
+  },
+  {
+   "facts": [
+    "maps-tide-secret-door"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "S marks secret doors; the one on level 2 opens only at low tide.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "All subterranean bearings were paced by knotted cord and checked against a pocket needle, which wanders slightly near the iron portcullis work. Chalk dust and salt rime clog a steel nib within minutes, so the original field sheets were pencilled on greased vellum and inked back at harbour lodgings. Standing brine seeps through the lower mortar courses whenever the outer sea swells, turning flagstone steps treacherous and dulling candle-flame to a damp orange ring.",
+   "title": "Surveyor's Drafting Notes",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Hazard or Feature",
+     "Observed Sign",
+     "Practical Effect on Passage"
+    ],
+    [
+     "Salt Rime on Steps",
+     "White crust along stair treads",
+     "Slick footing; iron-shod boots slip without braced handholds."
+    ],
+    [
+     "Stagnant Sump Air",
+     "Tallow flames gutter blue and low",
+     "Short breath after ten minutes; retreat toward vertical air-wells."
+    ],
+    [
+     "Brine Seepage",
+     "Dark trickles through limestone joints",
+     "Floods low niches knee-deep during heavy spring swells."
+    ],
+    [
+     "Loose Chalk Overhang",
+     "Fresh white flakes on dry flagstones",
+     "Loud voices or crowbars risk shedding palm-sized rock slabs."
+    ],
+    [
+     "Rusted Portcullis Chains",
+     "Orange flaking on counterweight winches",
+     "Gates jam halfway unless oiled and lifted by two hands."
+    ]
+   ],
+   "text": "Measurements taken by tallow candle and knotted linen cord in early April.",
+   "title": "Conditions Recorded Inside the Crypts",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Size & Type: Medium undead",
+    "Armor Class: 12 (salt-stiffened linen)",
+    "Hit Points: 22 (3d8 + 9)",
+    "Speed: 20 ft., swim 20 ft.",
+    "Attacks: Sodden wrap +3 melee (1d6 + 2 bludgeoning plus cling)",
+    "Saving Throws: Fortitude +2, Reflex +1, Will +3",
+    "Special Traits: Salt-Crust Resistance (takes half damage from slashing weapons); Suffocating Cling (on a hit, damp linen binds the target's face or arms until torn free with a Strength check, DC 12); Sea-Damp Chill (blunts open flames within 5 ft.)",
+    "Challenge: 1"
+   ],
+   "rows": [],
+   "text": "Waterlogged burial winding-sheets left to steep in tidal brine until they pull free of their alcoves and drift across flooded flagstones like pale kelp. A brine-shroud smells sharply of kelp-rot and wet lime, making no sound beyond the slow drip of salt water as it rises behind a torch-bearer.",
+   "title": "Brine-Shroud",
+   "type": "record"
+  }
+ ]
+}

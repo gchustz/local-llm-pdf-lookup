@@ -1,0 +1,467 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "SB-T350-22-04 Front Caliper Bracket Bolt Torque Revision",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [
+    "bulletin-applicability-22-04"
+   ],
+   "items": [
+    "Bulletin No. = SB-T350-22-04",
+    "Issue Date = 2022-09-12",
+    "Models = Korvane T350 (4x2 and 4x4 Chassis Cab, Van, and Pickup)",
+    "Production Range = 2019-03 through 2022-06",
+    "Affected Guide = Korvane T350 Brake System Guide (2021 Edition), Section 04-02",
+    "Warranty Labour Time = 0.8 h",
+    "Operation Code = BRK-0402-B1",
+    "Issued By = Korvane Motor Works Field Quality Group"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "KORVANE MOTOR WORKS — TECHNICAL SERVICE BULLETIN",
+   "type": "form"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Condition and Summary of Change",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "bulletin-caliper-bracket-torque"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Field reports on high-mileage commercial units describe an intermittent metallic knock from the front axle under initial brake application, traced to clamp-load relaxation at the front caliper mounting bracket joint. Effective immediately, SB-T350-22-04 revises the front caliper bracket bolt tightening torque from 115 N·m to 128 N·m. In addition, the caliper bracket bolts are now single-use fasteners supplied with factory pre-applied threadlocker and must be replaced whenever removed during brake, hub, or front suspension service.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Amend all workshop copies of the 2021 Korvane T350 Brake System Guide, Section 04-02 (Front Disc Brake Assembly), Fastener Specification Table. Strike through the superseded reusable bolt entry and note this bulletin number in the margin. Apply this procedure whenever a front caliper carrier is disturbed for pad or disc renewal, steering knuckle repair, or customer complaint of front brake knock during direction reversal.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Parts Required",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "bulletin-caliper-bolt-part"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Part Number",
+     "Description",
+     "Qty per Vehicle",
+     "Remarks"
+    ],
+    [
+     "KMW-40218-B",
+     "Replacement caliper bracket bolt, M14x1.5x42 flanged hex",
+     "4",
+     "Discard removed hardware; install new bolts on both front corners"
+    ],
+    [
+     "KMW-90112-A",
+     "Brake parts cleaner, residue-free aerosol (500 mL)",
+     "AR",
+     "Shop consumable; clean threaded bores prior to assembly"
+    ],
+    [
+     "KMW-90405-Y",
+     "Torque witness lacquer pen, yellow",
+     "AR",
+     "Shop consumable; mark bolt head and knuckle boss after final pass"
+    ]
+   ],
+   "text": "AR = As Required. Quarantine remaining dealer bin stock of superseded suffix -A bracket bolts immediately and return under Parts Recall Advice RA-22-19.",
+   "title": "Table 1. Front Caliper Mounting Bracket Replacement Hardware",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Service Procedure",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Park vehicle on a level two-post hoist or solid bay floor. Apply parking brake firmly and chock both rear wheels.",
+    "Break front wheel fixings loose, raise front axle, and support chassis rails on rated axle stands. Remove both front wheels.",
+    "Inspect front flexible hoses, wear sensor leads, and brake disc surfaces for fluid seepage, cracking, or heavy scoring before disassembly.",
+    "Remove the two caliper guide-pin bolts and lift caliper body clear of the disc. Suspend caliper from the front coil spring with a rigid wire hook; never allow caliper weight to hang from the flexible hydraulic hose.",
+    "Unbolt and remove both upper and lower caliper mounting bracket bolts on each steering knuckle. Scrap all removed bolts immediately; do not clean or attempt to re-coat used bolts with workshop liquid thread sealant.",
+    "Inspect knuckle mounting bosses and caliper bracket ears for corrosion scale, burrs, or fretting marks. Dress raised burrs lightly with a fine flat file and wipe mating surfaces clean and dry.",
+    "Chase each threaded bore in the caliper bracket with a clean M14x1.5 thread-chasing tap (do not use a cutting tap) to clear cured adhesive residue. Flush bores with residue-free brake cleaner and blow dry with regulated compressed air.",
+    "Hold caliper bracket square against steering knuckle and start the new replacement bolts from Table 1 by hand. Verify at least six smooth turns by finger before engaging a socket.",
+    "Tighten both bracket bolts alternately in two stages using a calibrated click-type torque wrench: initial seating pass to 65 N·m, then final pass to the revised specification stated under Condition and Summary of Change.",
+    "Complete final torque within 10 minutes of first thread engagement so the locking compound cures undisturbed. Draw a continuous witness line of yellow lacquer across each bolt head and adjacent knuckle boss.",
+    "Refit brake pads, abutment clips, and caliper body. Torque guide-pin bolts to 34 N·m per the 2021 guide. Refit road wheels, lower vehicle, and pump brake pedal three times to seat pads firmly before road testing."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Never drive new bracket bolts home with a pneumatic or battery impact gun. High-speed spinning generates thread friction that shears the dry locking patch prematurely and degrades joint clamp load. If a newly torqued bolt is backed out for any reason—even during the same bay visit—discard it and fit another new bolt. Keep threads and flange faces strictly dry; do not apply oil, grease, or anti-seize compound.",
+   "title": "CAUTION — FASTENER HANDLING AND REUSE",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Warranty Administration",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Claim warranty coverage under the operation code and labour allowance listed in the bulletin header when performed for a verified customer knock complaint or during an authorised chassis inspection. Bill replacement fasteners at actual usage under the part number specified in Table 1. Tag and hold scrapped original bolts in the workshop warranty quarantine bin for 30 calendar days per standard Korvane Field Quality audit procedure.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "SB-T350-23-11 Brake Fluid Specification Change",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Bulletin No. = SB-T350-23-11",
+    "Issue Date = 2023-11-06",
+    "Models = Korvane T350 (All Variants with 4-Channel ABS / ESC)",
+    "Production Range = 2019-03 onward (All In-Service and Current Production Units)",
+    "Affected Guide = Korvane T350 Brake System Guide (2021 Edition), Sections 01-04 and 04-06",
+    "Warranty Labour Time = 1.1 h",
+    "Operation Code = BRK-0406-F2",
+    "Issued By = Korvane Motor Works Field Quality Group"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "KORVANE MOTOR WORKS — TECHNICAL SERVICE BULLETIN",
+   "type": "form"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Specification Amendment",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "bulletin-fluid-dot4lv"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Winter fleet testing revealed sluggish hydraulic solenoid response inside the T350 anti-lock modulator during sub-zero operation with conventional brake fluid. Under SB-T350-23-11, DOT 4 LV (low viscosity) brake fluid is now required in place of standard DOT 4 across all covered T350 vehicles to improve ABS performance at low temperatures. Total brake hydraulic capacity is unchanged at approx. 1.0 L. Do not mix the new fluid with standard DOT 4 under any circumstances; whenever servicing or converting a vehicle, flush the entire hydraulic system completely.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The hydraulic bleed sequence published in the 2021 Korvane T350 Brake System Guide (Section 04-06) remains unchanged: rear right, rear left, front right, then front left, followed by the clutch slave cylinder branch on manual-transmission units sharing the master cylinder reservoir. Relabel workshop bulk dispensers and fluid trolleys immediately to prevent inadvertent topping up with superseded fluid.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Fluid Properties and Workshop Supply",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Parameter / Item",
+     "Superseded Fluid",
+     "Current Specification",
+     "Workshop Part No."
+    ],
+    [
+     "ISO 4925 Classification",
+     "Class 4",
+     "Class 6 (Low Viscosity)",
+     "—"
+    ],
+    [
+     "Max Kinematic Viscosity at -40 °C",
+     "1500 mm²/s",
+     "750 mm²/s",
+     "—"
+    ],
+    [
+     "Min Dry Boiling Point (ERBP)",
+     "230 °C",
+     "250 °C",
+     "—"
+    ],
+    [
+     "Min Wet Boiling Point (WERBP)",
+     "155 °C",
+     "165 °C",
+     "—"
+    ],
+    [
+     "Korvane Approved Fluid, 500 mL Tin",
+     "Discontinued for T350",
+     "Factory-sealed metal tin",
+     "KMW-91042-05"
+    ],
+    [
+     "Korvane Approved Fluid, 5 L Drum",
+     "Discontinued for T350",
+     "Pressure-bleeder bulk drum",
+     "KMW-91042-5L"
+    ],
+    [
+     "Reservoir Identification Decal",
+     "N/A",
+     "Yellow LV cap-neck label",
+     "KMW-40198-L"
+    ]
+   ],
+   "text": "Reseal opened containers tightly and use within 30 days. Discard any open stock exposed to damp bay air or reading above 1.5% moisture content on a calibrated tester.",
+   "title": "Table 2. Hydraulic Fluid Parameters and Approved Packaging",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Complete System Flush Procedure",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Wipe the master cylinder reservoir cap and surrounding cowl ledge clean with a lint-free cloth to prevent dirt entry. Remove filler cap and plastic strainer basket.",
+    "Draw out as much old fluid from the reservoir as possible using a clean suction syringe. Stop before uncovering the master cylinder feed ports so air is not pulled into the primary circuit.",
+    "Fill the reservoir to the MAX mark with fresh, sealed low-viscosity fluid from Table 2.",
+    "Purge any residual superseded fluid from the workshop pressure bleeder vessel and delivery hose before attaching the T350 bayonet cap adapter (Tool KMW-T409). Regulate supply pressure to 1.5–1.8 bar; never exceed 2.0 bar.",
+    "Begin at the rear right brake corner in accordance with the unchanged 2021 bleed sequence. Pull off the rubber dust boot, attach a transparent drain tube submerged in a catch bottle, and crack the bleeder screw open half a turn.",
+    "Discharge at least 350 mL from the rear right corner until fluid runs crystal clear, uniform in tint, and completely free of air bubbles. Tighten bleeder screw to 11 N·m and refit dust boot.",
+    "Continue in sequence at rear left (minimum 300 mL), front right (minimum 200 mL), and front left (minimum 200 mL), verifying continuous reservoir supply throughout the purge.",
+    "Connect the Korvane Diagnostic Interface (KDI-3), navigate to ABS/ESC Module → Service Functions → Hydraulic Purge Routine, and cycle the pump motor and dump valves twice while holding reservoir pressure. Bleed an additional 50 mL from each wheel corner after HCU cycling.",
+    "On manual-transmission vehicles fed from the shared brake reservoir, bleed the clutch slave cylinder (minimum 100 mL) until fresh fluid emerges cleanly.",
+    "Release bleeder pressure, disconnect adapter, set fluid level accurately to the MAX line, refit strainer and cap, and apply identification decal KMW-40198-L beside the reservoir neck.",
+    "Rinse any spilt fluid immediately with cold water, wipe dry, confirm a firm brake pedal with engine running, and stamp the fluid conversion entry in the service logbook."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Use a dedicated pressure bleeder or thoroughly purge bleeder hoses and diaphragm before performing a conversion. Even minor contamination with higher-viscosity fluid elevates cold-temperature flow resistance outside ABS valve calibration limits and may delay wheel-speed recovery on packed snow or black ice. Brake fluid rapidly strips painted surfaces and swells non-EPDM seals; wash spills off immediately with clean water.",
+   "title": "WARNING — CONTAMINATION AND SURFACE DAMAGE",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Maintenance Schedule and Claims",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Routine hydraulic fluid replacement remains scheduled every 24 months regardless of kilometres accumulated, or sooner if wet boiling point tests below 165 °C. Carry out full conversion at the next routine 24-month service, or earlier under warranty using the header operation code for fleet vehicles operating in cold regions below -10 °C whose drivers report sluggish pedal modulation or delayed ABS cycling.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "SB-T350-24-02 Wheel Nut Torque – Alloy Wheels",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Bulletin No. = SB-T350-24-02",
+    "Issue Date = 2024-02-05",
+    "Models = Korvane T350 (Vehicles Fitted with Optional Alloy Wheels)",
+    "Production Range = 2019-03 through 2024-01 (and All Field-Retrofitted Alloy Sets)",
+    "Affected Guide = Korvane T350 Brake System Guide (2021 Edition), Section 04-01",
+    "Warranty Labour Time = 0.4 h",
+    "Operation Code = WHL-0401-T3",
+    "Issued By = Korvane Motor Works Field Quality Group"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "KORVANE MOTOR WORKS — TECHNICAL SERVICE BULLETIN",
+   "type": "form"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Revised Wheel Nut Specification",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "bulletin-wheel-nut-alloy"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Endurance testing on heavily laden commercial vans equipped with optional cast-aluminium rims has prompted a revision to wheel-fastener clamping requirements. Under SB-T350-24-02, on T350 vehicles fitted with optional alloy wheels, torque wheel nuts to 150 N·m rather than 140 N·m, and re-torque all wheel nuts after 50–100 km of driving to account for initial washer-seat settling. Vehicles fitted with standard steel wheels remain at 140 N·m.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Verify fastener compatibility before refitting any wheel. Optional T350 alloy wheels require M14x1.5 flat-washer sleeved nuts, whereas standard steel wheels require 60-degree conical-seat open nuts. Never interchange nut styles between alloy and steel rims; mismatched seating faces cause rapid preload loss and stud fatigue. When mounting the full-size steel spare wheel on an alloy-equipped truck, install the five conical spare nuts stowed in the jack tool roll and tighten to the steel-wheel figure above.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Wheel Installation and Tightening Procedure",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Scrub the hub mounting flange, centre spigot bore, and wheel inner mating pad with a brass wire brush until bare and flat. Remove all rust scale, flaking paint, and old grease.",
+    "Inspect all five M14x1.5 wheel studs for stretched threads, galling, or shoulder cracks. Press out and replace any damaged stud; never chase stretched wheel studs with a threading die.",
+    "Confirm nut seat profile matches the wheel being installed. Verify stud threads, nut threads, and captive alloy-nut washers are clean and completely dry.",
+    "Seat the wheel squarely on the hub centre spigot and thread all five nuts on by hand until flush against the wheel seat.",
+    "With the tyre still clear of the bay floor, snug all five nuts evenly to approx. 60 N·m in the star pattern shown in Figure 1 using a hand socket or low-range torque-limiting bar.",
+    "Lower the hoist until the tyres contact the floor with light load sufficient to prevent hub rotation.",
+    "Tighten all five wheel nuts in strict star-pattern order (Figure 1) using a calibrated torque wrench set to the applicable alloy or steel wheel value stated under Revised Wheel Nut Specification.",
+    "Perform one confirmation pass in the same star sequence without backing nuts off. Do not use pneumatic impact tools for final tightening.",
+    "On alloy-equipped vehicles, hang red reminder tag KMW-99014-T on the interior rear-view mirror and instruct the driver verbally and on the job card to return for the mandatory road-settlement re-torque check."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "HUB SPIGOT BORE",
+    "SEQUENCE: 1 → 2 → 3 → 4 → 5",
+    "DRY THREADS ONLY — DO NOT LUBRICATE"
+   ],
+   "rows": [],
+   "text": "Clean black-and-white technical line illustration showing a straight-on elevation view of a Korvane T350 five-stud wheel hub and alloy wheel centre face. Five circular hex wheel nuts are spaced evenly on a 160 mm pitch circle around a central hub spigot bore: nut 1 at 12 o'clock, nut 2 at roughly 5 o'clock (lower right), nut 3 at roughly 10 o'clock (upper left), nut 4 at roughly 2 o'clock (upper right), and nut 5 at roughly 7 o'clock (lower left). Bold dashed directional arrows trace a crisp five-pointed star connecting 1 to 2, 2 to 3, 3 to 4, and 4 to 5, with each nut enclosed in a numbered callout circle. A leader line identifies the central hub spigot bore, and a compact boxed caption beneath the hub lists the numerical sequence and dry-thread warning.",
+   "title": "Figure 1. Five-stud wheel nut tightening star-pattern sequence (Korvane T350 hub).",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Carry out the post-installation alloy-wheel check with the vehicle on level ground and hubs cool to the touch. Set a calibrated torque wrench to the revised alloy specification and pull each nut smoothly in the Figure 1 star sequence without loosening it first. If any nut rotates more than 30 degrees prior to wrench click, demount the wheel, inspect stud threads and washer seating faces for fretting or galling, replace damaged hardware, and repeat the full mounting procedure.",
+   "title": "IMPORTANT — RE-TORQUE VERIFICATION CHECK",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Hardware Identification and Guide Amendment",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Wheel Type",
+     "Option Code",
+     "Nut Part Number",
+     "Seat Profile",
+     "Hex Size"
+    ],
+    [
+     "Optional Cast Alloy (17 in)",
+     "WHL-AL17",
+     "KMW-41106-A",
+     "Flat captive washer, sleeved shank",
+     "21 mm"
+    ],
+    [
+     "Standard Pressed Steel (16 in)",
+     "WHL-ST16",
+     "KMW-41102-A",
+     "60° conical seat, open end",
+     "21 mm"
+    ],
+    [
+     "Full-Size Steel Spare (16 in)",
+     "WHL-SP16",
+     "KMW-41102-A",
+     "60° conical seat (spare tool roll kit)",
+     "21 mm"
+    ]
+   ],
+   "text": "Update Section 04-01 of the 2021 Korvane T350 Brake System Guide and post a copy of this bulletin at all tyre-bay torque stations. Header warranty labour applies to dedicated campaign re-torque visits only; wheel installation during brake repairs remains part of base repair labour.",
+   "title": "Table 3. Korvane T350 Wheel Nut Identification by Wheel Type",
+   "type": "table"
+  }
+ ]
+}

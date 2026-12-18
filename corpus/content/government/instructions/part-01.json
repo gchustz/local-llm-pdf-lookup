@@ -1,0 +1,409 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "1. Introduction and What's New for 2026",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Welcome to the 2026 income return instructions for sole traders. Whether you’ve been in business for years or have just made your first sale, we’ll take you through your return a step at a time. To begin with, here’s a quick look at what’s different this year.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "What’s new for 2026",
+   "text": "A full-width strip of three equally sized tiles on a pale blue ground, with a little white space between tiles. In the left tile, draw a short return sheet beside a rising arrow, with the arrowhead just above the top edge of the sheet. In the centre tile, show a small shop awning over a computer screen and pick out the numbered entry box on the screen in yellow. In the right tile, show a small van in profile above a distance scale with a rate tag hanging from it. Set each label in dark blue on two centred lines below its icon. Use the same size of lettering throughout.",
+   "items": [
+    "Higher turnover limit for IR-3S",
+    "New Box 23",
+    "New vehicle rate"
+   ],
+   "rows": [],
+   "facts": [
+    "whats-new-icons"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Which year are you filling in?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "These instructions cover the tax year from 1 January to 31 December 2026. We call this period ‘the year’ throughout the instructions. When we ask for a figure for the year, use the whole period, including any quiet months when you had expenses but made no sales.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If you started out during 2026, begin with the date you started trading. For instance, if you opened for business on 7 April, your first return will cover the period from 7 April to 31 December. You can leave the January, February and March columns of any monthly working sheets you use blank.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "You should check the year on your return",
+   "text": "Look for 2026 just above Part A. It’s quite easy to pick up last year’s spare copy when you get your records out. If you fill in your return on screen, check the year before you start entering amounts.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "More of you can use the short return",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "From the 2026 tax year, you may file the simplified return, IR-3S, if your turnover is up to Cr 55,000. Last year the limit was Cr 48,000. If you filled in a full return last time, it’s worth taking a fresh look at which form to use. You’ll find help with this in section 2.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "simplified-threshold-2026"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You may already have a good idea of your turnover from the sales total in your books. If you’re close to the limit, take a few minutes to check the entries for the last week of December. A sale can easily get tucked away with the first batch of receipts you put through the books in January.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "If you sell through a website or an app",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We’ve added Box 23 to IR-3S for 2026 so you can show how much of your income came from digital sales platforms. A platform is an online service where a customer can place an order with you or book you to do a job. You might use one to sell handmade goods, take bookings for a cleaning round or find passengers for your car service.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "new-box-23"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A customer may find your telephone number in an online directory and then ring you to arrange a visit. If that’s all the directory does for you, treat the job in the same way as one you got by word of mouth. The same goes for a customer who comes into your shop and uses an app simply to pay at the counter.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Some services let you download a summary covering any dates you choose. Others give you a separate statement for each payment they make to you. Either will do for working out your figure. If you use both, tick off the payments on the summary as you go so you don’t add them in twice.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Blue tip • Check what reached your bank",
+   "text": "Suppose a customer pays Cr 80 for an order and the service keeps Cr 6 as its fee. You’ll see Cr 74 on your bank statement. Keep a note of all three amounts. You’ll need the sale of Cr 80 for your income figures and the fee of Cr 6 when you come to your expenses.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "If you use a vehicle for work",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If you work out your vehicle expenses by the kilometre, use the 2026 rate in section 5 for business journeys made during the year. Take a moment to check any calculation you’ve set up on your phone or computer. A rate you typed in when you first set it up may still be there.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Keep the distance for each journey in kilometres. If you use the same vehicle for home and work, it helps to put a brief reason for the trip beside the distance. ‘Collect cloth from mill’ will mean more to you at the end of the year than ‘Tuesday, 18 km’.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Getting ready to start",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You don’t need to sort every receipt before you choose a form. You’ll find it easier to finish your return in one sitting, though, if you have the following things to hand.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Your provincial taxpayer number and the name you use for your business.",
+    "Your sales book, till totals or other record of the work you did and the goods you sold.",
+    "Statements for any accounts you used to receive money from customers or pay business bills.",
+    "Your expense records, including receipts for things you paid for out of your own pocket.",
+    "Your pay records if you had anyone working for you during the year.",
+    "A pencil and a separate sheet for amounts you need to add together before you make an entry."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We use ‘Cr’ for crowns. On the return, we’ve printed Cr beside the amount columns to save you writing it each time. Where there’s a narrow column to the right of the dividing line, put the small change there. For an even number of crowns, write two zeros in that column.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "You should keep your workings",
+   "text": "Put the box number beside each total on your sheet. Keep the sheet with your copy of the return. If you need to check a figure later, you’ll be able to see straight away which amounts went into it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "2. Which Form Do You Need?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There are two income returns for sole traders. You fill in one of them for the year. Start by checking that you’re a sole trader, then work out your turnover and follow the arrows in the chart below.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Step 1. Check how you run your business",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You’re a sole trader if you own the business yourself and carry it on in your own right. You may trade under your own name or use a business name. You can have a shop, work from home or go out to your customers. You can also employ people to help you.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For these instructions, a small trader is a sole trader who has no more than two employees. You don’t count yourself. If you do all the work on your own, you’re a small trader too.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If you and someone else own the business together and share its profits as partners, neither of these forms is suitable for reporting the partnership’s trading figures. The same applies to the trading figures of a company, even if you own all the shares. If you’re unsure how your business is registered, contact us before you start copying figures across from your books.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Step 2. Work out your turnover",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Turnover is the amount you charge your customers for goods and services in the course of your trade, after taking off refunds and any discounts you’ve given them. Work it out before you deduct the costs of running the business. The amount left after you pay your bills can be quite a bit smaller.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "1. Start with your sales for the year. Include jobs you charged for separately, such as delivery or fitting.",
+    "2. Add any sales you recorded elsewhere. Look for cash you kept aside to buy supplies and payments that went into a personal account.",
+    "3. Take off refunds and discounts if you haven’t already allowed for them in your sales figures.",
+    "4. Check that you’ve left out money you put into the business yourself and any money you borrowed. Write down your total."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Say you charged Cr 36,400 for repairs and Cr 8,200 for parts. You gave customers refunds of Cr 300. Your turnover comes to Cr 44,300. The amount you paid your supplier for the parts can wait until you’re working out your expenses.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Amber reminder • Two ways of earning a living",
+   "text": "If you have a job as well as a trade, leave your wages out of this calculation. For example, if you work at a nursery in the mornings and run your own gardening round in the afternoons, use just the takings from your gardening round here.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Step 3. Follow the arrows to your form",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Choosing your sole trader return",
+   "text": "Centre a large decision chart across the full printable width. Put the start oval at the top and draw a short downward arrow to the first diamond, labelled ‘Turnover Cr 55,000 or less?’. Its No branch runs right to a vertical line leading down to the blue ‘File IR-3’ end box. Its Yes branch runs straight down to the second diamond, labelled ‘Any employees?’. Take the No branch left and down to the green ‘File IR-3S’ end box. Take the Yes branch down to a small rectangular instruction box labelled ‘Count your employees’. Split the line below this box into two clearly labelled arrows. Route ‘1 or 2’ to the green end box on the left and ‘3 or more’ to the blue end box on the right. Align the two end boxes along the bottom. Print the branch labels beside the departure points, with plenty of white space around each. Use solid dark arrowheads and outlines so the chart also works in black and white.",
+   "items": [
+    "Start here",
+    "Turnover Cr 55,000 or less?",
+    "No",
+    "Yes",
+    "Any employees?",
+    "No",
+    "Yes",
+    "Count your employees",
+    "1 or 2",
+    "3 or more",
+    "File IR-3S",
+    "File IR-3"
+   ],
+   "rows": [],
+   "facts": [
+    "which-form-flowchart"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Who goes in the count?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Count each person you employ, including anyone who works part time. Two people who share a job count as two people, even if between them they work the same hours as one full-time employee. Include a member of your family if you employ them in the business.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If your staff changed during the year, look back through your pay records. Use the largest number of people you employed at any one time. A good place to start is the week you were busiest, particularly if you took on extra help for a market or a holiday rush.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For example, you employed Linn from January until the end of May. Ove took over the job on 1 June and stayed for the rest of the year. You had one employee at a time. If Ove had started a week early to learn the job alongside Linn, you’d have had two employees during that week.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "You should check who did the hiring",
+   "text": "You might pay a laundry to collect and wash your work clothes each Friday. The driver who collects them works for the laundry. Leave the driver out of your count, even if it’s the same person who calls every week.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Step 4. Get the return you’ve chosen ready",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "IR-3S is the simplified return. It lets you put several kinds of expense together and enter a single total for each group. You’ll still need the individual amounts in your records. If you’re using a paper copy, you’ll find space beside the expense groups for the totals you bring over from your workings.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "IR-3 is the full return. It gives you separate lines for more of your income and expenses and room to set out adjustments to the figures in your accounts. If you’ve kept your books under a number of different expense headings, you’ll find that many of those headings have a line of their own on IR-3.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Both returns start with your personal and business details in Part A. When you get to the box-by-box instructions in section 4, look for the form name beside the box number. Where a heading carries both form names, the instructions underneath it apply whichever return you have in front of you.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Blue tip • If you’ve already started on paper",
+   "text": "If you find you’ve picked up the wrong form, keep it beside you while you fill in the right one. Match the wording beside each entry before you copy an amount over. Draw a line through the spare copy and put it away with your workings so you send us just the return you mean to file.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

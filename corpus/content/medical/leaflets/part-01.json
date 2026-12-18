@@ -1,0 +1,547 @@
+{
+ "blocks": [
+  {
+   "type": "aside",
+   "title": "Fictional test material",
+   "text": "This leaflet is part of a fictional set produced for testing a document search tool. The medicines and illnesses are made up. Please do not use this leaflet to make decisions about your health.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Quenzaprine for Orvane fever",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Please read this leaflet before you start taking your medicine. Keep it somewhere handy as you may want to read it again when you get home. If somebody helps you with your medicines, you might like to ask them to read it too.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "What is Quenzaprine for?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Your doctor has given you Quenzaprine to treat Orvane fever. With Orvane fever you get bouts of shivering and feel very hot afterwards. You may also have a sore feeling under your ribs and find that food has very little taste.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Quenzaprine helps to bring these bouts of fever to an end. You may still have a hot spell or two after you start taking it. It can take a little longer for your appetite and sense of taste to come back.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Do not take Quenzaprine if...",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "you are allergic to Quenzaprine or any of the other ingredients in your tablets",
+    "you are in the early stages of pregnancy",
+    "you have Fenwick's syndrome."
+   ],
+   "rows": [],
+   "facts": [
+    "leaflet-qzp-fenwick"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Fenwick's syndrome is a condition you inherit in which your liver makes very little of an enzyme it needs to break down certain medicines.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If any of these apply to you, tell your nurse or doctor straight away. If you remember having a special liver test as a child but can't remember the result, ask your doctor to check this for you before you start your tablets.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "What else should I tell the ward staff?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Please tell them if you think you might be pregnant, are trying for a baby or are breastfeeding. Tell them too if you have had Orvane fever before, particularly if you had trouble taking the medicine you were given last time.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Let your pharmacist know about anything you take at home, including things you buy for yourself. It's easy to forget things you only take now and again. A photograph of the labels on the packets can be helpful.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Taking your tablets",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "While you're on the ward your nurse will bring you your tablets. Before you go home, the pharmacist will put a label on your supply telling you how much to take and when to take it. Never take more than the dose on your label.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Swallow the tablets with a drink of water. You can take them with food if you find they leave an unpleasant taste in your mouth. If you have difficulty swallowing them, speak to your pharmacist before you try breaking them up.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Your nurse will write down when you last had Quenzaprine on the ward. Check when your next tablets are due, especially if you're going home around the time you usually have your medicines.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "A useful tip",
+   "text": "Put a little tick on your calendar each time you take your tablets. When you've been asleep on and off during the day it can be quite hard to remember whether you've already taken them.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "How long will I need to take them?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Your doctor will decide this from your temperature chart and the results of your Orvane blood test. You should find a finish date on the label. If the space for the date has been left blank, check with the ward before you leave.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Carry on until the date you've been given even if the shivering has stopped and you feel quite well. If you still have hot spells as you come to the end of your course, ring the ward for advice.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "What if I forget my tablets or bring them back up?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Make a note of the time you were due to take them and when you last managed to keep some down. Ring the ward or speak to your pharmacist for advice about what to do next. Leave any tablets you've brought back up out of the packet.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "What if I've taken too much?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Get medical help straight away, even if you feel well. Take the packet and any tablets you have left with you. If someone else has taken your medicine by mistake, they will need medical help too.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Are there any side effects?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Some people notice a chalky taste, a dry mouth or a feeling of fullness after eating very little. Try taking small sips of water with your meals. Tell your nurse if you're finding it hard to eat or drink enough.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You may notice that your tears leave a faint yellow mark on a white hanky. This usually clears up when you finish your tablets. If the whites of your eyes look yellow, you should get medical advice straight away.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If your lips or tongue swell or you suddenly find it difficult to breathe, get emergency help immediately. On the ward, press your call bell straight away.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "When you get home",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Keep the tablets in their original pack in a dry place, well out of the sight and reach of children. Take any leftover tablets to a pharmacy for disposal. Please don't keep them in case you get another fever.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If you've been asked to come back for a blood test, please keep the appointment even if you're feeling better. Bring along your temperature chart if you've been filling one in at home.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "Prepared by Rhiannon Tolle, Medicines Information Pharmacist, Northmere Pharmacy Patient Education Team. 3 June 2024.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Fictional test material",
+   "text": "This leaflet is part of a fictional set produced for testing a document search tool. The medicines and illnesses are made up. Please do not use this leaflet to make decisions about your health.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Halvorine (for feeling sick)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Please check your packet",
+   "text": "Halvorine is not the same as Halverine — check the name.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You've been given Halvorine because you've been feeling sick or have been sick. You may also be given it before a treatment which has made you feel sick in the past. This leaflet explains how to recognise your medicine and what to expect when you take it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Which medicine have I got?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Look for the letter o after the v in Halvorine. You'll find the name on the pharmacy label and on the foil on the back of the strip. If the pharmacy label covers part of the name on the box, have a look at the other end of the box.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Halverine, with an e after the v, is a medicine some people take to lower the amount of potassium in their blood. It's quite possible for someone to have both medicines on their list when they go home.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Halvorine tablet supplied by Northmere Pharmacy",
+   "text": "A close-up colour photograph of a single round, pale blue tablet lying face upwards on a clean, matt white dispensary surface. The characters 'HV4' are embossed in a single line across the centre of the upper face, with the raised letters and numeral clearly legible. Photograph from just off vertical so that the gently rounded rim and a little of the thickness of the tablet can be seen. Soft light from the upper left catches the raised characters and casts a short, soft shadow to the right. Leave a generous margin of white around the tablet. Show no packaging, other tablets or added lettering.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "leaflet-halvorine-tablet-look"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The photograph is enlarged to make it easier to see the detail. If yours looks different, leave it in the strip and ask your pharmacist to check it for you. Have the box to hand if you're ringing from home.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Before you take Halvorine",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Tell your doctor or pharmacist if you've ever had an allergic reaction to Halvorine or to anything in the tablets. Ask your pharmacist for the full list of ingredients if you need to check a particular one.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You should also tell the person looking after you if any of the following apply to you.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "You have trouble keeping your balance, especially when you first get up.",
+    "You've had an operation on your stomach recently.",
+    "You're pregnant, think you may be pregnant or are breastfeeding.",
+    "You take anything to help you sleep or to settle your nerves."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Please mention any other remedies you've tried for the sickness. If you've already taken something today, it helps if you can tell us roughly what time you took it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "When should I take it?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Look at the instructions on your pharmacy label. Some people will be asked to take Halvorine regularly for a short while. Others will have the words ‘when required’ on their label. This means you take it when you feel sick. You don't have to wait until you've actually been sick.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If you're taking it before a visit to the day ward, check your appointment letter for the time you've been asked to take it. Let the nurse know when you arrive whether you've managed to take it and keep it down.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Push the tablet through the foil just before you take it. Swallow it with a little water. If the foil is awkward to open, ask a member of the pharmacy team to show you how to get the tablet out.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "What if I'm sick just after taking it?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Some of the medicine may already have gone into your system. Ask your nurse or pharmacist for advice before taking another tablet. Tell them if you could see the tablet when you were sick.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Will it make me sleepy?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "It may do. You may find yourself nodding off while you're reading or watching television. You can also be slower to react to things going on around you, even when you feel wide awake.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Driving and work",
+   "text": "Do not drive or use machinery for 12 hours after each dose of Halvorine.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "leaflet-halvorine-drowsy"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Please arrange for somebody to take you home if you're having Halvorine at the day ward. If you're still sleepy when it's time to leave, tell your nurse. Avoid alcohol while you're taking this medicine as it can make you feel much sleepier.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "What else might I notice?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Your mouth may feel dry and you may find that familiar drinks taste a little sweet. Some people feel unsteady when they get out of bed. Sit on the edge of the bed for a little while before standing up. On the ward, ring for help if you need to get to the bathroom.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Get medical help straight away if you have difficulty waking up properly, your jaw feels stiff or your eyes keep turning upwards without you meaning them to. If you're looking after somebody taking Halvorine, please watch out for these signs too.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "What if I still feel sick?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Try having small amounts to eat more often. You may find cold food easier to manage if the smell of cooking puts you off. Let the ward know if the sickness carries on, particularly if you can't keep drinks down or you're passing very little water.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Looking after your supply",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Keep the strips in the box they came in, out of the sight and reach of children. If you have both of the similarly named medicines at home, keep the boxes well apart. Your pharmacist can put a large print label on each box saying what you take it for.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If you think you've taken the wrong medicine or more than you were meant to take, get medical advice immediately. Take the packets with you so the person seeing you can check what's missing.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "Prepared by Rhiannon Tolle, Medicines Information Pharmacist, Northmere Pharmacy Patient Education Team. 3 June 2024.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

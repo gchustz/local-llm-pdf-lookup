@@ -1,0 +1,943 @@
+{
+ "summary": "A made-up homebrew GM library of eight small-press PDFs about a salt-marsh coast centred on the port town of Gullwrack and the drowned fen of Hollowmere. The authors never worked together, so the books disagree. The mire adventure and the handouts say Lady-Reeve Corvina Ashcombe rules Gullwrack. The port gazetteer says Harbour Syndic Odala Fenn rules it. There are two swamp bargain makers with different prices: Mother Brackwater in the mire adventure and the Sedge Widow in the bestiary. Undead run from CR 1/2 to CR 11 across the mire, bestiary, crypts and relics books, and two books give the Drowned Lamplighter different CRs. The zine's rumour, tavern and sea-weather tables overlap with the gazetteer and the crypt book. The Corrow Light lighthouse appears only as a label on the harbour map in the map folio. The plan has 61 facts; 17 of them can only be seen in figures.",
+ "docs": [
+  {
+   "id": "handouts",
+   "title": "Gullwrack Props Pack: Letters, Posters & Notices for the Table",
+   "author": "Nell Quarrie",
+   "date": "2019-09-14",
+   "synopsis": "In-world props for players to hold, with no GM text on the pages. They look aged: stained letters, crude wanted posters and nailed-up harbour notices. Every page is written in a character's voice, with spelling errors where they fit.",
+   "sections": [
+    {
+     "title": "Letters",
+     "brief": "Two handwritten letters. The main one is from the ferryman Tobiah Grell to his sister Mags in Gullwrack. He sounds frightened and writes plainly. He says the lights under the water in Hollowmere 'know my name' and that he won't cross the fen again after the new moon. A second short letter is a merchant's note about late lamp-oil payments; it is for colour only. Use a cramped, smudged handwriting font.",
+     "pages": 2,
+     "facts": [
+      "handouts-grell-letter"
+     ]
+    },
+    {
+     "title": "Wanted Posters",
+     "brief": "Two posters. The main one is WANTED: RED HASKETT, smuggler, 200 gold crowns reward, in boxed fields for name, crime, reward and where to deliver him. Include a woodcut sketch of Haskett. The sketch shows a crab tattoo on the side of his neck, but the poster text never mentions the tattoo. The second poster is for a stolen goat; it is for comic relief.",
+     "pages": 2,
+     "facts": [
+      "handouts-haskett-200",
+      "handouts-haskett-crab-tattoo"
+     ]
+    },
+    {
+     "title": "Harbour Notices",
+     "brief": "Official notices nailed to the quay. The main one reads 'By order of the Lady-Reeve Corvina Ashcombe' and sets the Low Quay curfew at the FIRST bell after dusk. Below it is a wax seal illustration of a heron holding a key. The heron and key are only in the picture, not described in words. Also include a filled-in ship's manifest form for the Merrow's Due with fields for vessel, master, cargo and casks. Its cargo is 40 casks of lamp oil.",
+     "pages": 2,
+     "facts": [
+      "handouts-notice-reeve-curfew",
+      "handouts-heron-seal",
+      "handouts-merrows-due-manifest"
+     ]
+    },
+    {
+     "title": "Scraps & Oddments",
+     "brief": "Torn scraps that are pure atmosphere: a pawn ticket, half a sea shanty, and a torn corner of a hand-drawn map with no labels that can be read. None of this holds a searchable fact. Do not draw or mention a lighthouse.",
+     "pages": 2,
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "mire",
+   "title": "The Drowned Fen of Hollowmere",
+   "author": "Tamsin Rook",
+   "date": "2020-10-30",
+   "synopsis": "A moody adventure for levels 5–7. A ferryman goes missing and the party follow him into a flooded fen village, a sunken chapel, a bargain with a swamp crone, and a fight with the Fen-King's Husk, an undead boss. The prose is atmospheric and the read-aloud text is in second person.",
+   "sections": [
+    {
+     "title": "Overview & Hooks",
+     "brief": "Set the mood: mist, reeds and drowned bells. Summarise the plot. The main hook is that the ferryman Tobiah Grell has been missing for three days. Mention in passing that Gullwrack, the nearest port, is ruled by Lady-Reeve Corvina Ashcombe, who will pay for news of him. Include a sidebar for the new spell Brine Ward, which in this book lasts 10 minutes.",
+     "pages": 2,
+     "facts": [
+      "mire-hook-ferryman",
+      "mire-ruler-reeve",
+      "mire-brine-ward-10min"
+     ]
+    },
+    {
+     "title": "Arriving in Hollowmere",
+     "brief": "The half-sunk village on stilts. Give read-aloud text and a few minor villagers, but no named NPCs who matter. Include an illustrated village map that places the chapel at the NORTH-EAST edge. The direction appears only on the map, never in the text.",
+     "pages": 3,
+     "facts": [
+      "mire-chapel-northeast"
+     ]
+    },
+    {
+     "title": "The Sunken Chapel",
+     "brief": "Explore the flooded chapel. Ambush by Mudlark Ghouls (stat block table: CR 1, AC 12, HP 22, claw 1d6+2, they come in packs of 1d4+2). Include a full-page illustration of the drowned bell with an eel coiled through it. The words RING FOR THE LOST are carved on the bell, and only the picture shows them.",
+     "pages": 4,
+     "facts": [
+      "mire-mudlark-ghouls",
+      "mire-bell-inscription"
+     ]
+    },
+    {
+     "title": "Mother Brackwater's Bargain",
+     "brief": "Mother Brackwater is an ancient reed-crone who lives in a heap of eel traps. She asks for one price only: the last words the character ever said to someone they love. Those words leave the character's memory for good. In return she grants safe passage through the fen for one day and night, with no getting lost and no random encounters. Write her lines in riddling dialogue.",
+     "pages": 3,
+     "facts": [
+      "mire-brackwater-price",
+      "mire-brackwater-boon"
+     ]
+    },
+    {
+     "title": "The Fen-King's Husk",
+     "brief": "The boss fight. Stat block table: Fen-King's Husk, undead, CR 8, AC 16, HP 136, Multiattack (2 slam, 2d8+5), Drowning Grasp (DC 16 Str). Lair action on initiative 20: the water rises one foot. Give tactics and a description of the arena.",
+     "pages": 4,
+     "facts": [
+      "mire-fenking-statblock"
+     ]
+    },
+    {
+     "title": "Aftermath & Rewards",
+     "brief": "What happens next, depending on whether Grell is saved. The treasure is the Reed Crown, valued at 750 gp, which lets the wearer speak with marsh birds. Add a few loose ends that lead back to Gullwrack.",
+     "pages": 2,
+     "facts": [
+      "mire-reed-crown-750"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "port",
+   "title": "Gullwrack: Gazetteer of a Salt Port",
+   "author": "Mireille Okonkwo-Dale",
+   "date": "2021-06-12",
+   "synopsis": "A travelogue-style guide to Gullwrack, a tarry fishing port, written like a wry travel writer's notebook. It covers government, districts, an NPC roster, taverns, rumours and harbour weather.",
+   "sections": [
+    {
+     "title": "Welcome to Gullwrack",
+     "brief": "The narrator arrives by ship and describes the smells, gulls, smokehouses and the general mood of the town. Give its history in brief. Do not mention any lighthouse; the harbour lights are only 'lanterns on the breakwater'.",
+     "pages": 2,
+     "facts": []
+    },
+    {
+     "title": "Government & Factions",
+     "brief": "Gullwrack is ruled by Harbour Syndic Odala Fenn, who governs through the Council of Nets. The Council has nine seats held by guild heads. The text does not acknowledge any Lady-Reeve. Include a portrait of Fenn. In the picture she wears a chain of silver fishhooks; the text never mentions the chain. Add a short note on the smuggler factions.",
+     "pages": 3,
+     "facts": [
+      "port-ruler-syndic",
+      "port-council-nine",
+      "port-syndic-portrait"
+     ]
+    },
+    {
+     "title": "Districts",
+     "brief": "Five districts: Netmarket, Tallowside, the Stilts, Chapel Rise and Low Quay, with a paragraph and a few points of interest for each. The Low Quay gate shuts at the SECOND bell after dusk. A crime sidebar says the bounty on the smuggler Red Haskett has been raised to 500 gold crowns, replacing the older posted reward.",
+     "pages": 5,
+     "facts": [
+      "port-curfew-second-bell",
+      "port-haskett-500"
+     ]
+    },
+    {
+     "title": "NPC Roster",
+     "brief": "A table of about 12 NPCs with columns for name, role, look, want and secret. It must include Harbourmaster Quill Dannaway, who is one-eyed and keeps a tame cormorant named Bishop, and the fence Silla 'Pennywhistle' Marrow, who does business at the Tarred Rope. The other NPCs are filler of the writer's choice.",
+     "pages": 5,
+     "facts": [
+      "port-harbourmaster",
+      "port-fence"
+     ]
+    },
+    {
+     "title": "Taverns & Lodging",
+     "brief": "A price table for four inns. The Drowned Anchor charges 4 cp for ale and 5 sp for a room. Add a flavour paragraph for each inn.",
+     "pages": 2,
+     "facts": [
+      "port-drowned-anchor-prices"
+     ]
+    },
+    {
+     "title": "Rumours & Harbour Weather",
+     "brief": "A d8 rumour table. Entry 3 reads: 'The drowned lamplighter walks the breakwater on moonless nights.' Then a d6 harbour weather table. Result 6 is Black Squall: no ships leave harbour that day under any circumstances.",
+     "pages": 3,
+     "facts": [
+      "port-rumour-lamplighter",
+      "port-weather-squall"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bestiary",
+   "title": "Brine & Bog: A Bestiary of Shore and Marsh",
+   "author": "Aldous Wren-Kettering",
+   "date": "2022-02-08",
+   "synopsis": "A pseudo-naturalist bestiary, written like a fussy field scholar's notes. It covers coastal, fen and undead creatures with d20-style stat blocks, plus a bargaining swamp hag called the Sedge Widow.",
+   "sections": [
+    {
+     "title": "Introduction & How to Read Entries",
+     "brief": "The narrator, in his pedantic way, explains the stat block fields: AC, HP, Speed, ability scores, CR, traits and actions. Add a note on habitat tags.",
+     "pages": 2,
+     "facts": []
+    },
+    {
+     "title": "Shoreline Creatures",
+     "brief": "Entries for 5–6 coastal beasts. Shrike Crab: CR 2, AC 15, HP 39, two pincers at 2d8 each. Kelp Hound: its bite forces a DC 12 Con save or the target is poisoned. Saltcoil Wyrm: include a plate that compares it to a human silhouette, labelled 40 ft long. The length is only in the plate, not in the text.",
+     "pages": 6,
+     "facts": [
+      "best-shrike-crab",
+      "best-kelp-hound-dc",
+      "best-saltcoil-length"
+     ]
+    },
+    {
+     "title": "Marsh and Fen Creatures",
+     "brief": "Entries for 6–7 fen beasts and fey, such as the bog mosswife and lantern eels. None of them should be undead or bargainers. Include field-sketch illustrations. This section has no key searchable facts.",
+     "pages": 7,
+     "facts": []
+    },
+    {
+     "title": "The Drowned & Restless",
+     "brief": "Undead of the coast. Drowned Lamplighter: CR 3, AC 13, HP 45, lure light (DC 13 Wis or charmed). Brine Wight: CR 6, AC 15, HP 90, touch drains 1d4 Constitution. Give each one a naturalist's anecdote.",
+     "pages": 5,
+     "facts": [
+      "best-lamplighter-cr3",
+      "best-brine-wight-cr6"
+     ]
+    },
+    {
+     "title": "Bargainers of the Reeds",
+     "brief": "The Sedge Widow, a fen hag. Stat block: CR 5, AC 14, HP 82. Her price for any bargain is one year of the bargainer's life, and the character visibly ages. Include a full-colour plate of her. In the plate her hands have seven long fingers each, which the text never mentions. Do not connect her to Mother Brackwater.",
+     "pages": 2,
+     "facts": [
+      "best-sedge-widow-price",
+      "best-sedge-widow-cr5",
+      "best-sedge-widow-hands"
+     ]
+    },
+    {
+     "title": "Appendix: Creatures by CR & Habitat",
+     "brief": "An index table of every creature in the book, sorted by CR, with a habitat column. Its values must match the entries; it introduces no new facts.",
+     "pages": 2,
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "crypts",
+   "title": "Below the Lychgate: Undead & Their Crypts",
+   "author": "Hesper Vane",
+   "date": "2022-11-02",
+   "synopsis": "A grim sourcebook written in the voice of a monastic grave-warden. It covers lesser and greater undead, crypt construction and traps, and encounter and rumour tables for crypts along the coast.",
+   "sections": [
+    {
+     "title": "On the Restless Dead",
+     "brief": "The warden's sombre introduction on why the dead rise. It gives a rule: an unbroken line of salt cannot be crossed by undead below CR 5, while CR 5 and higher undead cross it at the cost of half their speed.",
+     "pages": 2,
+     "facts": [
+      "crypts-salt-line"
+     ]
+    },
+    {
+     "title": "Lesser Dead",
+     "brief": "Stat blocks. Ashen Chorister: CR 1/2, AC 11, HP 13, a dirge that gives disadvantage on concentration. Drowned Lamplighter: CR 5, AC 14, HP 71, with a note that 'lesser chroniclers badly underrate it'. Include an illustration of the choristers' masks. They carry a sigil of a closed eye, which only the picture shows.",
+     "pages": 4,
+     "facts": [
+      "crypts-chorister",
+      "crypts-lamplighter-cr5",
+      "crypts-mask-sigil"
+     ]
+    },
+    {
+     "title": "Greater Dead",
+     "brief": "Stat block for the Barrow Thane: CR 11, AC 18, HP 187, Legendary Resistance 2/day, three legendary actions. Add one or two more high-CR undead as filler.",
+     "pages": 4,
+     "facts": [
+      "crypts-barrow-thane"
+     ]
+    },
+    {
+     "title": "Crypt Architecture & Traps",
+     "brief": "How crypts are built. The Bone-Tithe trap is a pressure plate that calls for a DC 14 Wisdom save, or the victim is compelled to leave an item behind. Include a cross-section illustration of a typical lychgate crypt with THREE levels and an ossuary well marked 60 ft deep. The level count and the depth appear only in the illustration.",
+     "pages": 3,
+     "facts": [
+      "crypts-bone-tithe",
+      "crypts-section-three-levels"
+     ]
+    },
+    {
+     "title": "Encounter Tables",
+     "brief": "d20 tables by crypt type. On the Coastal Crypt table, results 17–18 are 1d4 brine wights. Give the other entries as a mix of CR 1/2 to CR 11 foes.",
+     "pages": 3,
+     "facts": [
+      "crypts-coastal-d20"
+     ]
+    },
+    {
+     "title": "Rumours from the Graveyard",
+     "brief": "A d10 rumour table that gravediggers might spread, such as bells under the fen at low tide. All entries are flavour; none of them are key facts.",
+     "pages": 2,
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "maps",
+   "title": "Salt & Sedge Map Folio",
+   "author": "Ines Calloway",
+   "date": "2023-04-03",
+   "synopsis": "A folio of hand-inked maps with terse cartographer's captions. Most of its information is in the map labels themselves.",
+   "sections": [
+    {
+     "title": "Gullwrack Harbour",
+     "brief": "A two-page harbour map. Label a lighthouse 'Corrow Light' on the end of the east breakwater, and mark a reef just north of it as 'Teeth — 3 fathoms'. The scale bar reads 1 inch = 200 ft. The caption covers only the districts and docks. It must NOT mention the lighthouse or the reef.",
+     "pages": 2,
+     "facts": [
+      "maps-corrow-light",
+      "maps-teeth-reef",
+      "maps-harbour-scale"
+     ]
+    },
+    {
+     "title": "Hollowmere Fen",
+     "brief": "A map of the fen village. The chapel is drawn and labelled at the SOUTH-WEST edge. The caption only mentions that the stilt-walks are rotten.",
+     "pages": 2,
+     "facts": [
+      "maps-chapel-southwest"
+     ]
+    },
+    {
+     "title": "The Lychgate Crypts",
+     "brief": "A crypt map in four stacked panels labelled Levels 1–4. The caption text reads: 'S marks secret doors; the one on level 2 opens only at low tide.'",
+     "pages": 2,
+     "facts": [
+      "maps-crypt-four-levels",
+      "maps-tide-secret-door"
+     ]
+    },
+    {
+     "title": "The Saltcoil Coast (Regional)",
+     "brief": "A regional map. A dotted road from Gullwrack to Hollowmere is labelled '14 mi'. The caption is one line about the coastal road being impassable in spring tides.",
+     "pages": 2,
+     "facts": [
+      "maps-gullwrack-hollowmere-14mi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tables",
+   "title": "ROLL ME, SAILOR #3",
+   "author": "Jory 'Dregs' Pask",
+   "date": "2023-07-19",
+   "synopsis": "A photocopied punk zine of random tables for salty games. It is loud and full of slang, with doodles in the margins. It covers rumours, tavern generation, weather at sea and NPC names.",
+   "sections": [
+    {
+     "title": "Rumours (d20)",
+     "brief": "A d20 rumour table written in gossip voice. Entry 14 reads: 'Syndic Fenn's been rowing out to pay the Sedge Widow.' The other 19 entries are original filler.",
+     "pages": 3,
+     "facts": [
+      "tables-rumour-syndic-widow"
+     ]
+    },
+    {
+     "title": "Tavern Generator",
+     "brief": "Paired d12 tables for building tavern names, with The Gilded Lamprey as the zine's own worked example. A grumpy note says ale at the Drowned Anchor 'ain't 4 cp no more, it's 1 sp now'. Include a margin doodle of a tentacled tankard captioned 'hangover die: d6, on a 1 you lose your boots'. That rule exists only in the doodle.",
+     "pages": 3,
+     "facts": [
+      "tables-tavern-gilded-lamprey",
+      "tables-anchor-ale-1sp",
+      "tables-hangover-doodle"
+     ]
+    },
+    {
+     "title": "Weather at Sea (d12)",
+     "brief": "A d12 table. Results 1–2 are sea fog lasting 1d4 hours, with disadvantage on Perception beyond 30 ft. Result 12 is Black Squall: ships may still leave on a DC 18 navigation check.",
+     "pages": 2,
+     "facts": [
+      "tables-sea-fog",
+      "tables-weather-squall-dc18"
+     ]
+    },
+    {
+     "title": "Quick NPC Names & Quirks",
+     "brief": "A d20 list of sailor-ish names with a quirk for each. Filler only; no key facts.",
+     "pages": 2,
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "relics",
+   "title": "The Tidewright's Compendium of Relics and Rites",
+   "author": "Bartholomew Esk",
+   "date": "2024-01-22",
+   "synopsis": "A scholarly compendium of magic items and spells from the salt coast, in an antiquarian voice with footnotes. It ends with a revisions section that corrects spells printed in other books.",
+   "sections": [
+    {
+     "title": "Using This Compendium",
+     "brief": "Explains rarity, attunement, and the format of the spell entries.",
+     "pages": 1,
+     "facts": []
+    },
+    {
+     "title": "Wondrous Relics",
+     "brief": "About 8 relics. Reed Crown: requires attunement, lets the wearer breathe water for 1 hour per day, valued at 1,200 gp. Lantern of the Drowned: 3 charges; spend 1 to call a Drowned Lamplighter (CR 3, undead) servant for 1 hour. Syndic's Hookchain: an illustration shows a chain with exactly 13 silver fishhooks. The text gives only its power (advantage on Persuasion with sailors) and never the hook count.",
+     "pages": 5,
+     "facts": [
+      "relics-reed-crown-1200",
+      "relics-lantern-drowned",
+      "relics-hookchain-thirteen"
+     ]
+    },
+    {
+     "title": "Weapons & Armour of the Tide",
+     "brief": "An item table. Tidecaller Trident: +1, 1d8+1 piercing, pushes the target 10 ft on a hit once per turn. Add a few more items as filler.",
+     "pages": 2,
+     "facts": [
+      "relics-tidecaller-trident"
+     ]
+    },
+    {
+     "title": "Spells of Salt and Reed",
+     "brief": "A spell table and descriptions. Mirecall: level 3 conjuration, 20-ft radius of mud, creatures restrained on a failed Str save against the spell save DC. Add filler spells. Mention Brine Ward here only with 'see Revisions'.",
+     "pages": 4,
+     "facts": [
+      "relics-mirecall"
+     ]
+    },
+    {
+     "title": "Errata & Revisions",
+     "brief": "The author corrects earlier printings by other presses. Brine Ward is a level 2 abjuration whose duration is 1 hour, not the 10 minutes printed in the Hollowmere adventure. Keep the tone scholarly and slightly smug.",
+     "pages": 2,
+     "facts": [
+      "relics-brine-ward-1hr"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "handouts-grell-letter",
+   "doc": "handouts",
+   "statement": "Tobiah Grell's letter to his sister Mags says the lights under the water 'know my name' and that he won't cross after the new moon.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "handouts-haskett-200",
+   "doc": "handouts",
+   "statement": "The wanted poster offers 200 gold crowns for the smuggler Red Haskett.",
+   "where": "form",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "handouts-haskett-crab-tattoo",
+   "doc": "handouts",
+   "statement": "The woodcut sketch on the poster shows Red Haskett with a crab tattoo on his neck.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "handouts-notice-reeve-curfew",
+   "doc": "handouts",
+   "statement": "A harbour notice issued 'By order of the Lady-Reeve Corvina Ashcombe' sets the Low Quay curfew at the first bell after dusk.",
+   "where": "text",
+   "conflicts_with": [
+    "port-ruler-syndic",
+    "port-curfew-second-bell"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "handouts-heron-seal",
+   "doc": "handouts",
+   "statement": "The wax seal on the harbour notice shows a heron holding a key.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "handouts-merrows-due-manifest",
+   "doc": "handouts",
+   "statement": "The manifest of the Merrow's Due lists 40 casks of lamp oil as its cargo.",
+   "where": "form",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "mire-hook-ferryman",
+   "doc": "mire",
+   "statement": "The adventure hook is that the ferryman Tobiah Grell has been missing for three days.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "mire-ruler-reeve",
+   "doc": "mire",
+   "statement": "Gullwrack is ruled by Lady-Reeve Corvina Ashcombe, who pays for news of Grell.",
+   "where": "text",
+   "conflicts_with": [
+    "port-ruler-syndic"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "mire-brine-ward-10min",
+   "doc": "mire",
+   "statement": "In the sidebar, the spell Brine Ward lasts 10 minutes.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "mire-chapel-northeast",
+   "doc": "mire",
+   "statement": "The Hollowmere village map places the sunken chapel at the north-east edge.",
+   "where": "figure",
+   "conflicts_with": [
+    "maps-chapel-southwest"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "mire-mudlark-ghouls",
+   "doc": "mire",
+   "statement": "Mudlark Ghouls are CR 1, AC 12, HP 22, claw 1d6+2, and appear in packs of 1d4+2.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "mire-bell-inscription",
+   "doc": "mire",
+   "statement": "The drowned chapel bell, with an eel coiled through it, is carved with RING FOR THE LOST.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "mire-brackwater-price",
+   "doc": "mire",
+   "statement": "Mother Brackwater's price is the last words the character said to a loved one, which are lost from memory for good.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "mire-brackwater-boon",
+   "doc": "mire",
+   "statement": "Mother Brackwater grants one day and night of safe passage through the fen, with no getting lost and no random encounters.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "mire-fenking-statblock",
+   "doc": "mire",
+   "statement": "The Fen-King's Husk (bbeg) is CR 8, AC 16, HP 136, with a DC 16 Str Drowning Grasp; its lair action on initiative 20 raises the water one foot.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "mire-reed-crown-750",
+   "doc": "mire",
+   "statement": "The Reed Crown reward is valued at 750 gp and lets the wearer speak with marsh birds.",
+   "where": "text",
+   "conflicts_with": [
+    "relics-reed-crown-1200"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "port-ruler-syndic",
+   "doc": "port",
+   "statement": "Harbour Syndic Odala Fenn rules Gullwrack through the Council of Nets.",
+   "where": "text",
+   "conflicts_with": [
+    "mire-ruler-reeve",
+    "handouts-notice-reeve-curfew"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "port-council-nine",
+   "doc": "port",
+   "statement": "The Council of Nets has nine seats held by guild heads.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "port-syndic-portrait",
+   "doc": "port",
+   "statement": "The portrait of Syndic Fenn shows her wearing a chain of silver fishhooks.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "port-curfew-second-bell",
+   "doc": "port",
+   "statement": "The Low Quay gate shuts at the second bell after dusk.",
+   "where": "text",
+   "conflicts_with": [
+    "handouts-notice-reeve-curfew"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "port-haskett-500",
+   "doc": "port",
+   "statement": "The bounty on the smuggler Red Haskett has been raised to 500 gold crowns.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": [
+    "handouts-haskett-200"
+   ]
+  },
+  {
+   "id": "port-harbourmaster",
+   "doc": "port",
+   "statement": "Harbourmaster Quill Dannaway is one-eyed and keeps a tame cormorant named Bishop.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "port-fence",
+   "doc": "port",
+   "statement": "The fence Silla 'Pennywhistle' Marrow does business at the Tarred Rope.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "port-drowned-anchor-prices",
+   "doc": "port",
+   "statement": "At the Drowned Anchor, ale costs 4 cp and a room costs 5 sp.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "port-rumour-lamplighter",
+   "doc": "port",
+   "statement": "Rumour 3 on the d8 table: the drowned lamplighter walks the breakwater on moonless nights.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "port-weather-squall",
+   "doc": "port",
+   "statement": "On the d6 harbour weather table, a 6 is Black Squall and no ships leave harbour under any circumstances.",
+   "where": "table",
+   "conflicts_with": [
+    "tables-weather-squall-dc18"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "best-shrike-crab",
+   "doc": "bestiary",
+   "statement": "The Shrike Crab is CR 2, AC 15, HP 39, with two pincers at 2d8 each.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "best-kelp-hound-dc",
+   "doc": "bestiary",
+   "statement": "A Kelp Hound's bite calls for a DC 12 Con save or the target is poisoned.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "best-saltcoil-length",
+   "doc": "bestiary",
+   "statement": "The Saltcoil Wyrm plate shows it at 40 ft long next to a human silhouette.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "best-lamplighter-cr3",
+   "doc": "bestiary",
+   "statement": "The Drowned Lamplighter is CR 3, AC 13, HP 45, with a lure light (DC 13 Wis or charmed).",
+   "where": "table",
+   "conflicts_with": [
+    "crypts-lamplighter-cr5"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "best-brine-wight-cr6",
+   "doc": "bestiary",
+   "statement": "The Brine Wight is CR 6, AC 15, HP 90, and its touch drains 1d4 Constitution.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "best-sedge-widow-price",
+   "doc": "bestiary",
+   "statement": "The Sedge Widow's price for any bargain is one year of the bargainer's life, and the character visibly ages.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "best-sedge-widow-cr5",
+   "doc": "bestiary",
+   "statement": "The Sedge Widow is CR 5, AC 14, HP 82.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "best-sedge-widow-hands",
+   "doc": "bestiary",
+   "statement": "The colour plate of the Sedge Widow shows seven long fingers on each hand.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "crypts-salt-line",
+   "doc": "crypts",
+   "statement": "Undead below CR 5 cannot cross an unbroken salt line; CR 5 and higher undead cross it at half speed.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "crypts-chorister",
+   "doc": "crypts",
+   "statement": "The Ashen Chorister is CR 1/2, AC 11, HP 13, and its dirge gives disadvantage on concentration.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "crypts-lamplighter-cr5",
+   "doc": "crypts",
+   "statement": "The Drowned Lamplighter is CR 5, AC 14, HP 71.",
+   "where": "table",
+   "conflicts_with": [
+    "best-lamplighter-cr3"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "crypts-mask-sigil",
+   "doc": "crypts",
+   "statement": "Ashen Chorister masks carry a sigil of a closed eye.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "crypts-barrow-thane",
+   "doc": "crypts",
+   "statement": "The Barrow Thane is CR 11, AC 18, HP 187, with Legendary Resistance 2/day and three legendary actions.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "crypts-bone-tithe",
+   "doc": "crypts",
+   "statement": "The Bone-Tithe trap is a pressure plate: DC 14 Wisdom save or the victim is compelled to leave an item behind.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "crypts-section-three-levels",
+   "doc": "crypts",
+   "statement": "The lychgate crypt cross-section shows three levels and an ossuary well 60 ft deep.",
+   "where": "figure",
+   "conflicts_with": [
+    "maps-crypt-four-levels"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "crypts-coastal-d20",
+   "doc": "crypts",
+   "statement": "On the Coastal Crypt d20 encounter table, 17–18 is 1d4 brine wights.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "maps-corrow-light",
+   "doc": "maps",
+   "statement": "A lighthouse labelled 'Corrow Light' stands at the end of Gullwrack's east breakwater; it appears only on the map.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "maps-teeth-reef",
+   "doc": "maps",
+   "statement": "A reef just north of Corrow Light is labelled 'Teeth — 3 fathoms'.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "maps-harbour-scale",
+   "doc": "maps",
+   "statement": "The scale bar on the Gullwrack harbour map is 1 inch = 200 ft.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "maps-chapel-southwest",
+   "doc": "maps",
+   "statement": "The Hollowmere fen map places the chapel at the south-west edge.",
+   "where": "figure",
+   "conflicts_with": [
+    "mire-chapel-northeast"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "maps-crypt-four-levels",
+   "doc": "maps",
+   "statement": "The Lychgate Crypts map is drawn as four levels.",
+   "where": "figure",
+   "conflicts_with": [
+    "crypts-section-three-levels"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "maps-tide-secret-door",
+   "doc": "maps",
+   "statement": "Caption: S marks secret doors, and the one on level 2 opens only at low tide.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "maps-gullwrack-hollowmere-14mi",
+   "doc": "maps",
+   "statement": "The regional map labels the road from Gullwrack to Hollowmere '14 mi'.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tables-rumour-syndic-widow",
+   "doc": "tables",
+   "statement": "Rumour 14 on the d20 table: Syndic Fenn has been rowing out to pay the Sedge Widow.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tables-tavern-gilded-lamprey",
+   "doc": "tables",
+   "statement": "The worked example in the tavern generator is The Gilded Lamprey.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tables-anchor-ale-1sp",
+   "doc": "tables",
+   "statement": "Ale at the Drowned Anchor now costs 1 sp, up from 4 cp.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": [
+    "port-drowned-anchor-prices"
+   ]
+  },
+  {
+   "id": "tables-hangover-doodle",
+   "doc": "tables",
+   "statement": "A tentacled-tankard doodle gives the hangover die: roll d6, and on a 1 you lose your boots.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tables-sea-fog",
+   "doc": "tables",
+   "statement": "Weather at sea 1–2: sea fog for 1d4 hours, with disadvantage on Perception beyond 30 ft.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tables-weather-squall-dc18",
+   "doc": "tables",
+   "statement": "Weather at sea 12: Black Squall, and ships may still leave on a DC 18 navigation check.",
+   "where": "table",
+   "conflicts_with": [
+    "port-weather-squall"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "relics-reed-crown-1200",
+   "doc": "relics",
+   "statement": "The Reed Crown requires attunement, lets the wearer breathe water 1 hour per day, and is valued at 1,200 gp.",
+   "where": "text",
+   "conflicts_with": [
+    "mire-reed-crown-750"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "relics-lantern-drowned",
+   "doc": "relics",
+   "statement": "The Lantern of the Drowned has 3 charges; 1 charge calls a CR 3 Drowned Lamplighter servant for 1 hour.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "relics-hookchain-thirteen",
+   "doc": "relics",
+   "statement": "The illustration of the Syndic's Hookchain shows exactly 13 silver fishhooks.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "relics-tidecaller-trident",
+   "doc": "relics",
+   "statement": "The Tidecaller Trident is +1, deals 1d8+1 piercing, and pushes the target 10 ft on a hit once per turn.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "relics-mirecall",
+   "doc": "relics",
+   "statement": "Mirecall is a level 3 conjuration with a 20-ft radius of mud; creatures that fail a Str save are restrained.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "relics-brine-ward-1hr",
+   "doc": "relics",
+   "statement": "Revision: Brine Ward is a level 2 abjuration lasting 1 hour, not 10 minutes.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": [
+    "mire-brine-ward-10min"
+   ]
+  }
+ ]
+}

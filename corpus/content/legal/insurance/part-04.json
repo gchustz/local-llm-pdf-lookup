@@ -1,0 +1,46 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Illustrated Guide: Is My Water Damage Covered?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Follow the numbered examples in the drawing to see how we treat water damage to your belongings.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "",
+   "text": "Draw a single cutaway of a two-storey brick building across the full width of the spread. Take away the front wall so that we can see into the flat upstairs and the shop at street level. Leave a narrow return of brickwork at either end. Show the full depth of the pitched roof over the flat and a lower roof over the part of the shop that extends beyond the flat on the right. Allow a little space above both roofs for the weather detail. Keep the central fold clear of numbers, symbols and lettering. The stairwell and a plain stretch of the shop counter can fall in the fold.\n\nUse the left half of the drawing for examples 1 and 2. At the far left of the flat draw a kitchen sink with a draining board and a pair of cupboard doors standing open underneath. Bring the cold supply pipe up through the cupboard floor. Show a short split in the side of the pipe just below the bend, with a fan of water coming out sideways. Let the water run over the lip of the cupboard onto a striped kitchen rug and the bottom of a freestanding wooden trolley. Set the first number beside the split. Put the first example panel in the clear space below the kitchen floor, with a fine leader back to the number.\n\nAlongside the kitchen show the sitting room with a tall casement window opening out over the street. Draw the near sash well away from the frame so that the opening is easy to pick out. Carry a few slanting strokes of rain through the opening and onto the arm of an upholstered chair. Darken the fabric where it has taken up water. Show a book lying open on the seat. Place the second number just inside the window and its panel against the plain wall beside the chair.\n\nOn the right half, use two small circular enlargements to show the detail at roof level. For example 3 show several white hailstones lying in the gutter and a fresh break in a roof tile above the bedroom. In the enlargement draw the chipped edges of the tile and the opening beneath it. Trace the path of the rain down through the loft to a wet patch on the quilt and a suitcase at the foot of the bed. Keep the third panel close to the bed. Allow room for a separate line of lettering immediately beneath the symbol in this panel.\n\nFor example 4 take the eye down to the low roof at the end of the shop. Show the turned-up edge of an old strip of roofing where it overlaps the next strip. In the enlargement give the exposed edge a ragged, weathered appearance. Draw a single drop hanging from the underside of the deck. Below it show a series of brown rings on the ceiling and a damp corner on a stack of boxed goods on the top shelf. Place the fourth panel in the shop window space below the shelf.\n\nGive each example a cream panel with rounded corners. Put the number in a dark blue disc to match the disc at the source of the water. Set the description in the upper part of the panel and the large coloured symbol and its accompanying words together below. Use the same size of symbol throughout. Keep all other line work in muted blue and grey, with pale blue washes for water. Leave the shop fascia and the boxes unlettered.",
+   "items": [
+    "The flat",
+    "The shop",
+    "1",
+    "1  A pipe bursts under your kitchen sink",
+    "🟢 ✓ Covered",
+    "2",
+    "2  Rain blows in through a window you left open",
+    "🔴 ✕ Not covered",
+    "3",
+    "3  Your roof leaks after a hailstorm",
+    "🟠 ✓ Covered",
+    "with LM-WB-04",
+    "4",
+    "4  Water drips slowly through a worn roof seam",
+    "🔴 ✕ Not covered"
+   ],
+   "rows": [],
+   "facts": [
+    "ins-illustration"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9ced1"/><stop offset="1" stop-color="#e3e5e4"/></linearGradient>
+<linearGradient id="gnd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d8a80"/><stop offset="1" stop-color="#5f5c55"/></linearGradient>
+<linearGradient id="brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a5440"/><stop offset="1" stop-color="#7a3f31"/></linearGradient>
+<linearGradient id="sign" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f5a3c"/><stop offset="1" stop-color="#123a27"/></linearGradient>
+<linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0c8a8"/><stop offset="1" stop-color="#d9a584"/></linearGradient>
+<linearGradient id="vest" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e8e21c"/><stop offset="1" stop-color="#c9d010"/></linearGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="3"/></filter>
+<radialGradient id="vig" cx="0.5" cy="0.5" r="0.7"><stop offset="0.6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.35"/></radialGradient>
+</defs>
+<rect width="800" height="560" fill="url(#sky)"/>
+<rect y="330" width="800" height="230" fill="url(#gnd)"/>
+<g filter="url(#blur)">
+<rect x="0" y="270" width="800" height="70" fill="#b8b5aa"/>
+<rect x="20" y="285" width="150" height="55" fill="#c4975a"/><rect x="20" y="300" width="150" height="3" fill="#8f6a38"/><rect x="20" y="318" width="150" height="3" fill="#8f6a38"/>
+<rect x="180" y="295" width="120" height="45" fill="#b88850"/><rect x="180" y="315" width="120" height="3" fill="#8f6a38"/>
+<rect x="560" y="280" width="150" height="60" fill="#c9a064"/><rect x="560" y="300" width="150" height="3" fill="#8f6a38"/><rect x="560" y="320" width="150" height="3" fill="#8f6a38"/>
+<rect x="720" y="290" width="80" height="50" fill="#b88850"/>
+<rect x="410" y="300" width="60" height="38" fill="#e0a21c"/><rect x="418" y="285" width="8" height="55" fill="#444"/><rect x="440" y="280" width="6" height="60" fill="#444"/><rect x="395" y="330" width="90" height="6" fill="#555"/>
+<circle cx="425" cy="340" r="9" fill="#222"/><circle cx="460" cy="340" r="9" fill="#222"/>
+</g>
+<rect x="0" y="40" width="800" height="250" fill="url(#brick)" opacity="0"/>
+<rect x="300" y="30" width="480" height="270" fill="url(#brick)"/>
+<g stroke="#5e2f25" stroke-width="1" opacity="0.6">
+<path d="M300 50H780M300 70H780M300 90H780M300 110H780M300 130H780M300 150H780M300 170H780M300 190H780M300 210H780M300 230H780M300 250H780M300 270H780M300 290H780"/>
+</g>
+<rect x="330" y="70" width="430" height="150" rx="6" fill="#0c2a1b"/>
+<rect x="336" y="76" width="418" height="138" rx="4" fill="url(#sign)"/>
+<rect x="346" y="86" width="398" height="118" rx="3" fill="none" stroke="#e8efe8" stroke-width="2"/>
+<text x="545" y="158" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="52" fill="#fff" text-anchor="middle">Port Selby Depot</text>
+<rect x="0" y="0" width="300" height="300" fill="#b9bcbc" opacity="0"/>
+<path d="M0 330H800V345H0Z" fill="#6e6b63"/>
+<path d="M0 300 L300 300 L300 330 L0 330Z" fill="#aaa79d" filter="url(#blur)" opacity="0.6"/>
+<!-- woman -->
+<ellipse cx="260" cy="545" rx="190" ry="14" fill="#000" opacity="0.2"/>
+<path d="M95 560 L100 430 Q110 385 175 372 L345 372 Q410 385 420 430 L425 560Z" fill="#1d2b4a"/>
+<path d="M175 372 L215 560 L130 560 L100 430 Q110 390 175 372Z" fill="#16213b"/>
+<path d="M175 372 L260 480 L345 372 L378 380 L350 560 L170 560 L142 380Z" fill="#1d2b4a" opacity="0"/>
+<path d="M150 380 L205 372 L240 520 L210 560 L120 560 L115 430Z" fill="url(#vest)"/>
+<path d="M370 380 L315 372 L280 520 L310 560 L400 560 L405 430Z" fill="url(#vest)"/>
+<path d="M130 500 L225 500 L222 520 L128 520Z M295 500 L392 500 L394 520 L298 520Z" fill="#e8e8e8" opacity="0.85"/>
+<path d="M205 372 L240 520 M315 372 L280 520" stroke="#a9ad10" stroke-width="3" fill="none"/>
+<path d="M215 365 L260 440 L305 365 L300 350 L220 350Z" fill="#2b3d66"/>
+<rect x="232" y="320" width="56" height="45" fill="#e0b494"/>
+<path d="M232 350 Q260 372 288 350 L288 340 L232 340Z" fill="#c99a7c"/>
+<ellipse cx="260" cy="262" rx="62" ry="76" fill="url(#skin)"/>
+<ellipse cx="198" cy="270" rx="9" ry="15" fill="#e0b494"/><ellipse cx="322" cy="270" rx="9" ry="15" fill="#d9a584"/>
+<path d="M198 250 Q196 200 215 190 Q260 170 305 190 Q326 205 322 250 Q312 220 292 212 Q260 225 225 215 Q205 225 198 250Z" fill="#cfd3d6"/>
+<path d="M205 235 Q200 275 208 285 L203 250Z M315 235 Q322 270 314 285 L318 250Z" fill="#b9bec2"/>
+<path d="M190 205 Q188 130 260 122 Q332 130 330 205 Q330 212 320 212 L200 212 Q190 212 190 205Z" fill="#f6f6f4"/>
+<path d="M190 205 Q188 130 260 122 Q332 130 330 205 Q280 140 190 205Z" fill="#fff"/>
+<rect x="250" y="122" width="20" height="82" fill="#e3e3e0" opacity="0.8"/>
+<path d="M180 210 Q260 225 340 210 L338 218 Q260 232 182 218Z" fill="#d6d6d2"/>
+<path d="M222 246 Q235 240 248 246" stroke="#7a7a7a" stroke-width="3" fill="none"/>
+<path d="M272 246 Q285 240 298 246" stroke="#7a7a7a" stroke-width="3" fill="none"/>
+<ellipse cx="235" cy="257" rx="7" ry="5" fill="#fff"/><ellipse cx="285" cy="257" rx="7" ry="5" fill="#fff"/>
+<circle cx="236" cy="257" r="3.5" fill="#4a5a52"/><circle cx="286" cy="257" r="3.5" fill="#4a5a52"/>
+<path d="M258 262 Q252 285 260 290 Q266 290 266 286" stroke="#c28f70" stroke-width="2.5" fill="none"/>
+<path d="M232 305 Q260 330 290 305 Q260 312 232 305Z" fill="#fff" stroke="#9a4a42" stroke-width="2"/>
+<path d="M228 303 Q260 318 292 303" stroke="#b5584f" stroke-width="3" fill="none"/>
+<path d="M215 285 Q222 295 226 300 M305 285 Q298 295 294 300" stroke="#c28f70" stroke-width="2" fill="none"/>
+<ellipse cx="220" cy="285" rx="12" ry="8" fill="#e59a8a" opacity="0.35"/><ellipse cx="300" cy="285" rx="12" ry="8" fill="#e59a8a" opacity="0.35"/>
+<rect width="800" height="560" fill="url(#vig)"/>
+</svg>

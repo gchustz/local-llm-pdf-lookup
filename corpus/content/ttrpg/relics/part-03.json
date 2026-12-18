@@ -1,0 +1,162 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Errata & Revisions",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Several of the coast spells have had the good fortune to appear in handsome editions at the expense of the inland presses. In two or three instances I could wish that a little of the money laid out upon the initial letters had been allowed the reader of proofs. I give below such amendments as will be of service at the table, passing over a considerable number of liberties taken with the spelling of family names.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The titles in small capitals are those borne upon the wrappers. Owners of bound sets will generally find the same titles, somewhat enlarged, at the head of the first gathering.[1]",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Hollowmere Adventure",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "In the account of the passage under the Eel House, amend the entry for Brine Ward, a level 2 abjuration, to give a duration of 1 hour in place of the 10 minutes allowed it by the printers of the adventure.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "relics-brine-ward-1hr"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A curious little consequence of the error may be observed in the plate opposite the account. The six bearers are there seen taking their ease upon the submerged benches, with the youngest of the party well advanced in the business of unpicking a sea knot. I have timed a good many boys at this employment, in the dry and with the advantage of a bodkin.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "[1] The firm of Dolewick & Sons supplied a very pretty marbled cover to purchasers of all eight numbers, and directed the binder to discard the wrappers. My own binder, happily, seldom reads directions.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "A Winter’s Hiring at Sallow Quay",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Under the particulars of the ferryman’s eldest daughter, restore the following entry for the charm which she offers in part payment of the company’s wages. A line has dropped out between two occurrences of the word ‘bank’, a mishap familiar to every man who has had occasion to copy a deed of fishery.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Borrow the Further Bank",
+   "text": "Choose a spot of bare earth on the opposite bank of a watercourse within range. For the duration you may put one hand into the earth at your feet and bring it out at the chosen spot. You retain the ordinary use and feel of the hand. Anything you bring back through the earth must fit inside your closed fist. Upon the expiry of the charm the hand returns empty, unless you have already withdrawn it.",
+   "items": [
+    "Level: 1",
+    "School: Conjuration",
+    "Casting Time: 1 action",
+    "Range: 60 feet",
+    "Components: V, S, M (a pinch of earth from either bank)",
+    "Duration: Concentration, up to 1 minute"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Concerning the Widow’s Ring",
+   "text": "The silver ring in the gravel beneath the willow is quite small enough to be fetched away by this means. A player who thinks to ask which of the two hands bears the ferryman’s brand deserves a civil answer. It is the left.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Little Salt Almanack",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "In the autumn issue of the Gull Stairs Press, the distances given for the several offices of Sound the Reed have been advanced one line apiece. The last distance, having thus come vacant, has been filled with the price of a dozen dressed rushes.[2] The following will serve for insertion in the narrow margin beside the calendar.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Sound the Reed — Distance at which the caster may distinguish a reply",
+   "text": "Measure along the course of the ditch, allowing for every bend.",
+   "items": [],
+   "rows": [
+    [
+     "Office",
+     "Distance"
+    ],
+    [
+     "Discovery of a broken sluice",
+     "300 feet"
+    ],
+    [
+     "Discovery of a boat at rest",
+     "120 feet"
+    ],
+    [
+     "Numbering the occupants of a boat",
+     "30 feet"
+    ],
+    [
+     "Recognition of a familiar voice",
+     "15 feet"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For ‘occupants’ I have the authority of old Mistress Pelliver of the Nine Ditches, who taught me the air. The narrower reading ‘oarsmen’ would exclude a passenger of some importance to the collector of quay dues, in whose service the good lady spent forty profitable years.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "[2] Fourpence. I am obliged to Mr Vennel, of the press, for his assurance that this figure at least may be depended upon.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

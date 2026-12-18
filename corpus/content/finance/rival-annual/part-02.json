@@ -1,0 +1,144 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Alternative performance measures",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Board uses a small number of measures that are not defined by International Financial Reporting Standards. We call these alternative performance measures, or APMs. We believe they give shareholders a clearer view of the momentum in our trading and of the cash-generating strength of our branch network, and they are the measures by which the Executive Committee steers the business from month to month. They should be read alongside, and not instead of, the statutory figures set out in the financial statements that follow.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Operating margin",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Throughout this report, and in our results announcements, 'operating margin' means earnings before interest, tax, depreciation and amortisation (EBITDA) divided by revenue. We chose this definition because our yards, sawmill and delivery fleet carry a substantial and lumpy depreciation charge, which can obscure the underlying performance of the trading branches when we are in a period of investment.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "rival-op-margin-definition"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For the year ended 31 March 2025, EBITDA was £1,736k and revenue was £12,400k. The calculation is therefore £1,736k ÷ £12,400k, which gives an operating margin of 14.0%. We are pleased with this result, which reflects disciplined buying, a favourable product mix and the benefit of our investment in the Dunmere distribution centre.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "rival-op-margin-2025"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Reconciliation to statutory operating profit",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Because EBITDA is not a statutory measure, we set out below how it reconciles to the operating profit reported in the consolidated income statement. The depreciation and amortisation charges agree to notes 8 and 9 respectively. The final column expresses each line as a percentage of revenue, and percentages may not sum exactly because of rounding.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Reconciliation of operating profit to EBITDA, year ended 31 March 2025",
+   "text": "Revenue for the year was £12,400k. Percentages are rounded to one decimal place.",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "£k",
+     "% of revenue"
+    ],
+    [
+     "Operating profit (statutory)",
+     "1,116",
+     "9.0%"
+    ],
+    [
+     "Add: depreciation of property, plant and equipment",
+     "548",
+     "4.4%"
+    ],
+    [
+     "Add: amortisation of intangible assets",
+     "72",
+     "0.6%"
+    ],
+    [
+     "EBITDA",
+     "1,736",
+     "14.0%"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Statutory operating profit of £1,116k represents 9.0% of revenue. We show this figure alongside the headline measure so that readers can see the effect of the non-cash charges on the result. Total depreciation and amortisation for the year was £620k, made up of £548k of depreciation and £72k of amortisation.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Why we report EBITDA",
+   "text": "Our branches are capital-intensive. Racking, forklifts, saws and vehicles are replaced on long cycles, and a measure struck before depreciation lets management compare the yards on a like-for-like footing, whatever the age of their equipment. It is also the measure most closely tied to the cash our trading generates before tax, financing and reinvestment.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Principles we apply to all APMs",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Every APM is reconciled to the nearest statutory measure, as in the table above.",
+    "Definitions are applied consistently from one period to the next, and any change would be explained prominently.",
+    "APMs are given no greater prominence than the statutory figures, although we recognise that they lead our highlights page.",
+    "The Audit Committee reviews the definitions and the calculations each year before this report is approved.",
+    "Items are not excluded from an APM on the grounds that they are unusual, unless they are separately identified and explained."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Audit Committee considered the presentation of operating margin at its meeting in May and was satisfied that the definition is clearly stated, that the reconciliation is complete and that the measure is used consistently in remuneration discussions, internal reporting and external communication. Shareholders with questions about any of the measures described here are welcome to write to the Company Secretary at our registered office.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

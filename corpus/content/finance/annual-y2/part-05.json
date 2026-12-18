@@ -1,0 +1,172 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Governance and people",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Board structure and leadership",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "y2-fd-change"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "As a private limited company, Hollin Ridge Joinery Ltd is not required to apply the UK Corporate Governance Code. The Board nevertheless maintains a proportionate governance framework built on clear division between executive management and non-executive oversight. The Board comprises two Non-Executive Directors, including the Chair, and three Executive Directors responsible for general management, operations and finance, and held six scheduled meetings during 2024. On 1 September 2024, Priya Halvorsen succeeded Margaret Oduya as Finance Director following Margaret Oduya's planned retirement from the Board. A structured handover preceded the transition to preserve continuity across statutory reporting and banking relationships.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Director",
+     "Role",
+     "Board",
+     "Audit and Risk"
+    ],
+    [
+     "A. Pendlebury",
+     "Non-Executive Chair",
+     "6 / 6",
+     "3 / 3"
+    ],
+    [
+     "H. Whitaker",
+     "Non-Executive Director",
+     "6 / 6",
+     "3 / 3"
+    ],
+    [
+     "C. Beaumont",
+     "Managing Director",
+     "6 / 6",
+     "—"
+    ],
+    [
+     "D. Troughton",
+     "Operations Director",
+     "5 / 6",
+     "—"
+    ],
+    [
+     "M. Oduya*",
+     "Finance Director",
+     "4 / 4",
+     "2 / 2"
+    ],
+    [
+     "P. Halvorsen*",
+     "Finance Director",
+     "2 / 2",
+     "1 / 1"
+    ]
+   ],
+   "text": "Attendance shows meetings attended out of meetings eligible to attend. The Audit and Risk Committee consists of the two Non-Executive Directors, with the Finance Director attending by standing invitation. *Served on the Board for part of the financial year.",
+   "title": "Board and committee attendance for the year ended 31 December 2024",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Internal control and financial governance",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Board holds collective responsibility for internal control, designed to manage rather than eliminate operational and financial risk. Oversight of financial reporting, external audit independence and accounting judgements is delegated to the Audit and Risk Committee, which convened three times during the year. During the fourth quarter, the finance team codified a formal schedule of delegated authorities covering capital expenditure, supplier volume agreements, contract variations and customer credit limits. Monthly management accounts are prepared on an accruals basis and reconciled to the nominal ledger within ten working days of period end, supported by rolling thirteen-week cash flow forecasts and job-cost variance reviews.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "People and workforce measurement",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Delivering bespoke architectural timberwork relies on skilled bench joiners, machinists, CAD draughtsmen and project managers. Recruitment during 2024 concentrated on expanding workshop throughput and technical estimating capacity to support larger commercial schedules without compromising finishing tolerances. For consistent year-on-year comparison, the Company measures average headcount as the arithmetic mean of twelve month-end full-time equivalent payroll totals, weighting part-time staff by contracted hours against our standard 39-hour workshop week. This method avoids distortion from seasonal site-installation cover or autumn apprentice intakes that can skew a single year-end snapshot. The upward progression shown in the chart below reflects sustained investment in permanent craft and technical roles.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "y2-headcount-chart"
+   ],
+   "items": [
+    "Average headcount (FTE)",
+    "50",
+    "45",
+    "40",
+    "35",
+    "30",
+    "2022",
+    "2023",
+    "2024",
+    "38",
+    "41",
+    "46"
+   ],
+   "rows": [],
+   "text": "A clean, formal corporate line chart on a white background using deep slate grey (#2B3A42) for axes and typography and muted forest green (#2E5A44) for the line series. The horizontal axis shows three evenly spaced years labelled 2022, 2023, and 2024. The vertical axis is titled 'Average headcount (FTE)' and runs from 30 to 50 with faint grey horizontal gridlines at intervals of 5 (30, 35, 40, 45, 50). A single solid green line connects three filled circular data points at 38 (2022), 41 (2023), and 46 (2024), with bold slate data labels '38', '41', and '46' printed directly above each point. Sans-serif labels; no legend.",
+   "title": "Average monthly full-time equivalent headcount, 2022–2024",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Training, safety and employee engagement",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Apprenticeships remain foundational to craft continuity at Hollin Ridge. Trainees complete accredited Level 2 and Level 3 Architectural Joinery qualifications with regional technical colleges alongside supervised bench rotations. Health and safety is a standing agenda item at every Board meeting, focusing on local exhaust ventilation checks, wood-dust exposure monitoring under COSHH regulations, and routine guarding inspections across CNC and conventional woodworking machinery. A quarterly workshop consultative forum enables bench and installation staff to raise tooling, scheduling and welfare matters directly with the Operations Director.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Maintaining zero reportable workplace injuries under RIDDOR through monthly workshop audits and scheduled machinery refresher assessments.",
+    "Pairing every first-year apprentice with a senior bench joiner under a structured twelve-month competency log.",
+    "Conducting annual skills-matrix reviews across estimating, CAD draughting and spray-finishing teams to guide cross-training and succession."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Directors are responsible for preparing the Annual Report and the financial statements in accordance with applicable UK company law and United Kingdom Generally Accepted Accounting Practice (FRS 102). They select suitable accounting policies, apply them consistently, make reasonable and prudent judgements and estimates, maintain adequate accounting records, and prepare the statements on a going concern basis unless it is inappropriate to presume that the Company will continue in business.",
+   "title": "Statement of Directors' responsibilities",
+   "type": "aside"
+  }
+ ]
+}

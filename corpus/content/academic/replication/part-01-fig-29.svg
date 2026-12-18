@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Helvetica, Arial, sans-serif">
+<defs>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e6e6e6"/><stop offset="1" stop-color="#f3f3f3"/></linearGradient>
+<marker id="ar" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#777"/></marker>
+</defs>
+<rect width="800" height="500" fill="#fff"/>
+<rect x="90" y="60" width="108.3" height="340" fill="url(#sh)"/>
+<g stroke="#e4e4e4" stroke-width="0.6">
+<line x1="90" y1="315" x2="740" y2="315"/><line x1="90" y1="230" x2="740" y2="230"/><line x1="90" y1="145" x2="740" y2="145"/><line x1="90" y1="60" x2="740" y2="60"/>
+</g>
+<g stroke="#333" stroke-width="1.2" fill="none">
+<line x1="90" y1="60" x2="90" y2="400"/><line x1="90" y1="400" x2="740" y2="400"/>
+<path d="M90 400v5M198.3 400v5M306.7 400v5M415 400v5M523.3 400v5M631.7 400v5M740 400v5M85 400h5M85 315h5M85 230h5M85 145h5M85 60h5"/>
+</g>
+<g font-size="12" fill="#222" text-anchor="middle">
+<text x="90" y="420">0</text><text x="198.3" y="420">10</text><text x="306.7" y="420">20</text><text x="415" y="420">30</text><text x="523.3" y="420">40</text><text x="631.7" y="420">50</text><text x="740" y="420">60</text>
+</g>
+<g font-size="12" fill="#222" text-anchor="end">
+<text x="80" y="404">0</text><text x="80" y="319">5</text><text x="80" y="234">10</text><text x="80" y="149">15</text><text x="80" y="64">20</text>
+</g>
+<text x="415" y="450" font-size="13" text-anchor="middle" fill="#111">Time (days)</text>
+<text transform="translate(30,230) rotate(-90)" font-size="13" text-anchor="middle" fill="#111">Control respiration (µg C g⁻¹ d⁻¹)</text>
+<line x1="198.3" y1="60" x2="198.3" y2="400" stroke="#555" stroke-width="0.9" stroke-dasharray="4 3"/>
+<g stroke="#999" stroke-width="0.8" stroke-dasharray="2 3"><line x1="104" y1="94" x2="187" y2="94"/><line x1="187" y1="281" x2="198" y2="281"/></g>
+<line x1="187" y1="96" x2="187" y2="278" stroke="#777" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="206" y="190" font-size="12" fill="#444">−61% (day 1 to day 10)</text>
+<text transform="translate(140,350) rotate(-90)" font-size="12" font-style="italic" fill="#555" text-anchor="middle">Rewetting flush fading</text>
+<g stroke="#1a1a1a" stroke-width="1">
+<path d="M100.8 73.6v40.8M122.5 143.5v20M144.2 214.5v14M165.8 250.5v10M198.3 277.6v6.8M252.5 286.1v6.8M306.7 289.5v6.8M415 294.6v6.8M523.3 298v6.8M631.7 301.4v6.8M740 303.1v6.8"/>
+</g>
+<polyline fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linejoin="round" points="100.8,94 122.5,153.5 144.2,221.5 165.8,255.5 198.3,281 252.5,289.5 306.7,292.9 415,298 523.3,301.4 631.7,304.8 740,306.5"/>
+<g fill="#1a1a1a">
+<circle cx="100.8" cy="94" r="3.2"/><circle cx="122.5" cy="153.5" r="3.2"/><circle cx="144.2" cy="221.5" r="3.2"/><circle cx="165.8" cy="255.5" r="3.2"/><circle cx="198.3" cy="281" r="3.2"/><circle cx="252.5" cy="289.5" r="3.2"/><circle cx="306.7" cy="292.9" r="3.2"/><circle cx="415" cy="298" r="3.2"/><circle cx="523.3" cy="301.4" r="3.2"/><circle cx="631.7" cy="304.8" r="3.2"/><circle cx="740" cy="306.5" r="3.2"/>
+</g>
+</svg>

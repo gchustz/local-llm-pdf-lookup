@@ -1,0 +1,351 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Taverns & Lodging",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Finding a dry mattress in Gullwrack is one of travel's quieter triumphs. Salt mist creeps beneath every sill, pine tar drifts inland from the slipways, and even fresh bolsters smell faintly of boiled crab and damp hemp. Still, a traveller arriving before the evening mackerel fleet ties up can eat well, hear half the coast's business, and keep rain off their boots. Innkeepers take copper pence and silver pieces without fuss, though foreign gold crowns are weighed on brass pocket-scales before any key changes hands. The four establishments below span Gullwrack's hospitality, from hearthside respectability to a sail-partitioned loft.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "port-drowned-anchor-prices"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Inn",
+     "District",
+     "Ale",
+     "House Spirit",
+     "Hot Meal",
+     "Room (per night)"
+    ],
+    [
+     "The Drowned Anchor",
+     "Tarwharf",
+     "4 cp",
+     "3 sp (peat-smoked rye)",
+     "6 cp (cod chowder)",
+     "5 sp"
+    ],
+    [
+     "The Caulker's Elbow",
+     "Rope-Walk",
+     "3 cp",
+     "2 sp (beet spirit)",
+     "5 cp (salt pork & pease)",
+     "3 sp"
+    ],
+    [
+     "The Lantern & Gannet",
+     "High Steps",
+     "8 cp",
+     "6 sp (spiced plum brandy)",
+     "2 sp (roast skate & fennel)",
+     "1 gp 2 sp"
+    ],
+    [
+     "Mother Pell's Bunkhouse",
+     "Net-Menders' Lane",
+     "2 cp",
+     "1 sp (kelp gin)",
+     "4 cp (herring pie)",
+     "1 sp 5 cp"
+    ]
+   ],
+   "text": "Room tariffs cover a private berth or shared loft pallet as described below; stabling a pack-mule at the Rope-Walk yard adds 2 sp nightly.",
+   "title": "Gullwrack Inns and Taproom Tariffs",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Drowned Anchor",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Built into the limestone shell of a retired kelp-boiling barn on Tarwharf, the Drowned Anchor hangs a genuine rusted fluke-anchor from an iron davit that groans whenever the wind veers east. Driftwood rafters drip condensation onto knife-scarred tables, and the hearth burns turf mixed with smashed herring barrels. Proprietor Branna Osk, a stocky former bosun, wears a silver-plated whistle on a tarred lanyard; when crews start hurling stools, one shrill blast restores order faster than the Harbour Watch. It remains the surest taproom in town for hiring a coastal skiff or trading news.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Caulker's Elbow",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Halfway up the Rope-Walk, this crooked tavern smells perpetually of oakum, cabbage, and warm pitch. Its benches belong to shipwrights, block-makers, and apprentice riggers who roll carved mutton-knuckles for brass coat-buttons. Landlord Tamsin Varley keeps a salt-stained ledger of every hull caulked in Gullwrack since his grandfather's day and gladly tells polite visitors which vessels are sound oak and which float on fresh paint and optimism. Upstairs, narrow canvas hammocks sling in pairs under the eaves—clean, warm, and prone to swaying whenever heavy timber carts rumble down the lane.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Lantern & Gannet",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Perched near the brow of High Steps, above the worst fish-gutting breeze, the Lantern & Gannet is where timber factors, customs clerks, and prosperous captains pretend Gullwrack is a civilised port. Bull's-eye panes overlook the outer bar, and Mistress Corinne Bellew forbids quay-mud on her sanded floorboards; a porch boy armed with an iron scraper and rainwater bucket enforces the edict. The upper chambers boast goose-down bolsters, lockable oak shutters, and—local miracle—chimneys that draw cleanly in a crosswind.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Mother Pell's Bunkhouse",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Tucked into Net-Menders' Lane beneath a faded blue eel-trap, Mother Pell's is less an inn than a weatherproof shelter with ironclad decorum. Nobody agrees whether Mother Pell is seventy or a hundred and three, only that she can upend a wet salt-keg without spilling her chicory. There is no taproom, merely a plank trestle beside the stove where deckhands eat standing up. Guests sleep in one warm loft of fresh straw ticks separated by patched sailcloth—loud, plain, honest, and fiercely safe for travellers who mind their own business.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Gullwrack taprooms follow two unwritten signals worth knowing before your first round. Setting an empty tankard upside down beside the salt-dish advertises that you seek a berth, day-labour, or an escort up the coast road. Slipping a copper penny under your wooden trencher buys discretion from the pot-boy, who will forget both your face and your companions. Above all, never whistle indoors near the wharves; older mariners treat it as summoning foul wind and will usher you swiftly into the street.",
+   "title": "Traveller's Note: The Salt-Cup Rule",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "* Coinage note: Gullwrack merchants reckon ten copper pence (cp) to the silver piece (sp) and ten silver pieces to the gold crown (gp), though battered foreign silver is often discounted by weight.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Rumours & Harbour Weather",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Wharfside Talk",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Every salt port deals in three staples—dried fish, hemp cordage, and speculation—and in Gullwrack the third turns over fastest. Between tides, deckhands lean over stone bollards swapping real smuggling intelligence beside tall tales invented to steer inlanders away from good lobster pots. Roll a d8 whenever a traveller spends an evening listening in taprooms, haggling on the Herring Steps, or sheltering beneath the customs awning.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "port-rumour-lamplighter"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "d8",
+     "Rumour",
+     "What Lies Behind It"
+    ],
+    [
+     "1",
+     "The Salt-Warden's clerks skim two barrels in twenty off the northern herring catch and stash them beneath the customs vault.",
+     "Partly true: junior tallyman Pelek Wren is skimming barrels alone, unknown to the Warden."
+    ],
+    [
+     "2",
+     "A sunken carrack off the Shingle Teeth rises clear of the surf on spring ebbs, its hold stacked with wax-sealed spice jars.",
+     "True, though a fierce rip-current guards the wreck and spine-eels nest inside its ribs."
+    ],
+    [
+     "3",
+     "The drowned lamplighter walks the breakwater on moonless nights.",
+     "True: old Halvor Kegg's shade paces the outer stones trimming dead lanterns, swinging a pale green wick toward ships nearing the shoals."
+    ],
+    [
+     "4",
+     "A southern brig landed singing glass globes that soured every cider cask on Tarwharf overnight.",
+     "False: the crates held ordinary brass barometers, and the cider spoiled in a cracked vat."
+    ],
+    [
+     "5",
+     "The Bell-Keepers on Watch Hill toll a muffled midnight chime to guide smugglers past the outer reef.",
+     "Mostly false: a worn clapper bolt muffles the strike, though two skiffs gladly time their runs by it."
+    ],
+    [
+     "6",
+     "Something six-legged has been shearing mooring hawsers clean through in Lower Weir whenever fishermen dump whale-tallow scraps.",
+     "True: a swollen pair of iron-clawed reef-crawlers has nested beneath Pier Four."
+    ],
+    [
+     "7",
+     "Mistress Bellew at the Lantern & Gannet was once a river-pirate quartermaster who keeps a letter of marque stitched into her curtains.",
+     "False: she was a customs auditor's daughter fleeing a bad betrothal, though the tale keeps rowdy captains civil."
+    ],
+    [
+     "8",
+     "An inland apothecary pays five silver pieces a handful for fresh red tide-moss scraped from the western sea-caves.",
+     "True: Orentha Vane needs red moss before the next new moon for a fever draught."
+    ]
+   ],
+   "text": "A traveller spending 2 sp on rounds or lending a hand hauling nets may roll twice and choose either rumour.",
+   "title": "Gullwrack Dockside Rumours (d8)",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\"When the kittiwakes perch inland on the chapel slates with their beaks pointed west, double your bow-lines and bolt the cellar hatch. Never mind the customs barometer—brass lies once salt gets inside the gears, and gulls never have.\" — Piloteer Bramwell Cho, overheard at the Herring Steps",
+   "title": "",
+   "type": "quote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Reading the Sound: Harbour Weather",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Gullwrack sits where a cold northern current meets warm headland air, producing weather that can turn from sunlit glass to stinging sleet before a kettle boils. Each dawn, the Bell-Keepers hoist wicker baskets and dyed pennants on the Watch Hill spar so captains can judge the channel without rowing ashore. Prudent travellers check that mast before paying passage, as local skippers pocket half the fare upfront and treat fickle skies as the sea's affair. Roll a d6 each morning for harbour conditions.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "port-weather-squall"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "d6",
+     "Condition",
+     "Sky & Wind",
+     "Harbour & Sailing Effect"
+    ],
+    [
+     "1",
+     "Glass Calm",
+     "Clear sky; flat air until afternoon",
+     "Sailing craft cannot clear the mole without sweeps or a tow-skiff (4 sp); voices carry twice as far over water."
+    ],
+    [
+     "2",
+     "Herring Breeze",
+     "Bright sun, crisp whitecaps; steady west wind",
+     "Prime sailing; coasters gain a quarter-day's run along the coast, and fishing smacks return early with full creels."
+    ],
+    [
+     "3",
+     "Salt-Mist",
+     "Dense grey fog (visibility 30 ft.); cold drizzle",
+     "Watch Hill rings the fog-bell every minute; vessels working the bar need a DC 12 seamanship check or graze a piling."
+    ],
+    [
+     "4",
+     "Cross-Swell",
+     "Low slate cloud, stinging spray; gusty south-west",
+     "Open skiffs risk swamping past the pierhead (DC 13 check to launch); unloading at Tarwharf takes twice as long."
+    ],
+    [
+     "5",
+     "Raking Gale",
+     "Torn sky, driving rain; fierce north-west gusts",
+     "Only deep-keeled craft with local pilots dare attempt the channel (DC 16 navigation check); loose slates clatter through town."
+    ],
+    [
+     "6",
+     "Black Squall",
+     "Pitch-dark cloud wall, hail, screaming gusts; near-zero sight",
+     "No ships leave harbour that day under any circumstances; craft caught offshore must run for open water or break on the shoals."
+    ]
+   ],
+   "text": "During the deep winter moons, add +1 to the die roll (treating a 7 as 6).",
+   "title": "Gullwrack Daily Harbour Weather (d6)",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Harbour Nuisance: The Reef-Crawler",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Twice during my stay I saw Tarwharf netters haul a dead reef-crawler onto the cobbles with boat-hooks. Roughly the span of a cooper's tub, its slate-green carapace bristles with barnacles and reeks of wet iron. Nobody eats them; boilermakers buy the shells for two coppers and crush them into pot-scouring grit.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Type: Medium aquatic beast",
+    "Armor Class: 15 (barnacle-plated carapace)",
+    "Hit Points: 34 (4d8 + 16)",
+    "Speed: 20 ft., swim 30 ft., climb 15 ft.",
+    "Ability Scores: STR 15 (+2), DEX 11 (+0), CON 18 (+4), INT 2 (-4), WIS 10 (+0), CHA 4 (-3)",
+    "Senses: Darkvision 60 ft., tremorsense 30 ft. (underwater)",
+    "Traits: Amphibious; Timber-Cling (advantage on checks to stay fastened to wet pilings or ship hulls in rough swell)",
+    "Actions: Hawser-Shear Claw — Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) slashing damage, dealing double damage to rope, hemp nets, and wooden spars.",
+    "Actions: Brine Spit (Recharge 5–6) — Ranged Attack: +4 to hit, range 20 ft., one creature. Hit: 7 (2d6) stinging brine damage, and the target's eyes water (disadvantage on sight-based perception) until the end of its next turn.",
+    "Challenge: 1 (200 XP)"
+   ],
+   "rows": [],
+   "text": "A six-legged bottom-scavenger native to Gullwrack's cold pilings, the reef-crawler lurks beneath greasy timbers to snip mooring lines and drag spilled offal into the silt. Sluggish on dry stone, it is stubbornly armoured and clamps onto boot-heels rather than release a meal.",
+   "title": "Reef-Crawler",
+   "type": "record"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "If you plan to linger in Gullwrack past one tide, leave glued-leather valises at home. Pack waxed canvas, copper rivets, boots cut wide enough for spare woollen hose, and a lidded brass tinderbox. The salt air softens cheap cobbler's paste in forty-eight hours and smiles politely while your notebooks float out past the buoy.",
+   "title": "Mireille's Parting Note on Luggage",
+   "type": "aside"
+  }
+ ]
+}

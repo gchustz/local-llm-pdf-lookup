@@ -1,0 +1,743 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Chapter 2: Real Tides in Ocean Basins",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In Chapter 1 we constructed the equilibrium theory of tides: a clean, geometrical account of how the gravitational attraction of the Moon and the Sun, combined with the orbital motion of the Earth, generates two broad tidal bulges on an Earth covered completely by a uniform, frictionless ocean. That model is indispensable because it predicts the exact astronomical periods present in real sea-level records—the lunar day of 24 hours 50 minutes, the fortnightly spring–neap cycle, the declinational inequality and the monthly modulation caused by the Moon's elliptical orbit. Yet anyone who compares the equilibrium prediction with an actual tide gauge along a coastline is immediately struck by the gap between them. The equilibrium lunar tide has an amplitude of barely 0.54 m at the equator, and high water ought to arrive directly beneath the Moon. Along real coasts, however, tidal ranges vary from a few centimetres in enclosed seas to well over ten metres in certain embayments, some harbours experience only a single high water each day while others experience two of nearly equal height, and high water may lag hours behind—or appear to precede—the Moon's passage across the local meridian.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To bridge this gap we must replace the static equilibrium picture with a dynamic theory of tides, in which the ocean is treated as a fluid responding with finite inertia to periodic forcing inside irregular, rotating basins. In this chapter we examine why the real ocean cannot keep pace with the astronomical bulges, how tidal records are decomposed and classified by both regime and range, and how basin geometry, shoaling, resonance and the Earth's rotation sculpt the tides observed at the shore. We conclude with a practical method—the rule of twelfths—for estimating intermediate water levels between published high and low waters, together with the physical conditions under which that convenient shortcut breaks down.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.1 Why Real Tides Depart from the Equilibrium Model",
+   "title": "subheading",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The equilibrium theory rests on four simplifying assumptions: the Earth is covered by a continuous global ocean of uniform depth; the water adjusts instantaneously to changes in the tide-generating potential; there are no continental land masses to obstruct horizontal flow; and bottom friction is negligible. In the real ocean every one of these assumptions fails, and their failure is not a minor perturbation—it governs the entire structure of global tides. The first and most fundamental constraint is the finite speed at which a tidal wave can travel through water of limited depth.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A tidal wave has a wavelength measured in thousands of kilometres: for a semidiurnal tide spanning half the Earth's circumference at the equator, the wavelength is roughly 20,000 km. Even in the deepest abyssal plains, the ocean is on average only about 4 km deep, so the ratio of water depth to wavelength is far smaller than the threshold of 1/20 that defines a shallow-water gravity wave (a classification we examine in full in Chapter 3). Counter-intuitively, therefore, the tide behaves everywhere in the global ocean as a shallow-water wave. Its free propagation speed, or celerity c, depends solely on gravitational acceleration g and the local water depth h:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "c = \\sqrt{gh}",
+   "title": "(2.1)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Substituting g = 9.81 m s^{-2} and a representative mean ocean depth of h = 4000 m into Equation (2.1) yields a free tidal wave speed of approximately 198 m s^{-1} (about 710 km h^{-1}). That sounds rapid until we compare it with the westward speed of the sub-lunar point as the Earth rotates beneath the Moon. At the equator, where the circumference is roughly 40,075 km and one lunar day lasts 24.84 hours (89,424 s), the astronomical forcing travels westward at about 448 m s^{-1}—more than twice as fast as a free wave can propagate through the abyssal ocean. To keep pace with the Moon at the equator, the ocean would need a depth of c^2 / g \\approx 20.5 km, more than five times its actual mean depth. Only at high latitudes, poleward of roughly 64°, where parallels of latitude have smaller circumferences, can a free shallow-water wave match the westward speed of the lunar forcing. Notably, the Southern Ocean around Antarctica offers the only uninterrupted zonal band at those latitudes, which is why tidal waves there most closely resemble a progressive westward wave travelling around the globe.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, the mismatch between the astronomical forcing speed and the free wave speed has two immediate consequences. First, because the ocean is forced faster than its free wave speed across all tropical and temperate latitudes, the water cannot simply pile up beneath the Moon; inertia causes the forced response to lag behind the tide-generating force, and bottom friction—particularly over shallow continental shelves—introduces an additional phase delay. Second, the continents of North and South America, Eurasia and Africa run predominantly north–south, slicing the global ocean into separate basins. Whenever a tidal wave encounters a continental margin, part of its energy is reflected back into the basin and part is transmitted onto the continental shelf, where shallower water slows the wave and intensifies bottom drag. Instead of two orderly bulges gliding westward around the planet, the real tide consists of complex forced oscillations tailored to the size, depth and orientation of each ocean basin (Figure 2.1).",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A two-panel schematic comparison viewed from above the North Pole. Left panel (a), labelled 'Equilibrium tide (idealised)': a circular Earth completely encircled by a smooth, symmetrical elliptical blue water envelope with two equal bulges aligned strictly along the Earth–Moon axis, one pointing toward a small Moon icon on the right and the other opposite on the left; curved arrow shows anticlockwise Earth rotation. Right panel (b), labelled 'Dynamic tide (real oceans)': the same circular Earth but with shaded simplified continental outlines interrupting the ocean ring; the sea-surface bulge is visibly fragmented into asymmetric, lagging crests displaced eastward of the Earth–Moon line by a marked phase angle, with small reflection arrows rebounding off continental margins and darker stippling over narrow shelf zones indicating frictional dissipation.",
+   "title": "Figure 2.1. Contrast between (a) the idealised equilibrium tidal bulge aligned with the Earth–Moon axis and (b) a dynamic tidal response disrupted by continental barriers, finite wave speed and frictional phase lag.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, students often carry a lingering mental picture from introductory astronomy in which high water arrives precisely when the Moon stands overhead. At very few coastlines does this hold true. Mariners have long recorded the lunitidal interval—historically called the establishment of the port—which is the elapsed time between the Moon's upper or lower transit of the local meridian and the next high water. Even along a single open coastline, the lunitidal interval changes steadily from harbour to harbour as the tidal wave progresses along the shelf; across an ocean basin it can span the full twelve-hour semidiurnal cycle, meaning that high water at one port may coincide with low water at another port lying on the very same line of longitude.",
+   "title": "In practice: why high water rarely occurs directly beneath the Moon",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Throughout this chapter we use sea-surface elevation relative to a local vertical reference level. In hydrography, tide tables are referenced to chart datum—typically chosen near the Lowest Astronomical Tide (LAT) so that charted water depths represent safe minimum clearances under ordinary conditions—whereas physical oceanographers more often measure elevation relative to mean sea level (MSL).",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.2 Harmonic Constituents, Form Factor and Tidal Range",
+   "title": "subheading",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Even though the dynamic response of an ocean basin alters the amplitude and timing of the tide dramatically, a remarkable property of linear wave mechanics remains intact: the ocean responds at the exact frequencies supplied by the astronomical forcing. A tide-gauge record collected over weeks or months therefore looks complicated to the eye, yet it can be decomposed mathematically into a finite sum of pure cosine waves, each with a precisely known astronomical period determined by the orbital mechanics of the Earth, Moon and Sun. This procedure, known as harmonic analysis, determines two local constants for every tidal constituent at a given station: its amplitude H (half the constituent's vertical range) and its phase lag g relative to the equilibrium tide at Greenwich. Once these harmonic constants are fitted from at least a year of observations—and ideally an 18.6-year lunar nodal cycle for reference ports—engineers can predict astronomical tides decades into the future with centimetre accuracy.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Table 2.1 lists the seven principal astronomical constituents that account for the great majority of tidal variance at most open-coast stations. By convention, constituents are denoted by a capital letter identifying their astronomical origin or character, followed by a numerical subscript indicating the approximate number of cycles per day: subscript 2 for semidiurnal (twice-daily) constituents and subscript 1 for diurnal (once-daily) constituents. In practice, dozens of minor constituents are included in operational predictions, and in shallow estuaries or constrictions an additional family of shallow-water constituents—called overtides and compound tides, such as M_4 (period 6.21 h) and M_6 (period 4.14 h)—arises because wave crests travel slightly faster in deeper water than troughs travel in shallower water, distorting the symmetrical sinusoid into a steeper rising tide and a gentler falling tide.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    []
+   ],
+   "text": "",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Symbol",
+     "Constituent name",
+     "Period (hours)",
+     "Astronomical origin"
+    ],
+    [
+     "M2",
+     "Principal lunar semidiurnal",
+     "12.42",
+     "Mean Moon in a circular equatorial orbit"
+    ],
+    [
+     "S2",
+     "Principal solar semidiurnal",
+     "12.00",
+     "Mean Sun in a circular equatorial orbit"
+    ],
+    [
+     "N2",
+     "Larger lunar elliptic semidiurnal",
+     "12.66",
+     "Monthly variation in Earth–Moon distance (elliptical orbit)"
+    ],
+    [
+     "K2",
+     "Lunisolar semidiurnal",
+     "11.97",
+     "Declinational modulation of lunar and solar semidiurnal forcing"
+    ],
+    [
+     "K1",
+     "Lunisolar diurnal",
+     "23.93",
+     "Combined lunar and solar declination away from the equator"
+    ],
+    [
+     "O1",
+     "Principal lunar diurnal",
+     "25.82",
+     "Lunar declination north and south of the equator"
+    ],
+    [
+     "P1",
+     "Principal solar diurnal",
+     "24.07",
+     "Solar declination north and south of the equator"
+    ]
+   ],
+   "text": "Periods are rounded to two decimal places. At most open-ocean stations M2 is the largest single constituent, though basin resonance can elevate diurnal constituents locally.",
+   "title": "Table 2.1. Principal astronomical harmonic constituents of the tide.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Because different ocean basins respond with different efficiencies to twelve-hour and twenty-four-hour forcing, the relative prominence of the semidiurnal and diurnal constituents varies markedly from one coast to another. Coastal tide records consequently fall into three broad visual types: semidiurnal curves with two nearly equal highs and lows each lunar day; mixed curves with two unequal highs and lows—often exhibiting pronounced diurnal inequality between higher high water (HHW), lower high water (LHW), higher low water (HLW) and lower low water (LLW); and diurnal curves displaying a single high water and a single low water each lunar day. Representative forty-eight-hour sea-surface traces for three contrasting coastal stations are plotted in Figure 2.2.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-fig-tide-curve-ports"
+   ],
+   "items": [
+    "Port Callender (semidiurnal)",
+    "Skerran Sound (mixed)",
+    "Ostra Bay (diurnal)",
+    "Sea-surface height above chart datum (m)",
+    "Time (hours)",
+    "0",
+    "12",
+    "24",
+    "36",
+    "48",
+    "HW",
+    "LW",
+    "HHW",
+    "LHW",
+    "HLW",
+    "LLW"
+   ],
+   "rows": [],
+   "text": "A three-panel vertically stacked scientific graph sharing a horizontal time axis from 0 to 48 hours marked every 12 hours ('0', '12', '24', '36', '48') and labelled 'Time (hours)', with a shared vertical axis title 'Sea-surface height above chart datum (m)' on the left. Top panel, labelled inside the upper-left corner 'Port Callender (semidiurnal)', shows a smooth, nearly symmetrical wave with four crests and four troughs over 48 hours (period ~12.4 h), ranging between roughly 0.4 m and 3.6 m, with one crest labelled 'HW' and an adjacent trough labelled 'LW'. Middle panel, labelled 'Skerran Sound (mixed)', shows an asymmetric mixed tide over 48 hours with alternating tall and modest crests (approx. 3.1 m and 1.9 m) and alternating shallow and deep troughs (approx. 1.3 m and 0.2 m), annotated with 'HHW', 'HLW', 'LHW' and 'LLW'. Bottom panel, labelled 'Ostra Bay (diurnal)', shows a slow, smooth wave completing just under two full cycles in 48 hours (period ~24.8 h) between roughly 0.3 m and 1.5 m, with crests marked 'HW' and troughs marked 'LW'. Clean academic textbook line-art style with light horizontal gridlines.",
+   "title": "Figure 2.2. Predicted forty-eight-hour sea-surface elevation curves illustrating the three principal tidal regimes at representative coastal stations.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Visual inspection of a tide curve is useful, yet oceanographers require an objective index that places any station consistently on the spectrum between purely semidiurnal and purely diurnal behaviour. The standard measure, introduced by André Courtier and widely adopted following Albert Defant, is the form factor F: a dimensionless ratio comparing the summed local amplitudes of the two dominant diurnal constituents against the summed local amplitudes of the two dominant semidiurnal constituents. Table 2.2 sets out the defining ratio and the four standard regime classes used across coastal oceanography and hydrography.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-form-factor"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Form factor (F)",
+     "Tidal regime",
+     "Characteristic daily behaviour"
+    ],
+    [
+     "F < 0.25",
+     "Semidiurnal",
+     "Two high waters and two low waters per lunar day of nearly equal height"
+    ],
+    [
+     "0.25–1.5",
+     "Mixed, mainly semidiurnal",
+     "Two high waters and two low waters per lunar day with marked inequality in height and interval"
+    ],
+    [
+     "1.5–3",
+     "Mixed, mainly diurnal",
+     "Generally two tides per day when the Moon is near the equator, often reducing to one tide per day near maximum lunar declination"
+    ],
+    [
+     "F > 3",
+     "Diurnal",
+     "One high water and one low water each lunar day"
+    ]
+   ],
+   "text": "The form factor is defined as F = (K1 + O1) / (M2 + S2), where K1, O1, M2 and S2 represent the local harmonic amplitudes of those four constituents.",
+   "title": "Table 2.2. Classification of tidal regimes by the form factor F.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, students sometimes forget that the form factor describes only the shape of the tidal curve and says nothing about how large the tide is. A station in the western Mediterranean and a harbour on the Atlantic coast of Brittany may both fall cleanly into the semidiurnal class, yet the former experiences a vertical rise and fall of barely 0.3 m while the latter exceeds 8 m on spring tides. Furthermore, stations whose form factor lies near an intermediate boundary do not display the same curve every week: as the Moon moves from the celestial equator (equatorial tides, when diurnal forcing weakens) to its maximum northerly or southerly declination (tropic tides, when diurnal forcing peaks), a mixed coastline can switch smoothly between a two-peaked trace and an almost purely single-peaked trace over the course of a single fortnight.",
+   "title": "In practice: shape versus size, and fortnightly regime shifts",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To characterise the vertical scale of the tide—which directly controls intertidal exposure, tidal current strength, sediment transport and coastal landform development—geomorphologists and oceanographers classify coastlines by tidal range, defined as the vertical difference between consecutive high water and low water (twice the amplitude for a simple sinusoid). Because range fluctuates steadily between spring and neap tides, classifications are usually anchored to the mean spring tidal range (the average range around new and full Moon) or, in some regional inventories, the mean tidal range. Early coastal studies used a broad threefold division into microtidal, mesotidal and macrotidal environments proposed by J. L. Davies in 1964. Subsequent fieldwork on barrier-island and estuarine coasts demonstrated that important morphological transitions occur within the middle and upper parts of that scale, prompting Miles O. Hayes to introduce a finer five-class scheme. Table 2.3 summarises the Hayes tidal-range classes and the coastal settings typically associated with each; we return to these landform relationships in detail in Chapter 4.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-hayes-classes"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Hayes class",
+     "Tidal range",
+     "Typical coastal and estuarine character"
+    ],
+    [
+     "Microtidal",
+     "< 1 m",
+     "Wave-dominated coasts with long continuous barrier islands, sparse tidal inlets and limited salt-marsh platforms"
+    ],
+    [
+     "Low-mesotidal",
+     "1–2 m",
+     "Mixed-energy barriers incised by more frequent tidal inlets with modest flood- and ebb-tidal deltas"
+    ],
+    [
+     "High-mesotidal",
+     "2–3.5 m",
+     "Short, drumstick-shaped barrier islands, broad tidal inlets, well-developed ebb deltas and extensive back-barrier flats"
+    ],
+    [
+     "Low-macrotidal",
+     "3.5–5 m",
+     "Tide-dominated coasts with wide intertidal mudflats and salt marshes; barrier islands become rare or discontinuous"
+    ],
+    [
+     "Macrotidal",
+     "> 5 m",
+     "Funnel-shaped estuaries lined by broad tidal flats and linear subtidal sandbanks sculpted by vigorous reversing currents"
+    ]
+   ],
+   "text": "Tidal range classes after Hayes (1979). Note that local wave climate interacts strongly with tidal range: a coast with a 2.5 m range exposed to fierce ocean swell behaves differently from a sheltered coast of identical range.",
+   "title": "Table 2.3. Hayes tidal-range classification of coastlines.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.3 Basin Geometry, Shoaling and Resonance",
+   "title": "subheading",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In the open abyssal ocean far from land, satellite altimetry shows that the tidal range is surprisingly modest—typically between 0.5 m and 1.0 m, not far removed from the scale of the equilibrium tide. Yet once an ocean tide crosses the shelf break onto a broad continental shelf and enters a narrowing gulf or estuary, its range can grow by an order of magnitude. Three distinct physical mechanisms drive this amplification: shoaling and lateral convergence, wave reflection, and basin resonance. Understanding how they interact—and where bottom friction eventually halts the growth—explains much of the dramatic geographic contrast in coastal tides.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Consider first a progressive tidal wave travelling from deep water across a gently sloping shelf into a tapering funnel-shaped estuary. Neglecting friction for a moment, the total rate at which wave energy enters any cross-section of the channel must remain conserved. That energy flux is proportional to the product of the channel width b, the wave speed c = \\sqrt{gh}, and the square of the tidal amplitude a. As the wave moves into shallower water, c decreases; simultaneously, as the estuary narrows, b decreases. To preserve the energy flux b c a^2, the amplitude a must increase in proportion to b^{-1/2} h^{-1/4}—a relation known as Green's law. Notice the exponents: halving the water depth increases amplitude by roughly 19%, whereas narrowing the width by a factor of four doubles the amplitude. In real estuaries, however, shoaling also intensifies bed shear stress, which drains energy continuously from the wave. Near the mouth of a converging estuary, geometric funnelling usually dominates and tidal range climbs steadily landward; farther upstream, where depths become only a few metres, frictional dissipation overtakes convergence and the tidal range declines until it disappears entirely at the tidal limit (Figure 2.3).",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A two-part schematic diagram of a converging, shoaling estuary. Upper panel (plan view): a funnel-shaped estuary wide at the seaward mouth on the left and narrowing steadily toward the river head on the right, with curved wave-crest lines compressed closer together as they move inland. Lower panel (longitudinal profile): the seabed slopes upward from left to right; a dashed envelope traces the high-water and low-water tidal bounds, expanding steadily through the 'Convergence-dominated zone' in the outer and middle estuary to a maximum range before tapering down through the 'Friction-dominated zone' to the 'Tidal limit'. Two small inset wave profiles compare a symmetrical wave near the mouth with an asymmetric, steeper-rising wave farther upstream.",
+   "title": "Figure 2.3. Modification of a progressive tidal wave entering a converging, shoaling estuary, showing landward amplification followed by frictional attenuation and wave asymmetry.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A second mechanism operates whenever a tidal wave encounters a steep coastline or the closed head of a gulf and reflects back toward the sea. When an incoming wave and an outgoing reflected wave of the same period travel in opposite directions, their superposition creates a standing wave. Unlike a progressive wave—in which high water migrates steadily along the channel and maximum flood current coincides with high water—a standing wave oscillates vertically in place like water sloshing in a rectangular tray. At fixed locations called nodes, the vertical sea-surface displacement remains near zero while horizontal tidal currents reach their maximum; a quarter of a wavelength away, at antinodes, the vertical tidal range reaches its maximum while horizontal currents vanish. Moreover, in a pure standing wave, slack water occurs at both high water and low water, and peak currents occur at mid-tide as water rushes in or out to fill and empty the basin.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Every body of water enclosed or partially enclosed by land possesses one or more natural periods of free oscillation—often called seiche periods—determined by its length L and mean depth h. For a closed rectangular basin with vertical walls at both ends, the longest free oscillation has antinodes at both ends and a single node across the centre, so the basin length equals exactly half a wavelength (L = \\lambda / 2). Combining \\lambda = c T with Equation (2.1) gives Merian's formula for the fundamental natural period of a closed basin:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "T_{\\text{closed}} = \\frac{2L}{\\sqrt{gh}}",
+   "title": "(2.2)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Most tidal gulfs and coastal seas, however, are not closed at both ends: they are closed at their landward head and open at their seaward mouth to a much deeper, wider ocean. At the open mouth, the large volume of the adjacent ocean acts as a reservoir that holds vertical oscillations relatively small compared with those at the head, creating a nodal line near the mouth and an antinode at the head (Figure 2.4). The length of such an open-ended basin therefore represents one quarter of the standing wavelength (L = \\lambda / 4), which doubles the fundamental natural period compared with a closed basin of identical length and depth:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "T_{\\text{open}} = \\frac{4L}{\\sqrt{gh}}",
+   "title": "(2.3)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A four-stage vertical cross-section sequence of an idealised open-ended coastal bay (open to the deep ocean on the left, closed vertical headwall on the right), illustrating a quarter-wave standing oscillation. Panel (a) 'High water at head': sea surface slopes upward from the 'Node (mouth)' on the left to the 'Antinode (head)' on the right; label notes 'Slack water'. Panel (b) 'Mid-tide (ebb)': sea surface is horizontal at mean sea level; bold horizontal arrows pointing left indicate 'Maximum ebb current'. Panel (c) 'Low water at head': sea surface slopes downward from the node at the mouth to a trough at the head; 'Slack water'. Panel (d) 'Mid-tide (flood)': sea surface is horizontal again; bold arrows pointing right indicate 'Maximum flood current'. Basin length L and uniform depth h are dimensioned on panel (a).",
+   "title": "Figure 2.4. Quarter-wave standing oscillation in an open-ended coastal basin, showing the phase relationship between sea-surface elevation at the head and horizontal tidal currents through the mouth.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Now suppose the open ocean outside the mouth oscillates periodically at a forcing period T_f (for instance, the 12.42-hour M_2 period). If the basin's natural period T_{\\text{open}} is very different from T_f, the incoming tide and the basin's own sloshing fall quickly out of step and amplification remains modest. If, however, T_{\\text{open}} lies close to T_f, each new tidal pulse arriving at the mouth pushes the basin in phase with its free oscillation, just as carefully timed pushes build the arc of a playground swing. Energy accumulates over successive cycles until the rate of frictional dissipation matches the rate of energy supply from the ocean. This phenomenon is tidal resonance, and it is responsible for the largest tides on Earth.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-fundy-range"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "The most celebrated natural example of tidal resonance occurs along the Atlantic coast of eastern Canada. The Bay of Fundy, together with the deeper Gulf of Maine to which it is dynamically coupled, forms an elongated basin whose natural quarter-wave oscillation period lies close to the 12.42-hour semidiurnal tide. Because the Bay of Fundy is so close to resonance—reinforced locally by the gradual shoaling and narrowing of its upper arms—it reaches a tidal range of about 16 m at its head in Minas Basin during spring tides. Comparable, though slightly smaller, near-resonant amplifications occur in Ungava Bay in northern Quebec, the Bristol Channel and Severn Estuary in Britain, and the Gulf of St Malo along the Normandy–Brittany coast.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Problem: A rectangular coastal gulf open to the ocean has a length L = 290 km and a uniform water depth h = 70 m. Estimate its fundamental quarter-wave oscillation period and assess whether it is likely to resonate with the semidiurnal M_2 tide (12.42 h).\n\nSolution:\n1. Compute the shallow-water wave speed using Equation (2.1):\n   c = \\sqrt{gh} = \\sqrt{9.81 \\times 70} = \\sqrt{686.7} \\approx 26.2\\text{ m s}^{-1}.\n2. Convert the basin length to metres: L = 290 km = 2.90 \\times 10^5 m.\n3. Apply Equation (2.3) for an open-ended basin:\n   T_{\\text{open}} = \\frac{4L}{c} = \\frac{4 \\times 2.90 \\times 10^5}{26.2} \\approx 44,275\\text{ s}.\n4. Convert seconds to hours:\n   T_{\\text{open}} = \\frac{44,275}{3600} \\approx 12.3\\text{ hours}.\n\nInterpretation: A natural period of 12.3 hours sits within 1% of the 12.42-hour M_2 forcing period, placing this idealised gulf very close to semidiurnal resonance. In practice, real gulfs neither have flat floors nor vertical walls: tapering coastlines shift the effective nodal line slightly seaward of the geometric mouth (the 'end correction'), while sloping bathymetry requires integrating 1/\\sqrt{gh(x)} along the basin rather than using a single mean depth. Nevertheless, Equation (2.3) gives a reliable first-order diagnosis of resonant potential.",
+   "title": "Worked Example 2.1: Natural Period of an Idealised Coastal Gulf",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, resonance never produces infinite tidal amplitudes, even if T_{\\text{open}} matches T_f exactly. Two damping mechanisms cap the growth. First, bottom friction scales roughly with the square of the current speed; as tidal range rises, faster currents through the shallow basin dissipate energy far more rapidly. Second, a resonant gulf radiates wave energy back out through its mouth into the open ocean, a process called radiation damping. Moreover, when friction is strong, the reflected wave returning from the head is weaker than the incoming wave; the resulting tide is therefore neither a pure progressive wave nor a pure standing wave, but a mixed wave in which maximum currents occur neither at high water nor precisely at mid-tide, and the nodal line blurs into a zone of reduced but non-zero range.",
+   "title": "In practice: why resonant tides remain finite and standing waves are rarely pure",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.4 The Coriolis Effect and Kelvin Waves",
+   "title": "subheading",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Up to this point we have treated tidal waves in channels and basins as if they moved on a non-rotating planet. That simplification works passably for narrow estuaries only a few kilometres wide, where water cannot move laterally across the channel. Once a marginal sea, continental shelf or ocean basin spans tens to thousands of kilometres, however, Earth's rotation exerts a decisive control on tidal propagation through the Coriolis effect. Because we observe oceanic currents from a frame of reference rotating with the Earth, any freely moving parcel of water experiences an apparent horizontal acceleration acting perpendicular to its velocity: to the right of the direction of motion in the Northern Hemisphere and to the left in the Southern Hemisphere. The strength of this Coriolis acceleration is proportional to the current speed u and to the Coriolis parameter f:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "f = 2\\Omega \\sin\\phi",
+   "title": "(2.4)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "where \\Omega = 7.292 \\times 10^{-5}\\text{ rad s}^{-1} is the Earth's sidereal angular rotation rate and \\phi is latitude (positive north of the equator, negative south). At the equator f vanishes; at latitude 45° N, f \\approx 1.03 \\times 10^{-4}\\text{ s}^{-1}. Comparing f with the angular frequency of a semidiurnal tide (\\omega = 2\\pi / 44,712\\text{ s} \\approx 1.41 \\times 10^{-4}\\text{ rad s}^{-1}) immediately reveals why rotation cannot be neglected: over a single tidal cycle at mid- and high latitudes, the Coriolis term is of the very same order of magnitude as the local acceleration of the water. Tidal currents therefore do not simply slosh straight back and forth; over a tidal period they trace elliptical paths, and the sea surface tilts laterally to balance the Coriolis deflection.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Now consider what happens when a shallow-water tidal wave propagates along a straight coastline in a rotating ocean. Imagine water moving forward beneath the elevated wave crest. The Coriolis force deflects this moving water toward the coast, where the solid land boundary prevents any flow through the shoreline. Water therefore piles up against the coast, raising the sea surface next to the land until the resulting offshore-directed horizontal pressure-gradient force exactly balances the onshore Coriolis force—a state known as cross-shore geostrophic balance. Beneath the wave trough, where the tidal current reverses direction, the Coriolis force deflects water away from the coast, lowering the sea surface next to the land so that an onshore pressure gradient balances the offshore Coriolis force. Along the coast, with no solid wall blocking motion, the wave continues to travel freely as an ordinary shallow-water gravity wave at speed c = \\sqrt{gh}. This coastal-trapped, rotationally balanced gravity wave was first analysed by William Thomson (Lord Kelvin) in 1879 and is termed a Kelvin wave.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-kelvin-wave-coast"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "A striking consequence of cross-shore geostrophic balance is that a Kelvin wave can travel in only one direction along a given coastline. For the elevated wave crest to lean against the land rather than slope upward into the open sea—which would grow without bound offshore—the Coriolis force under the forward-flowing crest must push water toward the boundary. Because Coriolis deflection acts to the right of the flow north of the equator, in the Northern Hemisphere a Kelvin wave travels with the coast on its right. South of the equator, where Coriolis deflection reverses sense, the mirror-image balance constrains the wave to travel with the coast on its left. Along the eastern North Pacific margin, for example, the semidiurnal tide propagates northward from California toward Alaska with the North American coast on its right; along the Atlantic seaboard of North America, the corresponding tidal wave travels southward toward Florida.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Away from the shoreline, the amplitude of a Kelvin wave decays exponentially with offshore distance y:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\\eta(y) = \\eta_0 \\exp\\!\\left(-\\frac{y}{R}\\right)",
+   "title": "(2.5)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "where \\eta_0 is the tidal amplitude directly at the coast and R is the barotropic Rossby radius of deformation, defined by:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "R = \\frac{\\sqrt{gh}}{|f|}",
+   "title": "(2.6)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Rossby radius R sets the horizontal length scale over which rotation becomes as important as gravity (Figure 2.5). At a distance y = R from the coast, the Kelvin wave amplitude has fallen to 1/e (about 37%) of its coastal value. As Worked Example 2.2 illustrates, R is roughly two hundred kilometres on a mid-latitude continental shelf—comparable to the width of marginal seas such as the North Sea or the Irish Sea—and nearly two thousand kilometres in the abyssal ocean, comparable to the radius of entire ocean basins. In practice, this explains why tidal ranges are systematically larger along coastlines than in the interior of wide marginal seas, and why a narrow fjord only a few kilometres across (width \\ll R) barely feels the lateral tilting of a Kelvin wave.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A clean two-dimensional cross-shore section perpendicular to a vertical coastal boundary on the right, showing the sea-surface elevation profile of a Kelvin wave crest as a function of offshore distance y measured leftward from the shoreline (y = 0). The blue water surface rises smoothly toward the coast along an exponential curve labelled 'η(y) = η₀ exp(−y/R)', reaching height 'η₀' at the shoreline and '0.37 η₀' at a marked dashed vertical line at distance 'y = R (Rossby radius)'. Two equal and opposite horizontal force arrows above the sloping water surface show 'Pressure-gradient force (offshore)' pointing left and 'Coriolis force (onshore)' pointing right, labelled together 'Cross-shore geostrophic balance'. Water depth h and mean sea level (dashed horizontal line) are indicated.",
+   "title": "Figure 2.5. Cross-shore profile of a Kelvin wave crest showing exponential offshore decay of tidal amplitude over the Rossby radius of deformation R and the geostrophic balance between pressure-gradient and Coriolis forces.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Problem: Calculate the barotropic Rossby radius of deformation R at latitude \\phi = 45^\\circ\\text{ N} for (a) a continental shelf sea of depth h = 50 m, and (b) the deep ocean of depth h = 4000 m.\n\nSolution:\n1. Evaluate the Coriolis parameter from Equation (2.4):\n   f = 2\\Omega \\sin 45^\\circ = 2 \\times (7.292 \\times 10^{-5}\\text{ rad s}^{-1}) \\times 0.7071 \\approx 1.031 \\times 10^{-4}\\text{ s}^{-1}.\n2. For the continental shelf (h = 50 m):\n   c = \\sqrt{9.81 \\times 50} = \\sqrt{490.5} \\approx 22.15\\text{ m s}^{-1},\n   R = \\frac{c}{f} = \\frac{22.15}{1.031 \\times 10^{-4}} \\approx 2.15 \\times 10^5\\text{ m} = 215\\text{ km}.\n3. For the deep ocean (h = 4000 m):\n   c = \\sqrt{9.81 \\times 4000} \\approx 198.1\\text{ m s}^{-1},\n   R = \\frac{c}{f} = \\frac{198.1}{1.031 \\times 10^{-4}} \\approx 1.92 \\times 10^6\\text{ m} = 1920\\text{ km}.\n\nInterpretation: On a shallow mid-latitude shelf, tidal energy is trapped within a coastal band a couple of hundred kilometres wide; in the abyssal ocean, the trapping scale spans nearly two thousand kilometres—broad enough to reach across much of the North Atlantic. In practice, where a shelf drops sharply down the continental slope into deep water, the wave speed and Rossby radius change abruptly, generating hybrid shelf-trapped waves that bridge these two regimes.",
+   "title": "Worked Example 2.2: Rossby Radius on a Shelf versus the Deep Ocean",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Consider now a semi-enclosed sea or ocean basin whose width is comparable to the Rossby radius of deformation. When a Kelvin wave enters along one margin, reaches the closed head of the basin, reflects, and travels back out along the opposite margin, the superposition of the incoming and outgoing waves across the rotating basin produces a distinctive two-dimensional distribution of tidal height and timing (see Figure 2.6).",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-fig-amphidrome-labels"
+   ],
+   "items": [
+    "Amphidromic system",
+    "A (zero range)",
+    "Co-tidal lines (1 h intervals)",
+    "Co-range circles",
+    "Anticlockwise progression",
+    "0 h",
+    "1 h",
+    "2 h",
+    "3 h",
+    "4 h",
+    "5 h",
+    "6 h",
+    "7 h",
+    "8 h",
+    "9 h",
+    "10 h",
+    "11 h",
+    "0.5 m",
+    "1.0 m",
+    "1.5 m"
+   ],
+   "rows": [],
+   "text": "A clear, crisp plan-view tidal chart of an idealised circular ocean basin, designed so that every concept is conveyed solely by its printed labels. At the exact centre of the basin is a prominent dot labelled 'A (zero range)'. Twelve solid radial straight lines (the co-tidal lines) radiate outward from A at exact 30-degree intervals and are labelled near their outer ends in anticlockwise order: '0 h' at 12 o'clock (top), '1 h' at 11 o'clock, '2 h' at 10 o'clock, '3 h' at 9 o'clock, '4 h' at 8 o'clock, '5 h' at 7 o'clock, '6 h' at 6 o'clock, '7 h' at 5 o'clock, '8 h' at 4 o'clock, '9 h' at 3 o'clock, '10 h' at 2 o'clock, and '11 h' at 1 o'clock. Outside the outermost ring, a bold curved arrow pointing anticlockwise carries the label 'Anticlockwise progression'. Three concentric dashed circles (the co-range circles) centred on A intersect the radial lines and are labelled cleanly along one clear sector from innermost to outermost: '0.5 m', '1.0 m', and '1.5 m'. At the top inside the frame is the title label 'Amphidromic system'; in the lower-right corner inside the frame, a compact two-line legend shows a short solid line labelled 'Co-tidal lines (1 h intervals)' and a short dashed line labelled 'Co-range circles'.",
+   "title": "Figure 2.6. Schematic tidal chart of an idealised rotating basin.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, real ocean basins depart considerably from such clean textbook geometry. Irregular coastlines, island arcs, mid-ocean ridges and wide continental shelves scatter tidal energy and distort phase contours, while bottom friction breaks the symmetry between incoming and outgoing waves so that one margin of a marginal sea often experiences noticeably larger ranges than the opposite margin. A well-known example is the English Channel, where frictional attenuation of the reflected wave leaves tidal ranges along the French coast roughly twice as large as those directly across the water on the southern coast of England. Until the late twentieth century, mapping ocean tides away from coastlines relied on sparse island gauges and bottom-pressure recorders; since the launch of precision radar altimeters such as TOPEX/Poseidon and its Jason successors, global hydrodynamic models constrained by satellite altimetry have mapped deep-ocean tidal elevations to within a couple of centimetres. Table 2.4 draws together the principal contrasts between the equilibrium framework of Chapter 1 and the dynamic basin-scale picture developed here.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Property",
+     "Equilibrium tide (Chapter 1)",
+     "Real dynamic tide (Chapter 2)"
+    ],
+    [
+     "Ocean geometry",
+     "Continuous global ocean of uniform depth; no continents",
+     "Discrete basins bounded by continents, shelves, ridges and irregular coasts"
+    ],
+    [
+     "Wave propagation",
+     "Instantaneous adjustment to astronomical potential",
+     "Finite shallow-water wave speed c = sqrt(gh), lagging behind equatorial forcing"
+    ],
+    [
+     "Typical tidal range",
+     "~0.54 m lunar, ~0.25 m solar at the equator",
+     "From < 0.1 m in sheltered seas to > 10 m in resonant gulfs and converging estuaries"
+    ],
+    [
+     "Timing of high water",
+     "Directly aligned with local lunar meridian transit",
+     "Shifted by basin inertia, shelf travel time and friction (variable lunitidal interval)"
+    ],
+    [
+     "Role of Earth's rotation",
+     "Supplies only the periodic sweep of the astronomical potential",
+     "Generates Coriolis deflection, cross-shore geostrophic balance and coastal Kelvin waves"
+    ],
+    [
+     "Energy dissipation",
+     "Assumed zero (frictionless fluid)",
+     "Substantial bottom friction on shelves and internal-tide generation over rough abyssal topography"
+    ]
+   ],
+   "text": "Comparison of the idealised equilibrium model with the main physical controls operating in real ocean basins.",
+   "title": "Table 2.4. Summary contrast between equilibrium tidal theory and real tides in ocean basins.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.5 Estimating Intermediate Tide Heights: The Rule of Twelfths",
+   "title": "subheading",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Having explored the basin-scale physics that determines the tidal regime, phase and range at any coastline, we conclude with a practical calculation that coastal scientists, surveyors and mariners encounter every day. Standard tide tables normally print only the times and heights of high water and low water for each tide. Yet fieldwork on an intertidal flat, passage planning across a shallow harbour bar, or checking a coastal flood defence almost always demands an estimate of the water level at some intermediate hour between those extremes. When full harmonic predictions or port-specific tidal curves are not immediately to hand, a simple mental approximation known as the rule of twelfths provides a remarkably accurate estimate for semidiurnal coasts.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To understand why the rule works—and equally important, when it does not—consider a pure semidiurnal tide whose rising half-cycle from low water (height h_{\\text{LW}} at t = 0) to high water (height h_{\\text{HW}} at t = 6\\text{ h}) lasts approximately six hours and follows a smooth cosine curve. Writing the tidal range as R_t = h_{\\text{HW}} - h_{\\text{LW}}, the sea-surface height at any elapsed time t (in hours after low water) is given by:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "h(t) = h_{\\text{LW}} + \\frac{R_t}{2}\\!\\left(1 - \\cos\\frac{\\pi t}{6}\\right)",
+   "title": "(2.7)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Evaluating Equation (2.7) at each whole hour reveals the characteristic rhythm of a sinusoidal tide: the water level changes slowly near slack low water, accelerates through the middle of the rising tide when the cosine curve is steepest, and slows again as it approaches high water. Specifically, the exact cumulative fractions of the range reached at hours 1, 2, 3, 4, 5 and 6 are 0.067, 0.250, 0.500, 0.750, 0.933 and 1.000. Replacing the awkward irrational values at hours 1 and 5 with nearby twelfths produces a simple integer sequence that is exact at hours 2, 3, 4 and 6 and deviates by less than 1.7% of the tidal range at hours 1 and 5.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-rule-of-twelfths"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "This integer approximation is the rule of twelfths: over the six hours between low and high water, the tide rises 1, 2, 3, 3, 2 and 1 twelfths of the range in successive hours. On a symmetrical six-hour falling tide from high water back to low water, the water level drops in the identical hourly proportions. Because the increments sum to twelve twelfths, dividing the total tidal range by twelve gives a single basic unit that can be multiplied mentally to find the approximate rise or fall for any whole hour after slack water (Figure 2.7).",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A clean graph plotting fraction of tidal range (vertical axis, 0 to 1, marked in quarters and twelfths) against elapsed time after low water (horizontal axis, 0 to 6 hours, marked 'Low water' at 0 h and 'High water' at 6 h). A smooth dark blue solid curve shows the exact half-cycle cosine curve from Equation (2.7), labelled 'Exact cosine curve'. Six shaded light-grey vertical step columns or piecewise linear chord segments overlay the curve for each successive hour, labelled 'Hourly approximation', demonstrating visually that the approximation coincides exactly with the cosine curve at 0, 2, 3, 4 and 6 hours and departs by only a sliver at 1 and 5 hours.",
+   "title": "Figure 2.7. Comparison of a symmetrical six-hour cosine tidal curve with the hourly piecewise approximation used in the rule of twelfths.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Problem: A coastal tide table for a semidiurnal harbour lists low water at 07:00 with a height of 0.8 m above chart datum, followed by high water at 13:00 with a height of 5.6 m above chart datum. A survey launch requires a water depth of at least 3.5 m to cross a harbour sill whose charted drying height is 0.5 m above chart datum (meaning the tide must reach at least 4.0 m above chart datum). Estimate the tide height at 09:00 and at 11:00, and state whether the launch can safely cross at 11:00.\n\nSolution:\n1. Check the duration of the rising tide: 13:00 − 07:00 = 6 hours, which fits the six-hour assumption.\n2. Calculate the tidal range and one-twelfth unit:\n   R_t = 5.6 - 0.8 = 4.8\\text{ m},\n   \\frac{R_t}{12} = \\frac{4.8}{12} = 0.4\\text{ m}.\n3. At 09:00 (2 hours after low water), the cumulative rise is three twelfths of the range:\n   \\text{Rise} = 3 \\times 0.4 = 1.2\\text{ m},\n   h(09{:}00) = 0.8 + 1.2 = 2.0\\text{ m above chart datum}.\n4. At 11:00 (4 hours after low water), the cumulative rise is nine twelfths of the range:\n   \\text{Rise} = 9 \\times 0.4 = 3.6\\text{ m},\n   h(11{:}00) = 0.8 + 3.6 = 4.4\\text{ m above chart datum}.\n\nInterpretation: At 11:00 the estimated tide height of 4.4 m exceeds the required 4.0 m by 0.4 m, giving an estimated water depth of 3.9 m over the sill. In practice, a prudent surveyor would still verify local atmospheric pressure and wind set-up before relying on a 0.4 m safety margin.",
+   "title": "Worked Example 2.3: Estimating Tide Height over a Harbour Sill",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In practice, the rule of twelfths must be used with clear awareness of its limitations. It rests on three assumptions: the tide is predominantly semidiurnal, the rise or fall lasts close to six hours with a symmetrical sinusoidal shape, and meteorological effects are minor. Where the tidal regime is diurnal or strongly mixed, successive intervals between high and low water may last anywhere from four to fourteen hours, rendering a six-hour template useless. Even on semidiurnal coasts, shallow-water overtides in narrow estuaries frequently distort the curve into a rapid flood lasting four hours and a drawn-out ebb lasting eight hours—or, at certain locations with strong quarter-diurnal constituents such as Southampton Water on the English Channel, produce a prolonged stand or double high water. Finally, weather modifies real sea level continuously: a drop of 10 hPa in atmospheric pressure raises sea level by roughly 0.10 m through the inverse barometer effect, and strong onshore or offshore winds over a shallow shelf can add or subtract more than a metre of storm surge. For safety-critical navigation or coastal engineering design, published port tidal curves, real-time tide gauges and full harmonic models must always take precedence over the rule of twelfths.",
+   "title": "In practice: when the rule of twelfths fails",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Summary",
+   "title": "subheading",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The main ideas developed in this chapter may be summarised as follows:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Real ocean tides behave everywhere as shallow-water gravity waves whose free speed c = sqrt(gh) is too slow to keep pace with the westward astronomical forcing at low and middle latitudes; continental barriers, inertia and shelf friction therefore break the equilibrium bulge into distinct basin-scale oscillations.",
+    "Harmonic analysis decomposes any tide-gauge record into sinusoidal astronomical constituents of fixed period, supplemented in shallow coastal waters by nonlinear overtides. The relative balance between diurnal and semidiurnal constituents defines a station's tidal regime via the form factor, while the vertical tidal range places a coastline within the Hayes classification.",
+    "As ocean tides cross continental shelves and enter tapering gulfs or estuaries, shoaling and lateral convergence amplify the tidal range (Green's law) until bottom friction dominates upstream.",
+    "Reflection at the head of an open-ended gulf creates a standing oscillation with a natural quarter-wave period T = 4L / sqrt(gh). When this natural period lies close to the period of a major tidal constituent, resonance amplifies the tidal range dramatically until balanced by bottom friction and radiation damping.",
+    "At basin and shelf scales, Earth's rotation deflects tidal currents through the Coriolis effect, producing coastal-trapped Kelvin waves whose cross-shore sea-surface slope stands in geostrophic balance and whose amplitude decays exponentially offshore over the barotropic Rossby radius R = sqrt(gh) / |f|.",
+    "For symmetrical semidiurnal tides lasting roughly six hours between slack waters, the cosine shape of the tidal curve allows intermediate sea levels to be estimated rapidly using the rule of twelfths, provided due allowance is made for shallow-water distortion, mixed regimes and meteorological surges."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  }
+ ]
+}

@@ -1,0 +1,468 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Conversions and Index",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A Note on Kitchen Measures",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Every recipe in this book was developed on a battered set of digital scales, working in grams, millilitres and degrees Celsius. Weighing feels quieter and truer to me than dipping a cup into a bag of flour: a cup packed after a damp autumn walk holds far more than one scooped lightly on a dry morning. Even so, many treasured family clippings come from American kitchens, and plenty of readers cook with inherited cup sets or Fahrenheit dials. The tables below translate the measures I reach for most often, rounded sensibly so you can cook by instinct rather than arithmetic.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Throughout this book, spoon measures are level unless stated otherwise: a metric teaspoon holds 5 ml and a tablespoon 15 ml (note that Australian tablespoons hold 20 ml). For baking, a 20 cm round tin stands in for 8 inches, a 23 cm tin for 9 inches, and a 900 g loaf tin for a 2 lb loaf. Fan-assisted ovens circulate heat briskly, so drop the conventional temperature by 20°C and check cakes five minutes early; every oven has its own warm corner.",
+   "title": "Spoons, Tins and Fan Ovens",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Dry and Pantry Ingredients: US Cups to Grams",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "cookbook-cup-flour-125"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Ingredient",
+     "1/4 US cup",
+     "1/3 US cup",
+     "1/2 US cup",
+     "1 US cup"
+    ],
+    [
+     "Plain flour (all-purpose)",
+     "30 g",
+     "40 g",
+     "65 g",
+     "125 g"
+    ],
+    [
+     "Self-raising flour",
+     "30 g",
+     "40 g",
+     "65 g",
+     "125 g"
+    ],
+    [
+     "Wholemeal flour",
+     "35 g",
+     "45 g",
+     "70 g",
+     "135 g"
+    ],
+    [
+     "Ground almonds",
+     "25 g",
+     "35 g",
+     "50 g",
+     "100 g"
+    ],
+    [
+     "Caster or granulated sugar",
+     "50 g",
+     "65 g",
+     "100 g",
+     "200 g"
+    ],
+    [
+     "Soft brown sugar (packed)",
+     "55 g",
+     "70 g",
+     "110 g",
+     "220 g"
+    ],
+    [
+     "Icing sugar (unsifted)",
+     "30 g",
+     "40 g",
+     "60 g",
+     "120 g"
+    ],
+    [
+     "Rolled oats",
+     "25 g",
+     "30 g",
+     "45 g",
+     "90 g"
+    ],
+    [
+     "Long-grain or risotto rice",
+     "50 g",
+     "65 g",
+     "100 g",
+     "200 g"
+    ],
+    [
+     "Dried lentils (red or green)",
+     "50 g",
+     "65 g",
+     "95 g",
+     "190 g"
+    ],
+    [
+     "Unsalted butter",
+     "55 g",
+     "75 g",
+     "115 g",
+     "225 g"
+    ],
+    [
+     "Honey, treacle or maple syrup",
+     "85 g",
+     "115 g",
+     "170 g",
+     "340 g"
+    ]
+   ],
+   "text": "Weights are rounded to the nearest 5 g. Spoon flour loosely into the cup and level with the back of a knife; press brown sugar down firmly.",
+   "title": "US Cups to Metric Weights for Pantry Staples",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Liquids and Small Measures",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "US Measure",
+     "Metric",
+     "UK Imperial (approx.)"
+    ],
+    [
+     "1 teaspoon",
+     "5 ml",
+     "—"
+    ],
+    [
+     "1 tablespoon",
+     "15 ml",
+     "1/2 fl oz"
+    ],
+    [
+     "1/4 cup",
+     "60 ml",
+     "2 fl oz"
+    ],
+    [
+     "1/3 cup",
+     "80 ml",
+     "2 3/4 fl oz"
+    ],
+    [
+     "1/2 cup",
+     "120 ml",
+     "4 fl oz"
+    ],
+    [
+     "3/4 cup",
+     "180 ml",
+     "6 fl oz"
+    ],
+    [
+     "1 cup",
+     "240 ml",
+     "8 1/2 fl oz"
+    ],
+    [
+     "1 US pint (2 cups)",
+     "475 ml",
+     "16 1/2 fl oz"
+    ]
+   ],
+   "text": "A UK pint holds 568 ml, notably larger than a US pint. Stick to millilitres for custards, stocks and syrups rather than mixing imperial systems.",
+   "title": "Liquid Volumes: US Measures, Millilitres and UK Imperial",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Oven Temperatures",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "cookbook-gas-mark-4"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Conventional",
+     "Fan",
+     "Fahrenheit",
+     "Gas Mark",
+     "Oven Feel"
+    ],
+    [
+     "120°C",
+     "100°C",
+     "250°F",
+     "1/2",
+     "Very cool (meringues)"
+    ],
+    [
+     "140°C",
+     "120°C",
+     "275°F",
+     "1",
+     "Cool (slow braises)"
+    ],
+    [
+     "150°C",
+     "130°C",
+     "300°F",
+     "2",
+     "Low (custards, fruit cakes)"
+    ],
+    [
+     "160°C",
+     "140°C",
+     "325°F",
+     "3",
+     "Warm to moderate"
+    ],
+    [
+     "180°C",
+     "160°C",
+     "350°F",
+     "4",
+     "Moderate (cakes, tarts, roasts)"
+    ],
+    [
+     "190°C",
+     "170°C",
+     "375°F",
+     "5",
+     "Moderately hot"
+    ],
+    [
+     "200°C",
+     "180°C",
+     "400°F",
+     "6",
+     "Hot (pastry, roasted roots)"
+    ],
+    [
+     "220°C",
+     "200°C",
+     "425°F",
+     "7",
+     "Very hot (crisp skins)"
+    ],
+    [
+     "240°C",
+     "220°C",
+     "475°F",
+     "9",
+     "Extremely hot (flatbreads)"
+    ]
+   ],
+   "text": "Oven dials wander with age; an inexpensive hanging oven thermometer on the middle shelf saves many a scorched edge.",
+   "title": "Oven Equivalents: Celsius, Fan, Fahrenheit and Gas Mark",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [
+    "100 g",
+    "50 g",
+    "20 g",
+    "250 ml"
+   ],
+   "rows": [],
+   "text": "Loose watercolour vignette on textured cream paper showing three tarnished brass metric weights arranged beside a fluted glass measuring jug, an olive-wood spoon and a freshly snipped sprig of rosemary, painted in warm ochre, sage and slate washes with soft bleeding edges.",
+   "title": "Brass gram weights, a fluted glass jug and a sprig of rosemary",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Index",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Recipes are indexed by title and by main ingredient. Labels in brackets point to the colour-tabbed sections: Pantry (Introduction and Pantry), Soups (Soups and Stews), Veg (Vegetables and Salads), Mains (Weeknight Mains), Puddings, and Conversions.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A – C",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "almonds: cauliflower with saffron and flaked almonds [Veg]; toasted almond and plum frangipane tart [Puddings]",
+    "anchovies: green herb salsa verde [Pantry]; roasted sweetheart cabbage with anchovy butter [Veg]",
+    "apples: blackberry and apple oat crumble [Puddings]; fennel, celery and green apple slaw [Veg]",
+    "apricots: braised lamb shoulder with dried apricots and cinnamon [Soups]",
+    "artichokes: braised baby artichokes with lemon and parsley [Veg]",
+    "aubergines: charred aubergine and ricotta galette [Mains]; roasted aubergine with pomegranate molasses and tahini [Veg]",
+    "beans: blistered green beans with pickled shallots [Veg]; smoky butter bean and chorizo stew [Soups]",
+    "beetroot: roasted beetroot with blood orange and dill [Veg]",
+    "blood oranges: blood orange and olive oil cake [Puddings]; roasted beetroot with blood orange and dill [Veg]",
+    "butter: browned butter and sage gnocchi [Mains]; pan-roasted sea bream with caper butter [Mains]",
+    "cakes: blood orange and olive oil cake [Puddings]; fig and cardamom upside-down cake [Puddings]",
+    "carrots: golden squash, carrot and ginger soup [Soups]; spiced carrot and coriander salad [Veg]",
+    "cheese: charred courgettes with whipped goat's cheese and mint [Veg]; ricotta and spinach baked shells [Mains]",
+    "chicken: golden roast chicken stock [Pantry]; lemon and thyme roast chicken thighs [Mains]",
+    "chickpeas: saffron chickpea and spinach stew [Soups]",
+    "chocolate: dark chocolate and espresso torte [Puddings]",
+    "conversions: cups to grams [Conversions]; liquid volumes [Conversions]; oven temperatures and gas marks [Conversions]",
+    "courgettes: charred courgettes with whipped goat's cheese and mint [Veg]"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "D – G",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "duck: crispy-skinned duck legs with sour cherries [Mains]",
+    "equipment: kitchen scales [Pantry]; baking tin sizes [Conversions]",
+    "fan ovens: adjusting temperatures [Conversions]",
+    "fennel: charred tomato and fennel soup [Soups]; fennel, celery and green apple slaw [Veg]",
+    "figs: fig and cardamom upside-down cake [Puddings]",
+    "fish: baked cod on saffron potatoes [Mains]; herb-crusted salmon traybake [Mains]; seared mackerel with gooseberry relish [Mains]",
+    "flour: storing flours [Pantry]; cup-to-gram weights [Conversions]",
+    "garlic: slow-roasted garlic in olive oil [Pantry]",
+    "gas marks: oven conversion table [Conversions]",
+    "ginger: golden squash, carrot and ginger soup [Soups]; treacle and ginger steamed sponge [Puddings]"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "H – M",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "hazelnuts: buttered leeks with toasted hazelnuts [Veg]",
+    "herbs: keeping soft herbs crisp [Pantry]; green herb salsa verde [Pantry]",
+    "honey: burnt honey panna cotta [Puddings]; honey-mustard glazed sausages with quince [Mains]",
+    "lamb: braised lamb shoulder with dried apricots and cinnamon [Soups]",
+    "leeks: buttered leeks with toasted hazelnuts [Veg]; white wine and leek broth with pearl barley [Soups]",
+    "lemons: lemon verbena posset [Puddings]; preserved lemons [Pantry]",
+    "lentils: green lentil and roasted squash warm salad [Veg]; spiced red lentil and coconut dhal [Mains]",
+    "mushrooms: mushroom, tarragon and sherry tagliatelle [Mains]"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "N – R",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "oats: blackberry and apple oat crumble [Puddings]",
+    "olive oil: blood orange and olive oil cake [Puddings]; cooking and finishing oils [Pantry]",
+    "oven temperatures: Celsius, fan, Fahrenheit and gas mark equivalents [Conversions]",
+    "pantry: seasonal pantry by hue [Pantry]; storing nuts and flours [Pantry]",
+    "pasta: mushroom, tarragon and sherry tagliatelle [Mains]; ricotta and spinach baked shells [Mains]",
+    "peaches: baked peaches with amaretti crumbs [Puddings]",
+    "pears: bitter leaf salad with walnuts and pear [Veg]; poached pears in spiced red wine [Puddings]",
+    "pork: cider-braised pork shoulder with sage [Soups]; honey-mustard glazed sausages with quince [Mains]",
+    "potatoes: baked cod on saffron potatoes [Mains]; crispy crushed new potatoes with rosemary salt [Veg]",
+    "rhubarb: rhubarb and rosewater fool [Puddings]"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "S – Z",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "saffron: baked cod on saffron potatoes [Mains]; saffron chickpea and spinach stew [Soups]",
+    "sage: browned butter and sage gnocchi [Mains]; cider-braised pork shoulder with sage [Soups]",
+    "salads: bitter leaf salad with walnuts and pear [Veg]; heirloom tomato panzanella [Veg]",
+    "salt: flaky sea salt versus fine salt [Pantry]; rosemary salt [Veg]",
+    "soups: charred tomato and fennel soup [Soups]; white wine and leek broth with pearl barley [Soups]",
+    "stews: cavolo nero and cannellini ribollita [Soups]; smoky butter bean and chorizo stew [Soups]",
+    "stocks: golden roast chicken stock [Pantry]; vegetable stock base [Pantry]",
+    "tomatoes: charred tomato and fennel soup [Soups]; heirloom tomato panzanella [Veg]",
+    "vinaigrette: quick dressing ratios [Pantry]",
+    "walnuts: bitter leaf salad with walnuts and pear [Veg]",
+    "wine: poached pears in spiced red wine [Puddings]; white wine and leek broth with pearl barley [Soups]"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Saltcoil Coast (Regional)",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [
+    "maps-gullwrack-hollowmere-14mi"
+   ],
+   "items": [
+    "THE SALTCOIL COAST",
+    "Gullwrack",
+    "Gullwrack Harbour",
+    "Hollowmere",
+    "Hollowmere Fen",
+    "14 mi",
+    "The Lychgate Crypts",
+    "Brinehook Head",
+    "Oarlock Reach",
+    "Silt-Wash Flats",
+    "Drownbell Sluice",
+    "Shivering Spit",
+    "Sedge-Tooth Shoals",
+    "Kettle-Rock Light",
+    "The Grey Eddy",
+    "Ternbarrow Down",
+    "Cairn of the Three Oars",
+    "Whelkford Saltings",
+    "Mire-End Causeway",
+    "Low-Water Mark (Spring)",
+    "N",
+    "3 fm",
+    "7 fm",
+    "11 fm"
+   ],
+   "rows": [],
+   "text": "Hand-inked regional cartographic map in warm iron-gall sepia and muted slate wash on cream rag paper, oriented with north at the top. A crooked coastline runs from the cliffs of Brinehook Head in the southwest around Oarlock Reach and Gullwrack Harbour in the west, then sweeps northeast past Silt-Wash Flats, Drownbell Sluice, and the reed-tufted expanse of Hollowmere Fen. Inland to the north, fine slope hachures depict the chalk ridge of Ternbarrow Down, with a small gabled-arch icon marking The Lychgate Crypts in a wooded hollow. A clearly inked dotted road traces the low coastal shingle and causeway from Gullwrack to Hollowmere, with the hand-lettered label '14 mi' printed neatly beside the midpoint of the dotted line. A heavier double-line lane climbs inland behind the hills as a high-ground bypass. Offshore, fine stippling marks Sedge-Tooth Shoals and Shivering Spit, upright numerals show fathom soundings, a tiny flame-topped tower denotes Kettle-Rock Light beside the concentric swirls of The Grey Eddy, and an ornate compass rose and scale bar anchor the margins.",
+   "title": "The coastal road is impassable in spring tides.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Drawn from autumn transit sights taken between Brinehook Head and the outer fen dikes, this regional sheet joins the local harbour, marsh, and crypt surveys onto a single coastal expanse. Tracks across the chalk spine of Ternbarrow Down hold firm through winter rain, whereas every shore track below the wrack-line shifts after equinoctial gales. Soundings offshore are reduced to mean low water; stippled banks uncover fully only during the lowest ebbs.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Key to Inked Symbols",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Dotted line — Unmetalled coastal road or tidal causeway; consult local tide tables before setting out.",
+    "Double solid line — Raised chalk lane passable to iron-tyred carts in wet weather.",
+    "Horizontal reed tufts — Brackish fen and quaking peat; footing fails off staked planks.",
+    "Fine stipple with dashed rim — Sandbars, shingle spits, and mudflats dry at low water.",
+    "Gabled arch — Ruined stonework, barrow threshold, or subterranean vault.",
+    "Flame-topped tower — Coastal coal beacon maintained by harbour cess.",
+    "Upright sea numerals — Depth soundings in fathoms over shingle, shell, or chalk."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Coastal Sea-Marks & Tide Hazards",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Location",
+     "Bearing & Approach",
+     "Bottom & Depth",
+     "Cartographer's Remark"
+    ],
+    [
+     "Gullwrack Outer Bar",
+     "Hold Cairn of the Three Oars in line with harbour bell-cote",
+     "Coarse shingle; 3 fm",
+     "Groundswell breaks sharply in southwest gales; pilot skiff waits inside the mole."
+    ],
+    [
+     "Sedge-Tooth Shoals",
+     "Give Brinehook Head a wide berth to east-northeast",
+     "Chalk ribs; 1 to 2 fm",
+     "Unmarked ledges foul keels on a falling tide; watch for dark kelp slicks."
+    ],
+    [
+     "Kettle-Rock Light",
+     "Clear of sea-fret from outer anchorage",
+     "Steep basalt; 11 fm north",
+     "Coal brazier lit dusk to dawn; The Grey Eddy drags hard across its eastern lee."
+    ],
+    [
+     "Shivering Spit",
+     "Cross only on slack flood",
+     "Shifting gravel; dries 4 ft",
+     "Reshapes after every gale; brine-spindles nest along the dry crest after nightfall."
+    ],
+    [
+     "Drownbell Sluice",
+     "Enter by staked creek channel at half-flood",
+     "Soft silt; 2 fm in cut",
+     "Oak tide-gates latch shut against spring surges; shallow flat-bottom boats only."
+    ]
+   ],
+   "text": "Bearings are magnetic as observed in autumn; reckon four degrees west for true north.",
+   "title": "Principal Anchorages, Shoals, and Shore Approaches",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Three hours before peak spring flood, brackish tidewater creeps over the shingle verge of Silt-Wash Flats and hides the sinkholes beside the guide-stakes. Carters bound between Gullwrack and Hollowmere either wait out the turn at Whelkford Saltings or haul inland over Ternbarrow Down, taking care not to camp below the Lychgate ridge once night mist settles off the hollows.",
+   "title": "Surveyor's Margin Note: Spring Surges",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Offshore soundings across Oarlock Reach and Kettle-Rock were plumbed from a hired six-oar pilot cutter during calm neaps; inland hachures along Ternbarrow Down were paced by surveyor's wheel and pocket compass.",
+   "title": "",
+   "type": "footnote"
+  }
+ ]
+}

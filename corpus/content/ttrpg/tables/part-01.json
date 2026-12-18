@@ -1,0 +1,634 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Rumours (d20)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "WELCOME BACK to ROLL ME, SAILOR, issue three, made on the library photocopier at 4 in the morning while the librarian wasn't looking. Toner is smudged. Deal with it. This one's got rumours, taverns, weather and names for the folk you meet when you're drunk and holding a cutlass. Roll a d20 whenever your players corner a barmaid, a dock rat or a fella who \"knows things.\" Every rumour is half true. Which half? That's your job, not mine.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Tip: don't read them out flat. Whisper. Lean over the table. Spit a bit. Gossip is a performance, and the louder the room, the better the lie lands.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Rumours: roll d20, lean in close",
+   "text": "Run them straight, twist them, or make two of them secretly the same story. Scribble your own on the back page.",
+   "items": [],
+   "rows": [
+    [
+     "d20",
+     "Rumour"
+    ],
+    [
+     "1",
+     "The Brinewick lighthouse keeper hasn't been seen in a month, but the lamp still turns every night. Somebody's feeding it. Or something."
+    ],
+    [
+     "2",
+     "Old Marrow Tuck swears he sold his shadow to a pedlar for a barrel of pickled eels. Says he got the better deal."
+    ],
+    [
+     "3",
+     "There's a ship called the Patient Gull sitting at the bottom of Cutter's Bay with all her sails still set. You can see her on a flat calm day."
+    ],
+    [
+     "4",
+     "The harbour cats have stopped going near Pier Nine. Even the big mean orange one. Make of that what you will."
+    ],
+    [
+     "5",
+     "Somebody's buying up every scrap of red sailcloth in town. Nobody knows why. Everybody's got a theory. Mine involves a wedding."
+    ],
+    [
+     "6",
+     "Captain Ulla Verrick got her wooden leg from a sea-hag, and it grows barnacles when she lies. It's been real crusty lately."
+    ],
+    [
+     "7",
+     "The tide-bell at Gannet Rock rang three times last night and nobody was out there. Three means a drowning. Count your crew."
+    ],
+    [
+     "8",
+     "A crate of singing eggs fell off a cart on Tarry Row. Half the street's been humming the same tune since. It's catchy and awful."
+    ],
+    [
+     "9",
+     "The Salt Guild is paying double for anybody who'll sail a night run to the Thimble Isles, no questions, and no cargo checks."
+    ],
+    [
+     "10",
+     "There's a tooth the size of a rowing boat stuck in the mudflats past the east jetty. Folk are chipping bits off to sell as charms."
+    ],
+    [
+     "11",
+     "Pegg the net-mender can talk to crabs. She won't admit it, but ask her about the weather and watch how she looks at the gutter."
+    ],
+    [
+     "12",
+     "The new customs man takes bribes in cheese only. Good cheese. Smelly cheese. Aged cheese. Do not offer him the cheap stuff."
+    ],
+    [
+     "13",
+     "A drowned bell-ringer's ghost is haunting the fish market, ringing for his supper. He likes smoked herring. Don't ask how I know."
+    ],
+    [
+     "14",
+     "Syndic Fenn's been rowing out to pay the Sedge Widow."
+    ],
+    [
+     "15",
+     "Three sailors woke up with the same tattoo of a green door and none of them remember getting it. One of them says it opened."
+    ],
+    [
+     "16",
+     "The Lantern Market on the old whaling hulk runs only at the dead of low tide. Bring a coin with a hole in it, or they won't let you aboard."
+    ],
+    [
+     "17",
+     "Somebody's been filing the figureheads off the ships in dry dock. Just the noses. Every single one. Who does that?"
+    ],
+    [
+     "18",
+     "Big Hesper's rum is watered down. Not by the tavern, mind. By the barrels themselves. They sweat seawater from inside. Spooky and annoying."
+    ],
+    [
+     "19",
+     "The old gaol on Whelk Hill has a cell nobody's allowed to open. The key was thrown in the harbour in the year of the long frost."
+    ],
+    [
+     "20",
+     "A mermaid is running for harbour council and she's winning. Her main promise is lower docking fees. I'd vote for her, honestly."
+    ]
+   ],
+   "facts": [
+    "tables-rumour-syndic-widow"
+   ]
+  },
+  {
+   "type": "aside",
+   "title": "Doodle in the corner",
+   "text": "A little skull wearing a sailor hat, with a speech bubble that says \"don't believe a word, believe all of it.\" Underneath, in biro: GOSSIP IS FREE. LIES COST EXTRA.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Tavern Generator",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Every port needs a hundred pubs and you've got time to write maybe two. So here. Roll a d12 on the first column, then roll a d12 on the second, and smash the two words together. \"The\" goes in front. Don't argue. If it comes out weird, that's the whole point, the weirdest name is always the best pub.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Tavern names: roll one d12 for each column",
+   "text": "Roll twice, once per column. Doubles are allowed. If you roll the same number on both, the landlord thinks it's very funny.",
+   "items": [],
+   "rows": [
+    [
+     "d12",
+     "First word",
+     "Second word"
+    ],
+    [
+     "1",
+     "Rusty",
+     "Anchor"
+    ],
+    [
+     "2",
+     "Drowned",
+     "Kettle"
+    ],
+    [
+     "3",
+     "Leaky",
+     "Lamprey"
+    ],
+    [
+     "4",
+     "Sozzled",
+     "Heron"
+    ],
+    [
+     "5",
+     "Crooked",
+     "Barnacle"
+    ],
+    [
+     "6",
+     "Weeping",
+     "Cutlass"
+    ],
+    [
+     "7",
+     "Gilded",
+     "Mermaid"
+    ],
+    [
+     "8",
+     "Hungry",
+     "Lantern"
+    ],
+    [
+     "9",
+     "Wobbly",
+     "Gannet"
+    ],
+    [
+     "10",
+     "Silent",
+     "Bucket"
+    ],
+    [
+     "11",
+     "Mouldy",
+     "Compass"
+    ],
+    [
+     "12",
+     "Bloody",
+     "Biscuit"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Worked example, because somebody always asks. My mate Tamsin rolled a 7 on the first column and a 3 on the second. That gave us The Gilded Lamprey. Instantly I could see it: a narrow pub on the quay with gold paint peeling off a fish-shaped sign, a landlord who's far too proud of the sign, and a stew nobody can identify.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Worked example: The Gilded Lamprey",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "Column",
+     "Roll",
+     "Result"
+    ],
+    [
+     "First word",
+     "7",
+     "Gilded"
+    ],
+    [
+     "Second word",
+     "3",
+     "Lamprey"
+    ],
+    [
+     "Full name",
+     "",
+     "The Gilded Lamprey"
+    ]
+   ],
+   "facts": [
+    "tables-tavern-gilded-lamprey"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Now give it a feel. Roll a d12 on each table below. One tells you what the place is known for, and the other tells you what's wrong with it. Everywhere has something wrong with it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Known for / What's wrong: roll one d12 for each column",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "d12",
+     "Known for",
+     "What's wrong"
+    ],
+    [
+     "1",
+     "A very loud parrot",
+     "The floor is slightly tilted"
+    ],
+    [
+     "2",
+     "Eel pie, hot, daily",
+     "Half the stools are missing"
+    ],
+    [
+     "3",
+     "Arm wrestling every night",
+     "The roof leaks over the best table"
+    ],
+    [
+     "4",
+     "A fiddler with one string",
+     "Nobody has paid the bill since spring"
+    ],
+    [
+     "5",
+     "Cheap rum, strong enough to strip paint",
+     "Smells of wet dog"
+    ],
+    [
+     "6",
+     "A stuffed sea monster over the bar",
+     "Landlord hates sailors"
+    ],
+    [
+     "7",
+     "Free pickles with every drink",
+     "Dice are all loaded"
+    ],
+    [
+     "8",
+     "A cellar nobody explores",
+     "Something knocks from below"
+    ],
+    [
+     "9",
+     "A corner for quiet business deals",
+     "Two rival crews drink here"
+    ],
+    [
+     "10",
+     "Songs, loud, terrible songs",
+     "The cook is on strike"
+    ],
+    [
+     "11",
+     "A fireplace big enough to roast a pig",
+     "Chimney has a ghost in it"
+    ],
+    [
+     "12",
+     "Rooms for rent by the hour",
+     "The beds are damp, all of them"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Grumpy note from Dregs",
+   "text": "Prices. Ugh. Ale at the Drowned Anchor ain't 4 cp no more, it's 1 sp now. One silver piece! For a mug! I nearly cried into it. If your players grumble, tell them the harbour tax went up and the landlord is passing it on. If you've got your own prices, ignore me, I'm just bitter.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "tables-anchor-ale-1sp"
+   ]
+  },
+  {
+   "type": "figure",
+   "title": "",
+   "text": "A scrappy black-and-white marker doodle in a page margin, photocopied and slightly grainy. A big foaming tankard with a handle and three or four curling tentacles waving out of the top, suckers drawn as little circles. The tankard has a grumpy cartoon face with crossed eyes and a wobbly tongue. A single sad boot floats upward beside it with tiny motion lines, and a six-sided die with the 1 face showing sits at the base. A hand-lettered caption with an arrow points at the tankard.",
+   "items": [
+    "hangover die: d6, on a 1 you lose your boots"
+   ],
+   "rows": [],
+   "facts": [
+    "tables-hangover-doodle"
+   ]
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Weather at Sea (d12)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Roll once at dawn, once at noon, and again whenever the players do something stupid. The sea has moods. Mostly bad ones. Wind strength is described in plain words because I can't be bothered with a chart, and neither can you.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Weather at sea: roll d12",
+   "text": "If you roll the same weather twice in a row, it gets worse. Or better, if the players are being polite.",
+   "items": [],
+   "rows": [
+    [
+     "d12",
+     "Weather",
+     "What happens"
+    ],
+    [
+     "1",
+     "Dead calm",
+     "No wind. The ship goes nowhere. Rations drop by a day, tempers rise by two."
+    ],
+    [
+     "2",
+     "Sea fret",
+     "Thick cold mist. Nobody can see past the bowsprit. Sound carries weirdly."
+    ],
+    [
+     "3",
+     "Gentle breeze",
+     "Lovely. Enjoy it. Suspicious, isn't it?"
+    ],
+    [
+     "4",
+     "Fair wind",
+     "Travel is a third faster today. The crew sings. Somebody is out of tune."
+    ],
+    [
+     "5",
+     "Squally showers",
+     "Everyone is soaked. Anything on deck that isn't tied down is now in the sea."
+    ],
+    [
+     "6",
+     "Choppy grey swell",
+     "Seasick checks for landlubbers. Crew grumble, and the cook swears at the stove."
+    ],
+    [
+     "7",
+     "Sudden gale",
+     "Reef the sails or lose them. Roll to keep the ship steady, and again for the cargo."
+    ],
+    [
+     "8",
+     "Green lightning",
+     "Harmless flashes, mostly. Metal tingles. Hair stands up. The compass spins for an hour."
+    ],
+    [
+     "9",
+     "Following gulls",
+     "A huge flock trails the ship, screaming. Fish are near. So is something that eats gulls."
+    ],
+    [
+     "10",
+     "Fog bank with bells",
+     "You hear bells in the fog, far off. Ships that follow them are never seen again."
+    ],
+    [
+     "11",
+     "Black squall",
+     "Violent storm. Waves wash the deck, and someone goes overboard unless they're roped."
+    ],
+    [
+     "12",
+     "The Glass Sea",
+     "Water flat as a mirror under a purple sky. Reflections move a half-second late. Don't look down."
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Weather tip",
+   "text": "Make the players do something. Rolling a gale and then narrating it is boring. Hand out ropes. Ask who's on the wheel. Ask who's holding the cat.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Quick NPC Names & Quirks",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The players always ask the name of the guy holding the door. Always. So here are names. Roll a d12 for a first name and a d12 for a surname, then a d12 for a quirk. Stick them together and go. If you roll something unpronounceable, that's a foreign accent and you're welcome.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "NPC names: roll d12 for each column",
+   "text": "Mix and match freely. Nobody checks.",
+   "items": [],
+   "rows": [
+    [
+     "d12",
+     "First name",
+     "Surname"
+    ],
+    [
+     "1",
+     "Bodkin",
+     "Saltrey"
+    ],
+    [
+     "2",
+     "Marrigan",
+     "Pike"
+    ],
+    [
+     "3",
+     "Tobbo",
+     "Wrack"
+    ],
+    [
+     "4",
+     "Ilsabet",
+     "Drum"
+    ],
+    [
+     "5",
+     "Gorm",
+     "Fathom"
+    ],
+    [
+     "6",
+     "Neddy",
+     "Cleat"
+    ],
+    [
+     "7",
+     "Sorrel",
+     "Mudge"
+    ],
+    [
+     "8",
+     "Hob",
+     "Tarwick"
+    ],
+    [
+     "9",
+     "Wenna",
+     "Bilge"
+    ],
+    [
+     "10",
+     "Cass",
+     "Oarsley"
+    ],
+    [
+     "11",
+     "Dunstan",
+     "Reek"
+    ],
+    [
+     "12",
+     "Pilchard",
+     "Quill"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Quirks: roll d12",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "d12",
+     "Quirk",
+     "How it shows up"
+    ],
+    [
+     "1",
+     "Counts everything",
+     "Counts your coins, your teeth, the stairs, out loud."
+    ],
+    [
+     "2",
+     "Speaks to a pet rat",
+     "Asks the rat's opinion before answering anything."
+    ],
+    [
+     "3",
+     "Terrible liar",
+     "Sweats, blinks, and offers way too much detail."
+    ],
+    [
+     "4",
+     "Chews on rope",
+     "Always a length of tarred rope in the corner of the mouth."
+    ],
+    [
+     "5",
+     "Superstitious",
+     "Won't whistle, won't say \"drown,\" won't sit thirteenth."
+    ],
+    [
+     "6",
+     "Overly polite",
+     "Apologises before every sentence, even threats."
+    ],
+    [
+     "7",
+     "Hums sea shanties",
+     "Always the wrong shanty for the moment."
+    ],
+    [
+     "8",
+     "Missing a finger",
+     "Has a new story about it every time you ask."
+    ],
+    [
+     "9",
+     "Wears too many hats",
+     "Three at once. Swaps them to change mood."
+    ],
+    [
+     "10",
+     "Owes everybody",
+     "Offers a favour in place of coin. Rarely delivers."
+    ],
+    [
+     "11",
+     "Terrified of water",
+     "Somehow works on a dock. Won't discuss it."
+    ],
+    [
+     "12",
+     "Secretly a poet",
+     "Writes terrible verse on napkins and hides them."
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "That's it for issue three. Photocopy it, staple it, leave it in a pub, put it in a bin, whatever. Issue four will have monsters if I can stop losing my pens. Fair winds, you absolute lot. Yours in toner, Dregs.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+This is the portable copy of PDF Library.
+
+Because this file is here, the program keeps its settings, its index of your documents and its models in the folder "data" next to it,
+not in your user folder. To remove everything, close the program and delete this whole folder.
+
+Delete this file to make the program keep its data in your user folder like the installed version.

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 880" font-family="Arial, Helvetica, sans-serif"><defs><linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f4f4"/><stop offset="1" stop-color="#dcdcdc"/></linearGradient><linearGradient id="pier" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c4c4c4"/><stop offset="0.15" stop-color="#d6d6d6"/><stop offset="1" stop-color="#e6e6e6"/></linearGradient><linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a9a9a"/><stop offset="1" stop-color="#cfcfcf"/></linearGradient><linearGradient id="pipe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eee"/><stop offset="0.5" stop-color="#8a8a8a"/><stop offset="1" stop-color="#333"/></linearGradient><linearGradient id="pipev" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#eee"/><stop offset="0.5" stop-color="#8a8a8a"/><stop offset="1" stop-color="#333"/></linearGradient><linearGradient id="box" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fafafa"/><stop offset="1" stop-color="#9c9c9c"/></linearGradient></defs>
+<rect width="800" height="880" fill="#fff"/>
+<rect x="10" y="10" width="780" height="860" fill="none" stroke="#000" stroke-width="2"/>
+<rect x="20" y="20" width="760" height="840" fill="none" stroke="#000" stroke-width="0.6"/>
+<rect x="20" y="40" width="760" height="740" fill="url(#wall)"/>
+<g stroke="#9a9a9a" stroke-width="0.6" fill="none"><path d="M20 65H780M20 90H780M20 115H780M20 140H780M20 165H780M20 190H780M20 215H780M20 240H780M20 265H780M20 290H780M20 315H780M20 340H780M20 365H780M20 390H780M20 415H780M20 440H780M20 465H780M20 490H780M20 515H780M20 540H780M20 565H780M20 590H780M20 615H780M20 640H780M20 665H780M20 690H780M20 715H780M20 740H780M20 765H780"/><path d="M60 40V65M160 40V65M260 40V65M360 40V65M460 40V65M560 40V65M110 65V90M210 65V90M310 65V90M410 65V90M510 65V90M60 90V115M160 90V115M260 90V115M360 90V115M460 90V115M560 90V115M110 115V140M210 115V140M310 115V140M410 115V140M510 115V140M60 140V165M160 140V165M260 140V165M360 140V165M460 140V165M560 140V165M110 165V190M210 165V190M310 165V190M410 165V190M510 165V190M60 190V215M160 190V215M260 190V215M360 190V215M460 190V215M560 190V215M110 215V240M210 215V240M310 215V240M410 215V240M510 215V240M60 240V265M160 240V265M260 240V265M360 240V265M460 240V265M560 240V265M110 265V290M210 265V290M310 265V290M410 265V290M510 265V290M60 290V315M160 290V315M260 290V315M360 290V315M460 290V315M560 290V315M110 315V340M210 315V340M310 315V340M410 315V340M510 315V340M60 340V365M160 340V365M260 340V365M360 340V365M460 340V365M560 340V365M110 365V390M210 365V390M310 365V390M410 365V390M510 365V390M60 390V415M160 390V415M260 390V415M360 390V415M460 390V415M560 390V415M110 415V440M210 415V440M310 415V440M410 415V440M510 415V440M60 440V465M160 440V465M260 440V465M360 440V465M460 440V465M560 440V465M110 465V490M210 465V490M310 465V490M410 465V490M510 465V490M60 490V515M160 490V515M260 490V515M360 490V515M460 490V515M560 490V515M110 515V540M210 515V540M310 515V540M410 515V540M510 515V540M60 540V565M160 540V565M260 540V565M360 540V565M460 540V565M560 540V565M110 565V590M210 565V590M310 565V590M410 565V590M510 565V590M60 590V615M160 590V615M260 590V615M360 590V615M460 590V615M560 590V615M110 615V640M210 615V640M310 615V640M410 615V640M510 615V640M60 640V665M160 640V665M260 640V665M360 640V665M460 640V665M560 640V665M110 665V690M210 665V690M310 665V690M410 665V690M510 665V690M60 690V715M160 690V715M260 690V715M360 690V715M460 690V715M560 690V715M110 715V740M210 715V740M310 715V740M410 715V740M510 715V740M60 740V765M160 740V765M260 740V765M360 740V765M460 740V765M560 740V765"/></g>
+<rect x="20" y="40" width="760" height="14" fill="#bdbdbd" stroke="#000" stroke-width="1"/>
+<rect x="650" y="54" width="130" height="726" fill="url(#pier)" stroke="#000" stroke-width="1.5"/>
+<path d="M660 54V780M770 54V780" stroke="#777" stroke-width="0.8"/>
+<rect x="20" y="780" width="760" height="80" fill="url(#floor)" stroke="#000" stroke-width="1.5"/>
+<path d="M20 780H780" stroke="#000" stroke-width="2.5"/>
+<path d="M30 860L70 780M80 860L120 780M130 860L170 780M180 860L220 780M230 860L270 780M280 860L320 780M330 860L370 780M380 860L420 780M430 860L470 780M480 860L520 780M530 860L570 780M580 860L620 780M630 860L670 780M680 860L720 780M730 860L770 780" stroke="#555" stroke-width="0.6"/>
+<rect x="20" y="780" width="760" height="6" fill="#444" opacity="0.35"/>
+<path d="M22 808H6" stroke="#000" stroke-width="0.1"/>
+<text x="30" y="799" font-size="13" font-weight="bold" fill="#000" letter-spacing="1">FFL</text>
+<path d="M22 180H640" stroke="#555" stroke-width="0.6" stroke-dasharray="14 3 2 3"/>
+<path d="M32 180V780" stroke="#000" stroke-width="0.7"/><path d="M26 180H38M26 780H38M26 430H38M26 480H38" stroke="#000" stroke-width="1"/>
+<path d="M32 180l-3 9h6zM32 780l-3-9h6z" fill="#000"/>
+<rect x="150" y="522" width="490" height="258" fill="#000" opacity="0.07"/>
+<path d="M150 780V490H300V520H580V508H640V780" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 4"/>
+<path d="M170 520V780M300 520V780M600 520V780" stroke="#000" stroke-width="0.7" stroke-dasharray="4 4" fill="none"/>
+<path d="M160 780V740H620V780" fill="none" stroke="#000" stroke-width="0.7" stroke-dasharray="4 4"/>
+<path d="M180 500H290" stroke="#000" stroke-width="0.7" stroke-dasharray="3 3"/>
+<rect x="480" y="600" width="80" height="60" fill="url(#box)" stroke="#000" stroke-width="1.8"/>
+<rect x="487" y="607" width="66" height="46" fill="none" stroke="#000" stroke-width="0.8"/>
+<circle cx="484" cy="604" r="2" fill="#333"/><circle cx="556" cy="604" r="2" fill="#333"/><circle cx="484" cy="656" r="2" fill="#333"/><circle cx="556" cy="656" r="2" fill="#333"/>
+<circle cx="505" cy="630" r="8" fill="#555" stroke="#000" stroke-width="1.2"/><circle cx="535" cy="630" r="8" fill="#555" stroke="#000" stroke-width="1.2"/>
+<rect x="40" y="130" width="70" height="120" fill="url(#box)" stroke="#000" stroke-width="2"/>
+<rect x="48" y="138" width="54" height="104" fill="#e8e8e8" stroke="#000" stroke-width="0.8"/>
+<path d="M54 160H96M54 180H96M54 200H96M54 220H96" stroke="#000" stroke-width="0.8"/>
+<rect x="54" y="172" width="42" height="16" fill="#555" stroke="#000" stroke-width="1"/>
+<circle cx="52" cy="190" r="1.8" fill="#000"/>
+<path d="M110 180H367.5" stroke="#000" stroke-width="8" stroke-linecap="butt"/>
+<path d="M110 180H367.5" stroke="url(#pipe)" stroke-width="6"/>
+<path d="M330 180V412" stroke="#000" stroke-width="8"/><path d="M330 180V412" stroke="url(#pipev)" stroke-width="6"/>
+<path d="M367.5 180V455H715V466" stroke="#000" stroke-width="8" stroke-linejoin="round" fill="none"/><path d="M367.5 180V455H715V466" stroke="#9a9a9a" stroke-width="5" stroke-linejoin="round" fill="none"/>
+<path d="M367.5 184V451H711" stroke="#eee" stroke-width="1.2" fill="none"/>
+<g fill="#222" stroke="#000" stroke-width="0.8"><rect x="150" y="174" width="5" height="12"/><rect x="230" y="174" width="5" height="12"/><rect x="300" y="174" width="5" height="12"/><rect x="450" y="449" width="5" height="12"/><rect x="560" y="449" width="5" height="12"/><rect x="640" y="449" width="5" height="12"/><rect x="324" y="280" width="12" height="5"/><rect x="361" y="280" width="12" height="5"/><rect x="324" y="360" width="12" height="5"/><rect x="361" y="360" width="12" height="5"/></g>
+<rect x="312" y="412" width="36" height="36" fill="url(#box)" stroke="#000" stroke-width="2"/>
+<circle cx="330" cy="430" r="11" fill="#d33" stroke="#000" stroke-width="1.5" fill-opacity="0"/>
+<circle cx="330" cy="430" r="11" fill="#bbb" stroke="#000" stroke-width="1.5"/>
+<path d="M322 430H338" stroke="#000" stroke-width="4"/>
+<rect x="701" y="466" width="28" height="28" fill="url(#box)" stroke="#000" stroke-width="2"/>
+<circle cx="715" cy="480" r="9" fill="#333" stroke="#000" stroke-width="1.5"/><circle cx="712" cy="477" r="3" fill="#aaa"/>
+<path d="M330 448V500C330 570 440 560 480 622" fill="none" stroke="#000" stroke-width="7" stroke-linecap="round"/>
+<path d="M330 448V500C330 570 440 560 480 622" fill="none" stroke="#999" stroke-width="4.5" stroke-dasharray="3 1.5" stroke-linecap="round"/>
+<path d="M715 494V540C715 600 600 590 560 628" fill="none" stroke="#000" stroke-width="7" stroke-linecap="round"/>
+<path d="M715 494V540C715 600 600 590 560 628" fill="none" stroke="#999" stroke-width="4.5" stroke-dasharray="3 1.5" stroke-linecap="round"/>
+<path d="M330 300H367.5" stroke="#000" stroke-width="0.8"/>
+<path d="M330 300l-9 -3v6zM367.5 300l9 -3v6z" fill="#000"/><path d="M321 300H312M376.5 300H390" stroke="#000" stroke-width="0.8"/>
+<path d="M330 290V312M367.5 290V312" stroke="#000" stroke-width="0.8"/>
+<text x="395" y="304" font-size="11" fill="#000">150 MM MIN. SEPARATION</text>
+<text x="40" y="115" font-size="11" fill="#000">FROM DB-W1 WAY 4L (2400 MM AFFL)</text>
+<text x="400" y="168" font-size="11" fill="#000">20 MM GALV. STEEL CONDUIT</text>
+<path d="M440 171V176" stroke="#000" stroke-width="0.8"/>
+<text x="296" y="424" font-size="11" fill="#000" text-anchor="end">IS-L1 ISOLATOR (1400 MM AFFL)</text>
+<path d="M300 420H312" stroke="#000" stroke-width="0.8"/>
+<text x="775" y="440" font-size="11" fill="#000" text-anchor="end">ES-EXT1 WALL E-STOP (1200 MM AFFL)</text>
+<path d="M715 444V466" stroke="#000" stroke-width="0.8"/>
+<text x="318" y="580" font-size="11" fill="#000" text-anchor="end">M20 FLEXIBLE METALLIC CONDUIT</text>
+<path d="M322 576L336 576" stroke="#000" stroke-width="0.8"/>
+<text x="520" y="690" font-size="11" fill="#000" text-anchor="middle">BL-320V REAR GLAND PLATE</text>
+<path d="M520 662V676" stroke="#000" stroke-width="0.8"/>
+</svg>

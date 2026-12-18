@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 624" width="800" height="624">
+<defs>
+<linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f8f8f1"/><stop offset="1" stop-color="#eef3ed"/></linearGradient>
+<linearGradient id="teal" x2="1" y2="0.3"><stop stop-color="#006d70"/><stop offset="1" stop-color="#00535d"/></linearGradient>
+<linearGradient id="plastic" x2="0.3" y2="1"><stop stop-color="#fff"/><stop offset="0.5" stop-color="#dce9e7"/><stop offset="1" stop-color="#afc7c6"/></linearGradient>
+<linearGradient id="yellow" x2="0" y2="1"><stop stop-color="#fff1a4"/><stop offset="1" stop-color="#ffdf72"/></linearGradient>
+<linearGradient id="photo" x2="0.8" y2="1"><stop stop-color="#cce8e5"/><stop offset="1" stop-color="#8fbdc1"/></linearGradient>
+<linearGradient id="skin" x2="0.9" y2="0.4"><stop stop-color="#e5a479"/><stop offset="1" stop-color="#c77b55"/></linearGradient>
+</defs>
+<rect width="800" height="624" fill="url(#paper)"/>
+<g fill="none" stroke="#d9e6df" stroke-width="1.5"><path d="M23 42H190M610 42H777M23 582H777"/><circle cx="202" cy="42" r="3"/><circle cx="598" cy="42" r="3"/></g>
+<rect x="57" y="110" width="660" height="371" rx="26" fill="#183e42" opacity=".09"/>
+<rect x="55" y="105" width="660" height="371" rx="26" fill="#183e42" opacity=".13"/>
+<rect x="50" y="98" width="660" height="371" rx="26" fill="url(#plastic)" stroke="#628588" stroke-width="2"/>
+<rect x="55" y="103" width="650" height="361" rx="22" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="62" y="110" width="636" height="347" rx="16" fill="#fffefa" stroke="#477579" stroke-width="1.5"/>
+<path d="M62 207V126Q62 110 78 110H682Q698 110 698 126V207Z" fill="url(#teal)"/>
+<path d="M63 200H697V207H63Z" fill="#48b4ab"/>
+<path d="M78 112H209L155 198H64V126Q64 112 78 112Z" fill="#fff" opacity=".045"/>
+<g transform="translate(78 121)">
+<path d="M8 14L3 2L15 8L23 0L31 8L43 2L38 14Z" fill="#ffde7b" stroke="#fff5ca" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M4 17H42V42Q42 56 23 65Q4 56 4 42Z" fill="#f5faf1" stroke="#ffde7b" stroke-width="2.5"/>
+<path d="M8 21H38V41Q38 52 23 60Q8 52 8 41Z" fill="#097578"/>
+<path d="M11 32L15 24H31L35 32Z" fill="#ffdc75"/>
+<path d="M11 32Q14 38 17 32Q20 38 23 32Q26 38 29 32Q32 38 35 32" fill="#fff7d7" stroke="#fff7d7" stroke-width="2"/>
+<path d="M14 36V44H32V36M12 45H34" fill="none" stroke="#fff7d7" stroke-width="2.2"/>
+<path d="M15 49Q19 46 23 49T31 49M19 53Q23 51 27 53" stroke="#66d4c6" stroke-width="2" fill="none" stroke-linecap="round"/>
+</g>
+<g font-family="sans-serif" fill="#fff">
+<text x="139" y="145" font-size="15" font-weight="700" letter-spacing=".55">HARROWGATE MUNICIPAL MARKETS</text>
+<text x="138" y="178" font-size="23" font-weight="800" letter-spacing=".15">STREET TRADING PERMIT</text>
+</g>
+<rect x="476" y="132" width="207" height="53" rx="7" fill="#00373e" opacity=".45"/>
+<rect x="475" y="128" width="207" height="53" rx="7" fill="#fff" stroke="#b5e5df" stroke-width="2"/>
+<text x="578.5" y="161" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="800" fill="#123d43">Permit No. HG-4082</text>
+<g fill="none" stroke="#e6efea" stroke-width="2">
+<circle cx="605" cy="298" r="73"/><circle cx="605" cy="298" r="65"/><circle cx="605" cy="298" r="59" stroke-dasharray="3 5"/>
+<path d="M565 291L577 265H633L645 291Q637 305 629 291Q621 305 613 291Q605 305 597 291Q589 305 581 291Q573 305 565 291ZM581 291L589 265M597 291L601 265M613 291L609 265M629 291L621 265M573 299V330H637V299M565 331H645M579 319H631M588 319V309H601V319M609 319V305H623V319"/>
+</g>
+<rect x="83" y="221" width="145" height="154" rx="8" fill="#fff" stroke="#7da5a5" stroke-width="1.6"/>
+<rect x="88" y="226" width="135" height="144" rx="5" fill="url(#photo)"/>
+<path d="M88 230Q88 226 93 226H164L88 315Z" fill="#fff" opacity=".17"/>
+<path d="M94 370V361Q97 343 120 335L142 328H170L193 335Q215 342 218 361V370Z" fill="#224d5b"/>
+<path d="M119 336L141 328H170L193 336L178 370H133Z" fill="#f5eee1"/>
+<path d="M140 308H171V332Q155 349 140 332Z" fill="#b96c49"/>
+<path d="M140 317Q154 329 171 317V326Q154 337 140 326Z" fill="#9e533c" opacity=".6"/>
+<path d="M124 279Q116 272 115 283Q115 298 126 298M186 279Q195 272 196 283Q196 298 185 298" fill="#cb8059"/>
+<path d="M123 270Q123 243 154 243Q187 243 187 273L184 298Q181 311 169 319Q155 328 141 319Q127 311 125 297Z" fill="url(#skin)"/>
+<path d="M122 286Q115 276 117 260Q118 248 127 245Q132 232 149 235Q161 228 173 236Q188 236 190 250Q198 257 190 278L186 286L182 268Q174 266 169 255Q153 268 130 266L126 285Z" fill="#393238"/>
+<path d="M125 255Q135 240 149 242M155 240Q170 236 180 248" fill="none" stroke="#625054" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M132 276Q139 272 145 275M164 275Q171 272 178 276" stroke="#523633" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+<g fill="#302d30"><ellipse cx="139" cy="283" rx="2.5" ry="3"/><ellipse cx="171" cy="283" rx="2.5" ry="3"/></g>
+<g fill="none" stroke="#34464a" stroke-width="1.8"><rect x="128" y="278" width="22" height="13" rx="5"/><rect x="160" y="278" width="22" height="13" rx="5"/><path d="M150 282Q155 279 160 282M124 279L128 281M182 281L187 279"/></g>
+<path d="M155 284L152 295Q155 298 159 295" stroke="#a75a40" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+<path d="M144 302Q155 307 167 302Q156 317 144 302Z" fill="#883f39"/><path d="M147 304Q155 307 164 304" stroke="#fff5e4" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M139 325L155 340L142 351L129 333ZM171 325L155 340L169 351L182 333Z" fill="#fffdf6"/>
+<path d="M127 332L145 370H110L113 351M184 332L166 370H203L200 351" fill="#146e73"/>
+<path d="M126 334L117 346L128 349L124 354L139 370M185 334L194 346L183 349L187 354L172 370" stroke="#60aaa7" stroke-width="2" fill="none"/>
+<circle cx="155" cy="355" r="2" fill="#8caaa4"/>
+<path d="M250 241V353" stroke="#c2d8d4" stroke-width="2"/>
+<g font-family="sans-serif" fill="#163f46"><text x="273" y="282" font-size="27" font-weight="700">Trader: M. Aldridge</text><path d="M274 299H517" stroke="#a6c7c3" stroke-width="1.5"/><text x="274" y="334" font-size="23" font-weight="600" fill="#30646b">Zone B · Pitch 14</text></g>
+<path d="M62 388H698V441Q698 457 682 457H78Q62 457 62 441Z" fill="url(#yellow)"/>
+<path d="M63 388H697" stroke="#caa64b" stroke-width="2"/><path d="M64 391H696" stroke="#fff8c8" stroke-width="2"/>
+<g transform="translate(191 405)" stroke="#24494b" stroke-width="2.5" fill="none" stroke-linecap="round"><rect x="0" y="4" width="33" height="30" rx="4"/><path d="M1 13H32M8 0V8M25 0V8M9 23L14 28L24 18"/></g>
+<text x="242" y="433" font-family="sans-serif" font-size="30" font-weight="800" fill="#203f40">Expires: 30 Apr 2027</text>
+<g font-family="sans-serif" font-size="22" font-weight="700" fill="#bd352e"><text x="400" y="50" text-anchor="middle">Permit number — top right</text><text x="400" y="518" text-anchor="middle">Expiry date — bottom</text></g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M560 55Q606 58 606 98V115M539 510H593Q629 510 629 474V448" stroke="#fffdf6" stroke-width="10"/><path d="M560 55Q606 58 606 98V115M539 510H593Q629 510 629 474V448" stroke="#f04d40" stroke-width="6"/></g>
+<g fill="#f04d40" stroke="#fffdf6" stroke-width="2" stroke-linejoin="round"><path d="M592 108L606 134L620 108L606 112Z"/><path d="M615 454L629 428L643 454L629 450Z"/></g>
+<rect x="38" y="546" width="724" height="62" rx="11" fill="#84342f" opacity=".16"/>
+<rect x="36" y="541" width="728" height="63" rx="11" fill="#b62c29"/>
+<rect x="41" y="546" width="718" height="53" rx="7" fill="none" stroke="#ffe9c4" stroke-width="1.5"/>
+<g fill="#fff3d8"><path d="M67 555Q69 551 72 555L89 585Q91 589 86 589H53Q48 589 51 585Z"/><rect x="67.6" y="564" width="4.3" height="13" rx="2" fill="#b62c29"/><circle cx="69.8" cy="582" r="2.4" fill="#b62c29"/>
+<text x="421" y="579" font-family="sans-serif" font-size="18.5" font-weight="800" letter-spacing=".3" text-anchor="middle">MUST BE DISPLAYED CLEARLY ON YOUR STALL AT ALL TIMES</text></g>
+</svg>

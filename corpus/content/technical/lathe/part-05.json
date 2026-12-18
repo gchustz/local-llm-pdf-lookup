@@ -1,0 +1,268 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "5. Maintenance",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5.1 General instructions",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The service measures described in this chapter belong to the operator. The intervals are given for use of the machine in one shift in a dry, heated workroom. When machining cast iron or other material giving much fine dust, carry out the cleaning also in the course of the working day.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "WARNING",
+   "text": "Turn the main switch to position 0 and take the plug out of the wall socket before beginning service work. Keep the plug in sight during the work. Stopping by the red push-button alone is not sufficient.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Remove the tool from the holder and take the workpiece out of the chuck. For cleaning behind the saddle, move the tailstock to the right-hand end of the bed and fasten it there. Take care that the handwheel of the tailstock does not come against the wall when moving the tailstock.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5.2 Cleaning after work",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Draw the chips out from under the bed with the chip hook and collect them with a short-haired brush. Empty the chip tray. A strip of wood with a cloth wound round the end is suitable for cleaning the narrow space between the rear way and the splash plate.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Do not blow the chips away with pressure air. In this manner chips go under the wiping felts and into the spindle bore. Wipe the bright surfaces with a clean cloth which does not give off fluff. Remove also the cutting fluid which has collected in the recesses of the tool slide.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Examine the wiping felts at both ends of the saddle. The felt shall lie against the way for its whole breadth. If a hard chip has stuck in the felt, take off the retaining plate and clean the felt from the bed side. Renew a broken or hardened felt.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5.3 Oiling",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Oil the ways and the oil points daily before starting work. Use way oil ISO VG 68. For the ball oilers use the oil can delivered with the machine. Fill the can through a fine strainer and keep the end of the spout clean.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Wipe round the ball before pressing the spout squarely against it. Press down sufficiently to open the ball and give oil slowly. On lifting the spout, see that the ball comes up again. Oil running over the top of the oiler is generally a sign that the spout has been held slanting.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Run the saddle and both slides by hand from end to end of the useful travel to distribute the oil. At the tailstock, wind the sleeve out about 40 mm, wipe it and spread the oil with a finger. Wind the sleeve in again and wipe away the ring of surplus oil at the mouth of the casting.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 5. Lubrication chart, BL-1840",
+   "text": "The quantity for a ball oiler is given for each oiler separately. One stroke means one full depression of the lever of the small oil can.",
+   "items": [],
+   "rows": [
+    [
+     "Place",
+     "Lubricant",
+     "Quantity",
+     "Interval"
+    ],
+    [
+     "Bed ways, front and rear",
+     "ISO VG 68 way oil",
+     "Thin even film",
+     "Daily"
+    ],
+    [
+     "Saddle, four ball oilers",
+     "ISO VG 68 way oil",
+     "2 strokes",
+     "Daily"
+    ],
+    [
+     "Cross-slide, two ball oilers",
+     "ISO VG 68 way oil",
+     "1 stroke",
+     "Daily"
+    ],
+    [
+     "Top slide, one ball oiler",
+     "ISO VG 68 way oil",
+     "1 stroke",
+     "Daily"
+    ],
+    [
+     "Tailstock sleeve and base ways",
+     "ISO VG 68 way oil",
+     "Thin film",
+     "Daily"
+    ],
+    [
+     "Lead screw, right support oil point",
+     "ISO VG 68 way oil",
+     "2 strokes",
+     "Daily"
+    ],
+    [
+     "Lead screw thread",
+     "ISO VG 68 way oil",
+     "Apply by brush",
+     "Weekly"
+    ],
+    [
+     "Change wheel teeth",
+     "Lithium grease NLGI 2",
+     "Brush on sparingly",
+     "Every 100 working hours"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The bearings of the main spindle and motor have grease filling for their service life. There is no oiling to be done through the holes of the spindle lock nut.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5.4 Taking up play of the slides",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Check the adjustment after the first 20 working hours and thereafter when a movement of the slide is felt on changing the direction of cutting pressure. Clean and oil the sliding surfaces before making the check. Bring the cross-slide approximately to the middle of its travel.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Fasten the foot of a dial indicator to the saddle. Set the measuring point against the right-hand side of the cross-slide at the height of the dovetail. Push the slide alternately to the left and right by hand at the tool holder. Read the whole movement of the pointer. Leave the feed handwheel untouched during this measurement.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Slacken the nuts on the three adjusting screws on the right-hand side. Starting at the middle screw, turn the cross-slide gib screws in small amounts until the backlash is at most 0.05 mm, then hold the screws stationary with the key and tighten the lock nuts.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "lathe-gib-backlash"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Try the movement over the whole travel with the handwheel. Pay particular attention to the ends where the wear is usually smaller. If the slide goes heavily at one end, make the adjustment anew at this place. Check the top slide in the same manner with the indicator foot on the cross-slide.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Observe",
+   "text": "The free turning of the handwheel on reversing is due in part to clearance between the feed screw and its nut. Do not endeavour to remove this clearance by tightening the gib.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5.5 Changing the driving belt",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Renew the belt if the ribs have pieces missing or if threads are visible at the edges. Obtain a belt of the same designation as marked on the smooth back of the old belt. The designation can best be read before taking the belt off.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Disconnect the machine from the mains. Undo the two captive screws of the left end guard and swing the guard fully open.",
+    "Slacken the motor plate pivot screw and the clamping screw in the curved slot. Support the motor from below and lift it until the belt is loose.",
+    "Lift the belt off the smaller pulley first. Do not lever it over the edge with a screwdriver.",
+    "Clean the pulley grooves with a dry brush. Fit the new belt on the spindle pulley and then on the motor pulley. Please to ensure that all ribs lie in their respective grooves.",
+    "Lower the motor and lightly tighten the clamping screw. With moderate thumb pressure midway between the pulleys the free length of belt shall give about 6 mm.",
+    "Tighten both screws and turn the spindle by hand two full revolutions. Check the seating and tension once more. Close the guard and fasten both guard screws."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Run the machine without load at low speed for a few minutes. Should a regular slapping sound be heard, stop the machine and check the seating of the belt. Check the tension again after the first working day with the new belt.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

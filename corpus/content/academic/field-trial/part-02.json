@@ -1,0 +1,348 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4. Results",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.1 Subsoil environment and injection-port performance",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Weather contrasts between the two experimental years produced markedly different physical conditions within the 35–65 cm operational subsoil across all four upland locations. During the May–October 2016 injection period, soil temperature at 50 cm depth averaged 11.4 °C across sites (range 10.6–12.1 °C) and volumetric water content (VWC) remained moderate at 0.28–0.36 m³ m⁻³, allowing rapid gas equilibration in the buried diffusion wells. By contrast, persistent Atlantic frontal rainfall throughout summer 2017 lowered mean 50 cm soil temperature to 9.8 °C (range 9.1–10.4 °C) and kept subsoil VWC between 0.37 and 0.44 m³ m⁻³, close to field capacity on the heavier-textured plots. Transient perched water tables rose above the 60 cm sampling ports on two occasions in July and late September 2017, requiring 48-hour delays before routine gas sampling resumed.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Mechanical reliability of the buried stainless-steel injection lances remained high over both growing seasons. Of the 192 ports installed prior to spring 2016 (48 per site across control and amended plots), 184 delivered the full scheduled volume of artificial root exudate (ARE) cocktail or deionised water at backpressures below 35 kPa throughout the two-year trial. Five ports developed fine-silt occlusion after winter 2016–2017 and were restored using low-pressure deionised water back-flushing before the May 2017 dosing cycle began. Three ports were retired from data analysis after frost heave or small-mammal burrowing compromised the bentonite collar seals; because each plot contained six independent injection lances, plot-level sampling balance was unaffected.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.2 Pooled and inter-annual subsoil priming responses",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Separation of subsurface CO₂ efflux into exudate-derived and native subsoil organic carbon (SOC) sources via two-source δ¹³C partitioning confirmed that injected substrates were metabolised rapidly in situ. Across all active dosing cycles, 58–64% of the ¹³C-labelled exudate mass was recovered as subsoil-derived CO₂ within 12 days of injection, with peak labelled respiration occurring 36–72 hours after each pulse. Cumulative native subsoil CO₂-C release remained elevated above paired water-injected controls for three to four weeks following mid-summer injections before converging toward baseline fluxes in late autumn. Seasonal relative priming effect (PE, %) was computed for each plot-season as:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "PE = \\frac{C_{\\text{native,ARE}} - C_{\\text{native,ctrl}}}{C_{\\text{native,ctrl}}} \\times 100",
+   "title": "(2)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "When all four upland trials were combined over the two-year campaign, buried-port ARE injection generated a statistically significant net positive priming effect on native subsoil SOC mineralisation (Table 3). However, the strength of the response differed sharply between seasons despite identical exudate dosing rates and injection schedules. Native subsoil carbon losses above water controls were substantially larger during the warmer, better-aerated 2016 growing season than during the cooler, wetter 2017 season, even though baseline control respiration declined only modestly between years (Table 3). Cumulative exudate-derived CO₂-C efflux also dipped slightly in 2017, reflecting slower microbial assimilation under elevated subsoil moisture, while the wider confidence intervals in both years reflected strong spatial heterogeneity among the four sites.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "ft-mean-priming-22",
+    "ft-year-effect"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Period / pooling",
+     "Plot-seasons (n)",
+     "Control native C flux (g C m⁻² season⁻¹)",
+     "ARE-amended native C flux (g C m⁻² season⁻¹)",
+     "Exudate-derived CO₂-C (g C m⁻² season⁻¹)",
+     "Relative priming effect (%)",
+     "95% CI (%)",
+     "p-value"
+    ],
+    [
+     "2016 growing season",
+     "16",
+     "48.6 ± 4.1",
+     "62.7 ± 5.8",
+     "19.4 ± 1.2",
+     "+29%",
+     "+17 to +41",
+     "0.002"
+    ],
+    [
+     "2017 growing season",
+     "16",
+     "43.2 ± 3.9",
+     "49.3 ± 4.6",
+     "17.1 ± 1.4",
+     "+14%",
+     "+3 to +25",
+     "0.038"
+    ],
+    [
+     "Pooled (2016–2017)",
+     "32",
+     "45.9 ± 3.3",
+     "56.0 ± 4.4",
+     "18.3 ± 1.0",
+     "+22%",
+     "+12 to +32",
+     "<0.001"
+    ]
+   ],
+   "text": "Values are means ± 1 SE across four upland sites (four replicate plots per site). Native subsoil CO₂-C fluxes (35–65 cm mineral horizon) were partitioned from artificial root exudate (ARE) respiration using two-source δ¹³C mass balance on gas sampled from buried diffusion wells at 45 and 60 cm. Relative priming effect is the percentage difference in cumulative native subsoil CO₂-C between ARE-injected and paired water-injected plots. Mixed-effects ANOVA p-values test H₀: priming = 0 with site and experimental block fitted as random effects.",
+   "title": "Table 3. Pooled and annual subsoil native carbon mineralisation and in situ priming effects across four upland field sites during the 2016 and 2017 growing seasons.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.3 Site-to-site variation in priming",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Beneath the trial-wide averages, cumulative two-year priming responses varied widely across the four upland locations (Figure 4). Variance partitioning of the full linear mixed-effects model indicated that site identity accounted for 64% of total variance in seasonal priming, whereas year accounted for 18%, the site-by-year interaction 5%, within-site experimental block 4%, and residual plot error 9%. Plot-to-plot agreement within individual sites was notably tight: replicate blocks consistently separated along the same gradient in both growing seasons, and the relative rank order of the four sites remained unchanged between 2016 and 2017 despite the uniform drop in priming magnitude during the wetter second year. This persistence confirms that intrinsic site-level soil properties, rather than stochastic injection artefacts or short-lived weather anomalies, governed the spatial divergence shown in Figure 4.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "ft-corrach-41",
+    "ft-ostergaard-neg6"
+   ],
+   "items": [
+    "Subsoil priming effect (%)",
+    "−20",
+    "0",
+    "+20",
+    "+40",
+    "+60",
+    "Corrach Fell",
+    "+41%",
+    "Tarnbeck Rigg",
+    "+34%",
+    "Glenvannoch Bank",
+    "+19%",
+    "Ostergaard Heath",
+    "−6%",
+    "Experimental site"
+   ],
+   "rows": [],
+   "text": "Publication-grade vertical bar chart in muted slate grayscale suitable for an agronomy journal. Clean black axes on the left and bottom only, with a thin horizontal dashed reference line at 0%. The y-axis is labelled \"Subsoil priming effect (%)\" and runs from −20 to +60 with major tick marks at −20, 0, +20, +40, and +60. Four evenly spaced vertical bars along the x-axis (\"Experimental site\") represent the four upland sites ordered from left to right: Corrach Fell (solid dark-slate bar rising to +41%, error bar ±6%, bold value label \"+41%\" centred above the upper error cap), Tarnbeck Rigg (medium-dark bar rising to +34%, error bar ±5%, bold value label \"+34%\" centred above the upper error cap), Glenvannoch Bank (medium-light bar rising to +19%, error bar ±5%, bold value label \"+19%\" centred above the upper error cap), and Ostergaard Heath (light diagonally hatched bar extending downward below the 0% dashed line to −6%, error bar ±4%, bold value label \"−6%\" centred directly beneath the lower error cap). No background gridlines other than the dashed zero line.",
+   "title": "Figure 4. Two-year mean cumulative in situ subsoil priming effect (%) in response to buried-port ARE injection at each of the four upland sites (35–65 cm depth; n = 4 replicate plots per site; error bars denote ± 1 SE).",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.4 Microbial biomass, dissolved carbon and mineral nitrogen",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Destructive soil cores retrieved from 35–65 cm in October 2016 and October 2017, twelve days after each year's final injection pulse, showed consistent biological shifts accompanying the gas-flux measurements (Table 4). Chloroform-fumigation microbial biomass carbon (MBC) increased modestly in ARE-treated subsoils compared with water-injected controls in both years, with a more pronounced net gain in 2016 than in 2017. Mid-season metabolic quotient (qCO₂, calculated from July basal respiration per unit MBC) also rose under exudate amendment, indicating heightened maintenance and extracellular-enzyme expenditure per unit biomass during peak dosing before subsiding toward control values by late October. Across plots, bulk subsoil δ¹³C remained analytically indistinguishable between treatments after two seasons, as expected given the large background mineral-horizon carbon pool relative to cumulative exudate additions.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Deep-drainage monitoring via ceramic suction-cup lysimeters installed at 65 cm confirmed that injected exudates were largely retained and processed within the target 35–65 cm mineral zone rather than lost to deep percolation. Transient pulses of dissolved organic carbon (DOC) appeared in 65 cm soil solution 24–48 hours after summer dosing events, yet cumulative seasonal DOC export below 65 cm accounted for under 4% of added exudate C in 2016 and under 6% during the wetter 2017 season (Table 4). Extractable mineral nitrogen (KCl-extractable NH₄⁺-N plus NO₃⁻-N) in the 35–65 cm horizon increased noticeably under ARE injection during 2016 (+2.5 mg N kg⁻¹ dry soil over controls, p = 0.009), whereas the corresponding increment in 2017 (+0.6 mg N kg⁻¹) was small and non-significant (p = 0.21). Nitrate accounted for more than 70% of the additional mineral N measured in 2016.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Variable (35–65 cm unless noted)",
+     "2016 Control",
+     "2016 ARE",
+     "2017 Control",
+     "2017 ARE",
+     "Treatment p-value"
+    ],
+    [
+     "Microbial biomass C (mg C kg⁻¹ soil)",
+     "84 ± 9",
+     "103 ± 11",
+     "79 ± 8",
+     "89 ± 10",
+     "0.018"
+    ],
+    [
+     "Mid-season qCO₂ (µg CO₂-C mg⁻¹ MBC h⁻¹)",
+     "1.42 ± 0.14",
+     "1.96 ± 0.19",
+     "1.31 ± 0.12",
+     "1.54 ± 0.16",
+     "0.011"
+    ],
+    [
+     "Lysimeter DOC loss at 65 cm (g C m⁻² season⁻¹)",
+     "1.8 ± 0.3",
+     "2.4 ± 0.4",
+     "2.7 ± 0.5",
+     "3.6 ± 0.6",
+     "0.044"
+    ],
+    [
+     "Extractable mineral N (mg N kg⁻¹ soil)",
+     "6.1 ± 0.7",
+     "8.6 ± 0.9",
+     "5.8 ± 0.6",
+     "6.4 ± 0.8",
+     "0.029"
+    ],
+    [
+     "Bulk subsoil δ¹³C (‰ VPDB)",
+     "−27.1 ± 0.2",
+     "−27.0 ± 0.2",
+     "−27.1 ± 0.2",
+     "−27.0 ± 0.2",
+     "0.680"
+    ]
+   ],
+   "text": "Values are pooled means ± 1 SE across four upland sites (n = 16 plots per treatment per year). Soil cores were sampled in mid-October; qCO₂ reflects July subsamples collected four days after injection; lysimeter DOC loss integrates fortnightly collections from May to October. Treatment p-values are from repeated-measures linear mixed-effects models across both seasons.",
+   "title": "Table 4. Ancillary subsoil microbial, dissolved-carbon and mineral-nitrogen measurements in control and ARE-injected plots during 2016 and 2017.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.5 Edaphic and climatic covariates",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Linear and partial regression analyses across the 16 plot-level two-year means against baseline 35–65 cm edaphic properties (Table 1) identified soil acidity as the dominant spatial control on subsoil priming. Baseline subsoil pH (measured in 0.01 M CaCl₂, spanning pH 4.1 to 5.7 across the four sites) explained 81% of cross-plot variance in two-year priming (r² = 0.81, p < 0.001). Exchangeable Al³⁺ was tightly and inversely collinear with subsoil pH (r = −0.93) and yielded a closely comparable negative fit (r² = 0.77, p < 0.001). By comparison, clay-plus-silt fraction (r² = 0.24, p = 0.06), baseline subsoil organic C concentration (r² = 0.19, p = 0.11), and bulk subsoil C:N ratio (r² = 0.31, p = 0.03) showed much weaker explanatory power once pH was entered first into stepwise models. Within individual sites, the drop in priming between 2016 and 2017 correlated most closely with mean growing-season VWC at 50 cm (r = −0.76, p < 0.001) and secondarily with mean 50 cm soil temperature (r = 0.61, p = 0.012).",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5. Discussion and management implications",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.1 Field priming in deeper upland horizons and seasonal controls",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Our multi-site trial demonstrates that buried-port exudate inputs can accelerate native carbon mineralisation well beneath the surface rooting mat of upland grasslands. Defining subsoil operationally as the 35–65 cm mineral zone—strictly below the shallow upland turf layer and historic plough sole—isolated a genuinely energy-limited horizon where microbial communities normally receive sparse labile carbon. The clear pooled stimulation observed across two growing seasons corroborates intact-profile field findings reported by Kowalski, Lindholm and Boateng (2015) for lowland arable loams, while extending the evidence to cooler, wetter upland soils managed primarily for livestock grazing. Equally important for practical agronomy is the concurrent flush of KCl-extractable mineral nitrogen in 2016, which supports a coupled carbon-and-nitrogen mining mechanism: once supplied with easily respired sugars and organic acids, subsoil microbes invest energy into extracellular enzymes that cleave nitrogen-bearing mineral-associated organic matter. The sharp attenuation of both carbon priming and mineral-N release in 2017 highlights the overriding role of subsoil aeration. Prolonged near-saturation at 50 cm restricts O₂ diffusion into microaggregates, curtailing aerobic phenol-oxidase and peroxidase activity while broadening substrate dispersion through thicker water films—behaviour consistent with the moisture-response incubations of Ndiaye and MacLeod (2012).",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.2 A soil pH threshold and the uncertain role of liming",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "ft-ph-threshold"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "The strong relationship between baseline acidity and two-year carbon release across our upland gradient leads us to propose that in situ subsoil priming is absent in soils below pH 4.5. Below this threshold, rising concentrations of monomeric Al³⁺ and proton stress suppress fast-growing copiotrophic bacteria and directly inhibit the extracellular oxidative enzymes required to depolymerise native subsoil humus. Under such strongly acidic conditions, the remaining acid-tolerant fungal community channels incoming exudate carbon primarily into maintenance respiration and cellular storage rather than co-metabolising older organic substrates. At the same time, low pH strengthens ligand exchange and Al-humus complexation on iron and aluminium oxyhydroxide surfaces, physically shielding native subsoil organic matter from enzymatic attack even when labile carbon is supplied directly into the pore network.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "If this acidity boundary holds more broadly across northern upland soils, routine agricultural liming deserves closer scrutiny as a long-term driver of deep carbon dynamics. Surface broadcasting of calcitic or dolomitic limestone is widely used on semi-improved hill pastures to maintain white clover persistence and suppress aluminium toxicity in the seedbed. In undisturbed permanent grassland, lime dissolves and migrates downward slowly, typically advancing only 1–3 cm per year (Halvorsen & Pryce, 2013), so a single surface dressing will not alter 35–65 cm chemistry overnight. Over repeated decades of pasture improvement, however—or where farmers combine deep mechanical incorporation with lime-gypsum blends to relieve subsoil acidity—alkalinity gradually shifts deep mineral horizons upward across the critical boundary. Speculatively, nudging a strongly acidic upland subsoil out of its protective regime at the same time as introducing deeper-rooting forage mixtures could unlock previously stable deep carbon stocks. Because routine agronomic lime-requirement tests sample only the top 0–15 cm, any gradual alkalinisation of the 35–65 cm layer currently goes completely unrecorded on commercial farms.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "5.3 Management cautions for upland farmers",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Recent upland advisory programmes and drought-resilience grants increasingly promote replacing shallow-rooted hill swards with deep-rooting herbal leys containing chicory, ribwort plantain, tall fescue, and red clover (Berridge, Osei & Varga, 2016). Deeper rooting clearly offers tangible grazing benefits during dry spells and deposits new structural root litter into the subsoil. Nevertheless, our field trial shows that elevated root exudation at 35–65 cm is not automatically a one-way carbon sink: on moderately acidic upland soils, labile exudates can stimulate turnover of pre-existing subsoil organic matter, offsetting part of the new root-derived carbon input, particularly during warm, dry summers. Until longer-term multi-site balances quantify whether newly stabilised microbial necromass eventually compensates for primed native losses, upland farmers and land managers should apply the following practical cautions:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Sample beneath the topsoil before claiming deep carbon gains: standard 0–15 cm agronomic cores miss both subsoil acidity gradients and changes in deep organic carbon stocks, so baseline monitoring for carbon-farming schemes should include at least one 35–65 cm depth increment.",
+    "Avoid over-liming semi-improved hill fringes: target topsoil pH strictly to the agronomic minimum needed for clover and grass persistence (typically pH 5.6–5.8 in the upper 10 cm on upland mineral soils) rather than applying precautionary maintenance dressings that accelerate downward alkalinity migration into carbon-rich acidic subsoils.",
+    "Treat deep-rooting sward conversions as agronomic resilience measures first and carbon credits second: expect potential short-term priming offsets during the first two to three years after establishment, especially in warm seasons on better-drained upland brown earths.",
+    "Refrain from routine deep subsoiling unless verified compaction restricts drainage: mechanical ripping simultaneously aerates the 35–65 cm horizon and channels fresh root exudates into previously protected soil aggregates, creating ideal conditions for rapid native carbon mineralisation.",
+    "Account for seasonal deep nitrogen release in fertiliser plans: in warm, dry summers when subsoil priming is active, modest extra mineral nitrogen from 35–65 cm may reduce mid-season fertiliser requirements slightly, whereas late-summer flushes can increase autumn nitrate leaching risk once heavy upland rains return."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Longer field campaigns spanning five to ten years, pairing continuous isotopic exudate tracing with solid-phase fractionation of newly formed mineral-associated organic matter, are now needed to establish net subsoil carbon budgets across contrasting upland soil types. Until those multi-year balances are available, soil carbon policies for northern upland agriculture should remain cautious about equating deeper rooting or aggressive soil amelioration directly with permanent subsoil carbon sequestration.",
+   "title": "",
+   "type": "para"
+  }
+ ]
+}

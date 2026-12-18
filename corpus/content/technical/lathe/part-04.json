@@ -1,0 +1,278 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "4. Error Codes",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.1 Reading of the error indication",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The digital speed controller of the BL-1840 gives an error indication in the same window in which the spindle revolutions are shown during turning. The letter E is shown at the left and two figures at the right. The lamp marked r/min goes out for the time of the error indication.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "When the controller has interrupted the drive, turn the speed adjusting knob fully to the left and put the direction selector in position 0. Wait for the spindle to come to a standstill. Take the cutting tool clear of the work by means of the cross slide handwheel. Take notice of the reading on the graduated collar if the setting is to be kept.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Read the indication before turning the main switch. On disconnecting the machine from the supply the indication disappears after a short while. It is then no longer possible to call up the number by means of the keys on the front panel.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "CAUTION",
+   "text": "The spindle can still be revolving although the figures for revolutions have disappeared from the window. Do not try the stopping of the spindle with the hand. Keep also the chuck key away from the chuck until all movement has ceased.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "In the following table the remedies are given in the order suitable for checking at the machine. For the meaning of left and right it is understood that the operator stands on the handwheel side of the carriage, facing the machine.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 4. Error indications of the spindle speed controller",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "Code",
+     "Description",
+     "Remedy"
+    ],
+    [
+     "E01",
+     "Undervoltage. The supply voltage at the controller is too low.",
+     "Check that the plug is properly home in the wall socket. If an extension lead is in use, connect the machine directly to the wall socket for trial. Have the supply voltage checked if the indication comes again."
+    ],
+    [
+     "E03",
+     "Overcurrent in the spindle motor.",
+     "Reduce the depth of cut and wait 30 s before resetting. Check also that the carriage has not run up against a stop."
+    ],
+    [
+     "E05",
+     "Overtemperature of the controller. The permissible temperature at the cooling ribs has been exceeded.",
+     "Allow the controller to cool with the drive stopped. See that there is free passage of air at the back of the headstock and below the controller box. For cleaning, disconnect the plug."
+    ],
+    [
+     "E07",
+     "Chuck guard open (guard interlock switch SQ1).",
+     "See the resetting instruction immediately below the table."
+    ],
+    [
+     "E11",
+     "Signal from the spindle speed sensor lost.",
+     "Stop the drive and disconnect the plug. Check the condition and seating of the driving belt. If the belt is in order, have the speed sensor and its connecting lead checked by Talvik service."
+    ]
+   ],
+   "facts": [
+    "lathe-e03-overcurrent",
+    "lathe-e07-guard"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "After E07, close the chuck guard and keep the RESET key pressed down for 2 seconds. It is not necessary to switch off the power.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "lathe-e07-reset-rule"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.2 Returning the controller to working condition",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The RESET key is the small key below the indicator window. Press at the middle of the key with the ball of the finger. When pressing at the edge only, the movement of the key can be felt although the contact has not been made. Do not press with a pencil or other pointed article.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For the ordinary resetting, having attended to the matter given in the table, press RESET once and release it. The window should now show 0 and the r/min lamp should light. Where cooling is required, the time taken depends considerably on the temperature in the working room. Repeated pressing of the key during cooling is of no advantage.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Make the trial run as follows. If a screw thread was being cut at the time of interruption, observe also the instruction under 4.4 before moving the carriage.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "See that the tool has clearance also at the largest diameter of the piece. Allow for any projecting part of the chuck jaws.",
+    "Disengage the longitudinal feed. Leave the direction selector at 0 until the zero reading is obtained in the window.",
+    "Please to ensure the guard is closed. Select the direction of rotation used for the work.",
+    "Press the green starting button and turn the speed adjusting knob slowly to the right until the spindle runs evenly.",
+    "Let the machine run without cutting for approximately one minute. Observe the reading and listen for any unusual sound from the belt end.",
+    "Press the red stopping button. Wait until the spindle has stopped before bringing the tool again to the work."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "NOTE",
+   "text": "At the left end of the travel of the speed adjusting knob there is a small distance over which turning of the knob has no effect on the spindle speed. This belongs to the adjustment of the knob. Do not loosen its fixing screw for this reason.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.3 Checks to be made by the operator",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If the trouble occurs when another machine in the working room is started, take notice of which machines were running together. Sockets situated on different walls can be connected to one and the same group fuse. Give this information to the electrician when asking for a check of the supply.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For checking the air openings, draw the mains plug out of the socket and move the chip tray sufficiently out to see the lower edge of the box. A strip of oily chips sometimes remains hanging over the edge behind the tray. Remove it with the chip hook. Clean the slots with a dry brush and a vacuum cleaner. Do not blow chips through the slots with pressure air.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "When putting the tray back, see that its rear upstand goes behind the small drip plate. If left in front of the plate, the tray will stand out at the handwheel side and cutting oil can run down on the bench.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Inspect the belt only with the mains plug drawn out. Remove the left end cover and look particularly at the portion of belt entering the small pulley. Loose threads at the edge, missing teeth or a deposit of black rubber crumbs below the pulley are reasons for renewing the belt. Fit the end cover and tighten both its screws before connecting the machine.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "WARNING",
+   "text": "Opening of the electrical box is not included in the operator's checks. Electrical charge remains in the controller for a time after disconnection. Leave work inside the box to a qualified service electrician.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.4 Interruption during screw cutting",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If the half nuts are engaged, leave them engaged until you have decided how the tool is to be returned to the beginning of the thread. With the half nuts engaged the carriage follows the spindle also during the trial run. See particularly how much free travel remains towards the chuck or towards a shoulder on the piece.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Where there is insufficient travel for the trial, withdraw the tool well outside the thread and disengage the half nuts. In this case the position of the tool in the thread must be found anew. Make a light trial pass with the point just touching the work and examine the track before setting on the cutting depth.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.5 When applying for service",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If the indication returns on the trial run, discontinue use of the machine. Enter the following particulars on the service request. The manufacturing number is stamped on the machine plate at the tailstock end of the bed. Please to give also the letters preceding the number.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Machine type and complete manufacturing number.",
+    "Indication as read in the window, including the first zero where shown.",
+    "Whether the indication appeared on connection of the supply, on starting, during running or on stopping.",
+    "Approximate spindle revolutions, belt position and direction of rotation.",
+    "Material and diameter of the work and the operation being carried out.",
+    "Checks already made and the result of the trial run, if made."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If the window remains quite dark, mention separately whether the lamp in the main switch lights. A dark window is to be reported as such. Do not enter the figure 0 on the service request unless this figure was actually seen in the window.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

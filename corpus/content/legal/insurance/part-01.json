@@ -1,0 +1,313 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Declarations Page",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Larkspur Mutual Insurance Company",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Renter's and Contents Policy • Personal Lines Underwriting",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "form",
+   "title": "Policy particulars and schedule of insurance",
+   "text": "",
+   "items": [
+    "Policy number = LMR-3308-2215",
+    "Named insured = Dana Okafor",
+    "Mailing address = 218 Linnet Street, Unit 4B, Bellweather, IL 60872",
+    "Policy period begins = 1 April 2025",
+    "Policy period ends = 1 April 2026",
+    "Time of commencement and expiry = 12:01 a.m. local time at the insured location in each case",
+    "Transaction = New policy",
+    "Date issued = 20 March 2025",
+    "Location 1 — Flat = 218 Linnet Street, Unit 4B, Bellweather, IL 60872",
+    "Location 1 — Occupancy = Rented residence",
+    "Location 1 — Coverage A, personal contents limit = $30,000",
+    "Location 2 — Shop = 41 Corvel Street, Unit 3, Bellweather, IL 60872",
+    "Location 2 — Occupancy = Rented retail shop",
+    "Location 2 — Coverage A, business property limit = $40,000",
+    "Standard deductible = $500",
+    "Endorsements attached = LM-WB-04 — Sudden Water Escape and Storm Roof Leak"
+   ],
+   "rows": [],
+   "facts": [
+    "ins-declarations"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We issue this policy to the person named above in return for payment of the premium. We agree to insure the property described in the schedule on the terms set out in this policy. Please keep these Declarations with the policy and the attached endorsement.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "How to read the schedule",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Each location has its own entry. Read the occupancy, kind of property and limit together. The location number is a convenient way of referring to the premises throughout the policy. It has no bearing on the order in which we settle a claim.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The limit beside each kind of property is the most we will pay under that entry for any one occurrence. Any smaller limit stated in Section II for a particular article or group of articles forms part of the applicable limit. An unused amount under one entry cannot be transferred to the other entry.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The standard deductible applies to each occurrence unless a different deductible is expressly shown for the cover concerned. If the same occurrence damages insured property at both locations, we take the standard deductible only once in working out your total payment.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "form",
+   "title": "Occupancy and property particulars",
+   "text": "",
+   "items": [
+    "Interest in premises — Location 1 = Tenant",
+    "Use of flat for trade or manufacture = None declared",
+    "Interest in premises — Location 2 = Tenant",
+    "Trade carried on at shop = Retail sale of stationery and paper goods",
+    "Business ownership = Sole proprietor",
+    "Shop property declared = Stock, shop furniture and equipment",
+    "Additional insured = None",
+    "Person entitled to receive loss payments in your place = None"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Please check the unit numbers",
+   "text": "In a building with several tenants, the street address alone may identify more space than you rent. Tell us if a unit number is missing or if you rent a separate stockroom, garage or storage locker that you expected to see in the schedule.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Premium and billing",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "form",
+   "title": "Premium for the policy period",
+   "text": "",
+   "items": [
+    "Personal contents premium = $186.00",
+    "Business property premium = $364.00",
+    "Additional premium for water cover = $68.00",
+    "Total premium = $618.00",
+    "Payment plan = Annual",
+    "Bill to = Named insured",
+    "Billing address = Same as mailing address",
+    "First payment due = 1 April 2025"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The premium shown is for the full policy period. The amount in the total premium box includes the charge for the endorsement. A payment you made when you applied for insurance will be credited to your account. The issue of these Declarations does not acknowledge receipt of payment.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "form",
+   "title": "Where to reach us",
+   "text": "",
+   "items": [
+    "Issuing office = Larkspur Mutual Insurance Company, Personal Lines Underwriting",
+    "Correspondence = 76 Tern Court, Bellweather, IL 60872",
+    "Policy enquiries = 312-555-0146",
+    "Claims, day or night = 312-555-0178",
+    "Office reference = BW / PL / 06"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Please give us your policy number when you write or call. For a change of mailing address, give us both the old and the new address and the date you want us to begin using the new one. Changing where we send your mail does not change the premises we insure.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If you have suffered a loss, see Section V, Conditions and Making a Claim. You can use the claims number above even if you have yet to work out which items are damaged or how much it will cost to replace them.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Section I: Definitions",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We use the following words and expressions in a particular way. Their meanings apply throughout this policy, including the Declarations and any endorsement, unless we give a different meaning expressly for use in a particular provision. A word in the singular includes the plural where the sense requires it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**1. We, us and our** mean Larkspur Mutual Insurance Company, the company issuing this policy. When we ask you to give us notice of a loss, you may do so through the claims office shown on the Declarations.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**2. You and your** mean the named insured shown on the Declarations. Where you carry on business as a sole proprietor, these words include you acting in that capacity. Using a trading name on your shop sign, receipts or orders does not make the business a separate insured person.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**3. Insured location** means the part of a building you rent and occupy at an address shown in the schedule, identified by the unit number where one is given. It includes a cupboard or storeroom inside that unit. A common stairway, entrance hall or loading area shared with other tenants is outside your unit.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**4. Personal contents** means movable things you own or use for ordinary private or household purposes. Clothing, kitchen utensils, books and a freestanding wardrobe are examples. An article you keep principally for use in earning a living falls within the definition of business property even if you sometimes use it for personal errands or correspondence.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**5. Business property** means stock, furniture, tools, machines, supplies and other movable articles you own and use principally in the trade shown on the Declarations. Stock includes goods held for sale and the boxes, wrapping and other packing materials you supply with those goods. Shop furniture includes movable counters and display stands.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**6. Occurrence** means an event that causes physical loss of or damage to property. We treat all loss or damage arising from the same event as one occurrence. For example, if a shelf gives way and several articles break as they fall, each broken article belongs to the same occurrence. Finding another broken article when you clear up does not create a separate occurrence.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**7. Sudden and accidental** means that the damage begins abruptly and is discovered within 72 hours after it begins. Damage that develops over a period of weeks is not sudden, even if you notice the whole extent of it at once. This definition governs the use of “sudden and accidental” in Endorsement LM-WB-04.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "ins-def-sudden"
+   ]
+  },
+  {
+   "type": "aside",
+   "title": "Discovery and notice",
+   "text": "Discovery is when the damage first comes to light. Giving us notice is a separate step. See Section V for what to do once you learn of damage. If you are unsure when it began, tell us what you saw and when you last saw the property in good condition.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**8. Deductible** means the part of a covered loss you bear yourself. We subtract it in calculating the amount payable to you. You do not have to send us the amount of the deductible when you make a claim.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**9. Plumbing system** means the fixed pipes, joints, valves and fittings that supply water to or carry waste water away from the premises. It includes the fixed connections serving a sink, bath or toilet. Roof gutters, downspouts and surface water drains are outside this definition.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**10. Roof** means the outer covering of a building together with the flashing and other fitted parts that keep weather out where the covering meets a wall, chimney, vent or skylight. The ceiling inside your unit is a separate part of the building.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**11. Surface water** means rainwater or meltwater lying on or flowing over the ground, including water running across a paved yard, pavement or driveway. It may collect in a low spot or flow towards a doorway without forming a stream.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**12. Endorsement** means a provision attached to and forming part of this policy that adds to or changes its terms. Where an endorsement and the printed policy give different instructions on the same point, the endorsement applies to the extent of the difference. All other terms remain in effect.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A definition helps you identify the property or event we are describing. To see whether a particular loss is covered, read Section II, Coverage A – Personal Property, together with Section IV, Exclusions, and the endorsement listed on the Declarations.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

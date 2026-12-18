@@ -1,0 +1,406 @@
+{
+ "queries": [
+  {
+   "query": "hollowmere swamp crone deal what do the pcs actually get out of it",
+   "before": [],
+   "type": "synthesis",
+   "hard": false,
+   "facts": [
+    "mire-brackwater-boon"
+   ],
+   "answer": "In mire, Mother Brackwater’s Bargain grants one day and night of safe passage without getting lost or rolling random encounters. Overview & Hooks also offers the means to put the singers to rest in exchange for fetching her wedding things.",
+   "id": "ttrpg-tune-1-01",
+   "proof": [
+    "She’ll supply the means of putting the singers to rest if somebody will undertake to fetch her wedding things out of the king’s bed.",
+    "In exchange Mother grants the whole company safe passage through the fen for one day and one night.",
+    "During that time they cannot lose their way and the referee makes no rolls for random encounters."
+   ]
+  },
+  {
+   "query": "one eyed harbormaster w the pet seagull whats his name",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "port-harbourmaster"
+   ],
+   "answer": "That's Harbourmaster Quill Dannaway from the Gullwrack gazetteer. He is one-eyed, but his pet is a tame cormorant named Bishop, not a seagull.",
+   "id": "ttrpg-tune-1-02"
+  },
+  {
+   "query": "gullwrack fence npc where do they do business",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "port-fence"
+   ],
+   "answer": "The fence is Silla 'Pennywhistle' Marrow, and she does business at the Tarred Rope.",
+   "id": "ttrpg-tune-1-03"
+  },
+  {
+   "query": "ferryman hook how long has he been gone",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "mire-hook-ferryman"
+   ],
+   "answer": "In The Drowned Fen of Hollowmere, the ferryman Tobiah Grell has been missing for three days when the adventure starts.",
+   "id": "ttrpg-tune-1-04"
+  },
+  {
+   "query": "red haskett bounty amount",
+   "before": [],
+   "type": "lookup",
+   "hard": true,
+   "facts": [
+    "handouts-haskett-200",
+    "port-haskett-500"
+   ],
+   "answer": "The wanted poster in the props pack offers 200 gold crowns. The later Gullwrack gazetteer says the bounty has gone up to 500 gold crowns, so 500 is the current figure.",
+   "id": "ttrpg-tune-1-05"
+  },
+  {
+   "query": "fen king husk cr ac hp + the drowning grab dc",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "mire-fenking-statblock"
+   ],
+   "answer": "The Fen-King's Husk is CR 8, AC 16, HP 136. Its Drowning Grasp is a DC 16 Strength save, and its lair action on initiative 20 raises the water by one foot.",
+   "id": "ttrpg-tune-1-06"
+  },
+  {
+   "query": "mudlark ghouls stats how many show up",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "mire-mudlark-ghouls"
+   ],
+   "answer": "Mudlark Ghouls are CR 1, AC 12, HP 22, with a claw that deals 1d6+2. They come in packs of 1d4+2.",
+   "id": "ttrpg-tune-1-07"
+  },
+  {
+   "query": "barrow thane legendary resistance how many per day",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "crypts-barrow-thane"
+   ],
+   "answer": "The Barrow Thane has Legendary Resistance 2/day and three legendary actions. It's CR 11, AC 18, HP 187.",
+   "id": "ttrpg-tune-1-08"
+  },
+  {
+   "query": "council of nets number of seats",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "port-council-nine"
+   ],
+   "answer": "The Council of Nets has nine seats, and guild heads hold them.",
+   "id": "ttrpg-tune-1-09"
+  },
+  {
+   "query": "brine ward duration",
+   "before": [],
+   "type": "exact-value",
+   "hard": true,
+   "facts": [
+    "mire-brine-ward-10min",
+    "relics-brine-ward-1hr"
+   ],
+   "answer": "The Hollowmere sidebar gives Brine Ward a duration of 10 minutes. The Tidewright's Compendium revisions section corrects this: it is a level 2 abjuration that lasts 1 hour, and that is the current version.",
+   "id": "ttrpg-tune-1-10"
+  },
+  {
+   "query": "which pdf has the d20 coastal crypt encounter table",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "crypts-coastal-d20"
+   ],
+   "answer": "It's in Below the Lychgate: Undead & Their Crypts. On that table, 17–18 is 1d4 brine wights.",
+   "id": "ttrpg-tune-1-11"
+  },
+  {
+   "query": "tavern generator w the lamprey example which book",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "tables-tavern-gilded-lamprey"
+   ],
+   "answer": "It's the zine ROLL ME, SAILOR #3. Its tavern generator uses The Gilded Lamprey as the worked example.",
+   "id": "ttrpg-tune-1-12"
+  },
+  {
+   "query": "where's the trident that shoves ppl back",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "relics-tidecaller-trident"
+   ],
+   "answer": "It's the Tidecaller Trident in The Tidewright's Compendium of Relics and Rites. It is a +1 weapon that deals 1d8+1 piercing and pushes the target 10 ft on a hit, once per turn.",
+   "id": "ttrpg-tune-1-13"
+  },
+  {
+   "query": "crab monster with 2 big pincers statblock which book",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "best-shrike-crab"
+   ],
+   "answer": "That's the Shrike Crab in Brine & Bog: A Bestiary of Shore and Marsh. It is CR 2, AC 15, HP 39, with two pincer attacks at 2d8 each.",
+   "id": "ttrpg-tune-1-14"
+  },
+  {
+   "query": "haskett poster sketch what tattoo",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "handouts-haskett-crab-tattoo"
+   ],
+   "answer": "The woodcut on the wanted poster shows Red Haskett with a crab tattoo on his neck.",
+   "id": "ttrpg-tune-1-15"
+  },
+  {
+   "query": "wax seal on harbour notice what animal",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "handouts-heron-seal"
+   ],
+   "answer": "The seal shows a heron holding a key.",
+   "id": "ttrpg-tune-1-16"
+  },
+  {
+   "query": "sunken chapel bell carving words",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "mire-bell-inscription"
+   ],
+   "answer": "The drowned chapel bell has an eel coiled through it and is carved with 'RING FOR THE LOST'.",
+   "id": "ttrpg-tune-1-17"
+  },
+  {
+   "query": "sedge widow art how many fingers",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "best-sedge-widow-hands"
+   ],
+   "answer": "The colour plate in Brine & Bog shows the Sedge Widow with seven long fingers on each hand.",
+   "id": "ttrpg-tune-1-18"
+  },
+  {
+   "query": "lighthouse at end of breakwater + the reef by it, how shallow",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "maps-corrow-light",
+    "maps-teeth-reef"
+   ],
+   "answer": "maps, Plate I, shows Corrow Light at the east breakwater’s tip and the Teeth reef immediately north at 3 fathoms. port, Welcome to Gullwrack, says only breakwater lanterns light the harbour mouth. Neither passage gives a publication date.",
+   "id": "ttrpg-tune-1-19",
+   "proof": [
+    "At the seaward tip of the east breakwater stands a round stone lighthouse rendered in small isometric elevation with a domed lantern gallery and fine ink rays, labelled 'Corrow Light'.",
+    "Immediately north of Corrow Light across the harbour approach lies a cluster of jagged stippled crags ringed by broken wave-lines marking a submerged reef, labelled 'Teeth — 3 fathoms'.",
+    "Our helmsman brought us through the narrow channel by the lanterns on the breakwater—a double file of iron-caged oil lamps swaying on stout oak posts along the granite mole.",
+    "Nothing grander lights the harbour mouth"
+   ]
+  },
+  {
+   "query": "pcs heard the drowned lamplighter rumour, any loot tie in?",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "port-rumour-lamplighter",
+    "relics-lantern-drowned"
+   ],
+   "answer": "Rumour 3 on the gazetteer's d8 table says the drowned lamplighter walks the breakwater on moonless nights. The Tidewright's Compendium has a matching item, the Lantern of the Drowned: it has 3 charges, and 1 charge calls a CR 3 Drowned Lamplighter to serve for 1 hour.",
+   "id": "ttrpg-tune-1-20"
+  },
+  {
+   "query": "syndic fenn secretly dealing w the swamp hag? what would that cost her",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "tables-rumour-syndic-widow",
+    "best-sedge-widow-price",
+    "best-sedge-widow-cr5"
+   ],
+   "answer": "Rumour 14 on the d20 table in ROLL ME, SAILOR #3 says Syndic Fenn has been rowing out to pay the Sedge Widow. In Brine & Bog, the Widow's price for any bargain is one year of the bargainer's life, and the character visibly ages. Her stats are CR 5, AC 14, HP 82.",
+   "id": "ttrpg-tune-1-21"
+  },
+  {
+   "query": "brackwater vs sedge widow, whose bargain price is nastier",
+   "before": [],
+   "type": "comparison",
+   "hard": true,
+   "facts": [
+    "mire-brackwater-price",
+    "best-sedge-widow-price"
+   ],
+   "answer": "In mire, Brackwater’s safe passage costs the permanent memory of your last words to a loved one. The overview separately asks for her wedding things to put the singers to rest. In bestiary, Her Terms, the Sedge Widow takes one year of life immediately. Which is worse is your call.",
+   "id": "ttrpg-tune-1-22",
+   "proof": [
+    "She’ll supply the means of putting the singers to rest if somebody will undertake to fetch her wedding things out of the king’s bed.",
+    "Her sole price is the last words one adventurer spoke to somebody they love.",
+    "The instant Mother claps the lid on the pot, those words are gone forever from the speaker’s memory.",
+    "For any bargain, large or small, her price is one year of the bargainer's life."
+   ]
+  },
+  {
+   "query": "undead fodder: ashen choir thing vs brine wight stats",
+   "before": [],
+   "type": "comparison",
+   "hard": true,
+   "facts": [
+    "crypts-chorister",
+    "best-brine-wight-cr6"
+   ],
+   "answer": "crypts, Lesser Dead, gives the Ashen Chorister CR 1/2, AC 11, HP 13. Its dirge gives living listeners within 30 ft. disadvantage on concentration checks. bestiary, Table 4.2, gives the Brine Wight CR 6, AC 15, HP 90 and a touch draining 1d4 Constitution. crypts, Coastal Crypt, lists each wight at CR 5. Neither source gives a publication date. You decide which rating to use.",
+   "id": "ttrpg-tune-1-23",
+   "proof": [
+    "CR | 1/2\nAC | 11\nHP | 13 (3d8)",
+    "Living creatures within 30 ft. that hear it have disadvantage on concentration checks.",
+    "Brine Wight | 6 | 15 | 90 | Drains 1d4 Constitution",
+    "17–18 | 1d4 brine wights | 5"
+   ]
+  },
+  {
+   "query": "who actually rules gullwrack, the reeve lady or syndic?",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "mire-ruler-reeve",
+    "handouts-notice-reeve-curfew",
+    "port-ruler-syndic"
+   ],
+   "answer": "mire, The empty ferry, names Lady-Reeve Corvina Ashcombe as ruler. The curfew notice in handouts is issued in her name. port, Government & Factions, says Harbour Syndic Odala Fenn rules through the Council of Nets. The supplied texts give no publication dates or succession. You decide which account to use.",
+   "id": "ttrpg-tune-1-24",
+   "proof": [
+    "The nearest port, Gullwrack, is ruled by Lady-Reeve Corvina Ashcombe, who offers 60 silver pieces for reliable word of Grell.",
+    "BY ORDER OF THE LADY-REEVE CORVINA ASHCOMBE",
+    "Harbour Syndic Odala Fenn rules Gullwrack through the Council of Nets."
+   ]
+  },
+  {
+   "query": "reed crown gp value",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "mire-reed-crown-750",
+    "relics-reed-crown-1200"
+   ],
+   "answer": "The Hollowmere adventure values the Reed Crown at 750 gp and says it lets the wearer speak with marsh birds. The later Tidewright's Compendium values it at 1,200 gp, says it needs attunement, and gives 1 hour of water breathing per day. The Compendium is the more recent source.",
+   "id": "ttrpg-tune-1-25"
+  },
+  {
+   "query": "quick rundown hollowmere adventure for tmrw",
+   "before": [],
+   "type": "overview",
+   "hard": true,
+   "facts": [
+    "mire-hook-ferryman",
+    "mire-chapel-northeast",
+    "mire-brackwater-boon",
+    "mire-fenking-statblock",
+    "mire-reed-crown-750"
+   ],
+   "answer": "It's for levels 5–7. The ferryman Tobiah Grell has been missing for three days, and the party follow him into a flooded fen village. From there they visit a sunken chapel (north-east edge on the adventure's own map) and can strike a bargain with Mother Brackwater for a day of safe passage. It ends in a fight with the Fen-King's Husk (CR 8, AC 16, HP 136), and the reward is the Reed Crown.",
+   "id": "ttrpg-tune-1-26"
+  },
+  {
+   "query": "red haskett statblock",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "The library has no stat block for Red Haskett. The closest material is the wanted poster (crab tattoo, 200 crowns) and the gazetteer's raised 500-crown bounty.",
+   "id": "ttrpg-tune-1-27"
+  },
+  {
+   "query": "sedge widow lair actions",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "None of the books give the Sedge Widow lair actions. Brine & Bog only has her basic stats (CR 5, AC 14, HP 82) and her year-of-life bargain price.",
+   "id": "ttrpg-tune-1-28"
+  },
+  {
+   "query": "where does mags grell live",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "The library doesn't say where Mags lives. She only appears as the person Tobiah Grell writes his letter to, the one about the lights under the water knowing his name.",
+   "id": "ttrpg-tune-1-29"
+  },
+  {
+   "query": "saltcoil wyrm cr",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [],
+   "answer": "CR 6, in bestiary, Shoreline Creatures, The Saltcoil Wyrm.",
+   "id": "ttrpg-tune-1-30",
+   "proof": [
+    "Type: Large monstrosity | Challenge Rating: 6 | Alignment: Unaligned | Speed: 30 ft., swim 50 ft., burrow 10 ft. (sand only)"
+   ]
+  },
+  {
+   "query": "the undead book has diff numbers tho?? which one",
+   "before": [
+    "drowned lamplighter statblock"
+   ],
+   "type": "follow-up",
+   "hard": true,
+   "facts": [
+    "best-lamplighter-cr3",
+    "crypts-lamplighter-cr5"
+   ],
+   "answer": "bestiary, Table 4.1, gives CR 3, AC 13, HP 45 and a DC 13 Wisdom lure. crypts, Lesser Dead, gives CR 5, AC 14, HP 71 and DC 14 Wisdom for Harbour Light. relics, Lantern of the Drowned, gives its summoned version CR 3, AC 14, HP 52. The supplied texts give no publication dates or replacement rule. You decide which version to use.",
+   "id": "ttrpg-tune-1-31",
+   "proof": [
+    "Drowned Lamplighter | 3 | 13 | 45 | DC 13 Wis save or charmed",
+    "CR | 5\nAC | 14\nHP | 71 (11d8 + 22)",
+    "Each living creature within 60 ft. that sees the flame must make a DC 14 Wisdom save.",
+    "Size: Medium | Type: Undead | Challenge rating: 3 | Armour class: 14 | Hit points: 52 (8d8 + 16)"
+   ]
+  },
+  {
+   "query": "does the map folio agree on that",
+   "before": [
+    "hollowmere sunken chapel which side of the village"
+   ],
+   "type": "follow-up",
+   "hard": true,
+   "facts": [
+    "mire-chapel-northeast",
+    "maps-chapel-southwest"
+   ],
+   "answer": "No. The adventure's village map puts the sunken chapel at the north-east edge, but the Salt & Sedge Map Folio puts it at the south-west edge. The folio is newer, but nothing says which one is correct.",
+   "id": "ttrpg-tune-1-32"
+  }
+ ]
+}

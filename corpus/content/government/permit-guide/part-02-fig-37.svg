@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<defs>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#f3f8f8"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#ffca44"/><stop offset="1" stop-color="#efa51b"/></linearGradient>
+<linearGradient id="teal" x1="0" y1="0" x2="0.7" y2="1"><stop stop-color="#21b5c2"/><stop offset="1" stop-color="#00869b"/></linearGradient>
+<linearGradient id="green" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#8acb56"/><stop offset="1" stop-color="#4aab49"/></linearGradient>
+<radialGradient id="dial"><stop stop-color="#ffffff"/><stop offset="0.86" stop-color="#fcfefe"/><stop offset="1" stop-color="#eef4f5"/></radialGradient>
+</defs>
+<rect width="800" height="600" fill="url(#paper)"/>
+<path d="M0 0H800V8H0Z" fill="#173e50"/>
+<path d="M0 8H267V12H0Z" fill="#f5b32a"/><path d="M267 8H533V12H267Z" fill="#079bab"/><path d="M533 8H800V12H533Z" fill="#65b84c"/>
+<text x="400" y="62" text-anchor="middle" font-family="sans-serif" font-size="31" font-weight="700" letter-spacing="2.1" fill="#173e50">PERMITTED TRADING HOURS</text>
+<path d="M32 84H768" stroke="#d6e3e6" stroke-width="1.5"/>
+<g transform="translate(264 336)">
+<circle cy="4" r="201" fill="#dbe6e9" opacity="0.6"/>
+<circle r="201" fill="#fff" stroke="#d6e3e7" stroke-width="1.5"/>
+<circle r="190" fill="#f8fafb"/>
+<g fill="none" stroke="#e2e8eb" stroke-width="28">
+<circle r="174"/><circle r="141"/><circle r="108"/>
+</g>
+<g fill="none" stroke-width="28" stroke-linecap="butt">
+<path d="M168.071 45.035 A174 174 0 1 1 -150.688 -87" stroke="url(#gold)"/>
+<path d="M136.196 36.494 A141 141 0 1 1 -70.5 -122.11" stroke="url(#teal)"/>
+<path d="M108 0 A108 108 0 1 1 -54 -93.531" stroke="url(#green)"/>
+</g>
+<g fill="none" stroke="#fff" stroke-width="1.5" opacity="0.47">
+<path d="M179.662 48.14 A186 186 0 1 1 -161.081 -93"/>
+<path d="M147.787 39.599 A153 153 0 1 1 -76.5 -132.502"/>
+<path d="M120 0 A120 120 0 1 1 -60 -103.923"/>
+</g>
+<g stroke="#fff" stroke-width="2.4">
+<path d="M121.707 32.612L182.56 48.918"/>
+<path d="M93 0H123"/>
+<path d="M-137.698 -79.5L-163.679 -94.5"/>
+<path d="M-46.5 -80.54L-78 -135.1"/>
+</g>
+<g stroke="#829da8" stroke-width="1.7" stroke-linecap="round">
+<path d="M0 -193V-198 M49.953 -186.424L51.246 -191.253 M96.5 -167.143L99 -171.473 M136.472 -136.472L140.007 -140.007 M167.143 -96.5L171.473 -99 M186.424 -49.953L191.253 -51.246 M193 0H198 M186.424 49.953L191.253 51.246 M167.143 96.5L171.473 99 M136.472 136.472L140.007 140.007 M96.5 167.143L99 171.473 M49.953 186.424L51.246 191.253 M0 193V198 M-49.953 186.424L-51.246 191.253 M-96.5 167.143L-99 171.473 M-136.472 136.472L-140.007 140.007 M-167.143 96.5L-171.473 99 M-186.424 49.953L-191.253 51.246 M-193 0H-198 M-186.424 -49.953L-191.253 -51.246 M-167.143 -96.5L-171.473 -99 M-136.472 -136.472L-140.007 -140.007 M-96.5 -167.143L-99 -171.473 M-49.953 -186.424L-51.246 -191.253"/>
+</g>
+<g stroke="#214b5d" stroke-width="3" stroke-linecap="round">
+<path d="M0 -191V-201 M191 0H201 M184.492 49.434L194.151 52.023 M0 191V201 M-191 0H-201 M-165.411 -95.5L-174.071 -100.5 M-95.5 -165.411L-100.5 -174.071"/>
+</g>
+<circle r="90" fill="url(#dial)" stroke="#dce7e9" stroke-width="1.5"/>
+<g transform="translate(0 -48)">
+<path d="M4 -19A20 20 0 1 0 20 8A18 18 0 0 1 4 -19Z" fill="#264f68"/>
+<path d="M-12 -12A19 19 0 0 0 13 15A20 20 0 0 1 -12 -12Z" fill="#163e58"/>
+<path d="M15 -19L16.8 -13.8L22 -12L16.8 -10.2L15 -5L13.2 -10.2L8 -12L13.2 -13.8Z" fill="#eab02d"/>
+<circle cx="26" cy="-3" r="2.1" fill="#7294a5"/><circle cx="-22" cy="-15" r="1.7" fill="#7294a5"/>
+</g>
+<g stroke="#cadbdf" stroke-width="1.5" stroke-linecap="round"><path d="M-59 0H-10M10 0H59"/></g>
+<circle r="4" fill="#fff" stroke="#8ca9b3" stroke-width="2"/>
+<g transform="translate(0 47)">
+<g stroke="#efaa22" stroke-width="3.5" stroke-linecap="round"><path d="M0 -26V-20M13 -22.517L10 -17.321M22.517 -13L17.321 -10M26 0H20M22.517 13L17.321 10M13 22.517L10 17.321M0 26V20M-13 22.517L-10 17.321M-22.517 13L-17.321 10M-26 0H-20M-22.517 -13L-17.321 -10M-13 -22.517L-10 -17.321"/></g>
+<circle r="15.5" fill="url(#gold)"/>
+<path d="M-10 -5Q-7 -12 1 -11" fill="none" stroke="#ffe792" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<g font-family="sans-serif" font-size="17" font-weight="700" fill="#173e50">
+<text x="0" y="-214" text-anchor="middle">00:00</text>
+<text x="208" y="6">06:00</text>
+<text x="201" y="62">07:00</text>
+<text x="0" y="229" text-anchor="middle">12:00</text>
+<text x="-208" y="6" text-anchor="end">18:00</text>
+<text x="-181" y="-103" text-anchor="end">20:00</text>
+<text x="-108" y="-185" text-anchor="middle">22:00</text>
+</g>
+</g>
+<g>
+<rect x="526" y="224" width="252" height="230" rx="18" fill="#dbe6e9" opacity="0.65"/>
+<rect x="526" y="220" width="252" height="230" rx="18" fill="#ffffff" stroke="#d6e3e6" stroke-width="1.5"/>
+<path d="M545 297H759M545 373H759" stroke="#e1eaed" stroke-width="1.5"/>
+<g transform="translate(559 259)"><circle r="16" fill="#fff4d8"/><circle r="11" fill="url(#gold)"/><path d="M-6 -5Q-2 -9 4 -7" fill="none" stroke="#ffe697" stroke-width="2" stroke-linecap="round"/></g>
+<g transform="translate(559 335)"><circle r="16" fill="#daf3f5"/><circle r="11" fill="url(#teal)"/><path d="M-6 -5Q-2 -9 4 -7" fill="none" stroke="#7dd8df" stroke-width="2" stroke-linecap="round"/></g>
+<g transform="translate(559 411)"><circle r="16" fill="#e5f5de"/><circle r="11" fill="url(#green)"/><path d="M-6 -5Q-2 -9 4 -7" fill="none" stroke="#bbe59b" stroke-width="2" stroke-linecap="round"/></g>
+<g font-family="sans-serif" font-size="17" font-weight="700" fill="#173e50">
+<text x="584" y="265">Zone A: 07:00–20:00</text>
+<text x="584" y="341">Zone B: 07:00–22:00</text>
+<text x="584" y="417">Zone C: 06:00–22:00</text>
+</g>
+</g>
+<path d="M32 583H768" stroke="#d6e3e6" stroke-width="1.5"/>
+</svg>

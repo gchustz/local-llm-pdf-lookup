@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="Arial, Helvetica, sans-serif">
+<defs>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f4f86"/><stop offset="0.5" stop-color="#4f8fbd"/><stop offset="1" stop-color="#a9d6e2"/></linearGradient>
+<linearGradient id="rock" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a8479"/><stop offset="1" stop-color="#4f4b45"/></linearGradient>
+<linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0dfaa"/><stop offset="1" stop-color="#d8c185"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#ffd9a0"/></marker>
+</defs>
+<rect width="800" height="800" fill="#fbfaf5"/>
+<rect width="800" height="660" fill="url(#sea)"/>
+<!-- land -->
+<path d="M0,640 C100,645 180,625 255,612 C300,600 335,520 360,480 C380,452 390,445 400,443 C410,445 420,452 440,480 C465,520 500,600 545,612 C620,625 700,645 800,640 L800,800 L0,800Z" fill="url(#sand)"/>
+<path d="M0,700 C100,705 180,690 255,672 L255,800 L0,800Z M800,700 C700,705 620,690 545,672 L545,800 L800,800Z" fill="#9fb77a" opacity="0.8"/>
+<path d="M255,612 C300,600 335,520 360,480 C380,452 390,445 400,443 C410,445 420,452 440,480 C465,520 500,600 545,612 L560,800 L240,800Z" fill="url(#rock)"/>
+<g fill="none" stroke="#2e2b27" stroke-width="1" opacity="0.6">
+<path d="M375,490 L395,510 L385,540 M425,495 L410,520 L430,550 M340,560 L365,575 L350,610 M460,565 L440,590 L470,620 M400,560 L395,600 L415,640 M320,600 L335,640 M485,610 L470,650"/>
+</g>
+<!-- contours -->
+<g fill="none" stroke="#e8f6ff" stroke-width="1.6" stroke-dasharray="7 5">
+<path d="M0,605 C100,605 190,590 255,572 C310,555 345,470 372,430 C388,408 396,402 400,400 C404,402 412,408 428,430 C455,470 490,555 545,572 C610,590 700,605 800,605"/>
+<path d="M0,550 C110,548 200,535 262,515 C320,495 350,400 375,370 C390,350 397,342 400,340 C403,342 410,350 425,370 C450,400 480,495 538,515 C600,535 690,548 800,550"/>
+<path d="M0,480 C120,475 210,455 270,430 C330,400 355,330 380,300 C390,288 397,284 400,283 C403,284 410,288 420,300 C445,330 470,400 530,430 C590,455 680,475 800,480"/>
+</g>
+<!-- crests -->
+<g fill="none" stroke="#0d2a52" stroke-width="2.2">
+<path d="M0,70 L800,70"/><path d="M0,112 L800,112"/>
+<path d="M0,155 C200,155 300,150 400,140 C500,150 600,155 800,155"/>
+<path d="M0,215 C170,212 290,200 400,175 C510,200 630,212 800,215"/>
+<path d="M0,300 C150,295 280,280 340,250 C370,235 390,228 400,226 C410,228 430,235 460,250 C520,280 650,295 800,300"/>
+<path d="M0,385 C130,380 240,355 300,318 C340,290 375,268 400,264 C425,268 460,290 500,318 C560,355 670,380 800,385"/>
+<path d="M0,520 C130,515 230,498 290,472 C335,448 365,360 385,332 C395,318 400,315 400,315 C400,315 405,318 415,332 C435,360 465,448 510,472 C570,498 670,515 800,520"/>
+</g>
+<!-- breakers -->
+<path d="M255,612 C300,600 335,520 360,480 C380,452 390,445 400,443 C410,445 420,452 440,480 C465,520 500,600 545,612" fill="none" stroke="#fff" stroke-width="6" opacity="0.9"/>
+<path d="M0,640 C100,645 180,625 255,612 M545,612 C620,625 700,645 800,640" fill="none" stroke="#fff" stroke-width="2" opacity="0.85"/>
+<!-- rays -->
+<g fill="none" stroke="#ffd9a0" stroke-width="1.5" marker-end="url(#ar)">
+<path d="M60,45 L60,150 C60,350 40,450 40,634"/>
+<path d="M130,45 L130,150 C130,350 130,450 130,628"/>
+<path d="M200,45 L200,150 C200,350 215,450 215,610"/>
+<path d="M270,45 L270,150 C270,350 330,420 330,528"/>
+<path d="M340,45 L340,150 C340,300 372,330 372,468"/>
+<path d="M400,45 L400,440"/>
+<path d="M460,45 L460,150 C460,300 428,330 428,468"/>
+<path d="M530,45 L530,150 C530,350 470,420 470,528"/>
+<path d="M600,45 L600,150 C600,350 585,450 585,612"/>
+<path d="M670,45 L670,150 C670,350 670,450 670,632"/>
+<path d="M740,45 L740,150 C740,350 755,450 755,640"/>
+</g>
+<!-- labels -->
+<g font-size="14" fill="#fff">
+<g stroke="#fff" stroke-width="1" fill="none"><path d="M70,28 L50,60"/><path d="M730,28 L738,60"/></g>
+<text x="20" y="22" font-weight="bold">Deep-water wave crests</text>
+<text x="780" y="22" text-anchor="end" font-weight="bold">Wave orthogonals (rays)</text>
+<rect x="590" y="500" width="196" height="24" fill="#0d2a52" opacity="0.75" rx="3"/>
+<text x="688" y="517" text-anchor="middle" font-weight="bold">Submerged depth contours</text>
+<path d="M650,524 L640,541" stroke="#fff" fill="none"/>
+<rect x="485" y="395" width="118" height="24" fill="#0d2a52" opacity="0.75" rx="3"/>
+<text x="544" y="412" text-anchor="middle" font-weight="bold">Higher breakers</text>
+<path d="M485,410 L435,462" stroke="#fff" stroke-width="1.5" fill="none"/>
+<text x="400" y="722" text-anchor="middle" font-weight="bold">Headland (energy convergence)</text>
+<path d="M400,700 L400,610" stroke="#fff" stroke-width="1.5" fill="none"/>
+</g>
+<g font-size="14" fill="#2b2b2b" font-weight="bold">
+<text x="125" y="750" text-anchor="middle">Bay (energy divergence)</text>
+<path d="M125,735 L130,650" stroke="#2b2b2b" fill="none"/>
+<text x="665" y="750" text-anchor="middle">Lower breakers</text>
+<path d="M665,735 L665,645" stroke="#2b2b2b" fill="none"/>
+</g>
+</svg>

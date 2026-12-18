@@ -1,0 +1,359 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Rationale",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "When a readily available source of carbon is added to soil, there is generally an increase in the rate at which carbon dioxide accumulates in the air above the soil. Some of the extra carbon dioxide can be accounted for quite readily. Carbon has been supplied to the organisms in the soil and a portion of this carbon has been respired. The interesting question for the student of soil organic matter is whether the organisms have also altered the rate at which they obtain carbon from the soil itself.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Consider what we learn by following the evolution of CO₂ in a jar of amended soil and in a companion jar to which only the carrier water has been added. Subtraction of the quantities evolved gives the apparent recovery of the addition as CO₂. To interpret this difference as a recovery we have already had to suppose that the contribution from the soil is alike in the jars. It is precisely this supposition that we wish to test in a priming experiment. Even a very satisfactory balance between the carbon added and the excess carbon evolved can conceal an appreciable change in the contribution from the soil.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A label on the added carbon allows us to make a separate estimate of its contribution to the gas collected from the amended jar. We can then set aside this contribution and compare quantities of carbon of soil origin. We use priming here to mean the change in the evolution of CO₂ from carbon present in the soil before amendment, relative to the evolution from the same source in the absence of amendment. The change may be of either sign. In particular, an increase in total respiration is quite compatible with a depression of respiration from soil organic matter.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There is a difficulty in judging small differences obtained in this way. The quantity to be compared with the control is itself the product of a measurement of gas yield and an estimate of source composition. The latter depends in turn on measurements made on material other than the gas in question. In published accounts of substrate addition experiments it is still unusual to find an uncertainty attached to the partition, and often the only indication of precision is the agreement between replicate determinations of gas yield. We shall work through the calculation in some detail, retaining the individual observations at which uncertainty can enter. This has the incidental advantage of making clear which observations it pays to repeat.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "The two-pool mixing model",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Definition of the pools",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Let a collection comprise all the CO₂ evolved by a jar between successive occasions on which the headspace is cleared. Denote the amount of carbon in this collection by C_total. We assign carbon atoms in the collection to pools according to their origin. Thus an atom introduced in the amendment remains in the substrate pool if it passes through microbial tissue before appearing in the collection. An atom released from tissue already present at the time of addition belongs to the soil pool. There is no requirement that the pools defined in this manner should be separable by extraction of the soil.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Write f_soil for the proportion of the carbon in the collection assigned to the soil. Provided that the carrier and the atmosphere introduced on clearing the jar make no net contribution, the remaining proportion, 1 − f_soil, must have come from the substrate. In practice we make the correction for carbon introduced in the clearing gas before calculating either the yield or the isotope composition of a collection. A blank deducted from the yield alone leaves a little of the isotope signal of the clearing gas in the sample.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Isotope balance",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We use δ to denote the carbon isotope composition on the scale δ¹³C = 10³(R/R_ref − 1), where R is the abundance ratio of heavy to light carbon and R_ref is the ratio in the working reference expressed on the laboratory scale. All the δ values entering a calculation must be on the same scale. The subscripts soil and substrate on δ refer to the gas that would be obtained from the respective sources separately. The subscript total refers to the gas actually collected from the amended soil. With these conventions the isotope balance is",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "1",
+   "text": "\\delta_{\\mathrm{total}}=f_{\\mathrm{soil}}\\,\\delta_{\\mathrm{soil}}+(1-f_{\\mathrm{soil}})\\,\\delta_{\\mathrm{substrate}}.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A small qualification concerning the use of proportions in this expression is worth making. A balance of isotope ratios is exact when the weights are proportions of the light isotope. For the weak enrichments considered here the distinction between these weights and proportions of total carbon is negligible at the precision of the gas measurements. For material heavily enriched in ¹³C one should first convert each ratio to an atom fraction, R/(1 + R), and carry out the balance throughout in atom fractions. Merely changing the units in which the enrichment of the stock solution is entered will not accomplish this conversion.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "On expanding the last term of Eq. 1 we obtain a term in the substrate composition alone and a term in its product with the unknown proportion. Collecting the products on the right and dividing through by the difference in source compositions gives the fraction of soil-derived CO₂,",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "2",
+   "text": "f_{\\mathrm{soil}}=\\frac{\\delta_{\\mathrm{total}}-\\delta_{\\mathrm{substrate}}}{\\delta_{\\mathrm{soil}}-\\delta_{\\mathrm{substrate}}}.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "meth-two-pool-eq"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "It is helpful to mark the source compositions on a strip of paper and put a pencil mark at the composition of the collection. The length to be measured for the soil contribution runs from the substrate end of the strip to the pencil mark. A common error in setting up a worksheet is to measure from the soil end, particularly when the columns have been arranged in order of increasing enrichment. A useful check is to enter the composition of control gas in the column reserved for the collection. The worksheet ought then to assign the entire collection to soil.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Choice of end-members",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For the calculations below we take the mean δ¹³C of CO₂ evolved by the unamended controls, −26.4‰, as the soil end-member and assume that it remains constant for the entire incubation. In obtaining the mean we give each control jar equal weight, after combining its collections in proportion to their carbon yields. This order of averaging prevents a jar with a particularly large yield from determining the isotope composition assigned to all its companions.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "meth-endmember"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The use of control gas deserves emphasis. A combustion analysis of the soil includes carbon in constituents which may contribute very little to the gas during the period of observation. Even where the combustion sample is admirably representative of the contents of the jar, its isotope composition may be a poor guide to that of the carbon being mineralised. There is also a selection implicit in the use of control gas. We have to transfer the composition of the material respired in the control to the material of soil origin respired in the presence of the addition. The consequences of an error in this transfer can be examined separately from the precision of the control analyses.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "From a proportion to a priming estimate",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For collection i multiply the proportion obtained above by the carbon yield of the amended jar, Aᵢ. Let Uᵢ be the yield of the corresponding unamended jar over the same interval. Both yields are expressed per unit dry mass of soil originally placed in the jar. For a series of n collections the priming estimate P, expressed as a percentage of the cumulative control yield, is then",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "3",
+   "text": "P=100\\,\\frac{\\displaystyle\\sum_{i=1}^{n} A_i f_{\\mathrm{soil},i}-\\displaystyle\\sum_{i=1}^{n} U_i}{\\displaystyle\\sum_{i=1}^{n} U_i}.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The numerator before division is often a useful quantity to retain, especially for comparison of soils differing greatly in basal respiration. Notice that the summations precede the division. An arithmetic mean of percentages calculated for successive collections gives considerable influence to the tail of an incubation, where the amount of gas available for analysis may be very small. Where the jars have been arranged in blocks we carry out the summations within a block and retain the block identity for the subsequent calculation of uncertainty.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Respiratory discrimination",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The analysis supplied with a labelled addition usually pertains to the dry material or to an aliquot of the solution dispensed. To use this analysis we require an allowance for the isotope difference between the material supplied and the CO₂ released during its utilisation. We denote the measured composition of the addition by δ_feed and define the respiratory discrimination εᵣ as the composition of the feed less that of the evolved gas. This definition gives a positive discrimination for gas depleted in the heavy isotope. For the present substrate we apply a respiratory fractionation correction of 1.2‰ as follows,",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "4",
+   "text": "\\delta_{\\mathrm{substrate}}=\\delta_{\\mathrm{feed}}-\\varepsilon_{\\mathrm r},\\qquad \\varepsilon_{\\mathrm r}=1.2\\,\\text{‰}.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "meth-fractionation"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The value on the left is entered in both places occupied by the substrate composition in Eq. 2. The allowance is an additive difference on the δ scale, convenient for the narrow range of compositions used in this experiment. Its sign can be checked by considering a collection consisting wholly of respired amendment. Such a collection should give a vanishing soil contribution when its measured composition is entered. No further allowance for discrimination is made on the control side, since the material analysed there has already undergone respiration.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Uncertainty propagation",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Sampling the observations",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The same analysis may occur a great many times in a calculation of cumulative priming. For example, an error in the analysis of the solution dispensed at the outset will affect the partition of every collection from every jar receiving that solution. Repetition of the gas collection affords no protection against this error. Conversely, a poor determination of the isotope composition of a small late collection need have very little effect on the final result. To preserve these distinctions we resample the observations in approximately the order in which the experiment was laid out.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We propagate uncertainty by making 10,000 Monte Carlo draws, each draw yielding a complete calculation of P. At the beginning of a draw we select blocks with replacement from the available blocks, taking as many as were laid out originally. An amended jar and its companion control travel together, as do all the collection dates belonging to a jar. This part of the calculation represents variation among experimental units. Where the object is to give an analytical uncertainty for a particular pair of jars, the selection of blocks is omitted.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "meth-monte-carlo"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Next we draw a feed composition and a discrimination from normal distributions centred on their respective determinations, using the standard errors of the determinations as standard deviations. The resulting substrate gas composition is carried down the entire column of collections. We perturb the control gas analyses by their analytical errors and calculate the control mean anew from the selected jars. A control yield used in weighting an isotope analysis is taken from the same draw as the yield entering the denominator of Eq. 3. It is easy to overlook this small dependence if the control mean is held on a separate worksheet.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For each collection we draw the measured gas concentration and isotope composition about the observed values. The standard deviations used here are those for repeat analysis of a sample of comparable concentration. When duplicate injections have been averaged, the error appropriate to the average is used. We draw a common blank for collections cleared from the same cylinder on the same occasion and recompute the net yields. If a block occurs again in the selection, its perturbed observations are reused. The replicate occurrence represents additional weight given to an experimental unit for which we possess only a single set of analyses.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Inspection of the distribution",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We save the soil carbon yield for each jar as well as the priming estimate for the selected set. Sorting the latter estimates gives the median and the limits enclosing the central 95% of the draws. For comparison we also calculate P directly from the observations. A displacement of the median from this direct estimate is quite possible, since a symmetrically distributed error enters a divisor in the partition. The displacement can be appreciable when the source compositions are poorly separated.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We keep a tally of calculated proportions falling outside the physical interval from zero to unity. Rounding these proportions back to the nearer end of the interval before summation produces a bias, readily seen with a series of collections made just before the addition. Nearly all the carbon then comes from soil and rounding removes errors on only the upper side of the distribution. Frequent excursions warrant inspection of the blank, the source analyses and the adequacy of the proposed balance.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "A displacement of the soil composition",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Finally we ask how much the result depends on the transfer from control to amended soil. We displace the isotope composition assigned to the soil contribution in the amended jars by a specified amount, leaving the observed control yields and all the collection analyses untouched. We repeat the partition and summation at each displacement. Figure 3 gives the resulting curve for the Varnmoor collections. The abscissa is drawn in the direction of increasing depletion so that the reader can follow the effect of admitting progressively lighter soil carbon to the respired mixture.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Figure 3. Sensitivity of cumulative priming in the Varnmoor jars to a displacement of the soil gas end-member. The open circle denotes the calculation using the control composition. The broken horizontal rule denotes equal yields of soil-derived carbon in amended and unamended jars.",
+   "text": "Single black-and-white Cartesian plot, wider than high. Horizontal axis gives depletion d in per mille, increasing to the right from 0 to 3.0. Use labelled major ticks every 0.3 and minor ticks every 0.1. Vertical axis gives cumulative priming in per cent from −15 to 35, labelled every 5. Draw a fine dashed rule across the full width at ordinate zero. Plot a smooth, decreasing, gently upward-curving solid line through the coordinates (0,31.0), (0.3,24.66), (0.6,18.91), (0.9,13.66), (1.2,8.86), (1.5,4.45), (1.8,0.38), (1.9,−0.91), (2.1,−3.39), (2.4,−6.88), (2.7,−10.13), (3.0,−13.16). Place an open circle over the first point. Make the crossing of the dashed rule just to the right of the 1.8 tick clearly visible, with a fine vertical dotted guide from the crossing to the lower axis. Keep the 1.8 and 2.1 tick labels well separated. No legend or annotation over the curve.",
+   "items": [
+    "Depletion of soil CO₂ relative to control, d (‰)",
+    "Cumulative priming (%)",
+    "0",
+    "0.3",
+    "0.6",
+    "0.9",
+    "1.2",
+    "1.5",
+    "1.8",
+    "2.1",
+    "2.4",
+    "2.7",
+    "3.0",
+    "−15",
+    "−10",
+    "−5",
+    "0",
+    "5",
+    "10",
+    "15",
+    "20",
+    "25",
+    "30",
+    "35"
+   ],
+   "rows": [],
+   "facts": [
+    "meth-sensitivity-18"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The distinction between this exercise and the sampling calculation is important. The scatter of analyses of gas from the controls tells us something about the precision with which we have located the control mean. It supplies very little information about a systematic preference for a particular soil constituent following amendment. Accordingly we present the displacement in isotope units, without attaching probabilities to positions along the curve. An investigator with separate information on the composition of the constituents likely to be utilised can thus read off the consequences of a proposed displacement directly.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

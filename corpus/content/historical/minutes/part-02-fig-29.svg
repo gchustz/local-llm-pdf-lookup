@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960">
+<defs>
+<linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eadfae"/><stop offset=".5" stop-color="#e6d9a4"/><stop offset="1" stop-color="#d9c88e"/></linearGradient>
+<linearGradient id="gut" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6b5a30" stop-opacity=".7"/><stop offset=".5" stop-color="#8a763e" stop-opacity=".25"/><stop offset="1" stop-color="#e6d9a4" stop-opacity="0"/></linearGradient>
+<radialGradient id="vig" cx=".5" cy=".5" r=".7"><stop offset=".6" stop-color="#7a5a20" stop-opacity="0"/><stop offset="1" stop-color="#7a5a20" stop-opacity=".35"/></radialGradient>
+<linearGradient id="desk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3026"/><stop offset="1" stop-color="#201a14"/></linearGradient>
+<filter id="bl"><feGaussianBlur stdDeviation="2.5"/></filter>
+<filter id="bl2"><feGaussianBlur stdDeviation=".4"/></filter>
+<path id="A" d="M190 0H720" stroke-dasharray="5 1.5 4 1.5 7 1.5 3 6 6 1.5 4 1.5 5 6 3 1.5 6 1.5 4 6"/>
+<path id="B" d="M190 0H720" stroke-dasharray="4 1.5 6 1.5 5 6 7 1.5 3 1.5 4 1.5 5 6 4 1.5 6 6"/>
+<path id="C" d="M190 0H720" stroke-dasharray="6 1.5 3 1.5 5 1.5 4 6 5 1.5 7 6 3 1.5 4 1.5 6 1.5 5 6"/>
+<path id="I" d="M215 0H720" stroke-dasharray="5 1.5 6 1.5 4 6 3 1.5 7 1.5 5 6 4 1.5 5 6"/>
+<path id="S" d="M190 0H520" stroke-dasharray="6 1.5 4 1.5 5 6 4 1.5 7 1.5 3 6 5 1.5 4 6"/>
+<path id="S2" d="M190 0H620" stroke-dasharray="4 1.5 5 1.5 6 6 5 1.5 3 1.5 6 6 4 1.5 5 6"/>
+</defs>
+<rect width="800" height="960" fill="url(#desk)"/>
+<rect x="30" y="28" width="760" height="910" rx="3" fill="#000" opacity=".4" filter="url(#bl)"/>
+<rect x="20" y="20" width="760" height="910" fill="url(#pg)"/>
+<rect x="20" y="20" width="760" height="910" fill="url(#vig)"/>
+<rect x="20" y="20" width="90" height="910" fill="url(#gut)"/>
+<g fill="#b49a55" opacity=".25"><ellipse cx="640" cy="780" rx="70" ry="40"/><ellipse cx="90" cy="860" rx="40" ry="30"/></g>
+<path d="M780 20v910" stroke="#c9b273" stroke-width="2" opacity=".6"/>
+<g fill="none" stroke="#3d3a6e" stroke-width="6" opacity=".6" filter="url(#bl2)">
+<path d="M300 90H610" stroke-dasharray="6 1.5 5 1.5 4 8 7 1.5 4 8 5 1.5 6 1.5"/>
+<path d="M350 112H560" stroke-dasharray="5 1.5 6 1.5 4 8 6 1.5 5 1.5 4"/>
+<path d="M190 150H720" stroke-dasharray="5 1.5 4 1.5 7 1.5 3 6 6 1.5 4 1.5 5 6"/>
+<g transform="translate(0,150)"><use href="#B" y="20"/><use href="#C" y="40"/><use href="#A" y="60"/><use href="#B" y="80"/><use href="#S" y="100"/></g>
+<use href="#I" y="290"/>
+<g transform="translate(0,290)"><use href="#A" y="19"/><use href="#B" y="38"/><use href="#C" y="57"/><use href="#A" y="76"/><use href="#B" y="95"/><use href="#C" y="114"/><use href="#A" y="133"/><use href="#B" y="152"/><use href="#C" y="171"/><use href="#A" y="190"/><use href="#B" y="209"/><use href="#C" y="228"/><use href="#A" y="247"/><use href="#B" y="266"/><use href="#S2" y="285"/></g>
+<use href="#I" y="640"/>
+<g transform="translate(0,640)"><use href="#C" y="19"/><use href="#A" y="38"/><use href="#B" y="57"/><use href="#C" y="76"/><use href="#A" y="95"/><use href="#B" y="114"/><use href="#C" y="133"/><use href="#A" y="152"/><use href="#S" y="171"/></g>
+<path d="M370 895H430" stroke-dasharray="5 1.5 6 4 5"/>
+</g>
+<g stroke="#2e2c5a" stroke-width="1.3" fill="none" opacity=".75">
+<path d="M402 285l8 10M410 285l-8 10M512 380l7 9M519 380l-7 9M298 513l7 9M305 513l-7 9M570 626l7 9M577 626l-7 9M260 704l7 9M267 704l-7 9"/>
+</g>
+<g fill="#3d3a6e" opacity=".12"><rect x="190" y="286" width="530" height="2"/><ellipse cx="460" cy="560" rx="120" ry="12"/></g>
+<ellipse cx="140" cy="450" rx="14" ry="150" fill="#9a9a9a" opacity=".25" filter="url(#bl)" transform="rotate(6 140 450)"/>
+<text transform="translate(142 598) rotate(-80)" font-family="Bradley Hand, Segoe Script, Comic Sans MS, cursive" font-style="italic" font-size="12" fill="#77777c" opacity=".85" textLength="300" lengthAdjust="spacingAndGlyphs">LOST 3–4 — clerk's error, Harker voted nay. Corr. 9 May '22, J.T.W.</text>
+</svg>

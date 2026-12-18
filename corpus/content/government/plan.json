@@ -1,0 +1,707 @@
+{
+ "summary": "A personal PDF library for Ines Halloran, a sole trader who runs Halloran's Hot Pies from a street pitch in Harrowgate, in the invented Province of Vessmark (currency: Vessmark crowns, Cr). It is mid-December 2026 and the deadline for the 2026 return (31 January 2027 online) is close. The library holds five documents: current and previous income return instructions (IR-3 and IR-3S), her own filled returns and permit renewal, the Small Traders Regulation 2026, and the Harrowgate street trading permit guide. Planted features: (1) the simplified-return threshold rises from Cr 48,000 (2025) to Cr 55,000 (2026), and the vehicle rate rises from Cr 0.39 to Cr 0.42/km. (2) Box 17 on the form shows only a letter code, and the codes are explained only in the instructions. (3) The regulation exempts growers who sell their own produce on fewer than 12 days a year, but the permit guide says everyone needs a permit. (4) Ines's figures and handwritten notes appear only as form fields and annotations. Two notes use outdated values: a note saying she is over the old 48k threshold, and a mileage claim at the old rate. All other thresholds, fees, dates and penalties agree across documents.",
+ "docs": [
+  {
+   "id": "instructions",
+   "title": "Income Return Instructions 2026: Forms IR-3 and IR-3S for Sole Traders",
+   "author": "Provincial Revenue Office of Vessmark, Taxpayer Guidance Unit",
+   "date": "2026-10-01",
+   "synopsis": "Friendly, plain-language guidance written in the second person for the 2026 tax year (1 Jan to 31 Dec 2026). It uses numbered steps, 'You should...' boxes and coloured callouts. It explains which form to file, key dates, every box on the form, allowable expenses and a worked example. It also highlights what has changed since last year.",
+   "sections": [
+    {
+     "title": "Introduction and What's New for 2026",
+     "brief": "Open with a welcome to sole traders and a full-width 'What's new' infographic: three icon tiles for the higher simplified threshold, the new Box 23 and the new vehicle rate. In the body text, state that from tax year 2026 traders with turnover up to Cr 55,000 (was Cr 48,000) may use the short form IR-3S. Introduce Box 23 for income from digital sales platforms. The tone is reassuring.",
+     "pages": 3,
+     "facts": [
+      "simplified-threshold-2026",
+      "whats-new-icons",
+      "new-box-23"
+     ]
+    },
+    {
+     "title": "Which Form Do You Need?",
+     "brief": "Explain the difference between IR-3 (full) and IR-3S (simplified) and the definition of a small trader: a sole trader with no more than 2 employees. The central element is a decision flowchart figure. Diamonds read 'Turnover Cr 55,000 or less?' and 'Any employees?', and the paths end at 'File IR-3S' or 'File IR-3'. The 55,000 figure and the employee test in the flowchart must not be repeated as a single sentence in the body text.",
+     "pages": 3,
+     "facts": [
+      "which-form-flowchart"
+     ]
+    },
+    {
+     "title": "Key Dates and Penalties",
+     "brief": "Online returns for 2026 are due by 31 January 2027. Give this date in text. Add a small table of dates with three rows: paper return 15 January 2027, online return 31 January 2027, payment of balance 31 January 2027. Explain the late-filing penalty in text: a flat Cr 100 plus 1% of the unpaid tax for each month or part month late. These figures must match the regulation.",
+     "pages": 3,
+     "facts": [
+      "filing-deadline-2026",
+      "paper-deadline-2026",
+      "late-penalty-2026"
+     ]
+    },
+    {
+     "title": "Box-by-Box Guide (Parts A to C)",
+     "brief": "Go through the boxes of IR-3S in order: Box 1 to 8 identity, Box 9 turnover, Box 10 to 16 expenses (Box 14 vehicle), Box 17 adjustment code, Box 18 to 21 totals, Box 22 permit fees, Box 23 digital platform income. Box 17 must have a table of codes: R = refund of municipal stall fees received in the year (add to income); M = market levy paid to a private market operator (new in 2026); N = no adjustment. The form itself shows only 'Box 17 – adj. code'. State that Box 22 is where you claim the full cost of street trading permit fees paid in the year.",
+     "pages": 8,
+     "facts": [
+      "box17-adjust-codes",
+      "box22-permit-fee"
+     ]
+    },
+    {
+     "title": "Allowable Expenses",
+     "brief": "Cover ingredients and stock, pitch costs, equipment, the vehicle and use of the home. Include a table of vehicle mileage rates: Cr 0.42 per km for the first 8,000 business km and Cr 0.25 per km after that. Include a figure: a floor-plan diagram of a six-room house with one kitchen shaded, captioned to show that 1 of 6 rooms means one-sixth of heating and lighting may be claimed. Give the room-share method only in the figure.",
+     "pages": 5,
+     "facts": [
+      "vehicle-rate-2026",
+      "home-use-diagram"
+     ]
+    },
+    {
+     "title": "Worked Example: Dov Pettis, Knife Grinder",
+     "brief": "Tell the story of a fictional trader, Dov Pettis, who sharpens knives from a cart. Show a full-page facsimile figure of his completed IR-3S. Box 9 turnover is Cr 38,400, Box 14 vehicle is Cr 1,260 (3,000 km x 0.42) and Box 17 is code N. Keep these numbers only inside the figure. The text just walks through the steps in general terms.",
+     "pages": 4,
+     "facts": [
+      "sample-form-figure"
+     ]
+    },
+    {
+     "title": "Paying and Contacting Us",
+     "brief": "Explain how to pay: by bank transfer to the Provincial Revenue collection account, quoting reference 'PRV-IR' followed by your taxpayer reference. Give the new postal address for paper returns, PO Box 77, Merrow Street, Calder Quay, and say that the old PO Box 410 address closed on 30 June 2026.",
+     "pages": 2,
+     "facts": [
+      "postal-address-2026",
+      "payment-account"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "instructions-old",
+   "title": "Notes for Completion of Forms IR-3 and IR-3S, Tax Year 2025",
+   "author": "Revenue Office of Vessmark, Forms and Publications Desk (ed. T. Marrow)",
+   "date": "2025-09-15",
+   "synopsis": "An older, terse and formal set of notes for tax year 2025, written in the third person ('The taxpayer shall...'). It has the same overall structure as the 2026 edition but uses a lower simplified threshold, a lower vehicle rate, fewer Box 17 codes and the old postal address.",
+   "sections": [
+    {
+     "title": "Preliminary Notes",
+     "brief": "Give a short formal introduction. State that a taxpayer whose turnover does not exceed Cr 48,000 may complete IR-3S. Do not mention any change.",
+     "pages": 2,
+     "facts": [
+      "simplified-threshold-2025"
+     ]
+    },
+    {
+     "title": "Selection of Form",
+     "brief": "Include a black-and-white flowchart figure similar to the 2026 one, but the diamond reads 'Turnover not exceeding Cr 48,000?'. Add brief notes on the employee test (no more than 2 employees).",
+     "pages": 3,
+     "facts": [
+      "old-flowchart-figure"
+     ]
+    },
+    {
+     "title": "Dates and Penalties",
+     "brief": "State that 2025 online returns are due by 31 January 2026 and paper returns by 15 January 2026. The late-filing penalty is Cr 100 plus 1% per month of the unpaid tax, stated in formal prose.",
+     "pages": 3,
+     "facts": [
+      "filing-deadline-2025",
+      "old-late-penalty"
+     ]
+    },
+    {
+     "title": "Notes on Individual Boxes",
+     "brief": "Give box notes in a dense list. The Box 17 notes allow only two codes: R (refund of municipal stall fees) and N (none). There is no code M and no Box 23. Box 22 covers permit fees.",
+     "pages": 8,
+     "facts": [
+      "box17-codes-2025"
+     ]
+    },
+    {
+     "title": "Expenses",
+     "brief": "Include an expenses list and a vehicle rate table: Cr 0.39 per km for the first 8,000 km and Cr 0.25 after that. Use-of-home is described in words only, with no diagram.",
+     "pages": 5,
+     "facts": [
+      "vehicle-rate-2025"
+     ]
+    },
+    {
+     "title": "Correspondence and Enquiries",
+     "brief": "Paper returns go to PO Box 410, Calder Quay. Include a figure: a small street map showing the Revenue Office public counter on Tallis Square, next to the clock tower. The counter's location appears only on the map.",
+     "pages": 3,
+     "facts": [
+      "postal-address-2025",
+      "office-map-2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "filled-forms",
+   "title": "Halloran's Hot Pies: Returns and Permit Papers 2025–2026",
+   "author": "Ines Halloran",
+   "date": "2026-12-10",
+   "synopsis": "Ines's own scanned and fillable PDFs: her filed 2025 IR-3S, a draft 2026 IR-3S, a street trading permit renewal (ST-1) and a payment receipt. The page text contains only the blank printed form labels. Every value Ines entered is a form field, and her handwritten margin notes and sticky notes are PDF annotations.",
+   "sections": [
+    {
+     "title": "IR-3S Tax Year 2025 (filed copy)",
+     "brief": "A blank IR-3S layout whose printed labels show 'Box 17 – adj. code' with no explanation. Form fields: name Ines Halloran; trading name Halloran's Hot Pies; taxpayer reference VX-4471-208; Box 9 turnover Cr 46,900; Box 14 vehicle Cr 1,560 (4,000 km at 0.39); Box 17 code 'R' with amount Cr 85; Box 22 permit fee Cr 420. A stamp annotation reads 'Filed online 19 Jan 2026'.",
+     "pages": 4,
+     "facts": [
+      "ff-2025-turnover",
+      "ff-2025-box17",
+      "ff-utr"
+     ]
+    },
+    {
+     "title": "IR-3S Tax Year 2026 (draft)",
+     "brief": "The same layout, partly filled. Form fields: Box 9 turnover Cr 51,200; Box 14 reads '5,300 km x 0.39 = Cr 2,067', which uses last year's rate by mistake; Box 22 Cr 420; Box 23 left empty. A red margin annotation next to Box 9 reads 'over 48k — must I do the full IR-3??'. None of these values appear in the page text.",
+     "pages": 4,
+     "facts": [
+      "ff-2026-draft-turnover",
+      "ff-note-over-48k",
+      "ff-2026-vehicle-km"
+     ]
+    },
+    {
+     "title": "Street Trading Permit Renewal ST-1",
+     "brief": "A blank Harrowgate ST-1 renewal form. Form fields: permit number ST-HG-0917; zone B; pitch at Fennick Lane corner; current expiry 28 February 2027; goods 'hot pies and pasties'. A yellow sticky-note annotation reads 'renew by 14 Feb!'. The form is not yet signed.",
+     "pages": 3,
+     "facts": [
+      "ff-permit-number",
+      "ff-permit-expiry",
+      "ff-sticky-renew"
+     ]
+    },
+    {
+     "title": "Payment Receipt 2025 Balance",
+     "brief": "A one-page Provincial Revenue receipt template. Form fields: amount Cr 3,118; date paid 22 January 2026; reference PRV-IR-VX-4471-208.",
+     "pages": 1,
+     "facts": [
+      "ff-payment-receipt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "regulation",
+   "title": "Small Traders (Registration and Simplified Accounting) Regulation 2026",
+   "author": "Provincial Legislative Drafting Office of Vessmark",
+   "date": "2026-03-01",
+   "synopsis": "A formal regulation written in numbered sections and subsections. It defines small traders, sets the simplified accounting threshold, record-keeping duties, the street trading permit regime (including exemptions) and penalties, with schedules. It is the legal source that the instructions and the permit guide summarise.",
+   "sections": [
+    {
+     "title": "Part 1 – Preliminary",
+     "brief": "Section 1 gives the citation and commencement on 1 March 2026, and section 2 revokes the Small Traders Regulation 2019. Section 3 defines 'small trader' as an individual trading on their own account with no more than 2 employees. Add definitions of 'turnover', 'street' and 'pitch'.",
+     "pages": 3,
+     "facts": [
+      "reg-commencement",
+      "reg-definition-small-trader"
+     ]
+    },
+    {
+     "title": "Part 2 – Simplified Accounting",
+     "brief": "Section 6(1): a small trader whose turnover for a tax year beginning on or after 1 January 2026 does not exceed Cr 55,000 may make a simplified return. Section 6(2) covers part years by pro-rating. Section 7 covers elections.",
+     "pages": 4,
+     "facts": [
+      "reg-threshold"
+     ]
+    },
+    {
+     "title": "Part 3 – Records",
+     "brief": "Section 9 lists the records to keep: daily takings, receipts and permit papers. Section 10 says records must be kept for 6 years after the end of the tax year. The cash book may follow the model in Schedule 2.",
+     "pages": 4,
+     "facts": [
+      "reg-records-retention"
+     ]
+    },
+    {
+     "title": "Part 4 – Street Trading Permits",
+     "brief": "Section 13 says a permit is required to trade in a street. Section 14 lists exemptions. Section 14(3) exempts a person selling only produce they grew or reared themselves, on fewer than 12 days in a calendar year. Section 14(4) exempts newspaper vendors. Section 15 says a permit may be granted for no more than 12 months.",
+     "pages": 5,
+     "facts": [
+      "reg-produce-exemption",
+      "reg-permit-max-term"
+     ]
+    },
+    {
+     "title": "Part 5 – Penalties",
+     "brief": "Section 18: failing to make a return by the due date incurs a penalty of Cr 100 plus 1% of the unpaid tax for each month or part month. Section 19 refers to Schedule 1 for permit offences.",
+     "pages": 2,
+     "facts": [
+      "reg-late-return-penalty"
+     ]
+    },
+    {
+     "title": "Schedules",
+     "brief": "Schedule 1 is a table of permit offences: trading without a permit, Cr 250 for a first offence and Cr 600 for a repeat offence; failing to display a badge, Cr 50. Schedule 2 is a figure showing the model cash book layout, with columns Date, Takings, Paid out, Pitch and Notes. The column names appear only in the figure.",
+     "pages": 2,
+     "facts": [
+      "reg-penalty-schedule",
+      "reg-cash-book-figure"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "permit-guide",
+   "title": "Trading on the Street: Your Harrowgate Permit Guide",
+   "author": "Harrowgate Municipal Markets Office",
+   "date": "2026-05-20",
+   "synopsis": "A bright, chatty leaflet from the city's markets office, full of pictures and short paragraphs. It explains who needs a permit, the trading zones, fees, renewal and conduct on the pitch. It simplifies the regulation and leaves out the own-produce exemption.",
+   "sections": [
+    {
+     "title": "Do You Need a Permit?",
+     "brief": "Say confidently: 'Everyone who sells goods in a Harrowgate street needs a permit, no exceptions.' Do not mention the grower or newspaper-vendor exemptions.",
+     "pages": 2,
+     "facts": [
+      "guide-all-need-permit"
+     ]
+    },
+    {
+     "title": "Zones and Pitches",
+     "brief": "Include a colour map figure of the city centre: Zone A (red) around Old Market Row, Zone B (amber) including Fennick Lane, and Zone C (green) at the outer ring. Add a second figure: a pitch diagram showing the maximum pitch of 3 m by 2 m with a 1 m clear walkway. The zone boundaries and pitch dimensions appear only in the figures.",
+     "pages": 3,
+     "facts": [
+      "zone-map",
+      "pitch-size"
+     ]
+    },
+    {
+     "title": "Fees",
+     "brief": "A table of annual permit fees: Zone A Cr 640, Zone B Cr 420, Zone C Cr 260. Half-year permits cost 55% of the annual fee. Mention that fees can be claimed on the income return.",
+     "pages": 2,
+     "facts": [
+      "zone-fees"
+     ]
+    },
+    {
+     "title": "Applying and Renewing",
+     "brief": "Explain the ST-1 form. In text: renewals may be submitted no earlier than 60 days and no later than 14 days before expiry. Permits last up to 12 months.",
+     "pages": 2,
+     "facts": [
+      "renewal-window"
+     ]
+    },
+    {
+     "title": "On Your Pitch",
+     "brief": "Include a clock-face figure showing permitted trading hours: Zone A 07:00–20:00, Zone B 07:00–22:00, Zone C 06:00–22:00. Add a figure of the permit badge, with callouts showing the permit number at the top right and the expiry date at the bottom. The hours and badge layout appear only in the figures.",
+     "pages": 1,
+     "facts": [
+      "guide-hours",
+      "permit-sign-figure"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "simplified-threshold-2026",
+   "doc": "instructions",
+   "statement": "From tax year 2026, traders with turnover up to Cr 55,000 may file the simplified IR-3S.",
+   "where": "text",
+   "conflicts_with": [
+    "ff-note-over-48k"
+   ],
+   "replaces": [
+    "simplified-threshold-2025"
+   ]
+  },
+  {
+   "id": "whats-new-icons",
+   "doc": "instructions",
+   "statement": "The 'What's new' infographic shows three changes: higher simplified threshold, new Box 23, new vehicle rate.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "new-box-23",
+   "doc": "instructions",
+   "statement": "New Box 23 on IR-3S for 2026 records income from digital sales platforms.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "which-form-flowchart",
+   "doc": "instructions",
+   "statement": "Flowchart: turnover Cr 55,000 or less and no more than 2 employees leads to IR-3S; otherwise IR-3.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": [
+    "old-flowchart-figure"
+   ]
+  },
+  {
+   "id": "filing-deadline-2026",
+   "doc": "instructions",
+   "statement": "Online 2026 returns are due by 31 January 2027.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": [
+    "filing-deadline-2025"
+   ]
+  },
+  {
+   "id": "paper-deadline-2026",
+   "doc": "instructions",
+   "statement": "Paper 2026 returns are due by 15 January 2027; balance of tax payable by 31 January 2027.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "late-penalty-2026",
+   "doc": "instructions",
+   "statement": "Late filing penalty is Cr 100 flat plus 1% of unpaid tax per month or part month.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "box17-adjust-codes",
+   "doc": "instructions",
+   "statement": "Box 17 codes: R = refund of municipal stall fees (add to income), M = private market levy (new 2026), N = no adjustment.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": [
+    "box17-codes-2025"
+   ]
+  },
+  {
+   "id": "box22-permit-fee",
+   "doc": "instructions",
+   "statement": "Box 22 is where street trading permit fees paid in the year are claimed in full.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "vehicle-rate-2026",
+   "doc": "instructions",
+   "statement": "Vehicle rate for 2026 is Cr 0.42/km for the first 8,000 business km and Cr 0.25/km after that.",
+   "where": "table",
+   "conflicts_with": [
+    "ff-2026-vehicle-km"
+   ],
+   "replaces": [
+    "vehicle-rate-2025"
+   ]
+  },
+  {
+   "id": "home-use-diagram",
+   "doc": "instructions",
+   "statement": "Floor-plan diagram: 1 room used out of 6 means one-sixth of heating and lighting is claimable.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "sample-form-figure",
+   "doc": "instructions",
+   "statement": "Worked example IR-3S for Dov Pettis, knife grinder: Box 9 Cr 38,400, Box 14 Cr 1,260, Box 17 code N.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "postal-address-2026",
+   "doc": "instructions",
+   "statement": "Paper returns go to PO Box 77, Merrow Street, Calder Quay; PO Box 410 closed 30 June 2026.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": [
+    "postal-address-2025"
+   ]
+  },
+  {
+   "id": "payment-account",
+   "doc": "instructions",
+   "statement": "Pay by bank transfer to the Provincial Revenue account quoting 'PRV-IR' plus your taxpayer reference.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "simplified-threshold-2025",
+   "doc": "instructions-old",
+   "statement": "For tax year 2025, IR-3S may be used if turnover does not exceed Cr 48,000.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "old-flowchart-figure",
+   "doc": "instructions-old",
+   "statement": "2025 form-selection flowchart uses the diamond 'Turnover not exceeding Cr 48,000?'.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "filing-deadline-2025",
+   "doc": "instructions-old",
+   "statement": "Online 2025 returns were due by 31 January 2026; paper by 15 January 2026.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "old-late-penalty",
+   "doc": "instructions-old",
+   "statement": "2025 late penalty: Cr 100 plus 1% per month of unpaid tax.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "box17-codes-2025",
+   "doc": "instructions-old",
+   "statement": "In 2025, Box 17 allowed only codes R (stall-fee refund) and N (none).",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "vehicle-rate-2025",
+   "doc": "instructions-old",
+   "statement": "Vehicle rate for 2025 was Cr 0.39/km for the first 8,000 km and Cr 0.25 after that.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "postal-address-2025",
+   "doc": "instructions-old",
+   "statement": "2025 paper returns went to PO Box 410, Calder Quay.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "office-map-2025",
+   "doc": "instructions-old",
+   "statement": "Map shows the Revenue Office public counter on Tallis Square beside the clock tower.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ff-2025-turnover",
+   "doc": "filled-forms",
+   "statement": "Ines's filed 2025 IR-3S shows Box 9 turnover Cr 46,900.",
+   "where": "form",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ff-2025-box17",
+   "doc": "filled-forms",
+   "statement": "On the 2025 IR-3S, Box 17 is filled with code 'R' and Cr 85.",
+   "where": "form",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ff-utr",
+   "doc": "filled-forms",
+   "statement": "Ines Halloran's taxpayer reference is VX-4471-208.",
+   "where": "form",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ff-2026-draft-turnover",
+   "doc": "filled-forms",
+   "statement": "The draft 2026 IR-3S shows Box 9 turnover Cr 51,200.",
+   "where": "form",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ff-note-over-48k",
+   "doc": "filled-forms",
+   "statement": "Margin annotation on the 2026 draft: 'over 48k — must I do the full IR-3??'.",
+   "where": "form",
+   "conflicts_with": [
+    "simplified-threshold-2026",
+    "reg-threshold"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "ff-2026-vehicle-km",
+   "doc": "filled-forms",
+   "statement": "The draft 2026 Box 14 reads 5,300 km x 0.39 = Cr 2,067, which uses the old rate.",
+   "where": "form",
+   "conflicts_with": [
+    "vehicle-rate-2026"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "ff-permit-number",
+   "doc": "filled-forms",
+   "statement": "Street trading permit ST-HG-0917, Zone B, Fennick Lane corner pitch.",
+   "where": "form",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ff-permit-expiry",
+   "doc": "filled-forms",
+   "statement": "The current permit expires 28 February 2027.",
+   "where": "form",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ff-sticky-renew",
+   "doc": "filled-forms",
+   "statement": "Sticky note on the ST-1 renewal: 'renew by 14 Feb!'.",
+   "where": "form",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ff-payment-receipt",
+   "doc": "filled-forms",
+   "statement": "Receipt: 2025 balance of Cr 3,118 paid 22 January 2026, reference PRV-IR-VX-4471-208.",
+   "where": "form",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "reg-commencement",
+   "doc": "regulation",
+   "statement": "The regulation commences 1 March 2026 and revokes the Small Traders Regulation 2019.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "reg-definition-small-trader",
+   "doc": "regulation",
+   "statement": "A small trader is an individual trading on their own account with no more than 2 employees.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "reg-threshold",
+   "doc": "regulation",
+   "statement": "Section 6(1): simplified return allowed if turnover does not exceed Cr 55,000 for tax years from 1 January 2026.",
+   "where": "text",
+   "conflicts_with": [
+    "ff-note-over-48k"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "reg-records-retention",
+   "doc": "regulation",
+   "statement": "Records must be kept for 6 years after the end of the tax year.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "reg-produce-exemption",
+   "doc": "regulation",
+   "statement": "Section 14(3): people selling only their own grown or reared produce on fewer than 12 days a year need no street trading permit.",
+   "where": "text",
+   "conflicts_with": [
+    "guide-all-need-permit"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "reg-permit-max-term",
+   "doc": "regulation",
+   "statement": "A street trading permit may be granted for no more than 12 months.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "reg-late-return-penalty",
+   "doc": "regulation",
+   "statement": "Section 18: a late return incurs Cr 100 plus 1% of unpaid tax per month or part month.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "reg-penalty-schedule",
+   "doc": "regulation",
+   "statement": "Schedule 1 fines: trading without a permit Cr 250 (first offence) and Cr 600 (repeat); not displaying a badge Cr 50.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "reg-cash-book-figure",
+   "doc": "regulation",
+   "statement": "Schedule 2 model cash book columns: Date, Takings, Paid out, Pitch, Notes.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "guide-all-need-permit",
+   "doc": "permit-guide",
+   "statement": "Guide says everyone selling goods in a Harrowgate street needs a permit, no exceptions.",
+   "where": "text",
+   "conflicts_with": [
+    "reg-produce-exemption"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "zone-map",
+   "doc": "permit-guide",
+   "statement": "Map: Zone A around Old Market Row, Zone B including Fennick Lane, Zone C on the outer ring.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "pitch-size",
+   "doc": "permit-guide",
+   "statement": "Maximum pitch is 3 m by 2 m with a 1 m clear walkway.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "zone-fees",
+   "doc": "permit-guide",
+   "statement": "Annual permit fees: Zone A Cr 640, Zone B Cr 420, Zone C Cr 260; half-year permits cost 55% of the annual fee.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "renewal-window",
+   "doc": "permit-guide",
+   "statement": "Renewals are accepted no earlier than 60 days and no later than 14 days before expiry.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "guide-hours",
+   "doc": "permit-guide",
+   "statement": "Trading hours: Zone A 07:00–20:00, Zone B 07:00–22:00, Zone C 06:00–22:00.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "permit-sign-figure",
+   "doc": "permit-guide",
+   "statement": "Permit badge shows the permit number at the top right and the expiry date at the bottom, and must be displayed.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  }
+ ]
+}

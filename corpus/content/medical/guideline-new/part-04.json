@@ -1,0 +1,190 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "4. Administration",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "This section covers preparation and delivery of quenzaprine (QZP) by the intravenous and oral routes. Dosing and renal adjustment are in Section 3 and should be settled before any dose is prepared. Ward pharmacy holds the current product list; check the label against the prescription every time.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.1 Choosing the route",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Use IV QZP for patients with OSS moderate or severe, persistent vomiting, impaired swallow, or reduced consciousness.",
+    "Use oral QZP for mild disease in patients who are alert, able to swallow tablets or dispersible solution, and keeping fluids down.",
+    "Do not give QZP by the intramuscular or subcutaneous route. Neither has been studied and local tissue injury is reported.",
+    "Record the route and the reason for it in the medication chart on the first day."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.2 Intravenous preparation",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Two nurses check the prescription, patient identity, eGFR band and calculated dose before preparation.",
+    "Reconstitute each vial with the diluent supplied, swirl gently and do not shake. Foaming delays use.",
+    "Dilute the reconstituted dose in sodium chloride 0.9% to a final volume of 100 mL. Do not use glucose solutions; QZP precipitates.",
+    "Inspect the bag. Discard if cloudy, discoloured or containing particles. A faint straw colour is normal.",
+    "Use within 6 hours of dilution at room temperature, or within 24 hours if refrigerated at 2–8 °C. Label with time of preparation.",
+    "Use a dedicated line or pause other infusions. Do not co-administer through the same lumen."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.3 Intravenous delivery",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Figure 3 shows the sequence for a single IV dose, from line check to the end of the post-infusion flush. Use an infusion pump; gravity drip is not acceptable because rate affects tolerability.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Figure 3. IV administration timeline for a single QZP dose",
+   "text": "Horizontal timeline diagram, clean clinical style, white background. Left to right: a short marker 'Line check' at time zero, then a long blue bar for the QZP infusion spanning 45 minutes, then a shorter green bar for a 20 mL sodium chloride 0.9% flush immediately after. A time axis beneath marked 0, 45 and the end of flush. Small icons of an infusion pump above the blue bar and a syringe above the green bar.",
+   "items": [
+    "Line check",
+    "QZP infusion: 45 min",
+    "Flush: 20 mL NaCl 0.9%",
+    "0 min",
+    "45 min"
+   ],
+   "rows": [],
+   "facts": [
+    "new-qzp-iv-infusion-45min"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Check the cannula site is patent and free of redness before starting.",
+    "Observe the patient for the first 10 minutes of each infusion; record temperature, pulse and blood pressure at the start and at the end.",
+    "Stop the infusion and call the medical team for flushing, wheeze, rash or a fall in systolic pressure of more than 30 mmHg.",
+    "Do not restart after a reaction without medical review."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Practice point",
+   "text": "Infusion-site pain is common and is usually relieved by slowing the pump, not by stopping the dose. Ask the prescriber before altering the rate.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.4 Oral administration",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Give tablets whole with at least 150 mL of water, with or after food to reduce nausea.",
+    "Dispersible sachets: stir into 50 mL of water, drink at once and rinse the cup with a further 20 mL.",
+    "Separate from antacids and mineral supplements by at least 2 hours (see Section 5).",
+    "If a dose is vomited within 30 minutes, repeat it once. Do not repeat again; seek medical review.",
+    "Missed dose: give when remembered unless the next dose is due within 4 hours."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.5 Switching from IV to oral",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Review the route daily on the ward round. Change QZP from the IV to the oral route once the patient has been afebrile for 48 hours and is able to swallow safely. Both conditions must be met.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "new-qzp-iv-oral-switch"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Give the first oral dose at the time the next IV dose would have been due.",
+    "Use the same total daily dose band, adjusted for the current eGFR.",
+    "Discontinue the cannula if no other IV therapy is needed.",
+    "If fever returns after the switch, repeat blood tests and seek senior review before returning to IV."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.6 Special situations",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Enteral tubes: use the dispersible sachet only; do not crush tablets.",
+    "Obesity: dose is not weight-adjusted in this guideline. Use the eGFR band.",
+    "Delayed or interrupted supply: contact pharmacy on the same day; do not substitute another product."
+   ],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

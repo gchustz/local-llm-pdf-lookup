@@ -1,0 +1,699 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Segment analysis",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Hollin Ridge Joinery Ltd is managed and reported internally to the Board through three distinct operating divisions: Fitted kitchens, Staircases, and Commercial fit-out. Each division reflects a separate commercial channel, estimating discipline, and installation profile, while sharing the company's primary mill, CNC machining centres, and spray-finishing plant at Hollin Ridge. Following my appointment as Finance Director, I reviewed the divisional allocation methodology so that internal management accounts reconcile directly to the statutory profit and loss account without off-ledger adjustments. Direct materials, bought-in components, and bench or site labour are coded to individual job cards at source. Indirect workshop overheads are pooled and absorbed across the three divisions strictly in proportion to recorded workshop and CNC machine hours for both financial years, replacing the approximate turnover-based splits used in earlier internal schedules. Operating expenses incurred directly by a division are charged to that division, whereas head-office governance and shared corporate functions remain as unallocated central overheads. Comparative 2023 revenue has been restated in accordance with footnote 2.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "y2-segment-units",
+    "y2-segment-kitchens-2024",
+    "y2-segment-staircases-2024",
+    "y2-segment-commercial-2024",
+    "y2-segment-2023-restated"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Segment line item",
+     "2024",
+     "2023 (restated)"
+    ],
+    [
+     "Revenue by operating segment",
+     "",
+     ""
+    ],
+    [
+     "Fitted kitchens",
+     "2,640",
+     "2,410"
+    ],
+    [
+     "Staircases",
+     "1,415",
+     "1,330"
+    ],
+    [
+     "Commercial fit-out",
+     "1,255",
+     "1,020"
+    ],
+    [
+     "Total revenue",
+     "5,310",
+     "4,760"
+    ],
+    [
+     "Revenue by recognition timing",
+     "",
+     ""
+    ],
+    [
+     "Supply-only and bench joinery (point in time)",
+     "1,890",
+     "1,740"
+    ],
+    [
+     "Bespoke installation contracts (over time)",
+     "3,420",
+     "3,020"
+    ],
+    [
+     "Total revenue by recognition timing",
+     "5,310",
+     "4,760"
+    ],
+    [
+     "Cost of sales by operating segment",
+     "",
+     ""
+    ],
+    [
+     "Fitted kitchens",
+     "1,670",
+     "1,545"
+    ],
+    [
+     "Staircases",
+     "915",
+     "870"
+    ],
+    [
+     "Commercial fit-out",
+     "865",
+     "720"
+    ],
+    [
+     "Total cost of sales",
+     "3,450",
+     "3,135"
+    ],
+    [
+     "Cost of sales detail — Fitted kitchens",
+     "",
+     ""
+    ],
+    [
+     "Hardwood, sheet timber and veneers",
+     "625",
+     "585"
+    ],
+    [
+     "Ironmongery, worktops and bought-in appliances",
+     "295",
+     "270"
+    ],
+    [
+     "Spray-shop finishes, primers and consumables",
+     "75",
+     "70"
+    ],
+    [
+     "Direct workshop and bench joinery labour",
+     "375",
+     "345"
+    ],
+    [
+     "Site installation and sub-contract fitters",
+     "165",
+     "150"
+    ],
+    [
+     "Absorbed workshop overheads",
+     "135",
+     "125"
+    ],
+    [
+     "Subtotal — Fitted kitchens cost of sales",
+     "1,670",
+     "1,545"
+    ],
+    [
+     "Cost of sales detail — Staircases",
+     "",
+     ""
+    ],
+    [
+     "Hardwood, engineered strings and structural timber",
+     "310",
+     "295"
+    ],
+    [
+     "Glass balustrading, metalwork and fixings",
+     "130",
+     "120"
+    ],
+    [
+     "Oils, lacquers and workshop consumables",
+     "40",
+     "40"
+    ],
+    [
+     "Direct bench joinery and CNC machining labour",
+     "245",
+     "235"
+    ],
+    [
+     "Site installation and lifting equipment hire",
+     "105",
+     "100"
+    ],
+    [
+     "Absorbed workshop overheads",
+     "85",
+     "80"
+    ],
+    [
+     "Subtotal — Staircases cost of sales",
+     "915",
+     "870"
+    ],
+    [
+     "Cost of sales detail — Commercial fit-out",
+     "",
+     ""
+    ],
+    [
+     "Timber, architectural veneers and fire-rated boards",
+     "305",
+     "255"
+    ],
+    [
+     "Specialist metalwork, lighting and ironmongery",
+     "115",
+     "95"
+    ],
+    [
+     "Fire-retardant coatings, stains and consumables",
+     "45",
+     "35"
+    ],
+    [
+     "Direct workshop manufacture and assembly labour",
+     "195",
+     "165"
+    ],
+    [
+     "Site fixing, night shifts and sub-contract installers",
+     "135",
+     "110"
+    ],
+    [
+     "Absorbed workshop overheads",
+     "70",
+     "60"
+    ],
+    [
+     "Subtotal — Commercial fit-out cost of sales",
+     "865",
+     "720"
+    ],
+    [
+     "Consolidated cost of sales by nature",
+     "",
+     ""
+    ],
+    [
+     "Timber, boards and sheet materials",
+     "1,240",
+     "1,135"
+    ],
+    [
+     "Bought-in fittings, glass, metalwork and appliances",
+     "540",
+     "485"
+    ],
+    [
+     "Finishes, coatings and workshop consumables",
+     "160",
+     "145"
+    ],
+    [
+     "Direct workshop and bench labour",
+     "815",
+     "745"
+    ],
+    [
+     "Site installation, sub-contract fitters and plant hire",
+     "405",
+     "360"
+    ],
+    [
+     "Absorbed workshop overheads",
+     "290",
+     "265"
+    ],
+    [
+     "Total cost of sales by nature",
+     "3,450",
+     "3,135"
+    ],
+    [
+     "Absorbed workshop overhead pool",
+     "",
+     ""
+    ],
+    [
+     "Workshop rent, rates and building insurance",
+     "85",
+     "80"
+    ],
+    [
+     "CNC routers, edge-banders and plant depreciation",
+     "75",
+     "65"
+    ],
+    [
+     "Power, dust extraction and biomass heating",
+     "55",
+     "50"
+    ],
+    [
+     "Production supervision, stores and toolroom wages",
+     "45",
+     "45"
+    ],
+    [
+     "Machine servicing, tooling and workshop maintenance",
+     "30",
+     "25"
+    ],
+    [
+     "Total absorbed workshop overheads",
+     "290",
+     "265"
+    ],
+    [
+     "Segment gross profit",
+     "",
+     ""
+    ],
+    [
+     "Fitted kitchens",
+     "970",
+     "865"
+    ],
+    [
+     "Staircases",
+     "500",
+     "460"
+    ],
+    [
+     "Commercial fit-out",
+     "390",
+     "300"
+    ],
+    [
+     "Total gross profit",
+     "1,860",
+     "1,625"
+    ],
+    [
+     "Direct segment operating expenses — Fitted kitchens",
+     "",
+     ""
+    ],
+    [
+     "Design studio, CAD and client consultation",
+     "145",
+     "130"
+    ],
+    [
+     "Showroom occupancy, display depreciation and marketing",
+     "115",
+     "105"
+    ],
+    [
+     "Dedicated delivery fleet and logistics",
+     "65",
+     "60"
+    ],
+    [
+     "Warranty provision and remedial allowance",
+     "35",
+     "30"
+    ],
+    [
+     "Subtotal — Fitted kitchens direct operating expenses",
+     "360",
+     "325"
+    ],
+    [
+     "Direct segment operating expenses — Staircases",
+     "",
+     ""
+    ],
+    [
+     "Technical surveying, structural CAD and engineering",
+     "95",
+     "90"
+    ],
+    [
+     "Estimating, trade sales and architectural liaison",
+     "55",
+     "50"
+    ],
+    [
+     "Specialist transport and protective crating",
+     "40",
+     "35"
+    ],
+    [
+     "Warranty provision and snagging allowance",
+     "20",
+     "15"
+    ],
+    [
+     "Subtotal — Staircases direct operating expenses",
+     "210",
+     "190"
+    ],
+    [
+     "Direct segment operating expenses — Commercial fit-out",
+     "",
+     ""
+    ],
+    [
+     "Estimating, quantity surveying and tender preparation",
+     "85",
+     "70"
+    ],
+    [
+     "Contracts management and site supervision",
+     "75",
+     "60"
+    ],
+    [
+     "Commercial transport, preliminaries and site insurance",
+     "40",
+     "35"
+    ],
+    [
+     "Defects liability and retention administration",
+     "20",
+     "15"
+    ],
+    [
+     "Subtotal — Commercial fit-out direct operating expenses",
+     "220",
+     "180"
+    ],
+    [
+     "Segment operating contribution",
+     "",
+     ""
+    ],
+    [
+     "Fitted kitchens",
+     "610",
+     "540"
+    ],
+    [
+     "Staircases",
+     "290",
+     "270"
+    ],
+    [
+     "Commercial fit-out",
+     "170",
+     "120"
+    ],
+    [
+     "Total segment operating contribution",
+     "1,070",
+     "930"
+    ],
+    [
+     "Unallocated central overheads",
+     "",
+     ""
+    ],
+    [
+     "Executive directors and senior management remuneration",
+     "175",
+     "155"
+    ],
+    [
+     "Finance, payroll, procurement and HR administration",
+     "115",
+     "100"
+    ],
+    [
+     "IT systems, ERP licensing and cybersecurity",
+     "65",
+     "55"
+    ],
+    [
+     "Head office occupancy, utilities and maintenance",
+     "55",
+     "50"
+    ],
+    [
+     "Legal, audit, tax advisory and corporate insurance",
+     "50",
+     "45"
+    ],
+    [
+     "Health, safety, environmental compliance and training",
+     "30",
+     "30"
+    ],
+    [
+     "Total unallocated central overheads",
+     "490",
+     "435"
+    ],
+    [
+     "Reconciliation to statutory operating profit",
+     "",
+     ""
+    ],
+    [
+     "Total revenue",
+     "5,310",
+     "4,760"
+    ],
+    [
+     "Less: Total cost of sales",
+     "(3,450)",
+     "(3,135)"
+    ],
+    [
+     "Total gross profit",
+     "1,860",
+     "1,625"
+    ],
+    [
+     "Less: Direct segment operating expenses",
+     "(790)",
+     "(695)"
+    ],
+    [
+     "Total segment operating contribution",
+     "1,070",
+     "930"
+    ],
+    [
+     "Less: Unallocated central overheads",
+     "(490)",
+     "(435)"
+    ],
+    [
+     "Statutory operating profit",
+     "580",
+     "495"
+    ],
+    [
+     "Closing forward order book by segment",
+     "",
+     ""
+    ],
+    [
+     "Fitted kitchens",
+     "650",
+     "580"
+    ],
+    [
+     "Staircases",
+     "370",
+     "345"
+    ],
+    [
+     "Commercial fit-out",
+     "480",
+     "380"
+    ],
+    [
+     "Total closing forward order book",
+     "1,500",
+     "1,305"
+    ],
+    [
+     "Consolidated forward order book movement",
+     "",
+     ""
+    ],
+    [
+     "Opening forward order book",
+     "1,305",
+     "1,120"
+    ],
+    [
+     "Net order intake during the year",
+     "5,505",
+     "4,945"
+    ],
+    [
+     "Less: Revenue recognised in the year",
+     "(5,310)",
+     "(4,760)"
+    ],
+    [
+     "Closing forward order book",
+     "1,500",
+     "1,305"
+    ]
+   ],
+   "text": "Comparative 2023 figures have been restated to reclassify the Marlow & Pike volume rebate as a deduction from revenue, as set out in footnote 2. Overhead absorption rates were recalculated on recorded workshop and CNC machine hours for both periods to preserve comparability.",
+   "title": "Segment analysis for the year ended 31 December 2024 — All figures £000",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Financial review",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Overview and basis of reporting",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In preparing my first annual financial review for Hollin Ridge Joinery Ltd, my priority has been to establish transparent definitions, disciplined cost attribution, and clean period-on-period comparatives that tie back directly to the statutory accounts prepared under FRS 102. Trading in the year ended 31 December 2024 was resilient across all three operating divisions despite persistent wage pressure in skilled bench joinery and selective softness in the wider UK repair and improvement market. Total revenue increased by 11.6% from £4,760k on a restated basis in 2023 to £5,310k in 2024. Gross profit expanded at a faster rate of 14.5%, rising from £1,625k to £1,860k, lifting the consolidated gross margin by 0.9 percentage points from 34.1% to 35.0%. Every sub-schedule in the preceding segment analysis reconciles line by line to these statutory figures without unallocated balancing items.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Operating profit, operating margin and the FY2023 restatement",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "y2-op-margin-2024"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "The Board monitors underlying profitability through statutory operating margin, retaining the exact definition used in the prior year's report: operating profit divided by revenue (operating profit ÷ revenue). We intentionally avoid presenting an adjusted EBITDA margin as our headline measure because regular reinvestment in CNC routers, dust extraction, and finishing equipment is a recurring economic cost of running an industrial joinery mill, and excluding depreciation would overstate sustainable returns. On this unadjusted basis, FY2024 operating profit increased by 17.2% to £580k on revenue of £5,310k, yielding an operating margin of 10.9%. The gain reflects both stronger gross margin capture across the workshop and tighter discipline over discretionary administrative expenditure.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "y2-op-margin-2023-restated"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Meaningful comparison with the prior year requires restating FY2023 turnover for a classification error identified during my initial review of customer commercial terms. In last year's published accounts, the retrospective volume rebate granted to Marlow & Pike was presented within operating expenses rather than netted against turnover. Under FRS 102 Section 23, volume rebates linked to customer purchase thresholds represent variable consideration and must be deducted directly from revenue; the accounting treatment and full prior-year adjustment are documented in footnote 2. Because deducting the rebate from turnover reduces revenue and operating expenses by an identical amount, FY2023 operating profit is unaffected at £495k, while the revenue denominator reduces to £4,760k. On this restated basis, the FY2023 operating margin is 10.4% (495 ÷ 4,760), compared with the 10.3% reported last year. Measured on a strictly like-for-like basis, operating margin therefore expanded by 0.5 percentage points during 2024.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Revenue performance and divisional mix",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Top-line growth of 11.6% was broad-based across the portfolio, although divisional mix shifted further towards contract-led commercial work. Fitted kitchens remained the anchor division, growing 9.5% year on year and accounting for 49.7% of company revenue compared with 50.6% in restated 2023; private bespoke residential orders held steady through the middle quarters, supplemented by repeat regional housebuilder specification packages. Staircases grew by 6.4% to represent 26.6% of total turnover, reflecting a deliberate decision to prioritise high-specification helical and architectural feature commissions over lower-margin volume flights. Commercial fit-out delivered the fastest expansion at 23.0%, rising from 21.4% to 23.6% of group turnover on the strength of hospitality, corporate reception, and heritage refurbishment packages. That shift also altered the timing profile of recognition: bespoke installation contracts recognised over time on a measured stage-of-completion basis rose to 64.4% of turnover, up from 63.4% in restated 2023, requiring more rigorous cut-off verification at year-end.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Cost of sales, overhead absorption and gross margin",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Consolidated cost of sales rose by 10.0% from £3,135k to £3,450k, running 1.6 percentage points below the pace of revenue expansion. Kiln-dried European oak and birch plywood prices stabilised during the second half of 2024 after two volatile years, allowing procurement savings on forward mill orders, whereas bought-in architectural ironmongery, fire-rated boards, and toughened glass balustrading experienced mid-single-digit supplier increases. Direct workshop and bench labour rose by 9.4% as the company awarded a targeted retention pay review for senior cabinetmakers and CNC programmers while reducing reliance on agency overtime. Site installation and sub-contract fitting costs increased by 12.5%, largely driven by out-of-hours commercial premises handovers. Every division expanded its gross margin during the year: Fitted kitchens rose from 35.9% to 36.7%, Staircases moved from 34.6% to 35.3%, and Commercial fit-out advanced most sharply from 29.4% to 31.1% following stricter tender peer review and lower snagging rework.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Workshop indirect costs—comprising mill rent and rates, CNC plant depreciation, power, dust extraction, biomass heating, supervision, and machine maintenance—totalled £290k in 2024 (2023: £265k, up 9.4%). Each month, this pool is absorbed into divisional cost of sales strictly according to verified workshop and machine hours booked to live job numbers. Head-office administration, finance, IT, audit, and executive costs are intentionally left unallocated rather than recharged on an arbitrary turnover formula, keeping divisional managers accountable exclusively for expenditure they directly control.",
+   "title": "Methodological note: workshop overhead absorption and central costs",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Operating expenses and financial control infrastructure",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Total operating expenses—the sum of direct segment operating expenses and unallocated central overheads—increased by 13.3% from £1,130k in restated 2023 to £1,280k in 2024, edging up from 23.7% to 24.1% of revenue. Within this total, directly attributable segment operating expenses rose 13.7% from £695k to £790k. The step-up was front-loaded into revenue-enabling technical capacity: additional CAD detailing resource in the kitchen design studio, expanded estimating and quantity surveying cover for commercial tenders, and strengthened contracts management on multi-trade fit-out sites. Despite these additions, total segment operating contribution improved from £930k (19.5% of restated revenue) to £1,070k (20.2% of revenue), with Commercial fit-out lifting its divisional contribution margin from 11.8% to 13.5%. Unallocated central overheads increased by 12.6% from £435k to £490k, reflecting the creation of a dedicated Finance Director role, payroll and procurement administration support, and upgraded ERP job-costing licences that now automate monthly work-in-progress valuation and variance reporting.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Forward order book, working capital discipline and priorities",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Commercial momentum remained healthy through the final quarter. Net order intake for the year reached £5,505k compared with £4,945k in restated 2023, sustaining a book-to-bill ratio of 1.04x in both years. As a result, the closing forward order book grew by 14.9% from £1,305k at 31 December 2023 to £1,500k at 31 December 2024, giving roughly three and a half months of visible workshop load entering 2025, weighted more heavily towards Commercial fit-out than a year earlier. Because commercial contracts carry staged valuation certificates and contractual retentions, my financial priorities for 2025 focus on enforcing pre-manufacture deposit milestones across bespoke orders, conducting quarterly independent reviews of over-time contract completion percentages, and requiring Finance Director sign-off on all customer rebate, discount, and retention clauses before contracts are executed. These procedures are designed to preserve cash conversion while sustaining the disciplined margin trajectory established in 2024.",
+   "title": "",
+   "type": "para"
+  }
+ ]
+}

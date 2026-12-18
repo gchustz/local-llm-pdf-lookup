@@ -1,0 +1,153 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "1. Vehicle Overview and Safe Lifting",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Korvane T350 is a light truck with a gross vehicle weight (GVW) of 3,500 kg. It has disc brakes at the front, drum brakes at the rear and an anti-lock braking system (ABS).",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "truck-model-gvw"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You’ll meet the T350 in the workshop with quite a variety of bodies on it. Take a walk round the truck before you bring it into the bay. A long tailboard or a refrigeration unit over the cab is very easy to lose sight of once you’re in the driving seat.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Getting to know the truck",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Open the passenger door and look for the vehicle plate on the lower part of the centre pillar. You will need the chassis number and the axle code when you order brake parts. There’s room for both on the workshop job card. Get into the habit of filling these in while you have the door open.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Throughout this guide, left and right are as you see them sitting in the cab facing forwards. Where you see a drawing of one side only, have a look at the other side of the truck before you start stripping down. It’s particularly handy to have the opposite assembly intact when you come to fit a set of brake springs.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Before you start work",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Read the driver’s comments on the job card. If the driver has marked a particular wheel, make sure you can still identify it when the wheels are off.",
+    "Check what’s in the load space. Arrange to have the truck unloaded and secure any loose equipment in the cab and body lockers.",
+    "Lower the tipping body, if fitted, and stow the tail lift. Switch off the auxiliary controls and take charge of the keys.",
+    "Put on your safety footwear and eye protection. Have a clean pair of gloves handy for handling new friction parts."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Brake dust",
+   "text": "You will need a brake cleaning unit with a collecting tray. Get it out and check the fluid level before you take a wheel off. Keep the air line away from the job. Even a quick puff to clear the wheel studs will put dust into the air all round you.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Raising and supporting the truck",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Choose a bay with a firm, level floor. Check the capacity markings on the jack and stands and make sure you have enough height adjustment to get the wheels clear. Allow a little extra room if you’re going to wheel the cleaning tray in underneath.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Use the lift points shown in Fig. 1.1.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Fig. 1.1  T350 viewed from below",
+   "text": "Draw a workshop manual line illustration looking squarely up at the underside of the truck, front uppermost. Show the wheels in light outline and the two chassis rails, front crossmember, propeller shaft, rear axle and leaf springs in darker line. Give the flat centre pad of the front crossmember a heavy outline and land a solid black arrow squarely on its face. At the rear, show both spring seats and their U-bolts clearly. Draw two separate solid black arrows with their tips on the straight portions of the axle tubes immediately outboard of the respective spring seats, between each seat and its wheel. Use fine leaders from the labels so they do not obscure the arrowheads. Superimpose a large red X directly over the central bulge of the differential housing. Keep the housing visible beneath the X. No other red marks.",
+   "items": [
+    "FRONT",
+    "Crossmember centre pad",
+    "Spring seat",
+    "Axle tube",
+    "Axle tube"
+   ],
+   "rows": [],
+   "facts": [
+    "truck-lift-points"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "1. Set the parking brake, select first gear or reverse and switch off the engine. Chock the wheels that will stay on the floor, fore and aft.",
+    "2. If you’re taking a wheel off, slacken the nuts just enough to break them free while the tyre is still on the floor.",
+    "3. Bring the jack saddle up to take the weight. Pause here and check that the saddle is sitting squarely. Watch it as you begin to raise the truck.",
+    "4. Set the stands to equal heights and engage both locks fully. Lower the truck slowly onto the stands, checking that each saddle bears evenly and all the feet sit flat on the floor.",
+    "5. Check that the truck is stable before you go underneath or take a wheel off. If you need to adjust a stand, take the weight off it with the jack first."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Working on the rear brakes",
+   "text": "You’ll need to release the parking brake to remove the drums. Leave it applied until the truck is securely supported and you’ve checked the front wheel chocks a second time. Hang a reminder on the steering wheel so that nobody operates the brake while the drums are off.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "When you’ve finished, count your tools and clear the floor on both sides of the truck. Ask your helper to stand well clear where you can see each other. Raise the truck just enough to withdraw the stands, then lower it gently. Leave the chocks in place until you’ve finished tightening the wheel nuts and checked the brake pedal for firmness.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

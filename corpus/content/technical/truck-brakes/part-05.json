@@ -1,0 +1,228 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Chassis and Suspension",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Before you take the truck into the workshop, have a look in the back. It is quite usual for a driver to take out the day's deliveries and leave the loading tackle, a spare battery and a good deal of other gear in the locker down the side. You will want to know where that weight is when you come to investigate a complaint of the truck sitting low on a corner.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Stand the truck on a level floor with the front wheels straight ahead. Check the tyre pressures and roll the truck forward to settle the suspension. When comparing the height at the rear, take your measurements from corresponding points on the underside of the chassis rails to the axle tubes. A body fitted a little out of square can give you quite a surprise if you work from the edges of the wheel openings.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Examining the rear springs",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You will need a good lead lamp, a stiff brush and a small mirror. Brush the dirt away from the ends of the leaves and from the edges of the spring seat. Look particularly at the short length of spring which comes out from under the clamping plate. A fine line of rust running down the edge of a leaf here is worth following round with the mirror.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Examine the clips for signs of a leaf working sideways. The little polished patches under the ends of the shorter leaves are quite usual. Look for a step worn into the leaf beneath, or a bright mark where the end of a clip has been bearing against the chassis. Leave the rubbing surfaces dry when you have finished cleaning them.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Watch the rear shackle while a helper rocks the body gently from side to side. Movement of the rubber at the mouth of the eye is quite easy to see. If the inner sleeve moves with respect to the shackle plate, clean off the end of the sleeve and examine the plate and pin for wear. Attend to an elongated hole before fitting a fresh bush.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "A useful chalk mark",
+   "text": "Chalk round the spring seat on the axle pad while the parts are still together. If the outlines are well out of register when you offer up the replacement spring, you will know to look at the seating of the centre bolt before you put the clamps on.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Removing and fitting a spring",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Support the chassis ahead of the front spring hangers and carry the axle on a transmission jack with a suitable cradle. Secure the axle to the cradle. Allow yourself room to lower the axle clear of the spring locating head. Watch the flexible brake hose, the breather tube and the parking brake cables as you take up the weight.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Release the lower shock absorber mounting on the side you are working on. Free the cable guide from the spring plate and mark the plate to show which edge faces forward. Slacken the spring clamp nuts progressively, working across the plate. Take off the plate and draw out the U-bolts. Put the used U-bolts and nuts straight into the scrap bin.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Adjust the height of the axle until the spring is free of the seat. Support the spring along its length on a spring trolley and strap it down. Take off the outer shackle plate and ease the shackle out towards the centre of the truck. Withdraw the front eye bolt and wheel the spring clear. Leave the centre bolt and the leaf clips undisturbed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Compare the paint band on the replacement pack with the band on the old spring. You will find it on the inner edge near the front eye. If the old marking has gone, establish the spring grade from the chassis build particulars. Packs of quite different carrying capacity look very much alike on the trolley.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Fit the front eye bolt from the outside and assemble the shackle with the heads of the pins inboard. Run the new locking nuts up by hand. Bring the axle pad gently against the spring, guiding the head of the centre bolt into the recess. Check with your lamp that the pad lies flat right across the spring.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Fit new U-bolts and replace the plate and cable guide. Draw the plate up evenly, keeping much the same length of thread showing beyond each nut. Finish with the torque wrench, working diagonally to the setting in the fastener torque table. Refit the shock absorber. Leave the final tightening of the rubber-bushed mountings until the truck is standing on its wheels at normal running height.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Shock absorbers",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Wipe the lower part of the dust shield and the exposed body of the shock absorber with a clean cloth. A faint oily ring just inside the shield often collects enough road dust to make the unit look thoroughly wet. If you are in doubt, clean it, take the truck over the workshop test route and look again for a fresh run of oil down the body.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For removal, support the suspension close to its running position. At the front you will need a saddle under the lower arm, leaving the opening for the shock absorber clear. Hold the flats at the top of the stem while you undo the nut. Lay out the dished washers and rubber cushions as you take them off. Release the lower mounting and bring the unit down through the arm.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "At the rear, release the lower eye and then the upper eye. Keep the distance piece from the upper pin with the truck. It sometimes comes away in the recess in the old rubber bush and goes back to the stores with the worn unit.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Hold the replacement upright and work it slowly through its travel until the resistance is even in each direction. You will generally find it harder to pull out than to push in. Keep grips well away from the polished rod. On the front mounting, turn the hollow faces of the washers towards the rubber and locate the raised collars of the cushions in the bracket opening.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Use the appropriate front or rear entry in the fastener torque table. When you tighten an eye mounting at running height, hold the bolt still and turn the nut. Check that the dust shield clears the bracket throughout the available movement.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Front hub service",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The front hub comes complete with its bearing and wheel speed pick-up ring. If you suspect a rough bearing, lift the front of the truck and turn the wheel slowly with a hand resting on the steering knuckle. Have a helper apply the brake lightly while you check for play at the rim. Movement which remains calls for a look at the suspension joints as well.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Remove the wheel. Lift the caliper and carrier away together and hang the assembly from the chassis with a stout hook. Take off the disc and put it on a clean board. Follow the speed sensor lead back to its connector, release the clips and withdraw the sensor from the knuckle. Plug the opening to keep out loose scale.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Undo the hub retaining bolts from behind the knuckle. If the register is tight, use the tapped extractor holes in the hub flange. Oil the threads of the extractor screws sparingly and advance them evenly. Catch the splash shield as the hub comes away and note where the turned lip fits round the steering arm.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Clean the register and the flat mounting face with a hand scraper. Wipe out the corners with a cloth drawn over the end of a wooden stick. Leave the protective cover on the new pick-up ring until you are ready to offer up the hub. Keep steel filings and the magnetic tray you use for small parts well away from the ring.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Locate the shield and push the hub squarely home by hand. Fit new retaining bolts and tighten them diagonally to the setting in the fastener torque table. Remove the plug, clean the sensor seating and refit the sensor. Clip the lead back into place, allowing a free loop at the knuckle. Turn the steering from lock to lock to check the lie of the lead.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Clean the mating faces of the disc and flange and refit the brake assembly and wheel. Use the fastener torque table for the remaining fixings. Pump the brake pedal until it feels firm before moving the truck. On your road check, listen again on the stretch of road where you heard the original noise.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

@@ -1,0 +1,369 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Pathology Reports — Ward 7 Test Patients (Batch 2026-02)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Northmere Pathology Laboratory, Department of Chemical Pathology. Batch issue date 17 February 2026. Reporting consultant: Dr Sabine Okonkwo-Hale, Consultant Chemical Pathologist. Report format: LIMS fixed-width print, version 4 layout.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "FICTIONAL TEST MATERIAL",
+   "text": "Everything in this batch is invented. The patients (TP-031, TP-044, TP-052), their results, the drugs named (Quenzaprine, abbreviated QZP, and Halverine), the conditions and the guideline editions cited do not exist outside this document. Nothing here is clinical advice, and no value, range or comment may be used for any real patient, real prescribing or real laboratory decision. Reports are issued only to exercise Ward 7 test-record handling and report-reading procedures.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "About this batch",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "This batch contains printouts for three test patients registered under the Ward 7 training identifiers. Each patient has a separate report with a demographic header, a results block in the standard fixed-width column layout, and a short comment from the reporting consultant. Results are shown as the laboratory would normally print them: analyte name, result, unit, flag, reference interval and the date and time of the sample.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Specimens are fictional and carry no accession traceability to any real sample. Barcodes on the printouts, where reproduced, are placeholders. Where a report refers to a sample time, it is expressed on the 24-hour clock in local laboratory time.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Flag legend",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "H — result above the upper limit of the reference interval",
+    "L — result below the lower limit of the reference interval",
+    "HH / LL — result beyond the critical limit; telephoned to the ward at the time of authorisation",
+    "* — result amended after first release (none in this batch at the time of printing)",
+    "(blank) — within the reference interval"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Reference ranges used in this batch",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The intervals below are the ones loaded in the laboratory system for this batch. The QZP trough interval is aligned to guideline edition 2 for Quenzaprine monitoring; earlier printouts from the laboratory may have used a different interval, and users should check the edition stated on any report before comparing values.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 1. Laboratory reference ranges, Batch 2026-02",
+   "text": "Adult intervals. Trough samples for QZP are taken immediately before the next scheduled dose. Intervals are for the invented test population only.",
+   "items": [],
+   "rows": [
+    [
+     "Analyte",
+     "Unit",
+     "Reference range",
+     "Note"
+    ],
+    [
+     "QZP trough (Quenzaprine)",
+     "mg/L",
+     "3–6",
+     "Therapeutic range, aligned to guideline ed. 2"
+    ],
+    [
+     "eGFR",
+     "mL/min/1.73 m²",
+     "60 or above",
+     "Calculated from creatinine; reported to nearest whole number"
+    ],
+    [
+     "Creatinine, serum",
+     "µmol/L",
+     "45–110",
+     "Enzymatic method"
+    ],
+    [
+     "Potassium (K+), serum",
+     "mmol/L",
+     "3.5–5.1",
+     "Haemolysed samples are rejected"
+    ]
+   ],
+   "facts": [
+    "labs-ref-qzp-trough"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Notes on sampling and interpretation",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Serum samples are collected in gel-separator tubes, centrifuged within two hours and analysed on the main chemistry line. Potassium is checked against the haemolysis index before release. Creatinine is measured by the enzymatic method and eGFR is calculated by the laboratory equation in use for the invented test population. The eGFR is an estimate and is least reliable at extremes of body size and when the creatinine is changing quickly between samples.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "QZP trough concentrations are measured on a separate immunoassay platform, run on weekdays with a same-day turnaround for samples received before 14:00. Samples received after the cut-off are run first thing the next working morning. The time of the last dose and the time of sampling should be written on the request; where either is missing the comment on the report will say so and the result should be treated with caution.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Comments written by the consultant are short and are intended as prompts to the clinical team, not as instructions. Queries about any report in this batch should be directed to the duty biochemist through the laboratory switchboard, quoting the test patient identifier and the sample date.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Contents of the batch",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 2. Reports in Batch 2026-02",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "Patient ID",
+     "Name",
+     "Ward",
+     "Main request"
+    ],
+    [
+     "TP-031",
+     "Arlo Venn",
+     "Ward 7",
+     "Renal panel"
+    ],
+    [
+     "TP-044",
+     "Maren Quill",
+     "Ward 7",
+     "Quenzaprine levels"
+    ],
+    [
+     "TP-052",
+     "Oren Blythe",
+     "Ward 7",
+     "Potassium"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Authorised electronically by S. Okonkwo-Hale. Report layout reviewed by the laboratory quality officer before issue. Copies are filed with the test-patient register for Ward 7.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "TP-031 Arlo Venn: renal panel",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Patient header — TP-031",
+   "text": "Fictional test patient. Fixed-width header as printed by the laboratory system.",
+   "items": [
+    "Patient ID: TP-031",
+    "Name: VENN, Arlo",
+    "Sex / age: M / 58 y (invented)",
+    "Location: Ward 7, Bay C",
+    "Requesting team: Ward 7 medical team (test)",
+    "Sample collected: 2026-02-14 06:40",
+    "Sample received: 2026-02-14 07:05",
+    "Authorised: 2026-02-14 09:12",
+    "Specimen: Serum, gel tube"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The renal panel was requested as part of the routine morning bloods for Bay C. The sample arrived intact, was not haemolysed, and was analysed on the main chemistry line without repeat. Results are given below in the standard layout; the flag column follows the legend on the first page of this batch.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Renal panel, TP-031 Arlo Venn, sample date 2026-02-14",
+   "text": "Flags: H above range, L below range. Reference intervals as in Table 1.",
+   "items": [],
+   "rows": [
+    [
+     "Analyte",
+     "Result",
+     "Unit",
+     "Flag",
+     "Reference range"
+    ],
+    [
+     "Creatinine, serum",
+     "224",
+     "µmol/L",
+     "H",
+     "45–110"
+    ],
+    [
+     "eGFR",
+     "28",
+     "mL/min/1.73 m²",
+     "L",
+     "60 or above"
+    ],
+    [
+     "Urea, serum",
+     "17.8",
+     "mmol/L",
+     "H",
+     "2.5–7.8"
+    ],
+    [
+     "Sodium",
+     "139",
+     "mmol/L",
+     "",
+     "133–146"
+    ],
+    [
+     "Potassium (K+)",
+     "4.9",
+     "mmol/L",
+     "",
+     "3.5–5.1"
+    ],
+    [
+     "Bicarbonate",
+     "21",
+     "mmol/L",
+     "L",
+     "22–29"
+    ]
+   ],
+   "facts": [
+    "labs-tp031-egfr-28"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The remaining electrolytes were unremarkable apart from the mildly reduced bicarbonate shown above. No lipaemia or icterus was detected on the serum indices. Calculated anion gap was within the usual interval and is not printed on this layout.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Figure 1. TP-031 Arlo Venn: eGFR on serial renal panels",
+   "text": "A clean laboratory-style line chart on a white background with light grey gridlines. The horizontal axis shows six consecutive daily sample dates from 2026-02-09 to 2026-02-14. The vertical axis shows eGFR in mL/min/1.73 m², scaled from 0 to 80. A single dark line with round markers runs from upper left to lower right, starting at 64 on the first date and ending at 28 on the last date, with intermediate points at about 57, 49, 41 and 34 on the intervening dates. Each marker carries its numeric value printed just above it. A thin horizontal dashed line at the 60 level is labelled as the lower limit of the reference range, and the area below it is shaded very pale grey. The last point is drawn in red and slightly larger. No decorative elements.",
+   "items": [
+    "eGFR (mL/min/1.73 m²)",
+    "Sample date",
+    "09 Feb",
+    "10 Feb",
+    "11 Feb",
+    "12 Feb",
+    "13 Feb",
+    "14 Feb",
+    "64",
+    "57",
+    "49",
+    "41",
+    "34",
+    "28",
+    "Lower limit of reference range: 60"
+   ],
+   "rows": [],
+   "facts": [
+    "labs-tp031-egfr-trend"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The chart above plots the eGFR values from the serial panels held in the laboratory system for this test patient, using the same calculation throughout. All points are from samples taken at about the same time of morning.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Consultant comment — TP-031",
+   "text": "Review QZP dose against renal table.",
+   "items": [
+    "Comment by: Dr S. Okonkwo-Hale, Consultant Chemical Pathologist",
+    "Authorised: 2026-02-14",
+    "Telephoned: No",
+    "Repeat advised: At the discretion of the requesting team"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "The renal table referred to in the comment is the dose-adjustment table held in the Ward 7 test formulary. It is an invented document and is not reproduced in this batch.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

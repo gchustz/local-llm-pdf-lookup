@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<defs>
+<radialGradient id="parch" cx="50%" cy="50%" r="75%"><stop offset="0" stop-color="#f1e6c6"/><stop offset="1" stop-color="#dcc99a"/></radialGradient>
+<linearGradient id="water" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e1d0a2"/><stop offset="0.5" stop-color="#d6c391"/><stop offset="1" stop-color="#cdb881"/></linearGradient>
+<radialGradient id="turf" cx="45%" cy="40%" r="70%"><stop offset="0" stop-color="#ece2bd"/><stop offset="1" stop-color="#c9bb86"/></radialGradient>
+<pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 4L4 0M0 0L4 4" stroke="#1d1710" stroke-width="0.7"/></pattern>
+<pattern id="stip" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.6" fill="#2a2118"/><circle cx="4.5" cy="3" r="0.5" fill="#2a2118"/><circle cx="2" cy="5.5" r="0.6" fill="#2a2118"/><circle cx="6" cy="6" r="0.4" fill="#2a2118"/></pattern>
+<pattern id="reeds" width="9" height="12" patternUnits="userSpaceOnUse"><path d="M2 11V3M4.5 11V1M7 11V4M3 11L1 5M6 11L8 6" stroke="#2a2118" stroke-width="0.7" fill="none"/></pattern>
+<pattern id="osier" width="5" height="7" patternUnits="userSpaceOnUse"><path d="M1 7V1M3.5 7L4.5 0" stroke="#2a2118" stroke-width="0.8"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#parch)"/>
+<rect x="20" y="20" width="760" height="560" fill="url(#water)"/>
+<g fill="none" stroke="#8a7447" stroke-width="0.7" opacity="0.7"><path d="M60 270q8-3 16 0q8 3 16 0M600 250q8-3 16 0q8 3 16 0M330 560q8-3 16 0q8 3 16 0M240 120q8-3 16 0q8 3 16 0M520 60q8-3 16 0q8 3 16 0M700 520q8-3 16 0q8 3 16 0M470 405q8-3 16 0M120 400q8-3 16 0q8 3 16 0"/></g>
+<!-- mud flats and mere -->
+<ellipse cx="410" cy="135" rx="150" ry="78" fill="#c4ad78" opacity="0.8"/>
+<ellipse cx="410" cy="135" rx="150" ry="78" fill="url(#stip)" stroke="#2a2118" stroke-width="0.6" stroke-dasharray="2 3"/>
+<ellipse cx="410" cy="135" rx="105" ry="50" fill="#b9a26c"/>
+<ellipse cx="410" cy="135" rx="105" ry="50" fill="url(#hatch)" stroke="#1d1710" stroke-width="1.6"/>
+<ellipse cx="400" cy="130" rx="70" ry="28" fill="#1d1710" opacity="0.35"/>
+<ellipse cx="60" cy="120" rx="32" ry="16" fill="url(#hatch)" stroke="#1d1710" stroke-width="1.2"/>
+<ellipse cx="730" cy="160" rx="28" ry="13" fill="url(#hatch)" stroke="#1d1710" stroke-width="1.2"/>
+<ellipse cx="700" cy="492" rx="40" ry="17" fill="url(#hatch)" stroke="#1d1710" stroke-width="1.2"/>
+<ellipse cx="190" cy="560" rx="30" ry="9" fill="url(#hatch)" stroke="#1d1710" stroke-width="1.2"/>
+<!-- duck decoy -->
+<g fill="none" stroke="#2a2118">
+<ellipse cx="598" cy="125" rx="34" ry="17" fill="#c9b27f" stroke-width="1.2"/>
+<path d="M626 119Q665 108 692 134M626 125Q668 120 696 134M630 130Q672 134 692 160M630 133Q674 140 694 162M624 137Q648 165 664 186M628 138Q652 166 668 186" stroke-width="0.9"/>
+<path d="M640 113q3 10 1 18M658 111q4 10 3 20M676 118q6 8 4 16M662 148q-4 8 2 14M650 158q-5 6 0 12" stroke-width="0.8"/>
+<path d="M566 119l-8-4M566 131l-8 4M598 106v-6M612 108l3-6" stroke-width="0.8"/>
+</g>
+<!-- Eel pool and deep cut -->
+<path d="M505 214V292" stroke="#2a2118" stroke-width="20" stroke-linecap="round" opacity="0.0"/>
+<ellipse cx="505" cy="256" rx="30" ry="15" fill="#c2aa74" stroke="#2a2118" stroke-width="1.2"/>
+<path d="M491 256l14 10l14-10M497 252l8 8l8-8" fill="none" stroke="#2a2118" stroke-width="1.1"/>
+<path d="M486 248v16M490 246v20M520 246v20M524 248v16M505 244v6" stroke="#2a2118" stroke-width="1"/>
+<path d="M410 428Q470 417 520 424Q550 430 570 419" fill="none" stroke="#2a2118" stroke-width="15" stroke-linecap="round"/>
+<path d="M410 428Q470 417 520 424Q550 430 570 419" fill="none" stroke="#bfa772" stroke-width="12" stroke-linecap="round"/>
+<path d="M410 428Q470 417 520 424Q550 430 570 419" fill="none" stroke="url(#hatch)" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+<path d="M538 413l2 13M542 413l2 14M546 415l1 14M550 417l1 14M538 420q6 2 12 4" stroke="#2a2118" stroke-width="0.9" fill="none"/>
+<!-- soft peat -->
+<ellipse cx="495" cy="392" rx="32" ry="10" fill="url(#stip)" stroke="#2a2118" stroke-width="0.5" stroke-dasharray="1 3"/>
+<!-- ditch around chapel -->
+<ellipse cx="120" cy="468" rx="89" ry="51" fill="none" stroke="#2a2118" stroke-width="8"/>
+<ellipse cx="120" cy="468" rx="89" ry="51" fill="none" stroke="#c4ad78" stroke-width="6"/>
+<path d="M30 470q-6 30 10 50" fill="none" stroke="#2a2118" stroke-width="5"/><path d="M30 470q-6 30 10 50" fill="none" stroke="#c4ad78" stroke-width="3"/>
+<!-- hummocks -->
+<g stroke="#2a2118" stroke-width="1.3">
+<g fill="#6b5a3a" opacity="0.4" stroke="none"><ellipse cx="123" cy="471" rx="78" ry="42"/><ellipse cx="268" cy="408" rx="48" ry="28"/><ellipse cx="413" cy="358" rx="72" ry="40"/><ellipse cx="218" cy="268" rx="45" ry="30"/><ellipse cx="108" cy="333" rx="42" ry="28"/><ellipse cx="573" cy="313" rx="55" ry="32"/><ellipse cx="693" cy="373" rx="62" ry="38"/><ellipse cx="593" cy="478" rx="50" ry="30"/><ellipse cx="443" cy="488" rx="55" ry="28"/><ellipse cx="303" cy="528" rx="35" ry="20"/><ellipse cx="718" cy="238" rx="40" ry="26"/><ellipse cx="153" cy="173" rx="45" ry="28"/></g>
+<g fill="url(#turf)">
+<ellipse cx="120" cy="468" rx="78" ry="42"/><ellipse cx="265" cy="405" rx="48" ry="28"/><ellipse cx="410" cy="355" rx="72" ry="40"/><ellipse cx="215" cy="265" rx="45" ry="30"/><ellipse cx="105" cy="330" rx="42" ry="28"/><ellipse cx="570" cy="310" rx="55" ry="32"/><ellipse cx="690" cy="370" rx="62" ry="38"/><ellipse cx="590" cy="475" rx="50" ry="30"/><ellipse cx="440" cy="485" rx="55" ry="28"/><ellipse cx="300" cy="525" rx="35" ry="20"/><ellipse cx="715" cy="235" rx="40" ry="26"/><ellipse cx="150" cy="170" rx="45" ry="28"/></g>
+<g fill="none" stroke-width="0.5" stroke-dasharray="2 3"><ellipse cx="120" cy="468" rx="70" ry="35"/><ellipse cx="265" cy="405" rx="40" ry="22"/><ellipse cx="410" cy="355" rx="64" ry="33"/><ellipse cx="215" cy="265" rx="37" ry="23"/><ellipse cx="105" cy="330" rx="34" ry="21"/><ellipse cx="570" cy="310" rx="47" ry="25"/><ellipse cx="690" cy="370" rx="54" ry="31"/><ellipse cx="590" cy="475" rx="42" ry="23"/><ellipse cx="150" cy="170" rx="37" ry="21"/></g>
+</g>
+<!-- tufts -->
+<g stroke="#2a2118" stroke-width="0.7" fill="none">
+<path d="M282 270l-1-6M285 270l0-7M288 270l1-6M300 262l-1-6M303 262l0-7M306 262l1-6M318 272l-1-6M321 272l0-7M324 272l1-6M336 266l-1-6M339 266l0-7M342 266l1-6M290 285l-1-6M293 285l0-7M296 285l1-6M330 283l-1-6M333 283l0-7M336 283l1-6"/>
+<path d="M60 300l-1-6M63 300l0-7M66 300l1-6M180 330l-1-6M183 330l0-7M186 330l1-6M345 440l-1-6M348 440l0-7M351 440l1-6M610 220l-1-6M613 220l0-7M616 220l1-6M650 235l-1-6M653 235l0-7M656 235l1-6M470 530l-1-6M473 530l0-7M476 530l1-6M250 490l-1-6M253 490l0-7M256 490l1-6M520 190l-1-6M523 190l0-7M526 190l1-6M60 420l-1-6M63 420l0-7M66 420l1-6M40 550l-1-6M43 550l0-7M46 550l1-6M760 300l-1-6M763 300l0-7M766 300l1-6M760 430l-1-6M763 430l0-7M766 430l1-6M740 540l-1-6M743 540l0-7M746 540l1-6"/>
+</g>
+<!-- stilt walks -->
+<g fill="none" stroke="#1d1710">
+<g stroke-width="0.9" stroke-dasharray="9 1.5">
+<path d="M158 444Q200 434 240 408L300 396Q345 384 366 366"/><path d="M158 449Q200 439 240 413L300 401Q345 389 366 371"/>
+<path d="M386 351L470 339Q510 330 536 320Q570 334 605 324Q625 332 629 339"/><path d="M386 356L470 344Q510 335 536 325Q570 339 605 329Q625 337 629 344"/>
+<path d="M641 343Q652 348 664 355L676 358"/><path d="M641 348Q652 353 664 360L676 363"/>
+<path d="M605 310Q630 300 655 289"/><path d="M605 315Q630 305 655 294"/><path d="M668 282Q690 270 702 255"/><path d="M668 287Q690 275 702 260"/>
+<path d="M200 238Q186 224 176 215"/><path d="M204 242Q190 228 180 219"/><path d="M168 207Q163 198 160 190"/><path d="M172 209Q167 200 164 192"/>
+<path d="M285 430Q315 470 312 506"/><path d="M289 430Q319 470 316 506"/>
+</g>
+<g stroke-width="5" stroke-dasharray="1 4.5" opacity="0.85">
+<path d="M158 446.500Q200 436.500 240 410.500L300 398.500Q345 386.500 366 368.500"/>
+<path d="M386 353.500L470 341.500Q510 332.500 536 322.500Q570 336.500 605 326.500Q625 334.500 629 341.500"/>
+<path d="M641 345.500Q652 350.500 664 357.500L676 360.500"/>
+<path d="M605 312.500Q630 302.500 655 291.500"/><path d="M668 284.500Q690 272.500 702 257.500"/>
+<path d="M200 240Q186 226 176 217"/><path d="M168 209Q163 200 160 192"/>
+<path d="M285 432Q315 472 312 508"/>
+</g>
+<g stroke-width="1">
+<path d="M370 372l7 4M377 367l6 5M381 356l-3 5M634 345l5 5M640 349l4 3M180 222l4 4M170 212l-3 3"/>
+<path d="M312 398l1 11M328 395l2 13M344 389l2 12M308 405h10M324 406h10M340 402h10"/>
+<path d="M625 303l-3 8M625 303l3 8M650 293l-3 8M650 293l3 8M680 278l-3 8M680 278l3 8M215 421l-1 8M255 407l-1 8M440 345l0 8M500 336l0 8M560 334l0 8"/>
+</g>
+</g>
+<!-- chapel -->
+<g stroke="#1d1710" stroke-width="1.2">
+<ellipse cx="120" cy="468" rx="62" ry="32" fill="#d4c68f" stroke="none" opacity="0.6"/>
+<rect x="98" y="440" width="44" height="24" fill="#e8dfc4"/>
+<path d="M98 447h44M98 454h44M98 460h44M106 440v7M118 447v7M130 440v7M110 454v6M124 454v6M136 447v7" stroke-width="0.6" fill="none"/>
+<polygon points="94,441 120,414 146,441" fill="#8d7e58"/>
+<path d="M100 438L120 419L140 438M106 435L120 423L134 435" fill="none" stroke-width="0.6"/>
+<rect x="115" y="402" width="10" height="12" fill="#e8dfc4"/>
+<path d="M115 402L120 396L125 402Z" fill="#6b5a3a"/>
+<path d="M117.500 413v-6a2.500 2.500 0 0 1 5 0v6Z" fill="#1d1710" stroke-width="0.5"/>
+<circle cx="120" cy="410" r="1.300" fill="#c9a24a" stroke-width="0.4"/>
+<path d="M114 464v-8a6 6 0 0 1 12 0v8Z" fill="#1d1710"/>
+<rect x="98" y="470" width="44" height="18" fill="#e8dfc4" stroke-width="2"/>
+<rect x="102" y="473.500" width="36" height="11" fill="url(#hatch)" opacity="0.5" stroke-width="0.6"/>
+<path d="M115 470h10" stroke="#e8dfc4" stroke-width="2.500"/>
+<path d="M94 441h52" stroke-width="1.500"/>
+</g>
+<g stroke="#1d1710" stroke-width="0.7" fill="none"><path d="M50 440l6-5l4 6l5-7l3 8M48 446l8-3l5 5M54 448l6-6"/><path d="M52 436l-2-4M60 434l1-5"/></g>
+<!-- dwellings -->
+<g stroke="#1d1710" stroke-width="0.9">
+<g fill="#d3c294"><rect x="378" y="328" width="14" height="7"/><rect x="404" y="326" width="14" height="7"/><rect x="430" y="329" width="14" height="7"/><rect x="392" y="368" width="14" height="7"/><rect x="422" y="372" width="14" height="7"/><rect x="700" y="384" width="14" height="7"/><rect x="678" y="372" width="14" height="7"/><rect x="722" y="372" width="14" height="7"/></g>
+<g fill="#8a8352"><path d="M376 329Q385-4 394 329Z" transform="translate(0,0)" opacity="0"/><path d="M376 329Q385 318 394 329Z"/><path d="M402 327Q411 316 420 327Z"/><path d="M428 330Q437 319 446 330Z"/><path d="M390 369Q399 358 408 369Z"/><path d="M420 373Q429 362 438 373Z"/><path d="M698 385Q707 374 716 385Z"/><path d="M676 373Q685 362 694 373Z"/><path d="M720 373Q729 362 738 373Z"/></g>
+</g>
+<g fill="#1d1710"><rect x="384" y="331" width="3" height="4"/><rect x="410" y="329" width="3" height="4"/><rect x="436" y="332" width="3" height="4"/><rect x="398" y="371" width="3" height="4"/><rect x="428" y="375" width="3" height="4"/><rect x="706" y="387" width="3" height="4"/><rect x="684" y="375" width="3" height="4"/><rect x="728" y="375" width="3" height="4"/></g>
+<!-- peat ricks -->
+<g stroke="#1d1710" stroke-width="0.9" fill="#a99a6a">
+<path d="M540 309v-9q8-5 16 0v9Z"/><path d="M560 306v-10q8-6 16 0v10Z"/><path d="M580 309v-9q8-5 16 0v9Z"/><path d="M550 320v-7q7-4 14 0v7Z"/>
+<path d="M540 304h16M560 301h16M580 304h16M543 300h10M563 297h10M583 300h10" fill="none" stroke-width="0.5"/>
+</g>
+<!-- smokehouse -->
+<g stroke="#1d1710" stroke-width="1">
+<rect x="708" y="346" width="18" height="12" fill="#d9cba0"/><polygon points="704,346 712,336 730,336 730,346" fill="#8d7e58"/>
+<path d="M708 350h18M708 354h18M707 340l20 0" stroke-width="0.5" fill="none"/>
+<rect x="714" y="350" width="5" height="8" fill="#1d1710"/>
+<path d="M722 334q-4-6 0-10t0-9M727 334q-4-6 0-10t0-8" fill="none" stroke-width="0.7"/>
+</g>
+<!-- drying racks -->
+<g stroke="#1d1710" fill="none" stroke-width="0.9"><path d="M646 392v-14M658 392v-14M670 392v-14M646 380h24M646 385h24"/><path d="M649 385v5M652 385v6M655 385v5M661 385v6M664 385v5M667 385v6" stroke-width="0.6"/></g>
+<!-- kiln -->
+<g stroke="#1d1710" stroke-width="1.100">
+<path d="M568 484Q568 456 590 456Q612 456 612 484Z" fill="#cdbf92"/>
+<path d="M572 476h36M570 468h40M575 461h30M580 484v-7M596 484v-8M588 476v-8M602 476v-8" stroke-width="0.5" fill="none"/>
+<path d="M584 484v-9a6 6 0 0 1 12 0v9Z" fill="#1d1710"/>
+<rect x="598" y="449" width="7" height="9" fill="#a99a6a"/>
+<path d="M602 447q-5-6 0-11t0-9" fill="none" stroke-width="0.7"/>
+</g>
+<!-- osier beds -->
+<g stroke="#1d1710" stroke-width="0.8"><ellipse cx="440" cy="487" rx="40" ry="17" fill="#b9b37a"/><ellipse cx="440" cy="487" rx="40" ry="17" fill="url(#osier)"/><path d="M400 487q40 2 80 0M410 477q30 3 60 0M410 497q30 3 60 0" fill="none" stroke-width="0.5"/></g>
+<!-- wicker causeway -->
+<path d="M497 487L538 480" stroke="#1d1710" stroke-width="8" fill="none"/>
+<path d="M497 487L538 480" stroke="#d8c78e" stroke-width="5.500" fill="none"/>
+<path d="M497 487L538 480" stroke="#1d1710" stroke-width="5.500" stroke-dasharray="1.200 2.300" fill="none"/>
+<!-- ferryman, landing -->
+<g stroke="#1d1710" stroke-width="1" fill="none">
+<path d="M290 520V502M286 504h8"/><circle cx="290" cy="500" r="2.200" fill="#c9a24a"/>
+<rect x="300" y="514" width="12" height="9" fill="#d9cba0"/><path d="M298 514L306 507L314 514Z" fill="#8d7e58"/>
+<path d="M326 520h44v8h-44Z" fill="#b49a62"/><path d="M330 520v10M338 520v10M346 520v10M354 520v10M362 520v10M370 520v10" stroke-width="0.6"/>
+<path d="M326 520v10M336 528v6M350 528v6M366 528v6" stroke-width="1.600"/>
+<path d="M372 534q14 6 30-2q-8 6-30 2Z" fill="#8d7e58"/>
+</g>
+<!-- sunken punt -->
+<g stroke="#1d1710" stroke-width="1">
+<path d="M494 530L548 528L543 538Q520 546 500 538Z" fill="#a99a6a"/>
+<path d="M500 531l4 8M510 530l2 11M522 530l0 12M534 530l-2 11" stroke-width="0.6"/>
+<path d="M494 536Q520 532 548 535L545 545Q520 552 498 545Z" fill="#cbb784" opacity="0.8" stroke="none"/>
+<path d="M490 538q8-3 16 0q8 3 16 0q8-3 16 0q8 3 16 0" fill="none" stroke-width="0.7"/>
+</g>
+<!-- bog-iron pit -->
+<ellipse cx="715" cy="238" rx="23" ry="13" fill="#a8946a" stroke="#1d1710" stroke-width="1.300"/>
+<ellipse cx="715" cy="238" rx="17" ry="9" fill="#6e5c3c" stroke="#1d1710" stroke-width="0.8"/>
+<ellipse cx="715" cy="238" rx="12" ry="5.500" fill="url(#hatch)" stroke="none"/>
+<path d="M690 232l-3-4M740 244l4 3M700 252l-2 5" stroke="#1d1710" fill="none" stroke-width="0.8"/>
+<!-- willow holt -->
+<g stroke="#1d1710" fill="none" stroke-width="0.8">
+<circle cx="205" cy="260" r="14" fill="#a9a773"/><circle cx="228" cy="268" r="12" fill="#a9a773"/>
+<path d="M195 268v10M200 270v12M208 270v12M215 268v10M221 274v10M230 278v10M236 274v8"/><path d="M205 260v10M228 268v10" stroke-width="1.5"/>
+</g>
+<!-- alder copse -->
+<g stroke="#1d1710" stroke-width="0.8">
+<g fill="#a2a06c"><circle cx="90" cy="322" r="9"/><circle cx="106" cy="316" r="10"/><circle cx="122" cy="324" r="9"/><circle cx="98" cy="336" r="8"/><circle cx="114" cy="338" r="8"/></g>
+<path d="M90 331v6M106 326v8M122 333v5M98 344v4M114 346v4M85 322q5-3 9 0M101 316q5-3 10 0M117 324q5-3 9 0" fill="none"/>
+</g>
+<!-- reed store, hurdles -->
+<g stroke="#1d1710" stroke-width="1">
+<rect x="138" y="160" width="26" height="14" fill="#d9cba0"/><polygon points="134,160 143,150 159,150 168,160" fill="#8d7e58"/>
+<path d="M138 165h26M138 169h26M147 150v-0M150 174v-10" stroke-width="0.5" fill="none"/><rect x="148" y="165" width="6" height="9" fill="#1d1710"/>
+<path d="M102 164l4 5l-4 5l4 5l-4 5l4 5" fill="none"/><path d="M106 164l-4 5l4 5l-4 5l4 5l-4 5" fill="none" stroke-width="0.6"/>
+</g>
+<!-- cistern -->
+<g stroke="#1d1710" stroke-width="1"><rect x="256" y="394" width="18" height="12" fill="#d9d0b0"/><rect x="259" y="397" width="12" height="6" fill="#b9a26c"/><path d="M256 400h18M265 394v12" stroke-width="0.5" fill="none"/></g>
+<!-- eel baskets -->
+<g stroke="#1d1710" stroke-width="0.8" fill="#b9a26c"><ellipse cx="472" cy="278" rx="5" ry="3.500"/><ellipse cx="482" cy="285" rx="5" ry="3.500"/><path d="M468 277l8 2M478 284l8 2M472 274v8M482 281v8" fill="none" stroke-width="0.5"/></g>
+<!-- sedge ring -->
+<path fill-rule="evenodd" fill="#cdbd8a" fill-opacity="0.9" d="M0 0H800V600H0Z M26 27Q200 20 400 28T774 24V572Q600 568 400 574T26 570Z"/>
+<path fill-rule="evenodd" fill="url(#reeds)" d="M0 0H800V600H0Z M26 27Q200 20 400 28T774 24V572Q600 568 400 574T26 570Z"/>
+<path d="M26 27Q200 20 400 28T774 24V572Q600 568 400 574T26 570Z" fill="none" stroke="#1d1710" stroke-width="1" stroke-dasharray="3 2"/>
+<rect x="8" y="8" width="784" height="584" fill="none" stroke="#1d1710" stroke-width="1.500"/>
+<rect x="12" y="12" width="776" height="576" fill="none" stroke="#1d1710" stroke-width="0.5"/>
+<!-- cartouche -->
+<rect x="20" y="30" width="192" height="50" fill="#efe3c2" stroke="#1d1710" stroke-width="1.800"/>
+<rect x="24" y="34" width="184" height="42" fill="none" stroke="#1d1710" stroke-width="0.6"/>
+<!-- compass -->
+<g stroke="#1d1710" fill="none"><circle cx="740" cy="72" r="3" stroke-width="1"/><path d="M740 100V46" stroke-width="1.300"/><path d="M740 44L734 58M740 44L746 58" stroke-width="1.300"/><path d="M740 44L740 60L746 58Z" fill="#1d1710"/><path d="M730 72h20" stroke-width="0.6"/></g>
+<!-- scale bar -->
+<rect x="590" y="545" width="130" height="25" fill="#efe3c2" stroke="#1d1710" stroke-width="0.6"/>
+<g stroke="#1d1710"><rect x="600" y="562" width="100" height="4" fill="#efe3c2" stroke-width="1"/><rect x="600" y="562" width="25" height="4" fill="#1d1710"/><rect x="650" y="562" width="25" height="4" fill="#1d1710"/><path d="M600 559v10M650 559v10M700 559v10" stroke-width="1"/></g>
+<!-- labels -->
+<g font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="8.500" fill="#1d1710" stroke="#efe3c2" stroke-width="2.400" paint-order="stroke" stroke-linejoin="round" text-anchor="middle">
+<text x="116" y="52" font-style="normal" font-weight="bold" font-size="16" letter-spacing="1.500" stroke="none">HOLLOWMERE FEN</text>
+<text x="116" y="67" font-size="9.500" stroke="none">Surveyed by Ines Calloway</text>
+<text x="740" y="38" font-style="normal" font-weight="bold" font-size="12">N</text>
+<text x="650" y="556" stroke="none" font-size="9">50 paces</text>
+<text x="120" y="534" font-size="11" font-style="normal" font-weight="bold">Chapel</text>
+<text x="215" y="462" text-anchor="start">Main Stilt-Walk</text>
+<text x="192" y="218" text-anchor="start">North Boardwalk</text>
+<text x="615" y="262" text-anchor="start">East Trestle</text>
+<text x="150" y="222" text-anchor="end">Broken Planks</text>
+<text x="410" y="309">Reed-Cutters' Hummock</text>
+<text x="505" y="236">Eel-Weir Pool</text>
+<text x="570" y="357">Peat-Stacks</text>
+<text x="725" y="421">Smokehouse</text>
+<text x="362" y="549" text-anchor="start">Punt Landing</text>
+<text x="590" y="521">Old Turf-Kiln</text>
+<text x="215" y="308">Willow Holt</text>
+<text x="400" y="590" font-size="10" letter-spacing="1.500">Sedge-Marsh</text>
+<text x="410" y="138" font-size="11" letter-spacing="1.500" font-weight="bold">Black Mere</text>
+<text x="615" y="205">Duck-Decoy Channel</text>
+<text x="400" y="461">Osier Beds</text>
+<text x="515" y="503">Wicker Causeway</text>
+<text x="298" y="556">Ferryman's Post</text>
+<text x="265" y="371">Cistern Hummock</text>
+<text x="640" y="421">Drying Racks</text>
+<text x="410" y="224">Mud-Flat (Impassable)</text>
+<text x="520" y="558">Sunken Punt</text>
+<text x="105" y="372">Alder Copse</text>
+<text x="312" y="298">Tussock Run</text>
+<text x="455" y="284" text-anchor="end">Eel-Baskets</text>
+<text x="22" y="418" text-anchor="start">Bramble Bank</text>
+<text x="150" y="137">Reed-Store</text>
+<text x="715" y="204">Bog-Iron Pit</text>
+<text x="497" y="393">Soft Peat</text>
+<text x="212" y="516" text-anchor="start">Drainage Ditch</text>
+<text x="330" y="421">Sagging Piles</text>
+<text x="36" y="206" text-anchor="start">Willow Hurdles</text>
+<text x="505" y="442">Deep Cut</text>
+</g>
+</svg>

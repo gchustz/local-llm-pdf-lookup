@@ -1,0 +1,270 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Cardigan Instructions",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Worked flat in one piece from lower hem to underarms on a 100 cm circular needle, then divided for fronts and back. Sleeves are knit flat from cuff up and set in. Sizes: XS (S, M, L, XL, 2XL); a single figure applies to all sizes. Check Schematic for finished measurements.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Pattern Stitches",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "1x1 Twisted Rib (flat, odd st count): Row 1 (RS): K1tbl, *P1, K1tbl; rep from * to end. Row 2 (WS): P1, *K1tbl, P1; rep from * to end. Rep Rows 1–2.",
+    "Broken Moss St (flat, any st count): Rows 1 & 3 (RS): K. Row 2 (WS): *P1, K1; rep from * (end P1 if odd). Row 4 (WS): *K1, P1; rep from * (end K1 if odd). Rep Rows 1–4.",
+    "6-St Hearth Cable (6 sts): Rows 1 & 5 (RS): K6. Rows 2, 4, 6 & 8 (WS): P6. Row 3 (RS): C6F (sl 3 to cn, hold front, K3, K3 from cn). Row 7 (RS): C6B (sl 3 to cn, hold back, K3, K3 from cn).",
+    "Front Cable Panel (10 sts): RS: P2, 6-St Hearth Cable, P2. WS: K2, P6, K2.",
+    "Back Centre Panel (19 sts): Rows 1 & 5 (RS): P2, K6, P3, K6, P2. Rows 2, 4, 6 & 8 (WS): K2, P6, K3, P6, K2. Row 3 (RS): P2, C6F, P3, C6B, P2. Row 7 (RS): P2, C6B, P3, C6F, P2."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [
+    "knit-cast-on-errata"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Reprint correction, February 2021: Under Cardigan Instructions, Body, the cast-on count for size M should read 105 sts. Casting on 105 sts aligns the hem with the 25 / 55 / 25 stitch layout set in the Setup Row so the Back Centre Panel and Front Cable Panels stay centred. No other sizes or sections are affected.",
+   "title": "ERRATA (2021 Reprint)",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Body",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "knit-cast-on-original"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "With 5.5 mm (US 9) circular needle and MC, CO 89 (97, 103, 113, 121, 129) sts for sizes XS (S, M, L, XL, 2XL) using a firm long-tail CO. Do not join; work flat. Beg with Row 1 (RS), work 1x1 Twisted Rib until hem meas 6 cm from CO edge, ending after a WS row.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Change to 6.5 mm (US 10.5) circular needle. Setup Row (RS): K1 (selvedge), Front Cable Panel (10 sts), 10 (12, 14, 16, 18, 20) sts Broken Moss St, pm, 14 (16, 18, 20, 22, 24) sts Broken Moss St, Back Centre Panel (19 sts), 14 (16, 18, 20, 22, 24) sts Broken Moss St, pm, 10 (12, 14, 16, 18, 20) sts Broken Moss St, Front Cable Panel (10 sts), K1 (selvedge). Row 2 (WS): P1, work all panels and Broken Moss St sections in Row 2 patt across, sm at markers, P1. Cont as est, working cable crosses on Rows 3 and 7 of each 8-row rep and keeping edge sts in St st, until piece meas 36 (37, 38, 39, 40, 41) cm from CO, ending after a WS row. Note last cable row worked.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Dividing for Armholes",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Dividing Row (RS): Work Left Front in patt to 2 (2, 3, 3, 4, 4) sts before first m, BO 4 (4, 6, 6, 8, 8) sts removing m, work Back to 2 (2, 3, 3, 4, 4) sts before second m, BO 4 (4, 6, 6, 8, 8) sts removing m, work Right Front to end. Slip 19 (21, 22, 24, 25, 27) Left Front sts and 43 (47, 49, 53, 55, 59) Back sts onto waste yarn. Work rem 19 (21, 22, 24, 25, 27) Right Front sts first.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Right Front",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Read armhole and neck shaping before starting; both are worked together. Next Row (WS): Work even in patt. Dec Row (RS): K1, ssk (armhole dec), work Broken Moss St to 2 sts before Front Cable Panel, k2tog (neck dec), work Front Cable Panel, K1 — 2 sts dec'd. Keeping Front Cable Panel unbroken up the V-neck, rep armhole dec (K1, ssk at beg of RS row) every RS row 1 (1, 1, 2, 2, 3) more time(s). AT THE SAME TIME, rep neck dec (k2tog before Front Cable Panel on RS row) every 4th row 4 (5, 5, 5, 5, 5) times, then every 6th row once — 11 (12, 13, 14, 15, 16) sts rem. Work even to armhole depth of 18 (19, 20, 21, 22, 23) cm, ending after a WS row.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Shape Shoulder: At armhole edge (beg of RS rows), BO 4 (4, 4, 5, 5, 5) sts once, work 1 WS row, BO 4 (4, 5, 5, 5, 6) sts once, work 1 WS row, then BO rem 3 (4, 4, 4, 5, 5) sts firmly in patt.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Back",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Return 43 (47, 49, 53, 55, 59) Back sts to 6.5 mm needle; rejoin MC with WS facing. Next Row (WS): Work even in patt. Armhole Dec Row (RS): K1, ssk, work to last 3 sts, k2tog, K1 — 2 sts dec'd. Rep every RS row 1 (1, 1, 2, 2, 3) more time(s) — 39 (43, 45, 47, 49, 51) sts. Cont even until armhole meas 18 (19, 20, 21, 22, 23) cm, ending after a WS row.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Shape Neck & Shoulders (RS): Work 12 (13, 14, 15, 16, 17) sts in patt, BO centre 15 (17, 17, 17, 17, 17) sts, work rem 12 (13, 14, 15, 16, 17) sts. Slip right shoulder sts onto holder. Left Back Shoulder: Row 1 (WS): BO 4 (4, 4, 5, 5, 5) sts, work to last 2 sts, p2tog — 7 (8, 9, 9, 10, 11) sts. Row 2 (RS): Work even. Row 3 (WS): BO 4 (4, 5, 5, 5, 6) sts, work to end. Row 4 (RS): Work even. Row 5 (WS): BO rem 3 (4, 4, 4, 5, 5) sts. Right Back Shoulder: Rejoin MC at neck edge with WS facing; work ssp on first WS row — 11 (12, 13, 14, 15, 16) sts. Shape shoulder at armhole edge on fol RS rows to mirror Left Back Shoulder.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Left Front",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Return 19 (21, 22, 24, 25, 27) sts to 6.5 mm needle; rejoin MC at armhole edge (WS). Work to correspond to Right Front, reversing all shapings: on RS Dec Rows work K1, Front Cable Panel, ssk (neck dec), Broken Moss St to last 3 sts, k2tog (armhole dec), K1. Complete armhole and neck decs to 11 (12, 13, 14, 15, 16) sts, work even to 18 (19, 20, 21, 22, 23) cm ending after a RS row, then BO shoulder in 3 steps at beg of WS rows to match Right Front.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Sleeves (Make 2)",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "With 5.5 mm (US 9) needles and MC, CO 29 (31, 31, 33, 35, 37) sts. Work 1x1 Twisted Rib for 6.5 cm, ending with a WS row and working M1P at centre — 30 (32, 32, 34, 36, 38) sts. Change to 6.5 mm (US 10.5) needles. Setup Row (RS): K1, 9 (10, 10, 11, 12, 13) sts Broken Moss St, 10 sts Front Cable Panel, 9 (10, 10, 11, 12, 13) sts Broken Moss St, K1. Keeping centre panel in patt, inc 1 st each end (K1, M1L ... M1R, K1) on 6th row, then every 8th (8th, 6th, 6th, 6th, 4th) row 5 (5, 7, 7, 8, 9) more times — 42 (44, 48, 50, 54, 58) sts, adding sts into Broken Moss St. Work even to 44 (45, 45, 46, 46, 47) cm, ending after a WS row.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Shape Cap: BO 2 (2, 3, 3, 4, 4) sts at beg of next 2 rows — 38 (40, 42, 44, 46, 50) sts. Cap Dec Row (RS): K1, ssk, work to last 3 sts, k2tog, K1. Rep every RS row 8 (9, 9, 10, 10, 11) more times — 20 (20, 22, 22, 24, 26) sts. Dec 1 st each end every row 2 (2, 3, 3, 3, 4) times — 16 (16, 16, 16, 18, 18) sts. BO 2 sts at beg of next 2 rows; BO rem 12 (12, 12, 12, 14, 14) sts loosely.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Front Bands & Neckband",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Seam shoulders first (see Finishing). With 5.5 mm (US 9) 100 cm circular needle and MC, RS facing, beg at lower Right Front hem and pick up and knit: 55 (57, 59, 61, 63, 65) sts up straight Right Front, 28 (29, 30, 31, 32, 33) sts along Right neck slope, 21 (23, 23, 23, 25, 25) sts across Back neck, 28 (29, 30, 31, 32, 33) sts down Left neck slope, and 55 (57, 59, 61, 63, 65) sts down straight Left Front — 187 (195, 201, 207, 215, 221) sts. Beg with a WS row, work 4 rows in 1x1 Twisted Rib. Place 5 (5, 5, 6, 6, 6) markers evenly along straight Right Front (bottom m 3 cm from hem, top m 2 cm below V-neck). Row 5 (RS): *Work in rib to m, rm, BO 2 sts firmly; rep from * 4 (4, 4, 5, 5, 5) more times, rib to end. Row 6 (WS): Work in rib, backward-loop CO 2 sts over each gap. Work 4 more rows in 1x1 Twisted Rib (optional: switch to CC on Rows 9–10). BO loosely in rib on RS.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "For left-over-right fastening, mark the Left Front band instead and work Row 5 across those markers. Check a 25 mm button through a test buttonhole before binding off.",
+   "title": "Buttonhole Note",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Hat and Finishing",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Matching Hat",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Adult sizes S/M (L/XL), worked in the rnd from brim to crown on 40 cm circular needles, changing to dpns when sts no longer fit. Check Schematic for height and folded-brim option.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Brim: With 5.5 mm (US 9) 40 cm circular needle and MC, CO 64 (72) sts using a stretchy long-tail CO. Join in the rnd without twisting and pm for BOR. Work 1x1 Twisted Rib in the rnd (*K1tbl, P1; rep from * around) until brim meas 7 cm from CO edge (11 cm for a turn-up cuff).",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Hat Body: Change to 6.5 mm (US 10.5) 40 cm circular needle. Work 4 repeats around: Rnds 1 & 5: *P2, K6, P2, K6 (8); rep from * around. Rnds 2 & 6: *P2, K6, P2, (K1, P1) 3 (4) times; rep from * around. Rnd 3: *P2, C6F, P2, K6 (8); rep from * around. Rnds 4 & 8: *P2, K6, P2, (P1, K1) 3 (4) times; rep from * around. Rnd 7: *P2, C6B, P2, K6 (8); rep from * around. Rep Rnds 1–8 until hat meas 16 (17.5) cm from CO edge (20 (21.5) cm for turn-up cuff), ending after Rnd 4 or Rnd 8.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Crown Shaping: Switch to 6.5 mm dpns when needed. Size L/XL only: Setup Dec Rnd: *P2, K6, P2, k2tog, K4, ssk; rep from * around — 64 sts. Next Rnd: *P2, K6, P2, (K1, P1) 3 times; rep from * around. Both Sizes (64 sts): Rnd 1: *P2, K6, P2, k2tog, K2, ssk; rep from * around — 56 sts. Rnd 2: *P2, K6, P2, (P1, K1) twice; rep from * around. Rnd 3: *P2, C6F, P2, k2tog, ssk; rep from * around — 48 sts. Rnd 4: *P2, K6, P2, K2; rep from * around. Rnd 5: *p2tog, K6, p2tog, k2tog; rep from * around — 36 sts. Rnd 6: *P1, K6, P1, K1; rep from * around. Rnd 7: *P1, k2tog, K2, ssk, P1, K1; rep from * around — 28 sts. Rnd 8: *P1, K4, P1, K1; rep from * around. Rnd 9: *P1, k2tog, ssk, P1, K1; rep from * around — 20 sts. Rnd 10: *p2tog, k2tog, K1; rep from * around — 12 sts. Rnd 11: *k2tog, K1; rep from * around — 8 sts. Break yarn leaving 20 cm tail; thread through rem 8 sts twice, pull tight and fasten off inside crown. Optional: attach a 7 cm CC pom-pom at crown apex.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Finishing",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfaf6"/><stop offset="1" stop-color="#eef2f4"/></linearGradient>
+<linearGradient id="pl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3f6f8"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9c9c9"/><stop offset="1" stop-color="#e4e4e4"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9b9b9"/><stop offset="1" stop-color="#d9d9d9"/></linearGradient>
+</defs>
+<rect width="800" height="520" fill="url(#bg)"/>
+<rect x="100" y="60" width="640" height="400" fill="url(#pl)" stroke="#999" stroke-width="1"/>
+<g stroke="#d5dbe0" stroke-width="0.6">
+<path d="M100 426.67H740M100 393.33H740M100 326.67H740M100 293.33H740M100 226.67H740M100 193.33H740M100 126.67H740M100 93.33H740"/>
+</g>
+<g stroke="#9fb0bd" stroke-width="1" stroke-dasharray="5 3">
+<path d="M100 360H740M100 260H740M100 160H740M100 60H740"/>
+</g>
+<g stroke="#d5dbe0" stroke-width="0.8"><path d="M206.67 60V460M313.33 60V460M420 60V460M526.67 60V460M633.33 60V460"/></g>
+<g stroke="#777" stroke-width="0.8">
+<polygon points="100,460 100,460 206.67,426.67 206.67,460" fill="url(#g1)"/>
+<polygon points="206.67,460 206.67,426.67 313.33,360 313.33,460" fill="url(#g2)"/>
+<polygon points="313.33,460 313.33,360 420,260 420,460" fill="url(#g1)"/>
+<polygon points="420,460 420,260 526.67,160 526.67,460" fill="url(#g2)"/>
+<polygon points="526.67,460 526.67,160 633.33,93.33 633.33,460" fill="url(#g1)"/>
+<polygon points="633.33,460 633.33,93.33 740,60 740,460" fill="url(#g2)"/>
+</g>
+<polyline points="100,460 206.67,426.67 313.33,360 420,260 526.67,160 633.33,93.33 740,60" fill="none" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<path d="M100 460C117.78 460 135.55 457.7 153.33 453.2C171.11 448.7 188.89 441.9 206.67 433.2C224.45 424.5 242.2 413.7 260 401.4C277.8 389.1 295.55 375.1 313.33 360C331.1 344.9 348.9 328.7 366.67 311.8C384.4 294.9 402.2 277.5 420 260C437.8 242.6 455.55 225.1 473.33 208.2C491.1 191.3 508.9 175.1 526.67 160C544.4 144.9 562.2 130.9 580 118.6C597.8 106.3 615.55 95.5 633.33 86.8C651.1 78.1 668.9 71.3 686.67 66.8C704.4 62.3 722.2 60 740 60" fill="none" stroke="#12327a" stroke-width="3.2" stroke-linecap="round"/>
+<g fill="#fff" stroke="#12327a" stroke-width="2">
+<circle cx="100" cy="460" r="4.5"/><circle cx="313.33" cy="360" r="4.5"/><circle cx="420" cy="260" r="4.5"/><circle cx="526.67" cy="160" r="4.5"/><circle cx="740" cy="60" r="4.5"/>
+</g>
+<g fill="#c0392b" stroke="#fff" stroke-width="1">
+<circle cx="206.67" cy="426.67" r="3.5"/><circle cx="633.33" cy="93.33" r="3.5"/>
+</g>
+<g fill="#12327a" stroke="#fff" stroke-width="1">
+<circle cx="206.67" cy="433.2" r="3"/><circle cx="633.33" cy="86.8" r="3"/>
+</g>
+<path d="M100 60V460H740" fill="none" stroke="#222" stroke-width="1.8"/>
+<g stroke="#222" stroke-width="1.4">
+<path d="M100 460h-10M100 426.67h-6M100 393.33h-6M100 360h-10M100 326.67h-6M100 293.33h-6M100 260h-10M100 226.67h-6M100 193.33h-6M100 160h-10M100 126.67h-6M100 93.33h-6M100 60h-10"/>
+<path d="M100 460v10M206.67 460v7M313.33 460v7M420 460v7M526.67 460v7M633.33 460v7M740 460v10"/>
+</g>
+<g transform="translate(35,470)">
+<rect x="0" y="0" width="30" height="10" fill="url(#g1)" stroke="#777"/>
+</g>
+<g transform="translate(110,490)">
+<path d="M0 8H40" stroke="#12327a" stroke-width="3.2"/>
+<rect x="60" y="0" width="40" height="16" fill="url(#g1)" stroke="#555"/>
+<path d="M60 16L100 0" stroke="#555" stroke-width="2"/>
+</g>
+</svg>

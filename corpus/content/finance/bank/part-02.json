@@ -1,0 +1,1254 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "April–June statements",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Business Current Account • 1 April to 30 April 2024",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Wexmoor Bank plc  |  Business Banking\nNorth Riding Business Centre, 16 Market Fold, Easingby, YO18 6WT",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "HOLLIN RIDGE JOINERY LTD\nUNIT 4 BECK MILL WORKS\nLOW MILL LANE\nEASINGBY\nNORTH YORKSHIRE\nYO18 6LD",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Your account details",
+   "text": "",
+   "items": [
+    "Account name: Hollin Ridge Joinery Ltd",
+    "Sort code: 48-16-32",
+    "Account number: 31608547",
+    "Statement number: 040",
+    "Statement date: 30 April 2024",
+    "Account currency: Pounds sterling"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Your account at a glance",
+   "text": "Period covered 1 April to 30 April 2024 inclusive.",
+   "items": [],
+   "rows": [
+    [
+     "Balance and payments",
+     "Amount (£)"
+    ],
+    [
+     "Opening balance",
+     "88,010.40"
+    ],
+    [
+     "Money in",
+     "56,000.00"
+    ],
+    [
+     "Money out",
+     "51,700.00"
+    ],
+    [
+     "Closing balance",
+     "92,310.40"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Getting in touch",
+   "text": "Your Business Banking team is available on 0800 077 1846 from 8am to 6pm Monday to Friday, excluding bank holidays. Please have your sort code and account number to hand. For enquiries about a particular entry, please give the date and the reference as printed on your statement.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Transactions on your Business Current Account",
+   "text": "A blank in the balance column means there is a further entry for that business day. All amounts are in pounds sterling.",
+   "items": [],
+   "rows": [
+    [
+     "Date",
+     "Type",
+     "Details",
+     "Money out (£)",
+     "Money in (£)",
+     "Balance (£)"
+    ],
+    [
+     "01 Apr",
+     "",
+     "Balance brought forward",
+     "",
+     "",
+     "88,010.40"
+    ],
+    [
+     "02 Apr",
+     "SO",
+     "BECK MILL ESTATES UNIT 4 APR RENT",
+     "3,600.00",
+     "",
+     ""
+    ],
+    [
+     "02 Apr",
+     "DD",
+     "WOLD COMMERCIAL FINANCE 008614/03",
+     "1,240.00",
+     "",
+     ""
+    ],
+    [
+     "02 Apr",
+     "DD",
+     "EASINGBY DIST COUNCIL NNDR 440168",
+     "560.00",
+     "",
+     "82,610.40"
+    ],
+    [
+     "03 Apr",
+     "FPI",
+     "WRENTHORPE HOMES LTD PLOT 16 STAIR",
+     "",
+     "8,400.00",
+     "91,010.40"
+    ],
+    [
+     "04 Apr",
+     "DEB",
+     "MOOR END SERVICE STN 02APR CARD 2654",
+     "126.40",
+     "",
+     ""
+    ],
+    [
+     "04 Apr",
+     "DEB",
+     "DALE TRADE FIXINGS EASINGBY CARD 2654",
+     "273.60",
+     "",
+     "90,610.40"
+    ],
+    [
+     "05 Apr",
+     "FPO",
+     "R MELLOR TRANSPORT MAR DELIVERIES",
+     "680.00",
+     "",
+     ""
+    ],
+    [
+     "05 Apr",
+     "FPO",
+     "FALLOWFIELD GLASS LTD A/C HJ04",
+     "2,320.00",
+     "",
+     "87,610.40"
+    ],
+    [
+     "08 Apr",
+     "BGC",
+     "HARTON & LOWE CONSTRUCTION CERT 08",
+     "",
+     "12,600.00",
+     "100,210.40"
+    ],
+    [
+     "09 Apr",
+     "DD",
+     "NORTH VALE POWER 7033184 ELEC",
+     "1,180.35",
+     "",
+     ""
+    ],
+    [
+     "09 Apr",
+     "DD",
+     "BECK WATER BUSINESS 00036182",
+     "119.65",
+     "",
+     "98,910.40"
+    ],
+    [
+     "10 Apr",
+     "FPO",
+     "PENNINE BOARD PRODUCTS HRJ MAR24",
+     "5,800.00",
+     "",
+     "93,110.40"
+    ],
+    [
+     "11 Apr",
+     "CHQ",
+     "100481",
+     "450.00",
+     "",
+     "92,660.40"
+    ],
+    [
+     "12 Apr",
+     "FPI",
+     "J E AND T M WALDEN KITCHEN STAGE 2",
+     "",
+     "5,750.00",
+     "98,410.40"
+    ],
+    [
+     "15 Apr",
+     "DD",
+     "RIDING MUTUAL BUSINESS PKG 66492",
+     "385.00",
+     "",
+     ""
+    ],
+    [
+     "15 Apr",
+     "DD",
+     "MILLGATE TELECOM 441039",
+     "115.00",
+     "",
+     "97,910.40"
+    ],
+    [
+     "16 Apr",
+     "FPO",
+     "BRANNOCK HDWDS REF INV7468",
+     "7,200.00",
+     "",
+     "90,710.40"
+    ],
+    [
+     "17 Apr",
+     "FPI",
+     "LOW GARTH DEVELOPMENTS JOINERY 041",
+     "",
+     "9,250.00",
+     "99,960.40"
+    ],
+    [
+     "18 Apr",
+     "DEB",
+     "EASINGBY TOOL CENTRE 16APR CARD 2654",
+     "212.50",
+     "",
+     ""
+    ],
+    [
+     "18 Apr",
+     "DEB",
+     "WEST MOOR FUELS 17APR CARD 2654",
+     "137.50",
+     "",
+     "99,610.40"
+    ],
+    [
+     "19 Apr",
+     "FPO",
+     "HMRC PAYE 475PE00186324",
+     "4,600.00",
+     "",
+     "95,010.40"
+    ],
+    [
+     "22 Apr",
+     "DD",
+     "DALE WORKPLACE PENSIONS HRJ001",
+     "1,650.00",
+     "",
+     "93,360.40"
+    ],
+    [
+     "23 Apr",
+     "BGC",
+     "BROOK STEAD SCHOOL HALL DOORS",
+     "",
+     "6,000.00",
+     "99,360.40"
+    ],
+    [
+     "24 Apr",
+     "FPO",
+     "WOLD SPRAY FINISHERS 2841 2860",
+     "1,975.00",
+     "",
+     ""
+    ],
+    [
+     "24 Apr",
+     "FPO",
+     "MILL LANE SKIP HIRE 38511",
+     "325.00",
+     "",
+     "97,060.40"
+    ],
+    [
+     "25 Apr",
+     "FPI",
+     "WRENTHORPE HOMES LTD PLOTS 17 18",
+     "",
+     "14,000.00",
+     "111,060.40"
+    ],
+    [
+     "26 Apr",
+     "BUL",
+     "HOLLIN RIDGE JNR APR PAY 260424",
+     "17,850.00",
+     "",
+     "93,210.40"
+    ],
+    [
+     "29 Apr",
+     "DD",
+     "EASINGBY VAN LEASING VL3862",
+     "845.00",
+     "",
+     "92,365.40"
+    ],
+    [
+     "30 Apr",
+     "CHG",
+     "BUSINESS ACCOUNT CHARGES TO 31MAR",
+     "55.00",
+     "",
+     "92,310.40"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Charges debited this month",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Charging period 1 March to 31 March 2024",
+   "text": "Taken from account 31608547 on 30 April. The account fee includes the first 30 electronic payments out in the charging period.",
+   "items": [],
+   "rows": [
+    [
+     "Service",
+     "Number",
+     "Rate (£)",
+     "Charge (£)"
+    ],
+    [
+     "Business Current Account fee",
+     "1",
+     "15.00",
+     "15.00"
+    ],
+    [
+     "Electronic payments out above allowance",
+     "32",
+     "0.25",
+     "8.00"
+    ],
+    [
+     "Cheques paid",
+     "4",
+     "0.75",
+     "3.00"
+    ],
+    [
+     "Bulk payment file",
+     "1",
+     "5.00",
+     "5.00"
+    ],
+    [
+     "Cash paid in (£100 units)",
+     "40",
+     "0.60",
+     "24.00"
+    ],
+    [
+     "Total charges",
+     "",
+     "",
+     "55.00"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Payments into the account by bank transfer are free of charge on your present tariff. Cash handling charges are worked out on the total value of notes and coin paid in during the charging period. A part of £100 counts as a whole unit.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Reading the entries",
+   "text": "BGC Bank giro credit   BUL Bulk payment   CHG Charge   CHQ Cheque   DD Direct Debit   DEB Debit card   FPI Faster Payment received   FPO Faster Payment sent   SO Standing order. The last four figures following CARD identify the card used.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Business Current Account • 1 May to 31 May 2024",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Wexmoor Bank plc  |  Business Banking\nNorth Riding Business Centre, 16 Market Fold, Easingby, YO18 6WT",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "HOLLIN RIDGE JOINERY LTD\nUNIT 4 BECK MILL WORKS\nLOW MILL LANE\nEASINGBY\nNORTH YORKSHIRE\nYO18 6LD",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Your account details",
+   "text": "",
+   "items": [
+    "Account name: Hollin Ridge Joinery Ltd",
+    "Sort code: 48-16-32",
+    "Account number: 31608547",
+    "Statement number: 041",
+    "Statement date: 31 May 2024",
+    "Account currency: Pounds sterling"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Your account at a glance",
+   "text": "Period covered 1 May to 31 May 2024 inclusive.",
+   "items": [],
+   "rows": [
+    [
+     "Balance and payments",
+     "Amount (£)"
+    ],
+    [
+     "Opening balance",
+     "92,310.40"
+    ],
+    [
+     "Money in",
+     "62,000.00"
+    ],
+    [
+     "Money out",
+     "57,000.00"
+    ],
+    [
+     "Closing balance",
+     "97,310.40"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Business Banking by phone",
+   "text": "Call your usual team on 0800 077 1846. Lines are open from 8am to 6pm Monday to Friday, excluding bank holidays. To report a card lost or stolen call 0800 077 1890 at any time. From outside the UK call +44 113 496 0186.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Transactions on your Business Current Account",
+   "text": "Balances are shown after the last transaction of the day. The date shown against a card purchase is the date the payment was applied to your account.",
+   "items": [],
+   "rows": [
+    [
+     "Date",
+     "Type",
+     "Details",
+     "Money out (£)",
+     "Money in (£)",
+     "Balance (£)"
+    ],
+    [
+     "01 May",
+     "",
+     "Balance brought forward",
+     "",
+     "",
+     "92,310.40"
+    ],
+    [
+     "01 May",
+     "SO",
+     "BECK MILL ESTATES UNIT 4 MAY RENT",
+     "3,600.00",
+     "",
+     ""
+    ],
+    [
+     "01 May",
+     "DD",
+     "WOLD COMMERCIAL FINANCE 008614/03",
+     "1,240.00",
+     "",
+     ""
+    ],
+    [
+     "01 May",
+     "DD",
+     "EASINGBY DIST COUNCIL NNDR 440168",
+     "560.00",
+     "",
+     "86,910.40"
+    ],
+    [
+     "02 May",
+     "FPI",
+     "KIRKBY HOUSE HOTEL BAR FIT OUT DEP",
+     "",
+     "7,500.00",
+     "94,410.40"
+    ],
+    [
+     "03 May",
+     "FPO",
+     "SOUTH BECK TIMBER CO HOLLINRIDGE",
+     "4,850.00",
+     "",
+     ""
+    ],
+    [
+     "03 May",
+     "FPO",
+     "R MELLOR TRANSPORT APR DELIVERIES",
+     "750.00",
+     "",
+     "88,810.40"
+    ],
+    [
+     "07 May",
+     "DD",
+     "HMRC VAT 913684721",
+     "8,450.00",
+     "",
+     "80,360.40"
+    ],
+    [
+     "08 May",
+     "BGC",
+     "HARTON & LOWE CONSTRUCTION CERT 09",
+     "",
+     "15,450.00",
+     "95,810.40"
+    ],
+    [
+     "09 May",
+     "DD",
+     "NORTH VALE POWER 7033184 ELEC",
+     "1,047.80",
+     "",
+     ""
+    ],
+    [
+     "09 May",
+     "DD",
+     "BECK WATER BUSINESS 00036182",
+     "112.20",
+     "",
+     "94,650.40"
+    ],
+    [
+     "10 May",
+     "DEB",
+     "MOOR END SERVICE STN 08MAY CARD 2654",
+     "148.66",
+     "",
+     ""
+    ],
+    [
+     "10 May",
+     "DEB",
+     "DALE TRADE FIXINGS EASINGBY CARD 2654",
+     "291.34",
+     "",
+     "94,210.40"
+    ],
+    [
+     "13 May",
+     "FPI",
+     "MRS P HALL 8 CLOVER BANK FINAL",
+     "",
+     "3,250.00",
+     "97,460.40"
+    ],
+    [
+     "14 May",
+     "CHQ",
+     "100483",
+     "625.00",
+     "",
+     ""
+    ],
+    [
+     "14 May",
+     "CHQ",
+     "100484",
+     "375.00",
+     "",
+     "96,460.40"
+    ],
+    [
+     "15 May",
+     "DD",
+     "RIDING MUTUAL BUSINESS PKG 66492",
+     "385.00",
+     "",
+     ""
+    ],
+    [
+     "15 May",
+     "DD",
+     "MILLGATE TELECOM 441039",
+     "115.00",
+     "",
+     "95,960.40"
+    ],
+    [
+     "16 May",
+     "FPO",
+     "PENNINE BOARD PRODUCTS HRJ APR24",
+     "6,200.00",
+     "",
+     "89,760.40"
+    ],
+    [
+     "17 May",
+     "FPI",
+     "WRENTHORPE HOMES LTD PLOTS 19 20",
+     "",
+     "12,800.00",
+     "102,560.40"
+    ],
+    [
+     "20 May",
+     "FPO",
+     "HMRC PAYE 475PE00186325",
+     "4,750.00",
+     "",
+     "97,810.40"
+    ],
+    [
+     "21 May",
+     "DD",
+     "DALE WORKPLACE PENSIONS HRJ001",
+     "1,700.00",
+     "",
+     "96,110.40"
+    ],
+    [
+     "22 May",
+     "FPO",
+     "FALLOWFIELD GLASS LTD A/C HJ04",
+     "2,125.00",
+     "",
+     ""
+    ],
+    [
+     "22 May",
+     "FPO",
+     "MILL LANE SKIP HIRE 39108",
+     "325.00",
+     "",
+     "93,660.40"
+    ],
+    [
+     "23 May",
+     "BGC",
+     "LOW GARTH DEVELOPMENTS JOINERY 046",
+     "",
+     "10,000.00",
+     "103,660.40"
+    ],
+    [
+     "24 May",
+     "FPO",
+     "WOLD SPRAY FINISHERS 2926",
+     "1,250.00",
+     "",
+     "102,410.40"
+    ],
+    [
+     "28 May",
+     "FPI",
+     "KIRKBY HOUSE HOTEL BAR FIT OUT 2",
+     "",
+     "13,000.00",
+     "115,410.40"
+    ],
+    [
+     "29 May",
+     "DD",
+     "EASINGBY VAN LEASING VL3862",
+     "845.00",
+     "",
+     "114,565.40"
+    ],
+    [
+     "30 May",
+     "BUL",
+     "HOLLIN RIDGE JNR MAY PAY 300524",
+     "17,200.00",
+     "",
+     "97,365.40"
+    ],
+    [
+     "31 May",
+     "CHG",
+     "BUSINESS ACCOUNT CHARGES TO 30APR",
+     "55.00",
+     "",
+     "97,310.40"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Charges debited this month",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Charging period 1 April to 30 April 2024",
+   "text": "Taken from account 31608547 on 31 May. Items submitted in a bulk payment file are counted separately for the electronic payments allowance.",
+   "items": [],
+   "rows": [
+    [
+     "Service",
+     "Number",
+     "Rate (£)",
+     "Charge (£)"
+    ],
+    [
+     "Business Current Account fee",
+     "1",
+     "15.00",
+     "15.00"
+    ],
+    [
+     "Electronic payments out above allowance",
+     "17",
+     "0.25",
+     "4.25"
+    ],
+    [
+     "Cheques paid",
+     "1",
+     "0.75",
+     "0.75"
+    ],
+    [
+     "Bulk payment file",
+     "1",
+     "5.00",
+     "5.00"
+    ],
+    [
+     "Additional online banking users",
+     "3",
+     "10.00",
+     "30.00"
+    ],
+    [
+     "Total charges",
+     "",
+     "",
+     "55.00"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Your first online banking user is included in the monthly account fee. The charge for each additional user applies for the full month in which access is first made available. You can view the users registered to your business under Administration in Business Online.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Payment references",
+   "text": "For a Faster Payment received, the name and reference are supplied by the sending bank. For a payment you make through Business Online, the entry may carry the short name you gave the payee when you set up the payment. Spaces at the end of a reference are omitted.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "BGC Bank giro credit   BUL Bulk payment   CHG Charge   CHQ Cheque   DD Direct Debit   DEB Debit card   FPI Faster Payment received   FPO Faster Payment sent   SO Standing order.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Business Current Account • 1 June to 30 June 2024",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Wexmoor Bank plc  |  Business Banking\nNorth Riding Business Centre, 16 Market Fold, Easingby, YO18 6WT",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "HOLLIN RIDGE JOINERY LTD\nUNIT 4 BECK MILL WORKS\nLOW MILL LANE\nEASINGBY\nNORTH YORKSHIRE\nYO18 6LD",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Your account details",
+   "text": "",
+   "items": [
+    "Account name: Hollin Ridge Joinery Ltd",
+    "Sort code: 48-16-32",
+    "Account number: 31608547",
+    "Statement number: 042",
+    "Statement date: 30 June 2024",
+    "Account currency: Pounds sterling"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Your account at a glance",
+   "text": "Period covered 1 June to 30 June 2024 inclusive.",
+   "items": [],
+   "rows": [
+    [
+     "Balance and payments",
+     "Amount (£)"
+    ],
+    [
+     "Opening balance",
+     "97,310.40"
+    ],
+    [
+     "Money in",
+     "61,402.50"
+    ],
+    [
+     "Money out",
+     "58,917.35"
+    ],
+    [
+     "Closing balance",
+     "99,795.55"
+    ]
+   ],
+   "facts": [
+    "bank-june-summary"
+   ]
+  },
+  {
+   "type": "aside",
+   "title": "Your statement date",
+   "text": "The last day of this statement period falls on a Sunday. Regular payments due on a Saturday, Sunday or bank holiday will normally be taken on the next working day. Payments made using Faster Payments may appear on your account at weekends.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Transactions on your Business Current Account",
+   "text": "Balances are shown after the last transaction of the day. Where a purchase date is available for a debit card payment it appears in the details column.",
+   "items": [],
+   "rows": [
+    [
+     "Date",
+     "Type",
+     "Details",
+     "Money out (£)",
+     "Money in (£)",
+     "Balance (£)"
+    ],
+    [
+     "03 Jun",
+     "SO",
+     "BECK MILL ESTATES UNIT 4 JUN RENT",
+     "3,600.00",
+     "",
+     ""
+    ],
+    [
+     "03 Jun",
+     "DD",
+     "WOLD COMMERCIAL FINANCE 008614/03",
+     "1,240.00",
+     "",
+     ""
+    ],
+    [
+     "03 Jun",
+     "DD",
+     "EASINGBY DIST COUNCIL NNDR 440168",
+     "560.00",
+     "",
+     ""
+    ],
+    [
+     "03 Jun",
+     "FPO",
+     "R MELLOR TRANSPORT MAY DELIVERIES",
+     "800.00",
+     "",
+     "91,110.40"
+    ],
+    [
+     "04 Jun",
+     "FPI",
+     "WRENTHORPE HOMES LTD PLOTS 21 22",
+     "",
+     "12,500.00",
+     "103,610.40"
+    ],
+    [
+     "05 Jun",
+     "DEB",
+     "DALE TRADE FIXINGS 03JUN CARD 2654",
+     "216.82",
+     "",
+     ""
+    ],
+    [
+     "05 Jun",
+     "DEB",
+     "MOOR END SERVICE STN 04JUN CARD 2654",
+     "133.18",
+     "",
+     "103,260.40"
+    ],
+    [
+     "06 Jun",
+     "FPO",
+     "FALLOWFIELD GLASS LTD A/C HJ04",
+     "1,450.00",
+     "",
+     "101,810.40"
+    ],
+    [
+     "07 Jun",
+     "BGC",
+     "KIRKBY HOUSE HOTEL RETAINED BAL",
+     "",
+     "8,902.50",
+     "110,712.90"
+    ],
+    [
+     "10 Jun",
+     "DD",
+     "NORTH VALE POWER 7033184 ELEC",
+     "978.46",
+     "",
+     ""
+    ],
+    [
+     "10 Jun",
+     "DD",
+     "BECK WATER BUSINESS 00036182",
+     "121.54",
+     "",
+     ""
+    ],
+    [
+     "10 Jun",
+     "FPO",
+     "PENNINE BOARD PRODUCTS HRJ MAY24",
+     "2,000.00",
+     "",
+     "107,612.90"
+    ],
+    [
+     "12 Jun",
+     "CHQ",
+     "100485",
+     "400.00",
+     "",
+     "107,212.90"
+    ],
+    [
+     "13 Jun",
+     "BGC",
+     "HARTON & LOWE CONSTRUCTION CERT 10",
+     "",
+     "16,000.00",
+     "123,212.90"
+    ],
+    [
+     "17 Jun",
+     "DD",
+     "RIDING MUTUAL BUSINESS PKG 66492",
+     "385.00",
+     "",
+     ""
+    ],
+    [
+     "17 Jun",
+     "DD",
+     "MILLGATE TELECOM 441039",
+     "115.00",
+     "",
+     "122,712.90"
+    ],
+    [
+     "18 Jun",
+     "FPO",
+     "BRANNOCK HDWDS REF INV7712",
+     "14,838.00",
+     "",
+     "107,874.90"
+    ],
+    [
+     "19 Jun",
+     "FPO",
+     "SOUTH BECK TIMBER CO HOLLINRIDGE",
+     "4,000.00",
+     "",
+     "103,874.90"
+    ],
+    [
+     "20 Jun",
+     "FPI",
+     "LOW GARTH DEVELOPMENTS JOINERY 051",
+     "",
+     "14,000.00",
+     "117,874.90"
+    ],
+    [
+     "21 Jun",
+     "FPO",
+     "MILL LANE SKIP HIRE 39602 39641",
+     "650.00",
+     "",
+     ""
+    ],
+    [
+     "21 Jun",
+     "DEB",
+     "EASINGBY TOOL CENTRE 20JUN CARD 2654",
+     "150.00",
+     "",
+     "117,074.90"
+    ],
+    [
+     "24 Jun",
+     "FPO",
+     "HMRC PAYE 475PE00186326",
+     "5,200.00",
+     "",
+     "111,874.90"
+    ],
+    [
+     "25 Jun",
+     "DD",
+     "DALE WORKPLACE PENSIONS HRJ001",
+     "1,755.00",
+     "",
+     ""
+    ],
+    [
+     "25 Jun",
+     "FPO",
+     "WOLD SPRAY FINISHERS 3012 3044",
+     "2,400.00",
+     "",
+     "107,719.90"
+    ],
+    [
+     "26 Jun",
+     "FPI",
+     "WESTER FOLD FARM BARN 3 DEPOSIT",
+     "",
+     "10,000.00",
+     "117,719.90"
+    ],
+    [
+     "27 Jun",
+     "DD",
+     "EASINGBY VAN LEASING VL3862",
+     "845.00",
+     "",
+     "116,874.90"
+    ],
+    [
+     "28 Jun",
+     "BUL",
+     "HOLLIN RIDGE JNR JUN PAY 280624",
+     "17,000.00",
+     "",
+     ""
+    ],
+    [
+     "28 Jun",
+     "CHG",
+     "BUSINESS ACCOUNT CHARGES TO 31MAY",
+     "79.35",
+     "",
+     "99,795.55"
+    ]
+   ],
+   "facts": [
+    "bank-brannock-payment"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Charges debited this month",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Charging period 1 May to 31 May 2024",
+   "text": "Taken from account 31608547 on 28 June, the last working day of the month.",
+   "items": [],
+   "rows": [
+    [
+     "Service",
+     "Number",
+     "Rate (£)",
+     "Charge (£)"
+    ],
+    [
+     "Business Current Account fee",
+     "1",
+     "15.00",
+     "15.00"
+    ],
+    [
+     "Electronic payments out above allowance",
+     "19",
+     "0.25",
+     "4.75"
+    ],
+    [
+     "Cheques paid",
+     "2",
+     "0.75",
+     "1.50"
+    ],
+    [
+     "Bulk payment file",
+     "1",
+     "5.00",
+     "5.00"
+    ],
+    [
+     "Additional online banking users",
+     "3",
+     "10.00",
+     "30.00"
+    ],
+    [
+     "Copy voucher supplied by post",
+     "3",
+     "7.70",
+     "23.10"
+    ],
+    [
+     "Total charges",
+     "",
+     "",
+     "79.35"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The charge for a copy voucher covers the retrieval and supply of one item. If several items were requested together the charge is shown as a single amount. Your branch can give you the dates of the items supplied.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Checking payments made in a batch",
+   "text": "A bulk payment is shown as one debit against the reference entered when the file was submitted. To see individual payments, select the account in Business Online, choose Payment history and search by the processing date. You will need access to the payment group concerned.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "BGC Bank giro credit   BUL Bulk payment   CHG Charge   CHQ Cheque   DD Direct Debit   DEB Debit card   FPI Faster Payment received   FPO Faster Payment sent   SO Standing order.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Please check the entries on this statement and tell us promptly if there is a payment you do not recognise. Call Business Banking on 0800 077 1846 or write to North Riding Business Centre at the address shown above. Please quote your statement number in any correspondence.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

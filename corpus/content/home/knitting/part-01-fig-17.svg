@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 860" width="800" height="860" font-family="Helvetica, Arial, sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8f4e8"/><stop offset="1" stop-color="#f1ebdb"/></linearGradient>
+<linearGradient id="fab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffdf6"/><stop offset="1" stop-color="#ebe3cf"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity="0.10"/><stop offset="0.2" stop-color="#000" stop-opacity="0"/><stop offset="0.8" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.10"/></linearGradient>
+<linearGradient id="rib" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9e1cc"/><stop offset="1" stop-color="#d9cfb6"/></linearGradient>
+</defs>
+<rect width="800" height="860" fill="url(#bg)"/>
+<rect x="14" y="14" width="772" height="832" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+<rect x="19" y="19" width="762" height="822" fill="none" stroke="#1a1a1a" stroke-width="0.4"/>
+<text x="40" y="46" font-size="19" font-weight="bold" letter-spacing="1.5" fill="#1a1a1a">GARMENT SCHEMATIC (CM)</text>
+<path d="M40 54H330" stroke="#1a1a1a" stroke-width="0.8"/>
+
+<!-- CARDIGAN -->
+<path transform="translate(4,5)" d="M175 120L150 140C148 205 138 262 100 280L100 520L320 520L320 280C282 262 272 205 270 140L245 120C245 160 230 172 210 172C190 172 175 160 175 120Z" fill="#b9af97" opacity="0.5"/>
+<path d="M175 120L150 140C148 205 138 262 100 280L100 520L320 520L320 280C282 262 272 205 270 140L245 120C245 160 230 172 210 172C190 172 175 160 175 120Z" fill="url(#fab)" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M175 120L150 140C148 205 138 262 100 280L100 520L320 520L320 280C282 262 272 205 270 140L245 120C245 160 230 172 210 172C190 172 175 160 175 120Z" fill="url(#edge)"/>
+<path d="M175 120Q210 130 245 120" fill="none" stroke="#1a1a1a" stroke-width="0.7" stroke-dasharray="3 2"/>
+<path d="M180 124C180 156 193 166 210 166C227 166 240 156 240 124" fill="none" stroke="#1a1a1a" stroke-width="0.7" stroke-dasharray="3 2"/>
+<path d="M106 286V470M314 286V470" stroke="#1a1a1a" stroke-width="0.6" stroke-dasharray="3 2.5"/>
+<path d="M155 146C153 205 143 258 106 284M265 146C267 205 277 258 314 284" fill="none" stroke="#1a1a1a" stroke-width="0.6" stroke-dasharray="3 2.5"/>
+<path d="M100 470H320V520H100Z" fill="url(#rib)" stroke="#1a1a1a" stroke-width="1.2"/>
+<path d="M108 472V518M116 472V518M124 472V518M132 472V518M140 472V518M148 472V518M156 472V518M164 472V518M172 472V518M180 472V518M188 472V518M196 472V518M204 472V518M212 472V518M220 472V518M228 472V518M236 472V518M244 472V518M252 472V518M260 472V518M268 472V518M276 472V518M284 472V518M292 472V518M300 472V518M308 472V518M316 472V518" stroke="#1a1a1a" stroke-width="0.5" opacity="0.7"/>
+<path d="M202 170V470M218 170V470" stroke="#1a1a1a" stroke-width="1"/>
+<path d="M202 470V520M218 470V520" stroke="#1a1a1a" stroke-width="1"/>
+<g stroke="#1a1a1a" stroke-width="1" fill="none">
+<circle cx="210" cy="195" r="5"/><circle cx="210" cy="235" r="5"/><circle cx="210" cy="275" r="5"/><circle cx="210" cy="315" r="5"/><circle cx="210" cy="355" r="5"/><circle cx="210" cy="395" r="5"/><circle cx="210" cy="435" r="5"/>
+<path d="M207 192L213 198M213 192L207 198M207 232L213 238M213 232L207 238M207 272L213 278M213 272L207 278M207 312L213 318M213 312L207 318M207 352L213 358M213 352L207 358M207 392L213 398M213 392L207 398M207 432L213 438M213 432L207 438"/>
+</g>
+
+<!-- SLEEVE -->
+<path transform="translate(4,5)" d="M480 215C485 150 520 100 560 100C600 100 635 150 640 215L600 530L520 530Z" fill="#b9af97" opacity="0.5"/>
+<path d="M480 215C485 150 520 100 560 100C600 100 635 150 640 215L600 530L520 530Z" fill="url(#fab)" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M480 215C485 150 520 100 560 100C600 100 635 150 640 215L600 530L520 530Z" fill="url(#edge)"/>
+<path d="M489 215C494 160 524 110 560 110C596 110 626 160 631 215" fill="none" stroke="#1a1a1a" stroke-width="0.6" stroke-dasharray="3 2.5"/>
+<path d="M560 118V470" stroke="#1a1a1a" stroke-width="0.5" stroke-dasharray="6 4" opacity="0.6"/>
+<path d="M514.3 485H605.7L600 530H520Z" fill="url(#rib)" stroke="#1a1a1a" stroke-width="1.2"/>
+<path d="M524 487V528M532 487V528M540 487V528M548 487V528M556 487V528M564 487V528M572 487V528M580 487V528M588 487V528M596 487V528" stroke="#1a1a1a" stroke-width="0.5" opacity="0.7"/>
+
+<!-- HAT -->
+<path transform="translate(4,5)" d="M528 727C534 690 540 665 556 652Q595 625 634 652C650 665 656 690 662 727Z" fill="#b9af97" opacity="0.5"/>
+<path d="M528 727C534 690 540 665 556 652Q595 625 634 652C650 665 656 690 662 727Z" fill="url(#fab)" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M528 727C534 690 540 665 556 652Q595 625 634 652C650 665 656 690 662 727Z" fill="url(#edge)"/>
+<path d="M595 640V725" stroke="#1a1a1a" stroke-width="0.5" stroke-dasharray="5 4" opacity="0.6"/>
+<rect x="520" y="725" width="150" height="50" rx="6" fill="url(#rib)" stroke="#1a1a1a" stroke-width="1.3"/>
+<path d="M528 727V773M536 727V773M544 727V773M552 727V773M560 727V773M568 727V773M576 727V773M584 727V773M592 727V773M600 727V773M608 727V773M616 727V773M624 727V773M632 727V773M640 727V773M648 727V773M656 727V773M664 727V773" stroke="#1a1a1a" stroke-width="0.5" opacity="0.7"/>
+<path d="M522 735H668" stroke="#1a1a1a" stroke-width="0.7" stroke-dasharray="3 2"/>
+
+<!-- DIMENSIONS -->
+<g stroke="#1a1a1a" stroke-width="0.8" fill="none">
+<!-- body length -->
+<path d="M62 129V511M56 120H68M56 520H68"/>
+<path d="M173 120H70M98 520H70" stroke-dasharray="2 2.5" stroke-width="0.6"/>
+<!-- hem rib -->
+<path d="M84 479V511M78 470H90M78 520H90"/>
+<path d="M98 470H92" stroke-dasharray="2 2.5" stroke-width="0.6"/>
+<path d="M84 524V548H114" stroke-dasharray="2 2.5" stroke-width="0.6"/>
+<!-- armhole -->
+<path d="M345 149V271M340 140H350M340 280H350"/>
+<path d="M272 140H338M322 280H338" stroke-dasharray="2 2.5" stroke-width="0.6"/>
+<!-- neck -->
+<path d="M184 106H236M175 100V112M245 100V112"/>
+<path d="M175 119V113M245 119V113" stroke-dasharray="2 2.5" stroke-width="0.6"/>
+<!-- sleeve length -->
+<path d="M456.1 226.9L493.9 524.1M450 218.6H460M490 533.6H500" transform="translate(0,0)"/>
+<path d="M479 215L461 217.2M519 530L501 532.2" stroke-dasharray="2 2.5" stroke-width="0.6"/>
+<path d="M455 213V92" stroke-dasharray="2 2.5" stroke-width="0.6"/>
+<!-- cuff rib -->
+<path d="M632 494V521M626 485H638M626 530H638"/>
+<path d="M607 485H624M601 530H624" stroke-dasharray="2 2.5" stroke-width="0.6"/>
+<path d="M632 534V548H316" stroke-dasharray="2 2.5" stroke-width="0.6"/>
+<!-- hat -->
+<path d="M700 648V766M694 639H706M694 775H706"/>
+<path d="M600 639H692M672 775H692" stroke-dasharray="2 2.5" stroke-width="0.6"/>
+<path d="M529 800H661M520 794V806M670 794V806"/>
+<path d="M520 777V792M670 777V792" stroke-dasharray="2 2.5" stroke-width="0.6"/>
+</g>
+<g fill="#1a1a1a">
+<polygon points="62,120 59,129 65,129"/><polygon points="62,520 59,511 65,511"/>
+<polygon points="84,470 81,479 87,479"/><polygon points="84,520 81,511 87,511"/>
+<polygon points="345,140 342,149 348,149"/><polygon points="345,280 342,271 348,271"/>
+<polygon points="175,106 184,103 184,109"/><polygon points="245,106 236,103 236,109"/>
+<polygon points="455,218 459.1,226.5 453.1,227.3"/><polygon points="495,533 490.9,524.5 496.9,523.7"/>
+<polygon points="632,485 629,494 635,494"/><polygon points="632,530 629,521 635,521"/>
+<polygon points="700,639 697,648 703,648"/><polygon points="700,775 697,766 703,766"/>
+<polygon points="520,800 529,797 529,803"/><polygon points="670,800 661,797 661,803"/>
+</g>
+
+<!-- LABELS -->
+<g fill="#1a1a1a" font-size="10">
+<text transform="translate(50,320) rotate(-90)" text-anchor="middle">Body length (hem to shoulder): S 56 / <tspan font-weight="bold">M 58</tspan> / L 60 / XL 62 / 2XL 64 cm</text>
+<text x="380" y="84">Sleeve length (cuff to underarm): S 45 / <tspan font-weight="bold">M 46</tspan> / L 47 / XL 47.5 / 2XL 48 cm</text>
+<text transform="translate(364,395) rotate(-90)">Armhole depth: 19 / 20.5 / 22 / 23.5 / 25 cm</text>
+<text x="210" y="93" text-anchor="middle">Neck width: 16 / 16.5 / 17.5 / 18.5 / 19 cm</text>
+<text x="118" y="552" font-size="10.5">Hem rib: 5.5 cm | Cuff rib: 6 cm</text>
+<text x="595" y="827" text-anchor="middle" font-size="10.5">Hat height (brim folded): 21.5 cm | Brim width: 24 cm</text>
+</g>
+
+<!-- LEGEND -->
+<rect x="60" y="610" width="260" height="42" rx="4" fill="#fffdf6" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="64" y="614" width="252" height="34" rx="2" fill="none" stroke="#1a1a1a" stroke-width="0.4"/>
+<text x="76" y="636" font-size="13" font-weight="bold" fill="#1a1a1a">Sizes: S / M / L / XL / 2XL</text>
+<rect x="60" y="680" width="120" height="60" fill="url(#rib)" stroke="#1a1a1a" stroke-width="1"/>
+<path d="M68 682V738M76 682V738M84 682V738M92 682V738M100 682V738M108 682V738M116 682V738M124 682V738M132 682V738M140 682V738M148 682V738M156 682V738M164 682V738M172 682V738" stroke="#1a1a1a" stroke-width="0.5" opacity="0.7"/>
+<circle cx="250" cy="710" r="20" fill="#fffdf6" stroke="#1a1a1a" stroke-width="1.2"/>
+<circle cx="250" cy="710" r="14" fill="none" stroke="#1a1a1a" stroke-width="0.6"/>
+<circle cx="245" cy="705" r="1.8" fill="#1a1a1a"/><circle cx="255" cy="705" r="1.8" fill="#1a1a1a"/><circle cx="245" cy="715" r="1.8" fill="#1a1a1a"/><circle cx="255" cy="715" r="1.8" fill="#1a1a1a"/>
+<path d="M243 703L257 717M257 703L243 717" stroke="#1a1a1a" stroke-width="0.5" opacity="0.6"/>
+</svg>

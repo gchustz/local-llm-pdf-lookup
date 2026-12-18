@@ -1,0 +1,258 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "4. Methodological pitfalls",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.1. The moving end-member",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There is an agreeable economy to the two-source mixing calculation. Given three isotope abundances and a quantity of gas, one can dispense with a good deal of speculation about what has been eaten. Some of the economy is illusory. Of the three abundances, that of the gas in the treatment vessel is generally known to considerable precision, that of the material in the dispensing syringe to rather better precision than is warranted, and that of the products of decomposition of indigenous organic matter, on occasion, to the nearest vegetation type.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The last quantity presents a particular difficulty at depth. Consider a soil in which a little relatively recent material has been carried down the outsides of peds into a matrix bearing the isotopic signature of a previous cover. During the first few days of an incubation a quite disproportionate share of the respiration may come from the ped surfaces. The relative contributions of surface and interior will change even in a vessel to which nothing whatever is added. A very respectable determination of the isotope abundance of the whole of the combustible material in the vessel is of little help here.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "An instructive set of observations is tucked away in an appendix to the thesis of E. V. Mardell (2021, University of North Fell). In the unamended lower Bt material from Fallowstairs the δ¹³C of evolved CO₂ fell by 2.6‰ between days 3 and 18, recovered about half the lost ground by day 36 and differed appreciably between the two pits throughout. Reworking the low enrichment series with the day 3 value held constant gave a small, beautifully sustained positive priming effect in one pit. Much of it went away on allowing the end-member to drift. On this evidence I recommend measuring the soil end-member in companion unamended vessels at every harvest.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "rev-endmember-pitfall"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The companion vessel supplies an estimate of what the amended soil would have respired in the absence of amendment. There remains the interesting possibility that amendment alters the order in which the inhabitants of the ped come to dinner. Where the isotope contrast between indigenous fractions approaches that between soil and additive, even the direction of the resulting error is difficult to predict. An enrichment series, with the amount and composition of the addition held fixed, would be a useful expenditure of a few of the vessels commonly devoted to the upper reaches of the dose curve.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A smaller nuisance arises in matching the periods over which gas has accumulated. A sample taken immediately before flushing on Tuesday and one taken on Friday after an intervening Wednesday flush represent different stretches of microbial history. The distinction gets lost remarkably easily in a spreadsheet headed ‘week 2’. For cumulative estimates the abundances need to be weighted by the quantities evolved over the respective collection intervals. An arithmetic mean gives the quiet Sunday afternoon as much say in the answer as the whole of market day.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.2. Drying, wetting and the choice of a birthday",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "To judge from the accounts of sample preparation, the subsoil enjoys a brief Mediterranean summer on its way from the pit to the laboratory. There are good practical reasons for drying a large consignment of clay, particularly where the receiving laboratory is some distance away and the alternative is a fortnight warm in a sack. There is rather less excuse for treating the return of water and the arrival of the experimental substrate as a single event. The flush on wetting can comfortably exceed the entire increment in respiration credited to exudates over the ensuing month.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Subtraction of a wetted blank deals with the part of the flush common to both treatments. It leaves the interaction, which is apt to be large precisely where the blank is most spectacular. Solutes liberated on wetting may support growth during the lag ordinarily observed after addition of a dilute organic solution. Conversely, rapid consumption of oxygen in the newly wetted aggregate may postpone use of the addition. Either circumstance will confer on the investigator considerable freedom to select the sign of the effect by choosing a convenient day on which to stop.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For soils that have been dried I suggest a minimum pre-incubation of 14 days after rewetting, at the temperature and water content intended for the experiment. This is a fairly modest concession to the slower members of the series reviewed here. In the heavy mottled clays at Breck Oller the daily blank was still declining perceptibly in the fourth week. A short run of blank measurements towards the end of the settling period is worth publishing, if only to allow the reader to see what the authors considered steady.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "rev-rewetting"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There is a cost to waiting. In a sieved sample deprived of living roots, the readily available fraction of soil organic matter dwindles, and with it quite possibly the population capable of responding promptly to an addition. Lengthening the preliminary incubation until all soils attain the same small rate of respiration would be an ingenious way of removing some of the variation of ecological interest. Where material permits, a field-moist split carried through the experiment alongside the dried series gives a measure of the price paid for ease of handling.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4.3. Small denominators and large families",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "At the bottom of a profile a surprisingly handsome percentage can be had for a few micrograms of C. In two series the between-vessel standard deviation of the blank exceeded the mean increment attributed to priming at every dose below the highest. The absolute difference, expressed per unit dry soil over a stated interval, and the mean and dispersion of the blank ought to travel with the percentage wherever it goes. Conversion to an area basis can then await the arrival of a credible bulk density and some information about stones.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Finally, a pit with six children in the incubator is still one pit. The problem extends to synthesis. A particularly industrious laboratory can furnish a dozen contrasts sharing a control and, by publishing the time course, furnish the same dozen several times over. The loss of apparent precision on grouping contrasts by sampling occasion and pit in the preceding analysis is salutary. I suspect it is an underestimate of our ignorance, since the identities of the parent pits could in several instances be recovered only as far back as the farm.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "5. Outlook",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5.1. In search of a field",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "It is a little dispiriting, after ten years of increasingly accomplished work on the fate of root products, to be able to identify just one multi-site field trial of subsoil priming. Even in the admirable Harthill transect experiment of Peverin and Lusk (2020), the observations below the plough layer occupy the interval between ear emergence and a rather early harvest. What happened when the crop came off is anybody's guess. For an effect whose chief claim on our attention is its possible contribution to a change in stores over decades, we have acquired an extraordinarily intimate knowledge of the first forty-eight hours.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "rev-field-gap"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The difficulty is partly one of finding the appropriate patch of field. At Long Dene a camera lowered down an access tube encountered three roots in 80 cm of apparently excellent rooting country, then encountered so many in the next 6 cm that the individual axes could scarcely be distinguished. A core taken a hand's breadth away contained the iron-stained remains of a channel of much the same diameter and no live roots at all. Both observations were duly entered against the same horizon. One begins to appreciate the attractions of a well-shaken bottle.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For the purpose of estimating a profile budget we need both patches, in something like their proper proportions. For the purpose of discovering how an active root affects its immediate surroundings we can afford to be quite shameless in our pursuit of the crowded patch. Confusion between these two sampling enterprises has made it unnecessarily hard to use the few observations available from trenches. A map of the face, with the positions of unsuccessful as well as successful attempts to recover rooted material, would considerably extend the usefulness of an expensive afternoon's digging.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5.2. A provisional arrangement of the evidence",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Figure 5 sets out a way of thinking about the discontinuity in the dose series discussed above. I have drawn the three gates in series for ease of interrogation. Their order has no particular temporal significance. The unit to which the drawing applies is a small inhabited volume of soil over the life of an episode of exudation. It would be rash to put a whole horizon through the apparatus at once.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Figure 5. A three-gate model for positive priming in a small volume of subsoil. Solid arrows follow a permissive sequence. Broken arrows indicate outcomes for which the model makes no prediction as to sign. The width of the arrows has no quantitative significance.",
+   "text": "Draw a horizontal conceptual diagram in black and one muted ochre tint. At far left show a fine branching root with a small stippled halo around its tip. A solid arrow leads from the halo along a horizontal track through three successive narrow openings in upright paired bars. Centre one gate label over each opening, in the order supplied. Under the first opening draw a miniature rising curve with a distinct bend and a short vertical tick at the bend. Under the second draw a small balance with the pans at unequal heights. Under the third draw a horizontal scale with a central ochre band and uncoloured ends. Keep these three devices unlettered. Carry the track out to the right into an ochre oval containing the positive outcome. Immediately before each opening fork a broken arrow downwards, curving around the small device below it. Collect the three broken paths in a common thin line ending at an unfilled oval below the track. Place the final label there. Allow ample white space between the lower oval and the devices. No key, numbers or additional lettering.",
+   "items": [
+    "Carbon supply",
+    "Nitrogen demand",
+    "pH",
+    "Positive priming",
+    "Sign unresolved"
+   ],
+   "rows": [],
+   "facts": [
+    "rev-conceptual-diagram"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "One attraction of this arrangement is that it accommodates a fairly abrupt onset in a small volume and a very gentle slope indeed in a composite sample. Suppose that each of a hundred occupied pores has a sharp transition, that the positions of the transitions differ a little, and that the share of a pipetted dose reaching each pore differs a great deal. The resulting smooth curve would give very little hint of the behaviour of any one of its constituents. Fitting a more elaborate curve to the mean will scarcely improve matters.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A less comfortable feature of the drawing is the generous provision of exits marked, in effect, ‘don't know’. The negative estimates deserve a study of their own. In particular, a temporary saving of indigenous material during use of an easily assimilated addition and a lasting reduction in the accessibility of that material have much the same appearance at an early harvest. A chase long enough to establish whether the apparent saving is subsequently spent would do more to distinguish these accounts than another close succession of measurements during the initial rise.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The scheme does risk a definite prediction. In a responsive soil, dividing a dose just above the proposed threshold into widely spaced small instalments should greatly diminish the excess loss of indigenous material, provided each instalment is used up before the next arrives. Bringing the instalments progressively closer together should restore the response. Persistence of the full effect at the widest spacing, with disappearance of the intervening pulses independently established, would be good grounds for taking the drawing back to the draughtsman.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5.3. An agenda for the next round",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I would give first call on the next round of sampling money to a modest network of permanent plots spanning contrasting rooting habits on comparable parent material. At each plot a probability sample of the profile could be paired with observations centred on roots of known age. A full growing season, the intervening fallow or dormant period and the first flush of growth in the following season would make a useful opening commitment. Leave room beside each trench for its successor. Repeated excavation of the same obliging face soon becomes an experiment in the ecology of trench walls.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Second, take intact material from these plots into a common experiment on the spacing of additions. Spend the replication on independent blocks and on doses in the neighbourhood of the bend. Include a living-root treatment on a subset, and measure the distribution of the added tracer with distance from the point of delivery. A satisfactory explanation of a failure to reproduce the bottle result in a core will require knowing how much of the core the solution visited.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Third, make it possible to put the field and laboratory accounts together. Deposit interval gas yields, isotope abundances, root observations and the dimensions of the sampled volumes under identifiers that survive the journey from pit to publication. Agree in advance on a date at which the balance will be struck, and publish the balance even where the difference has dwindled to an uninteresting fraction of its former size. The most valuable observation of the coming decade may well be the date on which an initially impressive excess loss ceases to be detectable.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

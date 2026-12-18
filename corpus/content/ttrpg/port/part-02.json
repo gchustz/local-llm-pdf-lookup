@@ -1,0 +1,260 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Districts",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Gullwrack is not a town that reveals itself on a tidy street map—mostly because the last official survey blew off the harbourmaster's desk during the equinoctial gale of '08 and nobody has felt moved to pay for another. Instead, the port arranges itself in five loose bands climbing from the tidal silt up a chalk-and-slate bluff. A blindfolded traveller could navigate by nose alone: salt fish and wet hemp down by the slips, boiled blubber to the east, harbour mud beneath the western pilings, clean limewash and rosemary on the ridge, and tarred oakum along the granite quay. Keep your boots waxed, your pockets buttoned, and your expectations suitably low.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "District",
+     "Footing & Terrain",
+     "Prevailing Scent",
+     "Watch Presence",
+     "Best Hour to Visit"
+    ],
+    [
+     "Netmarket",
+     "Slick cobbles, stepped lanes",
+     "Brine, wet twine, herring",
+     "Moderate; brisk at dawn",
+     "Early morning"
+    ],
+    [
+     "Tallowside",
+     "Greasy flagstones, rubble dykes",
+     "Rendered blubber, spruce pitch",
+     "Sparse; daytime patrols",
+     "Midday, upwind"
+    ],
+    [
+     "The Stilts",
+     "Springy plank catwalks over mud",
+     "Tidal silt, kelp, boiled crab",
+     "Rare; avoids the planks",
+     "Dead low tide"
+    ],
+    [
+     "Chapel Rise",
+     "Swept limestone, steep stairs",
+     "Woodsmoke, rosemary, sea wind",
+     "Steady and polite",
+     "Late afternoon"
+    ],
+    [
+     "Low Quay",
+     "Granite flagstones, iron bollards",
+     "Coal smoke, tar, wet wool",
+     "Heavy at the harbour arch",
+     "Morning cargo tide"
+    ]
+   ],
+   "text": "Note: Streets are rarely signposted; ask a porter for the nearest landmark rather than a lane name.",
+   "title": "Gullwrack's Five Districts at a Glance",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Netmarket",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Wedged directly landward of the fish-slips, Netmarket is the loud, damp engine room of Gullwrack. By first light its narrow lanes are jammed with handcarts, basket-bearers, and fish-curers shouting over the clatter of iron auction pans. Overhead, mending-seines hang between upper shutters like grey hammocks, dripping brine onto anyone foolish enough to stroll through in a good coat. Every second doorway belongs to a cooper, a salt-broker, or a chandler selling bone needles and oiled canvas. Prices here shift with the catch and the buyer's accent: if you arrive wearing dry leather and speaking slowly, expect to pay the mainland rate for everything from herring to bootlaces.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "The Saltweigh Hall: A timber-framed guildhouse with brass scales hung from curved whalebone beams, where Inspector Bramwell Durne wrangles over brine weights with skippers who swear their barrels shrank in the fog.",
+    "Mother Oska's Twine Walk: A seventy-pace covered arcade smelling of flax oil and pine rosin, where apprentices walk backwards spinning hemp cordage and trade waterfront gossip faster than they twist rope.",
+    "The Guttering Steps: Steep basalt stairs varnished with stray fish-scales that climb towards Chapel Rise; two retired deckhands rent plaited straw overshoes at the foot for a copper half-bit.",
+    "Brine-Barrel Yard: A cramped courtyard stacked three tiers high with oak firkins, much favoured by off-duty lugger hands shooting knuckle-dice out of the harbourmaster's sight."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\"Buy your hemp in Netmarket before the mist lifts, traveller, and buy your supper anywhere else—unless you enjoy picking fish-scales out of your collar until midsummer.\" — Overheard from a cooper's apprentice on the Saltweigh steps",
+   "title": "",
+   "type": "quote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Tallowside",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Set deliberately downwind on the eastern shoulder of the bay, Tallowside is where Gullwrack hides the messy trades that keep a fishing fleet afloat. Low rubble dykes separate the rendering yards and pitch-kettles from the tide-line, though a hard easterly gale still drives greasy yellow smoke straight into the lower alleys. Here you will find the sail-lofts, oakum pickers, cauldron-menders, and dogfish-oil boilers whose work coats every windowsill in a stubborn lacquer. The locals are blunt, soot-streaked, and fiercely proud of their craft; they also charge double for a hurried patch job on a leaking hull, knowing full well a wet captain cannot haggle.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "The Three Kettles: Twin brick try-works and a patched copper boiler run by the Vane sisters, whose boiling fish-oil lends every shutter on the lane a permanent ochre gleam.",
+    "Corvin's Pitch & Oakum Yard: Mountains of unravelled hawser awaiting tar and mallet, guarded by a grey-muzzled mastiff that ignores pilferers yet snaps reliably at customs clerks.",
+    "Pell & Sons Sail-Loft: A draughty upper hall spanning three warehouses where needlemen sit astride wooden benches stitching heavy storm-canvas to the rhythm of remarkably coarse shanties.",
+    "Ash-Drain Basin: A stone catch-pool where waste lye and tallow scum settle before trickling seaward; barefoot mudlarks comb its rim at slack water for dropped copper nails and belt buckles."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A practical warning: I surrendered a stout pair of waxed calfskin boots to an ankle-deep puddle outside the Three Kettles in 2019. Buy wooden clogs in Netmarket before crossing into Tallowside after rain.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Stilts",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "West of the stone mole, Gullwrack gives up on solid ground altogether. The Stilts is a rambling parish of pitch-blackened timber shanties, drying racks, and sagging catwalks perched on cedar and ironwood pilings above the tidal mudflats. Twice a day the flood tide turns every under-floor into a dark canal where skiffs tie straight to kitchen joists; at ebb, the flats gleam like wet pewter and children drop down rope ladders to rake for cockles and lost spoons. Property lines here are elastic, stairs groan under a firm heel, and a visitor who leans casually against an unfamiliar rail is likely to become better acquainted with the harbour silt.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "The Sagged Walk: The district's main plank avenue, bridged across twenty yards of open mud by salvaged ship-spars that bounce unnervingly whenever a barrow rolls past.",
+    "Old Fenwick's Driftwood Loft: No sanctioned shrine, merely a dry attic hung with storm-washed figureheads and cork floats where cautious sailors leave silver pins before winter voyages.",
+    "Crab-Pot Row: Thirty-odd narrow sheds leaning over the outer channel with wicker creels dangling beneath them; the finest boiled spider-crab in Gullwrack is sold here straight off upturned skiffs.",
+    "The Bilge-Pump Pier: A stubby jetty fitted with a rusted hand-cranked screw pump for flushing stagnant tide-pools, doubling as an arena where bored deckhands wager coppers on bucket races."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Type: Small Beast",
+    "Armor Class: 13 (plated shell)",
+    "Hit Points: 11 (2d6 + 4)",
+    "Speed: 20 ft., climb 20 ft., swim 30 ft.",
+    "Ability Scores: STR 8, DEX 14, CON 14, INT 2, WIS 11, CHA 4",
+    "Attacks: Pincer +4 (1d4 + 2 piercing); Timber-Bore (deals double damage to wooden pilings and hulls)",
+    "Special: Tide-Cling (cannot be pulled or knocked loose from wet timber without a DC 12 Strength check)"
+   ],
+   "rows": [],
+   "text": "A foot-long, slate-grey crustacean that colonises the wet cedar pilings beneath the Stilts. Local boys trap them for cod bait, while landlords curse them whenever a parlour floor tilts three inches seaward overnight.",
+   "title": "Piling-Gnawer (Tidal Scuttler)",
+   "type": "record"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Chapel Rise",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Climb the basalt stairs far enough that the salt-fish smell yields to coal smoke and clipped rosemary, and you have reached Chapel Rise. Perched along the breezy chalk shelf above the bay, this is the domain of prosperous fish-factors, retired shipmasters, clerks of the Port Council, and anyone else who can afford slate roofs and clean rainwater. Brass knockers gleam on limewashed walls, iron boot-scrapers stand beside every stoop, and parlour curtains twitch whenever a stranger pauses to check a notebook. Down in the mudflats, wagging tongues insist that half the stonework up here was mortgaged with untaxed brandy, though nobody says so within earshot of a magistrate.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "St. Mirek's of the Lantern: A squat limestone church crowned with a copper-domed belfry whose oil lantern guides coasters through sea-fret; its sheltered porch doubles as the town's quietest place to strike a marriage bargain.",
+    "The Factors' Walk: A wind-scoured terrace lined with merchant townhouses, most fitted with brass parapet spyglasses so owners can spot their own luggers rounding the headland ahead of the harbour clerks.",
+    "Old Cistern Square: A tidy cobbled plaza sitting atop Gullwrack's chief sweet-water vault, where water-carriers fill leather jacks for a half-farthing and nursemaids dissect every rumour from the council chamber.",
+    "Archivist's Close: A hushed cul-de-sac housing the port's tide ledgers, salvage deeds, and coastal charts; a gift of dried figs does wonders for the clerk's memory."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Low Quay",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "port-curfew-second-bell"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Tucked behind a stubby granite sea-wall and a single iron-bound archway, Low Quay handles the serious tonnage of Gullwrack. Deep-draft coasters, salt-hulks, and battered coastal ketches moor three abreast against moss-blackened bollards, while timber cranes groan overhead hoisting casks into bonded cellars of dark schist. The Harbour Watch keeps a sharp slate here, tallying bales and eyeing unfamiliar deckhands with practiced boredom. If you linger over a waterfront supper, mind the fading light: the Low Quay gate shuts at the second bell after dusk, leaving latecomers to choose between a damp bed of coiled rope and the watch-sergeant's ruinous after-hours wicket fee.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "The Custom-House Crane: A forty-foot timber jib turned by two porters striding inside a wooden treadwheel; it swings casks straight from deck to cellar and occasionally drops a barrel of vinegar to keep loiterers nimble.",
+    "Bollard Alley: A cramped cut between bonded warehouses studded with tarred mooring posts, favoured by cargo brokers, chart-copiers, and witnesses willing to swear your missing crates washed overboard.",
+    "The Sea-Gate Watchhouse: A chill granite guardroom built directly into the harbour arch, shingled with tide notices, quarantine flags, and rain-curled wanted bills.",
+    "The Sunken Slip: A weed-slick stone ramp dipping into the inner basin where small coasters are careened at spring ebb to have barnacles scraped off their keels."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [
+    "port-haskett-500"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Petty pilfering of salted cod and coil-rope keeps the Sea-Gate Watchhouse busy enough, yet the single broadsheet drawing crowds this season is hammered freshly to the arch timber. The Port Council has raised the bounty on the notorious smuggler Red Haskett to 500 gold crowns, replacing the older posted reward after his swift lugger slipped past two revenue cutters in last month's gale carrying untaxed ambergris and silver plate. Dockhands who barely glanced at the earlier bill now study every red-bearded stranger in a wool cap, though the wiser money wagers Haskett is wintering three coves north and laughing into his rum.",
+   "title": "Crime on the Quay: Watch Notices & Bounties",
+   "type": "aside"
+  }
+ ]
+}

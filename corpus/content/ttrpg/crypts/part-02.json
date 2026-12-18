@@ -1,0 +1,294 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Greater Dead",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "When you have said the office over a troublesome grave and the trouble has gone a little way down the hill to another grave, send for the cellarer. He keeps the old bounds of the parish on a roll of calf. Have him lay his finger on the place where the trouble began and draw it downhill. Very often he will come upon a house of considerable antiquity long since gone to pasture.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The greater dead enjoy much the same liberties in the earth as they enjoyed upon it. Some have the use of a great tract of country. A few may go wherever a particular kind of business is done. We had one here for nine winters that could come and go by any door through which a bride had been carried.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I give the particulars of three with whom our coast has had dealings. In each case I have put down what we know of the means of obtaining a private audience. There is seldom any want of company in these places.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Barrow Thane",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "A little dog comes out of the hill. It has worn a path in the grass just the length of its chain. Somewhere in the dark behind it a man sucks his teeth twice and the chain goes rattling in.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The thane sits on the long side of the chamber with his feet in a bed of white cockles. He has a good deal of hair still, generally in two colours, owing to the custom of burying a man of estate in the hair of his first wife. His own comes away readily enough. Hers is rooted very deep in the bone.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Barrow Thane · Large undead",
+   "text": "The thane speaks the old shore tongue and understands any oath sworn upon his land.",
+   "items": [],
+   "rows": [
+    [
+     "Field",
+     "Value"
+    ],
+    [
+     "CR",
+     "11"
+    ],
+    [
+     "AC",
+     "18"
+    ],
+    [
+     "HP",
+     "187"
+    ],
+    [
+     "Speed",
+     "30 ft., burrow 15 ft. through grave earth"
+    ],
+    [
+     "STR / DEX / CON",
+     "22 (+6) / 10 (+0) / 20 (+5)"
+    ],
+    [
+     "INT / WIS / CHA",
+     "14 (+2) / 18 (+4) / 19 (+4)"
+    ],
+    [
+     "Saves",
+     "Con +9, Wis +8, Cha +8"
+    ],
+    [
+     "Skills",
+     "Insight +8, Perception +8"
+    ],
+    [
+     "Damage immunities",
+     "Cold, poison"
+    ],
+    [
+     "Condition immunities",
+     "Charmed, frightened, poisoned"
+    ],
+    [
+     "Senses",
+     "Darkvision 90 ft., passive Perception 18"
+    ],
+    [
+     "Legendary Resistance",
+     "2/day. On failing a save, the thane may choose to succeed instead."
+    ],
+    [
+     "Legendary actions",
+     "3 per round, regained at the start of his turn. Spend one option at the end of another creature’s turn."
+    ]
+   ],
+   "facts": [
+    "crypts-barrow-thane"
+   ]
+  },
+  {
+   "type": "record",
+   "title": "Rights of the Household",
+   "text": "",
+   "items": [
+    "Guest Peace: Until the thane or a member of his household takes damage, a living creature that has eaten at his board must succeed on a DC 16 Wisdom save to attack him. On a failure the attack is lost. This obligation ends at sunrise.",
+    "The Low Door: The thane can pass upright through any opening wide enough to admit his head. Anything he carries passes with him.",
+    "Due Service: At the start of his turn the thane may end one condition affecting him by laying it upon a willing undead servant within 30 feet. The condition lasts for its remaining duration."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Actions",
+   "text": "",
+   "items": [
+    "Multiattack: The thane makes two Seal Ring attacks and one attack with his Heel.",
+    "Seal Ring: Melee attack +10 to hit, reach 10 ft., one target. Hit deals 17 (2d10 + 6) bludgeoning damage and 9 (2d8) cold damage. A purple impression of a running dog lasts until dawn.",
+    "Heel: Melee attack +10 to hit, reach 5 ft., one prone target. Hit deals 22 (3d10 + 6) bludgeoning damage.",
+    "Call the Roll (Recharge 5–6): Each creature bearing the dog mark within 60 feet must make a DC 16 Charisma save. On a failure it falls prone and answers to its full name in a loud voice, even if unconscious."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Legendary Action Options",
+   "text": "",
+   "items": [
+    "Take the Air: The thane moves up to half his speed without provoking opportunity attacks.",
+    "A Place at Table: One creature within 10 feet must succeed on a DC 18 Strength save or be pulled 5 feet toward the thane and knocked prone.",
+    "Set the Seal (Costs 2 Actions): The thane makes a Seal Ring attack."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "To get him alone, ask to see the silver weighed. By a very old courtesy everybody goes out while this is done, even the dog. Bring weights of your own. The little lead ducks supplied by the household are light by nearly a fifth, and he will expect you to make good the deficiency before you leave.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Concerning the dog",
+   "text": "It is quite alive. Our lay brothers took one home from the opening at Pellock Down and had six good years out of her. The difficulty was to get her past the kitchen on baking days.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Widow of the Soundings",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "At Little Nask the drowned are put away in tiers in the cliff, with a fall of an inch in every yard of the floor to carry off the water. In the lowest tier there is a woman in a great woollen shift who goes about taking the depth of the water with a plait of her hair. On most days she has to get down on her belly to do it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Widow of the Soundings",
+   "text": "Medium undead. She can hear a footfall anywhere on a wet floor continuous with the one she occupies.",
+   "items": [
+    "CR: 13",
+    "AC: 17",
+    "HP: 210",
+    "Speed: 25 ft., swim 60 ft.",
+    "STR / DEX / CON: 16 (+3) / 18 (+4) / 20 (+5)",
+    "INT / WIS / CHA: 13 (+1) / 21 (+5) / 20 (+5)",
+    "Saves: Dex +9, Wis +10, Cha +10",
+    "Damage immunities: Cold, necrotic, poison",
+    "Condition immunities: Exhaustion, grappled, poisoned, prone",
+    "Senses: Darkvision 120 ft., passive Perception 15",
+    "Languages: Nask fisher cant, common shore tongue"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "The Water in the House",
+   "text": "",
+   "items": [
+    "Deep Enough: For the purposes of her swim speed and actions the widow treats any depth of standing water as 30 feet deep. Other creatures can stand and walk in it as usual unless taken Below.",
+    "Multiattack: The widow makes three Plait attacks. She may substitute Take Below for one attack.",
+    "Plait: Melee attack +9 to hit, reach 20 ft., one target. Hit deals 15 (2d10 + 4) slashing damage plus 11 (2d10) necrotic damage. The widow may draw the target up to 10 feet toward her.",
+    "Take Below: One creature within 5 feet standing in water must succeed on a DC 18 Dexterity save or sink out of sight. Below, it is blinded, cannot breathe and takes 18 (4d8) cold damage at the start of each of its turns. It can swim 30 feet straight up to surface in the space it left. The widow can keep only one creature Below at a time.",
+    "Empty the Shift (Recharge 6): Water pours from her sleeves, covering the floor to a depth of 2 inches within 30 feet. It drains away after 1 minute on sloping ground."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A hand put down after a lost companion will go just as far as the paving. We have had better success with a stout length of knitting wool tied about the waist beforehand. It takes very little effort to haul a man up by it. Allow a full five fathoms of slack or the first plunge will part the wool.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "She comes alone to the upper landing on hearing the creak of a wet oar in a dry crutch. Have your questions ready. She allows about as much time for the business as a boat would take to pass the landing on the ebb.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Tithe of Teeth",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For upwards of a century the poor of the salt pans paid for burial with a sound tooth apiece. At the dissolution of the house at Emmer Hook the brethren carried away the chest. The contents followed by easy stages, lodging each night in the mouth of some sleeping person.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Tithe of Teeth",
+   "text": "Large swarm of Tiny undead. At rest the teeth arrange themselves in the likeness of a broad, smiling ecclesiastic.",
+   "items": [
+    "CR: 10",
+    "AC: 16",
+    "HP: 156",
+    "Speed: 30 ft., climb 30 ft.",
+    "STR / DEX / CON: 12 (+1) / 20 (+5) / 18 (+4)",
+    "INT / WIS / CHA: 16 (+3) / 14 (+2) / 18 (+4)",
+    "Saves: Dex +9, Con +8",
+    "Damage resistances: Piercing, slashing",
+    "Damage immunities: Poison, psychic",
+    "Senses: Blindsight 60 ft., blind beyond",
+    "Loose Company: The tithe can occupy another creature’s space and pass through a gap a quarter inch wide.",
+    "Grinding: Each creature starting its turn in the tithe’s space takes 14 (4d6) slashing damage.",
+    "Multiattack: The tithe makes two Bite attacks.",
+    "Bite: Melee attack +9 to hit, reach 5 ft., one target. Hit deals 27 (4d10 + 5) piercing damage, or 16 (2d10 + 5) while the tithe has half its HP or fewer.",
+    "Collect Arrears (Recharge 5–6): Each living creature within 20 feet must make a DC 16 Constitution save. On a failure it takes 28 (8d6) necrotic damage and loses the power of speech until the end of its next turn. Success halves the damage."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For a private hearing set out an empty chest with a little slip of parchment caught under the lid. The tithe will dismiss its pensioners and come over to read the slip. Write large. It sees very poorly in the middle of its face.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

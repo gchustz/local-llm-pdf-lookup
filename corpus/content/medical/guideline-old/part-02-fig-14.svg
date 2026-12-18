@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1040" width="800" height="1040">
+<defs>
+<pattern id="hatch" width="13" height="13" patternUnits="userSpaceOnUse">
+<path d="M-3 3L3-3M0 13L13 0M10 16L16 10" fill="none" stroke="#777" stroke-width="0.72" opacity="0.36"/>
+<path d="M-3 10L3 16M0 0L13 13M10-3L16 3" fill="none" stroke="#888" stroke-width="0.55" opacity="0.25"/>
+</pattern>
+<pattern id="fine" width="10" height="10" patternUnits="userSpaceOnUse">
+<path d="M-2 2L2-2M0 10L10 0M8 12L12 8M-2 8L2 12M0 0L10 10M8-2L12 2" fill="none" stroke="#777" stroke-width="0.6" opacity="0.32"/>
+</pattern>
+</defs>
+<rect width="800" height="1040" fill="#fff"/>
+<g stroke="#161616" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M400 119L400 160"/>
+<path d="M166 273L166 441M634 273L634 441"/>
+<path d="M190 581L190 620L400 620L610 620L610 581M400 620L400 657"/>
+<path d="M400 747L400 790M400 878L400 922"/>
+</g>
+<g fill="#161616" stroke="#161616" stroke-width="0.7" stroke-linejoin="round">
+<path d="M393 151L407 151L400 166Z"/>
+<path d="M159 432L173 432L166 447Z"/>
+<path d="M627 432L641 432L634 447Z"/>
+<path d="M393 649L407 649L400 664Z"/>
+<path d="M393 782L407 782L400 797Z"/>
+<path d="M393 914L407 914L400 929Z"/>
+</g>
+<g fill="#f6f6f4">
+<path d="M144 22Q126 22 126 40L125 101Q126 119 144 119L655 119Q674 119 674 101L675 40Q674 22 655 22Z"/>
+<path d="M40 448Q22 448 22 466L22 562Q22 581 41 581L339 581Q358 581 358 562L358 466Q357 448 339 448Z"/>
+<path d="M461 448Q442 448 442 466L442 562Q442 581 461 581L759 581Q778 581 778 562L778 466Q778 448 759 448Z"/>
+<path d="M140 665Q122 665 122 682L122 730Q122 747 140 747L660 747Q678 747 678 730L678 682Q678 665 660 665Z"/>
+<path d="M156 798Q138 798 138 815L138 861Q138 878 156 878L644 878Q662 878 662 861L662 815Q662 798 644 798Z" fill="#efefed"/>
+<path d="M112 930Q94 930 94 948L94 1000Q94 1018 112 1018L688 1018Q706 1018 706 1000L706 948Q706 930 688 930Z"/>
+</g>
+<g fill="url(#hatch)" stroke="#181818" stroke-width="2.65" stroke-linejoin="round" stroke-linecap="round">
+<path d="M144 22Q126 22 126 40L125.5 100.5Q126 119 144 119L396 119.3L655 118.8Q674 119 674 101L674.5 40Q674 22 655 22L401 21.6Z"/>
+<path d="M40 448Q22 448 22 466L21.7 562Q22 581 41 581L193 580.7L339 581.2Q358 581 358 562L357.7 466Q357 448 339 448L192 448.3Z"/>
+<path d="M461 448Q442 448 442 466L442.3 562Q442 581 461 581L609 581.3L759 580.8Q778 581 778 562L777.7 466Q778 448 759 448L612 447.7Z"/>
+<path d="M140 665Q122 665 122 682L121.8 730Q122 747 140 747L398 747.3L660 746.8Q678 747 678 730L678.3 682Q678 665 660 665L399 664.7Z"/>
+<path d="M156 798Q138 798 138 815L138.2 861Q138 878 156 878L399 877.8L644 878.2Q662 878 662 861L661.8 815Q662 798 644 798L401 798.3Z" fill="url(#fine)"/>
+<path d="M112 930Q94 930 94 948L93.8 1000Q94 1018 112 1018L400 1018.3L688 1017.8Q706 1018 706 1000L706.2 948Q706 930 688 930L398 929.7Z"/>
+</g>
+<g fill="none" stroke="#353535" stroke-width="0.85" stroke-linecap="round" opacity="0.75">
+<path d="M130 43Q129 26 146 25L351 24.5M670 84L670 101Q669 115 654 115L525 115.5"/>
+<path d="M26 482L26 466Q26 452 42 452L151 451.5M354 538L354 562Q354 577 338 577L231 577.4"/>
+<path d="M446 483L446 466Q446 452 462 452L567 451.5M774 539L774 562Q774 577 758 577L649 577.4"/>
+<path d="M126 696L126 682Q126 669 141 669L283 668.5M674 714L674 730Q674 743 659 743L551 743.4"/>
+<path d="M142 827L142 815Q142 802 157 802L291 801.6M658 846L658 861Q658 874 643 874L529 874.3"/>
+<path d="M98 963L98 948Q98 934 113 934L254 933.5M702 983L702 1000Q702 1014 687 1014L533 1014.5"/>
+</g>
+<path d="M400 167L517 219.7L634 273L518 326L400 379L282 326.3L166 273L283 219.5Z" fill="#fff" stroke="#151515" stroke-width="2.8" stroke-linejoin="round"/>
+<path d="M175 273L285 223L399 171M625 273L515 323L401 375" fill="none" stroke="#393939" stroke-width="0.9" stroke-linecap="round"/>
+<g fill="#111" font-family="serif" font-size="25" text-anchor="middle">
+<text x="400" y="62"><tspan x="400">Confirm Orvane fever (Sec. 2) &amp; </tspan><tspan x="400" dy="31">draw baseline bloods</tspan></text>
+<text x="400" y="265" font-size="24"><tspan x="400">Tolerating oral intake &amp; </tspan><tspan x="400" dy="31">haemodynamically stable?</tspan></text>
+<text x="137" y="365" font-size="25" font-style="italic">Yes</text>
+<text x="663" y="365" font-size="25" font-style="italic">No</text>
+<text x="190" y="507" font-size="24"><tspan x="190">Initiate oral </tspan><tspan x="190" dy="31">Quenzaprine tablets</tspan></text>
+<text x="610" y="490" font-size="23"><tspan x="610">Initiate slow IV infusion </tspan><tspan x="610" dy="30">&amp; review daily for </tspan><tspan x="610" dy="30">oral switch</tspan></text>
+<text x="400" y="714" font-size="24">Calculate Cockcroft–Gault CrCl (Equation 1)</text>
+<text x="400" y="846" font-size="25">Select two-band regimen from Table 2</text>
+<text x="400" y="968" font-size="24"><tspan x="400">Chart 8-hourly schedule &amp; arrange </tspan><tspan x="400" dy="30">trough monitoring (Sec. 4)</tspan></text>
+</g>
+</svg>

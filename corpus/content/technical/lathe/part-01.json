@@ -1,0 +1,277 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "1. Safety and Controls",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1.1 Intended use of machine",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Talvik BL-1840 bench lathe is intended for longitudinal and cross turning, drilling, boring and cutting of screw threads in cold metal. Also such plastics as give a cutting chip can be worked. The machine is for use in a dry workshop on a firm bench. It is operated by one person at a time.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Before taking the lathe into use, become acquainted with the operating devices and particularly with the stopping of the spindle and feed. Keep these instructions in the vicinity of the machine, in a place where they will stay clean. When giving the machine for the use of another person, explain also the peculiarities of the work presently fitted in the machine.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "WARNING",
+   "text": "A person having experience of a similar lathe shall also acquaint himself with the controls of this machine. The direction of movement of a lever can be different even on machines of quite the same appearance.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1.2 At the working place",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Reserve sufficient free space for moving the carriage over its whole travel and for withdrawing the tailstock. Take account also of the space needed at the spindle end for handling long material.",
+    "Arrange the light so that the cutting point is well seen from the normal standing position. A lamp giving the impression that a rotating part stands still is unsuitable for machine work.",
+    "Keep the floor free of oil, loose chips and ends of bar. Do not lay the supply cable across a passage.",
+    "Keep measuring instruments and tools on a separate shelf or tray. Nothing shall be kept on the headstock from where it can fall into the chuck.",
+    "See that visitors remain outside the working space. Especially children must be prevented from coming to the machine even for a short time."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1.3 Clothing and protection of operator",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Use protective spectacles having side protection. Ordinary spectacles for correction of sight do not give sufficient protection against flying chips. When working material giving small sharp splinters, use in addition a face shield. Use hearing protectors when the noise of working so requires.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Close the sleeve ends and the front of the working coat. Remove finger rings, wristwatch, neck chains and corresponding articles. Bind long hair and put it entirely under a close-fitting head covering. A pencil or small rule carried loose in the breast pocket easily drops out when bending over the bed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Danger of winding in",
+   "text": "Do not wear gloves when operating the lathe. For handling sharp stock and removing chips with the machine disconnected, suitable protective gloves may be used. Take them off before connecting the machine again.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1.4 Before starting",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Make the following inspection at the beginning of the working day and always when the fastening of the work or tool has been altered. For inspection by hand, pull the plug out of the socket.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Try that the chuck is firmly fastened to the spindle flange. Check that all jaws grip the work properly. Remove the chuck key immediately after tightening, also when a further tightening is intended.",
+    "Check the length of material coming out behind the headstock. Enclose projecting rotating material over its full length in a firmly secured protection tube. A slender bar left free can bend out suddenly already at a low speed.",
+    "Support a long workpiece with the tailstock centre or a suitable steady. Check the fastening of the tailstock body and of the quill separately.",
+    "See that the cutting tool is held by its shank and that the tool post is locked. Remove loose packing pieces and spanners from the slide.",
+    "Turn the chuck by hand one full revolution. Check clearance to the tool post, slide and guard. Remember that the corners of a square piece travel farther out than its flat sides.",
+    "Check that the half nuts are open and that the feed is disengaged. Set the speed control to minimum."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Please to ensure the guard is closed. Close also the end cover of the headstock. If the guard, its hinge or the switch operated by the guard is damaged, leave the machine out of use until the fault has been removed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1.5 During turning",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Stand a little aside from the plane of rotation of the chuck when starting. Allow the work to make a few revolutions at low speed. If knocking, considerable vibration or movement of the work in the jaws is noticed, stop immediately and ascertain the reason.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Follow the travel of the carriage also when using a very small feed. Keep a hand free for disengaging the feed. The graduation of a handwheel indicates the movement given to the slide and does not limit this movement. Take particular care when approaching a shoulder or the chuck jaws.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Stop the spindle for measuring, trying a nut on a thread, adjusting the coolant nozzle or clearing away chips. Wait for complete standstill. Never assist the stopping by pressing a piece of wood or the hand against the chuck. Do not reach over the revolving work to fetch a tool.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Remove long chips with a chip hook provided with a hand shield. Be careful when releasing a chip wound tightly round the work, as its free end can spring up. Use a brush for short chips. Blowing with compressed air carries chips under the slideways and into the eyes of persons farther away.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "ATTENTION",
+   "text": "If it is necessary to leave the working place, even for taking material from the store, stop the machine and switch off the main switch. Wait until all movement has ceased before leaving.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1.6 Operating devices",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Fig. 1. Operating panel, BL-1840",
+   "text": "Draw a straight front elevation of the rectangular grey enamel panel, with rounded corners and four small recessed fixing screws. At the upper left show a black three-position rotary selector with a short white index line pointing vertically to 0, with FWD and REV on either side of the arc. In the centre of the panel draw the large round speed knob with a ribbed edge, a pointer and a graduated arc widening clockwise from MIN to MAX. In the upper right portion draw a dark rectangular four-digit speed display with a small unit marking. Put a narrow rectangular RESET key immediately beside the display on its right, level with the digits. At the lower right show the red mushroom emergency stop, with a broad domed head projecting beyond its narrower stem and a yellow circular backing plate. Show a white curved release arrow on the red head. Use a slight offset outline under the head to make its mushroom profile apparent. Letter the emergency stop inscription on the yellow plate. Leave the remaining panel face plain.",
+   "items": [
+    "FWD",
+    "0",
+    "REV",
+    "MIN",
+    "MAX",
+    "0000",
+    "r/min",
+    "RESET",
+    "EMERGENCY STOP"
+   ],
+   "rows": [],
+   "facts": [
+    "lathe-control-panel"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The main switch connects the electrical equipment to the supply. In position I the speed controller is supplied with current. Position O switches off the supply to the controller. For changing the chuck, fitting change wheels or opening the electrical enclosure, disconnect also the supply plug. Electrical work belongs to a qualified electrician.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "With the FWD/REV switch the running direction of the spindle is selected. FWD gives the ordinary turning direction for a tool cutting on the operator's side of the work. The middle setting 0 gives the stop command. Bring the switch to 0 and let the spindle come to rest before selecting the opposite direction.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The speed knob gives stepless regulation within the selected belt range. Turning clockwise increases the speed. The marks on the scale are for finding again an approximately equal setting. Read the actual spindle speed in revolutions per minute from the digital display after the speed has settled. The minimum setting of the knob is no stop position.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The RESET key is for acknowledging a disturbance indicated by the speed controller. Put the direction switch to 0, take note of the indication and remove the cause of the disturbance before pressing RESET. If the same indication comes again, discontinue working and investigate the fault.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1.7 Emergency stopping",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "In a dangerous situation strike the mushroom button with the palm of the hand. The button remains pressed in. The spindle can still turn for some time owing to the mass of the chuck and workpiece. Keep clear until it stands still.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Return the direction switch to 0 and disengage the feed. Switch off the main switch. After removing the danger, release the mushroom button by turning it in the direction of the arrow until it rises. Before starting anew, check particularly the fastening of the work and the position of the cutting tool.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Checking the stop",
+   "text": "At the start of the working day try the emergency stop with the chuck empty and the spindle running slowly. Releasing the button alone must not start the spindle. If the stopping or restarting takes place otherwise than described, disconnect the lathe and mark it clearly as being out of use.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

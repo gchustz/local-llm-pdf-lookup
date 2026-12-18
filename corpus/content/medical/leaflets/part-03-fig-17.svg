@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<defs>
+<linearGradient id="skin" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#e6b597"/><stop offset=".13" stop-color="#f6d2b9"/><stop offset=".42" stop-color="#ffead8"/><stop offset=".58" stop-color="#ffead8"/><stop offset=".87" stop-color="#f6d2b9"/><stop offset="1" stop-color="#e6b597"/></linearGradient>
+<linearGradient id="blue" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d9eff9"/><stop offset="1" stop-color="#b9deef"/></linearGradient>
+<clipPath id="disc"><circle cx="400" cy="405" r="103"/></clipPath>
+</defs>
+<rect width="800" height="1000" fill="#fff"/>
+<path d="M102 48 Q400 12 698 48 C696 142 667 218 675 307 C682 391 729 483 741 602 Q748 677 729 752 Q400 820 71 752 Q52 677 59 602 C71 483 118 391 125 307 C133 218 104 142 102 48Z" fill="url(#skin)"/>
+<g fill="#c78665" opacity=".2"><path d="M102 48 C104 142 133 218 125 307 C118 391 71 483 59 602 Q52 677 71 752 L98 757 C68 603 130 461 149 332 C164 226 118 135 126 45Z"/><path d="M698 48 C696 142 667 218 675 307 C682 391 729 483 741 602 Q748 677 729 752 L702 757 C732 603 670 461 651 332 C636 226 682 135 674 45Z"/></g>
+<g fill="none" stroke-linecap="round"><path d="M102 48 C104 142 133 218 125 307 C118 391 71 483 59 602 Q52 677 71 752 M698 48 C696 142 667 218 675 307 C682 391 729 483 741 602 Q748 677 729 752" stroke="#614d45" stroke-width="5"/><path d="M102 48 Q400 12 698 48 M71 752 Q400 820 729 752" stroke="#b68268" stroke-width="2.5"/><path d="M148 91 Q238 112 319 68 M652 91 Q562 112 481 68 M92 673 Q159 683 219 745 M708 673 Q641 683 581 745" stroke="#c18b70" stroke-width="4"/><path d="M102 689 Q155 706 189 742 M698 689 Q645 706 611 742" stroke="#fff0df" stroke-width="6"/></g>
+<path d="M400 40V783 M104 405H696" fill="none" stroke="#725f56" stroke-width="2.5" stroke-dasharray="8 9"/>
+<g fill="url(#blue)" stroke="#51849a" stroke-width="3.5" stroke-linejoin="round">
+<path d="M201 204 Q205 181 233 178 L318 178 Q348 179 350 207 L350 261 Q349 279 333 290 Q308 307 293 334 Q284 351 264 351 L218 351 Q190 350 190 321 Q187 259 201 204Z"/>
+<path d="M599 204 Q595 181 567 178 L482 178 Q452 179 450 207 L450 261 Q451 279 467 290 Q492 307 507 334 Q516 351 536 351 L582 351 Q610 350 610 321 Q613 259 599 204Z"/>
+<path d="M613 605 Q608 632 578 632 L483 632 Q452 631 450 603 L450 549 Q451 531 467 520 Q492 503 507 476 Q516 459 536 459 L582 459 Q608 460 613 487 Q625 549 613 605Z"/>
+<path d="M187 605 Q192 632 222 632 L317 632 Q348 631 350 603 L350 549 Q349 531 333 520 Q308 503 293 476 Q284 459 264 459 L218 459 Q192 460 187 487 Q175 549 187 605Z"/>
+</g>
+<g fill="#173746" font-family="sans-serif" font-size="54" font-weight="bold" text-anchor="middle"><text x="242" y="278">1</text><text x="508" y="278">2</text><text x="508" y="572">3</text><text x="242" y="572">4</text></g>
+<g fill="none" stroke="#7197a8" stroke-width="2.5" stroke-linecap="round"><path d="M275 281H320 M541 281H586 M541 575H586 M275 575H320"/></g>
+<g fill="none" stroke="#173746" stroke-width="9" stroke-linecap="round"><path d="M254 145 Q389 71 531 137 M637 291 Q687 396 648 504 M546 666 Q411 740 269 674 M163 519 Q113 414 152 306"/></g>
+<g fill="#173746" stroke="#173746" stroke-width="3" stroke-linejoin="round"><path d="M551 147 L509 147 L525 116Z M640 526 L637 484 L670 497Z M249 664 L291 664 L275 695Z M160 284 L163 326 L130 313Z"/></g>
+<circle cx="400" cy="405" r="105" fill="#fff"/>
+<g clip-path="url(#disc)" fill="none" stroke="#626c70" stroke-width="3"><path d="M270 350L350 270 M270 370L370 270 M270 390L390 270 M270 410L410 270 M270 430L430 270 M270 450L450 270 M270 470L470 270 M270 490L490 270 M270 510L510 270 M270 530L530 270 M290 530L530 290 M310 530L530 310 M330 530L530 330 M350 530L530 350 M370 530L530 370 M390 530L530 390 M410 530L530 410 M430 530L530 430 M450 530L530 450"/></g>
+<g fill="#fff"><rect x="307" y="382" width="88" height="45" rx="12"/><rect x="392" y="358" width="108" height="62" rx="12"/></g>
+<circle cx="400" cy="405" r="105" fill="none" stroke="#25343a" stroke-width="5"/>
+<g fill="#182d36" font-family="sans-serif" text-anchor="middle" font-weight="bold"><text x="350" y="413" font-size="25">Navel</text><text x="451" y="391" font-size="27">5 cm</text></g>
+<path d="M400 405H505 M400 392V418 M505 392V418" fill="none" stroke="#16282e" stroke-width="3.5"/>
+<circle cx="400" cy="405" r="7" fill="#14252b"/>
+<path d="M422 477 L400 535 V713 L434 751 V802" fill="none" stroke="#ffead8" stroke-width="10" stroke-linejoin="round"/>
+<path d="M422 477 L400 535 V713 L434 751 V802" fill="none" stroke="#25343a" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="422" cy="477" r="6" fill="#25343a" stroke="#fff" stroke-width="2"/>
+<rect x="204" y="799" width="392" height="56" rx="28" fill="#fff" stroke="#25343a" stroke-width="3"/>
+<text x="400" y="837" text-anchor="middle" font-family="sans-serif" font-size="33" font-weight="bold" fill="#1b3039">Keep this area clear</text>
+<rect x="24" y="878" width="752" height="108" rx="22" fill="#e6f3f8"/>
+<text text-anchor="middle" font-family="sans-serif" font-size="31" font-weight="bold" fill="#173746"><tspan x="400" y="920">Use the next quarter of your tummy </tspan><tspan x="400" y="962">each time. After 4, go back to 1.</tspan></text>
+</svg>

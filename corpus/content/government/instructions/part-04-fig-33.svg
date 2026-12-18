@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 432" width="800" height="432">
+<defs>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M-2 2L2-2M0 8L8 0M6 10L10 6" fill="none" stroke="#397ba9" stroke-width="0.85" opacity="0.65"/></pattern>
+<linearGradient id="counter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7fafb"/><stop offset="1" stop-color="#d6e1e6"/></linearGradient>
+<linearGradient id="basin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9eb5c2"/><stop offset="1" stop-color="#e8f1f5"/></linearGradient>
+</defs>
+<rect width="800" height="432" fill="#fff"/>
+<rect x="18" y="34" width="462" height="370" fill="#e1e5e7"/>
+<rect x="14" y="29" width="462" height="370" fill="#fff"/>
+<rect x="14" y="188" width="462" height="52" fill="#f4f3ef"/>
+<rect x="322" y="29" width="154" height="159" fill="#c5e4f7"/>
+<rect x="322" y="29" width="154" height="159" fill="url(#hatch)"/>
+<g fill="none" stroke="#26343d" stroke-linecap="square" stroke-linejoin="miter">
+<path d="M14 192V29H476V399H14V236" stroke-width="7"/>
+<path d="M168 29V188M322 29V188M168 240V399M322 240V399" stroke-width="5"/>
+<path d="M14 188H33M73 188H187M227 188H341M381 188H476M14 240H33M73 240H187M227 240H341M381 240H476" stroke-width="5"/>
+</g>
+<g fill="#fff" stroke="#33434d" stroke-width="1.5">
+<rect x="60" y="24.5" width="62" height="9"/><rect x="214" y="24.5" width="62" height="9"/><rect x="368" y="24.5" width="62" height="9"/>
+<rect x="60" y="394.5" width="62" height="9"/><rect x="214" y="394.5" width="62" height="9"/><rect x="368" y="394.5" width="62" height="9"/>
+<rect x="9.5" y="83" width="9" height="51"/><rect x="9.5" y="296" width="9" height="51"/><rect x="471.5" y="293" width="9" height="53"/>
+</g>
+<g fill="none" stroke="#526a78" stroke-width="1.3">
+<path d="M60 29H122M91 25V33M214 29H276M245 25V33M368 29H430M399 25V33M60 399H122M91 395V403M214 399H276M245 395V403M368 399H430M399 395V403M14 83V134M10 108.5H18M14 296V347M10 321.5H18M476 293V346M472 319.5H480"/>
+</g>
+<g fill="none" stroke="#74828a" stroke-width="1.35">
+<path d="M33 148A40 40 0 0 1 73 188M187 148A40 40 0 0 1 227 188M341 148A40 40 0 0 1 381 188"/>
+<path d="M33 280A40 40 0 0 0 73 240M187 280A40 40 0 0 0 227 240M341 280A40 40 0 0 0 381 240"/>
+<path d="M14 236A44 44 0 0 0 58 192"/>
+</g>
+<g fill="none" stroke="#34454f" stroke-width="2.8" stroke-linecap="square">
+<path d="M33 188V148M187 188V148M341 188V148M33 240V280M187 240V280M341 240V280M14 192H58"/>
+</g>
+<g fill="#34454f"><circle cx="33" cy="188" r="2.5"/><circle cx="187" cy="188" r="2.5"/><circle cx="341" cy="188" r="2.5"/><circle cx="33" cy="240" r="2.5"/><circle cx="187" cy="240" r="2.5"/><circle cx="341" cy="240" r="2.5"/><circle cx="14" cy="192" r="2.6"/></g>
+<g stroke="#465e6b" stroke-linejoin="round">
+<rect x="347" y="35" width="123" height="33" fill="#7594a7" opacity="0.35" stroke="none"/>
+<rect x="345" y="33" width="125" height="32" fill="url(#counter)" stroke-width="1.5"/>
+<path d="M345 62H470M372 33V62M435 33V62" fill="none" stroke-width="0.9"/>
+<rect x="379" y="37" width="41" height="23" rx="4" fill="#f8fcfd" stroke-width="1.3"/>
+<rect x="382" y="40" width="35" height="17" rx="3" fill="url(#basin)" stroke-width="1"/>
+<circle cx="399.5" cy="49" r="2.3" fill="#637c89" stroke-width="0.7"/>
+<path d="M399.5 36V42.5Q399.5 45 402 45H405" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+<path d="M424 39V57M427.5 39V57M431 39V57" stroke-width="0.9" fill="none"/>
+</g>
+<g font-family="sans-serif" font-size="19" font-weight="500" fill="#172a35" text-anchor="middle">
+<text x="91" y="115">Bedroom</text>
+<text x="245" y="115">Bedroom</text>
+<text x="399" y="115" font-weight="700" fill="#103e60" stroke="#c5e4f7" stroke-width="3.5" paint-order="stroke">Kitchen</text>
+<text x="91" y="326">Sitting room</text>
+<text x="245" y="326">Dining room</text>
+<text x="399" y="326">Bedroom</text>
+</g>
+<path d="M443 138H505" fill="none" stroke="#146eab" stroke-width="1.8"/>
+<circle cx="443" cy="138" r="3.8" fill="#146eab" stroke="#fff" stroke-width="1.2"/>
+<rect x="505" y="76" width="285" height="125" rx="4" fill="#f1f8fc" stroke="#146eab" stroke-width="1.8"/>
+<g font-family="sans-serif" text-anchor="middle">
+<text x="647.5" y="111" font-size="19" font-weight="700" fill="#103f62" textLength="251" lengthAdjust="spacingAndGlyphs">1 of 6 rooms used for work</text>
+<text x="647.5" y="139" font-size="19" font-weight="700" fill="#103f62" textLength="251" lengthAdjust="spacingAndGlyphs">1/6 of heating and lighting</text>
+<text x="647.5" y="176" font-size="15.5" font-weight="400" fill="#223743" textLength="261" lengthAdjust="spacingAndGlyphs">You can claim this share of your bills.</text>
+</g>
+</svg>

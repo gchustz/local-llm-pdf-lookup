@@ -1,0 +1,266 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "4. Hydraulics and Bleeding",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Before you take a union apart",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You will find the tandem master cylinder high up on the driver's side of the cab bulkhead. You can see the fluid level quite well from the side if you hold a work lamp against the far side of the reservoir. Give the outside a wipe first. The little ridge where the two halves of the reservoir join can look very much like a fluid level in poor light.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "T350 hydraulic brake system — service data",
+   "text": "Allow extra fluid for flushing and for the small quantity you will leave in the bleed bottle.",
+   "items": [],
+   "rows": [
+    [
+     "Service item",
+     "Specification"
+    ],
+    [
+     "Brake fluid",
+     "DOT 4"
+    ],
+    [
+     "Capacity of complete system",
+     "Approximately 1.0 L"
+    ],
+    [
+     "Fluid renewal interval",
+     "Every 2 years"
+    ]
+   ],
+   "facts": [
+    "truck-brake-fluid-spec"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Take a moment to see where the level stands before you top up. As the front pads wear, some of the fluid in the reservoir goes to take up the extra space behind the caliper pistons. If you fill right up to the upper mark now and then fit a set of pads, you will have quite a bit of fluid to catch!",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If the level is down to the lower mark, examine the pads and look for leakage throughout the system. Pay particular attention to the bottom edge of each rear backplate and to the joint between the master cylinder and the servo. Pull back the cab floor mat and check round the pedal pushrod as well.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Keep a little clean water handy",
+   "text": "Brake fluid soon marks the paint on the cab and the wing below the reservoir. If you spill any, flood the area straight away with clean water. Resist the temptation to give it a quick rub with the cloth you have in your hand.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Checking the pipes and hoses",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "With the truck safely supported, start at the master cylinder and follow each pipe along to its destination. A small mirror will save you a good deal of neck stretching where the pipes turn down behind the cab. Look at the back of the pipe where it sits in each clip. Damp road dirt collects here and can hide quite a deep pit in the steel.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Check that the pipe clips are fully home in the frame and that each pipe occupies its own groove in the rubber insert.",
+    "Look for bright patches where a pipe has been rubbing against the frame, a neighbouring pipe or the edge of a heat shield.",
+    "Ask a helper to turn the steering slowly from lock to lock while you watch the front hoses. Check the clearance at the inside rim of the wheel as well as at the steering arm.",
+    "Examine the rear flexible hose over the axle. Check that it has room to follow the axle down to the limit of suspension travel."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Wipe each hose clean and bend it gently just clear of the end ferrule to open up any fine cracks. Have your helper apply steady pressure to the pedal while you look for swelling and seepage. Replace a hose if the cover has worn through to the braid, if it bulges under pressure or if either end fitting is loose.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Disconnecting and fitting a flexible hose",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You will need a split ring spanner for the pipe nut, an open-ended spanner to hold the hose end and a selection of clean brake pipe plugs. Lay these out within reach before you start. Leave the spring clip in the frame bracket until you have freed the pipe nut.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "1. Brush the dirt off the union and clean the flats of the nut. Fit both spanners and ease the nut loose. Watch the pipe as you turn the nut. If the pipe turns with it, stop before you wind a twist into the pipe.",
+    "2. Unscrew the nut, draw the pipe clear just far enough to fit a plug and catch the drips in a tray. Pull the spring clip out by its turned-up lip.",
+    "3. Release the other end of the hose. Lay the old and new hoses side by side and compare the length, the end fittings and the position of any protective sleeve.",
+    "4. Fit the wheel or axle end first. Where a hollow bolt is fitted, use a new sealing washer on each side of the hose eye. Seat the eye against its locating stop.",
+    "5. Allow the hose to hang in its natural curve. Engage the flats in the bracket and push the spring clip fully into the groove. The lip faces out where you can get at it again.",
+    "6. Remove the plug and offer the pipe squarely to the hose end. You should be able to run the nut in several turns with your fingers. Hold the hose end steady while you tighten the nut to the specified torque."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Use the stripe",
+   "text": "There is a narrow stripe down the cover of the replacement hose. Follow it with your eye from one end to the other. If it winds round the hose, free the bracket end and take the twist out before you go any further.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Bleeding with a helper",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For this exercise you will need a close-fitting ring spanner, a length of clear tube and a clean, transparent bleed bottle with a broad base. Put enough fresh fluid in the bottle to cover the end of the tube. Choose a tube that will grip the nipple firmly without your having to hold it on.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Switch off the ignition and apply the pedal several times to use up the vacuum in the servo. Check that the rear shoes are correctly adjusted. Clean round the reservoir cap, disconnect the level switch lead at the plug and lift off the cap. Fill to the upper mark with fluid from a freshly opened container.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For a complete system bleed, bleed in the order shown.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Fig. 4.1  T350 chassis viewed from above",
+   "text": "Draw a simple plan outline of the ladder frame with the cab end at the top of the picture. Show the cab in fine outline, the two front wheels with steering linkage, the propeller shaft and the rear axle with its central differential housing. Put a solid forward-pointing arrow on the centre line above the cab. Place a large circled 1 immediately outboard of the right rear wheel, a circled 2 outboard of the left rear wheel, a circled 3 outboard of the right front wheel and a circled 4 outboard of the left front wheel. Use a short horizontal leader from each circle to the bleed nipple position on the inboard side of the corresponding brake. Keep all four circles clear of the tyre outlines. Set the direction label beside the arrow.",
+   "items": [
+    "FRONT",
+    "①",
+    "②",
+    "③",
+    "④"
+   ],
+   "rows": [],
+   "facts": [
+    "truck-bleed-sequence"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "1. Take off the nipple dust cap and clean out any dirt in the mouth of the nipple. Slip the ring spanner over the hexagon, then push on the tube.",
+    "2. Ask your helper to press the pedal slowly and hold it down. Agree on a call of ‘down’ when pressure is on the pedal and ‘up’ when you want the pedal released.",
+    "3. Open the nipple about a quarter turn. Watch the fluid travel down the tube. As the flow dies away, close the nipple and call ‘up’.",
+    "4. Let the pedal return fully and give the master cylinder a few seconds to refill. Repeat until you see a solid column of fluid free of air bubbles.",
+    "5. Check the reservoir frequently and replenish it well before the level reaches the lower mark. Make a habit of checking it every time you move the bottle.",
+    "6. Tighten the nipple to the specified torque, pull off the tube and wipe the nipple dry. Fit the dust cap. Replace any cap that has split round the skirt."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The ABS modulator does not normally need bleeding. If you have fitted a dry modulator or allowed the reservoir to empty, air may be trapped inside the unit. In that case you will need the brake service function on the Korvane KDT 6 dealer tester. Follow the prompts for operating the pump and valves, then repeat the pedal bleed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Renewing the fluid",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Draw off the old fluid from the reservoir with a suction syringe kept for brake work. Leave the feed ports covered. Refill with fresh fluid and carry out the bleeding operation, drawing fresh fluid through to each nipple. Empty the bottle between wheels so that you can see what is coming through. Discard all the fluid you collect.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "A final pedal check",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Set the level to the upper mark, refit the cap and reconnect the switch lead. With the engine stopped and the servo vacuum exhausted, hold firm pressure on the pedal for 30 seconds. The pedal should feel firm and stay at the same height. Have your helper inspect every disturbed connection under pressure.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Keep your foot on the pedal and start the engine. You should feel the pedal move down a little as the servo comes into operation. If the pedal feels springy, sinks steadily or comes up on the second stroke, find and put right the cause before moving the truck. Check the warning lamps and make a low-speed brake test in the workshop test area.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

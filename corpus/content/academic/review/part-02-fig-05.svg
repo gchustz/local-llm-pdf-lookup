@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 726" width="800" height="726">
+<defs>
+<linearGradient id="ink" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#393939"/><stop offset="1" stop-color="#111111"/></linearGradient>
+</defs>
+<rect width="800" height="726" fill="#fff"/>
+<g font-family="sans-serif" fill="#171717">
+<text x="22" y="35" font-size="19" font-weight="bold">Study</text>
+<path d="M22 48H776" fill="none" stroke="#333" stroke-width="1.3"/>
+<g fill="#f5f5f4">
+<rect x="22" y="94" width="754" height="36"/>
+<rect x="22" y="166" width="754" height="36"/>
+<rect x="22" y="238" width="754" height="36"/>
+<rect x="22" y="310" width="754" height="36"/>
+<rect x="22" y="382" width="754" height="36"/>
+<rect x="22" y="454" width="754" height="36"/>
+<rect x="22" y="526" width="754" height="36"/>
+</g>
+<path d="M440 48V607M440 635V650" stroke="#898989" stroke-width="1" fill="none"/>
+<g font-size="17">
+<text x="22" y="82">Derrin &amp; Vosket (2013)</text>
+<text x="22" y="118">Lethwick et al. (2014)</text>
+<text x="22" y="154">Veddering &amp; Pell (2015)</text>
+<text x="22" y="190">Cairnish et al. (2015)</text>
+<text x="22" y="226">Orbel &amp; Tey (2016)</text>
+<text x="22" y="262">Fennick et al. (2016)</text>
+<text x="22" y="298">Mardle &amp; Quistow (2017)</text>
+<text x="22" y="334">Hesker et al. (2018)</text>
+<text x="22" y="370">Pellin &amp; Strake (2019)</text>
+<text x="22" y="406">Uddenby et al. (2019)</text>
+<text x="22" y="442">Sornay et al. (2020)</text>
+<text x="22" y="478">Brellow &amp; Kift (2020)</text>
+<text x="22" y="514">Yarrowby et al. (2021)</text>
+<text x="22" y="550">Nessel &amp; Torve (2022)</text>
+</g>
+<g fill="none" stroke="#252525" stroke-width="1.6" stroke-linecap="butt">
+<path d="M564 76H716M564 70V82M716 70V82"/>
+<path d="M372 112H548M372 106V118M548 106V118"/>
+<path d="M564 148H708M564 142V154M708 142V154"/>
+<path d="M364 184H556M364 178V190M556 178V190"/>
+<path d="M512 220H680M512 214V226M680 214V226"/>
+<path d="M360 256H504M360 250V262M504 250V262"/>
+<path d="M464 292H624M464 286V298M624 286V298"/>
+<path d="M444 328H628M444 322V334M628 322V334"/>
+<path d="M332 364H484M332 358V370M484 358V370"/>
+<path d="M480 400H648M480 394V406M648 394V406"/>
+<path d="M344 436H480M344 430V442M480 430V442"/>
+<path d="M508 472H668M508 466V478M668 466V478"/>
+<path d="M308 508H484M308 502V514M484 502V514"/>
+<path d="M476 544H628M476 538V550M628 538V550"/>
+</g>
+<g fill="url(#ink)" stroke="#111" stroke-width="1">
+<rect x="633" y="69" width="14" height="14"/>
+<rect x="628.8" y="140.8" width="14.4" height="14.4"/>
+<rect x="453.8" y="177.8" width="12.4" height="12.4"/>
+<rect x="589.2" y="213.2" width="13.6" height="13.6"/>
+<rect x="537" y="285" width="14" height="14"/>
+<rect x="529.5" y="321.5" width="13" height="13"/>
+<rect x="557.2" y="393.2" width="13.6" height="13.6"/>
+<rect x="404.4" y="428.4" width="15.2" height="15.2"/>
+<rect x="581" y="465" width="14" height="14"/>
+<rect x="544.9" y="536.9" width="14.2" height="14.2"/>
+</g>
+<g fill="#fff" stroke="#151515" stroke-width="1.8">
+<rect x="453.5" y="105.5" width="13" height="13"/>
+<rect x="425.2" y="249.2" width="13.6" height="13.6"/>
+<rect x="401.3" y="357.3" width="13.4" height="13.4"/>
+<rect x="389.5" y="501.5" width="13" height="13"/>
+</g>
+<path d="M22 569H776" stroke="#717171" stroke-width="0.8" fill="none"/>
+<text x="22" y="600" font-size="17" font-weight="bold">Random effects</text>
+<path d="M468 594L516 583L564 594L516 605Z" fill="#000"/>
+<text x="516" y="627" text-anchor="middle" font-size="16" font-weight="bold" fill="#111">◆ +19% (95% CI 7–31%)</text>
+<g stroke="#222" stroke-width="1.4" fill="none">
+<path d="M280 650H760M280 650V658M360 650V658M440 650V658M520 650V658M600 650V658M680 650V658M760 650V658"/>
+</g>
+<g text-anchor="middle" font-size="16">
+<text x="280" y="678">−40</text>
+<text x="360" y="678">−20</text>
+<text x="440" y="678">0</text>
+<text x="520" y="678">20</text>
+<text x="600" y="678">40</text>
+<text x="680" y="678">60</text>
+<text x="760" y="678">80</text>
+<text x="520" y="710" font-size="18">Change in resident C mineralisation (%)</text>
+</g>
+</g>
+</svg>

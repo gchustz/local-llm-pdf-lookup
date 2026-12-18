@@ -1,0 +1,318 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Street Trading Permit Renewal ST-1",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Harrowgate Borough Council, Licensing and Markets Office. Form ST-1: Application to Renew a Street Trading Permit. Please read the guidance notes on this page before completing Part A. Use black ink or complete the form on screen. Forms that are incomplete, unsigned or illegible will be returned to the applicant and the renewal will not be processed until a correct form is received.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Guidance for applicants",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A street trading permit allows the holder to sell the goods named on the permit from the pitch named on the permit, within the trading hours set for the zone. A permit is personal to the holder and may not be lent, sold or sublet. If your circumstances have changed since the last renewal, for example you have moved address, changed the goods you sell or taken on an assistant, you must give details in Part C.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Renewal applications should reach the Licensing and Markets Office before the current permit runs out. The Council aims to deal with complete applications within fifteen working days, but cannot promise this during busy periods. Trading after a permit has expired is an offence even where a renewal is pending.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Part A: Permit details",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "form",
+   "title": "ST-1 Part A: Existing permit",
+   "text": "",
+   "items": [
+    "Permit number = ST-HG-0917",
+    "Trading zone = B",
+    "Pitch location = Fennick Lane corner",
+    "Current expiry date = 28 February 2027",
+    "Goods sold = hot pies and pasties"
+   ],
+   "rows": [],
+   "facts": [
+    "ff-permit-number",
+    "ff-permit-expiry"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Zone letters are printed on the permit beside the permit number. If you are unsure which zone applies to your pitch, check the zone map displayed at the Licensing and Markets Office or on the Council notice boards. The pitch description should match the wording on your current permit exactly.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Part B: Applicant",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Give the full name of the permit holder, the trading name (if different), a contact address in the borough, a daytime telephone number and an email address. The Council will send the renewed permit and any queries to the contact address given, so please make sure it is one at which post is reliably received.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "Part B labels",
+   "text": "",
+   "items": [
+    "Full name of permit holder",
+    "Trading name",
+    "Contact address",
+    "Daytime telephone",
+    "Email address",
+    "Tax reference number (as shown on your annual return)"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "form",
+   "title": "Sticky-note annotation on first page",
+   "text": "",
+   "items": [
+    "Note (yellow sticky) = renew by 14 Feb!"
+   ],
+   "rows": [],
+   "facts": [
+    "ff-sticky-renew"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Part C: Changes since last renewal",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Tick the box beside each statement that applies and give details in the space provided. If nothing has changed, tick the first box only.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "[ ] No changes since my last renewal",
+    "[ ] I have changed my address",
+    "[ ] I wish to change the goods sold",
+    "[ ] I employ or intend to employ an assistant at the pitch",
+    "[ ] I use a vehicle, trailer or barrow at the pitch",
+    "[ ] I wish to request a different pitch or zone"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Details of changes (use a separate sheet if necessary): ______________________________________________",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Part D: Food and equipment",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Holders who sell food must confirm that they hold a current food hygiene registration for the premises where the goods are prepared, and that any heating equipment used at the pitch has been checked within the last twelve months. Copies of certificates need not be sent unless requested, but must be produced to a Council officer on demand.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "Part D declarations",
+   "text": "",
+   "items": [
+    "[ ] I hold a current food hygiene registration",
+    "[ ] Heating and gas equipment has been inspected in the last twelve months",
+    "[ ] I carry public liability insurance for the pitch",
+    "[ ] Waste from the pitch is taken away at the end of each trading session"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Renewal fee bands by trading zone",
+   "text": "Fees are payable on approval of the renewal, not with this application. Cheques are not accepted.",
+   "items": [],
+   "rows": [
+    [
+     "Zone",
+     "Pitch type",
+     "Annual fee (Cr)"
+    ],
+    [
+     "A",
+     "Central market frontage",
+     "420"
+    ],
+    [
+     "B",
+     "Street corner or kerbside",
+     "310"
+    ],
+    [
+     "C",
+     "Park and riverside",
+     "260"
+    ],
+    [
+     "D",
+     "Event and seasonal only",
+     "150"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Part E: Declaration",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I declare that the information given on this form is correct and complete to the best of my knowledge. I understand that giving false information may lead to refusal or revocation of my permit. I agree to keep to the conditions attached to the permit, including the trading hours for my zone, the limit on noise and the requirement to keep the pitch clean and clear of obstruction.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "Part E labels",
+   "text": "",
+   "items": [
+    "Signature of permit holder",
+    "Print name",
+    "Date signed"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Return the completed form to: Licensing and Markets Office, Harrowgate Borough Council, Civic Hall, Wardle Row. Applications may also be left in the box at the Civic Hall front desk during opening hours.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Data protection",
+   "text": "The Council uses the information on this form to administer street trading permits. It may be shared with the Provincial Revenue and with environmental health officers where the law allows. You may ask to see the information we hold about you by writing to the Licensing and Markets Office.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Provincial Revenue: Payment Receipt",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Provincial Revenue, Collections Division. This receipt confirms that a payment has been received and credited to the taxpayer account named below. Please keep it with your records for at least six years. It is not an assessment and does not confirm that a return has been accepted as correct.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "form",
+   "title": "Receipt details",
+   "text": "",
+   "items": [
+    "Amount received = Cr 3,118",
+    "Date paid = 22 January 2026",
+    "Payment reference = PRV-IR-VX-4471-208"
+   ],
+   "rows": [],
+   "facts": [
+    "ff-payment-receipt"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Other printed labels on the receipt",
+   "text": "",
+   "items": [
+    "Taxpayer name",
+    "Tax reference number",
+    "Return type and year",
+    "Method of payment",
+    "Received by (officer or system)"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Quote the payment reference in any correspondence about this payment. If the details shown are wrong, contact the Collections Division within thirty days of the date on the receipt.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

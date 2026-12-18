@@ -1,0 +1,321 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Highlights",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Corvane Timber Supplies plc delivered another year of momentum in the twelve months ended 31 March 2025. More customers chose us, more of them came back, and each order was served faster and more completely than the year before.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Revenue",
+   "text": "Growth across every product category, led by structural timber and decking.",
+   "items": [
+    "Headline: £412.0m",
+    "Change: up 8.0% on the prior year (£381.5m)",
+    "Volume contribution: 5.2 percentage points",
+    "Price and mix contribution: 2.8 percentage points"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "EBITDA",
+   "text": "Earnings before interest, tax, depreciation and amortisation, our primary measure of operating performance.",
+   "items": [
+    "Headline: £57.7m",
+    "Less depreciation and amortisation: £20.6m",
+    "Operating profit: £37.1m"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Profit and earnings",
+   "text": "Strong conversion from operating profit to shareholder returns.",
+   "items": [
+    "Profit before tax: £32.8m",
+    "Profit after tax: £24.6m",
+    "Basic earnings per share: 41.0p",
+    "Dividend per share: 15.0p"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Balance sheet and cash",
+   "text": "Investment funded comfortably from operating cash flow.",
+   "items": [
+    "Net debt: £48.0m",
+    "Net debt to EBITDA: 0.8 times",
+    "Capital expenditure: £16.4m",
+    "Colleagues at year end: 1,420"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Operating margin",
+   "text": "Simple vertical bar chart with three bars in ascending order left to right, in a single deep forest green, on a white background with a thin grey baseline and no gridlines. Each bar carries its percentage value printed above it. Category labels sit beneath the bars. Bars rise gently: FY2023 is 12.8%, FY2024 is 13.5% and FY2025 is 14.0%, with the FY2025 bar picked out in a slightly brighter green. Y axis starts at zero and is unlabelled apart from the title above the chart.",
+   "items": [
+    "Operating margin",
+    "FY2023",
+    "FY2024",
+    "FY2025",
+    "12.8%",
+    "13.5%",
+    "14.0%"
+   ],
+   "rows": [],
+   "facts": [
+    "rival-margin-chart"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Operational highlights",
+   "text": "",
+   "items": [
+    "Fulfilment on time and in full improved to 96.4% of orders.",
+    "Fourteen thousand new trade accounts opened during the year.",
+    "Online orders reached 31% of all trade orders.",
+    "Sourcing from certified sustainable forests rose to 92% of timber volume.",
+    "Lost-time injuries fell for the third consecutive year."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Our year in one line",
+   "text": "Growing volumes, steadier service and disciplined investment, with every pound of growth earned from customers who chose to come back.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Chief executive's review",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "A year of momentum",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I am delighted to report that Corvane has had an outstanding year. For the year ended 31 March 2025 we grew revenue by 8.0% to £412.0m, increased our dividend and invested more in our people, our vehicles and our yards than at any point in our history. None of this happened by accident. It reflects the daily commitment of 1,420 colleagues who understand that a builder with a delivery due at seven in the morning is relying on us to keep a promise.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The market around us was not straightforward. Housebuilding activity remained uneven, interest rates weighed on larger projects and customers were cautious about committing to long orders. Yet repair, maintenance and improvement work proved resilient, and our trade customers, the joiners, roofers, fencing contractors and small builders who are the backbone of our business, kept building. We were there with the right product at the right time, and that is where our momentum comes from.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Our margin progression is shown in the chart at the front of this report. It tells a simple story: steady improvement, year after year, driven by better buying, a richer mix of value-added products and tight control of costs in the yard and on the road. I am proud of that consistency, and I believe there is more to come.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Service is our product",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Timber is a natural material and our customers can buy it from many places. What they cannot easily find elsewhere is a supplier who answers the phone, knows their name and loads the lorry correctly the first time. This year we improved orders delivered on time and in full to 96.4%, a gain we achieved through better stock planning, new handheld picking devices and a rota system that puts our most experienced yard colleagues on the busiest mornings.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We also listened. Our customer panels, which met eleven times during the year, told us that they wanted clearer delivery windows and easier ways to reorder. In response we introduced two-hour delivery slots across our network and extended our online trade account so that a regular customer can repeat a previous order in under a minute. Online orders now account for 31% of trade orders, and the average online basket is larger than the average counter sale.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "“I rang at four, they delivered at eight the next morning, and the driver stacked the boards where I wanted them. That is why I do not shop around.”",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "That comment, from a roofing contractor who has traded with us for nineteen years, is typical of the feedback we receive, and it is the standard we hold ourselves to every day.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Our depots",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Corvane operates depots at Port Selby, Harrowgate Cross and Linfield, each serving its own catchment with a full range of structural timber, sheet materials, joinery and landscaping products. Each depot is run by a manager with real authority over local decisions, because the needs of a coastal builder are different from those of a country estate carpenter.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "rival-depots"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "At Port Selby, our largest site, we completed the new covered storage hall, which allows us to keep an additional 3,800 cubic metres of kiln-dried timber out of the weather. Harrowgate Cross benefited from a refreshed trade counter and a second loading bay, cutting the average time a customer spends waiting for a collection by a third. At Linfield we replaced the saw line, improving both safety and the accuracy of cut-to-size orders, which have become one of our fastest-growing services.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Investing for the long term",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Capital expenditure in the year was £16.4m. Alongside the depot projects above, we renewed 38 delivery vehicles with lower-emission models, installed solar panels on two roofs and upgraded our stock management system so that every depot sees the same live picture of availability. We funded this entirely from operating cash flow and still ended the year with net debt of £48.0m, a comfortable 0.8 times EBITDA.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Our approach to investment is deliberately practical. We ask of every project whether it will help a customer get what they need sooner, or help a colleague do the job more safely. If the answer is yes, the financial case has usually followed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Responsible sourcing",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Timber is one of the few building materials that stores carbon, but only if it is grown and harvested responsibly. This year 92% of the timber we sold came from certified sustainable forests, up from 89% a year earlier. We audited a further twenty-two suppliers, visited nine mills in person and ended one relationship where standards fell short. Customers increasingly ask for proof of origin, and we want to be the merchant who can provide it without delay.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Our people",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Behind every delivery is a person. We welcomed 164 new colleagues, promoted 91 from within and enrolled 58 apprentices in yard, driving and sales roles. Lost-time injuries fell for the third year running, and I thank every colleague who stopped to question an unsafe practice. Employee engagement, measured twice a year, reached its highest level since we began the survey.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We also raised starting pay for all yard and driving roles in October, ahead of statutory requirements, because we believe that people who are paid fairly stay longer, learn more and look after customers better.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Returns to shareholders",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Profit after tax was £24.6m, equivalent to basic earnings per share of 41.0p. The board is recommending a final dividend that brings the total for the year to 15.0p per share, reflecting both our confidence in the business and our commitment to a progressive policy that leaves room for continued investment.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Outlook",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We enter the new year with a strong order book, a healthy balance sheet and a team that knows exactly what customers value. Conditions will remain changeable, and we will stay alert on costs and stock. But the foundations are firm: good people, good depots, good relationships and a clear plan to keep improving the service that earns our customers' trust.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I would like to thank my colleagues, our suppliers, our customers and our shareholders for their support. The momentum we have built is theirs as much as ours, and I look forward to reporting further progress next year.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

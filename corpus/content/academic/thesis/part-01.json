@@ -1,0 +1,191 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Tracing old carbon: isotope partitioning and the fragility of subsoil priming",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Ines Varga-Holt. A thesis submitted in partial fulfilment of the requirements for the degree of Doctor of Philosophy in Biogeochemistry, School of Earth and Pedological Sciences, University of Kestrel Downs. Submitted 30 September 2021.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "th-supervisor"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "This doctoral research was conducted under the supervision of Professor Maren Okafor-Lindqvist in the Soil Carbon and Isotope Laboratory at the University of Kestrel Downs. The thesis was assessed by Dr. Stuart Fenwick (University of Kestrel Downs) as internal examiner and Professor Priya Halvorsen (University of Aldermere) as external examiner.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Declaration of originality",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "I certify that this thesis represents my own original work and that no portion of it has been submitted in support of another degree or qualification at the University of Kestrel Downs or any other institution. All field sampling, incubation experiments, gas-isotope analyses, and statistical calculations were performed by me except where explicitly credited in the text. Chapter 4 draws in part on archival incubation datasets and experimental protocols first reported in Varga-Holt and Okafor-Lindqvist (2017, Journal of Pedospheric Processes, 14: 218–234); those earlier measurements are re-examined here alongside newly collected control series, and the revised priming estimates supersede the figures published in that paper.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "For my grandmother, Ilona Varga, who kept three thermometers in her compost heap and never trusted a reading taken in a hurry.",
+   "title": "",
+   "type": "quote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Acknowledgments",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "When I began this doctorate in the autumn of 2017, I expected to spend four years building neatly on the methods paper I had just co-authored. Instead, much of this thesis became a slow, occasionally humbling lesson in watching what happens when you stop treating control jars as background furniture. My greatest debt is to Maren, who met the awkward autumn of 2018—when our blank-soil curves refused to sit flat and began eroding our own published priming numbers—not with defensiveness, but with curiosity. She poured two mugs of lukewarm instant coffee, squinted at the inverse-concentration mixing plots on the whiteboard, and told me that an honest correction was worth three tidy confirmations. Her steadiness and willingness to let me follow a stubborn residual down a two-year rabbit hole made this thesis possible.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Nothing in the Basement 04 laboratory would have worked without Roy Whitaker, whose calm mastery of the continuous-flow isotope-ratio mass spectrometer saved at least three incubation campaigns from quiet ruin. Roy taught me to spot a creeping septum leak by ear, to nurse a temperamental helium regulator through a weekend run, and to walk away from a noisy reference cylinder before midnight. I am equally grateful to my companions in the Soil Carbon group: Nadia Korhonen, who shared her stainless-steel manifold drawings and talked me down when forty-eight clay-loam cores bloomed with white hyphae in week six; Daichi Morimoto, for patient late-evening arguments about error propagation and shared trays of cold chips between headspace injections; and Maeve Callaghan and Toby Greaves, for keeping the prep room cheerful even when the drying ovens smelled unmistakably of wet pasture.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Fieldwork at Alderstone Long-Term Field Station and Cragmere Experimental Pasture depended on the practical generosity of the station staff. Malcolm Redfern deserves particular thanks for helping haul two-metre gouge augers out of winter-saturated subsoils in February sleet and for always leaving a thermos of sweet tea in the tractor cab. This research was funded by the Natural Pedological Research Trust (grant NPRT-2017-0842) and a University of Kestrel Downs Doctoral Fellowship. I am grateful as well to both examiners for reading the draft with such care and for a viva whose probing questions sharpened the boundary between analytical drift and microbial turnover in Chapters 3 and 5.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Outside the department, I owe much to the Wednesday running group along the Kestrel canal towpath and to my housemates on Millwright Lane, who lived graciously beside trays of air-drying silt on the utility-room radiator and never complained that the chest freezer held more labelled soil bags than peas. Freya Lindner read two bruised drafts of the synthesis chapter with an unsparing red pen and reminded me that clarity is a courtesy. Finally, thank you to my parents, Marta and David, and my sister Katja, for four years of patient listening. Above all, thank you to Leo—for dinners kept warm after late sampling runs, for walking Pippa through November drizzle while I checked resampled power curves, and for reminding me that a thesis is a piece of work, not the whole of a life.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Abstract",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Subsoil horizons below thirty centimetres hold more than half of the world's soil organic carbon, yet their sensitivity to fresh inputs of plant-derived substrates—the rhizosphere priming effect—remains deeply uncertain. Laboratory incubations routinely partition respired CO₂ between an isotopically labelled substrate and native soil organic matter (SOM) using a two-source mixing model. That approach depends on a quiet assumption: that the stable carbon isotope signature of native soil respiration (δ¹³C_soil) measured in unamended control jars remains stationary throughout an incubation, or shifts identically in control and amended treatments. Over the course of this doctoral work, I came to recognise how fragile that assumption is, and how readily an unmeasured drift in the soil end-member can masquerade as accelerated loss of ancient carbon.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In Chapter 3, I re-measure δ¹³C_soil at fine temporal resolution across four temperate subsoil horizons (35–90 cm) sampled from Alderstone Long-Term Field Station and Cragmere Experimental Pasture. Far from acting as a fixed baseline, respiration from unamended controls drifted systematically by 1.4‰ to 2.9‰ over forty-two days, trending steadily toward more ¹³C-enriched values as an early pulse of relatively labile, ¹³C-depleted carbon gave way to slower-cycling mineral-associated fractions. Because the rate and shape of this drift differed across depths and soil textures, inserting a single initial or bulk-soil δ¹³C value into a two-pool mixing equation introduced a structured, time-dependent bias into calculated rates of native SOM mineralisation.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Chapter 4 turns these findings back on my own earlier methods paper, Varga-Holt and Okafor-Lindqvist (2017), which reported a pronounced subsoil priming response of +31% after low-dose glucose addition. Re-evaluating the original headspace series alongside newly paired, time-resolved control end-members reduces that estimated priming effect from +31% to +9%, a value that is statistically non-significant once end-member drift and analytical uncertainty are propagated properly. Resampling-based power analyses built from the observed variance structure further demonstrate that the three-replicate design recommended in our 2017 protocol—and still common in laboratory tracing studies—cannot reliably separate modest biological priming from background noise. I therefore recommend increasing experimental replication to at least seven independent jars per treatment, paired with concurrent control-jar isotopic measurements at every sampling point.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Chapter 5 examines a second methodological pitfall that compounds end-member drift: the routine practice of sieving, air-drying, and rewetting subsoils shortly before adding labelled substrates. Across pre-incubation windows ranging from two to twenty-eight days, rewetted subsoils displayed prolonged respiratory disequilibrium and erratic δ¹³C_soil trajectories for nearly two weeks after rewetting, reversing or inflating apparent priming when substrates were introduced early. Stable baseline fluxes and repeatable isotopic signatures emerged only after an extended pre-incubation of fourteen to twenty-one days. Synthesising these results in Chapter 6, I outline a more conservative incubation protocol and argue that genuine subsoil priming may be substantially smaller and more context-dependent than recent literature implies.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Abbreviations and isotopic notation",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Symbol or term",
+     "Definition",
+     "Units"
+    ],
+    [
+     "SOM",
+     "Soil organic matter",
+     "—"
+    ],
+    [
+     "MAOM",
+     "Mineral-associated organic matter",
+     "—"
+    ],
+    [
+     "RPE",
+     "Rhizosphere priming effect (change in native SOM mineralisation following substrate addition)",
+     "% or µg C g⁻¹ soil"
+    ],
+    [
+     "δ¹³C",
+     "Stable carbon isotope ratio relative to the standard carbonate reference scale",
+     "‰"
+    ],
+    [
+     "δ¹³C_soil",
+     "Stable carbon isotope signature of CO₂ respired from native SOM",
+     "‰"
+    ],
+    [
+     "IRMS",
+     "Continuous-flow isotope-ratio mass spectrometry",
+     "—"
+    ],
+    [
+     "WHC",
+     "Soil water-holding capacity",
+     "%"
+    ]
+   ],
+   "text": "Note: Throughout the text, positive priming values denote an increase in native SOM-derived CO₂ relative to paired unamended controls.",
+   "title": "Principal abbreviations and isotopic symbols used in this thesis.",
+   "type": "table"
+  }
+ ]
+}

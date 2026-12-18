@@ -1,0 +1,266 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Chapter 2: Literature Review",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "When I first began reading the priming literature in the autumn of 2016, I expected to assemble a straightforward background chapter: a tidy arc from early twentieth-century agronomy to contemporary isotope tracing, closing with a neat gap for my own experiments. Four years later, the stack of annotated reprints on my desk tells a less reassuring story. What initially appeared to be a settled empirical phenomenon—that additions of fresh organic substrates accelerate the mineralisation of old carbon in the 30–60 cm subsoil—turned out, on closer reading of protocols and supplementary spreadsheets, to rest on a surprisingly narrow set of analytical assumptions.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "This chapter offers a narrative review of terrestrial carbon priming research published up to December 2020, with particular attention to aerobic laboratory incubations of 30–60 cm subsoil horizons. I begin by tracing how priming moved from a marginal observation in arable topsoils to a central mechanism in subsurface carbon cycling. I then examine the two-source isotope partitioning equations that underpin almost all modern estimates, paying special attention to the habit of treating the soil respiration end-member as a fixed constant. From there I review the empirical record across 30–60 cm subsoils from 2007 to 2020, including my own earlier methods paper (Varga-Holt and Okafor-Lindqvist, 2017) and the multi-site 2019 replication by Bramwell, Tadesse, and Mercier (2019) that forced me to reconsider much of what I had taken for granted. The final sections evaluate sample pre-treatment, rewetting transients, and experimental replication—the three practical pressure points that motivate Chapters 3, 4, and 5.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.1 Historical Development and Conceptual Framing of Priming",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The recognition that adding fresh plant material can alter the decomposition rate of pre-existing soil organic matter predates modern isotope mass spectrometry by several decades. Halvorsen (1938), working with manometric respiration flasks on ploughed loam from coastal Jutland trials, noticed that incorporating green clover shoots yielded more cumulative carbon dioxide than could be reconciled with the carbon mass of the clover and the unamended soil measured separately. Because Halvorsen lacked an isotopic tracer, his conclusion rested on mass-balance subtraction and drew scepticism from contemporaries who suspected incomplete recovery of unrespired residues. Two decades later, Breda and Kowalczyk (1954) introduced uniformly radiocarbon-labelled oat straw into dark-incubated silt loams and demonstrated directly that a measurable share of the excess efflux originated from unlabelled native humus. Nissen (1966) coined the routine laboratory shorthand of \"positive\" and \"negative\" priming in a monograph for the Nordic agronomic stations, framing the phenomenon largely as a short-lived agronomic curiosity associated with green manuring and tillage disturbance.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "For nearly thirty years after Nissen's monograph, priming remained an intermittent footnote in soil organic matter studies. Two developments revived it during the late 1990s. First, stable carbon isotope analysis became accessible enough that laboratories could replace hazardous radiotracers with naturally contrasting plant pathways or commercially synthesised carbon-13 substrates. Second, global terrestrial carbon budgets began to ask whether rising root inputs under elevated atmospheric carbon dioxide would build soil carbon stocks or paradoxically erode them by accelerating native decomposition. In a widely cited synthesis, Lindgren and Takahashi (1999) pulled together forty-two topsoil incubations and drew the foundational distinction between apparent priming—the rapid turnover or displacement of internal microbial biomass pools without net loss of native humus—and real priming, in which extracellular enzyme activity genuinely depolymerises native soil organic matter.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Over the following decade, mechanistic explanations proliferated faster than unambiguous experimental tests. Marchetti and Söderholm (2008) organised the competing hypotheses into two broad families that still structure most papers today: co-metabolism, wherein an influx of easily assimilable carbon supplies the adenosine triphosphate required to synthesise costly oxidative enzymes that attack complex native polymers; and microbial nutrient mining, wherein nitrogen- or phosphorus-poor substrates drive decomposer communities to break down nutrient-rich native organic matter to balance their cellular stoichiometry. Osei-Tutu, Graber, and Falk (2013) later added a third framing centred on preferential substrate utilisation, noting that when a simple compound such as glucose is added to a nutrient-replete soil, microbes frequently switch away from native carbon altogether, producing negative priming over the first few days of an assay.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\"What began as an awkward residual in mid-century straw-incorporation jars has quietly become one of the most consequential wild cards in soil carbon modelling. Yet the confidence with which priming multipliers are now written into ecosystem projections rarely reflects the fragility of the bench measurements from which they were drawn.\" — Marchetti and Söderholm (2008), Journal of Pedological Biogeochemistry, p. 214.",
+   "title": "",
+   "type": "quote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Reading Marchetti and Söderholm's warning again in 2020, I am struck by how prescient it was—and how easily I brushed past that exact sentence when I first highlighted it as a master's student. In topsoil incubations, where native respiration is vigorous and microbial biomass is dense, the distinction between a twenty per cent stimulation and a forty per cent stimulation rarely changes the qualitative conclusion. Once researchers began carrying those same jar protocols down the soil profile, however, the margin between signal and procedural artefact shrank dramatically.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.2 Turning Downward: The Emergence of Subsoil Priming Studies",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "For much of the twentieth century, carbon in the 30–60 cm subsoil was treated as biogeochemically inert—preserved by inherent chemical recalcitrance and insulated from surface fluctuations. Radiocarbon dating of bulk organic matter from 30–60 cm horizons routinely yielded mean residence times of several centuries to more than two millennia, reinforcing the view that deep carbon sat outside decadal management timescales. That consensus cracked in the late 2000s when Delacroix, Benali, and Pehrsson (2007) published an influential 84-day incubation of 30–60 cm grassland subsoil from the Saint-Brice Meadow Station. Amending those low-carbon mineral horizons with carbon-13-labelled cellulose increased native carbon mineralisation by roughly 168 per cent relative to unamended controls, and radiocarbon measurements of the respired gas confirmed that carbon over a thousand years old was being mobilised. Delacroix and colleagues proposed an arresting explanation: subsoil carbon persists not because microbes are incapable of degrading it, but because the sparse microbial communities living at 30–60 cm are chronically starved of fresh energy inputs.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The energy-limitation hypothesis triggered an immediate wave of subsoil incubation experiments across temperate forests, arable rotations, and upland pastures. Kováč and Melnyk (2011) tested single and repeated additions of glucose and oxalic acid across 30–60 cm Cambisol profiles from the Kaltbach Spruce Transect, reporting cumulative positive priming of +44 per cent under glucose and +61 per cent under oxalic acid over 56 days. They argued that organic acids performed an additional abiotic service by liberating mineral-sorbed organic compounds from iron and aluminium oxyhydroxides before microbial uptake. Similarly, Takahashi, Morales, and Renshaw (2014) compared sandy loam and clay-rich 30–60 cm subsoils from the Veldhaven Loess Plots and found substantial positive priming (+52 per cent) in the coarser texture, though a muted response (+14 per cent) where high silt-plus-clay content physically shielded native carbon inside microaggregates.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Yet even during this enthusiastic early phase, contrary results appeared with uncomfortable regularity. Alverez-Pinto and Njoroge (2012) incubated 30–60 cm horizons from the Oakhaven Upland Pasture with uniformly labelled sucrose for 42 days and observed no statistically significant priming across three moisture regimes (mean +6 per cent, with individual jars spanning −11 per cent to +24 per cent). Solstad, Lindner, and Novakova (2015), working on glacial till subsoils from the Koldenfjord Moraine Site, actually recorded net negative priming (−14 per cent) over 28 days after a single pyruvate pulse, attributing the suppression to preferential substrate use by dormant oligotrophs waking briefly from quiescence. Haddad and Kempf (2016) likewise reported weak and transient priming (+11 per cent, disappearing after day 10) in 30–60 cm arable cores from the Redmire Arable Observatory, cautioning that total native carbon loss amounted to less than 0.08 per cent of the bulk soil carbon pool.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "When I collated these papers in late 2016, the prevailing habit in review introductions was to explain away the disagreement through site ecology: differences in clay mineralogy, carbon-to-nitrogen ratio, substrate complexity, or land-use history. Those ecological controls are undoubtedly real. Still, looking closely at the methods sections, I noticed something less glamorous. Almost every study differed simultaneously in how it defined the isotopic signature of soil-derived carbon dioxide, how long it pre-incubated disturbed cores after rewetting, and how few replicate jars it used to divide one tiny respiration rate by another. Before turning to the empirical record in detail, it is worth examining the partitioning mathematics directly.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.3 Isotope Partitioning and the Fixed End-Member Assumption",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Every isotopic priming experiment begins with the same two-source mass balance. An amended 30–60 cm subsoil sample receives an organic substrate whose carbon-13 signature, denoted $\\delta_{\\text{sub}}$, differs measurably from the signature of carbon dioxide respired from native soil organic matter, denoted $\\delta_s$. During incubation, total respired carbon ($C_{\\text{tot}}$) and its bulk isotopic composition ($\\delta_{\\text{tot}}$) are measured in the headspace, typically by isotope-ratio mass spectrometry or cavity ring-down spectroscopy. Assuming complete mixing of the two respiratory streams and negligible isotopic fractionation between the soil end-member in amended and unamended jars, the fraction of total respired carbon derived from the added substrate ($f_{\\text{sub}}$) is calculated as:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "f_{\\text{sub}} = \\frac{\\delta_{\\text{tot}} - \\delta_s}{\\delta_{\\text{sub}} - \\delta_s}",
+   "title": "(2.1)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The native soil-derived respiration in the amended treatment is then obtained by difference, $C_{\\text{soil, amended}} = (1 - f_{\\text{sub}}) C_{\\text{tot}}$, and compared against the cumulative respiration of parallel unamended control jars ($C_{\\text{soil, control}}$) to yield the relative priming effect:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\\text{PE}(\\%) = \\frac{C_{\\text{soil, amended}} - C_{\\text{soil, control}}}{C_{\\text{soil, control}}} \\times 100",
+   "title": "(2.2)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Throughout this thesis, carbon isotope ratios are expressed in standard $\\delta^{13}\\text{C}$ per mil ($\\text{‰}$) notation relative to the international carbonate reference scale. Where older studies reported atom-per-cent excess (APE), I have converted values only where full baseline ratios were published; otherwise, original tracer units are retained in Table 2.1. Relative priming percentages ($\\text{PE}\\%$) are convenient for comparing soils whose baseline respiration differs by an order of magnitude, but they obscure absolute carbon fluxes. Whenever source papers provided cumulative control respiration in $\\mu\\text{g C g}^{-1}\\text{ soil}$, I checked absolute primed mass alongside percentages, because a +40 per cent priming value in a quiet 30–60 cm horizon can represent less native carbon than a +3 per cent fluctuation in an active topsoil.",
+   "title": "Note on Isotopic Notation and Reporting Conventions",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Equation (2.1) looks disarmingly clean on paper, and for years I treated it as purely mechanical arithmetic. Its hidden vulnerability sits in $\\delta_s$. In principle, $\\delta_s$ should equal the true isotopic composition of native soil-derived carbon dioxide being respired at that exact time interval in the amended vessel. In practice, the 2007–2020 literature overwhelmingly treats $\\delta_s$ as a static constant. Roughly a third of published 30–60 cm studies substitute the $\\delta^{13}\\text{C}$ of bulk soil organic carbon measured by elemental analyser before the incubation begins; the remainder measure headspace $\\text{CO}_2$ in unamended control jars once—usually during the first 24 to 72 hours—and carry that single baseline value forward across every subsequent sampling interval for four, eight, or twelve weeks.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "There were already scattered clues before 2020 that bulk organic carbon and respired carbon dioxide do not share an identical isotopic signature, and that respired $\\delta_s$ itself need not stay flat over time. Brenner and Cho (2010) documented systematic offsets of $0.8\\text{‰}$ to $2.4\\text{‰}$ between bulk soil organic matter and control respiration in temperate arable profiles, attributing the discrepancy to preferential microbial catabolism of isotopically distinct biochemical fractions (carbohydrates being slightly heavier than lipids and lignin derivatives) combined with kinetic fractionation during decarboxylation. Darwish, Pelletier, and Holm (2015) further warned that in calcareous or circumneutral 30–60 cm subsoils, small amounts of abiotic carbonate dissolution or bicarbonate equilibration in the soil solution can pull headspace $\\delta^{13}\\text{C}$ several per mil heavier whenever pH shifts slightly during microbial growth. Peltonen, Riera, and Smeds (2018) went a step further in a short methodological note on boreal forest soils, tracking control respiration over 35 days and noticing a gradual drift of $1.6\\text{‰}$ between week one and week five as initially accessible labile pools gave way to older, mineral-associated substrates. Yet even Peltonen and colleagues did not propagate that time-varying drift through a full priming experiment in 30–60 cm horizons.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The algebra of Equation (2.1) reveals why even a modest unmeasured drift $\\Delta \\delta_s = \\delta_s^{\\text{true}} - \\delta_s^{\\text{assumed}}$ cannot safely be ignored. Substituting the true mixing relation $\\delta_{\\text{tot}} = f_{\\text{sub}}^{\\text{true}} \\delta_{\\text{sub}} + (1 - f_{\\text{sub}}^{\\text{true}})\\delta_s^{\\text{true}}$ into the analyst's calculation yields an exact scaling bias in calculated soil-derived carbon:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\\frac{C_{\\text{soil, amended}}^{\\text{calc}}}{C_{\\text{soil, amended}}^{\\text{true}}} = 1 - \\frac{\\Delta \\delta_s}{\\delta_{\\text{sub}} - \\delta_s^{\\text{assumed}}}",
+   "title": "(2.3)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Equation (2.3) delivers an uncomfortable lesson that is easy to miss if one thinks only about spectrometer precision. Notice that the bias scales inversely with the isotopic separation between substrate and soil, $\\delta_{\\text{sub}} - \\delta_s^{\\text{assumed}}$. In natural-abundance $\\text{C}_4$-into-$\\text{C}_3$ incubations—where cane sucrose or maize cellulose at roughly $-11.5\\text{‰}$ is added to a $\\text{C}_3$ 30–60 cm subsoil at $-25.5\\text{‰}$, giving a separation of only $14\\text{‰}$—an unmeasured shift of $-2.0\\text{‰}$ in the true soil end-member generates a phantom +14.3 per cent positive priming signal even when true priming is exactly zero. Conversely, a drift of $+2.0\\text{‰}$ produces a spurious −14.3 per cent negative priming signal or masks a real stimulation of comparable size. Highly enriched carbon-13 tracers (say, $+200\\text{‰}$ to $+500\\text{‰}$) greatly widen the denominator and dampen end-member drift, which is why many workers assume enriched labels immunise them against Equation (2.3). As Vermeer and Cho (2019) pointed out, however, high-enrichment assays introduce their own headaches—septa sorption, trace carryover in syringe autosamplers, and sensitivity to tiny errors in label purity—so natural-abundance and low-enrichment labels (under $+80\\text{‰}$) remain widely used across the subsoil literature.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A two-panel scientific line-and-schematic figure drawn in clean monochrome and muted slate-blue ink suitable for a doctoral thesis. Panel A (left) shows a horizontal axis labelled \"Unmeasured soil end-member drift, Δδ13C_s (‰)\" running from −3.0 to +3.0 with tick marks at −3, −2, −1, 0, +1, +2, +3, and a vertical axis labelled \"Apparent priming bias (% of native flux)\" running from −25% to +25% with a dashed horizontal zero line. Three diagonal straight lines intersect at the origin (0, 0): a steep solid dark-blue line labelled \"Natural-abundance C4/C3 (Δ = 14‰)\" passing through (−2.0, +14.3%) and (+2.0, −14.3%); a medium-slope dashed grey line labelled \"Low enrichment (Δ = 40‰)\" passing through (−2.0, +5.0%) and (+2.0, −5.0%); and a shallow dotted line labelled \"Moderate enrichment (Δ = 100‰)\" passing through (−2.0, +2.0%) and (+2.0, −2.0%). A lightly shaded grey band marks the typical reported drift window between −2.0‰ and +2.0‰. Panel B (right) is a compact conceptual diagram of a sealed 250 mL serum bottle containing 30–60 cm subsoil at the bottom, with two upward arrows into the headspace labelled \"Substrate CO2 (δ_sub)\" and \"Native soil CO2 (δ_s(t))\"; beside the native soil arrow, a small inset timeline graph shows δ_s(t) drifting smoothly across days 0 to 28 away from a flat horizontal dashed line labelled \"Assumed fixed δ_s (day 1 or bulk SOC)\". Keep typography crisp, sans-serif, and uncluttered.",
+   "title": "Figure 2.1: Sensitivity of calculated priming to unmeasured drift in the soil end-member (Δδ13C_s) under Equation (2.3). Panel A illustrates the percentage error induced in native soil respiration across three isotopic separations (Δ = δ_sub − δ_s,assumed) when true priming is zero. Panel B contrasts a fixed baseline assumption against time-varying native respiration δ_s(t) inside a closed incubation vessel.",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1 In low-flux 30–60 cm horizons, analytical precision on headspace δ13C (±0.10‰ to ±0.20‰ on routine continuous-flow IRMS runs) is often cited as proof of high measurement reliability, yet biological variance across replicate cores commonly exceeds analytical error by a factor of five to fifteen. When control fluxes fall below 0.5 μg C g−1 soil d−1, background CO2 blank corrections during headspace flushing also begin to contribute non-trivial uncertainty to both C_tot and δ_tot.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.4 A Decade of Mixed Results: From Varga-Holt and Okafor-Lindqvist (2017) to the 2019 Replication",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To see how these methodological choices line up against reported outcomes, Table 2.1 compiles eleven aerobic laboratory incubation studies published between 2007 and 2020 that explicitly measured priming in 30–60 cm subsoil horizons using carbon-13 partitioning. I restricted the compilation to mineral soils incubated without living roots, excluding field trenching trials and two 2020 conference abstracts whose raw replicate counts and pre-incubation protocols were not published. Even within that relatively homogeneous subset of closed-vessel incubations, procedural practices vary widely, and the reported priming effects span from −14 per cent to +168 per cent.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    []
+   ],
+   "text": "",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    []
+   ],
+   "text": "",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    []
+   ],
+   "text": "",
+   "title": "",
+   "type": "para"
+  }
+ ]
+}

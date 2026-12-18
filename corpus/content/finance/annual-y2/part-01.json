@@ -1,0 +1,248 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Chair's statement",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The year ended 31 December 2024 was one of measured progress and foundational investment for Hollin Ridge Joinery Ltd. Against a subdued domestic construction backdrop—particularly during the first half of the year, when elevated borrowing costs delayed several residential schemes—the Company recorded revenue of £5,310k and operating profit of £580k, representing an operating margin of 10.9% when calculated to one decimal place. These results reflect steady demand for high-specification architectural joinery alongside tighter commercial discipline across quoting, workshop scheduling, and overhead control. During the year we welcomed Priya Halvorsen as Finance Director. Her appointment has strengthened our internal reporting framework, sharpened job-costing visibility, and introduced greater precision to these Annual Report and Accounts. In particular, the comparative figures for the year ended 31 December 2023 have been restated to treat the Marlow & Pike volume rebate as a deduction from revenue, ensuring consistent presentation across both periods; the methodology and numerical effect are set out in detail in note 2.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Capital investment and the commissioning of Unit 6",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Our principal operational priority in 2024 was expanding workshop capacity without compromising the hand-finished quality on which our reputation depends. For the preceding two financial years, our operations across Units 1 to 5—comprising 14,200 sq ft of manufacturing, spray-finishing, and dispatch space—had been operating near practical ceiling during peak autumn deliveries. In the spring we took possession of the adjoining Unit 6, adding 3,400 sq ft and bringing our total enclosed site footprint to 17,600 sq ft. Before moving plant into the new bay, we completed a planned programme of enabling works: upgrading three-phase electrical supply, laying heavy-duty resin flooring, installing acoustic separation from the assembly benches, and commissioning dedicated local exhaust ventilation. That preparation allowed us to install and commission our new router in Unit 6 during the second half of the year, creating a clean, dedicated machining zone separated from rough timber breakdown and final paint finishing.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "y2-cnc-photo"
+   ],
+   "items": [
+    "Beltane 2400"
+   ],
+   "rows": [],
+   "text": "Editorial industrial photograph taken inside Unit 6 of Hollin Ridge Joinery Ltd. Medium-wide three-quarter shot on a clean grey epoxy workshop floor showing the new enclosed-bed CNC router installed in a bright, orderly machining bay, with overhead galvanised dust-extraction ducting, neatly stacked birch plywood sheets on an adjacent handling table, and warm LED high-bay lighting. Mounted prominently on the front-left steel frame of the machine bed is a riveted brushed-aluminium manufacturer's plate in sharp focus, clearly legible and reading 'Beltane 2400'. No personnel obstruct the machine or the plate.",
+   "title": "Unit 6 machining bay following installation of our new router",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Although our new router entered full production only partway through the financial year, its operational impact was evident well before December. Set-up times on complex curved staircase strings, arched glazing bars, and bespoke cabinetry components have narrowed markedly, while automated panel nesting has improved sheet-material utilisation and reduced offcut waste. Equally important is repeatability: mortise, tenon, and housing joints leave the machining bay ready for immediate trial assembly with far less hand fettling prior to priming. The Board views this investment not as a departure from traditional bench joinery, but as a way to protect it. By shifting repetitive heavy profiling onto our new router, our senior bench joiners devote a greater share of their hours to intricate assembly, continuous timber handrails, and bespoke on-site fitting—precisely the work that differentiates Hollin Ridge Joinery from volume manufacturers.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "People, governance, and outlook",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Capital plant delivers returns only when matched by skilled people and reliable procedures. Throughout 2024 we invested steadily in CAD/CAM programming training, structured apprenticeship pathways with local technical colleges, and routine health and safety auditing across all six units, with particular attention to wood-dust control and machine guarding. Our strengthened finance function has also given the Board clearer monthly reporting on work-in-progress valuation, contract margin variance, and cash conversion, enabling earlier intervention whenever project scopes shift. Looking ahead to 2025, we enter the new financial year with a well-balanced forward order book across private residential, staircase, and commercial work, supported by disciplined credit screening and the additional headroom of Unit 6. On behalf of the Board, I extend sincere thanks to every member of our workshop, installation, and office teams, as well as to our suppliers, architects, and clients, for their commitment and trust during a pivotal year.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Chair of the Board — Hollin Ridge Joinery Ltd, 22 April 2025",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Strategic report",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Directors present the Strategic report of Hollin Ridge Joinery Ltd for the year ended 31 December 2024. In keeping with the reporting standards adopted across this year's accounts, every commercial and operational indicator discussed below is reconciled directly to the Company's general ledger, purchase ledger, and contract-costing records using consistent cut-off rules. Hollin Ridge Joinery Ltd designs, manufactures, and installs bespoke architectural joinery from its six-unit site at Hollin Ridge Works, serving private residential clients, independent architectural practices, specialist developers, and commercial main contractors across northern England and the Midlands. Our operating model integrates site measurement, technical CAD detailing, hardwood selection, precision machining, bench assembly, factory spray finishing, and controlled site installation under one roof.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Market review and revenue mix",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Trading conditions across UK joinery markets in 2024 were characterised by divergence between volume housebuilding and bespoke specification work. Higher mortgage rates and cautious buyer sentiment constrained speculative multi-plot developments during the first six months, leading several regional housebuilders to defer non-essential specification upgrades. By contrast, private architect-led extensions, period property refurbishments, and targeted hospitality and workplace upgrades proved resilient, favouring joiners able to handle complex geometry, tight tolerances, and coordinated site delivery. To provide a clear view of commercial exposure, revenue is classified into three operating segments—Fitted kitchens, Staircases, and Commercial fit-out—according to the primary contractual deliverable defined in each signed quotation. Where a single residential engagement encompasses both cabinetry and a staircase, contract revenue is apportioned using the standalone schedule-of-rates values agreed prior to manufacture rather than post-hoc allocation. A full numerical reconciliation is presented in the Segment analysis section; the relative proportions for 2024 are illustrated below.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "y2-segment-pie"
+   ],
+   "items": [
+    "2024 Revenue by Segment",
+    "Fitted kitchens 49.7%",
+    "Staircases 26.7%",
+    "Commercial fit-out 23.6%"
+   ],
+   "rows": [],
+   "text": "Clean, flat-design corporate annual report pie chart on a crisp white background using a restrained architectural palette and legible sans-serif typography. Three slices starting clockwise from twelve o'clock: deep slate navy for Fitted kitchens (49.7%), warm muted oak ochre for Staircases (26.7%), and cool sage grey for Commercial fit-out (23.6%). Thin charcoal leader lines connect each wedge to outer labels showing the exact segment name and percentage, beneath a centred header reading '2024 Revenue by Segment'. No 3D extrusion, gradients, or drop shadows.",
+   "title": "Revenue composition by operating segment for the year ended 31 December 2024",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Fitted kitchens remained the largest revenue stream in 2024, supported by enduring demand from private homeowners and regional design studios for hand-painted in-frame tulipwood cabinetry, solid European oak dovetailed drawers, and moisture-resistant birch-ply carcasses. Client briefs increasingly bundled utility rooms, boot rooms, pantries, and glazed dressers alongside the main kitchen, lifting average job value while leveraging a single design and survey cycle. Staircases formed the second-largest segment. Demand concentrated in architectural feature flights—cut-string, geometric winder, and continuous-handrail designs—where technical entry barriers are higher and price competition from standardised factory kits is limited. Commissioning our new router in Unit 6 has already improved machining accuracy on complex treads and curved strings, shortening workshop lead times without compromising traditional hand-fitted joints.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Commercial fit-out constituted the remaining operating segment, spanning bespoke reception counters, acoustic slatted timber panelling, servery bars, and boardroom joinery for regional offices, independent hotels, and listed-building conversions. Commercial projects typically involve compressed mobilisation periods, formal sub-contract terms, staged monthly valuations, and contractual retentions held until defects liability expires. In response to elevated insolvencies across the wider regional contracting sector during 2024, management tightened commercial tender screening: prospective packages are assessed against credit-agency limits, main-contractor payment history, and design-liability wording before a binding quotation is issued. Several low-margin tenders carrying onerous liquidated-damages clauses were declined during the year, prioritising recoverable margin and cash certainty over headline volume.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Segment",
+     "Principal customers",
+     "Typical lead time",
+     "Contract and payment structure"
+    ],
+    [
+     "Fitted kitchens",
+     "Private clients, interior designers, residential architects",
+     "10 to 14 weeks",
+     "Deposit on order, stage payment pre-delivery, balance on practical completion"
+    ],
+    [
+     "Staircases",
+     "Bespoke builders, architects, private self-builders",
+     "8 to 12 weeks",
+     "Deposit on survey approval, fabrication milestone, balance following installation"
+    ],
+    [
+     "Commercial fit-out",
+     "Regional main contractors, hospitality and office operators",
+     "6 to 10 weeks",
+     "Formal sub-contract, monthly interim valuations, standard retention release"
+    ]
+   ],
+   "text": "Lead times are measured from signed fabrication drawings to scheduled site delivery and exclude client-driven programme delays.",
+   "title": "Commercial and operational profile by operating segment",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Supply chain and procurement governance",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Direct materials—principally kiln-dried hardwoods, engineered panel products, architectural ironmongery, and industrial water-borne coatings—represent our largest variable cost category. Following the acute freight volatility and sawmill backlogs of prior years, timber and sheet-material availability normalised steadily through 2024, though prime-grade European white oak continued to experience selective length shortages and incremental cost inflation. To safeguard product stability in centrally heated interiors, every hardwood delivery undergoes a standardised goods-inward inspection. Timber batches are verified against Forest Stewardship Council (FSC) or Programme for the Endorsement of Forest Certification (PEFC) chain-of-custody documentation, graded visually for knots and sapwood, and tested with calibrated pin moisture meters to confirm an 8% to 10% moisture content prior to entering conditioned workshop racking.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "y2-brannock-purchases"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Supplier concentration is monitored quarterly on a consistent accounting basis: annual spend is measured by invoiced purchase value excluding recoverable VAT, net of credit notes for damaged, miscut, or out-of-specification deliveries, so that procurement reports tie directly to the purchase ledger. On this basis, Brannock Hardwoods remained our largest supplier in 2024, with total purchases of £148k during the year. Brannock Hardwoods supplies kiln-dried European oak, American tulipwood, and graded ash in scheduled weekly drops, providing dependable moisture consistency and batch colour matching across multi-room residential commissions. Notwithstanding the strength of that relationship, procurement policy prohibits single-source reliance on any critical input: active secondary accounts are maintained for kiln-dried hardwoods, while birch plywood, moisture-resistant MDF, concealed drawer hardware, and spray-booth lacquers are dual-sourced across approved regional merchants.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To avoid ambiguity between procurement reporting and statutory financial statements, the Company applies distinct recognition rules to commercial rebates. Supplier volume rebates are deducted from the carrying cost of inventory or recognised within cost of sales only when contractual volume thresholds are met and supported by confirmed merchant credit notes. Customer-side volume rebates—including the Marlow & Pike arrangement, which is addressed in the restatement of 2023 comparatives detailed in note 2—are treated as a deduction from revenue in accordance with FRS 102 Section 23. All rebate accruals are reconciled quarterly against signed trading agreements before management accounts are finalised.",
+   "title": "Accounting treatment of supplier and customer rebates",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Principal risks, uncertainties, and strategic priorities",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Board maintains a formal risk register reviewed on a quarterly cycle, scoring each operational and financial exposure by likelihood, potential effect on operating profit, and verified control effectiveness. As an independent, single-site manufacturer of bespoke joinery, the Company's principal risks centre on input availability, credit exposure, technical labour capacity, workshop continuity, and contract-costing discipline. The key risks and the operational mitigations applied during 2024 are summarised below.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Hardwood price drift and grade availability: Mitigated by maintaining pre-approved secondary timber merchants alongside our primary hardwood supplier, holding targeted buffer stock of core oak and tulipwood thicknesses, and capping fixed-price quotation validity at 30 calendar days.",
+    "Main-contractor credit and retention recovery: Mitigated through independent credit checks prior to commercial sub-contract acceptance, structured deposit milestones on private residential commissions, disciplined monthly valuation submissions, and diary-controlled follow-up of retention release dates.",
+    "Skilled joiner and programmer availability: Mitigated by internal cross-training across bench joinery and CAD/CAM operation of our new router, ongoing apprenticeship recruitment with regional further education partners, and documented workshop procedures that reduce single-person dependency.",
+    "Plant downtime, fire risk, and wood-dust compliance: Mitigated by preventive maintenance schedules, critical-spares stockholding for primary machinery, statutory thorough examination of local exhaust ventilation across all six units, and physical segregation of machining dust from spray-finishing booths.",
+    "Estimation variance and unpriced scope changes: Mitigated by mandatory post-completion job-costing reviews comparing actual labour hours and timber yield against tender assumptions, alongside written customer variation sign-off before executing mid-project design revisions."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "For the 2025 financial year, management's strategic priorities are clearly defined: fully embedding the throughput and yield gains from Unit 6 and our new router; maintaining disciplined operating margins through routine job-costing variance reviews; expanding repeat relationships with residential architects and vetted regional contractors; and preserving conservative working-capital headroom. The Board considers the Company's operational infrastructure, supplier base, and financial controls well positioned to support sustainable, controlled growth. Approved by the Board of Directors and signed on its behalf by Priya Halvorsen, Finance Director, on 22 April 2025.",
+   "title": "",
+   "type": "para"
+  }
+ ]
+}

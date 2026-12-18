@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Helvetica, Arial, sans-serif">
+<defs>
+<radialGradient id="earth" cx="40%" cy="38%" r="70%"><stop offset="0" stop-color="#5d6b7a"/><stop offset="1" stop-color="#2b323a"/></radialGradient>
+<radialGradient id="water" cx="50%" cy="50%" r="50%"><stop offset="0.55" stop-color="#bfeaf7"/><stop offset="1" stop-color="#8fd3ec"/></radialGradient>
+<radialGradient id="moon" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="#f2f2f2"/><stop offset="1" stop-color="#9aa0a6"/></radialGradient>
+<marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#0b2a5b"/></marker>
+<marker id="ac" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333a40"/></marker>
+</defs>
+<rect width="800" height="600" fill="#ffffff"/>
+<rect x="8" y="8" width="784" height="584" rx="8" fill="#f7fbfd" stroke="#d3e3ea"/>
+<ellipse cx="400" cy="320" rx="190" ry="132" fill="url(#water)" stroke="#0aa4c8" stroke-width="2.5"/>
+<circle cx="400" cy="320" r="150" fill="none" stroke="#0b2a5b" stroke-width="1.6" stroke-dasharray="6 5"/>
+<circle cx="400" cy="320" r="115" fill="url(#earth)" stroke="#1d2328" stroke-width="1.5"/>
+<path d="M340,270 q20,-25 50,-15 q15,20 -5,35 q-25,10 -45,-20z M415,330 q30,-10 45,15 q-5,30 -35,25 q-20,-20 -10,-40z M350,360 q15,-5 20,10 q-10,12 -22,2z" fill="#6f8091" opacity="0.7"/>
+<g fill="none" stroke="#0b2a5b" stroke-width="2.2" marker-end="url(#ah)">
+<path d="M453.7,204.9 A127,127 0 0 1 504,247.2"/>
+<path d="M346.3,204.9 A127,127 0 0 0 296,247.2"/>
+<path d="M453.7,435.1 A127,127 0 0 0 504,392.8"/>
+<path d="M346.3,435.1 A127,127 0 0 1 296,392.8"/>
+</g>
+<g stroke="#333a40" stroke-width="1" fill="none">
+<line x1="588" y1="326" x2="618" y2="388"/>
+<line x1="212" y1="326" x2="182" y2="388"/>
+<line x1="400" y1="188" x2="400" y2="104"/>
+<line x1="400" y1="452" x2="400" y2="540"/>
+<line x1="506" y1="214" x2="565" y2="112"/>
+<line x1="200" y1="62" x2="268" y2="228"/>
+</g>
+<line x1="620" y1="320" x2="722" y2="320" stroke="#333a40" stroke-width="2.5" marker-end="url(#ac)"/>
+<circle cx="768" cy="320" r="22" fill="url(#moon)" stroke="#6b7177"/>
+<circle cx="760" cy="313" r="4" fill="#b5bac0"/><circle cx="774" cy="328" r="3" fill="#b5bac0"/>
+<g fill="#333a40" font-size="13">
+<text x="671" y="304" text-anchor="middle" font-weight="bold">To Moon</text>
+<text x="618" y="404" font-weight="bold" fill="#0b2a5b">High water (+0.36 m)</text>
+<text x="618" y="422">Sub-lunar bulge</text>
+<text x="182" y="404" text-anchor="end" font-weight="bold" fill="#0b2a5b">High water (+0.36 m)</text>
+<text x="182" y="422" text-anchor="end">Antipodal bulge</text>
+<text x="400" y="98" text-anchor="middle" font-weight="bold" fill="#0b2a5b">Low water (−0.18 m)</text>
+<text x="400" y="558" text-anchor="middle" font-weight="bold" fill="#0b2a5b">Low water (−0.18 m)</text>
+<text x="568" y="106">Undisturbed spherical sea surface</text>
+<text x="30" y="56">Equilibrium tidal ellipsoid (greatly exaggerated)</text>
+<text x="82" y="528">Direction of horizontal convergence</text>
+</g>
+<path d="M30,524 Q50,512 72,524" fill="none" stroke="#0b2a5b" stroke-width="2.2" marker-end="url(#ah)"/>
+</svg>

@@ -1,0 +1,586 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Financial statements",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The consolidated financial statements of Corvane Timber Supplies plc for the year ended 31 March 2025 follow. They are prepared in accordance with UK-adopted international accounting standards and are presented in pounds sterling, rounded to the nearest thousand (£000) unless stated otherwise. Comparative figures are not shown on these pages and are available in the notes. The statements should be read together with the notes that follow and with the alternative performance measures set out earlier in this report.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Consolidated income statement for the year ended 31 March 2025",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Consolidated income statement",
+   "text": "Depreciation of £620k is included within the lines above: £310k in cost of sales, £190k in distribution costs and £120k in administrative expenses. Operating profit of £1,116k is stated after that depreciation; adding it back gives EBITDA of £1,736k. Operating profit equates to 9.0% of revenue.",
+   "items": [],
+   "rows": [
+    [
+     "£000",
+     "Note",
+     "2025"
+    ],
+    [
+     "Revenue",
+     "1",
+     "12,400"
+    ],
+    [
+     "Cost of sales",
+     "2",
+     "(8,060)"
+    ],
+    [
+     "Gross profit",
+     "",
+     "4,340"
+    ],
+    [
+     "Distribution costs",
+     "2",
+     "(1,640)"
+    ],
+    [
+     "Administrative expenses",
+     "2",
+     "(1,584)"
+    ],
+    [
+     "Operating profit",
+     "",
+     "1,116"
+    ],
+    [
+     "Finance income",
+     "3",
+     "12"
+    ],
+    [
+     "Finance costs",
+     "3",
+     "(214)"
+    ],
+    [
+     "Profit before tax",
+     "",
+     "914"
+    ],
+    [
+     "Income tax expense",
+     "4",
+     "(226)"
+    ],
+    [
+     "Profit for the year attributable to owners of the Company",
+     "",
+     "688"
+    ]
+   ],
+   "facts": [
+    "rival-revenue-2025",
+    "rival-operating-profit-2025"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Group's trading continues to be conducted from its sawmill, treatment plant and network of merchant yards. All results arise from continuing operations; no operations were discontinued or acquired during the year.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Consolidated statement of comprehensive income for the year ended 31 March 2025",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Consolidated statement of comprehensive income",
+   "text": "The item shown as other comprehensive income may be reclassified subsequently to profit or loss.",
+   "items": [],
+   "rows": [
+    [
+     "£000",
+     "2025"
+    ],
+    [
+     "Profit for the year",
+     "688"
+    ],
+    [
+     "Net gain on cash flow hedges",
+     "24"
+    ],
+    [
+     "Tax on items taken to other comprehensive income",
+     "(6)"
+    ],
+    [
+     "Other comprehensive income for the year, net of tax",
+     "18"
+    ],
+    [
+     "Total comprehensive income for the year",
+     "706"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Consolidated statement of financial position at 31 March 2025",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Consolidated statement of financial position",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "£000",
+     "Note",
+     "2025"
+    ],
+    [
+     "Non-current assets",
+     "",
+     ""
+    ],
+    [
+     "Property, plant and equipment",
+     "5",
+     "6,240"
+    ],
+    [
+     "Right-of-use assets",
+     "6",
+     "1,150"
+    ],
+    [
+     "Intangible assets",
+     "7",
+     "380"
+    ],
+    [
+     "Total non-current assets",
+     "",
+     "7,770"
+    ],
+    [
+     "Current assets",
+     "",
+     ""
+    ],
+    [
+     "Inventories",
+     "8",
+     "2,310"
+    ],
+    [
+     "Trade and other receivables",
+     "9",
+     "1,986"
+    ],
+    [
+     "Cash and cash equivalents",
+     "",
+     "640"
+    ],
+    [
+     "Total current assets",
+     "",
+     "4,936"
+    ],
+    [
+     "Total assets",
+     "",
+     "12,706"
+    ],
+    [
+     "Current liabilities",
+     "",
+     ""
+    ],
+    [
+     "Trade and other payables",
+     "10",
+     "(2,014)"
+    ],
+    [
+     "Borrowings",
+     "11",
+     "(420)"
+    ],
+    [
+     "Lease liabilities",
+     "6",
+     "(260)"
+    ],
+    [
+     "Current tax liabilities",
+     "",
+     "(118)"
+    ],
+    [
+     "Total current liabilities",
+     "",
+     "(2,812)"
+    ],
+    [
+     "Non-current liabilities",
+     "",
+     ""
+    ],
+    [
+     "Borrowings",
+     "11",
+     "(2,180)"
+    ],
+    [
+     "Lease liabilities",
+     "6",
+     "(940)"
+    ],
+    [
+     "Deferred tax liabilities",
+     "4",
+     "(410)"
+    ],
+    [
+     "Total non-current liabilities",
+     "",
+     "(3,530)"
+    ],
+    [
+     "Total liabilities",
+     "",
+     "(6,342)"
+    ],
+    [
+     "Net assets",
+     "",
+     "6,364"
+    ],
+    [
+     "Equity",
+     "",
+     ""
+    ],
+    [
+     "Share capital",
+     "12",
+     "1,500"
+    ],
+    [
+     "Share premium account",
+     "",
+     "820"
+    ],
+    [
+     "Hedging reserve",
+     "",
+     "42"
+    ],
+    [
+     "Retained earnings",
+     "",
+     "4,002"
+    ],
+    [
+     "Total equity",
+     "",
+     "6,364"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The financial statements on these pages were approved by the Board of Directors on 30 June 2025 and signed on its behalf by Tobias Renwick, Chief Financial Officer. Company registration number 04417260.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Consolidated statement of changes in equity for the year ended 31 March 2025",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Consolidated statement of changes in equity",
+   "text": "Dividends comprise the final dividend for the prior year and the interim dividend for the current year, paid in cash to shareholders.",
+   "items": [],
+   "rows": [
+    [
+     "£000",
+     "Share capital",
+     "Share premium",
+     "Hedging reserve",
+     "Retained earnings",
+     "Total equity"
+    ],
+    [
+     "At 1 April 2024",
+     "1,500",
+     "820",
+     "24",
+     "3,534",
+     "5,878"
+    ],
+    [
+     "Profit for the year",
+     "",
+     "",
+     "",
+     "688",
+     "688"
+    ],
+    [
+     "Other comprehensive income",
+     "",
+     "",
+     "18",
+     "",
+     "18"
+    ],
+    [
+     "Total comprehensive income",
+     "",
+     "",
+     "18",
+     "688",
+     "706"
+    ],
+    [
+     "Dividends paid",
+     "",
+     "",
+     "",
+     "(220)",
+     "(220)"
+    ],
+    [
+     "At 31 March 2025",
+     "1,500",
+     "820",
+     "42",
+     "4,002",
+     "6,364"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Consolidated statement of cash flows for the year ended 31 March 2025",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Consolidated statement of cash flows",
+   "text": "Cash and cash equivalents at the start of the year were £636k and at the end of the year £640k, agreeing to the statement of financial position.",
+   "items": [],
+   "rows": [
+    [
+     "£000",
+     "Note",
+     "2025"
+    ],
+    [
+     "Cash flows from operating activities",
+     "",
+     ""
+    ],
+    [
+     "Profit before tax",
+     "",
+     "914"
+    ],
+    [
+     "Depreciation",
+     "2",
+     "620"
+    ],
+    [
+     "Net finance costs",
+     "3",
+     "202"
+    ],
+    [
+     "Cash flow before working capital movements",
+     "",
+     "1,736"
+    ],
+    [
+     "Increase in inventories",
+     "",
+     "(150)"
+    ],
+    [
+     "Increase in trade and other receivables",
+     "",
+     "(110)"
+    ],
+    [
+     "Increase in trade and other payables",
+     "",
+     "180"
+    ],
+    [
+     "Cash generated from operations",
+     "",
+     "1,656"
+    ],
+    [
+     "Tax paid",
+     "",
+     "(190)"
+    ],
+    [
+     "Net cash from operating activities",
+     "",
+     "1,466"
+    ],
+    [
+     "Cash flows from investing activities",
+     "",
+     ""
+    ],
+    [
+     "Purchase of property, plant and equipment",
+     "5",
+     "(780)"
+    ],
+    [
+     "Proceeds from disposal of property, plant and equipment",
+     "",
+     "45"
+    ],
+    [
+     "Interest received",
+     "",
+     "12"
+    ],
+    [
+     "Net cash used in investing activities",
+     "",
+     "(723)"
+    ],
+    [
+     "Cash flows from financing activities",
+     "",
+     ""
+    ],
+    [
+     "Proceeds from new borrowings",
+     "11",
+     "250"
+    ],
+    [
+     "Repayment of borrowings",
+     "11",
+     "(300)"
+    ],
+    [
+     "Payment of lease liabilities (principal)",
+     "6",
+     "(255)"
+    ],
+    [
+     "Interest paid",
+     "",
+     "(214)"
+    ],
+    [
+     "Dividends paid",
+     "",
+     "(220)"
+    ],
+    [
+     "Net cash used in financing activities",
+     "",
+     "(739)"
+    ],
+    [
+     "Net increase in cash and cash equivalents",
+     "",
+     "4"
+    ],
+    [
+     "Cash and cash equivalents at 1 April 2024",
+     "",
+     "636"
+    ],
+    [
+     "Cash and cash equivalents at 31 March 2025",
+     "",
+     "640"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Basis of preparation",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Group's financial statements have been prepared on the historical cost basis, except for derivative financial instruments, which are measured at fair value. The Directors have reviewed forecasts covering at least twelve months from the date of approval, including downside scenarios for timber prices, housing activity and interest rates, and have a reasonable expectation that the Group has adequate resources to continue in operation. The financial statements have therefore been prepared on a going concern basis.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Revenue is recognised when control of goods passes to the customer, normally on collection from a yard or on delivery to site. Depreciation is charged on a straight-line basis over the estimated useful lives of the assets concerned. The principal accounting policies are set out in the notes, and have been applied consistently throughout the year.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Reading these statements",
+   "text": "Figures in brackets are deductions or outflows. Totals may differ from the sum of individual lines in other parts of this report where amounts have been rounded to £m for presentation; the figures on these pages are in £000 and add exactly.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

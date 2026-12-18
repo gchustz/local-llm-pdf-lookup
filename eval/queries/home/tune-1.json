@@ -1,0 +1,402 @@
+{
+ "queries": [
+  {
+   "query": "fishcakes how long in fridge before frying",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "cookbook-fishcakes"
+   ],
+   "answer": "The Painted Table says to chill the fishcakes for 30 minutes before you fry them. The mix is 400 g mashed potato and 300 g cooked white fish.",
+   "id": "home-tune-1-01"
+  },
+  {
+   "query": "new washer bolts on the back what do i do",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "washer-transit-bolts"
+   ],
+   "answer": "Take out all 4 transit bolts on the back before you use the machine for the first time. Keep them, because you need them if you move the machine later.",
+   "id": "home-tune-1-02"
+  },
+  {
+   "query": "how often am i meant to clean the pump filter thing lumora",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "washer-filter-clean"
+   ],
+   "answer": "Clean the drain pump filter every 3 months. It is behind the flap at the lower right. After a hot wash, let the water cool first.",
+   "id": "home-tune-1-03"
+  },
+  {
+   "query": "joans frost date when can tomatoes go out",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "garden-last-frost"
+   ],
+   "answer": "Joan works to a last frost date of 10 May. She plants nothing tender outside before that date.",
+   "id": "home-tune-1-04"
+  },
+  {
+   "query": "bread came out like a brick why",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "baking-dense-loaf-fix"
+   ],
+   "answer": "Brightmill's troubleshooting table says a dense loaf usually comes from under-proving or water that was too cold. Prove the dough until it has doubled, which takes about 1 hour at around 24°C.",
+   "id": "home-tune-1-05"
+  },
+  {
+   "query": "red lentil soup how much stock",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "cookbook-lentil-soup"
+   ],
+   "answer": "Use 1.2 litres of stock to 250 g red lentils. Simmer for about 25 minutes until the lentils are soft.",
+   "id": "home-tune-1-06"
+  },
+  {
+   "query": "pork meatbals internal temp",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "cookbook-meatballs-temp"
+   ],
+   "answer": "The meatballs should reach 71°C in the centre. Bake them at 200°C for about 20 minutes.",
+   "id": "home-tune-1-07"
+  },
+  {
+   "query": "tension for the damson cardi stitches per 10cm",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "knit-gauge"
+   ],
+   "answer": "The gauge is 22 stitches and 30 rows to 10 cm, in stocking stitch on 4 mm needles.",
+   "id": "home-tune-1-08"
+  },
+  {
+   "query": "garlic cloves how deep and apart",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "garden-garlic"
+   ],
+   "answer": "Plant the cloves 2.5 cm below the surface and 15 cm apart, in October. The variety is Kettleby Purple.",
+   "id": "home-tune-1-09"
+  },
+  {
+   "query": "wool wash max kg",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "washer-wool-programme"
+   ],
+   "answer": "The Wool programme takes a maximum load of 2 kg. It washes at up to 30°C and spins at up to 600 rpm.",
+   "id": "home-tune-1-10"
+  },
+  {
+   "query": "which file has mrs alvarez potato salad",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "family-potato-salad-alvarez"
+   ],
+   "answer": "It is in the scanned Hollis tin recipe cards, on a 'From the kitchen of Mrs. Alvarez next door' card. The card says to keep the salad in the fridge and not leave it out for more than 2 hours.",
+   "id": "home-tune-1-11"
+  },
+  {
+   "query": "where was the bit about ruths courgette loaf",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "garden-courgette-glut"
+   ],
+   "answer": "It is in the Plot 14 garden notes. They say courgettes glut in August and the spares go to Ruth for her courgette loaf. The notes don't include a recipe for the loaf.",
+   "id": "home-tune-1-12"
+  },
+  {
+   "query": "which pdf says fresh yeast vs sachet swap",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "baking-yeast-swap"
+   ],
+   "answer": "It is the Brightmill Home Baking booklet. It says one 7 g sachet of fast-action dried yeast can replace 15 g of fresh yeast.",
+   "id": "home-tune-1-13"
+  },
+  {
+   "query": "empty drum hot clean once a month where was that",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "washer-drum-clean"
+   ],
+   "answer": "It is the Lumora AquaSpin 7 washing machine manual. It says to run the Drum Clean programme at 90°C with the drum empty once a month.",
+   "id": "home-tune-1-14"
+  },
+  {
+   "query": "blue pot photo what colour was the ladle",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "cookbook-blue-pot-spoon"
+   ],
+   "answer": "In the 'Sunday, late' photo, a wooden ladle with an orange handle sits in the blue pot. Next to it are a torn crusty loaf and a red checked cloth.",
+   "id": "home-tune-1-15"
+  },
+  {
+   "query": "cardigan leaflet cover what dog is it",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "knit-cover-photo"
+   ],
+   "answer": "It is a red setter. It sits next to the model, who is wearing the plum cardigan on a dry-stone wall.",
+   "id": "home-tune-1-16"
+  },
+  {
+   "query": "where's rhubarb on plot map",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "garden-map-rhubarb"
+   ],
+   "answer": "The map shows the rhubarb in the north-east corner of the plot, next to the blue water butt.",
+   "id": "home-tune-1-17"
+  },
+  {
+   "query": "sleeve length size m schematic",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "knit-schematic-length"
+   ],
+   "answer": "The schematic drawing shows a sleeve length of 46 cm for size M. The body length is 58 cm.",
+   "id": "home-tune-1-18"
+  },
+  {
+   "query": "want about 106cm finished chest which size + how many balls",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "knit-size-chest-chart",
+    "knit-size-balls-chart",
+    "knit-yarn-damson"
+   ],
+   "answer": "A finished chest of 106 cm is size L. The chart gives 11 balls of Fernhollow Merino DK (50 g each) for that size.",
+   "id": "home-tune-1-19"
+  },
+  {
+   "query": "rice pudding fan oven temp and time",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "cookbook-rice-pudding",
+    "cookbook-oven-fan-rule"
+   ],
+   "answer": "The recipe says 150°C for 2 hours. The book's temperatures are for conventional ovens, and it says to take off 20°C for a fan oven, so use 130°C for about 2 hours.",
+   "id": "home-tune-1-20"
+  },
+  {
+   "query": "pegs lemon bars celsius and total time in oven",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "family-lemon-bars",
+    "cookbook-gas-mark-4"
+   ],
+   "answer": "Peg's Lemon Bars card in family-recipes gives 350°F, 20 minutes for the crust and 25 minutes more for the filling. The Painted Table's oven chart gives 180°C conventional or 160°C fan. You'll need to add the baking times yourself.",
+   "id": "home-tune-1-21",
+   "proof": [
+    "Oven = 350°F | Crust = 2 cups flour, 1/2 cup powdered sugar, 1 cup cold butter cut in pieces.",
+    "Bake crust = 20 minutes, until lightly golden",
+    "Bake filling = 25 minutes more, until set",
+    "180°C | 160°C | 350°F | 4 | Moderate (cakes, tarts, roasts)"
+   ]
+  },
+  {
+   "query": "grams in a cup of flour brightmill vs the painted table book",
+   "before": [],
+   "type": "comparison",
+   "hard": true,
+   "facts": [
+    "cookbook-cup-flour-125",
+    "baking-cup-flour-120"
+   ],
+   "answer": "They disagree. The Painted Table's conversion table gives 1 US cup of plain flour as 125 g, and the Brightmill panel gives 120 g.",
+   "id": "home-tune-1-22"
+  },
+  {
+   "query": "soda bread vs white loaf oven temp diff",
+   "before": [],
+   "type": "comparison",
+   "hard": true,
+   "facts": [
+    "baking-soda-bread",
+    "baking-loaf-bake"
+   ],
+   "answer": "Soda bread bakes at 200°C for 35–40 minutes, with a deep cross cut on top. The basic white loaf bakes hotter, at 220°C, for 30–35 minutes, until it sounds hollow when you tap the bottom.",
+   "id": "home-tune-1-23"
+  },
+  {
+   "query": "ginger snaps grans card or pegs which one",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "family-ginger-snaps-edie",
+    "family-ginger-snaps-peg",
+    "family-peg-note"
+   ],
+   "answer": "In family-recipes, Peg's 1994 revision of Edie's 1968 card says “Use this one now.” Ruth's scan notes of 7 March 2021 leave the choice open, and the scanner's note warns against mixing quantities or oven settings. You'll have to choose which version to follow.",
+   "id": "home-tune-1-24",
+   "proof": [
+    "There are two versions of the ginger snap recipe, one in Gran Edie's hand and one in Aunt Peg's.",
+    "The quantities are not the same. I have not tried to reconcile them. Pick one and see.",
+    "Less sugar, more ginger — softer for Dad's teeth. Use this one now.",
+    "If you are baking from one of them, follow its quantities and its oven setting all the way through, and do not mix the two sets of numbers."
+   ]
+  },
+  {
+   "query": "liquid detergent how many ml normal load aquaspin",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "washer-dose-2022",
+    "washer-dose-2023"
+   ],
+   "answer": "For a normal, moderately soiled load of 2.5–5 kg, the AquaSpin 7 manual's undated Table 4-1 gives 75 ml in medium-hardness water. The March 2023 insert supersedes that table for normal loads in soft water, specifying 55 ml.",
+   "id": "home-tune-1-25",
+   "proof": [
+    "It assumes a concentrated liquid detergent of ordinary strength and water of medium hardness.",
+    "Normal load (2.5 to 5 kg) | 55 ml | 75 ml | 95 ml",
+    "This insert supersedes the dosing table in Section 4 for normal loads in soft water areas.",
+    "The amount for a normal load in a soft water area is reduced to 55 ml of liquid detergent."
+   ]
+  },
+  {
+   "query": "whats in joans plot 14 notes overall",
+   "before": [],
+   "type": "overview",
+   "hard": true,
+   "facts": [
+    "garden-map-beds",
+    "garden-map-rhubarb",
+    "garden-tomato-sow",
+    "garden-last-frost",
+    "garden-runner-beans",
+    "garden-sweetpea-2024",
+    "garden-garlic",
+    "garden-courgette-glut"
+   ],
+   "answer": "The notes have a plot map showing four beds (A–D) that rotate clockwise through legumes, brassicas, roots and potatoes, with the rhubarb by the blue water butt. There is a sowing calendar: tomatoes indoors in mid-March, nothing tender out before 10 May, runner beans in late May, sweet peas in October (per the 2024 note) and garlic in October. There are also dated notes, such as the August courgette glut going to Ruth.",
+   "id": "home-tune-1-26"
+  },
+  {
+   "query": "washer showing E35 what does it mean",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "The Lumora AquaSpin 7 manual's error-code table in Section 6.1 does not list E35 or explain what it means.",
+   "id": "home-tune-1-27",
+   "proof": [
+    "E21 | The drain is blocked | Check the pump filter and the drain hose.",
+    "E30 | Door not locked | Close the door firmly until it clicks. Check that no clothing is trapped in the seal.\nE40 | Unbalanced load during spin"
+   ]
+  },
+  {
+   "query": "aunt peg banana bread card",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "No Aunt Peg banana bread card is mentioned. The Aunt Peg's Cards section of family-recipes covers ginger snaps, lemon bars and Mrs. Alvarez's potato salad.",
+   "id": "home-tune-1-28",
+   "proof": [
+    "Three of her cards follow.",
+    "Ginger Snaps (Peg's version, 1994)",
+    "From the kitchen of Peg Hollis-Dunn — Lemon Bars",
+    "From the kitchen of Mrs. Alvarez next door — Potato Salad"
+   ]
+  },
+  {
+   "query": "recipe for the white beans in the blue pot",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "The Painted Table has no recipe for this dish. It appears only as a full-page photo captioned 'Sunday, late': white beans in tomato with rosemary and a lemon wedge in a cobalt-blue pot.",
+   "id": "home-tune-1-29"
+  },
+  {
+   "query": "matching hat how many to cast on",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [],
+   "answer": "Fernhollow leaflet FH-214, Matching Hat, gives 64 stitches for S/M and 72 stitches for L/XL.",
+   "id": "home-tune-1-30",
+   "proof": [
+    "Adult sizes S/M (L/XL), worked in the rnd from brim to crown on 40 cm circular needles, changing to dpns when sts no longer fit.",
+    "Brim: With 5.5 mm (US 9) 40 cm circular needle and MC, CO 64 (72) sts using a stretchy long-tail CO."
+   ]
+  },
+  {
+   "query": "didnt the errata change it?",
+   "before": [
+    "hearthside cardigan body cast on size m"
+   ],
+   "type": "follow-up",
+   "hard": true,
+   "facts": [
+    "knit-cast-on-original",
+    "knit-cast-on-errata"
+   ],
+   "answer": "Yes. The main instructions say to cast on 103 stitches for the size M body. The errata box corrects this to 105, and 105 is the number to use.",
+   "id": "home-tune-1-31"
+  },
+  {
+   "query": "and what did the newer note say",
+   "before": [
+    "when to sow sweet peas plot 14"
+   ],
+   "type": "follow-up",
+   "hard": true,
+   "facts": [
+    "garden-sweetpea-2023",
+    "garden-sweetpea-2024"
+   ],
+   "answer": "The 2023 note says to sow sweet peas indoors in February. The 2024 note replaces that: sow them in October and overwinter them in the cold frame, because that gave stronger plants.",
+   "id": "home-tune-1-32"
+  }
+ ]
+}

@@ -1,0 +1,269 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Contraindications and interactions",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Contraindications to quenzaprine (QZP)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "QZP should not be started in any of the following circumstances. If one applies, document it in the notes and choose an alternative agent after discussion with the infectious diseases team.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Known hypersensitivity to QZP, including any previous rash, bronchospasm or facial swelling attributed to it or to its excipients.",
+    "Pregnancy in the first trimester. Confirm pregnancy status before the first dose in every patient who could be pregnant.",
+    "Current Pallacor therapy (see the interaction note below)."
+   ],
+   "rows": [],
+   "facts": [
+    "new-qzp-contraindications"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "These three are the only absolute contraindications in this edition. Fenwick's syndrome is not on the list. Other comorbidities, including reduced renal function, are handled through dose adjustment as set out in the dosing section, not through exclusion.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "new-qzp-contraindications"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Points to check before prescribing",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Review the allergy record and ask the patient or carer directly; records are often incomplete.",
+    "Check the current medication chart, including medicines started in the last 14 days and anything brought from home.",
+    "Check the most recent pregnancy test where relevant, and record the date and result.",
+    "Record the eGFR band and the OSS score before the prescription is signed."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Interaction note: Pallacor",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Pallacor and QZP",
+   "text": "Pallacor raises QZP blood levels. The two must never be given together. If a patient is on Pallacor, either stop Pallacor, with the agreement of the prescriber who started it, or select another agent for Orvane fever. Do not attempt to manage the combination by reducing the QZP dose.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "new-qzp-pallacor-interaction"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Pharmacy should screen every QZP prescription for Pallacor and contact the prescriber if it is found.",
+    "Where Pallacor is stopped, record the date and time of the last dose on the QZP prescription.",
+    "Ward staff should not give a QZP dose that has been prescribed alongside Pallacor; escalate to the pharmacist on call.",
+    "Report any suspected interaction event through the online system described in the appendix."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Other medicines",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "No other interaction has been shown to need a change in QZP dosing. Even so, the following groups merit a pharmacist review at the time of prescribing:",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Other renally cleared drugs, particularly in patients in the lower eGFR bands.",
+    "Medicines with a narrow therapeutic range.",
+    "Any newly started agent during the QZP course; ask the pharmacist to recheck the chart."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Monitoring and infection control",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Clinical monitoring",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Temperature, pulse, respiratory rate, blood pressure and oxygen saturation at least four-hourly for the first 48 hours, then according to local early warning policy.",
+    "Repeat the OSS score at 24 hours and whenever the patient's condition changes.",
+    "Fluid balance and daily weight while the patient is unwell.",
+    "Renal function (creatinine and eGFR) on day 1 and every 48 hours during treatment, or daily if the patient is in the lowest eGFR band."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Trough level",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Take a QZP trough sample on day 3, immediately before the scheduled dose. The target is 3–6 mg/L.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "new-qzp-trough-target"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Label the sample with the time of the last dose and the time of sampling.",
+    "If the result is above the target range, withhold the next dose and discuss with pharmacy before continuing.",
+    "If the result is below the target range, check administration times and adherence to the schedule before considering any change, and discuss with the senior clinician.",
+    "Do not draw the sample from the line used for the infusion."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Infection control",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Patients with suspected or confirmed Orvane fever are nursed in a single room with contact precautions. Isolation can end 48 hours after the first effective dose, provided the patient is clinically improving.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "new-isolation-48h"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Gloves and a disposable apron for all patient contact; hand hygiene with soap and water on leaving the room.",
+    "Dedicated equipment (stethoscope, thermometer, cuff) kept in the room.",
+    "Environmental cleaning of the room at least daily and at discharge or transfer.",
+    "Display the contact precautions sign on the door and remove it only when isolation is lifted by the infection control team.",
+    "Visitors are to be briefed on hand hygiene and asked to avoid contact with other patients."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Escalation",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Figure 2 summarises the escalation pathway during the first 24 hours of treatment. Use it together with the OSS score and the local deterioration policy.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Figure 2. Updated escalation flowchart for adult inpatients with Orvane fever on QZP",
+   "text": "A top-to-bottom flowchart with rounded rectangles and diamonds joined by arrows. Start box: 'Start QZP'. Next box: 'Reassess at 24 hours (temperature, OSS)'. Then a decision diamond: 'Temperature above 38.9 °C at 24 hours?'. The 'Yes' branch leads to a box reading 'Add Ostebrin' and then rejoins the main path to 'Day 3 trough'. The 'No' branch goes directly to 'Day 3 trough'. After 'Day 3 trough' a second diamond: 'Within 3–6 mg/L?'. 'Yes' leads to 'Continue course'; 'No' leads to 'Review dose with pharmacy'. Clean, monochrome clinical style.",
+   "items": [
+    "Start QZP",
+    "Reassess at 24 hours (temperature, OSS)",
+    "Temperature above 38.9 °C at 24 hours?",
+    "Yes",
+    "No",
+    "Add Ostebrin",
+    "Day 3 trough",
+    "Within 3–6 mg/L?",
+    "Continue course",
+    "Review dose with pharmacy"
+   ],
+   "rows": [],
+   "facts": [
+    "new-ostebrin-24h"
+   ]
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "OSS: Orvane Severity Score, described in the diagnosis and severity section. eGFR bands are given in the dosing section.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

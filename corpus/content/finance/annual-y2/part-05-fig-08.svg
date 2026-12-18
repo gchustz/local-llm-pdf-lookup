@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <g fill="none" stroke="#DCE2E0" stroke-width="1.2">
+    <path d="M112 42H762"/>
+    <path d="M112 137H762"/>
+    <path d="M112 232H762"/>
+    <path d="M112 327H762"/>
+    <path d="M112 422H762"/>
+  </g>
+  <g fill="none" stroke="#2B3A42" stroke-width="1.8" stroke-linecap="square">
+    <path d="M112 42V422H762"/>
+    <path d="M106 42H112M106 137H112M106 232H112M106 327H112M106 422H112"/>
+    <path d="M177 422V429M437 422V429M697 422V429"/>
+  </g>
+  <g fill="#2B3A42" font-family="sans-serif" font-size="18" font-weight="400" text-anchor="end">
+    <text x="94" y="48">50</text>
+    <text x="94" y="143">45</text>
+    <text x="94" y="238">40</text>
+    <text x="94" y="333">35</text>
+    <text x="94" y="428">30</text>
+  </g>
+  <text transform="translate(37 232) rotate(-90)" fill="#2B3A42" font-family="sans-serif" font-size="20" font-weight="500" text-anchor="middle">Average headcount (FTE)</text>
+  <g fill="#2B3A42" font-family="sans-serif" font-size="19" font-weight="400" text-anchor="middle">
+    <text x="177" y="460">2022</text>
+    <text x="437" y="460">2023</text>
+    <text x="697" y="460">2024</text>
+  </g>
+  <path d="M177 270L437 213L697 118" fill="none" stroke="#2E5A44" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#2E5A44">
+    <circle cx="177" cy="270" r="7.5"/>
+    <circle cx="437" cy="213" r="7.5"/>
+    <circle cx="697" cy="118" r="7.5"/>
+  </g>
+  <g fill="#2B3A42" font-family="sans-serif" font-size="22" font-weight="700" text-anchor="middle">
+    <text x="177" y="249">38</text>
+    <text x="437" y="192">41</text>
+    <text x="697" y="97">46</text>
+  </g>
+</svg>

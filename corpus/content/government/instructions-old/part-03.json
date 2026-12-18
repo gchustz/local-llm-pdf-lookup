@@ -1,0 +1,339 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4. Notes on Individual Boxes",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The notes in this section govern the completion of every numbered box appearing on Form IR-3 and Form IR-3S for the 2025 tax year. The taxpayer shall complete all entries legibly in permanent black ink or clear typescript. Monetary amounts shall be rounded down to the nearest whole currency unit, omitting fractional subdivisions, save where an accompanying schedule directs otherwise. Where a numbered box applies to the return filed but no sum or item arises in the 2025 tax year, the taxpayer shall enter the numeral 0 rather than a dash or verbal notation, unless the note for that box directs that it be left blank. Entries must follow the sequence printed on the return; where space is insufficient, the taxpayer shall attach a signed continuation sheet bearing the taxpayer's name, registration number and relevant box reference.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Form IR-3 contains all twenty-two numbered boxes described below. Form IR-3S omits certain boxes reserved for full accounts, overseas receipts, property schedules and capital depreciation; omitted numbers are not renumbered on Form IR-3S, so that each retained box bears the identical number across both forms. A taxpayer who finds that an item of income, relief or adjustment requires completion of a box omitted from Form IR-3S is ineligible for the simplified return and shall submit Form IR-3 in accordance with Section 2 (Selection of Form).",
+   "title": "Applicability to Forms IR-3 and IR-3S",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.1 Identification, Domicile and Accounting Basis (Boxes 1 to 4)",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Box 1 — Taxpayer Registration Number (Forms IR-3 and IR-3S): The taxpayer shall transcribe in full the registration number assigned by the Revenue Office of Vessmark, including any alphabetical prefix and check digit exactly as printed on the notice of registration or prior assessment. A taxpayer who has lodged an application for registration prior to the statutory filing date set out in Section 3 (Dates and Penalties) but has not yet received an allocation notice shall write PENDING in Box 1 and annex the stamped application counterfoil. An executor or administrator completing a return for a deceased estate shall enter the deceased's registration number followed by the oblique stroke and letter E.",
+    "Box 2 — Legal Name and Trading Style (Forms IR-3 and IR-3S): The taxpayer shall state the surname first in block capitals, followed by all given names as recorded in the civil register. Where the taxpayer carries on a trade, craft or stall under a registered commercial style, the trading name shall be entered on the second line preceded by the abbreviation t/a. Any change of surname or legal designation occurring during the 2025 tax year shall be evidenced by an attested copy of the relevant marriage certificate, deed or court order attached to the return, unless notification has already been acknowledged in writing by the Revenue Office.",
+    "Box 3 — Residence Status, Municipal Ward and Address of Record (Forms IR-3 and IR-3S): The taxpayer shall enter the permanent residential address within Vessmark together with the municipal ward code appearing on the local valuation roll. A post-office box or care-of designation is not accepted as a residential address, although a separate postal address for notices may be nominated under Section 6 (Correspondence and Enquiries). A taxpayer domiciled or ordinarily resident outside Vessmark who derives Vessmark-source income chargeable to tax shall state the foreign residential address in full and enter NR in the ward cell. Where the taxpayer moved residence during 2025, the address occupied at the close of the tax year shall be entered.",
+    "Box 4 — Accounting Basis and Period Covered (Forms IR-3 and IR-3S): The taxpayer shall indicate the basis upon which business and professional figures are compiled by entering C for the cash basis or A for the accruals basis. Taxpayers submitting Form IR-3S shall adopt the cash basis unless prior written dispensation from an Assessment Officer is attached. Where the return covers the full 2025 tax year, the period-date cells shall remain blank. Where a trade commenced or permanently ceased within the 2025 tax year, or where a taxpayer died or departed Vessmark permanently, the exact commencing and closing dates of the chargeable period shall be inserted in Box 4 and a short explanatory statement annexed."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.2 Emoluments, Benefits and Pensions (Boxes 5 to 8)",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Box 5 — Gross Salaried Emoluments and Wages (Forms IR-3 and IR-3S): The taxpayer shall enter the aggregate gross remuneration derived from all offices and employments exercised in Vessmark during the 2025 tax year, including basic salary, hourly wages, overtime pay, retainers, directors' fees, commissions and taxable gratuities. Figures shall be entered strictly gross, prior to deductions for withholding tax, superannuation contributions or union levies, and shall reconcile with the Employer's Annual Wage Certificate annexed to the return. Where the taxpayer held two or more employments during 2025, the combined total shall be entered in Box 5 and an itemised list of employers, dates and gross amounts attached.",
+    "Box 6 — Benefits in Kind and Non-Cash Perquisites (Forms IR-3 and IR-3S): The taxpayer shall declare the taxable cash equivalent of non-monetary advantages provided by reason of employment, including living quarters, board, domestic fuel, employer-supplied vehicles available for private journeys, and goods furnished below market cost. Valuation shall conform to the official scale published by the Revenue Office for the 2025 tax year. Where the employer has certified a valuation on the Employer's Annual Wage Certificate, the taxpayer shall enter that certified figure in Box 6; any taxpayer contesting the employer's valuation shall nonetheless enter the certified sum and lodge a reasoned objection on an attached schedule.",
+    "Box 7 — Statutory Pensions, Annuities and Stipends (Forms IR-3 and IR-3S): The taxpayer shall report the gross total of public retirement pensions, municipal superannuation payments, private life annuities, ecclesiastical stipends and widow's or widower's pensions payable in respect of the 2025 tax year. Infirmity or war-injury allowances declared exempt by statute shall be excluded from Box 7 and need not be reported elsewhere on the return. Periodic instalments received from an approved provident fund are taxable in Box 7, whereas taxable lump-sum commutations of pension rights shall be excluded from Box 7 and reported under Box 13 on Form IR-3.",
+    "Box 8 — Foreign Emoluments and Overseas Pensions (Form IR-3 only): A taxpayer resident in Vessmark shall enter the gross domestic-currency equivalent of salaries, directors' fees, pensions and professional stipends earned outside Vessmark or remitted from abroad during the 2025 tax year. Foreign sums shall be converted at the Revenue Office middle exchange rate published for the date of receipt, or at the published annual average rate where receipts occurred in regular monthly instalments. No deduction shall be made in Box 8 for foreign income tax withheld abroad; any claim for double-taxation relief in respect of irrecoverable foreign tax shall be computed on the relief schedule and carried to Box 20."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.3 Trading, Property, Investment and Sundry Receipts (Boxes 9 to 13)",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Box 9 — Gross Trading Turnover and Professional Receipts (Forms IR-3 and IR-3S): The taxpayer shall enter the gross receipts derived from every trade, craft, market stall, retail shop, agency, consultancy or independent profession conducted in Vessmark during the 2025 tax year, without deduction for purchases, stock, wages, rent or operating outlays. Eligibility to use Form IR-3S is governed by whether gross receipts in Box 9 remain within the simplified threshold prescribed in Section 2 (Selection of Form) and satisfy all non-monetary conditions therein. Goods taken by the taxpayer or the taxpayer's household from business stock for personal consumption shall be brought into Box 9 at their normal selling price or, where permissible by trade custom, at documented cost.",
+    "Box 10 — Cost of Goods Sold and Stock Adjustment (Form IR-3 only): A taxpayer engaged in merchandising, manufacture or craft production shall enter the net cost of goods sold during the accounting period, computed as opening stock-in-trade plus direct purchases of merchandise, raw materials and inward carriage, less closing stock-in-trade. Stock shall be valued consistently at the lower of historical cost or net realisable value; any change in valuation method from the preceding tax year requires written disclosure on the trading schedule. Service professions holding no trading stock shall enter 0 in Box 10. This box does not appear on Form IR-3S, where eligible direct outlays are governed by Section 5 (Expenses).",
+    "Box 11 — Net Rental Income from Immovable Property (Form IR-3 only): The taxpayer shall enter the net surplus from letting land, dwellings, workshops, warehouses, storage yards, grazing rights or ground leases situated in Vessmark. Gross rents receivable, including non-refundable tenancy premiums treated as revenue, shall be set out on the Property Income Schedule, from which only verified outlays for routine repairs, building insurance, local property rates and collection agency fees may be deducted. Capital improvements and structural enlargements are disallowed. Where property expenses exceed gross rents, the taxpayer shall enter 0 in Box 11 and record the excess property deficiency on the schedule for carry-forward against future property income only.",
+    "Box 12 — Interest, Dividends and Cooperative Distributions (Forms IR-3 and IR-3S): The taxpayer shall enter the gross sum of interest credited or paid on bank accounts, savings certificates, municipal debentures, private loans and promissory notes, together with cash dividends and patronage distributions declared by companies or cooperatives registered in Vessmark. Interest accrued on tax-exempt savings instruments designated by statute shall be omitted. Where a paying bank, company or municipal treasurer deducted tax at source prior to payment, the taxpayer shall enter the full gross sum before deduction in Box 12 and include the corresponding tax withheld within Box 21, attaching the counterfoil or interest voucher issued by the payer.",
+    "Box 13 — Royalties, Occasional Gains and Sundry Taxable Receipts (Form IR-3 only): The taxpayer shall enter all taxable revenue receipts arising in the 2025 tax year not specifically allocated to Boxes 5 through 12, including copyright and patent royalties, timber-felling proceeds from commercial woodlands, underwriting commissions, taxable lump-sum pension commutations, and prizes or honoraria connected with the taxpayer's vocation. Casual wagers and private gifts unrelated to any office or trade are not chargeable and shall be excluded. Every figure entered in Box 13 shall be supported by a concise narrative stating the payer's name, date of receipt and nature of the income on an attached continuation sheet."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Where income in Boxes 9, 11 or 12 derives from property or a business held jointly with another person, each co-owner shall declare only their proportionate legal share and note the names and registration numbers of all co-owners on an attached sheet. Barter exchanges and payments settled in goods or services rather than coin or bank draft shall be brought into account at open-market value as at the date title passed or service was rendered.",
+   "title": "Joint Holdings and Valuation of Non-Monetary Receipts",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.4 Public Subventions, Recoveries and Municipal Adjustments (Boxes 14 to 17)",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "box17-codes-2025"
+   ],
+   "items": [
+    "Box 14 — Agricultural, Trade and Guild Subventions (Form IR-3 only): The taxpayer shall declare the gross amount of any revenue grant, operating subsidy, harvest-relief subvention or trade-guild stipend paid from central or municipal funds to supplement trading receipts or defray current operating expenditure during the 2025 tax year. Grants awarded strictly for the acquisition or construction of fixed plant, permanent buildings or land drainage works are of a capital nature and shall be excluded from Box 14; instead, such capital grants shall be deducted from the qualifying expenditure base before computing capital allowances under Box 19.",
+    "Box 15 — Balancing Charges and Prior-Year Recoveries (Form IR-3 only): The taxpayer shall report any sum recovered during 2025 in respect of a trade debt written off and allowed as a deduction in an earlier assessment year, together with insurance indemnities received for loss of trading stock or interruption of business profits. Where a depreciated business asset is sold, scrapped or withdrawn from trade for proceeds exceeding its written-down value on the Asset Register Schedule, the resulting balancing charge (not exceeding the aggregate allowances previously granted) shall likewise be entered in Box 15, citing the assessment year in which the allowance was claimed.",
+    "Box 16 — Municipal Rebates, Stall-Fee Refunds and Civic Credits (Forms IR-3 and IR-3S): The taxpayer shall enter the gross monetary amount of any refund, remission or rebate paid or credited by a municipal authority of Vessmark during the 2025 tax year in respect of charges previously claimed as business expenses or permit outlays, including any refund of municipal market stall fees. Where a rebate was applied by the municipality as a direct credit against another municipal charge rather than paid by cheque, the full credited value shall nonetheless be entered in Box 16. Where no municipal refund or rebate occurred in 2025, the taxpayer shall enter 0.",
+    "Box 17 — Municipal Adjustment Code (Forms IR-3 and IR-3S): For the 2025 tax year, Box 17 permits only two single-letter codes: R, where the taxpayer received a refund of municipal stall fees during the year, and N, where none applies. The taxpayer shall enter either R or N in the single-character box; no other letter, numeral or blank space is valid in Box 17 for 2025, and any return bearing an unauthorised entry or omission shall be set aside as defective pending rectification. Where code R is entered, the gross refunded amount must appear in Box 16 and the Municipal Treasurer's refund advice shall be preserved for inspection."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.5 Expenses, Allowances, Credits and Permit Fees (Boxes 18 to 22)",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Box 18 — Allowable Trading Expenses and Vehicle Claims (Forms IR-3 and IR-3S): The taxpayer shall enter the total revenue expenditure wholly and exclusively laid out for the purposes of the trade or profession declared in Box 9, subject to the exclusions, apportionment rules and statutory vehicle rate prescribed in Section 5 (Expenses). A taxpayer filing Form IR-3 shall transcribe the reconciled expense sub-total from the Schedule of Trading Receipts and Expenses, excluding cost of goods sold (Box 10), capital allowances (Box 19) and statutory permit fees (Box 22). A taxpayer filing Form IR-3S shall enter the single allowable expense total permitted under Section 5, without duplicating any permit fee claimed separately in Box 22.",
+    "Box 19 — Capital Allowances and Asset Depreciation (Form IR-3 only): The taxpayer may claim the annual wear-and-tear allowance on qualifying workshop machinery, trade implements, commercial fixtures and business vehicles owned by the taxpayer and in active business use at the close of the 2025 tax year. Claims shall be substantiated by an Asset Register Schedule stating for each asset its description, date of acquisition, qualifying cost net of capital grants, opening written-down value, statutory rate class and closing written-down value. Where an asset serves both business and private purposes, the allowance shall be restricted strictly to the verified business proportion. Private dwellings and land do not qualify for Box 19.",
+    "Box 20 — Statutory Personal Reliefs, Losses Brought Forward and Foreign Tax Credits (Form IR-3 only): The taxpayer shall enter the combined total of allowable personal and dependant reliefs, verified trading losses brought forward from prior assessment years within the statutory carry-forward period, approved charitable payments made under registered covenant, and treaty or unilateral relief for foreign tax actually suffered on Box 8 income. Each element shall be broken down on the Reliefs Schedule and supported by official certificates or prior loss-determination notices. No dependant relief may be claimed concurrently by two taxpayers in respect of the same individual, nor may a loss from one trade be claimed without first offsetting any balancing charge in Box 15.",
+    "Box 21 — Tax Deducted at Source and Provisional Instalments Paid (Forms IR-3 and IR-3S): The taxpayer shall enter the sum of all income tax withheld at source during the 2025 tax year from Box 5 emoluments (as certified on the Employer's Annual Wage Certificate) and from Box 12 interest or dividends, added to any provisional tax instalments remitted directly to the Collector of Revenue on account of the 2025 assessment. Sums paid in settlement of arrears for earlier tax years, statutory late-filing penalties or interest charges assessed under Section 3 (Dates and Penalties) are strictly excluded from Box 21. Official numbered receipts or bank remittance counterfoils must be retained for verification.",
+    "Box 22 — Permit Fees (Forms IR-3 and IR-3S): The taxpayer shall enter the aggregate amount of statutory permit fees actually paid or incurred during the 2025 tax year to central or municipal authorities of Vessmark as a legal prerequisite to conducting the taxpayer's trade, craft, market pitch or licensed occupation. Qualifying entries include annual market-trading permits, hawker's and pedlar's licences, workshop occupancy permits, municipal sanitary inspection permits, weights-and-measures verification certificates and regulated commercial signage permits. Voluntary guild dues, private trade-association subscriptions, late-renewal fines, administrative penalties and capital premiums paid to acquire a permanent or transferable franchise are excluded from Box 22. A cash-basis taxpayer shall enter the fee in the year of payment, whereas an accruals-basis taxpayer shall apportion any permit spanning two tax years on a daily basis. Any subsequent municipal stall-fee refund shall not be netted against Box 22, but shall be reported separately in Boxes 16 and 17."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Where a taxpayer filing on the accruals basis apportions an annual permit fee under Box 22 across two tax years, the calculation of qualifying days within the 2025 tax year shall be shown on a continuation sheet annexed to the return, and the unexpired portion carried forward to the following assessment.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "4.6 Box Applicability Summary and Pre-Submission Verification",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Before signing the statutory declaration at the foot of Form IR-3 or Form IR-3S, the taxpayer shall verify that every box applicable to the chosen form contains either a whole-unit figure, a required code or the numeral 0, and that no item has been entered simultaneously in Boxes 10, 18 and 22. All schedules, wage certificates and continuation sheets referenced in Boxes 1 through 22 shall be fastened securely behind the return in numerical order of box reference. Table 4.1 summarises the applicability of each numbered box across both forms and identifies the primary supporting documentation required.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Box",
+     "Box Title",
+     "Form IR-3",
+     "Form IR-3S",
+     "Primary Supporting Record"
+    ],
+    [
+     "1",
+     "Taxpayer Registration Number",
+     "Required",
+     "Required",
+     "Registration notice or counterfoil"
+    ],
+    [
+     "2",
+     "Legal Name and Trading Style",
+     "Required",
+     "Required",
+     "Name-change deed (if applicable)"
+    ],
+    [
+     "3",
+     "Residence Status, Ward and Address",
+     "Required",
+     "Required",
+     "Municipal valuation notice"
+    ],
+    [
+     "4",
+     "Accounting Basis and Period Covered",
+     "Required",
+     "Required",
+     "Dispensation or cessation note"
+    ],
+    [
+     "5",
+     "Gross Salaried Emoluments and Wages",
+     "Required",
+     "Required",
+     "Employer's Annual Wage Certificate"
+    ],
+    [
+     "6",
+     "Benefits in Kind and Perquisites",
+     "Required",
+     "Required",
+     "Wage Certificate valuation or objection"
+    ],
+    [
+     "7",
+     "Statutory Pensions, Annuities and Stipends",
+     "Required",
+     "Required",
+     "Payer's annual pension statement"
+    ],
+    [
+     "8",
+     "Foreign Emoluments and Overseas Pensions",
+     "Required",
+     "Omitted",
+     "Foreign pay and exchange schedule"
+    ],
+    [
+     "9",
+     "Gross Trading Turnover and Professional Receipts",
+     "Required",
+     "Required",
+     "Trading receipts summary or cash book"
+    ],
+    [
+     "10",
+     "Cost of Goods Sold and Stock Adjustment",
+     "Required",
+     "Omitted",
+     "Stock valuation and purchase schedule"
+    ],
+    [
+     "11",
+     "Net Rental Income from Immovable Property",
+     "Required",
+     "Omitted",
+     "Property Income Schedule"
+    ],
+    [
+     "12",
+     "Interest, Dividends and Distributions",
+     "Required",
+     "Required",
+     "Bank interest and dividend vouchers"
+    ],
+    [
+     "13",
+     "Royalties, Occasional Gains and Sundry Receipts",
+     "Required",
+     "Omitted",
+     "Continuation sheet with source details"
+    ],
+    [
+     "14",
+     "Agricultural, Trade and Guild Subventions",
+     "Required",
+     "Omitted",
+     "Grant award letters"
+    ],
+    [
+     "15",
+     "Balancing Charges and Prior-Year Recoveries",
+     "Required",
+     "Omitted",
+     "Prior assessment and disposal schedule"
+    ],
+    [
+     "16",
+     "Municipal Rebates, Stall-Fee Refunds and Credits",
+     "Required",
+     "Required",
+     "Municipal Treasurer's refund advice"
+    ],
+    [
+     "17",
+     "Municipal Adjustment Code",
+     "Required",
+     "Required",
+     "Municipal refund voucher (if applicable)"
+    ],
+    [
+     "18",
+     "Allowable Trading Expenses and Vehicle Claims",
+     "Required",
+     "Required",
+     "Trading Expense Schedule (IR-3 only)"
+    ],
+    [
+     "19",
+     "Capital Allowances and Asset Depreciation",
+     "Required",
+     "Omitted",
+     "Asset Register Schedule"
+    ],
+    [
+     "20",
+     "Statutory Personal Reliefs, Losses and Credits",
+     "Required",
+     "Omitted",
+     "Reliefs Schedule and loss notices"
+    ],
+    [
+     "21",
+     "Tax Deducted at Source and Provisional Instalments",
+     "Required",
+     "Required",
+     "Wage certificates and tax receipts"
+    ],
+    [
+     "22",
+     "Permit Fees",
+     "Required",
+     "Required",
+     "Official numbered permit receipts"
+    ]
+   ],
+   "text": "Note: Boxes marked Omitted do not appear on Form IR-3S. Where a taxpayer has an entry pertaining to any box marked Omitted, Form IR-3 must be filed. All primary supporting records not required to be annexed to the return shall be preserved by the taxpayer for the statutory retention period and produced promptly upon written demand by an Assessment Officer.",
+   "title": "Table 4.1: Applicability of Numbered Boxes on Forms IR-3 and IR-3S (Tax Year 2025)",
+   "type": "table"
+  }
+ ]
+}

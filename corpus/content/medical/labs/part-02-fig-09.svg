@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 590" width="800" height="590">
+<rect width="800" height="590" fill="#fff"/>
+<g font-family="sans-serif" fill="#171717">
+<rect x="108" y="332" width="648" height="112" fill="#e1e1e1"/>
+<path d="M108 332H756 M108 444H756" fill="none" stroke="#aaa" stroke-width="1.2"/>
+<g fill="none" stroke="#d5d5d5" stroke-width="1">
+<path d="M108 52H756 M108 108H756 M108 164H756 M108 220H756 M108 276H756"/>
+</g>
+<g fill="none" stroke="#555" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="1.5 5">
+<path d="M108 102.4H216V500"/>
+</g>
+<g fill="none" stroke="#171717" stroke-width="2.4" stroke-linecap="square">
+<path d="M108 52V500H756"/>
+<path d="M108 500V509 M216 500V509 M324 500V509 M432 500V509 M540 500V509 M648 500V509 M756 500V509"/>
+<path d="M99 500H108 M99 444H108 M99 388H108 M99 332H108 M99 276H108 M99 220H108 M99 164H108 M99 108H108 M99 52H108"/>
+</g>
+<g font-size="18" text-anchor="middle">
+<text x="108" y="533">0</text>
+<text x="216" y="533">2</text>
+<text x="324" y="533">4</text>
+<text x="432" y="533">6</text>
+<text x="540" y="533">8</text>
+<text x="648" y="533">10</text>
+<text x="756" y="533">12</text>
+</g>
+<g font-size="18" text-anchor="end">
+<text x="88" y="506">0</text>
+<text x="88" y="450">2</text>
+<text x="88" y="394">4</text>
+<text x="88" y="338">6</text>
+<text x="88" y="282">8</text>
+<text x="88" y="226">10</text>
+<text x="88" y="170">12</text>
+</g>
+<g font-size="21" font-weight="500" text-anchor="middle">
+<text x="432" y="570">Time after dose (h)</text>
+<text transform="translate(34 276) rotate(-90)">QZP concentration (mg/L)</text>
+</g>
+<text x="129" y="400" font-size="18" font-weight="500">Target trough range 2.0 - 6.0 mg/L</text>
+<path d="M108 281.6 C126 251 143 189 162 155.6 C180 123.8 197 102.4 216 102.4 C237 102.4 251 119.2 270 136 C289 152.8 305 170.1 324 186.4 C359 216.4 395 241.5 432 264.8 C468 287.5 503 306.2 540 323.6 C576 340.5 612 356.8 648 371.2 C684 385.6 720 398.5 756 410.4" fill="none" stroke="#151515" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#fff" stroke="#151515" stroke-width="2.7">
+<circle cx="108" cy="281.6" r="5.2"/>
+<circle cx="162" cy="155.6" r="5.2"/>
+<circle cx="270" cy="136" r="5.2"/>
+<circle cx="324" cy="186.4" r="5.2"/>
+<circle cx="432" cy="264.8" r="5.2"/>
+<circle cx="540" cy="323.6" r="5.2"/>
+<circle cx="648" cy="371.2" r="5.2"/>
+<circle cx="756" cy="410.4" r="5.2"/>
+</g>
+<path d="M221 97L249 70H273" fill="none" stroke="#222" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="216" cy="102.4" r="7.8" fill="#101010"/>
+<text x="283" y="76" font-size="20" font-weight="bold">Peak 14.2 mg/L at 2 h</text>
+</g>
+</svg>

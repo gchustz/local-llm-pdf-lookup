@@ -1,0 +1,459 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Price List and Ordering",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "All pieces in the Hollin & Daughters Spring Collection are made to order at our workshop in Little Brampton, Herefordshire, from kiln-dried English oak, ash, elm and tulipwood. Prices below are stated in pounds sterling and include UK VAT at the current rate. Timber boards are matched in batches for each order; natural variations in grain, colour and medullary ray are inherent to solid wood. Hand-finished timber and paint sample blocks are available on request before ordering. Dimensions are overall width, depth and height to the nearest centimetre.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Chairs, Stools and Benches",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "cat-price-wren-side",
+    "cat-price-wren-dining"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Code",
+     "Model",
+     "Timber and Finish",
+     "Dimensions (W × D × H)",
+     "Lead Time",
+     "Price (inc. VAT)"
+    ],
+    [
+     "HD-101",
+     "Wren Side Chair",
+     "Oiled English ash or oak; shaped solid saddle seat",
+     "45 × 46 × 84 cm",
+     "4–5 weeks",
+     "£240"
+    ],
+    [
+     "HD-102",
+     "Wren Dining Chair",
+     "Oiled English ash or oak; taller spindle back, solid saddle seat",
+     "46 × 48 × 89 cm",
+     "4–5 weeks",
+     "£255"
+    ],
+    [
+     "HD-103",
+     "Wren Carver Chair",
+     "Oiled English ash or oak; steam-bent hoop arm",
+     "56 × 50 × 89 cm",
+     "5–6 weeks",
+     "£345"
+    ],
+    [
+     "HD-104",
+     "Meadow Spindle Chair",
+     "Painted tulipwood frame, waxed elm seat",
+     "44 × 45 × 86 cm",
+     "4–5 weeks",
+     "£230"
+    ],
+    [
+     "HD-105",
+     "Meadow Carver Chair",
+     "Painted tulipwood frame, waxed elm seat and scrolled arms",
+     "55 × 49 × 86 cm",
+     "5–6 weeks",
+     "£315"
+    ],
+    [
+     "HD-106",
+     "Alder Splat-Back Chair",
+     "Smoked English oak; woven rush drop-in seat",
+     "47 × 47 × 91 cm",
+     "5–6 weeks",
+     "£290"
+    ],
+    [
+     "HD-107",
+     "Pippin Low Kitchen Stool",
+     "Oiled ash with turned wedged legs and oak stretcher",
+     "36 × 36 × 46 cm",
+     "3–4 weeks",
+     "£135"
+    ],
+    [
+     "HD-108",
+     "Pippin Counter Stool",
+     "Oiled ash with turned wedged legs and brass kick plate",
+     "38 × 38 × 66 cm",
+     "3–4 weeks",
+     "£185"
+    ],
+    [
+     "HD-109",
+     "Bramley Bench (Small)",
+     "Oiled English oak; through-wedged tenons, seats two",
+     "130 × 36 × 45 cm",
+     "4–5 weeks",
+     "£360"
+    ],
+    [
+     "HD-110",
+     "Bramley Bench (Large)",
+     "Oiled English oak; through-wedged tenons, seats three",
+     "175 × 36 × 45 cm",
+     "4–5 weeks",
+     "£440"
+    ],
+    [
+     "HD-111",
+     "Osier Fireside Chair",
+     "Waxed English elm; slatted reclining back and loose wool cushion",
+     "64 × 74 × 92 cm",
+     "6–7 weeks",
+     "£690"
+    ]
+   ],
+   "text": "Note: Tie-on wool seat pads for the Wren and Meadow dining ranges are supplied separately at £38 each in oatmeal, slate or moss herringbone. Standard painted pieces are offered in six house colours at no extra charge; bespoke paint shades incur a £45 colour-matching fee per order.",
+   "title": "Seating Price List — Spring Collection",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Tables and Storage",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Code",
+     "Model",
+     "Timber and Finish",
+     "Dimensions (W × D × H)",
+     "Lead Time",
+     "Price (inc. VAT)"
+    ],
+    [
+     "HD-201",
+     "Bramley Trestle Table (Six-Seat)",
+     "Oiled English oak; pegged stretcher and chamfered plank top",
+     "180 × 90 × 75 cm",
+     "6–8 weeks",
+     "£1,480"
+    ],
+    [
+     "HD-202",
+     "Bramley Trestle Table (Eight-Seat)",
+     "Oiled English oak; pegged stretcher and chamfered plank top",
+     "220 × 95 × 75 cm",
+     "7–9 weeks",
+     "£1,790"
+    ],
+    [
+     "HD-203",
+     "Bramley Extension Leaves (Pair)",
+     "Matched English oak breadboard-end leaves with iron brackets",
+     "45 × 90 × 3 cm",
+     "6–8 weeks",
+     "£390"
+    ],
+    [
+     "HD-204",
+     "Larkspur Round Kitchen Table",
+     "Painted tulipwood base with oiled ash plank top",
+     "125 × 125 × 75 cm",
+     "6–7 weeks",
+     "£1,120"
+    ],
+    [
+     "HD-205",
+     "Rowan Refectory Table",
+     "Waxed English elm; tapered turned legs and apron drawer",
+     "200 × 92 × 75 cm",
+     "7–9 weeks",
+     "£1,950"
+    ],
+    [
+     "HD-206",
+     "Rowan Hall Console",
+     "Waxed English elm; two dovetailed drawers and pot board",
+     "125 × 38 × 78 cm",
+     "5–6 weeks",
+     "£780"
+    ],
+    [
+     "HD-207",
+     "Finch Lamp Table",
+     "Oiled English ash; square top with pegged lower shelf",
+     "48 × 48 × 58 cm",
+     "4–5 weeks",
+     "£310"
+    ],
+    [
+     "HD-301",
+     "Hawthorne Three-Door Sideboard",
+     "Oiled oak top, painted tulipwood carcass, adjustable shelves",
+     "165 × 48 × 84 cm",
+     "8–10 weeks",
+     "£1,640"
+    ],
+    [
+     "HD-302",
+     "Hawthorne Glazed Dresser",
+     "Oiled oak worktop, glazed plate rack, two drawers and cupboard base",
+     "150 × 48 × 205 cm",
+     "9–11 weeks",
+     "£2,380"
+    ],
+    [
+     "HD-303",
+     "Willow Larder Cupboard",
+     "Painted tulipwood; oak spice racks, cold shelf and double doors",
+     "115 × 56 × 198 cm",
+     "9–11 weeks",
+     "£2,150"
+    ],
+    [
+     "HD-304",
+     "Meadow Blanket Chest",
+     "Oiled English elm; panelled front, brass stays and candle box",
+     "112 × 48 × 54 cm",
+     "6–7 weeks",
+     "£720"
+    ],
+    [
+     "HD-305",
+     "Alder Tall Bookcase",
+     "Smoked English oak; five adjustable shelves and plinth base",
+     "95 × 32 × 196 cm",
+     "7–8 weeks",
+     "£1,240"
+    ]
+   ],
+   "text": "Note: Custom table lengths within 20 cm of standard sizes are quoted on request. Extension leaves should be ordered alongside the parent table so timber can be cut from the same boule. Tall dressers, larders and bookcases include concealed brass wall-restraint brackets.",
+   "title": "Tables, Dressers and Storage Price List — Spring Collection",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Ordering, Payment and Delivery",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "cat-delivery-old"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Subject",
+     "Standard Terms"
+    ],
+    [
+     "Placing an order",
+     "Orders are accepted by telephone, by email to orders@hollinanddaughters.co.uk, or in person at our Little Brampton workshop. Each order is confirmed with a written Order Acknowledgement stating models, dimensions, timber and paint finishes, estimated completion week and total price."
+    ],
+    [
+     "Deposit and balance",
+     "A 40 per cent deposit is payable on approval of the Order Acknowledgement before timber is allocated. The remaining 60 per cent balance is due seven days prior to dispatch or upon collection from the workshop."
+    ],
+    [
+     "Payment methods",
+     "We accept BACS bank transfer, UK debit and credit cards, and cleared sterling cheques payable to Hollin & Daughters Furniture Ltd. Trade terms are available to interior designers and architects on written application."
+    ],
+    [
+     "Standard delivery",
+     "Standard mainland UK delivery is charged at £35 per order. Furniture travels blanket-wrapped with our specialist two-person furniture carrier to a ground-floor room of your choice, with protective wraps removed on delivery."
+    ],
+    [
+     "Access and remote areas",
+     "Deliveries to the Scottish Highlands, Northern Ireland and offshore islands are quoted individually by postcode. Please advise us at the time of ordering of narrow lanes, steep stairs, tight turns or parking restrictions so appropriate transport can be scheduled."
+    ],
+    [
+     "Workshop collection",
+     "Completed orders may be collected free of charge from Mill Yard, Little Brampton, Monday to Friday between 9.00 am and 4.30 pm, or on Saturday mornings by appointment. Workshop staff assist with loading."
+    ],
+    [
+     "Lead times and combined orders",
+     "Lead times run from receipt of deposit and finish confirmation. Where an order combines chairs and larger tables or cabinetry, all pieces are normally dispatched together on completion; earlier part-delivery can be arranged at an additional carrier charge."
+    ],
+    [
+     "Cancellations and guarantee",
+     "Specification changes are accepted free of charge until cutting begins; cancellations after timber has been cut are subject to incurred material and labour costs. Inspect all goods on delivery and report transit marks within 48 hours. Structural joinery carries a ten-year domestic workmanship guarantee."
+    ]
+   ],
+   "text": "Quotations remain valid for 30 days from issue. Full statutory consumer rights apply alongside our workshop terms.",
+   "title": "Ordering Terms, Payment Schedule and Delivery Information",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Hollin & Daughters Furniture Ltd, Mill Yard, Little Brampton, Herefordshire. Registered in England and Wales. Showroom visits Tuesday to Saturday by appointment; please telephone ahead to confirm bench availability.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Errata Insert and Care Notes",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "This loose sheet was printed after the Spring Collection catalogue returned from the bindery and was prepared for posting. It records late amendments to our pricing and delivery terms that supersede the corresponding entries in the Price List and Ordering section, followed by practical notes on caring for your furniture at home.",
+   "title": "Late Printing Insert — Please Read Before Ordering",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A Word of Apology from the Workshop",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Dear reader, please accept my sincere apologies for tucking a loose correction slip into the back of a newly printed catalogue. We sent the Spring Collection to our local printers early in the winter so that copies would land on doormats as the days began to lengthen, and the ink was scarcely dry before unexpected supplier notices reached my desk. Rather than hold back the whole mailing for a reprint or leave you to learn of a change only when you telephone the workshop, we preferred to be open and straightforward with you from the outset. Every other piece, timber grade and listed detail in the collection stands exactly as printed.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "cat-errata-wren-dining"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "The first revision affects the taller of our pair of spindle-backed Wren chairs. Our timber yard has raised the cost of the long, straight-grained ash and oak lengths we rely upon for steam-bent back rails, and we are unwilling to drop down to knotty stock in order to hold the earlier figure. Reluctantly, therefore, the Wren Dining Chair rises to £275 from 1 March 2024. Orders confirmed before that date remain honoured at the earlier printed price, and our compact Wren Side Chair is unaffected by this change.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "cat-delivery-new"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "The second revision concerns carriage. We continue to work with the same careful, family-run furniture carrier who transports every piece wrapped in wool blankets rather than through ordinary parcel networks, and their revised spring schedule has prompted us to adjust how we charge for delivery. Replacing the earlier delivery charge printed in the ordering table, delivery becomes a flat £40, and is free on orders over £600. We hope that customers ordering a dining table, dresser or full set of chairs will find this threshold welcome while keeping transport fair for individual pieces.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "If either amendment affects an order you have been considering, please ring the workshop or write to us and we will gladly talk things through with you. As always, we confirm every price and carriage line in writing before asking for a deposit. Thank you for your patience and goodwill toward our small workshop. — Bethany Hollin",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Caring for Solid Timber Furniture",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Every piece that leaves our benches is built from solid English hardwood and finished by hand in breathable natural oils, beeswax balms or traditional matte paints. Unlike veneered or lacquered board, solid wood continues to breathe gently with the turning of the seasons, mellowing in tone as daylight softens the grain. Looking after it asks for no special skill or costly preparations—only a little ordinary care and a feel for how honest timber lives in a home.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Positioning and Everyday Use",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Keep tables, chairs and cupboards clear of the direct blast of radiators, open hearths and wood-burning stoves, where fierce dry heat draws moisture unevenly from the planks and encourages fine surface checks. Prolonged glare from unshaded south-facing glass also lightens oak and elm faster on the sunlit side, so moving runners or ornaments from time to time helps the patina deepen evenly. Place cork or felt mats beneath hot serving dishes, rough earthenware and damp flower vases. When shifting furniture across a room, always lift cleanly by the rails or underframe rather than dragging legs across flagstones or boards, which puts needless strain on glued mortise-and-tenon joints.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Cleaning and Routine Refreshing",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Daily dusting: Wipe surfaces gently with a soft, dry, lint-free cotton cloth, following the direction of the grain so fine household dust does not dull the finish.",
+    "Clearing spills: Blot wine, tea, coffee, citrus juice or cooking oil promptly with a clean cloth before liquid works into the open pores of oak or ash, then wipe with a barely dampened cloth and buff dry straight away.",
+    "Products to avoid: Keep silicone spray polishes, bleach, ammonia, furniture wipes and abrasive pads away from solid timber; they cloud natural oil finishes and leave a dull film that holds grit.",
+    "Oiled tops and seats: Whenever a tabletop or saddle seat begins to look pale or feel dry to the touch, work in a sparing coat of pure furniture oil with a clean rag, allow it to soak in, and wipe away every trace of surplus oil cleanly.",
+    "Waxed and painted frames: Buff waxed rails occasionally with a thin smear of beeswax balm for a quiet satin sheen; wipe painted carcasses with mild soap flakes in tepid water and dry thoroughly afterwards.",
+    "Woven rush seats: Brush lightly along the weave with a soft dry bristle brush rather than wetting the natural fibres."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Seasonal Movement and Workshop Help",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Solid timber swells almost imperceptibly in damp winter air and settles back during dry summer spells. That quiet movement is a hallmark of genuine plank joinery, and we fasten our tabletops with slotted hardwood buttons so boards can shift freely without splitting. Drawers may run slightly more snugly in wet weather and ease again when the house warms. Should a piece ever pick up a stubborn water ring, a deeper dent or an accidental chip to painted moulding, send us a clear photograph and our bench team will gladly advise on simple home care or post out a matching pot of wax or paint.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Wipe spills promptly, avoid silicone sprays and fierce direct heat, lift furniture cleanly rather than dragging it across hard floors, and refresh oiled tabletops sparingly whenever the wood begins to look dry. Treated kindly, solid English timber grows richer in character with every passing season.",
+   "title": "Bench Reminder — Simple Habits",
+   "type": "aside"
+  }
+ ]
+}

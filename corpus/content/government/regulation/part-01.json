@@ -1,0 +1,258 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Part 1 – Preliminary",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1. Citation and commencement",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(1) This Regulation may be cited as the Small Traders (Registration and Simplified Accounting) Regulation 2026.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(2) This Regulation comes into operation on 1 March 2026.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "reg-commencement"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2. Revocation",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Small Traders Regulation 2019 is revoked.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "reg-commencement"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3. Interpretation",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(1) In this Regulation, unless the context otherwise requires, the following expressions have the meanings assigned to them in this subsection.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "“accounting period”, in relation to a trade, means the period for which the accounts of the trade are made up and includes a period of less than a year for which accounts are made up on the commencement or discontinuance of the trade.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "“business address” means the address of the place at which the business of a trader is principally conducted or, where the trader has no fixed place of business, the address at which the books of the trade are ordinarily kept.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "“district” means a municipal district of the Province and includes, in the case of a town administered separately from the surrounding district, the area within the town boundary.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "“district clerk” means the clerk of the council of a district and includes an officer of the council authorised in writing by the clerk to discharge any of the functions of the clerk under this Regulation.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "“employee” means a person engaged under a contract of service, whether the contract is express or implied and, if express, whether made orally or in writing, and includes an apprentice engaged in the trade.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "“goods” includes articles made or prepared to order, food and drink for consumption at the place of sale and goods sold by measure from a bulk supply.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "“permit” means a street trading permit issued under Part 4 and, in relation to a permit of which a duplicate has been issued, includes the duplicate.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "“pitch” means a place in a street occupied or intended to be occupied by a trader for the purpose of selling goods or offering services, together with so much of the adjoining space as is occupied or intended to be occupied by the trader’s stall, vehicle, stock or other equipment.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "“register” means the register of small traders kept by the Provincial Registrar of Trades, and “Registrar” means that officer.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "“small trader” means an individual who carries on trade on the individual’s own account and employs no more than 2 persons.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "reg-definition-small-trader"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "“stall” includes a stand, bench, barrow, tray or other contrivance on or from which goods are displayed or supplied, whether or not it is fitted with wheels or attached to a building.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "“street” means a road, lane, passage, square, quay or other place over which the public have a right of passage, and includes the footway, verge and steps of any such place and any passage under or over a road provided for the use of pedestrians.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "“trade” includes the manufacture, repair or sale of goods and the supply of services for reward, and “trading” is to be construed accordingly.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "“turnover” means the gross amount derived from the sale of goods and the supply of services in the ordinary course of a trade during the period in question, ascertained in accordance with subsections (5) to (8).",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(2) In reckoning the number of employees of an individual at any time, account is to be taken of all persons then employed by the individual in the conduct of any trade carried on by that individual, whether at the same or at different places of business.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(3) A person employed for part only of the ordinary working week is to be reckoned as one employee. A person employed in more than one capacity by the same individual is to be reckoned once only.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(4) Where a person is engaged solely to take the place of an employee during the absence of the employee on leave or by reason of illness, the two persons are, for the duration of that absence, to be reckoned as one employee.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(5) In ascertaining turnover, the amount of a sale or supply is to be brought into account when the goods are delivered or the services performed, whether payment is made before, at or after that time. An amount brought into account on delivery or performance is not to be brought into account again on receipt of payment.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(6) Where the consideration for a sale or supply consists wholly or partly of goods or services, there is to be included in turnover the amount which those goods or services might reasonably have been expected to fetch on a sale or supply for money at the time and place at which they were received.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(7) There is to be deducted from the gross amount of sales and supplies the amount of any discount allowed to a customer and of any allowance made to a customer in respect of goods returned, in so far as the discount or allowance has not already been taken into account in arriving at that gross amount.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(8) Turnover excludes any amount collected by the trader by way of provincial sales duty and the proceeds of disposal of plant, fittings or other property held for use in the trade. The exclusion in respect of property held for use does not extend to goods taken from trading stock for temporary use in the trade and subsequently sold.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(9) For the purpose of identifying a pitch, a reference to the frontage of premises is a reference to the line along which the premises abut the street. Where premises abut two streets, the frontage on each street is to be treated as a separate frontage.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(10) A reference in this Regulation to a form by number is a reference to the form bearing that number in the Schedules. A direction printed on a form as to the manner in which a particular is to be entered forms part of the form.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

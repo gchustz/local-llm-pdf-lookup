@@ -1,0 +1,261 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Chapter 6: Synthesis",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "When I began this doctorate at the University of Kestrel Downs in October 2017, I expected to spend three years mapping how deep soil organic carbon responds to simple root-derived substrates across contrasting mineralogies. I thought I already had a dependable method. Months earlier, my master's work with Tunde Okafor-Lindqvist had appeared in Subsoil Processes Quarterly, reporting a +31% positive priming response in a calcareous subsoil after a modest glucose addition (Varga-Holt and Okafor-Lindqvist, 2017). The next step seemed routine: apply the same two-pool isotope assay to more sites and depths, and feed the resulting priming factors into a turnover model. Instead, the project turned inward. Each effort to extend our earlier assay uncovered methodological vulnerabilities tucked inside ordinary laboratory habits. This synthesis draws Chapters 3, 4, and 5 together, states my overall conclusion, reflects on overturning one's own published work, and proposes practical standards for future assays.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "6.1 Overall claim and convergence of the empirical chapters",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "th-synthesis-claim"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "The overarching conclusion of this thesis is that subsoil priming is real, yet consistently small: once isotope partitioning is corrected for end-member drift and soils are properly equilibrated before substrate addition, net priming across the deep horizons studied here stays under 15% of basal soil respiration. In several horizon-by-treatment combinations, the corrected effect narrows further and cannot be distinguished statistically from zero. Deep soil organic matter is neither wholly inert nor impervious to fresh carbon inputs; across Fenwick Chalk, Lower Bracken Moor, and Aldermere Silt, reproducible releases of native carbon persisted after every analytical check. What does not survive scrutiny is the claim of dramatic deep-carbon destabilisation built on uncorrected two-pool calculations.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Each empirical chapter isolated a distinct source of upward bias. In Chapter 3, re-measuring the isotopic composition of CO2 respired from unamended subsoil controls over 28- to 42-day incubations showed that the soil end-member is not stationary. Across 40 to 85 cm depth, unamended δ13C drifted systematically by 1.1‰ to 2.6‰, with slopes governed by carbonate equilibria, clay mineralogy, and the gradual depletion of accessible micro-sites after sampling. Feeding a fixed day-zero baseline into a two-pool mixing equation against a drifting native pool misattributes part of that isotopic shift to accelerated native mineralisation, manufacturing apparent priming even when native respiration has scarcely changed.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Chapter 4 turned that finding onto my own earlier protocol by revisiting Varga-Holt and Okafor-Lindqvist (2017) with fresh cores from the same Fenwick Chalk paddock and an archived 2016 subsample. Substituting time-matched unamended controls for the frozen baseline and expanding replication cut the apparent priming effect from the published +31% to a non-significant +9% (95% confidence interval: −3% to +21%). Variance decomposition in Section 4.5 further showed that low-carbon subsoils carry much higher core-to-core dispersion than surface soils; power analyses pushed the minimum recommended replication from four to eight independent microcosms per treatment. Chapter 5 then examined post-preparation recovery. In air-dried and rewetted subsoils from Lower Bracken Moor and Aldermere Silt, both CO2 efflux and respired δ13C remained out of equilibrium for 10 to 18 days after rehydration. Adding substrate after a conventional 48- or 72-hour pre-incubation layered the experimental pulse onto an unstable rewetting flush, inflating apparent priming by 8 to 19 percentage points relative to a 21-day pre-incubation.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Source of bias",
+     "Chapter",
+     "Apparent priming inflation",
+     "Mechanism",
+     "Corrective protocol"
+    ],
+    [
+     "Fixed soil end-member",
+     "Chapter 3",
+     "+11 to +24 percentage points",
+     "Unamended subsoil δ13C drifts 1.1–2.6‰ over 28–42 days",
+     "Sample paired unamended controls at every interval"
+    ],
+    [
+     "Under-replication & static baseline",
+     "Chapter 4",
+     "+31% cut to +9% (n.s.)",
+     "High spatial variance in carbon-poor horizons amplifies baseline error",
+     "Raise replication from n = 4 to n ≥ 8 per treatment"
+    ],
+    [
+     "Short post-rewetting pre-incubation",
+     "Chapter 5",
+     "+8 to +19 percentage points",
+     "Rehydration causes >14 days of microbial and isotopic disequilibrium",
+     "Pre-incubate rewetted subsoils for 14–21 days before addition"
+    ]
+   ],
+   "text": "Note: Values summarise 40–85 cm horizons at Fenwick Chalk, Lower Bracken Moor, and Aldermere Silt (15 °C, 55% water-holding capacity).",
+   "title": "Table 6.1. Methodological biases identified in Chapters 3–5, their effect on apparent subsoil priming, and corrective protocols.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "6.2 Why carbon-poor horizons amplify partitioning error",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Colleagues often asked why end-member drift and brief pre-incubations distort subsoil assays so much more sharply than topsoil assays, where two-pool partitioning has served well for decades. The reason is arithmetic sensitivity. In an A-horizon soil respiring 35 to 60 µg C g⁻¹ day⁻¹, a 1.2‰ shift in the background end-member nudges the native fraction only modestly, and high basal flux anchors the relative percentage. At 60 cm depth, basal respiration typically sits between 1.5 and 4.0 µg C g⁻¹ day⁻¹. There, misallocating just 0.3 µg C g⁻¹ day⁻¹ from substrate to native soil—easily caused by a 1.5‰ baseline error—produces an immediate 18% to 24% jump in reported priming. Expressing priming as a percentage of tiny basal fluxes turns subsoils into amplifiers for every shortcut in the mixing equation.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "f_{\\text{soil}}(t) = \\frac{\\delta^{13}\\text{C}_{\\text{total}}(t) - \\delta^{13}\\text{C}_{\\text{sub}}(t)}{\\delta^{13}\\text{C}_{\\text{soil,ctrl}}(t) - \\delta^{13}\\text{C}_{\\text{sub}}(t)}",
+   "title": "(6.1)",
+   "type": "equation"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Replacing a static baseline with a time-indexed control end-member (Equation 6.1) removes the largest systematic bias found in this thesis, though it does not eliminate uncertainty. Equation 6.1 still assumes that native carbon inside an amended microcosm drifts along the same isotopic trajectory as native carbon in an unamended control. Dual-label checks in Section 3.4 showed divergence staying within 0.4‰ over the first fourteen days, consistent with sensitivity analyses by Czekalski and Nordin (2019) in Pedospheric Methods & Measurements and incubation tests by Solanki et al. (2018) in Journal of Terrestrial Carbon Dynamics. Past day 21, however, turnover of newly formed microbial necromass blurs the boundary between native and substrate-derived carbon, limiting how far any two-pool model can be pushed.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In Equation 6.1, the substrate term is written as time-dependent to allow for intramolecular fractionation during partial assimilation, as shown for selectively enriched sugars by Vermeer and D'Amato (2019). For the uniformly labelled substrates used in Chapters 3–5, sensitivity checks (Appendix C) indicated that substrate end-member variation contributed under 6% of total partitioning variance.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Panel A: Partitioned Priming Trajectory",
+    "Panel B: Unamended Control End-Member Drift",
+    "Incubation Time (days)",
+    "Priming (% of basal CO2)",
+    "Conventional protocol (fixed baseline, 48 h pre-incubation)",
+    "Corrected protocol (time-matched control, 21 d pre-incubation)",
+    "Rewetting disequilibrium artefact",
+    "End-member drift artefact",
+    "Respired δ13C (‰)",
+    "Day-0 fixed baseline",
+    "Observed control δ13C(t)"
+   ],
+   "rows": [],
+   "text": "Two-panel scientific figure in crisp black, muted slate-blue, and terracotta tones matching a doctoral thesis layout. Panel A (left) plots apparent and corrected priming (% of basal CO2 flux, y-axis from -10% to +40%) against incubation time (0 to 28 days, x-axis). An upper dashed curve depicts the conventional fixed-baseline, 48-hour pre-incubation protocol peaking near +31% around Day 7. A lower solid curve with a shaded 95% confidence ribbon depicts the time-resolved, 21-day pre-incubation protocol remaining low and overlapping zero across much of the trajectory. Two stacked shaded wedges between the curves isolate rewetting disequilibrium (dominant on Days 0–10) and progressive end-member drift (widening through Day 28). Panel B (right) plots unamended control respired δ13C (‰) from Day 0 to Day 28, showing a ~2.0‰ downward drift below a flat dashed reference line labelled Day-0 fixed baseline.",
+   "title": "Figure 6.1. Decomposition of apparent versus corrected subsoil priming over a 28-day incubation (Fenwick Chalk, 50–65 cm horizon).",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "6.3 What it means to correct one's own published work",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Chapter 4 was the hardest section of this thesis to write, not because the assays were technically daunting, but because revisiting Varga-Holt and Okafor-Lindqvist (2017) meant pulling apart the paper that helped secure my doctoral studentship. By late 2019, it had been cited nine times, including in two synthesis papers (Hargrave et al., 2018; Osei-Bonsu, 2020) that treated our +31% figure as a benchmark for calcareous subsoils. When my first corrected Fenwick Chalk runs came off the cavity ring-down analyser showing a muted +9% response whose confidence interval crossed zero, my first instinct was to blame a manifold leak or a bad glucose dilution. Only after three independent repetitions returned the same quiet number did I reopen our 2017 notebooks and see how much weight rested on a single convenient sentence.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\"Because mineral-associated subsoil carbon turns over on decadal to centennial timescales, baseline respired δ13C measured from unamended cores during the initial 24 hours was treated as invariant across the 14-day incubation.\" — Varga-Holt and Okafor-Lindqvist (2017), Subsoil Processes Quarterly, 12(2).",
+   "title": "",
+   "type": "quote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Reading those words four years later, I am struck by how plausible they still sound—and how easily plausibility replaces verification. Nothing in our 2017 work was fabricated or sloppy. We followed subfield conventions: four replicates because three to four was standard, a two-day pre-incubation to avoid drying the cores, and a frozen end-member because deep carbon was presumed isotopically sluggish. Even so, in early drafts of Chapter 4 I caught myself hedging, calling the revision a \"contextual refinement\" rather than admitting our published estimate was substantially too high. Candid conversations with my supervisor, Dr. Maren Halvorsen-Keene, and with Tunde Okafor-Lindqvist stripped away that defensiveness. Tunde's view was straightforward: if the method had our names on it, fixing it belonged to us too.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "That experience changed how I view scientific authorship. Self-correction is often praised as an automatic feature of the literature, as though inflated numbers are tidied up effortlessly by future teams. In reality, someone must spend months re-running an experiment that already \"worked\", and someone must put their name on a smaller, less dramatic result. A non-significant +9% will never travel through citation lists as briskly as a sharp +31%. Yet moving on to a fourth field site without auditing my own 2017 baseline would have meant building three years of work on a tilted foundation. Preparing a methodological follow-up from Chapter 4 for submission alongside this thesis feels less like a setback than like keeping the basic promise of experimental science: letting the soil contradict what you previously put into print.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "6.4 Methodological guidelines for future subsoil priming assays",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Distilling Chapters 3–5 into laboratory practice, five operational measures should accompany two-pool isotopic priming incubations on carbon-poor mineral horizons:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Run paired, time-resolved unamended controls throughout the full incubation and measure their respired δ13C at every sampling interval, rather than projecting a day-zero baseline forward.",
+    "Use at least eight independent replicates (n ≥ 8) per treatment in subsoils below 1% organic carbon, or establish replication from a pilot variance check.",
+    "Pre-incubate air-dried, sieved, or refrigerated subsoils for 14 to 21 days at target moisture and temperature, confirming that both CO2 flux and respired δ13C have stabilised before adding substrate.",
+    "Report full end-member trajectories, absolute primed fluxes (µg C g⁻¹ day⁻¹), and propagated partitioning uncertainty alongside relative priming percentages so low-flux artefacts remain transparent.",
+    "Treat single-pulse monomer incubations as mechanistic probes of microbial potential rather than direct proxies for chronic field-scale root exudation."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "6.5 Limitations and open questions",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Several limitations bound these conclusions. All experiments here relied on sieved, repacked mineral soil held in the dark at 15 °C and constant moisture. Sieving breaks aggregates and severs hyphae—which is why long pre-incubation proved essential in Chapter 5—whereas intact subsoil cores containing living roots, macropores, and fluctuating water tables may create localised rhizosphere hotspots where native carbon access differs from bulk homogenised soil (Alverez-Pinto and Koster, 2020). Furthermore, my work sampled three temperate profiles—calcareous chalk, acidic heathland, and alluvial silt—within one regional climate. Permafrost-affected horizons, highly weathered tropical clays, and seasonally waterlogged gley subsoils may exhibit distinct drift and sorption dynamics that require direct testing.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "This thesis also relied on simple, uniformly labelled monomers—chiefly glucose and, in selected Chapter 5 assays, glycine—to constrain substrate end-members cleanly. Natural dissolved organic matter reaching subsoils is chemically richer, including organic acids that can directly desorb mineral-bound carbon via ligand exchange and polymeric root mucilage that favours slower-growing taxa. Combining time-resolved partitioning with intact-core rhizotron setups and compound-specific necromass tracing is the logical next test of whether mineral-desorbing exudates overcome the modest priming responses documented in repacked microcosms.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "6.6 Concluding remarks",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The fragility in this thesis's title cuts two ways. Biologically, subsoil priming appears far more restrained than early laboratory estimates implied—a genuine but muted process checked by sparse microbial biomass, mineral protection, and physical isolation. Methodologically, however, our measurements of it are equally fragile. Where native soil respiration is barely a whisper, a drifting end-member, four underpowered jars, or a rushed rewetting window can easily turn analytical noise into an alarming percentage. Stepping back from my own 2017 paper taught me to distrust neat findings that arrive too cheaply. If future deep-carbon studies adopt slower pre-incubations, fuller controls, and greater patience with modest numbers, the emerging picture of subsoil vulnerability will be quieter—and considerably closer to the truth.",
+   "title": "",
+   "type": "para"
+  }
+ ]
+}

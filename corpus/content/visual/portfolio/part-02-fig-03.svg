@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" width="800" height="1100">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e6cf"/><stop offset="1" stop-color="#fbf3e6"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2cc2c0"/><stop offset="0.5" stop-color="#139fa6"/><stop offset="1" stop-color="#0b6f85"/></linearGradient>
+<linearGradient id="skin" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f0b48f"/><stop offset="1" stop-color="#d98f6a"/></linearGradient>
+<linearGradient id="top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#e5d8c3"/></linearGradient>
+<radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff6dc"/><stop offset="1" stop-color="#fff6dc" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="1100" fill="#faf6ee"/>
+<rect width="800" height="1100" fill="url(#sky)"/>
+<circle cx="610" cy="330" r="150" fill="url(#sun)"/>
+<g fill="#fffdf8" opacity="0.9"><ellipse cx="160" cy="300" rx="90" ry="14"/><ellipse cx="230" cy="288" rx="60" ry="12"/><ellipse cx="640" cy="240" rx="80" ry="11"/></g>
+<rect y="430" width="800" height="670" fill="url(#sea)"/>
+<rect y="430" width="800" height="3" fill="#e9fbf6" opacity="0.7"/>
+<g stroke="#bff2ea" stroke-width="2" fill="none" opacity="0.6" stroke-linecap="round">
+<path d="M30 470q30-8 60 0M200 490q40-9 80 0M520 460q40-8 80 0M650 500q40-9 90 0M80 540q40-9 80 0M700 580q30-6 70 0M40 700q40-8 90 0M690 760q40-8 80 0M60 900q50-9 100 0M620 960q50-9 120 0M300 1040q50-9 110 0"/></g>
+<!-- sailboat far -->
+<path d="M120 440l30-50v50z" fill="#fff"/><path d="M155 440l20-30v30z" fill="#f2d9b8"/>
+<!-- dog wake -->
+<path d="M470 700q-90 40-200 30q110 20 210 -2z" fill="#bff2ea" opacity="0.5"/>
+<path d="M560 720q120 30 230 90M560 740q100 50 220 130" stroke="#d9fbf4" stroke-width="3" fill="none" opacity="0.7"/>
+<path d="M480 735q-100 30-170 90M490 750q-90 50-140 130" stroke="#d9fbf4" stroke-width="3" fill="none" opacity="0.7"/>
+<!-- woman -->
+<path d="M190 760q-10-120 20-170q40-30 90-10q30 60 20 180z" fill="#f4f0e6"/>
+<path d="M200 760q-10-110 15-160q20 20 30 40q-20 60-15 120z" fill="#d9d2c0" opacity="0.6"/>
+<rect x="238" y="535" width="36" height="50" fill="#e8a37c"/>
+<ellipse cx="256" cy="510" rx="40" ry="46" fill="url(#skin)"/>
+<path d="M214 505q2-52 44-52q42 2 40 44q-30-18-84 8z" fill="#d7261e"/>
+<path d="M214 505q-6 14 0 22q4-14 10-20z" fill="#a81812"/>
+<path d="M232 478q20-14 50-6" stroke="#f2574a" stroke-width="4" fill="none"/>
+<circle cx="240" cy="515" r="3" fill="#3a2a22"/><circle cx="272" cy="515" r="3" fill="#3a2a22"/>
+<path d="M244 535q12 8 24 0" stroke="#a8453a" stroke-width="3" fill="none"/>
+<path d="M290 600q40 30 70 55" stroke="#e8a37c" stroke-width="22" stroke-linecap="round" fill="none"/>
+<path d="M230 610q-10 40 40 70q30 0 60-10" stroke="#eaa781" stroke-width="20" stroke-linecap="round" fill="none"/>
+<!-- sea over waist -->
+<path d="M0 745q60-14 120 0t120 0t120 0t120 0t120 0t120 0t80 0v-30H0z" fill="none"/>
+<path d="M150 745q40-12 80 0t80 0t80 0v40h-240z" fill="#139fa6" opacity="0.85"/>
+<path d="M150 745q40-12 80 0t80 0t80 0" stroke="#d9fbf4" stroke-width="3" fill="none"/>
+<!-- table -->
+<rect x="394" y="760" width="12" height="130" fill="#6d5a4a" opacity="0.5"/>
+<ellipse cx="400" cy="700" rx="160" ry="40" fill="#3c2a1e" opacity="0.35"/>
+<ellipse cx="400" cy="690" rx="160" ry="38" fill="url(#top)"/>
+<ellipse cx="400" cy="690" rx="160" ry="38" fill="none" stroke="#b9a98f" stroke-width="3"/>
+<path d="M240 695q160 60 320 0v10q-160 64-320 0z" fill="#c8b79b"/>
+<!-- toast -->
+<path d="M330 672l50-10q14 4 10 18l-6 10l-50 6q-12-6-4-24z" fill="#d79a4a"/>
+<path d="M336 674l44-8l4 12l-44 8z" fill="#f2cf85"/>
+<path d="M348 668l30-5" stroke="#fff3b8" stroke-width="4"/>
+<path d="M320 650q10 24 30 34" stroke="#c0c0c8" stroke-width="3" fill="none"/>
+<ellipse cx="364" cy="678" rx="9" ry="5" fill="#d5d5dc" transform="rotate(-15 364 678)"/>
+<path d="M305 640l50 36" stroke="#c0c0c8" stroke-width="4" stroke-linecap="round"/>
+<!-- sugar packet -->
+<g transform="rotate(-12 480 720)"><rect x="450" y="708" width="60" height="26" rx="2" fill="#fffdf8" stroke="#c9c0b0"/>
+<path d="M492 708h18v26h-18z" fill="#e9f4f0" opacity="0.5"/>
+<path d="M456 716h24M456 722h16" stroke="#d7261e" stroke-width="2"/></g>
+<!-- dog -->
+<path d="M470 640q-30-10-70-8q-10 10-8 20q40 8 70 10z" fill="#1b1b1f"/>
+<path d="M470 660q30 0 55-30q16-12 36-6q22 10 26 40q-10 40-30 56q-50 20-100-6z" fill="#17171b"/>
+<ellipse cx="610" cy="712" rx="60" ry="22" fill="#17171b"/>
+<path d="M545 640q20-14 36-6" stroke="#4a4a55" stroke-width="3" fill="none"/>
+<path d="M560 630q-10 30 4 50q-20-10-24-30z" fill="#0c0c0f"/>
+<ellipse cx="450" cy="648" rx="16" ry="12" fill="#101014"/>
+<circle cx="442" cy="644" r="4" fill="#000"/>
+<circle cx="500" cy="640" r="5" fill="#fff" opacity="0"/>
+<circle cx="505" cy="650" r="4" fill="#e8d9a0"/><circle cx="505" cy="650" r="2" fill="#000"/>
+<path d="M590 740q40-6 70 6q-30 20-70 6z" fill="#d9fbf4" opacity="0.6"/>
+<path d="M440 670q20 20 60 10" stroke="#3a3a46" stroke-width="3" fill="none"/>
+<!-- sea front waves -->
+<path d="M0 770q50-14 100 0t100 0t100 0v0z" fill="none"/>
+<path d="M0 800q50-12 100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0v300H0z" fill="#0f8c9c" opacity="0.55"/>
+<path d="M0 800q50-12 100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0" stroke="#d9fbf4" stroke-width="3" fill="none" opacity="0.8"/>
+<!-- masthead -->
+<g font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#0d2e1f" text-anchor="middle">
+<text x="400" y="118" font-size="86" letter-spacing="4">THE</text>
+<text x="400" y="204" font-size="76" letter-spacing="2">TIDEWATER REVIEW</text></g>
+<rect x="60" y="226" width="680" height="3" fill="#0d2e1f"/>
+<!-- date -->
+<text x="60" y="270" font-family="Georgia, serif" font-size="30" fill="#0d2e1f" letter-spacing="3">MARCH 2024</text>
+<!-- sticker -->
+<circle cx="254" cy="260" r="30" fill="#f7c531" stroke="#c99a12" stroke-width="2"/>
+<circle cx="254" cy="260" r="24" fill="none" stroke="#fff0a8" stroke-width="2"/>
+<text x="254" y="270" font-family="Arial, sans-serif" font-weight="bold" font-size="28" fill="#7a1710" text-anchor="middle">$8</text>
+</svg>

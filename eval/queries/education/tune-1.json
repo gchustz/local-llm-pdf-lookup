@@ -1,0 +1,410 @@
+{
+ "queries": [
+  {
+   "query": "chart datum what level are heights measured from",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "tb-chart-datum-lat"
+   ],
+   "answer": "The textbook measures all heights from chart datum. It takes chart datum as Lowest Astronomical Tide (LAT).",
+   "id": "education-tune-1-01"
+  },
+  {
+   "query": "tide generating force distance squared or cubed",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "tb-tgf-inverse-cube"
+   ],
+   "answer": "It goes with the cube, not the square. Tide-generating force is proportional to the attracting body's mass divided by its distance cubed.",
+   "id": "education-tune-1-02"
+  },
+  {
+   "query": "kelvin wave which side is the coast northern hemisphre",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "tb-kelvin-wave-coast"
+   ],
+   "answer": "In the Northern Hemisphere a Kelvin wave travels with the coast on its right.",
+   "id": "education-tune-1-03"
+  },
+  {
+   "query": "longshore drift swash backwash zigzag explanation",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "tb-longshore-drift"
+   ],
+   "answer": "Swash comes in at an angle and carries sediment up the beach obliquely. Backwash returns it straight down the slope, so the sediment zigzags along the shore.",
+   "id": "education-tune-1-04"
+  },
+  {
+   "query": "when is the final exam and how much is it worth",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "sl-admin-exam-date"
+   ],
+   "answer": "The final exam is on 9 December 2025. It lasts 2 hours and is worth 60% of the course mark.",
+   "id": "education-tune-1-05"
+  },
+  {
+   "query": "sun tide effect compared to moon 0.4 something",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "tb-sun-moon-ratio"
+   ],
+   "answer": "The Sun's tide-generating effect is about 0.46 of the Moon's.",
+   "id": "education-tune-1-06"
+  },
+  {
+   "query": "breaker index value H/h",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "tb-breaker-index"
+   ],
+   "answer": "A wave breaks when H/h is about 0.78. This is the breaker index.",
+   "id": "education-tune-1-07"
+  },
+  {
+   "query": "lunar day length 24h and how many mins",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "tb-lunar-day"
+   ],
+   "answer": "The lunar day is about 24 h 50 min.",
+   "id": "education-tune-1-08"
+  },
+  {
+   "query": "seawater density constant data sheet",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "sl-constants-rho"
+   ],
+   "answer": "The data sheet gives seawater density as ρ = 1025 kg/m³.",
+   "id": "education-tune-1-09"
+  },
+  {
+   "query": "bay of fundy range was it like 12m",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "tb-fundy-range"
+   ],
+   "answer": "The textbook (§2.3) gives about 16 m during spring tides at the head of the Bay of Fundy in Minas Basin, largely because of resonance. Slide 1 says the range can exceed 15 m.",
+   "id": "education-tune-1-10",
+   "proof": [
+    "Because the Bay of Fundy is so close to resonance—reinforced locally by the gradual shoaling and narrowing of its upper arms—it reaches a tidal range of about 16 m at its head in Minas Basin during spring tides.",
+    "Bay of Fundy (Canada) can exceed 15 m"
+   ]
+  },
+  {
+   "query": "which pdf has the formula sheet with c = sqrt gh at the end",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "sl-formula-sheet",
+    "sl-constants-g"
+   ],
+   "answer": "The OCN 1140 lecture slides. Their last two slides are a data sheet with the formulas c = √(gh), L = gT²/2π and c = L/T, plus constants such as g = 9.81 m/s².",
+   "id": "education-tune-1-11"
+  },
+  {
+   "query": "where's the mnemonic spring not the season",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "nt-mnemonic-spring"
+   ],
+   "answer": "It's in the scanned TA lecture notes: 'Spring ≠ the season! Think the tide springs UP.'",
+   "id": "education-tune-1-12"
+  },
+  {
+   "query": "form factor question with K1 0.30 O1 0.20 worked answer",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "ex-2023-q3-form-factor-answer"
+   ],
+   "answer": "It's in the past papers compilation, in the marking scheme for 2023 Q3. F = (0.30+0.20)/(0.90+0.30) = 0.50/1.20 ≈ 0.42, so the tide is mixed, mainly semidiurnal.",
+   "id": "education-tune-1-13"
+  },
+  {
+   "query": "wentworth grain size table sand silt mm",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "tb-wentworth-sand"
+   ],
+   "answer": "The Tides and Coasts textbook has the Wentworth table. Sand is 0.0625–2 mm, silt is 0.0039–0.0625 mm, and gravel is larger than 2 mm.",
+   "id": "education-tune-1-14"
+  },
+  {
+   "query": "harrowmere gauge plot spring and neap range",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "sl-fig-harrowmere-gauge"
+   ],
+   "answer": "The slide 15 tide-gauge plot for Harrowmere Bay is marked with a spring range of 4.6 m and a neap range of 2.1 m.",
+   "id": "education-tune-1-15"
+  },
+  {
+   "query": "sediment cell map which headland splits cell 2 and 3",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "sl-fig-sediment-cell-map"
+   ],
+   "answer": "Gallow Head is the boundary between cells 2 and 3 on the slide map of four numbered sediment cells.",
+   "id": "education-tune-1-16"
+  },
+  {
+   "query": "kestle point groyne sand piled on east side?",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "sl-fig-groyne-sketch"
+   ],
+   "answer": "No, the sand is piled on the western (updrift) side of each groyne. The drift arrow in the sketch points east.",
+   "id": "education-tune-1-17"
+  },
+  {
+   "query": "orbit diagram how small do circles get at depth L/2",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "tb-fig-orbital-motion"
+   ],
+   "answer": "In textbook Figure 3.3, deep-water orbits shrink to about 4% of their surface size at depth L/2. Shallow-water orbits are drawn as flattened ellipses.",
+   "id": "education-tune-1-18"
+  },
+  {
+   "query": "how to do the 300km shelf 50m deep travel time q",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "tb-shallow-speed-method",
+    "ex-2024-q3-shelf",
+    "ex-2024-q3-answer",
+    "er-data-sheet-g"
+   ],
+   "answer": "Tides count as shallow-water waves, so c = √(gh) = √(9.81×50) ≈ 22.1 m/s, and t = 300,000/22.1 ≈ 1.35×10⁴ s ≈ 3.8 h (3.7–3.8 h accepted). Use the data-sheet value g = 9.81 m/s², and justify the shallow-water assumption for the extra mark.",
+   "id": "education-tune-1-19"
+  },
+  {
+   "query": "rule of twelfths past paper height at 8am low water 6am",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "tb-rule-of-twelfths",
+    "ex-2024-q4-twelfths",
+    "ex-2024-q4-answer"
+   ],
+   "answer": "The tide rises 1, 2, 3, 3, 2, 1 twelfths of the range in successive hours. The range is 4.4 − 0.8 = 3.6 m, and in the first two hours 3/12 of it rises, which is 0.9 m. The height at 08:00 is 0.8 + 0.9 = 1.7 m.",
+   "id": "education-tune-1-20"
+  },
+  {
+   "query": "deep water wave period 8s wavelength speed min depth",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "tb-deep-water-wavelength",
+    "sl-wave-classification",
+    "ex-2023-q2-deep-wave",
+    "ex-2023-q2-answer"
+   ],
+   "answer": "L = gT²/2π = 9.81×64/2π ≈ 100 m, and c = L/T ≈ 12.5 m/s. A wave counts as deep water when h > L/2, so the minimum depth is about 50 m.",
+   "id": "education-tune-1-21"
+  },
+  {
+   "query": "hayes vs davies tidal range classes whats the difference",
+   "before": [],
+   "type": "comparison",
+   "hard": true,
+   "facts": [
+    "tb-hayes-classes",
+    "sl-davies-classes"
+   ],
+   "answer": "The slides use Davies' three classes: microtidal < 2 m, mesotidal 2–4 m, macrotidal > 4 m. The textbook uses Hayes' five classes: microtidal < 1 m, low-mesotidal 1–2 m, high-mesotidal 2–3.5 m, low-macrotidal 3.5–5 m, macrotidal > 5 m. The same range can therefore get a different label depending on which scheme you use.",
+   "id": "education-tune-1-22"
+  },
+  {
+   "query": "breaker types textbook vs ta notes sketches",
+   "before": [],
+   "type": "comparison",
+   "hard": true,
+   "facts": [
+    "tb-breaker-types-table",
+    "nt-fig-breaker-sketches"
+   ],
+   "answer": "The textbook table gives four types: spilling (gentle slopes), plunging (moderate to steep), collapsing (steeper) and surging (very steep). The TA notes sketch only three, spilling (gentle), plunging (moderate) and surging (steep), and leave out collapsing.",
+   "id": "education-tune-1-23"
+  },
+  {
+   "query": "m2 period 12h52 or 12h25 confused",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "nt-m2-period-error",
+    "tb-m2-period-table",
+    "er-m2-period-fix"
+   ],
+   "answer": "The TA notes say 12 h 52 min, but that is a copying error. Textbook Table 1.2 gives 12.42 h (12 h 25 min), and the Autumn 2025 errata corrects the notes to 12 h 25 min, so 12 h 25 min is the correct value.",
+   "id": "education-tune-1-24"
+  },
+  {
+   "query": "north sea amphidromes slide 17 arrows clockwise right?",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "sl-fig-amphidrome-clockwise",
+    "er-amphidrome-direction-fix",
+    "nt-coriolis-right",
+    "tb-fig-amphidrome-labels"
+   ],
+   "answer": "No. The slide 17 map shows clockwise arrows, but that is an error. The errata corrects it to anticlockwise, which matches the textbook figure and the notes (Coriolis deflects to the right in the Northern Hemisphere).",
+   "id": "education-tune-1-25"
+  },
+  {
+   "query": "what got changed in the errata sheet",
+   "before": [],
+   "type": "overview",
+   "hard": false,
+   "facts": [
+    "er-m2-period-fix",
+    "er-amphidrome-direction-fix",
+    "er-data-sheet-g"
+   ],
+   "answer": "The 20 November 2025 errata corrects the M2 period on TA notes p. 2 from 12 h 52 min to 12 h 25 min (12.42 h) and the North Sea arrows on slide 17 from clockwise to anticlockwise. It also reiterates the exam data sheet’s g = 9.81 m/s².",
+   "id": "education-tune-1-26",
+   "proof": [
+    "TA lecture notes (scanned) | 2 | M2 period = 12 h 52 min | 12 h 25 min (12.42 h)",
+    "Lecture slides, tides in shelf seas | 17 | North Sea map: arrows circle clockwise | North Sea map: arrows circle anticlockwise",
+    "The data sheet supplied in the final exam will reproduce the constants listed on slide 39. In particular, use g = 9.81 m/s² in all calculations.",
+    "Gravitational acceleration at the Earth's surface | g | 9.81 | m/s²"
+   ]
+  },
+  {
+   "query": "tsunami speed worked example lecture",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [],
+   "answer": "The Weeks 5–6 tsunami slide gives c = √(gh). Textbook §3.4 gives roughly 700 km/h across the deep Pacific and √(9.8 × 10) ≈ 9.9 m/s in 10 m of water. The 2024 Q3(a) marking scheme works out 22.1 m/s at 50 m depth.",
+   "id": "education-tune-1-27",
+   "proof": [
+    "Ocean is shallow compared with this wavelength, so use c = √(gh)",
+    "Across the deep Pacific it races at roughly 700 km/h—comparable to a commercial jet airliner—while standing barely half a metre high at the surface, passing almost unnoticed beneath ships at sea.",
+    "As it reaches a continental shelf and enters water 10 m deep, its speed plunges to √(9.8 × 10) ≈ 9.9 m/s (about 36 km/h).",
+    "for a shelf depth d = 50 m and tsunami wavelength L ~ 100–200 km, d/L ≤ 5 × 10⁻⁴ ≪ 0.05) [1]. Phase speed: c = √(gd) = √(9.81 × 50) = √490.5 ≈ 22.1 m/s"
+   ]
+  },
+  {
+   "query": "storm surge definition and causes",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [],
+   "answer": "The Weeks 5–6 slides describe storm surge as water piled up by wind and low atmospheric pressure. Textbook §2.5 says falling pressure raises sea level, while onshore or offshore winds can raise or lower it by more than a metre over a shallow shelf.",
+   "id": "education-tune-1-28",
+   "proof": [
+    "Storm surge: wind and low pressure pile water up",
+    "Storm surge, tsunami, seiche, the wake of a ferry. All move water. None is a tide.",
+    "a drop of 10 hPa in atmospheric pressure raises sea level by roughly 0.10 m through the inverse barometer effect",
+    "strong onshore or offshore winds over a shallow shelf can add or subtract more than a metre of storm surge."
+   ]
+  },
+  {
+   "query": "ocn1140 pass mark percentage",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "The pass mark isn't given anywhere. The slides only say the final exam is 2 hours on 9 December 2025 and worth 60% of the course mark.",
+   "id": "education-tune-1-29"
+  },
+  {
+   "query": "severn tidal bore height",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "No Severn tidal bore height is given. Textbook §2.3 mentions near-resonant tidal amplification in the Bristol Channel and Severn Estuary.",
+   "id": "education-tune-1-30",
+   "proof": [
+    "Comparable, though slightly smaller, near-resonant amplifications occur in Ungava Bay in northern Quebec, the Bristol Channel and Severn Estuary in Britain, and the Gulf of St Malo along the Normandy–Brittany coast.",
+    "Continental shelves, estuaries and tidal bores"
+   ]
+  },
+  {
+   "query": "is that enough for full marks on the exam q",
+   "before": [
+    "spring tide definition slide sun moon in line"
+   ],
+   "type": "follow-up",
+   "hard": true,
+   "facts": [
+    "sl-spring-tide-def",
+    "ex-2024-q1-marks",
+    "tb-spring-tide-age"
+   ],
+   "answer": "The 2024 Q1(a) marking scheme requires both new/full-moon alignment with reinforcing tidal forces and the 1–2-day lag in maximum range for full marks. Slide 9 gives the alignment definition, and the Weeks 3–4 spring–neap recap gives the lag. Compare your answer with both requirements.",
+   "id": "education-tune-1-31",
+   "proof": [
+    "Spring tide = Sun and Moon in line (new and full moon), giving the largest range.",
+    "The greatest tidal range does not coincide exactly with syzygy; instead it lags by 1–2 days, a delay known as the age of the tide caused by ocean-basin inertia and friction [1].",
+    "Both points are required for full marks.",
+    "Springs often arrive a day or two after the Moon phase. Called the age of the tide"
+   ]
+  },
+  {
+   "query": "how many days from that to the next spring",
+   "before": [
+    "neap tide moon position quarter"
+   ],
+   "type": "follow-up",
+   "hard": false,
+   "facts": [
+    "sl-neap-def",
+    "tb-spring-neap-cycle"
+   ],
+   "answer": "Textbook §1.6 gives about 14.77 days between springs and 7.38 days from a spring to the following neap. The TA notes (Lecture 2) place the neap between springs. You’ll need to work out the remaining interval to the next spring.",
+   "id": "education-tune-1-32",
+   "proof": [
+    "Since syzygy occurs twice per synodic month (once at new moon and once at full moon), the spring–neap cycle lasts about 14.77 days, exactly half of that 29.53-day synodic month.",
+    "Between any spring tide and the following neap tide, roughly 7.38 days elapse.",
+    "Spring to next spring ≈ 2 weeks (about 14¾ days). Neap in between."
+   ]
+  }
+ ]
+}

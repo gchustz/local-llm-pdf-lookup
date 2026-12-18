@@ -1,0 +1,286 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Overview & Hooks",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "You can hear the reeds rubbing together long before you come in sight of the water. There’s precious little wind down here to stir them. A little way out in the mist a bell begins to toll, a lovely deep bell with a bad crack in it. You feel the last few strokes through the soles of your feet.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Hollowmere used to be a good place to grow onions. In a dry summer you can still see the long beds under a foot or so of clear brown water, each with its little ditch about it, and the great fat eels lying out in the sun between the rows. It’s been forty years since anybody got an onion out of Hollowmere.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Drowned Fen of Hollowmere is an adventure for four to six characters of levels 5–7. Allow an evening to get everyone thoroughly wet and another to see them home again. It’s worth finding out early on which of the company can swim, and what the others propose to do if the boat goes over.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The empty ferry",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Tobiah Grell, the ferryman who works the long crossing to Hollowmere, has been missing for three days. His flat came in on the first of the ebb with a good fire going in the little iron stove aboard her and a pair of wet stockings hung up to dry. Somebody had taken the trouble to tie the tiller off with a very pretty bow.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "mire-hook-ferryman"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There’s a small crowd at the ferry steps most mornings now. Among the folk with business across the water are a midwife, two lads with a crate of exceedingly valuable poultry and a bailiff who’s beginning to regret telling everybody what he does for a living. Any of these will gladly help the adventurers get the flat under way. The nearest port, Gullwrack, is ruled by Lady-Reeve Corvina Ashcombe, who offers 60 silver pieces for reliable word of Grell.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "mire-ruler-reeve"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If the company have a boat of their own, let them find the flat hung up in the reeds instead. There’s a purse of small change in the stove ash, where Tobiah keeps it against thieves, and a wet thumbprint in the flour on the lid of the bread tin. The thumb was a good two inches across.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "What’s got into Tobiah?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "As a boy Tobiah earned a penny a Sunday blowing the chapel organ. When the ground gave way under the village he was up in the loft pumping for all he was worth. He got out through the bell louvres. For years afterwards he could put his ear to a pillow and hear the poor souls down in the pews singing the last verse over and over.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Last week they began to sing a different tune. Tobiah recognised the old hauling song they used to sing at the ferry when the crossing was made by rope. He went down to the chapel with a coil of good hemp and a couple of heavy stones. He’s down there yet, up to his waist in an air pocket in the loft, hauling away whenever the singing starts.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "On the other end of the rope is the Fen-King’s Husk. That ancient, exceedingly dead gentleman lay snug under the chapel foundations until the subsidence split his oak bed lengthways. He’s got one arm out now. With it he can play the bells, work the little figures on the organ case and, given a stout line and a willing fellow at the other end, get himself upright.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The trail through the village leads to the bell tower. Getting Tobiah loose brings the company into dealings with Mother Brackwater, the swamp crone who tied the bow and sent the ferry home. She’ll supply the means of putting the singers to rest if somebody will undertake to fetch her wedding things out of the king’s bed. By the time the bargain’s struck the Husk will be up and walking. There’s very little sound timber left under Hollowmere to bear his weight.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "New spell • Brine Ward",
+   "text": "Second circle, protective magic. Casting takes one action and requires a pinch of coarse salt, a spoken word and a free hand. Touch one willing creature and draw a little circle of salt about its mouth. The ward lasts 10 minutes. For that time the subject can breathe under water and speak quite distinctly there, though a listener above the surface hears only a pleasant fizzing sound. The subject also gains a +4 bonus on saves against sickness or poison carried in water. The salt clings beautifully even to a wet beard. Wiping the circle away ends the spell. A caster who knows Brine Ward can teach it to another over the course of a quiet evening with a basin of water handy.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "mire-brine-ward-10min"
+   ]
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Arriving in Hollowmere",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "A line of washing comes out of the mist at just about the height of your necks. Beyond it you see a dozen steep roofs, all at a bit of a tilt, and a great many more chimneys than there are roofs to account for them. Smoke pours out of one chimney standing quite by itself in the water.\n\nYou come alongside a flight of wooden steps. A woman sitting on the bottom step lifts her skirts for the little wave you’ve brought in with you. Behind her, high up on its stilts, half a house creaks and settles another inch.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Give the players a moment to deal with the washing. There’s a whole set of fine lawn underthings on the line and the owner is sitting right there on the steps. A boat coming in under sail will take the lot along with it unless somebody makes a DC 12 Dexterity check to get the line up over the mast.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Hollowmere at half tide",
+   "text": "Illustrated village map in fine black pen with a pale wash of peat brown. Draw a roughly oval island of closely spaced buildings and reed beds surrounded by open water, viewed from high enough above to follow individual plank walks. North is straight up. Give the compass rose a long, unmistakable arrow. At the extreme north-east edge of the village, in the upper right corner of the map, draw the sunken chapel, its square bell tower and the ridge of its nave emerging from the water, with a small cross on the last exposed gable. Set its label close against the tower. A broken line of piles runs out to it from the eel yard. Place the ferry steps at lower left, a broad flat moored there, and show the washing line strung across the approach. Draw the plank street winding from the steps through the middle of the houses to the eel yard at upper centre. Halfway along, a spur leads right to the bakehouse chimney standing in open water beside a little raft. Put the common loft on the left of the street with a ladder down to a skiff. Show the drowned green as an open pool below the bakehouse with the tops of a ring of pollarded trees showing. Add tiny domestic details, lobster pots used as chicken coops, patched thatch, a privy with a very long drop. Leave the waterways legible. A ruled scale bar in the lower margin measures the length of two cottages.",
+   "items": [
+    "N",
+    "Sunken chapel",
+    "Eel yard",
+    "Common loft",
+    "Plank street",
+    "Bakehouse",
+    "Drowned green",
+    "Ferry steps",
+    "60 feet"
+   ],
+   "rows": [],
+   "facts": [
+    "mire-chapel-northeast"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Getting about",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The village stands in anything from 4 to 15 feet of water, with another 6 feet in the old drainage cuts. Most of the surviving houses had an upper storey put on when the water began to rise. These days the better houses have had the lower storey knocked out altogether to let the tide run through. In the others there’s still a fair chance of putting a foot through a bedroom window if you go overboard.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Two people can walk abreast along the plank street if they’re friends. Anyone hurrying along it in hard shoes must make a DC 11 Dexterity save at the first corner or sit down rather suddenly and slide off into the water. The children go about on all fours at a remarkable pace. For a copper they’ll take a message anywhere in the village that can be reached dry-shod.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "At the steps",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The woman minding the washing has a mouth full of brass pins and a good deal to say. She saw Tobiah come in very late on his last run. He bought two of the big round stones she uses to weight her linen press and asked if anybody still kept the chapel key. She sent him along to the common loft. She’s curious to know what he wanted with the stones and will happily entertain several quite dreadful suggestions.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There’s room for another boat beside the flat. Mooring costs a penny, collected at dusk by a small boy in his grandfather’s hat. The boy owns the steps outright.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The common loft",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "You climb up through a square hole into a long warm room smelling of apples and boot grease. A dozen beds are made up on the floor. Over each hangs a little string of belongings, a comb, a cup, a Sunday collar, all threaded through the handles or the buttonholes for easy removal in a hurry.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Anyone can sleep here for the price of a candle. An elderly pair of sisters keep the place sweet and see to the lending of the village tools. They have the chapel key back already. It came up this morning in a basket of eels, tied to a short length of bell pull. One sister is scrubbing it with sand when the adventurers arrive. The other will want a deposit of something equally heavy in good brass before she lets it out again.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Ask about the singing and the sisters will give quite different accounts of the words. Both have the tune down pat. A character who learns it here can pick out the sound of the singers over the bells at a distance of 100 feet, even in thick mist.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Bread and eels",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The bakehouse oven sits on a raft inside the old brick chimney. At high water the baker has to lie flat on his belly to get the loaves out. He sells hot eel twists at two coppers a brace and keeps a long peel handy to fend off customers till they’ve paid. He lent Tobiah a little green punt with a split in the seat. He’d be much obliged to have it back.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "From the bakehouse raft it’s easy to see a green scrape on each of the piles about the drowned green. Follow the scrapes round to the eel yard and there’s the punt, wedged in among the wicker baskets. A pair of boots stand neatly together in the bottom. Under one heel is the loose end of a ball of stout black thread.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "You lift the thread clear of the water. Drops run along it like beads on a wire. Out beyond the last of the eel baskets something gives it three sharp little tugs. Then the mist thins a little and you see the open mouths of the bells.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Tobiah paid out the thread as he went, a trick he learnt as a boy exploring the flooded houses. It’ll take the company straight to the opening he used. If anyone tugs back, allow a moment for the ripples to die away. Then have every bell in the tower swing out together.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

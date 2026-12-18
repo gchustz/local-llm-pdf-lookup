@@ -1,0 +1,544 @@
+{
+ "summary": "This is a made-up PDF library for a collector and designer who remembers how things looked but not much else. It has five documents, each with its own voice, author and date. They are a wordless comic, a comic with speech balloons, a furniture catalogue, a folio of gig and theatre posters, and an illustrator's portfolio. All four required features are included. (1) A blue glass lantern shaped like a birdcage appears in one panel only, page 6, panel 4 of the wordless comic. (2) The catalogue's two Wren chairs share the same written description. Only the photos show that one is ochre with tapered legs and the other is teal with turned bobbin legs. (3) On the Lantern Moths gig poster, the date and venue are hidden in the moths' wing patterns, and the caption repeats neither. (4) A woman with a green bob, a crescent-shaped scar and a mustard raincoat is never named in either comic. The portfolio names her Marisol Quint. There are 34 searchable facts, and 13 of them can only be seen in figures. Some facts conflict across documents: the comic's publication year, which side the scar is on, and who designed the Moths poster. Later facts replace earlier ones for the rent, two catalogue prices and terms, the postponed play date and the illustrator's day rate.",
+ "docs": [
+  {
+   "id": "comic-silent",
+   "title": "The Lamplighter's Errand",
+   "author": "Tamsin Oyelaran",
+   "date": "2021-03-04",
+   "synopsis": "A wordless comic in brush, ink and gouache. A tall woman in a mustard raincoat crosses a night ferry, walks through a harbour market, climbs to a lighthouse and posts a letter at dawn. The only words are on the title page and in the colophon. Every story fact must come from the pictures.",
+   "sections": [
+    {
+     "title": "Title page and colophon",
+     "brief": "One page. Show a title lettered in a quiet serif, the author's name and a small colophon block in the voice of a small press. The colophon gives the publisher (Harrowgate Small Press), the edition size of 300 numbered copies and the month of first publication, March 2021. Do not describe the story.",
+     "pages": 1,
+     "facts": [
+      "silent-colophon-edition"
+     ]
+    },
+    {
+     "title": "Night ferry",
+     "brief": "Three pages of wordless panels, six to eight per page. Introduce the protagonist boarding and crossing on a small ferry at night. Draw her clearly every time: tall, a cropped green bob, a crescent-shaped scar under her LEFT eye and a mustard raincoat. Show the ferry's funnel: green with two white bands. Never name her and never print the ferry's details anywhere as text.",
+     "pages": 3,
+     "facts": [
+      "silent-protagonist-look",
+      "silent-ferry-funnel"
+     ]
+    },
+    {
+     "title": "Harbour market",
+     "brief": "Three wordless pages of a crowded lantern-lit market. On page 6, panel 4 only, a stall holds a blue glass lantern shaped like a birdcage. She glances at it. The lantern must not appear in any other panel of the book, and no caption or sign mentions it.",
+     "pages": 3,
+     "facts": [
+      "silent-blue-lantern"
+     ]
+    },
+    {
+     "title": "The lighthouse",
+     "brief": "Three wordless pages. She climbs a spiral stair and trims a lamp. In one establishing panel a wall clock reads ten past four. Show the time only on the clock face, never as text.",
+     "pages": 3,
+     "facts": [
+      "silent-lighthouse-clock"
+     ]
+    },
+    {
+     "title": "Return at dawn",
+     "brief": "Two wordless pages. She walks back through empty streets and posts a letter into a red pillar box. The pillar box has the number 17 painted on its plate, and that number is visible only in the drawing. End on her walking away.",
+     "pages": 2,
+     "facts": [
+      "silent-postbox-17"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comic",
+   "title": "Upstairs at the Kettle",
+   "author": "Rafferty Nkemelu",
+   "date": "2023-09-18",
+   "synopsis": "A chatty, wry comic with speech balloons about two flatmates who live above their repair shop, Fixed by Friday. They mend a customer's chair, half-notice a striking passer-by and get a rent rise.",
+   "sections": [
+    {
+     "title": "Cover and cast page",
+     "brief": "One page. Give a jokey cast list with small portraits and one-line captions: Dov Ketteridge, the shop's repairman, and Pim Achterberg, his flatmate, a freelance accountant. Keep the tone light and teasing.",
+     "pages": 1,
+     "facts": [
+      "comic-cast-names"
+     ]
+    },
+    {
+     "title": "Chapter 1: The Wobbly Chair",
+     "brief": "Five pages. Over breakfast, Dov tells Pim in a balloon that the shop opens at 8:30 and closes at 5. A customer brings in a broken chair. Draw it clearly as ochre, with square tapered legs. Nobody describes its colour or legs in dialogue. They only call it 'the chair' or 'this old thing'.",
+     "pages": 5,
+     "facts": [
+      "comic-shop-hours",
+      "comic-chair-repair"
+     ]
+    },
+    {
+     "title": "Chapter 2: Through the Window",
+     "brief": "Five pages of banter while Dov reglues the chair. On page 9, in the background of one wide panel, a tall woman with a green bob, a crescent scar and a mustard raincoat walks past the shop window. Nobody comments on her and she is never named. Keep the foreground focus on the repair.",
+     "pages": 5,
+     "facts": [
+      "comic-raincoat-cameo"
+     ]
+    },
+    {
+     "title": "Chapter 3: The Rent",
+     "brief": "Four pages. Pim says in a balloon that the rent is £640 a month and that they can just manage it. Later they open the landlord's letter. Reproduce it in a panel as a printed rent-notice form saying the rent rises to £695 a month from 1 June. End on the two of them staring at it.",
+     "pages": 4,
+     "facts": [
+      "comic-rent-old",
+      "comic-rent-new"
+     ]
+    },
+    {
+     "title": "Back matter: sketches",
+     "brief": "One page of loose pencil character sketches of Dov and Pim. Add short handwritten notes from the cartoonist on expressions. No new plot facts.",
+     "pages": 1,
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "catalogue",
+   "title": "Hollin & Daughters Spring Collection 2024",
+   "author": "Bethany Hollin, for Hollin & Daughters Furniture Ltd",
+   "date": "2024-02-01",
+   "synopsis": "A warm, sales-voiced catalogue of handmade furniture. It includes a pair of near-identical Wren chairs, tables and storage, a price list and a late errata insert that changes prices and delivery terms.",
+   "sections": [
+    {
+     "title": "Welcome letter",
+     "brief": "One page. Bethany Hollin writes a friendly welcome about the workshop, the timber they use and the new season. Give no prices or product specs.",
+     "pages": 1,
+     "facts": []
+    },
+    {
+     "title": "Chairs",
+     "brief": "Five pages of full-page photographs and short copy. The Wren Side Chair and the Wren Dining Chair get word-for-word the same description: solid ash frame, rush seat, seat height 46 cm. Only the photos show the difference. The Side Chair is ochre with square tapered legs, and the Dining Chair is teal with turned bobbin legs. Never mention colour or leg shape in the text.",
+     "pages": 5,
+     "facts": [
+      "cat-wren-side-look",
+      "cat-wren-dining-look",
+      "cat-wren-shared-spec"
+     ]
+    },
+    {
+     "title": "Tables and storage",
+     "brief": "Four pages of mood photographs of tables, a sideboard and shelving, with short warm product names and copy. Put no prices or dimensions here. They belong in the price list.",
+     "pages": 4,
+     "facts": []
+    },
+    {
+     "title": "Price list and ordering",
+     "brief": "Three pages laid out as tables. The chairs table lists the Wren Side Chair at £240 and the Wren Dining Chair at £255. The ordering table gives a standard delivery charge of £35 per order. Keep the tone plain and businesslike.",
+     "pages": 3,
+     "facts": [
+      "cat-price-wren-side",
+      "cat-price-wren-dining",
+      "cat-delivery-old"
+     ]
+    },
+    {
+     "title": "Errata insert and care notes",
+     "brief": "Three pages styled as a late tipped-in insert with an apologetic note. It says the Wren Dining Chair rises to £275 from 1 March 2024. It also says delivery becomes a flat £40, free on orders over £600, replacing the earlier charge. Add brief care advice with no new figures.",
+     "pages": 3,
+     "facts": [
+      "cat-errata-wren-dining",
+      "cat-delivery-new"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "posters",
+   "title": "Paper Weather: Gig and Theatre Posters 2016–2022",
+   "author": "Kit Ferreira-Lund (editor)",
+   "date": "2022-11-05",
+   "synopsis": "A terse, archival folio of screenprinted gig and theatre posters, with spare captions and a printers' index. Several key details live only in the artwork.",
+   "sections": [
+    {
+     "title": "Introduction",
+     "brief": "One page. Write a dry, short editorial note on collecting regional screenprints. Give no specific poster facts.",
+     "pages": 1,
+     "facts": []
+    },
+    {
+     "title": "Gig posters",
+     "brief": "Five pages, one poster per page with a caption. Show the Lantern Moths poster in full: the date '14 OCT' and the venue 'GULLHAVEN CORN EXCHANGE' are worked into the patterns on the moths' wings. Its caption must not repeat either. It only credits the design to Odd Pilgrim Studio, 2018. Another caption notes that the Brass Orchard poster for Tidemill Hall was a screenprint run of 120.",
+     "pages": 5,
+     "facts": [
+      "posters-moths-date-venue",
+      "posters-moths-credit",
+      "posters-brass-orchard-run"
+     ]
+    },
+    {
+     "title": "Theatre posters",
+     "brief": "Four pages. A caption says The Glass Shepherd poster for the Wexmoor Playhouse was printed in three colours. The poster image shows the printed date 3 MARCH 2019, crossed by a diagonal red overprint reading 'POSTPONED: 21 APRIL'. The captions mention neither date.",
+     "pages": 4,
+     "facts": [
+      "posters-shepherd-colours",
+      "posters-shepherd-date-original",
+      "posters-shepherd-postponed"
+     ]
+    },
+    {
+     "title": "Printers' index",
+     "brief": "Two pages of tables matching posters to their print shops. Among them, the Tidemill Hall posters are credited to Ferrule & Sons, Bristow Lane.",
+     "pages": 2,
+     "facts": [
+      "posters-printer-index"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "portfolio",
+   "title": "Selected Work: Mina Okafor-Strand",
+   "author": "Mina Okafor-Strand",
+   "date": "2025-06-10",
+   "synopsis": "A first-person, reflective illustrator's portfolio covering character design, editorial covers and poster work, with a rates page. It names a character who goes unnamed elsewhere and makes claims that clash with other documents.",
+   "sections": [
+    {
+     "title": "About me",
+     "brief": "One page. A warm first-person introduction. Mention in passing that her day rate is £320.",
+     "pages": 1,
+     "facts": [
+      "portfolio-day-rate-old"
+     ]
+    },
+    {
+     "title": "Character design",
+     "brief": "Four pages. Show a character turnaround sheet with the caption 'Marisol Quint, the ferry-keeper's daughter': tall, green bob, mustard raincoat. In the drawings the crescent scar sits under her RIGHT eye, and the text never says which side. Mina writes that she designed Marisol for Tamsin Oyelaran's The Lamplighter's Errand, published in 2020.",
+     "pages": 4,
+     "facts": [
+      "portfolio-marisol-name",
+      "portfolio-scar-side",
+      "portfolio-errand-year"
+     ]
+    },
+    {
+     "title": "Editorial illustration",
+     "brief": "Three pages of magazine covers with reflective notes. State that she illustrated the covers of The Tidewater Review in spring 2024.",
+     "pages": 3,
+     "facts": [
+      "portfolio-editorial-client"
+     ]
+    },
+    {
+     "title": "Poster work",
+     "brief": "Two pages. Mina shows the Lantern Moths poster and writes that she designed it on her own in 2017, before she had any studio affiliation.",
+     "pages": 2,
+     "facts": [
+      "portfolio-moths-claim"
+     ]
+    },
+    {
+     "title": "Rates and terms",
+     "brief": "Two pages with a rates table. The day rate is £380 from 1 July 2025, replacing the rate quoted earlier. Add brief, friendly terms with no other new figures.",
+     "pages": 2,
+     "facts": [
+      "portfolio-day-rate-new"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "silent-colophon-edition",
+   "doc": "comic-silent",
+   "statement": "The colophon says the first edition was 300 numbered copies, published by Harrowgate Small Press in March 2021.",
+   "where": "text",
+   "conflicts_with": [
+    "portfolio-errand-year"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "silent-protagonist-look",
+   "doc": "comic-silent",
+   "statement": "The unnamed protagonist is tall, with a cropped green bob, a crescent scar under her left eye and a mustard raincoat.",
+   "where": "figure",
+   "conflicts_with": [
+    "portfolio-scar-side"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "silent-ferry-funnel",
+   "doc": "comic-silent",
+   "statement": "The night ferry has a green funnel with two white bands.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "silent-blue-lantern",
+   "doc": "comic-silent",
+   "statement": "A blue glass lantern shaped like a birdcage appears only on page 6, panel 4, on a market stall.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "silent-lighthouse-clock",
+   "doc": "comic-silent",
+   "statement": "The lighthouse wall clock reads ten past four.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "silent-postbox-17",
+   "doc": "comic-silent",
+   "statement": "She posts her letter into a red pillar box numbered 17.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "comic-cast-names",
+   "doc": "comic",
+   "statement": "The main characters are Dov Ketteridge, a repairman, and his flatmate Pim Achterberg, a freelance accountant.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "comic-shop-hours",
+   "doc": "comic",
+   "statement": "Dov says the shop Fixed by Friday opens at 8:30 and closes at 5.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "comic-chair-repair",
+   "doc": "comic",
+   "statement": "The customer's broken chair is ochre with square tapered legs.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "comic-raincoat-cameo",
+   "doc": "comic",
+   "statement": "On page 9, an unnamed woman with a green bob, a crescent scar and a mustard raincoat walks past the shop window.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "comic-rent-old",
+   "doc": "comic",
+   "statement": "Pim says the rent is £640 a month.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "comic-rent-new",
+   "doc": "comic",
+   "statement": "The landlord's rent notice raises the rent to £695 a month from 1 June.",
+   "where": "form",
+   "conflicts_with": [],
+   "replaces": [
+    "comic-rent-old"
+   ]
+  },
+  {
+   "id": "cat-wren-side-look",
+   "doc": "catalogue",
+   "statement": "The Wren Side Chair is ochre with square tapered legs.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "cat-wren-dining-look",
+   "doc": "catalogue",
+   "statement": "The Wren Dining Chair is teal with turned bobbin legs.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "cat-wren-shared-spec",
+   "doc": "catalogue",
+   "statement": "Both Wren chairs have a solid ash frame, a rush seat and a seat height of 46 cm.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "cat-price-wren-side",
+   "doc": "catalogue",
+   "statement": "The Wren Side Chair costs £240.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "cat-price-wren-dining",
+   "doc": "catalogue",
+   "statement": "The Wren Dining Chair is listed at £255.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "cat-delivery-old",
+   "doc": "catalogue",
+   "statement": "Standard delivery costs £35 per order.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "cat-errata-wren-dining",
+   "doc": "catalogue",
+   "statement": "The errata insert raises the Wren Dining Chair to £275 from 1 March 2024.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": [
+    "cat-price-wren-dining"
+   ]
+  },
+  {
+   "id": "cat-delivery-new",
+   "doc": "catalogue",
+   "statement": "Delivery becomes a flat £40, free on orders over £600.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": [
+    "cat-delivery-old"
+   ]
+  },
+  {
+   "id": "posters-moths-date-venue",
+   "doc": "posters",
+   "statement": "The Lantern Moths poster has '14 OCT' and 'GULLHAVEN CORN EXCHANGE' worked into the moths' wing patterns.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "posters-moths-credit",
+   "doc": "posters",
+   "statement": "The caption credits the Lantern Moths poster to Odd Pilgrim Studio, 2018.",
+   "where": "text",
+   "conflicts_with": [
+    "portfolio-moths-claim"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "posters-brass-orchard-run",
+   "doc": "posters",
+   "statement": "The Brass Orchard poster for Tidemill Hall was a screenprint run of 120.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "posters-shepherd-colours",
+   "doc": "posters",
+   "statement": "The Glass Shepherd poster for the Wexmoor Playhouse was printed in three colours.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "posters-shepherd-date-original",
+   "doc": "posters",
+   "statement": "The Glass Shepherd poster's printed date is 3 March 2019.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "posters-shepherd-postponed",
+   "doc": "posters",
+   "statement": "A red diagonal overprint on The Glass Shepherd poster says 'POSTPONED: 21 APRIL'.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": [
+    "posters-shepherd-date-original"
+   ]
+  },
+  {
+   "id": "posters-printer-index",
+   "doc": "posters",
+   "statement": "The Tidemill Hall posters were printed by Ferrule & Sons, Bristow Lane.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "portfolio-day-rate-old",
+   "doc": "portfolio",
+   "statement": "The About page gives Mina's day rate as £320.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "portfolio-marisol-name",
+   "doc": "portfolio",
+   "statement": "The character sheet names the green-bobbed woman in the mustard raincoat Marisol Quint, the ferry-keeper's daughter.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "portfolio-scar-side",
+   "doc": "portfolio",
+   "statement": "On the Marisol turnaround sheet, the crescent scar is under her right eye.",
+   "where": "figure",
+   "conflicts_with": [
+    "silent-protagonist-look"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "portfolio-errand-year",
+   "doc": "portfolio",
+   "statement": "Mina says The Lamplighter's Errand was published in 2020.",
+   "where": "text",
+   "conflicts_with": [
+    "silent-colophon-edition"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "portfolio-editorial-client",
+   "doc": "portfolio",
+   "statement": "Mina illustrated The Tidewater Review covers in spring 2024.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "portfolio-moths-claim",
+   "doc": "portfolio",
+   "statement": "Mina says she designed the Lantern Moths poster on her own in 2017.",
+   "where": "text",
+   "conflicts_with": [
+    "posters-moths-credit"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "portfolio-day-rate-new",
+   "doc": "portfolio",
+   "statement": "The rates table sets the day rate at £380 from 1 July 2025.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": [
+    "portfolio-day-rate-old"
+   ]
+  }
+ ]
+}

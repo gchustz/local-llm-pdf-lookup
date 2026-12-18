@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" width="800" height="1100">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2f3a"/><stop offset="0.5" stop-color="#3a5560"/><stop offset="1" stop-color="#6f8f94"/></linearGradient>
+<linearGradient id="wl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a2429"/><stop offset="1" stop-color="#3b4b52"/></linearGradient>
+<linearGradient id="wr" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#18222a"/><stop offset="1" stop-color="#3f525a"/></linearGradient>
+<linearGradient id="rib" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f6f8" stop-opacity="0.2"/><stop offset="1" stop-color="#e8f6f8" stop-opacity="0.9"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0.9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="fog" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fa5a8" stop-opacity="0"/><stop offset="1" stop-color="#7fa5a8" stop-opacity="0.5"/></linearGradient>
+</defs>
+<rect width="800" height="1100" fill="url(#sky)"/>
+<g fill="#9fbcc0" opacity="0.35"><ellipse cx="250" cy="120" rx="260" ry="35"/><ellipse cx="560" cy="200" rx="250" ry="30"/><ellipse cx="400" cy="60" rx="300" ry="28"/></g>
+<g stroke="#cfe6e8" stroke-width="2" opacity="0.5"><path d="M330 130 L90 20"/></g>
+<polygon points="395,150 800,30 800,120" fill="url(#beam)" opacity="0.6"/>
+<polygon points="395,150 0,60 0,10" fill="url(#beam)" opacity="0.25"/>
+<circle cx="395" cy="150" r="9" fill="#fff"/><circle cx="395" cy="150" r="20" fill="#fff" opacity="0.3"/>
+<rect x="388" y="150" width="14" height="30" fill="#1c2a30"/>
+<path d="M0 0 L300 0 L330 300 L300 1100 L0 1100Z" fill="url(#wl)"/>
+<path d="M800 0 L500 0 L470 300 L500 1100 L800 1100Z" fill="url(#wr)"/>
+<path d="M0 0 L300 0 L318 220 L0 190Z" fill="#12191d" opacity="0.5"/>
+<g fill="#0f171b" opacity="0.7"><rect x="60" y="260" width="50" height="70"/><rect x="150" y="300" width="50" height="70"/><rect x="60" y="480" width="50" height="70"/><rect x="170" y="540" width="50" height="70"/><rect x="580" y="280" width="50" height="70"/><rect x="680" y="340" width="50" height="70"/><rect x="600" y="520" width="50" height="70"/><rect x="700" y="600" width="50" height="70"/></g>
+<g fill="#e5c26a" opacity="0.5"><rect x="154" y="304" width="42" height="30"/><rect x="684" y="344" width="42" height="30"/></g>
+<g stroke="#5f7a80" stroke-width="1.5" opacity="0.6"><path d="M20 100 L240 120 M10 400 L260 420 M520 150 L780 130 M540 450 L790 470 M30 700 L280 700 M540 760 L780 760"/></g>
+<path d="M330 300 L470 300 L500 1100 L300 1100Z" fill="#2a3a42"/>
+<path d="M350 330 L450 330 L452 345 L348 345Z" fill="#5d777d"/>
+<g id="steps">
+<path d="M345 345 L455 345 L458 375 L342 375Z" fill="#4a6169"/>
+<path d="M342 375 L458 375 L462 410 L338 410Z" fill="#53707a"/>
+<path d="M338 410 L462 410 L467 450 L333 450Z" fill="#4a6169"/>
+<path d="M333 450 L467 450 L473 500 L327 500Z" fill="#587680"/>
+<path d="M327 500 L473 500 L480 560 L320 560Z" fill="#4a6169"/>
+<path d="M320 560 L480 560 L489 630 L311 630Z" fill="#5d7c86"/>
+<path d="M311 630 L489 630 L500 710 L300 710Z" fill="#4a6169"/>
+<path d="M300 710 L500 710 L513 800 L287 800Z" fill="#628291"/>
+<path d="M287 800 L513 800 L530 900 L270 900Z" fill="#4a6169"/>
+<path d="M270 900 L530 900 L550 1010 L250 1010Z" fill="#66878f"/>
+<path d="M250 1010 L550 1010 L570 1100 L230 1100Z" fill="#4d666e"/>
+</g>
+<g stroke="#a9c7cc" stroke-width="3" opacity="0.6"><path d="M345 345 L455 345 M342 375 L458 375 M338 410 L462 410 M333 450 L467 450 M327 500 L473 500 M320 560 L480 560 M311 630 L489 630 M300 710 L500 710 M287 800 L513 800 M270 900 L530 900 M250 1010 L550 1010"/></g>
+<g stroke="#1b272c" stroke-width="1.5" opacity="0.7"><path d="M360 380 l30 8 M420 420 l20 -6 M370 470 l40 6 M430 520 l25 4 M340 580 l50 8 M440 650 l40 6 M330 740 l60 10 M450 830 l50 8 M310 940 l70 10 M470 950 l50 6"/></g>
+<path d="M400 345 Q392 600 405 800 Q415 950 400 1100" stroke="#e8f6f8" stroke-width="10" fill="none" opacity="0.25"/>
+<path d="M400 345 Q392 600 405 800 Q415 950 400 1100" stroke="url(#rib)" stroke-width="4" fill="none"/>
+<g stroke="#dff2f4" stroke-width="1.2" opacity="0.55"><path d="M60 0 l-30 200 M150 0 l-30 300 M240 0 l-20 260 M340 0 l-20 300 M460 0 l-20 300 M560 0 l-30 300 M650 0 l-30 250 M740 0 l-30 300 M100 300 l-30 250 M200 400 l-30 300 M600 400 l-30 300 M720 450 l-30 300 M130 700 l-30 300 M300 650 l-30 250 M500 650 l-30 250 M650 750 l-30 300 M60 900 l-20 190 M230 920 l-20 170 M420 900 l-20 190 M740 900 l-20 190"/></g>
+<path d="M300 700 L220 1100" stroke="#101a1e" stroke-width="5" opacity="0.5"/>
+<g stroke="#1a2328" stroke-width="5" fill="none"><path d="M355 760 L305 1000"/><path d="M345 800 l-12 0 M335 880 l-12 0"/></g>
+<path d="M350 770 L300 1000" stroke="#4c5f66" stroke-width="2"/>
+<ellipse cx="400" cy="1085" rx="150" ry="14" fill="#9cc3c8" opacity="0.35"/>
+<g>
+<path d="M375 1000 L372 1075 L388 1075 L392 1010Z" fill="#1c2a32"/>
+<path d="M395 1010 L402 1075 L418 1075 L410 1000Z" fill="#1c2a32"/>
+<path d="M368 1075 h24 v8 h-26z M400 1075 h24 v8 h-22z" fill="#0d1519"/>
+<path d="M368 860 Q360 930 355 1010 L425 1015 Q415 930 412 860Z" fill="#2f6f78"/>
+<path d="M368 860 Q360 930 355 1010 L378 1012 Q380 930 384 860Z" fill="#1f4c55"/>
+<path d="M378 860 L398 860 L396 890 L380 890Z" fill="#a98368"/>
+<path d="M370 868 Q335 900 345 950 L360 950 Q358 905 380 885Z" fill="#2f6f78"/>
+<path d="M410 870 Q380 870 362 800 L352 790 L358 780 L372 790 Q392 840 415 860Z" fill="#2a626b"/>
+<circle cx="355" cy="782" r="6" fill="#a98368"/>
+<circle cx="392" cy="838" r="17" fill="#b08c70"/>
+<path d="M373 836 Q372 812 395 815 Q420 818 410 850 Q405 830 390 832 Q380 832 378 850Z" fill="#14202a"/>
+<path d="M376 845 Q360 880 372 905 Q382 890 380 860Z" fill="#14202a"/>
+</g>
+<rect y="880" width="800" height="220" fill="url(#fog)"/>
+<g stroke="#dff2f4" stroke-width="1.2" opacity="0.6"><path d="M20 0 l-20 300 M110 150 l-20 200 M280 120 l-20 260 M380 400 l-20 300 M520 300 l-20 300 M620 50 l-20 300 M700 200 l-20 300 M780 500 l-20 300 M430 600 l-20 250 M90 520 l-20 300 M690 800 l-20 250 M160 850 l-20 240 M340 950 l-20 140 M520 960 l-20 130"/></g>
+</svg>

@@ -1,0 +1,584 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Schedule B — Plan of the Premises",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "218 Linnet Street, Brackenford • Fourth floor",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Unit 4B — Floor plan",
+   "text": "Draw a clean, black-line apartment plan viewed from above, with the street frontage along the bottom of the sheet. Use a slightly heavier line for the outside walls and double lines with breaks for the windows. Show a common landing at the top left, outside the outline of the unit. The entrance door swings inward against the left wall of a short, wide entrance hall. A coat closet opens off the left side of the hall. The hall runs down the middle of the plan and opens at its lower end into the living and dining room. On the right of the hall, draw the bathroom at the top and a small, shallow, enclosed hall cupboard immediately below it, sharing a partition with the bathroom. Place the bathroom door at the lower end of the bathroom's hall wall so that the cupboard is beside the bathroom door. Give the cupboard its own door opening into the hall. Inside the cupboard outline, beside its label, place a conspicuous solid blue triangle. Keep it clear of the door swing and wall lines. In a small boxed legend below the plan repeat the same solid blue triangle next to the words 'Main water shutoff valve'. Use blue only for these two symbols. Show the bathtub, basin and toilet in outline. Below the cupboard on the right is the bedroom, entered from the hall, with a built-in closet along its back wall and two windows on the street. On the left of the plan, behind the coat closet, place a kitchen with a run of counters, sink and range against the outside wall and a wide opening to the living and dining room. Draw a pair of windows in the living and dining room facing the street. Show door swings throughout, with parallel sliding panels for the bedroom closet. Leave out loose furniture. Center each room label in its own space. Set the street name outside the plan below the front windows.",
+   "items": [
+    "Common landing",
+    "4B",
+    "Entrance hall",
+    "Coat closet",
+    "Bathroom",
+    "Hall cupboard",
+    "Kitchen",
+    "Bedroom",
+    "Closet",
+    "Living and dining room",
+    "Linnet Street",
+    "Main water shutoff valve",
+    "Not to scale"
+   ],
+   "rows": [],
+   "facts": [
+    "lease-shutoff-valve"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The heavy outline identifies the Premises let to the Tenant under Section 1. The landing is shown to identify the entrance to the Premises. The Tenant must keep the landing clear, including the space alongside the entrance door.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The plan is for identification. Take measurements at the unit before ordering furniture, floor coverings or window fittings. Allow for the width of door frames and for the turn at the head of the stairs. The Landlord does not undertake to remove doors or fittings to admit furniture.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Schedule C — Move-in condition checklist and photographs",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "form",
+   "title": "Inspection particulars",
+   "text": "",
+   "items": [
+    "Property = 218 Linnet Street, Brackenford",
+    "Unit = 4B",
+    "Tenant = Dana Okafor",
+    "Inspected with = Miriam Castell, Property Manager",
+    "Date of inspection = 12 August 2024",
+    "Inspection made = ☒ Together   ☐ Separately",
+    "Personal belongings in unit at inspection = ☐ Yes   ☒ No"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Check off each room after inspection. Enter a short description of any mark, break, missing part or other exception in the space opposite the item. Give the position as seen on entering the room. Where there is more than one of a fitting, count from the left. A check in the first column means the room has been looked over. It does not mean that every item in it is in good order.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Room inspection",
+   "text": "G — Good order for age. F — Usable, with wear as noted. A — Attention required. NT — Not tested at inspection. A dash in the notes column means no exception was seen.",
+   "items": [],
+   "rows": [
+    [
+     "Room checked",
+     "Item",
+     "Grade",
+     "Notes at move-in"
+    ],
+    [
+     "☒ Entrance and hall",
+     "Entrance door, frame and locks",
+     "G",
+     "Both keys tried. Door closes freely."
+    ],
+    [
+     "",
+     "Paint and trim",
+     "F",
+     "Two small chips on inside edge of frame below latch. Photo 1."
+    ],
+    [
+     "",
+     "Floor and threshold",
+     "G",
+     "—"
+    ],
+    [
+     "",
+     "Coat closet",
+     "G",
+     "Shelf and rail secure. One spare hook on shelf."
+    ],
+    [
+     "",
+     "Light and bell",
+     "G",
+     "Bell heard from landing."
+    ],
+    [
+     "☒ Living and dining room",
+     "Walls and ceiling",
+     "F",
+     "Three filled picture holes, left wall near front window. Paint a little lighter here."
+    ],
+    [
+     "",
+     "Floor and skirting",
+     "F",
+     "Short curved scratch under right window. Photo 2."
+    ],
+    [
+     "",
+     "Windows and catches",
+     "G",
+     "Both open and stay up."
+    ],
+    [
+     "",
+     "Blinds",
+     "F",
+     "Bottom slat bent at one end on left blind. Cord works."
+    ],
+    [
+     "",
+     "Light fittings",
+     "G",
+     "All lamps working."
+    ],
+    [
+     "☒ Kitchen",
+     "Walls, ceiling and floor",
+     "G",
+     "—"
+    ],
+    [
+     "",
+     "Worktop and splashback",
+     "F",
+     "Dull ring to right of sink, about the size of a mug base. Photo 3."
+    ],
+    [
+     "",
+     "Sink, taps and drain",
+     "G",
+     "Hot and cold run. Plug present."
+    ],
+    [
+     "",
+     "Cabinets and drawers",
+     "A",
+     "Top drawer beside range sticks halfway out. Runner loose on right."
+    ],
+    [
+     "",
+     "Range and oven",
+     "G",
+     "Four rings heat. Oven light and heat tried."
+    ],
+    [
+     "",
+     "Refrigerator",
+     "G",
+     "Cold. Two trays in freezer compartment."
+    ],
+    [
+     "",
+     "Extractor fan",
+     "G",
+     "Both speeds tried."
+    ],
+    [
+     "☒ Bedroom",
+     "Walls, ceiling and trim",
+     "G",
+     "—"
+    ],
+    [
+     "",
+     "Floor",
+     "F",
+     "Pale rectangle on boards near closet. Photo 4."
+    ],
+    [
+     "",
+     "Closet doors and fittings",
+     "G",
+     "Panels slide freely. Shelf clean."
+    ],
+    [
+     "",
+     "Windows and blinds",
+     "G",
+     "Catches and cords tried."
+    ],
+    [
+     "",
+     "Door and light",
+     "G",
+     "—"
+    ],
+    [
+     "☒ Bathroom",
+     "Door and privacy catch",
+     "G",
+     "—"
+    ],
+    [
+     "",
+     "Tub, shower and screen",
+     "F",
+     "Seal discoloured at tap end. Dry outside after shower run. Photo 5."
+    ],
+    [
+     "",
+     "Basin and taps",
+     "G",
+     "Stopper holds water."
+    ],
+    [
+     "",
+     "Toilet",
+     "G",
+     "Flush and refill tried."
+    ],
+    [
+     "",
+     "Tiles and floor",
+     "G",
+     "—"
+    ],
+    [
+     "",
+     "Mirror and shelf",
+     "F",
+     "Small dark spot at bottom of mirror."
+    ],
+    [
+     "",
+     "Fan",
+     "A",
+     "Rattles for first minute. Cover seated properly."
+    ],
+    [
+     "☒ Whole unit",
+     "Heating",
+     "NT",
+     "Off at time of visit."
+    ],
+    [
+     "",
+     "Smoke alarms",
+     "G",
+     "Test buttons sounded in hall and bedroom."
+    ],
+    [
+     "",
+     "Cleanliness",
+     "G",
+     "Floors swept, kitchen and bath clean. No rubbish left."
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Items for attention",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Manager to put in a repair request for the kitchen drawer and bathroom fan. Tenant asks for a morning visit if available. Arrange access with Tenant under Section 9. Leave the drawer empty until the runner has been fixed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Tenant should try the heating when service is available and report any difficulty promptly. For any item missed on the walk-through, give the Manager the room, the item and a description of the trouble. If the trouble is urgent, use the procedure in Section 9 without waiting for the photographs to be printed or checked.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Move-in photographs • 12 August 2024",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "1. Entrance frame     2. Living room floor     3. Kitchen worktop",
+   "text": "Arrange three ordinary colour inspection photographs in a row with a small white numeral in the lower left of each print. In the first, show two chips through cream paint to the darker wood just below the brass strike plate, with enough of the door opening visible to establish the position. In the second, photograph a shallow crescent scratch across two varnished floorboards below the right-hand front window. Include the skirting and the bottom of the window trim. In the third, show a faint circular patch in the sheen of a grey laminate counter immediately to the right of a stainless steel sink, seen in oblique daylight.",
+   "items": [
+    "1",
+    "2",
+    "3"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "4. Bedroom floor by closet     5. Bath seal at tap end",
+   "text": "Two colour inspection prints side by side, numbered in the same manner. The left print looks down past the bottom track of the bedroom closet toward a rectangular area of lighter finish on the boards. In the right print show a narrow yellowed section of white sealant along the joint between the tub rim and the tiled wall, with the chrome taps in view. Use natural indoor light and the close, slightly angled framing of a handheld camera.",
+   "items": [
+    "4",
+    "5"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The photographs are keyed to the room inspection above. Each party is to receive a set with its copy of this Lease. Keep the written entries with the prints. Some marks show more readily in the room than they do in a photograph.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "form",
+   "title": "Keys handed to Tenant",
+   "text": "",
+   "items": [
+    "Building entrance = 2",
+    "Unit entrance = 2",
+    "Mail box 4B = 1",
+    "Receipt checked by Tenant = ☒ Dana Okafor"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Signatures to Lease and Schedules",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "By signing below, the Landlord and the Tenant agree to the terms of this Lease and acknowledge the entries made at the joint inspection. Each has had an opportunity to examine the plan and to add remarks to the checklist before signing. The Tenant acknowledges receipt of the keys entered above.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "form",
+   "title": "For the Landlord",
+   "text": "",
+   "items": [
+    "Landlord = Harrowgate Residential LLC",
+    "Signed = /s/ Miriam Castell",
+    "Name and office = Miriam Castell, Property Manager",
+    "Date = 12 August 2024"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "form",
+   "title": "Tenant",
+   "text": "",
+   "items": [
+    "Signed = /s/ Dana Okafor",
+    "Name = Dana Okafor",
+    "Date = 12 August 2024"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "15. Notices",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "15.1 A notice by either party under this Lease must be in writing and addressed to the other party at the address given for that party in Section 1. Put the Tenant’s name and the street address and unit number of the Premises on the notice. A notice to the Landlord should be marked for the attention of the Property Manager.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "15.2 Deliver the notice by hand or send it by post in a properly addressed envelope with postage paid. On hand delivery, ask the person taking the notice to sign and date a copy for the sender. On posting, keep a copy of the notice and the receipt for posting. The sender is responsible for allowing sufficient time for delivery.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "15.3 Either party may give the other a new address for notices by written notice delivered in the same manner. Until the other party receives that notice, the address in Section 1 or the last address duly given will stand. A forwarding address left with the post office alone will not suffice.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "15.4 A message left with a caretaker, a contractor or another resident does not amount to delivery to the Landlord. A slip put through the rent collection slot without an envelope addressed as set out above may be dealt with as a rent enquiry. Please keep notices separate from rent payments.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "15.5 This Section does not prevent either party from making ordinary arrangements for a visit, a delivery or a repair by telephone. Where Section 9 calls for an immediate report, make that report at once. Give any written notice also required by that Section as soon as practicable.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "15.6 Where the law requires a particular form of notice, a particular means of service or a longer period of notice, the party giving notice must meet that requirement. Nothing in this Section shortens the time allowed by law for the other party to act.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "16. General provisions",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "16.1 Entire agreement",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "This Lease, including the schedules attached to it, contains the entire agreement between the Landlord and the Tenant for the letting of the Premises. It takes the place of all earlier discussions and understandings concerning the letting. Neither party has any obligation to supply furnishings, carry out decorating or provide a service on the strength of a statement made at a viewing and left out of this Lease.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "16.2 Amendments",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "An amendment to this Lease is effective only if it is in writing and signed by both the Landlord and the Tenant. The writing must identify the Premises and the part of the Lease being amended. Each party is to keep a signed copy with the Lease.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "An entry on a rent receipt, an instruction to a tradesperson or a note of an appointment in the management office book does not amend this Lease. A permission given under a provision of this Lease applies only to the matter for which it is given and on the terms stated in the permission.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "16.3 Severability",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If any provision of this Lease is held invalid or unenforceable, the remaining provisions will stay in force so far as they can operate without it. Where the ruling affects only part of a provision or its application in particular circumstances, the balance of the provision will continue to apply to the extent permitted by law.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "16.4 Delay in enforcing a term",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A delay by either party in requiring the other to perform an obligation does not of itself release the other party from that obligation. If either party excuses a failure on one occasion, the same obligation remains due on the next occasion. Acceptance of part of a sum due will be credited against that sum and the balance will remain payable, subject to applicable law.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "16.5 Reading this Lease",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Headings are provided to help the parties find the terms they need. References to Sections and Schedules are to those of this Lease unless otherwise stated. A reference to a day means a calendar day unless the words “working day” are used. Where a space on the printed form has been ruled through, no entry is intended for that space.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "16.6 Copies",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Landlord and the Tenant may sign separate copies of the same Lease. Taken together the signed copies form one agreement. The Manager is to see that the Tenant’s copy includes all completed schedules and that any handwritten entries on the Landlord’s copy appear also on the Tenant’s copy.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

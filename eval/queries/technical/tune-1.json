@@ -1,0 +1,416 @@
+{
+ "queries": [
+  {
+   "query": "hsr22 oil how many litres",
+   "before": [],
+   "type": "contradiction",
+   "hard": false,
+   "facts": [
+    "compressor-oil-capacity"
+   ],
+   "answer": "The HSR-22 Service Manual Rev. 4 gives 14 L of Halvorsen AirLube S46 in Table 2-1 but approximately 9 L of Halvorsen HA-Synth 46 in §4.3. The latter says to set the final level using the sight glass.",
+   "id": "technical-tune-1-01",
+   "proof": [
+    "Oil capacity (system total) | 14 L Halvorsen AirLube S46",
+    "The HSR-22 is filled at the factory with Halvorsen HA-Synth 46, a fully synthetic compressor oil of ISO VG 46.",
+    "The total oil charge, including the filter, separator tank and cooler, is approximately 9 litres.",
+    "Quantities in this manual are given for guidance; the final level shall always be set using the sight glass."
+   ]
+  },
+  {
+   "query": "separater element hsr when to swap",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "compressor-separator-dp"
+   ],
+   "answer": "The HSR-22 Service Manual Rev. 4 (§4.5.2) specifies replacement of HA-SEP-220 above 1.0 bar differential pressure or at 4000 h, whichever comes first. Table 4-1 also requires replacement by 12 months if not already done.",
+   "id": "technical-tune-1-02",
+   "proof": [
+    "Where an interval is given in both hours and months, the one reached first applies.",
+    "4000 h / 12 months | Change the compressor oil and oil filter HA-OF-118 every 4000 h or 12 months, whichever comes first. Replace the separator element if not already replaced (see 4.5).",
+    "Replace separator element HA-SEP-220 when the separator differential pressure exceeds 1.0 bar, or every 4000 h, whichever occurs first."
+   ]
+  },
+  {
+   "query": "lathe e03 what do",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "lathe-e03-overcurrent"
+   ],
+   "answer": "The BL-1840 manual, Table 4, identifies E03 as spindle motor overcurrent. Reduce the depth of cut, wait 30 seconds before resetting and check whether the carriage has run against a stop.",
+   "id": "technical-tune-1-03",
+   "proof": [
+    "E03 | Overcurrent in the spindle motor. | Reduce the depth of cut and wait 30 s before resetting. Check also that the carriage has not run up against a stop."
+   ]
+  },
+  {
+   "query": "t350 front pad min mm",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "truck-pad-min"
+   ],
+   "answer": "Replace the T350 front pads once the lining is under 3.0 mm.",
+   "id": "technical-tune-1-04"
+  },
+  {
+   "query": "how long wait b4 opening oil fill plug compressor",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "compressor-blowdown-rule"
+   ],
+   "answer": "After you stop the HSR-22, wait at least 5 minutes. Do not open the oil fill plug until the sump gauge shows 0 bar.",
+   "id": "technical-tune-1-05"
+  },
+  {
+   "query": "airend bolt torq m12",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "compressor-airend-bolt-torque"
+   ],
+   "answer": "Torque the four M12 airend mounting bolts to 85 N·m, working in a cross pattern.",
+   "id": "technical-tune-1-06"
+  },
+  {
+   "query": "t350 disc min thicknes",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "truck-rotor-min-thickness"
+   ],
+   "answer": "The T350 front rotor is 26.0 mm nominal and must not go below 24.0 mm.",
+   "id": "technical-tune-1-07"
+  },
+  {
+   "query": "guide pin torqe caliper t350",
+   "before": [],
+   "type": "contradiction",
+   "hard": false,
+   "facts": [
+    "truck-caliper-guide-pin-torque"
+   ],
+   "answer": "The 2021 T350 brake guide (§6, p. 22) lists 32 N·m for the M10 guide pins. SB-T350-22-04 (2022-09-12) says 34 N·m for guide-pin bolts. Its explicit torque revision concerns the bracket bolts, leaving the guide-pin discrepancy unresolved.",
+   "id": "technical-tune-1-08",
+   "proof": [
+    "Caliper guide pins | M10 | 32 | Hold the flats with a thin spanner to keep the rubber bellows straight.",
+    "Torque guide-pin bolts to 34 N·m per the 2021 guide.",
+    "Effective immediately, SB-T350-22-04 revises the front caliper bracket bolt tightening torque from 115 N·m to 128 N·m."
+   ]
+  },
+  {
+   "query": "front hub nut nm t350",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "truck-hub-nut-torque"
+   ],
+   "answer": "Torque the T350 front hub nut to 250 N·m, then stake it.",
+   "id": "technical-tune-1-09"
+  },
+  {
+   "query": "px416 max tightening torque thread",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "sensor-install-torque"
+   ],
+   "answer": "Do not exceed 25 N·m on the PX-416 G1/4 port, and apply it on the hex only.",
+   "id": "technical-tune-1-10"
+  },
+  {
+   "query": "which pdf is drawing FES-2024-117",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "wiring-drawing-number"
+   ],
+   "answer": "That is the Workshop Wiring Diagram Pack (compressor, sensor loop and lathe supply), Rev C. It was drawn by D. Ferrow, checked by M. Akhtar and dated 2024-06-03.",
+   "id": "technical-tune-1-11"
+  },
+  {
+   "query": "px416 burst pressure which doc",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "sensor-overpressure"
+   ],
+   "answer": "It is in the Mettrix PX-416 datasheet. For ranges up to 40 bar, proof pressure is 2 x FS and burst pressure is 4 x FS.",
+   "id": "technical-tune-1-12"
+  },
+  {
+   "query": "where is rear spring ubolt torque",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "truck-ubolt-torque"
+   ],
+   "answer": "It is in the fastener torque table at the end of the 2021 Korvane T350 Chassis and Brake Repair Guide, on p.24. The rear spring U-bolts (M14) take 95 N·m, tightened diagonally.",
+   "id": "technical-tune-1-13"
+  },
+  {
+   "query": "oil change interval hsr which manual",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "compressor-oil-change-interval"
+   ],
+   "answer": "It is in the maintenance schedule of the HSR-22 Service Manual Rev. 4. Change the oil and oil filter HA-OF-118 every 4000 h or 12 months, whichever comes first.",
+   "id": "technical-tune-1-14"
+  },
+  {
+   "query": "belt tension hsr deflection",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "compressor-belt-tension"
+   ],
+   "answer": "Fig. 6-2 gives 6 mm deflection at mid-span under a 45 N force.",
+   "id": "technical-tune-1-15"
+  },
+  {
+   "query": "px416 m12 pin out colours",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "sensor-pinout"
+   ],
+   "answer": "From the datasheet pinout figure: pin 1 is +Vs (brown), pin 2 is Iout (white), and pins 3 and 4 are not connected.",
+   "id": "technical-tune-1-16"
+  },
+  {
+   "query": "t350 where to put jack",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "truck-lift-points"
+   ],
+   "answer": "Lift at the front crossmember centre pad and at the rear axle tubes just outside the spring seats. Never lift at the differential housing.",
+   "id": "technical-tune-1-17"
+  },
+  {
+   "query": "bleed order t350 brakes",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "truck-bleed-sequence"
+   ],
+   "answer": "Bleed in this order: right rear, left rear, right front, left front.",
+   "id": "technical-tune-1-18"
+  },
+  {
+   "query": "px416 to hc3 wiring which terminals brown white",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "sensor-pinout",
+    "wiring-sensor-loop-colours"
+   ],
+   "answer": "The wiring pack (2024-06-03, DWG 05) shows brown pin 1 to X2:5 (+24 V DC), white pin 2 to X2:6 (AI1), pins 3–4 unused and the shield bonded to PE only at the panel. The HSR-22 Service Manual Rev. 4 (§2.5 and Table 3-1) instead identifies X4 for loop supply and X4:3–4 for current measurement. The documents do not resolve the terminal difference.",
+   "id": "technical-tune-1-19",
+   "proof": [
+    "PIN 1: BROWN -> X2:5 (+24 V DC) | PIN 2: WHITE -> X2:6 (AI1) | PIN 3: NC / PIN 4: NC",
+    "SHIELD ISOLATED AT SENSOR END (INSULATED SLEEVE) | SHIELD BONDED TO PE AT PANEL END ONLY (EMC CLAMP)",
+    "The loop is supplied at 24 V DC from terminal X4 of the controller.",
+    "Measure the loop current at terminals X4:3–4."
+   ]
+  },
+  {
+   "query": "compressor runs loaded but line press stays low under 5 bar",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "compressor-flowchart-inlet-solenoid",
+    "compressor-flowchart-mpv"
+   ],
+   "answer": "The HSR-22 Service Manual Rev. 4 (Fig. 5-1) checks Y1 at X1:14 for 24 V DC after 60 s loaded. Its branches specify checking F3 if absent, replacing the coil if the valve fails to move, or replacing HA-MPV-4 if the valve moves and sump pressure exceeds 4 bar. Section 5.1 restricts live measurements to qualified electricians. The wiring pack (2024-06-03, DWG 03 and component schedule) shows Y1 at X3:14 and rated 24 V AC. The discrepancy is unresolved.",
+   "id": "technical-tune-1-20",
+   "proof": [
+    "Measure voltage across inlet valve solenoid Y1, terminal X1:14' with result diamond 'Voltage 24 V DC present?'",
+    "Measurements in section 5.2 are the only work permitted with the voltage connected, and they shall be done by a qualified electrician.",
+    "DO4 (X3:14) -> Y1 LOAD/UNLOAD SOLENOID VALVE",
+    "Y1 | VELTOR VALVES SV-24A | 24 V AC, 12 VA, NORMALLY CLOSED | INTAKE MANIFOLD"
+   ]
+  },
+  {
+   "query": "hsr tripping e07 right after rewire supply",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "compressor-e07-phase",
+    "wiring-compressor-fuse",
+    "wiring-compressor-supply-colours"
+   ],
+   "answer": "The HSR-22 Service Manual Rev. 4 (Table 3-1 and §3.6.1) identifies E07 as phase sequence error or phase loss. It calls for checking fuses and supply at the main isolator, permits phase swapping only on new installations and requires an authorised electrician for repeated E07. Wiring pack DWG 02 (2024-06-03) specifies clockwise rotation at X1:1–3 before first start. The cause of this trip remains to be established.",
+   "id": "technical-tune-1-21",
+   "proof": [
+    "E07 | Phase sequence error or phase loss on the 400 V supply (trip) | Check fuses and supply at the main isolator.",
+    "Swap two phases at the main isolator only if the installation is new. Do not swap phases on an installation that has been running.",
+    "Repeated E07 indicates a poor connection or a fault in the supply and must be investigated by an authorised electrician.",
+    "VERIFY CLOCKWISE PHASE ROTATION (L1–L2–L3) AT TERMINALS X1:1, X1:2 AND X1:3 PRIOR TO FIRST START; INCORRECT PHASE ROTATION CAUSES THE HC-3 CONTROLLER TO TRIP ON E07 AND INHIBIT COMPRESSOR START."
+   ]
+  },
+  {
+   "query": "e07 compressor vs e07 lathe same thing?",
+   "before": [],
+   "type": "comparison",
+   "hard": true,
+   "facts": [
+    "compressor-e07-phase",
+    "lathe-e07-guard"
+   ],
+   "answer": "No. On the HSR-22 HC-3 controller, E07 is a phase sequence error or phase loss on the 400 V supply. On the BL-1840 lathe, E07 means the chuck guard is open (interlock switch SQ1).",
+   "id": "technical-tune-1-22"
+  },
+  {
+   "query": "bl1840 rpm low range vs high range",
+   "before": [],
+   "type": "comparison",
+   "hard": false,
+   "facts": [
+    "lathe-spindle-speed"
+   ],
+   "answer": "The low belt range is 50–1100 rpm and the high range is 100–2500 rpm, so the lathe covers 50–2500 rpm overall.",
+   "id": "technical-tune-1-23"
+  },
+  {
+   "query": "caliper bracket bolts t350 115nm still right?",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "truck-caliper-bracket-torque",
+    "bulletin-caliper-bracket-torque"
+   ],
+   "answer": "The 2021 T350 brake guide (§6) lists 115 N·m. SB-T350-22-04 (2022-09-12) expressly revises this to 128 N·m for the listed T350 models produced from March 2019 through June 2022 and requires new single-use bolts with factory-applied threadlocker.",
+   "id": "technical-tune-1-24",
+   "proof": [
+    "Caliper bracket bolts | M14 | 115 | Fit new bolts with the locking patch supplied. Tighten the lower bolt first.",
+    "Models = Korvane T350 (4x2 and 4x4 Chassis Cab, Van, and Pickup) | Production Range = 2019-03 through 2022-06",
+    "Effective immediately, SB-T350-22-04 revises the front caliper bracket bolt tightening torque from 115 N·m to 128 N·m.",
+    "the caliper bracket bolts are now single-use fasteners supplied with factory pre-applied threadlocker and must be replaced whenever removed during brake, hub, or front suspension service."
+   ]
+  },
+  {
+   "query": "t350 brake fluid dot4 ok?",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "truck-brake-fluid-spec",
+    "bulletin-fluid-dot4lv"
+   ],
+   "answer": "The 2021 T350 brake guide (§4) specifies DOT 4. SB-T350-23-11 (2023-11-06) replaces it with DOT 4 LV for T350 variants with four-channel ABS/ESC produced from March 2019 onward. It requires a full flush and prohibits mixing. Capacity remains approximately 1.0 L.",
+   "id": "technical-tune-1-25",
+   "proof": [
+    "Brake fluid | DOT 4",
+    "Models = Korvane T350 (All Variants with 4-Channel ABS / ESC) | Production Range = 2019-03 onward (All In-Service and Current Production Units)",
+    "Under SB-T350-23-11, DOT 4 LV (low viscosity) brake fluid is now required in place of standard DOT 4 across all covered T350 vehicles to improve ABS performance at low temperatures.",
+    "Do not mix the new fluid with standard DOT 4 under any circumstances; whenever servicing or converting a vehicle, flush the entire hydraulic system completely."
+   ]
+  },
+  {
+   "query": "what did the t350 brake bulletins change",
+   "before": [],
+   "type": "overview",
+   "hard": true,
+   "facts": [
+    "bulletin-caliper-bracket-torque",
+    "bulletin-fluid-dot4lv",
+    "bulletin-wheel-nut-alloy"
+   ],
+   "answer": "SB-T350-22-04 raises the caliper bracket bolt torque to 128 N·m and makes the bolts single-use with threadlocker. SB-T350-23-11 changes the fluid to DOT 4 LV with a full flush. SB-T350-24-02 sets alloy-wheel nuts to 150 N·m with a re-torque after 50–100 km, while steel wheels stay at 140 N·m.",
+   "id": "technical-tune-1-26"
+  },
+  {
+   "query": "hsr22 dryer dewpoint setpoint",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "None of your documents covers dryer dewpoint settings. The closest is the HSR-22 manual's specifications and maintenance schedule, which do not mention an air dryer.",
+   "id": "technical-tune-1-27"
+  },
+  {
+   "query": "t350 handbrake cable adjust",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [],
+   "answer": "The T350 brake guide (§3, steps 17–18) says to settle the pedal and check both drums turn freely, take up cable slack at the equaliser until either drum drags, then back off until both turn freely. Hold the adjusting nut while tightening the locknut. Apply and release the parking brake twice and recheck both drums.",
+   "id": "technical-tune-1-28",
+   "proof": [
+    "Press and release the foot brake slowly several times until the pedal height settles. Check that both drums turn freely with the pedal released.",
+    "You can now take up the slack at the cable equaliser. Stop as soon as either drum begins to drag, then back off until both turn freely.",
+    "Hold the adjusting nut while you tighten the locknut.",
+    "Apply and release the parking brake twice and check both drums again."
+   ]
+  },
+  {
+   "query": "px416 zero span trim calibrate",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "The PX-416 datasheet has no zero or span trim procedure. The closest it gets is the accuracy spec (±0.25 % FS BFSL) and the supply and load figures.",
+   "id": "technical-tune-1-29"
+  },
+  {
+   "query": "bl1840 tailstock alignment",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "The BL-1840 manual has no tailstock alignment procedure. The closest maintenance item is the cross-slide gib adjustment (backlash no more than 0.05 mm).",
+   "id": "technical-tune-1-30"
+  },
+  {
+   "query": "part no for the new ones + how many",
+   "before": [
+    "caliper bracket bolt torq t350"
+   ],
+   "type": "follow-up",
+   "hard": true,
+   "facts": [
+    "bulletin-caliper-bolt-part"
+   ],
+   "answer": "The replacement caliper bracket bolt is part KMW-40218-B, quantity 4 per vehicle (from bulletin SB-T350-22-04).",
+   "id": "technical-tune-1-31"
+  },
+  {
+   "query": "how to reset it, need to kill power?",
+   "before": [
+    "lathe e07 meaning"
+   ],
+   "type": "follow-up",
+   "hard": false,
+   "facts": [
+    "lathe-e07-reset-rule"
+   ],
+   "answer": "Close the chuck guard and hold RESET for 2 seconds. You don't need to switch the power off.",
+   "id": "technical-tune-1-32"
+  }
+ ]
+}

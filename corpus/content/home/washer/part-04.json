@@ -1,0 +1,193 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "6. Troubleshooting and Error Codes",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Before calling the Lumora Customer Care Line, please work through the checks in this section. Many faults can be resolved in a few minutes without a service visit. If the machine stops during a programme, the display will show a code beginning with the letter E and the buzzer will sound three times.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "WARNING 6.1: Always switch the machine off and remove the plug from the socket before opening the pump filter or touching any hose. Water remaining in the drum or pump may be hot. Keep a shallow tray and a towel to hand.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "6.1 Error codes",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 6: AquaSpin 7 error codes",
+   "text": "If a code returns after the action has been carried out, switch off, wait one minute and restart the programme. If it still returns, contact Lumora Customer Care and quote the code.",
+   "items": [],
+   "rows": [
+    [
+     "Code",
+     "Meaning",
+     "Action"
+    ],
+    [
+     "E10",
+     "Water is not entering the drum",
+     "Check that the tap is fully open. Check that the inlet hose is not kinked. Clean the inlet filter (see Section 5)."
+    ],
+    [
+     "E21",
+     "The drain is blocked",
+     "Check the pump filter and the drain hose."
+    ],
+    [
+     "E23",
+     "Water level too high",
+     "Switch off at once and call Customer Care. Do not open the door."
+    ],
+    [
+     "E30",
+     "Door not locked",
+     "Close the door firmly until it clicks. Check that no clothing is trapped in the seal."
+    ],
+    [
+     "E40",
+     "Unbalanced load during spin",
+     "Open the door, redistribute the laundry and restart the spin. Avoid washing a single heavy item alone."
+    ],
+    [
+     "E52",
+     "Motor fault",
+     "Switch off, wait five minutes and restart. If the code remains, call Customer Care."
+    ],
+    [
+     "E61",
+     "Heating fault",
+     "Select a cold programme and call Customer Care."
+    ],
+    [
+     "E90",
+     "Excess foam detected",
+     "Run a Rinse and Spin programme with no detergent. Use less detergent next time."
+    ]
+   ],
+   "facts": [
+    "washer-error-e21"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "6.2 Other problems without a code",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "The machine does not start: check the plug, the household fuse and that the door is closed and the Start/Pause button has been pressed.",
+    "Water on the floor: check that the hose connections are tight and the washers are seated. Check that the drain hose is secured in its stand pipe.",
+    "Laundry is still very wet after the spin: select a higher spin speed, or check that the load is not too small to spread evenly.",
+    "Unpleasant odour: run the Drum Clean programme with no laundry, and leave the door ajar after each wash.",
+    "Vibration or noise: check that all four feet are level and that the transit bolts have been removed."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Note",
+   "text": "Repairs to the heater, motor or door lock must only be made by an authorised Lumora service engineer. Damage caused by unauthorised repair is not covered by the guarantee.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "7. Insert: Dosing Update (March 2023)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Please keep this sheet with your User Manual. It applies to all AquaSpin 7 machines and should be read together with Section 4, Detergent and Dosing.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "This insert supersedes the dosing table in Section 4 for normal loads in soft water areas. Where the table and this sheet differ, follow this sheet. The amount for a normal load in a soft water area is reduced to 55 ml of liquid detergent.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "washer-dose-2023"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Dosing for lightly soiled loads, heavily soiled loads, medium-hard water and hard water is not affected by this sheet. Please continue to use the figures printed in the manual for those cases. If you are unsure of the hardness of your water, your local water supplier can tell you.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Why the dose has changed",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Modern liquid detergents are more concentrated, and soft water needs less product to lift soil. Using more than is necessary does not improve results. It can leave residue on clothes and in the detergent drawer, and it can lead to excess foam. Excess foam may cause the machine to display code E90.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "Helpful reminders",
+   "text": "",
+   "items": [
+    "Measure the dose with the cap or dosing ball supplied with your detergent, and pour it into the main wash compartment marked II.",
+    "Always follow the pack instructions if the detergent maker recommends a lower amount.",
+    "Do not add detergent directly to the drum when using a dosing ball unless the ball is placed on top of the laundry.",
+    "If clothes feel stiff or smell of detergent after washing, reduce the dose a little further and add a Rinse Plus option."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Lumora Home Appliances Ltd. thanks you for choosing the AquaSpin 7. For questions, please contact Lumora Customer Care using the details on the back cover of your manual.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

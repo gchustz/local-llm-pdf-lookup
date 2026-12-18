@@ -1,0 +1,864 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Weeks 7–8: Beaches and coasts",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "This fortnight: where the sand goes. Tides and waves (Weeks 1–6) are the engine. Beaches are what the engine pushes around.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Today's map",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Beach anatomy: what is where",
+    "Constructive vs destructive waves",
+    "Swash, backswash and longshore drift",
+    "Groynes: a case study at Kestle Point",
+    "Spits, bars and other sandy shapes",
+    "Sediment cells: the coast as a budget",
+    "Cliffs, platforms and retreat",
+    "Hard vs soft engineering",
+    "Lab 4 preview (bring boots)"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "What is a beach?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Beach: a store of loose sediment (sand, gravel, cobbles) that waves can move.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Not a thing. A temporary pile.",
+    "Sediment arrives, stays a while, leaves",
+    "Grain size sets the slope: coarse = steep, fine = gentle",
+    "Shingle beaches: steep, noisy, drain fast",
+    "Sandy beaches: flat, wide, hold water"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Why coarse = steep?",
+   "text": "Swash soaks into coarse gravel, so the backswash is weak and cannot drag material back down. Material stays high up the slope. On fine sand the water stays at the surface and flows back, flattening the beach.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Beach anatomy",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Cartoon: a beach in side view",
+   "text": "Side-on cross-section of a beach drawn as a friendly cartoon. On the left, a low dune with a grinning tuft of marram grass. Moving right: a flat shelf (the berm) with a small cartoon deckchair, then a sloping face running down to the waterline where a smiling wave breaks. Offshore, a gentle underwater bump (a bar) with a little fish sitting on it. Horizontal bracket arrows under the profile mark the zones. A dashed line shows high tide level at the foot of the berm and another dashed line shows low tide level lower on the slope. Clean line art, two colours.",
+   "items": [
+    "Dune",
+    "Backshore",
+    "Berm",
+    "Foreshore",
+    "Nearshore",
+    "Offshore bar",
+    "High tide",
+    "Low tide",
+    "Breaker zone"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "**Backshore**: above normal high tide, wet only in storms",
+    "**Foreshore**: between low and high tide, swash lives here",
+    "**Nearshore**: below low tide, waves break here",
+    "**Berm**: flat ridge built by the highest normal swash"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Tide range (Weeks 1–2) decides how wide the foreshore is. Big range = wide foreshore. Small range = narrow, steep strip.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Two kinds of wave, two kinds of beach",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Constructive wave: long, low, widely spaced; swash stronger than backswash; builds the beach.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Destructive wave: tall, steep, closely spaced; backswash stronger than swash; strips the beach.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Constructive vs destructive, at a glance",
+   "text": "Typical values only. Real seas are mixtures. Rule of thumb, not a law.",
+   "items": [],
+   "rows": [
+    [
+     "Feature",
+     "Constructive",
+     "Destructive"
+    ],
+    [
+     "Wave height",
+     "Low",
+     "High"
+    ],
+    [
+     "Wavelength",
+     "Long",
+     "Short"
+    ],
+    [
+     "Waves per minute",
+     "About 6–8",
+     "About 10–14"
+    ],
+    [
+     "Breaker type",
+     "Spilling",
+     "Plunging"
+    ],
+    [
+     "Net sediment movement",
+     "Onshore",
+     "Offshore"
+    ],
+    [
+     "Beach slope after",
+     "Gentler, with a berm",
+     "Flatter, with an offshore bar"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Calm summer weather tends to build the beach",
+    "Winter storms tend to pull it offshore into a bar",
+    "The sand has not left. It is parked in the bar.",
+    "Gentle swell in spring returns it. Seasonal cycle."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Exam tip",
+   "text": "If asked where the missing sand went after a storm, say \"offshore bar\" before you say \"gone\".",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Swash and backswash",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Swash: water rushing up the beach after a wave breaks.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Backswash: water draining back down the beach under gravity.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Swash goes up in the direction the wave was travelling",
+    "Backswash goes down the steepest line of slope",
+    "Those two directions are usually not the same",
+    "Every wave leaves grains a little way along the beach"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Longshore drift",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Longshore drift: the net movement of sediment along a coast by waves arriving at an angle.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Cartoon: the zigzag",
+   "text": "Plan view (from above) of a straight beach running left to right, sea at the top, land at the bottom. Slanting wave crests approach the shore from the upper left at an angle. A cartoon pebble with a face and tiny legs is shown at four successive positions, joined by a zigzag path: each upward-slanting leg (carried up the beach by swash, along the wave direction) is followed by a leg straight down the slope (backswash). The pebble looks dizzy but makes steady progress to the right. A bold straight arrow beside the beach shows the overall direction of travel.",
+   "items": [
+    "Sea",
+    "Land",
+    "Wave crests",
+    "Swash",
+    "Backswash",
+    "Net movement",
+    "Start",
+    "Pebble"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Up at an angle, down at a right angle to the shoreline",
+    "Result: a sawtooth path, a net shift along the beach",
+    "Also a longshore current in the surf zone, moving sand in the water",
+    "Beach drift + current = total longshore transport",
+    "Direction follows the dominant wave approach"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Updrift: the direction sediment is coming from. Downdrift: the direction it is going to.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Drift can reverse when the wind swings round",
+    "Net drift is the sum over years, not one afternoon",
+    "Rates: from almost nothing to hundreds of thousands of cubic metres a year on exposed coasts"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Think about it",
+   "text": "A wave that arrives exactly parallel to the beach produces swash and backswash along the same line. What happens to the net drift?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Case study: Kestle Point",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Small seaside town, one long sandy frontage",
+    "Wooden groynes installed in the last century to hold the beach",
+    "Beach in front of the promenade needed to stay put",
+    "Used in Lab 4 and on the data sheet problems"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Groyne: a wall built out from the shore, across the beach, to trap drifting sediment.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Sketch: groynes at Kestle Point (plan view, not to scale)",
+   "text": "Hand-drawn plan-view sketch, sea at the top, promenade wall along the bottom. Four parallel wooden groynes stick out from the promenade into the sea at right angles to the shore, drawn as thick brown bars with small post marks. Between the groynes the beach is shaded pale yellow. The sand is visibly deeper, with a fat wedge outline reaching the groyne tip, on the western (left) side of each groyne, and thin and narrow, nearly bare, on the eastern (right) side of each groyne. A large bold arrow running along the beach points east (right). A compass rose in a corner shows north up. Loose sketchy style with pencil shading and a few scribbled wave lines.",
+   "items": [
+    "Sea",
+    "Promenade",
+    "Groyne",
+    "Sand",
+    "N",
+    "W",
+    "E",
+    "Drift"
+   ],
+   "rows": [],
+   "facts": [
+    "sl-fig-groyne-sketch"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Look at the sketch. Where is the sand?",
+    "Say which side is updrift and which is downdrift",
+    "Which beach ends up higher, and why?",
+    "Lab 4, question 2"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "What groynes do, and what they cost",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Block the drift, so sand piles against them",
+    "Build a wider beach where it is wanted",
+    "Break the supply to the coast beyond them",
+    "Gaps and low groynes let some sand pass",
+    "Typical spacing: roughly one to two times groyne length"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Sediment starvation: a beach shrinks because less sediment arrives than leaves.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "The catch",
+   "text": "Groynes do not make sand. They move it from one place to another. A beach saved at one end of town can be a beach lost at the next town along.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Spits",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Spit: a long ridge of sand or shingle joined to land at one end and ending in open water at the other.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A spit forms where the coastline changes direction, such as at a bend or a river mouth, while longshore drift carries on in its old direction and keeps depositing sediment out into the deeper, calmer water beyond the turn. The free end grows outward. Waves arriving from a second direction curl that end round towards the land, so it recurves into a hook.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "sl-spit-formation"
+   ]
+  },
+  {
+   "type": "figure",
+   "title": "Cartoon: how to grow a spit",
+   "text": "Plan view cartoon of a coast running along the top of the frame, then turning sharply inland to the right, creating a bay below. A river mouth sits at the bend. A thick yellow tongue of sand extends straight out from the end of the straight coast across the mouth of the bay, ending with a small curled hook pointing toward the land. A big arrow along the straight section shows the drift. A second thinner arrow from a different direction hits the spit tip. Behind the spit, a sheltered patch with tufts of marsh grass and a cartoon heron.",
+   "items": [
+    "Land",
+    "Sea",
+    "Bay",
+    "River mouth",
+    "Spit",
+    "Recurved end",
+    "Main wave direction",
+    "Second wave direction",
+    "Salt marsh"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Behind the spit: calm water, mud and salt marsh",
+    "Storms can breach a spit and cut it in two",
+    "Spits are never finished: they move, lengthen, shorten",
+    "A spit that grows right across a bay makes a **bar**",
+    "A spit that joins an island to the mainland makes a **tombolo**"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Sandy shapes cheat sheet",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "Feature",
+     "Attached to land?",
+     "Key idea"
+    ],
+    [
+     "Spit",
+     "One end",
+     "Drift continues past a bend"
+    ],
+    [
+     "Bar",
+     "Both ends",
+     "Spit closes a bay; lagoon behind"
+    ],
+    [
+     "Tombolo",
+     "Both ends, via an island",
+     "Sand bridge to an island"
+    ],
+    [
+     "Barrier island",
+     "No",
+     "Long sandy ridge parallel to coast, lagoon behind"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Swash-aligned vs drift-aligned",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Swash-aligned beach: the beach faces the waves, so there is little drift.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Drift-aligned beach: the beach lies at an angle to the waves, so sediment travels along it.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Pocket beaches between headlands tend to be swash-aligned",
+    "Long straight beaches facing oblique waves are drift-aligned",
+    "Waves bend (refract) round headlands, so a bay often turns to face them",
+    "Time for a look at Week 5 refraction slides again if this is fuzzy"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Sediment cells",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Sediment cell: a stretch of coast within which sediment moves in a largely self-contained system.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Boundaries are usually big headlands or deep estuary mouths",
+    "Inside a cell: sources, transfers, sinks",
+    "**Sources**: eroding cliffs, rivers, offshore supply",
+    "**Transfers**: longshore drift, currents",
+    "**Sinks**: spits, dunes, deep water, estuaries",
+    "Sediment budget = inputs minus outputs"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Map: sediment cells of the study coast",
+   "text": "Simplified coastline map with sea on the right and land on the left, drawn in a flat, cheerful style. The coast has several rocky headlands sticking out into the sea, drawn as dark grey bumps. Between the headlands, the coast is divided into four sections, shaded in four different pastel colours and numbered 1 to 4 from top to bottom. A large named headland separates the second and third cells. Small arrows inside each cell show the direction of drift along that stretch. Small town dots and a river mouth are marked. A scale bar and north arrow are included.",
+   "items": [
+    "Cell 1",
+    "Cell 2",
+    "Cell 3",
+    "Cell 4",
+    "Gallow Head",
+    "Headland",
+    "River mouth",
+    "Drift",
+    "N",
+    "0–20 km"
+   ],
+   "rows": [],
+   "facts": [
+    "sl-fig-sediment-cell-map"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Plan coast defences cell by cell, not town by town",
+    "What you do in cell 2 can change cell 2 and its neighbours",
+    "Cell boundaries are leaky: big storms push sand past headlands",
+    "Rule: always ask what happens next door"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Budget thinking",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "equation",
+   "title": "",
+   "text": "\\Delta V = V_{\\text{in}} - V_{\\text{out}}",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "ΔV > 0: beach grows (accretion)",
+    "ΔV < 0: beach shrinks (erosion)",
+    "ΔV ≈ 0: dynamic equilibrium, still moving but not changing",
+    "Units: m³ per year"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Worked mini-example: a beach receives 12 000 m³ per year from a river and cliffs, and loses 15 000 m³ per year by drift. ΔV = 12 000 − 15 000 = −3 000 m³ per year. Net loss.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Cliffs and rock coasts",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "**Wave-cut platform: a gently sloping rock shelf left behind as a cliff retreats.**",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "**Hydraulic action**: waves force air and water into cracks",
+    "**Abrasion**: waves hurl sand and pebbles at the rock",
+    "**Attrition**: loose pieces knock together and become smaller and rounder",
+    "**Solution**: slightly acid water dissolves some rocks, such as limestone",
+    "Notch cut at the base, then the overhang collapses, then the cliff steps back",
+    "Debris at the foot gets ground up and joins the sediment supply"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Cartoon: the retreating cliff",
+   "text": "Side-on cartoon in three panels left to right showing a cliff over time. Panel one: a vertical cliff meeting the sea with a small notch at the waterline. Panel two: the notch is deeper and the overhanging rock has a crack, with a tiny worried gull. Panel three: the cliff top has moved back, a rubble heap sits at its base, and a gently sloping rock shelf runs out to sea. Dotted outlines show the old cliff positions.",
+   "items": [
+    "1. Notch",
+    "2. Overhang",
+    "3. Collapse",
+    "Old cliff line",
+    "Wave-cut platform",
+    "Rubble"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Protecting the coast: hard vs soft",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Defence options",
+   "text": "Costs vary hugely by site. Always check the cost per metre before you commit to an answer.",
+   "items": [],
+   "rows": [
+    [
+     "Option",
+     "Type",
+     "What it does",
+     "Downside"
+    ],
+    [
+     "Sea wall",
+     "Hard",
+     "Reflects wave energy",
+     "Costly; can scour the beach at its foot"
+    ],
+    [
+     "Rock armour (rip-rap)",
+     "Hard",
+     "Absorbs wave energy",
+     "Ugly, hard to walk over"
+    ],
+    [
+     "Groynes",
+     "Hard",
+     "Trap drifting sediment",
+     "Starve beaches beyond them"
+    ],
+    [
+     "Beach nourishment",
+     "Soft",
+     "Adds new sand",
+     "Needs repeating"
+    ],
+    [
+     "Dune planting",
+     "Soft",
+     "Binds sand with roots",
+     "Slow; needs fencing from trampling"
+    ],
+    [
+     "Managed retreat",
+     "Soft",
+     "Lets the sea in on purpose",
+     "Land and property are lost"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Hard engineering: structures that resist the sea",
+    "Soft engineering: working with natural processes",
+    "Hard fixes often shift the problem along the coast",
+    "Rising sea level makes every option harder over time"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "\"You do not stop the sea. You negotiate with it, and it keeps the minutes.\" — overheard on a field trip, source unclear",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Sea-level rise, briefly",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Warming water expands (thermal expansion)",
+    "Land ice melts and adds water to the ocean",
+    "Higher mean sea level means waves break further up the beach",
+    "Beaches tend to move landward, unless hemmed in by a wall",
+    "A beach trapped between sea and wall is called **coastal squeeze**"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Recap: Weeks 7–8",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Constructive waves build, destructive waves strip",
+    "Oblique waves + swash/backswash = longshore drift",
+    "Groynes catch drift, and starve what lies beyond",
+    "Spits grow where the coast turns and the drift carries on",
+    "Cells are budgets: inputs, outputs, and neighbours",
+    "Soft options work with the coast, hard ones fight it"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Lab 4 preview and reading",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Bring waterproof boots, a notebook and a phone for photos",
+    "Task A: measure beach profile with ranging poles and a clinometer",
+    "Task B: time 10 waves and count breaker types",
+    "Task C: draw your own sketch of any groyne you find, with the sand marked",
+    "Reading: the coastal processes chapter in the course text, sections on beaches and sediment budgets",
+    "Questions in office hours, or by email, not on the beach"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Next up",
+   "text": "Constants and formulas follow on the final two slides. The exam reuses them, so keep a copy.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

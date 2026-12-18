@@ -1,0 +1,211 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Results",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Source partitioning. Because the exudate carried a 13C signature far above that of the native soil organic matter, the CO2 evolved from each jar could be split into an exudate-derived fraction and a soil-derived fraction with a simple two-member mixing model. Recovery of the added label in the sum of CO2, microbial biomass and the extractable pool was 91 ± 4% in the subsoil jars at day 21, so we are satisfied that the mixing model did not leak appreciably. Unlabelled control jars, which received deionised water in the same volumes and on the same days, showed no drift in their 13C values and were used throughout as the baseline for priming.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Cumulative soil-derived CO2 from the Varnmoor subsoil is given in Table 2. Jars that received the three exudate pulses lost clearly more native carbon than the water controls, and the difference was already detectable after the first pulse. The excess accumulated steadily rather than in a single burst, and by the end of the incubation the treatment and control means were separated by well over two standard errors. The relative increase, which we take as our measure of priming, is given in the final column of the table.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 2. Cumulative soil-derived CO2-C from Varnmoor subsoil (30–60 cm) over 21 days, with and without three pulses of 13C-labelled artificial root exudate (ARE). Values are means ± SE, n = 6.",
+   "text": "Priming = (ARE − control) / control. Soil-derived CO2 was calculated from the 13C mixing model described under Incubation design.",
+   "items": [],
+   "rows": [
+    [
+     "Treatment",
+     "Soil-derived CO2-C (µg C g⁻¹ dry soil)",
+     "Exudate-derived CO2-C (µg C g⁻¹ dry soil)",
+     "Priming (%)"
+    ],
+    [
+     "Water control",
+     "412 ± 17",
+     "—",
+     "—"
+    ],
+    [
+     "ARE, three pulses",
+     "569 ± 21",
+     "683 ± 26",
+     "+38"
+    ],
+    [
+     "Difference",
+     "157 ± 27",
+     "—",
+     "—"
+    ]
+   ],
+   "facts": [
+    "base-priming-38"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Time course. The time course of primed CO2, expressed as the ratio of the soil-derived respiration rate in ARE jars to that in the controls, is shown in Fig. 2. The response was not constant. After each pulse the ratio rose quickly and then relaxed, and the largest excursion followed the first pulse. The second and third pulses produced smaller and somewhat broader responses, and between pulses the ratio did not return fully to unity. We read this as a progressive but diminishing stimulation, as would be expected if the pool being drawn on is finite or if the microbial community adjusts to the repeated input.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Figure 2. Time course of primed soil-derived CO2 in Varnmoor subsoil. Points are means of six jars; error bars are ± 1 SE. Dashed vertical lines mark the three exudate additions.",
+   "text": "Single-panel line plot. X-axis: days since first pulse, 0 to 21, ticks every 3 days. Y-axis: soil-derived CO2 respiration rate in ARE jars relative to control, ranging 0.8 to 3.2, with a horizontal dotted reference line at 1.0 labelled as no priming. One solid dark line with filled circle markers and small error bars, sampled daily for the first week and then every second day. The curve rises steeply from about 1.0 at day 0 to a clear sharp maximum at day 4, where the y-value is 2.7, then declines to about 1.4 by day 7. Two further smaller, broader humps follow the second pulse (day 7) and third pulse (day 14), peaking near 1.9 and 1.6, and the curve ends near 1.3 at day 21. Three thin dashed vertical lines at days 0, 7 and 14 labelled with pulse numbers. Annotate the maximum with a small arrow and the text of its day and value, read from the axes. Clean journal style, grayscale with one accent colour.",
+   "items": [
+    "Days since first pulse",
+    "Primed CO2 (ratio of ARE to control rate)",
+    "1.0 = no priming",
+    "Pulse 1",
+    "Pulse 2",
+    "Pulse 3",
+    "Day 4, 2.7×",
+    "0",
+    "3",
+    "6",
+    "9",
+    "12",
+    "15",
+    "18",
+    "21"
+   ],
+   "rows": [],
+   "facts": [
+    "base-peak-day4"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Replicate jars tracked one another closely. The coefficient of variation among the six ARE jars never exceeded 12% in any sampling interval, and the shape of the response was reproduced in each jar individually. A repeated-measures analysis of the soil-derived rate gave a significant treatment × time interaction (P < 0.01), which formalises the visual impression that the effect is concentrated in the days after each addition.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Topsoil versus subsoil. The same design was run in parallel on the 0–15 cm material from the same profile. The comparison between the two depths is shown in Fig. 3; see Fig. 3. Exudate-derived CO2 was of similar magnitude in the two soils, so the difference between them cannot be put down to the topsoil microbes simply failing to use the substrate. What differed was the response of the native carbon.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Figure 3. Priming of soil-derived CO2 over 21 days in topsoil (0–15 cm) and subsoil (30–60 cm). Bars are means ± SE, n = 6; n.s., not significant (Welch t-test, P > 0.05).",
+   "text": "Simple vertical bar chart with two bars on a shared y-axis labelled priming in percent relative to control, scale from −10 to 50. Left bar, labelled Topsoil, is very short, about 4 on the axis, light grey, with a visible error bar that crosses zero-ish range and a bold label above it reading +4% n.s. Right bar, labelled Subsoil, is tall, about 38 on the axis, dark filled, with a bold label above it reading +38%. A horizontal line at zero. No gridlines, no 3D effect, journal style.",
+   "items": [
+    "Priming of soil-derived CO2 (%)",
+    "Topsoil (0–15 cm)",
+    "Subsoil (30–60 cm)",
+    "+4% n.s.",
+    "+38%"
+   ],
+   "rows": [],
+   "facts": [
+    "base-topsoil-null"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Microbial biomass carbon, measured by chloroform fumigation extraction at day 21, was higher in ARE jars than in controls in both soils, but the increase was proportionally larger in the subsoil. Extractable mineral nitrogen in the subsoil ARE jars fell below that of the controls after the first pulse and remained lower to the end, whereas in topsoil the two treatments were indistinguishable. We return to this contrast below.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Discussion",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Three short pulses of a simple, sugar- and acid-based exudate mixture were enough to make a subsoil lose native carbon faster than it otherwise would. That is the principal result of this letter, and the question it raises is why the effect appears at depth and not near the surface. Several explanations for priming have been offered in the literature, and our data do not allow all of them to be excluded. We think, however, that one of them fits the pattern of our observations better than the rest: microbial mining of nitrogen from old organic matter.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The argument is one of stoichiometry. Artificial root exudate is almost pure carbon. A microbial community that receives it can burn some for energy and build biomass with the remainder, but growth needs nitrogen in roughly fixed proportion, and the exudate supplies none. The community must therefore find nitrogen elsewhere. In a soil where mineral nitrogen is scarce, the largest accessible store is the organic matter itself. Enzymes released to break down nitrogen-rich compounds in that matter will also release carbon, which then appears as extra CO2. Priming, on this view, is a by-product of the microbes' search for nitrogen and not a direct response to the carbon they were given.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Three observations support this reading. First, the subsoil organic matter is nitrogen-rich relative to what one expects of a material that has persisted for so long: its C:N ratio is 9.8, which is the signature of heavily microbially processed material with a large share of protein-like and amino-sugar nitrogen. Such material offers a good return of nitrogen per unit of carbon mineralised, and a small amount of decomposition goes a long way towards balancing a large carbon input. Second, extractable mineral nitrogen in the subsoil jars declined under exudate addition and stayed low, which is what one would see if the microbes were taking up nitrogen as fast as it appeared. Third, the effect faded with successive pulses, as would be expected if the most accessible nitrogen-bearing material is used up first or if the community's nitrogen demand is progressively met.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "base-nitrogen-mining"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The absence of a clear response in the topsoil is also consistent with this view. Topsoil at Varnmoor receives fresh litter every year and has a continuous supply of mineralised nitrogen. A community there that is given extra carbon has little reason to attack stable organic matter, and the nitrogen it needs can be obtained more cheaply from recent residues. The subsoil, by contrast, is starved of fresh inputs, and its microbes are probably carbon-limited in the first instance and nitrogen-limited as soon as carbon is supplied. A pulse of exudate pushes them from one limitation to the other, and the organic matter pays.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Alternative explanations considered",
+   "text": "Co-metabolism, in which exudate-fed microbes produce enzymes that incidentally attack older compounds, would predict priming in both soils and no link to nitrogen supply. Displacement of organic matter from mineral surfaces by organic acids in the exudate would predict an effect that scales with acid content, which we did not vary. Neither is excluded by our data, and both may contribute alongside nitrogen mining.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Limitations. The study has obvious limits. All soil came from a single site and a single profile, and the clay content, mineralogy and carbonate status of Varnmoor loess are not universal. The incubations were done in sealed jars at constant temperature and moisture, with sieved soil in which the pore structure and the spatial arrangement of roots and microbes had been disturbed. Real exudation is localised and continuous, not a series of three evenly mixed doses, and our artificial mixture lacks the complexity of the real thing, including the nitrogen-containing compounds that living roots do release. Finally, we inferred nitrogen mining from stoichiometry and from changes in mineral nitrogen. We did not measure extracellular enzyme activity or follow 15N, either of which would test the mechanism more directly.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Field tests are the obvious next step. Rooted soil cores, or in situ labelling with 13C-CO2 in the canopy combined with respiration partitioning at depth, would show whether subsoil priming occurs under realistic exudation. Adding nitrogen to some treatments should reduce the effect if our explanation is right, and a test of that kind needs only a few extra jars. Should the effect hold in the field, deep soil carbon that has been treated as stable on timescales of centuries may be more responsive to changes in rooting depth and plant productivity than current models assume.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Acknowledgements. We thank the staff of the Varnmoor Estate for access to the profile pit, and the laboratory technicians who handled the isotope analyses.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

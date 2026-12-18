@@ -1,0 +1,1061 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Notes to the accounts",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1. Accounting policies",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Hollin Ridge Joinery Ltd is a private company limited by shares and registered in England and Wales. Its registered office is at Unit 3, Mill Beck Trading Estate, Kelderby. The company makes and fits timber windows, doors, stairs and other joinery. It also undertakes a small amount of repair work.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The accounts have been prepared under the historical cost convention and in accordance with Section 1A of Financial Reporting Standard 102 and the provisions of the Companies Act 2006 applicable to companies subject to the small companies regime. The company has taken advantage of the exemption available to it from preparing a statement of cash flows.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The accounts are drawn up in sterling. Unless otherwise indicated, amounts in the tables are in thousands of pounds. A dash means that there was no amount to bring in under that heading.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Going concern",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The directors have considered the work booked in, the likely dates of payment for that work and the sums which the company will need to lay out on timber and wages in the meantime. They have looked at the cash figures month by month up to the end of June 2025. They have allowed for a slower start on two of the larger sites for which we have orders.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "On this footing the directors consider that the company has sufficient resources to carry on trading for the foreseeable future. They have accordingly prepared the accounts on the going concern basis.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Turnover",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Turnover is the amount earned on goods supplied and work done, less trade discounts, returns and VAT. For goods made for collection we take the sale into account when the customer collects them. Where we undertake delivery, we do so on delivery. A payment made by a customer to secure a place in the workshop programme is carried in creditors until the work to which it relates has been done.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Where fitting forms a substantial part of the order, we take account of work completed on site by the year end. For a job extending over several months we use the agreed prices for the individual plots or items finished. We check these against the foreman's sheets and any valuation agreed with the customer. We make full provision for a loss on a job as soon as it becomes apparent.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We charge volume rebates earned by Marlow & Pike Developments to administrative expenses. These amounted to £60,000 for 2023.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "y1-customer-rebate-policy"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Stocks and work in progress",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Stocks are valued at the lower of cost and estimated selling price less costs still to be incurred in completing and selling the goods. We use the oldest purchase prices first in charging timber and bought-in fittings to jobs. Where we buy a particular piece of timber or a set of ironmongery for one order we use the actual cost of that purchase.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Work in progress includes materials put into the job, direct wages and a share of workshop overheads based on a normal working week. It includes no allowance for profit. The workshop manager goes through the stock sheets with the buyers after the Christmas count. An allowance is made for short ends, damaged boards and fittings for ranges which we no longer make.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Tangible fixed assets",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Fixed assets are shown at cost less depreciation and any provision for impairment. Cost includes carriage, installation and the cost of bringing a machine into working order. Routine servicing and the replacement of cutters and other small tools are charged against income as the expense is incurred.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Basis of depreciation",
+   "text": "Depreciation is charged in equal monthly amounts from the date the asset is ready for use. We deduct any estimated value on disposal in arriving at the amount to be written off.",
+   "items": [],
+   "rows": [
+    [
+     "Class of asset",
+     "Period of write-off"
+    ],
+    [
+     "Improvements to leasehold premises",
+     "Remaining term of the lease"
+    ],
+    [
+     "Workshop plant and machinery",
+     "5 to 12 years"
+    ],
+    [
+     "Motor vehicles",
+     "4 to 6 years"
+    ],
+    [
+     "Office equipment and furniture",
+     "3 to 5 years"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Leases and hire purchase",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Rent under an operating lease is spread evenly over the term of the lease. Any rent-free period is taken into account in working out the charge for the whole term. Service charges are dealt with in the period to which they relate.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Assets bought on hire purchase are included in fixed assets at their cash price and depreciated on the same basis as assets bought outright. The capital outstanding is included in creditors. The interest element of each agreement is charged to profit and loss so as to give a constant rate of interest on the balance outstanding.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Debtors and creditors",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Trade debtors and creditors on ordinary terms are recorded at the amount of the invoice. At the year end we consider each overdue account separately and make an allowance where there is doubt about collection. We include sums held back by a builder under the terms of a contract in trade debtors once the relevant work has been valued and agreed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Pensions and holiday pay",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The company pays contributions into a defined contribution pension scheme. The charge for the year is the amount due for the pay periods falling in the year. We also provide for the cost of holiday earned by employees and left to take at 31 December. The Christmas shutdown usually accounts for most of the holiday owing at the last pay day.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Taxation",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Current tax is calculated on the taxable profit for the year using the rates of corporation tax in force for the period. Deferred tax is provided on timing differences which have arisen by the balance sheet date and have yet to reverse. We use the rates enacted or substantively enacted at that date which we expect to apply when the differences reverse. Deferred tax balances are not discounted.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2. Turnover and operating profit",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "All turnover arose in the United Kingdom. The split below follows the way in which orders are entered in the works book. Where we supply and fit our own joinery the whole order goes under supply and fit. Repairs include work taken in at the bench for local customers.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Turnover by type of order",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2023 £’000",
+     "2022 £’000"
+    ],
+    [
+     "Supply only",
+     "2,746",
+     "2,582"
+    ],
+    [
+     "Supply and fit",
+     "1,938",
+     "1,789"
+    ],
+    [
+     "Repairs and sundry work",
+     "136",
+     "129"
+    ],
+    [
+     "Total turnover",
+     "4,820",
+     "4,500"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Operating result",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2023 £’000",
+     "2022 £’000"
+    ],
+    [
+     "Turnover",
+     "4,820",
+     "4,500"
+    ],
+    [
+     "Cost of sales",
+     "(3,462)",
+     "(3,255)"
+    ],
+    [
+     "Gross profit",
+     "1,358",
+     "1,245"
+    ],
+    [
+     "Distribution costs",
+     "(218)",
+     "(206)"
+    ],
+    [
+     "Administrative expenses",
+     "(645)",
+     "(609)"
+    ],
+    [
+     "Operating profit",
+     "495",
+     "430"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Operating margin is operating profit divided by turnover, expressed as a percentage. On the figures above it was 10.3% for the year (2022, 9.6%). Interest on our borrowings and the tax charge come out after operating profit.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Amounts charged in arriving at operating profit",
+   "text": "The rent figure covers the workshops, stores and office. Rates and the estate service charge are excluded from it.",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2023 £’000",
+     "2022 £’000"
+    ],
+    [
+     "Depreciation of assets owned outright",
+     "84",
+     "79"
+    ],
+    [
+     "Depreciation of assets on hire purchase",
+     "24",
+     "21"
+    ],
+    [
+     "Rent of premises",
+     "126",
+     "114"
+    ],
+    [
+     "Hire of equipment under operating leases",
+     "12",
+     "10"
+    ],
+    [
+     "Loss on disposal of fixed assets",
+     "2",
+     "1"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3. Employees and directors",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Average number employed during the year, including working directors",
+   "text": "We count each person on the payroll at the end of the month, including part-time staff and apprentices. Fitters engaged on a subcontract basis are excluded.",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2023 Number",
+     "2022 Number"
+    ],
+    [
+     "Workshop and stores",
+     "33",
+     "32"
+    ],
+    [
+     "Fitting and delivery",
+     "9",
+     "8"
+    ],
+    [
+     "Office and management",
+     "8",
+     "8"
+    ],
+    [
+     "Total",
+     "50",
+     "48"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Staff costs",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2023 £’000",
+     "2022 £’000"
+    ],
+    [
+     "Wages and salaries",
+     "1,558",
+     "1,449"
+    ],
+    [
+     "Employer’s National Insurance",
+     "152",
+     "143"
+    ],
+    [
+     "Employer’s pension contributions",
+     "54",
+     "49"
+    ],
+    [
+     "Total",
+     "1,764",
+     "1,641"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Included in wages and salaries is £146,000 for the directors (2022, £138,000). Pension contributions paid or payable by the company for the directors came to £9,000 (2022, £8,000). Three directors were members of the scheme in each year.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The amount owing to the pension scheme at 31 December was £8,000 (2022, £7,000). This includes the deductions made from employees’ pay in December. The full amount was paid over in January.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4. Interest payable and similar charges",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Interest charged for the year",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2023 £’000",
+     "2022 £’000"
+    ],
+    [
+     "Bank loan and overdraft",
+     "16",
+     "12"
+    ],
+    [
+     "Hire purchase agreements",
+     "7",
+     "6"
+    ],
+    [
+     "Total interest payable",
+     "23",
+     "18"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The overdraft was used chiefly in the spring when we took delivery of two parcels of hardwood in fairly quick succession. There was no amount drawn on the overdraft at either year end.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5. Tax on profit",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Tax charge for the year",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2023 £’000",
+     "2022 £’000"
+    ],
+    [
+     "Corporation tax on the year’s profit",
+     "104",
+     "75"
+    ],
+    [
+     "Underprovision for the previous year",
+     "1",
+     "–"
+    ],
+    [
+     "Total current tax",
+     "105",
+     "75"
+    ],
+    [
+     "Deferred tax on timing differences",
+     "7",
+     "5"
+    ],
+    [
+     "Tax on profit",
+     "112",
+     "80"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Profit before tax was £472,000 (2022, £412,000). The main rate of corporation tax rose from 19% to 25% on 1 April 2023. Our accounting year has three months at the old rate and nine at the new. This accounts for the greater part of the increase in the tax charge.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Deferred tax provision",
+   "text": "The provision relates wholly to the excess of capital allowances claimed on plant and vehicles over the depreciation charged in the accounts.",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2023 £’000",
+     "2022 £’000"
+    ],
+    [
+     "At 1 January",
+     "43",
+     "38"
+    ],
+    [
+     "Charged to profit and loss",
+     "7",
+     "5"
+    ],
+    [
+     "At 31 December",
+     "50",
+     "43"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "6. Tangible fixed assets",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Movement in the year ended 31 December 2023",
+   "text": "All amounts are in £’000.",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "Leasehold improvements",
+     "Plant and machinery",
+     "Motor vehicles",
+     "Office equipment and furniture",
+     "Total"
+    ],
+    [
+     "Cost at 1 January",
+     "160",
+     "846",
+     "256",
+     "68",
+     "1,330"
+    ],
+    [
+     "Additions",
+     "24",
+     "112",
+     "46",
+     "8",
+     "190"
+    ],
+    [
+     "Disposals",
+     "–",
+     "(38)",
+     "(32)",
+     "(4)",
+     "(74)"
+    ],
+    [
+     "Cost at 31 December",
+     "184",
+     "920",
+     "270",
+     "72",
+     "1,446"
+    ],
+    [
+     "Depreciation at 1 January",
+     "64",
+     "478",
+     "144",
+     "46",
+     "732"
+    ],
+    [
+     "Charge for the year",
+     "16",
+     "54",
+     "30",
+     "8",
+     "108"
+    ],
+    [
+     "On disposals",
+     "–",
+     "(34)",
+     "(24)",
+     "(4)",
+     "(62)"
+    ],
+    [
+     "Depreciation at 31 December",
+     "80",
+     "498",
+     "150",
+     "50",
+     "778"
+    ],
+    [
+     "Net book value at 31 December 2023",
+     "104",
+     "422",
+     "120",
+     "22",
+     "668"
+    ],
+    [
+     "Net book value at 31 December 2022",
+     "96",
+     "368",
+     "112",
+     "22",
+     "598"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The larger items bought during the year were a four-sided planer and a replacement delivery van. The cost of the planer includes the electrical work and alterations to the dust extraction needed to put it into service. The work on the premises was mainly to the floor and loading doors of the second workshop.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Plant and vehicles held on hire purchase had a net book value of £134,000 at 31 December (2022, £106,000). We received £10,000 for the items sold during the year. Their book value at the date of sale was £12,000.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "7. Stocks",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Stocks at 31 December",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2023 £’000",
+     "2022 £’000"
+    ],
+    [
+     "Timber and sheet materials",
+     "286",
+     "264"
+    ],
+    [
+     "Glass, ironmongery and other supplies",
+     "94",
+     "89"
+    ],
+    [
+     "Work in progress",
+     "172",
+     "151"
+    ],
+    [
+     "Finished goods",
+     "38",
+     "46"
+    ],
+    [
+     "Total",
+     "590",
+     "550"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Finished goods consist largely of frames and doors awaiting collection or a delivery date from the site office. We have left out timber held here for customers who supplied their own materials. This is kept on a separate rack and marked with the job number.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "8. Debtors",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Amounts due to the company",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2023 £’000",
+     "2022 £’000"
+    ],
+    [
+     "Trade debtors",
+     "716",
+     "662"
+    ],
+    [
+     "Other debtors",
+     "26",
+     "24"
+    ],
+    [
+     "Prepayments and accrued income",
+     "64",
+     "58"
+    ],
+    [
+     "Total",
+     "806",
+     "744"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Trade debtors include retentions of £42,000 (2022, £36,000). Of these, £11,000 is due for release more than twelve months after the balance sheet date (2022, £9,000). The dates depend on the end of the maintenance period for each site. We keep a separate diary of these as the dates can be some way apart even on the same estate.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "9. Premises and operating lease commitments",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The company occupies adjoining units on Mill Beck Trading Estate. Unit 3 houses the machine shop and office. We use Unit 4 for assembly, finishing and storage. Under the lease of Unit 4 we are required to leave a refundable deposit of £18,000 with the landlord, Kelderby Estates, who holds the money. It is included in other debtors and is due back at the end of the tenancy.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "y1-lease-deposit"
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Minimum payments falling due under non-cancellable operating leases at 31 December",
+   "text": "The figures include the hire of the yard truck and the office copier. They exclude VAT and amounts payable for maintenance.",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2023 £’000",
+     "2022 £’000"
+    ],
+    [
+     "Within one year",
+     "138",
+     "138"
+    ],
+    [
+     "After one year and within five years",
+     "464",
+     "492"
+    ],
+    [
+     "After five years",
+     "90",
+     "188"
+    ],
+    [
+     "Total",
+     "692",
+     "818"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The next rent review on Unit 3 falls in September 2025. We have used the rent presently payable for the period after the review as the new figure has yet to be agreed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "10. Creditors",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Amounts falling due within one year",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2023 £’000",
+     "2022 £’000"
+    ],
+    [
+     "Bank loan",
+     "40",
+     "40"
+    ],
+    [
+     "Hire purchase instalments",
+     "35",
+     "28"
+    ],
+    [
+     "Trade creditors",
+     "384",
+     "352"
+    ],
+    [
+     "Payments on account from customers",
+     "76",
+     "68"
+    ],
+    [
+     "Corporation tax",
+     "104",
+     "75"
+    ],
+    [
+     "VAT, PAYE and National Insurance",
+     "98",
+     "91"
+    ],
+    [
+     "Other creditors",
+     "18",
+     "16"
+    ],
+    [
+     "Accruals and deferred income",
+     "87",
+     "80"
+    ],
+    [
+     "Total",
+     "842",
+     "750"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Amounts falling due after more than one year",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2023 £’000",
+     "2022 £’000"
+    ],
+    [
+     "Bank loan",
+     "120",
+     "160"
+    ],
+    [
+     "Hire purchase instalments",
+     "54",
+     "43"
+    ],
+    [
+     "Total",
+     "174",
+     "203"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The bank loan is repayable in quarterly instalments of £10,000, with the last payment due in December 2027. Interest is payable quarterly in addition. The bank holds a fixed and floating charge over the assets of the company as security for the loan and the overdraft facility.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The hire purchase figures give the capital left to pay. The agreements are secured on the individual machines and vehicles concerned. All the instalments shown as due after one year fall due within five years.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "11. Share capital and reserves",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There were 10,000 ordinary shares of £1 each in issue and fully paid throughout both years. Each share carries one vote and the same entitlement to dividends and to any distribution of capital. The profit and loss account represents profits retained in the business after payment of dividends.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Movement on the profit and loss account",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2023 £’000",
+     "2022 £’000"
+    ],
+    [
+     "Balance at 1 January",
+     "1,094",
+     "882"
+    ],
+    [
+     "Profit for the financial year",
+     "360",
+     "332"
+    ],
+    [
+     "Dividends paid",
+     "(140)",
+     "(120)"
+    ],
+    [
+     "Balance at 31 December",
+     "1,314",
+     "1,094"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Two dividends of £7 per ordinary share were paid in the year, in June and December (2022, two payments of £6 per share). No further dividend had been declared at 31 December.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

@@ -1,0 +1,828 @@
+{
+ "summary": "A fictional PDF library on one soil-ecology question: do pulses of artificial root exudate (ARE) prime decomposition of old carbon in subsoil? A 2014 letter reports +38% priming in loess subsoil from Varnmoor. A 2017 methods paper and a 2018 four-site field trial report the same effect (+31% and +22%). A 2019 preregistered replication finds no effect and gives two reasons: the soils were air-dried and rewetted, and the dose was lower. A 2021 thesis by the methods paper's first author revises her own paper. It corrects for end-member drift, and the estimate shrinks to a non-significant +9%. A 2023 review brings everything together. Two documents define 'subsoil' differently (30–60 cm vs. 25–50 cm below the plough layer), and two define 'priming effect' differently (relative % at day 21 vs. absolute mg C kg⁻¹ over 60 days). The library has 56 searchable facts, 13 of them visible only in figures. All authors, journals, sites and data are invented.",
+ "docs": [
+  {
+   "id": "baseline",
+   "title": "Exudate pulses prime old carbon in loess subsoil",
+   "author": "Maren Okafor-Lindqvist and Tobias Renning (Soil Process Letters)",
+   "date": "2014-03-11",
+   "synopsis": "A short, confident letter-style paper. In jar incubations of Varnmoor loess subsoil, three pulses of 13C-labelled artificial root exudate raised soil-derived CO2 by 38% over 21 days. Topsoil showed no effect. The authors propose microbial nitrogen mining as the mechanism.",
+   "sections": [
+    {
+     "title": "Introduction",
+     "brief": "Terse framing: subsoil holds old, 'stable' carbon that root exudates might unlock. Give the paper's explicit definition of subsoil as the 30–60 cm depth interval, stated in one bold sentence. End with a one-line hypothesis.",
+     "pages": 1,
+     "facts": [
+      "base-subsoil-def"
+     ]
+    },
+    {
+     "title": "Site and soils",
+     "brief": "Describe the invented Varnmoor research farm: a loess plateau under permanent grassland, sampled in autumn 2012 with a hand auger. Include Table 1 with soil properties for the 0–15 cm and 30–60 cm layers, including pH 6.1 and SOC 0.42% for the subsoil.",
+     "pages": 1,
+     "facts": [
+      "base-varnmoor-ph"
+     ]
+    },
+    {
+     "title": "Incubation design",
+     "brief": "Methods in compact prose. Cover the ARE recipe (glucose, citrate, alanine), labelled at 99 atom% 13C. Give the dosing schedule, temperature, moisture and replication. Define the priming effect precisely as a relative quantity measured at a fixed day.",
+     "pages": 2,
+     "facts": [
+      "base-are-dose",
+      "base-incubation-conditions",
+      "base-priming-def"
+     ]
+    },
+    {
+     "title": "Results",
+     "brief": "Table 2 gives cumulative soil-derived CO2 and the headline +38% priming. Figure 2 is a time-course line plot of primed CO2. Its peak day and peak magnitude are visible only in the plot and never stated in the text. Figure 3 is a bar chart comparing topsoil and subsoil. The topsoil value appears only on the bar label, and the text just says 'see Fig. 3'.",
+     "pages": 3,
+     "facts": [
+      "base-priming-38",
+      "base-peak-day4",
+      "base-topsoil-null"
+     ]
+    },
+    {
+     "title": "Discussion",
+     "brief": "Argue for N-mining: microbes decompose N-rich old organic matter to balance the C-rich exudate. Cite the subsoil C:N ratio. Briefly note limitations (one site, lab only) and call for field tests.",
+     "pages": 2,
+     "facts": [
+      "base-nitrogen-mining"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "methods",
+   "title": "Partitioning soil-derived CO2 under labelled substrate additions: a two-pool isotope approach with uncertainty propagation",
+   "author": "Ines Varga-Holt and Maren Okafor-Lindqvist (Isotope Methods in Soil Science)",
+   "date": "2017-08-22",
+   "synopsis": "A teaching-style, equation-heavy methods paper. It formalises the two-pool 13C mixing model, adds a fractionation correction and Monte Carlo uncertainty, and reanalyses the archived Varnmoor jars, finding +31% priming. It assumes the soil end-member is constant over the incubation.",
+   "sections": [
+    {
+     "title": "Rationale",
+     "brief": "Explain, patiently and with an instructional tone, why partitioning CO2 sources is needed to measure priming. Explain that published studies rarely report uncertainty. Give no numbers.",
+     "pages": 1,
+     "facts": []
+    },
+    {
+     "title": "The two-pool mixing model",
+     "brief": "Present Equations 1–4 step by step. Eq. 2 is the fraction of soil-derived CO2. State the soil end-member value and the explicit assumption that it stays constant for the whole incubation. Eq. 4 applies the fractionation correction.",
+     "pages": 3,
+     "facts": [
+      "meth-two-pool-eq",
+      "meth-endmember",
+      "meth-fractionation"
+     ]
+    },
+    {
+     "title": "Uncertainty propagation",
+     "brief": "Describe the Monte Carlo procedure and its number of draws. Figure 3 is a sensitivity curve of the priming estimate against end-member shift. The shift at which priming crosses zero is readable only from the figure.",
+     "pages": 2,
+     "facts": [
+      "meth-monte-carlo",
+      "meth-sensitivity-18"
+     ]
+    },
+    {
+     "title": "Worked example: Varnmoor reanalysis",
+     "brief": "Apply the method to the 2014 jars. Table 3 lists the headspace sampling days and gives the reanalysed priming estimate with its CI. Figure 4 is a Keeling plot for one day-4 control jar, and its intercept is printed only on the plot.",
+     "pages": 2,
+     "facts": [
+      "meth-headspace-schedule",
+      "meth-priming-31",
+      "meth-keeling-intercept"
+     ]
+    },
+    {
+     "title": "Recommendations",
+     "brief": "A bulleted checklist for future studies, including a minimum number of replicate jars. Advise measuring the end-member 'at least once'.",
+     "pages": 2,
+     "facts": [
+      "meth-replicates-5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "field-trial",
+   "title": "In situ exudate injection primes subsoil carbon across four upland sites",
+   "author": "Declan Ashworth-Mbeki, Rosalind Teague and Femi Adeyemi-Strand (Northern Agroecosystems)",
+   "date": "2018-11-05",
+   "synopsis": "A practical, agronomy-minded field paper. ARE was injected through buried ports at four invented upland sites over two growing seasons (2016–2017). Pooled priming was +22%, with large differences between sites. The authors define subsoil differently from the 2014 paper.",
+   "sections": [
+    {
+     "title": "Introduction",
+     "brief": "Frame the question as relevant to farm carbon. Explicitly define subsoil as 'below the plough layer, 25–50 cm', and note in one sentence that this differs from lab studies.",
+     "pages": 1,
+     "facts": [
+      "ft-subsoil-def"
+     ]
+    },
+    {
+     "title": "Sites",
+     "brief": "Table 1 describes Varnmoor, Corrach Fell, Lisdune Flats and Ostergaard Heath (texture, pH, land use). Ostergaard Heath is a sandy podzol. Note in the text the summer 2016 drought at Lisdune Flats.",
+     "pages": 2,
+     "facts": [
+      "ft-ostergaard-ph",
+      "ft-lisdune-drought"
+     ]
+    },
+    {
+     "title": "Injection protocol",
+     "brief": "Give the injection volume, depth and frequency. Figure 2 is a field photograph with an overlaid sketch of the port layout. The geometry and spacing are visible only in the picture.",
+     "pages": 2,
+     "facts": [
+      "ft-injection-volume",
+      "ft-port-photo"
+     ]
+    },
+    {
+     "title": "Results",
+     "brief": "Table 3 gives pooled priming and year-by-year values. Figure 4 is a per-site bar chart. The Corrach Fell and Ostergaard Heath values appear only as bar labels, and the text says only that sites 'varied widely'.",
+     "pages": 4,
+     "facts": [
+      "ft-mean-priming-22",
+      "ft-year-effect",
+      "ft-corrach-41",
+      "ft-ostergaard-neg6"
+     ]
+    },
+    {
+     "title": "Discussion and management implications",
+     "brief": "Propose a soil pH threshold below which priming disappears. Speculate about liming. End with management cautions for farmers.",
+     "pages": 2,
+     "facts": [
+      "ft-ph-threshold"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "replication",
+   "title": "No evidence for exudate-induced subsoil priming in a preregistered replication",
+   "author": "Priya Halvorsen and Kenji Draycott (Annals of Rhizosphere Research)",
+   "date": "2019-06-17",
+   "synopsis": "A careful, hedged, preregistered replication of the 2014 protocol using Brackwater Ridge loess. It finds no priming (−3%, ns) and gives two stated reasons: air-drying and rewetting depleted the labile pool, and a lower exudate dose was used. It defines the priming effect in absolute terms.",
+   "sections": [
+    {
+     "title": "Introduction and preregistration",
+     "brief": "Neutral tone. Explain the motivation for replication and give the registry and ID.",
+     "pages": 1,
+     "facts": [
+      "rep-prereg"
+     ]
+    },
+    {
+     "title": "Soils and deviations from the original protocol",
+     "brief": "Table 1 describes the Brackwater Ridge soil, chosen as a close loess analogue. List the deviations openly, especially the air-drying, sieving and rewetting history.",
+     "pages": 2,
+     "facts": [
+      "rep-brackwater",
+      "rep-air-dried"
+     ]
+    },
+    {
+     "title": "Design",
+     "brief": "Give the dose actually used and explain why (limited supply of labelled glucose). Define the priming effect as an absolute quantity over 60 days, and note that this differs from the original.",
+     "pages": 1,
+     "facts": [
+      "rep-dose-20",
+      "rep-priming-def"
+     ]
+    },
+    {
+     "title": "Results",
+     "brief": "Table 2 gives the null priming result in both absolute and relative terms. Figure 2 plots control respiration over time. The size of the early decline (the rewetting flush fading) is visible only in the figure.",
+     "pages": 2,
+     "facts": [
+      "rep-priming-null",
+      "rep-rewet-flush"
+     ]
+    },
+    {
+     "title": "Discussion",
+     "brief": "State the two reasons for failure clearly and give the power analysis. Avoid accusing the original authors, and invite a joint study.",
+     "pages": 2,
+     "facts": [
+      "rep-stated-reasons",
+      "rep-power"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "review",
+   "title": "Subsoil priming by root exudates: a decade of contested evidence",
+   "author": "Saoirse Tamblyn (Critical Reviews in Belowground Ecology)",
+   "date": "2023-02-28",
+   "synopsis": "A wry, synoptic review of 14 studies. It tabulates conflicting definitions, meta-analyses effect sizes (pooled +19%, shrinking over time), proposes a dose threshold and a 'three-gate' conceptual model, and flags methodological pitfalls.",
+   "sections": [
+    {
+     "title": "Introduction",
+     "brief": "Use a lively opening about 'the priming wars'. State the scope and the number of studies reviewed.",
+     "pages": 2,
+     "facts": [
+      "rev-scope"
+     ]
+    },
+    {
+     "title": "What do we mean by priming and subsoil?",
+     "brief": "Table 1 compares the definitions used across studies (relative vs. absolute priming, and the depth ranges for subsoil). It recommends one standard.",
+     "pages": 2,
+     "facts": [
+      "rev-definitions-table"
+     ]
+    },
+    {
+     "title": "Evidence synthesis",
+     "brief": "Figure 2 is a forest plot, and the pooled estimate appears only on its bottom diamond label. Figure 3 is a scatter of effect size against publication year, with the slope printed only on the plot. The text proposes a dose threshold.",
+     "pages": 4,
+     "facts": [
+      "rev-meta-19",
+      "rev-decline",
+      "rev-dose-threshold"
+     ]
+    },
+    {
+     "title": "Methodological pitfalls",
+     "brief": "Discuss end-member drift, citing the 2021 thesis, and soil rewetting artefacts. Give a recommended minimum pre-incubation period.",
+     "pages": 3,
+     "facts": [
+      "rev-endmember-pitfall",
+      "rev-rewetting"
+     ]
+    },
+    {
+     "title": "Outlook",
+     "brief": "Lament the lack of field data. Figure 5 is a conceptual diagram of the three gates, labelled only in the figure. Close with a research agenda.",
+     "pages": 3,
+     "facts": [
+      "rev-field-gap",
+      "rev-conceptual-diagram"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thesis",
+   "title": "Tracing old carbon: isotope partitioning and the fragility of subsoil priming",
+   "author": "Ines Varga-Holt (PhD thesis, University of Kestrel Downs)",
+   "date": "2021-09-30",
+   "synopsis": "A reflective, first-person doctoral thesis. It re-measures the soil end-member and finds it drifts during incubation. Chapter 4 revises the author's own 2017 methods paper, cutting priming from +31% to a non-significant +9%, and raises the replicate recommendation. Chapter 5 shows that rewetted soils need a long pre-incubation.",
+   "sections": [
+    {
+     "title": "Front matter and abstract",
+     "brief": "Title page, acknowledgments (warm and personal) and the abstract. Name the supervisor and examiners.",
+     "pages": 4,
+     "facts": [
+      "th-supervisor"
+     ]
+    },
+    {
+     "title": "Chapter 1: Introduction",
+     "brief": "Personal account of how the 2014 result inspired the project. Pose three research questions in prose.",
+     "pages": 8,
+     "facts": []
+    },
+    {
+     "title": "Chapter 2: Literature review",
+     "brief": "Narrative review of priming studies up to 2020, including the 2019 replication. Adopt the 30–60 cm subsoil definition without discussion.",
+     "pages": 10,
+     "facts": []
+    },
+    {
+     "title": "Chapter 3: Re-measuring the soil end-member",
+     "brief": "New jars with the end-member measured at every harvest. Figure 3.4 shows end-member drift over 21 days, with the magnitude readable only from the plot. Report the incubator failure and the excluded jars.",
+     "pages": 10,
+     "facts": [
+      "th-endmember-drift",
+      "th-cabinet-b"
+     ]
+    },
+    {
+     "title": "Chapter 4: Revisiting Varga-Holt and Okafor-Lindqvist (2017)",
+     "brief": "Candid self-revision. Introduce Eq. 4.3 with a time-varying end-member. Table 4.2 gives the revised priming estimate. Raise the replicate recommendation and say explicitly that it replaces the 2017 advice.",
+     "pages": 12,
+     "facts": [
+      "th-drift-correction-eq",
+      "th-priming-9",
+      "th-replicates-8"
+     ]
+    },
+    {
+     "title": "Chapter 5: Rewetting and pre-incubation",
+     "brief": "Experiment testing four pre-incubation durations after rewetting. Figure 5.2 shows priming recovering with longer pre-incubation. The value at the longest duration appears only in the figure.",
+     "pages": 8,
+     "facts": [
+      "th-pre-incubation",
+      "th-rewet-recovery"
+     ]
+    },
+    {
+     "title": "Chapter 6: Synthesis",
+     "brief": "Concludes that priming is real but small. State the overall claim. Reflect on what it means to correct one's own published work.",
+     "pages": 6,
+     "facts": [
+      "th-synthesis-claim"
+     ]
+    },
+    {
+     "title": "Appendices",
+     "brief": "Data and code availability, including the repository accession ID. Add raw jar tables.",
+     "pages": 2,
+     "facts": [
+      "th-raw-data-archive"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "base-subsoil-def",
+   "doc": "baseline",
+   "statement": "Subsoil is defined as the 30–60 cm depth interval.",
+   "where": "text",
+   "conflicts_with": [
+    "ft-subsoil-def"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "base-varnmoor-ph",
+   "doc": "baseline",
+   "statement": "Varnmoor subsoil (30–60 cm) has pH 6.1 and SOC 0.42%.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "base-are-dose",
+   "doc": "baseline",
+   "statement": "Three ARE pulses of 50 µg C g⁻¹ soil were added on days 0, 7 and 14.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "base-incubation-conditions",
+   "doc": "baseline",
+   "statement": "Jars were incubated at 15 °C and 60% water-holding capacity, n = 6.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "base-priming-def",
+   "doc": "baseline",
+   "statement": "Priming effect is defined as the percentage increase in cumulative soil-derived CO2 over the control at day 21.",
+   "where": "text",
+   "conflicts_with": [
+    "rep-priming-def"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "base-priming-38",
+   "doc": "baseline",
+   "statement": "ARE pulses increased soil-derived CO2 from subsoil by 38% over 21 days.",
+   "where": "table",
+   "conflicts_with": [
+    "rep-priming-null",
+    "th-priming-9"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "base-peak-day4",
+   "doc": "baseline",
+   "statement": "Primed CO2 peaked on day 4 after the first pulse, at 2.7 times the control rate.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "base-topsoil-null",
+   "doc": "baseline",
+   "statement": "Topsoil (0–15 cm) showed only +4% priming, not significant.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "base-nitrogen-mining",
+   "doc": "baseline",
+   "statement": "Proposed mechanism is microbial N mining, supported by a subsoil C:N ratio of 9.8.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "meth-two-pool-eq",
+   "doc": "methods",
+   "statement": "Eq. 2: f_soil = (δ_total − δ_substrate) / (δ_soil − δ_substrate).",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "meth-endmember",
+   "doc": "methods",
+   "statement": "The soil end-member δ13C is −26.4‰, taken from unamended controls and assumed constant over the incubation.",
+   "where": "text",
+   "conflicts_with": [
+    "th-endmember-drift"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "meth-fractionation",
+   "doc": "methods",
+   "statement": "Eq. 4 applies a 1.2‰ respiratory fractionation correction.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "meth-monte-carlo",
+   "doc": "methods",
+   "statement": "Uncertainty is propagated with 10,000 Monte Carlo draws.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "meth-sensitivity-18",
+   "doc": "methods",
+   "statement": "The priming estimate crosses zero if the soil end-member shifts by more than 1.8‰.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "meth-headspace-schedule",
+   "doc": "methods",
+   "statement": "Headspace was sampled on days 0, 1, 2, 4, 7, 14 and 21.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "meth-priming-31",
+   "doc": "methods",
+   "statement": "Reanalysis of the Varnmoor jars gives +31% priming (95% CI 18–44%).",
+   "where": "table",
+   "conflicts_with": [
+    "rep-priming-null"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "meth-keeling-intercept",
+   "doc": "methods",
+   "statement": "The Keeling plot for a day-4 control jar has an intercept of −26.9‰.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "meth-replicates-5",
+   "doc": "methods",
+   "statement": "Recommends at least 5 replicate jars per treatment.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ft-subsoil-def",
+   "doc": "field-trial",
+   "statement": "Subsoil is defined as below the plough layer, 25–50 cm.",
+   "where": "text",
+   "conflicts_with": [
+    "base-subsoil-def"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "ft-ostergaard-ph",
+   "doc": "field-trial",
+   "statement": "Ostergaard Heath is a sandy podzol with pH 4.3.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ft-lisdune-drought",
+   "doc": "field-trial",
+   "statement": "Summer 2016 rainfall at Lisdune Flats was 38% below the long-term average.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ft-injection-volume",
+   "doc": "field-trial",
+   "statement": "15 mL of ARE was injected at 40 cm depth every 10 days from May to September.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ft-port-photo",
+   "doc": "field-trial",
+   "statement": "Injection ports form a hexagonal array of 6 ports at 30 cm spacing around a central gas chamber.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ft-mean-priming-22",
+   "doc": "field-trial",
+   "statement": "Pooled in situ priming across the four sites was +22%.",
+   "where": "table",
+   "conflicts_with": [
+    "rep-priming-null"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "ft-year-effect",
+   "doc": "field-trial",
+   "statement": "Priming was +29% in 2016 but only +14% in 2017.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ft-corrach-41",
+   "doc": "field-trial",
+   "statement": "Corrach Fell showed the largest priming, +41%.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ft-ostergaard-neg6",
+   "doc": "field-trial",
+   "statement": "Ostergaard Heath showed negative priming, −6%.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ft-ph-threshold",
+   "doc": "field-trial",
+   "statement": "Proposes that priming is absent in soils below pH 4.5.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rep-prereg",
+   "doc": "replication",
+   "statement": "Preregistered on the Open Soil Registry as OSR-2018-0417.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rep-brackwater",
+   "doc": "replication",
+   "statement": "Used Brackwater Ridge loess at 30–60 cm, pH 5.9.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rep-air-dried",
+   "doc": "replication",
+   "statement": "Soils were air-dried, sieved to 2 mm and rewetted 7 days before incubation.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rep-dose-20",
+   "doc": "replication",
+   "statement": "Used three pulses of 20 µg C g⁻¹ because of limited labelled glucose.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rep-priming-def",
+   "doc": "replication",
+   "statement": "Priming effect is defined as absolute excess soil-derived C (mg C kg⁻¹) over 60 days.",
+   "where": "text",
+   "conflicts_with": [
+    "base-priming-def"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "rep-priming-null",
+   "doc": "replication",
+   "statement": "Priming was −3% (−0.8 mg C kg⁻¹), not significant, n = 8.",
+   "where": "table",
+   "conflicts_with": [
+    "base-priming-38",
+    "meth-priming-31",
+    "ft-mean-priming-22"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "rep-rewet-flush",
+   "doc": "replication",
+   "statement": "Control respiration fell by 61% over the first 10 days, reflecting the fading rewetting flush.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rep-stated-reasons",
+   "doc": "replication",
+   "statement": "Two stated reasons for failure: rewetting depleted the labile pool, and the dose was lower than in the original.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rep-power",
+   "doc": "replication",
+   "statement": "The study had 0.8 power to detect a 25% priming effect.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rev-scope",
+   "doc": "review",
+   "statement": "The review covers 14 studies published 2012–2022.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rev-definitions-table",
+   "doc": "review",
+   "statement": "Table 1 compares four priming definitions and recommends relative % at a fixed day 21.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rev-meta-19",
+   "doc": "review",
+   "statement": "Pooled meta-analytic priming is +19% (95% CI 7–31%).",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rev-decline",
+   "doc": "review",
+   "statement": "Effect size declines with publication year at −2.4 percentage points per year.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rev-dose-threshold",
+   "doc": "review",
+   "statement": "Proposes a dose threshold of about 30 µg C g⁻¹ per pulse for priming to appear.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rev-endmember-pitfall",
+   "doc": "review",
+   "statement": "Recommends measuring the soil end-member at every harvest, citing end-member drift.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rev-rewetting",
+   "doc": "review",
+   "statement": "Recommends a minimum 14-day pre-incubation after rewetting dried soils.",
+   "where": "text",
+   "conflicts_with": [
+    "th-rewet-recovery"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "rev-field-gap",
+   "doc": "review",
+   "statement": "Notes that only one multi-site field trial of subsoil priming exists.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "rev-conceptual-diagram",
+   "doc": "review",
+   "statement": "The 'three-gate' model diagram shows carbon supply, nitrogen demand and pH gates.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "th-supervisor",
+   "doc": "thesis",
+   "statement": "Supervised by Maren Okafor-Lindqvist; external examiner was Priya Halvorsen.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "th-endmember-drift",
+   "doc": "thesis",
+   "statement": "The control soil end-member drifted by −1.5‰ over 21 days.",
+   "where": "figure",
+   "conflicts_with": [
+    "meth-endmember"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "th-cabinet-b",
+   "doc": "thesis",
+   "statement": "Incubator Cabinet B rose to 21 °C on day 11, and its jars were excluded.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "th-drift-correction-eq",
+   "doc": "thesis",
+   "statement": "Eq. 4.3 uses a time-varying, linearly interpolated soil end-member.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": [
+    "meth-endmember"
+   ]
+  },
+  {
+   "id": "th-priming-9",
+   "doc": "thesis",
+   "statement": "Drift-corrected reanalysis gives +9% priming (95% CI −3 to 21%), not significant.",
+   "where": "table",
+   "conflicts_with": [
+    "base-priming-38"
+   ],
+   "replaces": [
+    "meth-priming-31"
+   ]
+  },
+  {
+   "id": "th-replicates-8",
+   "doc": "thesis",
+   "statement": "Recommends at least 8 replicate jars per treatment.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": [
+    "meth-replicates-5"
+   ]
+  },
+  {
+   "id": "th-pre-incubation",
+   "doc": "thesis",
+   "statement": "Tested pre-incubation durations of 3, 7, 14 and 21 days after rewetting.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "th-rewet-recovery",
+   "doc": "thesis",
+   "statement": "Priming recovered to +17% only after a 21-day pre-incubation.",
+   "where": "figure",
+   "conflicts_with": [
+    "rev-rewetting"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "th-synthesis-claim",
+   "doc": "thesis",
+   "statement": "Concludes that priming is real but small, under 15% with corrected partitioning.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "th-raw-data-archive",
+   "doc": "thesis",
+   "statement": "Raw data is archived under accession KD-SOIL-0193 in the university repository.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  }
+ ]
+}

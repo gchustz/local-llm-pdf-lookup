@@ -1,0 +1,336 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Part 4 – Street Trading Permits",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "13. Requirement to hold a street trading permit",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(1) Subject to section 14, a person shall not trade in a street unless the person holds a street trading permit in force in respect of that street and of the trade carried on there.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(2) For the purposes of this Part a person trades in a street if, in the course of a business, the person does any of the following things in the street, whether at a fixed place or in the course of going from place to place—",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "(a) sells or offers or exposes for sale any goods, including food or drink for consumption on the spot,",
+    "(b) takes orders for goods by reference to a sample displayed or carried by the person, or",
+    "(c) offers to perform, for reward, a service to be performed wholly or substantially in the street."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(3) It is immaterial for the purposes of subsection (2) that the goods are to be delivered, or that the price of the goods or the charge for the service is to be paid, elsewhere.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(4) A person who, in the ordinary course of a round of deliveries, delivers goods previously ordered by a customer and receives payment for those goods shall not by reason only of doing so be taken to trade in a street.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(5) Where a trade is carried on by a person through a servant or other person employed for the purpose, a permit held by the employer extends to the acts of the person employed while acting in the course of that employment and within the terms of the permit.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(6) In this Part, “street” includes a road, lane, footway, passage, square or other open place to which the public have access as of right or by the express or implied permission of the occupier, and includes the verge of a road and the part of a bridge over which a road or footway passes.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(7) Where the boundary between two districts runs along a street, the authority for the district in which the place occupied by the trader lies is the permit authority for that place. Where the place falls partly in each district, the permit authorities may agree which of them is to deal with the application and shall give the applicant written notice of their agreement.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "14. Exemptions",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(1) Section 13(1) does not apply to trading carried on within the limits of a public market established by a district council during the hours appointed by the council for the holding of the market, by a person to whom a standing or stall has been allotted by or on behalf of the council.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(2) A shopkeeper may, without a street trading permit, expose goods for sale on a forecourt forming part of the premises occupied by the shopkeeper if—",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "(a) the goods are of a description ordinarily sold in the shop,",
+    "(b) the forecourt is immediately in front of the shop and is occupied with it under the same title or tenancy, and",
+    "(c) no part of the display, or of any stand or fitting used for the display, projects over the public footway."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(3) A person who sells in a street exclusively produce grown or reared by that person is exempt from the requirement to hold a street trading permit if the person so trades on fewer than 12 days in the calendar year.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "reg-produce-exemption"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(4) A newspaper vendor is exempt from the requirement to hold a street trading permit in respect of the sale or offering for sale of newspapers.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(5) Section 13(1) does not apply to a sale by auction of household effects at or immediately outside the dwelling from which the effects have been removed, where the sale is held on the occasion of the occupier giving up possession of the dwelling.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(6) For the purpose of reckoning days under subsection (3)—",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "(a) trading for part of a day counts as trading for a whole day,",
+    "(b) trading at two or more places on the same day counts as trading on one day only, and",
+    "(c) account shall be taken of days on which the person has so traded anywhere in the Province, whether in the district in which the question arises or elsewhere."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(7) A person claiming the benefit of subsection (3) shall, on being required to do so by an authorised officer, give the officer the address or a sufficient description of the land on which the produce was grown or reared and particulars of the dates and places of trading in the calendar year up to and including the date of the requirement.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(8) Where the particulars referred to in subsection (7) cannot conveniently be supplied at the place of trading, the officer shall give the person a notice specifying an office of the permit authority at which the particulars may be furnished, and the person shall furnish them at that office within 7 days after receipt of the notice.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(9) An exemption under this section does not confer a right to occupy land or prejudice the exercise by a district council of its powers in respect of an obstruction of a street.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "15. Application for and grant of permit",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(1) An application for the grant or renewal of a street trading permit shall be made to the permit authority for the district in which the applicant proposes to trade, in the form set out in Schedule 2, and shall be accompanied by the appropriate fee specified in Schedule 3.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(2) The applicant shall give in the application—",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "(a) the full name and address of the applicant and the name, if any, under which the trade is to be carried on,",
+    "(b) the applicant’s registration number under Part 1, where the applicant is required to be registered,",
+    "(c) a description of the goods to be sold or the services to be offered,",
+    "(d) the name of each street in which it is proposed to trade and, in the case of a fixed standing, particulars sufficient to identify the standing,",
+    "(e) the days of the week and the hours during which it is proposed to trade, and",
+    "(f) the date from which the permit is sought and the period for which it is sought."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(3) Where a stall, barrow, vehicle or other equipment is to be stationed in a street, the application shall be accompanied by a sketch showing the length and breadth of the space to be occupied when the equipment is in use, allowance being made for any awning, shafts, doors opening outwards and receptacles for refuse.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(4) On an application for renewal the applicant may refer to a sketch lodged on the previous application if the applicant certifies that the particulars shown on it remain correct.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(5) The permit authority may require the applicant to attend with an officer of the authority at the proposed standing for the purpose of marking out the space shown on the sketch. The authority shall give the applicant reasonable notice of the time appointed for the attendance.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(6) In determining an application the permit authority shall have regard to—",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "(a) the space available for the passage of pedestrians, including persons using wheelchairs and persons accompanying children in perambulators,",
+    "(b) the means of access to adjoining premises, to stopping places for public conveyances and to hydrants and other street fittings,",
+    "(c) the number and disposition of standings already allotted in the street and the times at which those standings are in use, and",
+    "(d) the arrangements proposed for keeping the standing clean and for removing equipment and refuse at the close of trading."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(7) The permit authority may grant the application in whole or in part or refuse it. Before granting a permit for a standing other than that specified in the application the authority shall obtain the applicant’s agreement to the substitution.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(8) A street trading permit may be granted for a period of not more than 12 months beginning with the date specified in the permit for the commencement of trading.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "reg-permit-max-term"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(9) The permit shall bear a distinguishing number and shall specify the holder’s name, the description of trade authorised, the standing or route allotted, the days and hours of trading, the dates of commencement and expiry and any conditions attached to the grant.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(10) The permit authority may attach conditions respecting the siting and removal of equipment, the storage of goods at the standing, the collection of litter arising from the trade and the maintenance of a clear passage between the standing and the edge of the carriageway.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(11) Where an application is refused or is granted in part only, the permit authority shall give the applicant written notice of its decision and of the grounds for it. A copy of the notice shall be retained with the application.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(12) The holder shall display the permit in a conspicuous position on the stall, barrow or vehicle used for trading or, where none is used, shall carry the permit and produce it on demand to an authorised officer.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(13) A permit is personal to the holder. The allotment of a standing by the permit authority gives the holder no claim to the allotment of the same standing on a subsequent application.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

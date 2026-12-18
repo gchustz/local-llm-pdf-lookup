@@ -1,0 +1,216 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Lectures 3–4: Amphidromes",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Lec 3  ~  Where does the bulge go when it hits land??",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Remember the nice smooth earth we had last Thurs., water all the way round it, no pesky continents sticking up thru it? OK, put the continents back. Also put in the bottom of the ocean at its actual depth. We've got a whole collection of basins of diff. shapes & sizes, connected up in places, & we're trying to get the water in them to respond to the pull of the moon + sun.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Reinholt said to hang on to the idea of a tide as a very very long wave. There's a time involved in getting a disturbance from one side of an ocean to the other. Even out in the middle of the Pacific the water is shallow compared w/ the wavelength of the tide. So the bottom matters ALL the way across.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Little bit of arithmetic in the margin",
+   "text": "Speed ≈ √(g × depth). Put in 4000 m for depth → about 200 m/sec. That's a pretty good clip! Still takes nearly 7 hrs to cover 5000 km at that speed. Do the division in seconds first or you'll end up w/ a very speedy ocean indeed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Now let the wave run up onto a broad shelf → slows down. Part of the wave can reflect back out to sea. Waves coming in & going out can add up in some places, pretty well cancel in others. And there's one more complication. We've been riding round on a spinning earth the whole time.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Coriolis  (get somebody to lend you a swivel chair)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Demo w/ the turntable & the felt tip. Somebody standing alongside guides the pen straight across while the paper turns underneath. Lift off the paper & look at the ink track → curved. If you were a little bug sitting on the paper watching the pen come at you, that's the path you'd have seen it take.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Our tide gauges, the coast, us, etc. all go round w/ the earth so we're in the bug's position. In the Northern Hemisphere the Coriolis effect turns moving water to its right, so in the simple basin picture the tide wave goes <u>anticlockwise</u> round an amphidrome.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "nt-coriolis-right"
+   ]
+  },
+  {
+   "type": "aside",
+   "title": "Which way am I facing?",
+   "text": "Stand yourself in the moving water looking the way it's going. Give the little person you draw a NOSE. I got myself all turned around on the second side of the basin till I put the nose in.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Couple of things about Coriolis from questions at end of hr. The horizontal turning effect for a given horizontal speed is strongest at the poles, falls off toward the equator & goes thru zero there. Switch hemispheres → switch sides. It acts across the direction of motion so by itself it doesn't speed the water up or slow it down.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Why didn't we bother w/ it for the waves in the little tank up front? Think how long the water's moving in one direction before it goes back the other way. For a tide you've got HOURS for a sideways deflection to amount to something. For a ripple in the tank you've hardly got time to blink.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Lec 4  ~  A tide that goes round a point",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Back to the rectangular pan on the overhead. Imagine a row of tide gauges along each wall & a bunch more dotted about the interior. Take just ONE bit of the tide for now, say the principal lunar semidiurnal constituent (M₂). We'd like to draw a map from all those lovely squiggly records.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Pick a common zero for the clocks. Everybody on Greenwich time will do nicely. Watch out for the station that very helpfully gives you local daylight time.",
+    "At each gauge find out how far along in the cycle you get before high water. Mark it down at the gauge location. Can use degrees of a cycle for this too. One whole trip thru the cycle = 360°.",
+    "Measure up from the low to the high on the vertical scale. Write that number in a diff. color. Put the units somewhere on the map!!"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Somewhere out in the pan there's a spot where the up & down motion dwindles away to nothing. That's the <u>amphidromic point</u>. Stick a gauge right there & for this particular constituent you'd get a horizontal pencil line. When's high water there? Ha. Try picking the top off a flat line.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "My curiously round ocean  ~  looking down",
+   "text": "Loose pencil doodle occupying most of the width of the notes. Draw a slightly wobbly circular basin with a small solid ink dot at its center. Eight fine straight blue spokes run from the dot to the rim at roughly equal angles. Draw three nested dashed red rings around the dot, crossing the spokes, with ample space between rings. In the upper left margin hand-letter the first label in blue with a crooked leader ending squarely on a spoke between two rings. In the lower right margin put the second label in red with a looping leader that ends on a dash of the outer ring well clear of a spoke. Double underline the capitalized words. A short black leader from the remaining label touches the center dot. Add a tiny pencil fish with two bubbles outside the basin at lower left. Leave the geometry visible through all the pen work.",
+   "items": [
+    "co-tidal = same TIME",
+    "co-range = same HEIGHT",
+    "amphidromic pt."
+   ],
+   "rows": [],
+   "facts": [
+    "nt-fig-amphidrome-doodle"
+   ]
+  },
+  {
+   "type": "aside",
+   "title": "HEIGHT of what?",
+   "text": "Here I mean the full vertical excursion, high minus low. If the key on the map says <u>amplitude</u> you're only measuring from the middle up to the crest. For a single sinusoidal constituent that's half the range. Check the key before doing the problems.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Reinholt said to put a finger on the crest & follow it for a bit. Now take the finger OFF & put a cork in the water where you started. Does the cork have to make that whole trip round the ocean by the next high tide? Nope. It's the place where the water's highest that's traveling. The cork goes along w/ the local tidal current, which can have a much smaller excursion.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Also don't put an anchor symbol at the dot & call it a good place to park your boat. Very little rise & fall tells you precious little by itself about how fast the water's moving horizontally. Think of the middle of a pan of water sloshing end to end. Lots of water going past the middle on its way to piling up at one end.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Getting from my doodle to a real ocean map",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "First thing I noticed on the North Sea example → several centers in just that one sea! You can fit more than one system into a basin. Second thing, somebody seems to have taken hold of the lines & pulled them all out of shape. Look where the shallow banks are, where the coast bends in & where the sea opens out into the Atlantic.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The spacing can fool you a little. Say you've got two successive hourly marks very close together where they meet the coast. The crest has made very little progress <u>along that stretch of coast</u> in an hour. Way out toward the middle the lines have to crowd together anyway as they come into the dot. Don't try to read depth straight off the spacing.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Q from back row",
+   "text": "Would the point show up in exactly the same spot if we did the whole exercise over for a diurnal constituent? No guarantee. Change the frequency of the forcing & you change how the basin responds. A station practically dead for M₂ can still have a perfectly good tide on the gauge when you put all the pieces together.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Last little trick for reading round the clock on these maps. If the numbers go 300°, 330°, 0°, 30° as you walk along the beach, pencil a faint 360 over the zero & 390 over the 30. Much easier to see what's happening. Erase before you go round the beach again or you'll run out of room pretty quick.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

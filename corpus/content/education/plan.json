@@ -1,0 +1,833 @@
+{
+ "summary": "A fictional revision library for a first-year course, OCN 1140 Tides and Coasts. It has five PDFs: an introductory textbook, the lecturer's slide deck, a TA's scanned handwritten notes, past exams with marking schemes, and an errata sheet. The four required features are: (1) a spring-tide definition that the slides simplify and the textbook qualifies (age of the tide), with the 2024 marking scheme following the textbook; (2) Figure 2.6 in the textbook, an amphidromic system explained only by its labels; (3) exam question 2024 Q3, which uses the textbook's shallow-water method (c = √(gh)) with the constants from the slide data sheet (g = 9.81 m/s²); (4) an M2 period of '12 h 52 min' in the notes, which the errata sheet corrects to 12 h 25 min. The errata sheet also corrects clockwise arrows on a slide map. There are 65 facts, and 16 of them can be seen only in figures.",
+ "docs": [
+  {
+   "id": "textbook",
+   "title": "Tides and Coasts: An Introduction (2nd edition)",
+   "author": "Prof. Helen Marrack-Osei",
+   "date": "2021-01-15",
+   "synopsis": "A calm, careful first-year textbook. It explains each idea in full, then adds the qualifications a simple version leaves out. There are four chapters: tide-generating forces, real tides in ocean basins, waves in deep and shallow water, and coastal processes. It includes worked examples, numbered figures and summary tables. The voice is measured and slightly formal, with frequent 'in practice...' asides.",
+   "sections": [
+    {
+     "title": "Front matter and preface",
+     "brief": "Title page, contents and a one-page preface. The preface says the book needs only school algebra. It also sets the convention that every height in the book is measured from chart datum, taken as Lowest Astronomical Tide (LAT).",
+     "pages": 2,
+     "facts": [
+      "tb-chart-datum-lat"
+     ]
+    },
+    {
+     "title": "Chapter 1: Tide-generating forces",
+     "brief": "Build up the equilibrium tide. The tide-generating force depends on mass divided by distance cubed, so the Sun's effect is about 0.46 of the Moon's. Explain the lunar day of 24 h 50 min, and give a table of the main constituents with their periods. Define spring and neap tides. Spring tides happen at syzygy in principle, but at many ports the largest range comes 1–2 days later (the 'age of the tide'), and perigean springs are bigger still. The spring–neap cycle is 14.77 days. Figure 1.4 shows the tidal bulges tilted by lunar declination. Its labels are listed in the facts.",
+     "pages": 16,
+     "facts": [
+      "tb-tgf-inverse-cube",
+      "tb-sun-moon-ratio",
+      "tb-lunar-day",
+      "tb-m2-period-table",
+      "tb-spring-tide-age",
+      "tb-spring-neap-cycle",
+      "tb-fig-bulges-declination"
+     ]
+    },
+    {
+     "title": "Chapter 2: Real tides in ocean basins",
+     "brief": "Explain why real tides differ from the equilibrium tide: basin shape, resonance (the Bay of Fundy, about 16 m range), the Coriolis effect and Kelvin waves. Give a table of the form factor with its class boundaries, and a table of the Hayes tidal-range classes. Figure 2.2 compares tide curves at three fictional ports. Figure 2.6 is an amphidromic system that the text never describes. Write only 'see Figure 2.6' in the text, and let the labels on the figure carry all the meaning. End with the rule of twelfths for estimating tide heights.",
+     "pages": 14,
+     "facts": [
+      "tb-fig-tide-curve-ports",
+      "tb-form-factor",
+      "tb-hayes-classes",
+      "tb-kelvin-wave-coast",
+      "tb-fundy-range",
+      "tb-fig-amphidrome-labels",
+      "tb-rule-of-twelfths"
+     ]
+    },
+    {
+     "title": "Chapter 3: Waves in deep and shallow water",
+     "brief": "Classify waves by the ratio of depth to wavelength. Derive and use the deep-water wavelength L = gT²/2π and the shallow-water speed c = √(gh). Include a full worked example: a tidal crest crossing a 40 m deep shelf, using g = 9.8 m/s². Show orbital motion with depth in Figure 3.3. Give the breaker index of 0.78, and a table of breaker types against beach slope.",
+     "pages": 14,
+     "facts": [
+      "tb-deep-water-wavelength",
+      "tb-shallow-speed-method",
+      "tb-worked-example-shelf",
+      "tb-fig-orbital-motion",
+      "tb-breaker-index",
+      "tb-breaker-types-table"
+     ]
+    },
+    {
+     "title": "Chapter 4: Coastal processes and landforms",
+     "brief": "Describe the parts of a beach (Figure 4.1, labelled profile), the longshore drift mechanism, sediment grain-size classes (Wentworth table) and sediment cells. Keep the tone descriptive and illustrated with a short case study of a fictional coast.",
+     "pages": 12,
+     "facts": [
+      "tb-fig-beach-profile",
+      "tb-longshore-drift",
+      "tb-wentworth-sand",
+      "tb-sediment-cell"
+     ]
+    },
+    {
+     "title": "Appendix and index",
+     "brief": "A one-page table of symbols and units, followed by a short index.",
+     "pages": 2,
+     "facts": [
+      "tb-appendix-symbols"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "slides",
+   "title": "OCN 1140 Tides and Coasts – Lecture Slides, Weeks 1–8",
+   "author": "Dr. Tomasz Reinholt",
+   "date": "2025-09-22",
+   "synopsis": "A punchy slide deck exported to PDF. Each slide has bullet fragments, bold one-line definitions, cartoons and maps, and very little explanation. The definitions are deliberately simplified. The last two slides are a data sheet of constants and formulas, which the exam reuses. One map, slide 17, has an error that the errata sheet later corrects.",
+   "sections": [
+    {
+     "title": "Title and course admin",
+     "brief": "A title slide and an admin slide. The admin slide covers the assessment breakdown and the final exam date and length.",
+     "pages": 2,
+     "facts": [
+      "sl-admin-exam-date"
+     ]
+    },
+    {
+     "title": "Weeks 1–2: Why there are tides",
+     "brief": "Ten slides on gravity and orbital motion. Slide 6 is a two-bulge cartoon with short labels. Give one-line bold definitions of spring and neap tides, simplified so that spring tides happen exactly at new and full moon, with no mention of a lag.",
+     "pages": 10,
+     "facts": [
+      "sl-spring-tide-def",
+      "sl-neap-def",
+      "sl-fig-bulge-cartoon"
+     ]
+    },
+    {
+     "title": "Weeks 3–4: Tidal patterns and amphidromes",
+     "brief": "Slides on semidiurnal, diurnal and mixed tides, and a table of the Davies tidal-range classes. Slide 15 is a tide-gauge plot for Harrowmere Bay with the ranges written on it. Slide 16 says the North Sea has three amphidromic points. Slide 17 is a North Sea map whose arrows wrongly circle clockwise. Draw the error and do not comment on it.",
+     "pages": 9,
+     "facts": [
+      "sl-davies-classes",
+      "sl-fig-harrowmere-gauge",
+      "sl-north-sea-three-amphidromes",
+      "sl-fig-amphidrome-clockwise"
+     ]
+    },
+    {
+     "title": "Weeks 5–6: Waves",
+     "brief": "A labelled wave-anatomy diagram, followed by a table that classifies waves as deep, intermediate or shallow by the ratio h/L. Show the formulas, but leave out derivations and worked examples.",
+     "pages": 9,
+     "facts": [
+      "sl-fig-wave-anatomy",
+      "sl-wave-classification"
+     ]
+    },
+    {
+     "title": "Weeks 7–8: Beaches and coasts",
+     "brief": "Slides on longshore drift, groynes and spits. Include a sketch of groynes at Kestle Point and a map of numbered sediment cells.",
+     "pages": 8,
+     "facts": [
+      "sl-fig-groyne-sketch",
+      "sl-spit-formation",
+      "sl-fig-sediment-cell-map"
+     ]
+    },
+    {
+     "title": "Data sheet: constants and formulas",
+     "brief": "Two plain slides, headed 'Useful constants' and 'Formula sheet'. Students are told that these will be supplied in the exam.",
+     "pages": 2,
+     "facts": [
+      "sl-constants-g",
+      "sl-constants-rho",
+      "sl-formula-sheet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "notes",
+   "title": "OCN 1140 Lecture Notes (scanned, TA copy)",
+   "author": "Ines Calloway (teaching assistant)",
+   "date": "2025-10-14",
+   "synopsis": "Handwritten-style notes that the TA scanned and posted. They use arrows, underlining, margin doodles, mnemonics and asides such as 'Reinholt said...'. The voice is chatty and abbreviated. They follow lectures 1–8. One period value is miscopied and later corrected by the errata sheet. Everything else is correct.",
+   "sections": [
+    {
+     "title": "Lectures 1–2: Tide basics",
+     "brief": "Rough notes on the lunar day and on high tide coming about 50 min later each day. Copy the M2 period wrongly as '12 h 52 min', with the digits swapped. Add a mnemonic that 'spring' is not the season, and a margin sketch of the Sun and a quarter Moon at right angles labelled NEAP.",
+     "pages": 4,
+     "facts": [
+      "nt-m2-period-error",
+      "nt-high-tide-50min",
+      "nt-mnemonic-spring",
+      "nt-fig-neap-sketch"
+     ]
+    },
+    {
+     "title": "Lectures 3–4: Amphidromes",
+     "brief": "Notes on the Coriolis effect, with the correct anticlockwise rotation written in words. Add a doodle of an amphidrome labelled 'co-tidal = same TIME' and 'co-range = same HEIGHT'.",
+     "pages": 4,
+     "facts": [
+      "nt-coriolis-right",
+      "nt-fig-amphidrome-doodle"
+     ]
+    },
+    {
+     "title": "Lectures 5–6: Waves",
+     "brief": "A short rule that waves 'feel the bottom' at about L/2. Add three tiny breaker sketches with slope labels.",
+     "pages": 3,
+     "facts": [
+      "nt-wave-depth-rule",
+      "nt-fig-breaker-sketches"
+     ]
+    },
+    {
+     "title": "Lectures 7–8: Beaches",
+     "brief": "A list contrasting constructive and destructive waves, with waves per minute, swash strength and backwash strength.",
+     "pages": 3,
+     "facts": [
+      "nt-constructive-destructive"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exams",
+   "title": "OCN 1140 Past Examination Papers 2023–2024 with Marking Schemes",
+   "author": "Dr. Rafe Okonkwo-Hale, Exams Committee, Dept. of Earth and Ocean Sciences",
+   "date": "2025-04-30",
+   "synopsis": "An official compilation in formal exam language: numbered questions with mark allocations, then terse marking schemes laid out as tables. The calculation questions expect the textbook's methods together with the constants on the lecture data sheet.",
+   "sections": [
+    {
+     "title": "Cover and instructions",
+     "brief": "Rubric: 2 hours, answer all questions, calculators permitted, data sheet provided.",
+     "pages": 1,
+     "facts": [
+      "ex-instructions"
+     ]
+    },
+    {
+     "title": "2024 paper",
+     "brief": "Q1 asks for a definition of spring tide (2 marks). Q2 shows an unlabelled-direction amphidrome figure and asks which way the tide rotates. Q3 asks how long a tidal crest takes to travel 300 km along a 50 m shelf, 'using constants from the data sheet'. Q4 is a rule-of-twelfths height question.",
+     "pages": 4,
+     "facts": [
+      "ex-2024-q2-amphidrome-fig",
+      "ex-2024-q3-shelf",
+      "ex-2024-q4-twelfths"
+     ]
+    },
+    {
+     "title": "2024 marking scheme",
+     "brief": "Tables of model answers and how the marks split. The Q1 answer requires the lag after syzygy for full marks.",
+     "pages": 3,
+     "facts": [
+      "ex-2024-q1-marks",
+      "ex-2024-q3-answer",
+      "ex-2024-q4-answer"
+     ]
+    },
+    {
+     "title": "2023 paper",
+     "brief": "Q2: wavelength and speed of an 8 s deep-water wave. Q3: form-factor classification. Q5: label a blank beach-profile figure.",
+     "pages": 2,
+     "facts": [
+      "ex-2023-q2-deep-wave",
+      "ex-2023-q5-beach-fig"
+     ]
+    },
+    {
+     "title": "2023 marking scheme",
+     "brief": "Model answers for Q2 and Q3, laid out as tables.",
+     "pages": 2,
+     "facts": [
+      "ex-2023-q2-answer",
+      "ex-2023-q3-form-factor-answer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "errata",
+   "title": "OCN 1140 Errata to Course Materials, Autumn 2025",
+   "author": "Dr. Saoirse Venn (course coordinator)",
+   "date": "2025-11-20",
+   "synopsis": "A brisk two-page administrative notice. It lists corrections in a table with columns for document, page, 'reads' and 'should read', and finishes with a note about the exam data sheet.",
+   "sections": [
+    {
+     "title": "Corrections to TA lecture notes",
+     "brief": "A correction table for the scanned notes, fixing the M2 period.",
+     "pages": 1,
+     "facts": [
+      "er-m2-period-fix"
+     ]
+    },
+    {
+     "title": "Corrections to slides and data-sheet note",
+     "brief": "Corrects the arrow direction on slide 17. A closing note says the exam data sheet will reproduce the slide constants, including g = 9.81 m/s².",
+     "pages": 1,
+     "facts": [
+      "er-amphidrome-direction-fix",
+      "er-data-sheet-g"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "tb-chart-datum-lat",
+   "doc": "textbook",
+   "statement": "All heights in the book are measured from chart datum, taken as Lowest Astronomical Tide (LAT).",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-tgf-inverse-cube",
+   "doc": "textbook",
+   "statement": "Tide-generating force is proportional to the attracting body's mass divided by the cube of its distance.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-sun-moon-ratio",
+   "doc": "textbook",
+   "statement": "The Sun's tide-generating effect is about 0.46 of the Moon's.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-lunar-day",
+   "doc": "textbook",
+   "statement": "The lunar day is about 24 h 50 min.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-m2-period-table",
+   "doc": "textbook",
+   "statement": "Table 1.2 gives the constituent periods: M2 12.42 h (12 h 25 min), S2 12.00 h, K1 23.93 h, O1 25.82 h.",
+   "where": "table",
+   "conflicts_with": [
+    "nt-m2-period-error"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "tb-spring-tide-age",
+   "doc": "textbook",
+   "statement": "Spring tides are linked to syzygy (new and full moon), but at many ports the largest range comes 1–2 days later (the 'age of the tide'). Perigean spring tides are larger still.",
+   "where": "text",
+   "conflicts_with": [
+    "sl-spring-tide-def"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "tb-spring-neap-cycle",
+   "doc": "textbook",
+   "statement": "The spring–neap cycle lasts about 14.77 days, half a synodic month of 29.53 days.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-fig-bulges-declination",
+   "doc": "textbook",
+   "statement": "Figure 1.4 shows the tidal bulges tilted by lunar declination, labelled 'up to 28.6°'. An observer at 50°N passes through one large bulge and one small bulge, labelled 'diurnal inequality'.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-fig-tide-curve-ports",
+   "doc": "textbook",
+   "statement": "Figure 2.2 plots tide curves for three ports: Port Callender (semidiurnal), Skerran Sound (mixed) and Ostra Bay (diurnal).",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-form-factor",
+   "doc": "textbook",
+   "statement": "Form factor F = (K1+O1)/(M2+S2). F < 0.25 is semidiurnal, 0.25–1.5 is mixed mainly semidiurnal, 1.5–3 is mixed mainly diurnal, and F > 3 is diurnal.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-hayes-classes",
+   "doc": "textbook",
+   "statement": "Hayes tidal-range classes: microtidal < 1 m, low-mesotidal 1–2 m, high-mesotidal 2–3.5 m, low-macrotidal 3.5–5 m, macrotidal > 5 m.",
+   "where": "table",
+   "conflicts_with": [
+    "sl-davies-classes"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "tb-kelvin-wave-coast",
+   "doc": "textbook",
+   "statement": "In the Northern Hemisphere a Kelvin wave travels with the coast on its right.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-fundy-range",
+   "doc": "textbook",
+   "statement": "The Bay of Fundy reaches a tidal range of about 16 m because it is close to resonance.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-fig-amphidrome-labels",
+   "doc": "textbook",
+   "statement": "Figure 2.6, explained only by its labels: co-tidal lines marked 0–11 h at 1 h intervals run anticlockwise round a point labelled 'A (zero range)', with co-range circles of 0.5, 1.0 and 1.5 m.",
+   "where": "figure",
+   "conflicts_with": [
+    "sl-fig-amphidrome-clockwise"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "tb-rule-of-twelfths",
+   "doc": "textbook",
+   "statement": "Rule of twelfths: over the six hours between low and high water, the tide rises 1, 2, 3, 3, 2 and 1 twelfths of the range in successive hours.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-deep-water-wavelength",
+   "doc": "textbook",
+   "statement": "The deep-water wavelength is L = gT²/2π, and it applies when depth h > L/2.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-shallow-speed-method",
+   "doc": "textbook",
+   "statement": "Shallow-water wave speed is c = √(gh), valid when h < L/20. Tides count as shallow-water waves everywhere because their wavelengths are hundreds of kilometres. Travel time = distance / c.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-worked-example-shelf",
+   "doc": "textbook",
+   "statement": "Worked example 3.2: a tidal crest crosses a 200 km shelf 40 m deep. With g = 9.8 m/s², c ≈ 19.8 m/s and t ≈ 1.01×10⁴ s ≈ 2.8 h.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-fig-orbital-motion",
+   "doc": "textbook",
+   "statement": "Figure 3.3 shows deep-water orbits as circles that shrink to about 4% of their surface size at depth L/2. Shallow-water orbits are flattened ellipses.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-breaker-index",
+   "doc": "textbook",
+   "statement": "A wave breaks when H/h is about 0.78 (the breaker index).",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-breaker-types-table",
+   "doc": "textbook",
+   "statement": "Breaker types by beach slope: spilling on gentle slopes, plunging on moderate-to-steep slopes, collapsing on steeper slopes, surging on very steep slopes.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-fig-beach-profile",
+   "doc": "textbook",
+   "statement": "Figure 4.1 labels the beach profile from land to sea: backshore, berm crest, foreshore, swash zone, surf zone, breaker zone, trough, longshore bar.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-longshore-drift",
+   "doc": "textbook",
+   "statement": "Longshore drift: oblique swash moves sediment up the beach at an angle, and backwash returns it straight down the slope, so sediment zigzags along the shore.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-wentworth-sand",
+   "doc": "textbook",
+   "statement": "Wentworth scale: sand is 0.0625–2 mm, silt 0.0039–0.0625 mm, and gravel larger than 2 mm.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-sediment-cell",
+   "doc": "textbook",
+   "statement": "A sediment cell is a stretch of coast whose sediment movement is largely self-contained, bounded by features such as major headlands.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "tb-appendix-symbols",
+   "doc": "textbook",
+   "statement": "Appendix symbol table: h = water depth, H = wave height, L = wavelength, T = period, c = wave speed.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "sl-admin-exam-date",
+   "doc": "slides",
+   "statement": "The final exam is on 9 December 2025, lasts 2 hours and is worth 60% of the course mark.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "sl-spring-tide-def",
+   "doc": "slides",
+   "statement": "Bold slide definition: 'Spring tide = Sun and Moon in line (new and full moon), giving the largest range.' No lag is mentioned.",
+   "where": "text",
+   "conflicts_with": [
+    "tb-spring-tide-age",
+    "ex-2024-q1-marks"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "sl-neap-def",
+   "doc": "slides",
+   "statement": "'Neap tide = Sun and Moon at right angles (first and third quarter), giving the smallest range.'",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "sl-fig-bulge-cartoon",
+   "doc": "slides",
+   "statement": "The slide 6 cartoon labels the near-side bulge 'gravity > needed for orbit', the far-side bulge 'gravity < needed for orbit', and Earth's centre 'balanced'.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "sl-davies-classes",
+   "doc": "slides",
+   "statement": "Davies spring-range classes: microtidal < 2 m, mesotidal 2–4 m, macrotidal > 4 m.",
+   "where": "table",
+   "conflicts_with": [
+    "tb-hayes-classes"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "sl-fig-harrowmere-gauge",
+   "doc": "slides",
+   "statement": "The slide 15 tide-gauge plot for Harrowmere Bay has 'spring range 4.6 m' and 'neap range 2.1 m' written on it.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "sl-north-sea-three-amphidromes",
+   "doc": "slides",
+   "statement": "The North Sea has three amphidromic points.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "sl-fig-amphidrome-clockwise",
+   "doc": "slides",
+   "statement": "On the slide 17 North Sea map, the arrows circle the three amphidromes clockwise. This is wrong.",
+   "where": "figure",
+   "conflicts_with": [
+    "tb-fig-amphidrome-labels",
+    "nt-coriolis-right",
+    "ex-2024-q2-amphidrome-fig",
+    "er-amphidrome-direction-fix"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "sl-fig-wave-anatomy",
+   "doc": "slides",
+   "statement": "The wave-anatomy diagram labels crest, trough, wave height H, wavelength L and still water level (SWL).",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "sl-wave-classification",
+   "doc": "slides",
+   "statement": "Deep water if h > L/2, intermediate if L/20 < h < L/2, shallow if h < L/20.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "sl-fig-groyne-sketch",
+   "doc": "slides",
+   "statement": "The Kestle Point groyne sketch shows sand piled on the western (updrift) side of each groyne, with a drift arrow pointing east.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "sl-spit-formation",
+   "doc": "slides",
+   "statement": "A spit forms where the coastline changes direction and longshore drift keeps depositing. Its end recurves under waves from a second direction.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "sl-fig-sediment-cell-map",
+   "doc": "slides",
+   "statement": "The sediment-cell map shows four numbered cells (1–4) separated by headlands, with Gallow Head as the boundary between cells 2 and 3.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "sl-constants-g",
+   "doc": "slides",
+   "statement": "Useful constants: g = 9.81 m/s².",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "sl-constants-rho",
+   "doc": "slides",
+   "statement": "Useful constants: seawater density ρ = 1025 kg/m³.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "sl-formula-sheet",
+   "doc": "slides",
+   "statement": "Formula sheet: c = √(gh), L = gT²/2π, c = L/T.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "nt-m2-period-error",
+   "doc": "notes",
+   "statement": "The notes give the M2 (main lunar semidiurnal) period as '12 h 52 min'. This is a copying error.",
+   "where": "text",
+   "conflicts_with": [
+    "tb-m2-period-table",
+    "er-m2-period-fix"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "nt-high-tide-50min",
+   "doc": "notes",
+   "statement": "High tide comes about 50 min later each day.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "nt-mnemonic-spring",
+   "doc": "notes",
+   "statement": "Mnemonic: 'Spring ≠ the season! Think the tide springs UP.'",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "nt-fig-neap-sketch",
+   "doc": "notes",
+   "statement": "A margin sketch shows the Sun and a quarter Moon at 90° to Earth, labelled NEAP.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "nt-coriolis-right",
+   "doc": "notes",
+   "statement": "In the Northern Hemisphere the Coriolis effect deflects to the right, so the tide wave travels anticlockwise round an amphidrome.",
+   "where": "text",
+   "conflicts_with": [
+    "sl-fig-amphidrome-clockwise"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "nt-fig-amphidrome-doodle",
+   "doc": "notes",
+   "statement": "An amphidrome doodle is labelled 'co-tidal = same TIME' on the spokes and 'co-range = same HEIGHT' on the rings.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "nt-wave-depth-rule",
+   "doc": "notes",
+   "statement": "Waves 'feel the bottom' once the depth is less than about L/2.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "nt-fig-breaker-sketches",
+   "doc": "notes",
+   "statement": "Three breaker sketches labelled spilling (gentle), plunging (moderate) and surging (steep).",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "nt-constructive-destructive",
+   "doc": "notes",
+   "statement": "Constructive waves: about 6–8 per minute, with strong swash and weak backwash. Destructive waves: about 11–15 per minute, with strong backwash.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ex-instructions",
+   "doc": "exams",
+   "statement": "Rubric: 2 hours, answer all questions, non-programmable calculators permitted, data sheet provided.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ex-2024-q2-amphidrome-fig",
+   "doc": "exams",
+   "statement": "The 2024 Q2 figure shows co-tidal lines 0–11 h numbered in an anticlockwise order. The expected answer is 'anticlockwise (Northern Hemisphere)'.",
+   "where": "figure",
+   "conflicts_with": [
+    "sl-fig-amphidrome-clockwise"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "ex-2024-q3-shelf",
+   "doc": "exams",
+   "statement": "2024 Q3 (5 marks): estimate how long a tidal crest takes to travel 300 km along a shelf of mean depth 50 m, using the constants from the data sheet.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ex-2024-q4-twelfths",
+   "doc": "exams",
+   "statement": "2024 Q4: low water 0.8 m at 06:00 and high water 4.4 m at 12:00. Find the height at 08:00 using the rule of twelfths.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ex-2024-q1-marks",
+   "doc": "exams",
+   "statement": "2024 Q1 marking: 1 mark for Sun–Moon alignment at new or full moon, and 1 mark for noting that the maximum range lags by 1–2 days (age of the tide).",
+   "where": "table",
+   "conflicts_with": [
+    "sl-spring-tide-def"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "ex-2024-q3-answer",
+   "doc": "exams",
+   "statement": "2024 Q3 answer: c = √(9.81×50) ≈ 22.1 m/s and t ≈ 1.35×10⁴ s ≈ 3.8 h (accept 3.7–3.8 h). 1 mark for justifying the shallow-water assumption.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ex-2024-q4-answer",
+   "doc": "exams",
+   "statement": "2024 Q4 answer: range 3.6 m. 3/12 of it rises in the first two hours, which is 0.9 m, so the height at 08:00 is 1.7 m.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ex-2023-q2-deep-wave",
+   "doc": "exams",
+   "statement": "2023 Q2: a deep-water wave has period T = 8 s. Find its wavelength and speed, and the minimum depth at which it counts as deep water.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ex-2023-q5-beach-fig",
+   "doc": "exams",
+   "statement": "The 2023 Q5 figure is a blank beach profile with seven lettered boxes (A–G) to label, from the backshore to the longshore bar.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ex-2023-q2-answer",
+   "doc": "exams",
+   "statement": "2023 Q2 answer: L = 9.81×64/2π ≈ 100 m, c = L/T ≈ 12.5 m/s, minimum depth ≈ 50 m.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ex-2023-q3-form-factor-answer",
+   "doc": "exams",
+   "statement": "2023 Q3 answer: K1 0.30, O1 0.20, M2 0.90 and S2 0.30 m give F = 0.50/1.20 ≈ 0.42, so the tide is mixed, mainly semidiurnal.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "er-m2-period-fix",
+   "doc": "errata",
+   "statement": "Notes p.2 reads 'M2 period = 12 h 52 min' and should read '12 h 25 min (12.42 h)'.",
+   "where": "table",
+   "conflicts_with": [
+    "nt-m2-period-error"
+   ],
+   "replaces": [
+    "nt-m2-period-error"
+   ]
+  },
+  {
+   "id": "er-amphidrome-direction-fix",
+   "doc": "errata",
+   "statement": "The arrows on the slide 17 North Sea map should circle anticlockwise, not clockwise.",
+   "where": "table",
+   "conflicts_with": [
+    "sl-fig-amphidrome-clockwise"
+   ],
+   "replaces": [
+    "sl-fig-amphidrome-clockwise"
+   ]
+  },
+  {
+   "id": "er-data-sheet-g",
+   "doc": "errata",
+   "statement": "The exam data sheet reproduces the constants from slide 39. Use g = 9.81 m/s², not the 9.8 used in textbook worked examples.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  }
+ ]
+}

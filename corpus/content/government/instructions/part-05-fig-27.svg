@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" width="800" height="1100" xml:space="preserve">
+<rect width="800" height="1100" fill="#ffffff"/>
+<g font-family="sans-serif" fill="#123f6b">
+<g transform="translate(43 34)" fill="#123f6b"><path d="M0 2H35V19Q34 32 17.5 39Q1 32 0 19Z"/><path d="M4 7H31V18Q30 28 17.5 34Q5 28 4 18Z" fill="white"/><path d="M7 10H12L17.5 23L23 10H28L19 29H16Z"/><path d="M7 4H28M17.5 1V7" stroke="white" stroke-width="1.4"/></g>
+<text x="89" y="57" font-size="17" font-weight="700" letter-spacing=".35">PROVINCIAL REVENUE OFFICE OF VESSMARK</text>
+<text x="757" y="75" text-anchor="end" font-size="49" font-weight="700" letter-spacing="-1.6">IR-3S</text>
+<path d="M43 83H757" stroke="#123f6b" stroke-width="2.2"/>
+<text x="43" y="111" font-weight="700" font-size="23">Income return 2026 • Sole trader • Short return</text>
+<text x="44" y="133" font-size="14">1 January to 31 December 2026</text>
+<rect x="650" y="98" width="106" height="32" fill="#fff" stroke="#36668d" stroke-width="1.3"/>
+<text x="703" y="120" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="1.4">EXAMPLE</text>
+<rect x="43" y="150" width="714" height="33" fill="#154b78"/>
+<text x="54" y="172" fill="white" font-size="17" font-weight="700">Part A   About you and your trade</text>
+<path d="M43 183H248V405H43ZM43 405H470V479H43Z" fill="#e6f1f8"/>
+<path d="M43 183H78V479H43Z" fill="#d6e8f4"/>
+<g fill="none" stroke="#5a88aa" stroke-width=".85"><path d="M43 183V479H757V183M78 183V479M248 183V405M470 405V479M43 220H757M43 257H757M43 294H757M43 331H757M43 368H757M43 405H757M43 442H757"/><path d="M484 432H742M484 469H742" stroke="#93b1c7" stroke-width=".65" stroke-dasharray="2 2"/></g>
+<g font-size="14.3">
+<text x="56" y="207"><tspan font-weight="700">1</tspan>   <tspan x="89">Taxpayer reference</tspan>   <tspan x="264" y="208" font-family="cursive" font-size="19" font-style="italic" letter-spacing="1.3" fill="#171b20" rotate="-2 1 -1 0 2 -1 1 0 -2 1 0 -1 1">VM 628 451 73</tspan></text>
+<text x="56" y="244"><tspan font-weight="700">2</tspan>   <tspan x="89">Family name</tspan>   <tspan x="263" y="245" font-family="cursive" font-size="20" font-style="italic" letter-spacing="1.4" fill="#171b20" rotate="-2 1 -2 0 2 -1">PETTIS</tspan></text>
+<text x="56" y="281"><tspan font-weight="700">3</tspan>   <tspan x="89">Given names</tspan>   <tspan x="265" y="282" font-family="cursive" font-size="20" font-style="italic" letter-spacing="1.6" fill="#171b20" rotate="-2 2 -1">DOV</tspan></text>
+<text x="56" y="318"><tspan font-weight="700">4</tspan>   <tspan x="89">Postal address</tspan>   <tspan x="262" y="319" font-family="cursive" font-size="17.6" font-style="italic" letter-spacing=".65" fill="#171b20" rotate="-2 1 0 -1 0 2 -1 0 -1 1 -2 0 1 -1 2 -1 0 -1 2 0 -1 1 0 -2 1 -1 2 -1 0 -1 1 -2 1">FLAT 2, 16B MILL LANE, CALDER QUAY</tspan></text>
+<text x="56" y="355"><tspan font-weight="700">5</tspan>   <tspan x="89">Trading name</tspan>   <tspan x="264" y="356" font-family="cursive" font-size="19" font-style="italic" letter-spacing=".95" fill="#171b20" rotate="-2 1 -1 1 0 0 2 -1 0 1 0 -1 2 -1 1 0 -2 1">DOV'S EDGE SERVICE</tspan></text>
+<text x="56" y="392"><tspan font-weight="700">6</tspan>   <tspan x="89">Kind of work</tspan>   <tspan x="263" y="393" font-family="cursive" font-size="19" font-style="italic" letter-spacing="1.1" fill="#171b20" rotate="-1 1 -2 0 1 0 -1 2 0 -2 1 0 -1">KNIFE GRINDER</tspan></text>
+<text x="56" y="429"><tspan font-weight="700">7</tspan>   <tspan x="89">Date you started this trade, if during 2026</tspan>   <tspan x="507" font-size="13" fill="#668aa6" letter-spacing="2.1">DD / MM / YYYY</tspan></text>
+<text x="56" y="466"><tspan font-weight="700">8</tspan>   <tspan x="89">Date you ceased this trade, if during 2026</tspan>   <tspan x="507" font-size="13" fill="#668aa6" letter-spacing="2.1">DD / MM / YYYY</tspan></text>
+</g>
+<rect x="43" y="493" width="714" height="33" fill="#154b78"/>
+<text x="54" y="515" font-size="17" font-weight="700" fill="white">Part B   Your trading figures</text>
+<rect x="43" y="526" width="714" height="25" fill="#d8e9f4"/>
+<text x="744" y="543" font-size="13" font-weight="700" text-anchor="end">Enter whole crowns</text>
+<path d="M43 551H317V789H43ZM43 789H757V822H43ZM43 870H645V916H43Z" fill="#e6f1f8"/>
+<path d="M43 551H78V822H43ZM43 870H78V916H43Z" fill="#d6e8f4"/>
+<path d="M565 551H607V789H565ZM43 822H141V870H43ZM400 822H498V870H400Z" fill="#edf5fa"/>
+<path d="M43 755H565V789H43Z" fill="#dcecf6"/>
+<path d="M43 755H78V789H43Z" fill="#cde2f0"/>
+<g fill="none" stroke="#5a88aa" stroke-width=".85"><path d="M43 526V916H757V526M43 551H757M43 585H757M43 619H757M43 653H757M43 687H757M43 721H757M43 755H757M43 789H757M43 822H757M43 870H757M78 551V822M78 870V916M317 551V755M565 551V789M607 551V789M400 822V870M141 822V870M498 822V870M645 870V916"/><path d="M43 755H757M43 789H757M43 870H757" stroke="#285c84" stroke-width="1.2"/></g>
+<g font-size="14.3">
+<text x="56" y="573"><tspan font-weight="700">9</tspan>   <tspan x="89">Turnover</tspan>   <tspan x="577">Cr</tspan> <tspan x="743" y="575" text-anchor="end" font-family="cursive" font-size="20" font-style="italic" letter-spacing="1.2" fill="#171b20" rotate="-2 1 -1 2 0 -1">38,400</tspan></text>
+<text x="51" y="607"><tspan font-weight="700">10</tspan>   <tspan x="89">Materials and supplies</tspan>   <tspan x="577">Cr</tspan> <tspan x="743" y="609" text-anchor="end" font-family="cursive" font-size="20" font-style="italic" letter-spacing="1.2" fill="#171b20" rotate="-1 1 -2 1 0">2,835</tspan></text>
+<text x="51" y="641"><tspan font-weight="700">11</tspan>   <tspan x="89">Rent and pitch fees</tspan>   <tspan x="577">Cr</tspan> <tspan x="743" y="642" text-anchor="end" font-family="cursive" font-size="20" font-style="italic" letter-spacing="1.2" fill="#171b20" rotate="1 -1 2 -2 1">1,920</tspan></text>
+<text x="51" y="675"><tspan font-weight="700">12</tspan>   <tspan x="89">Repairs and maintenance</tspan>   <tspan x="577">Cr</tspan> <tspan x="743" y="677" text-anchor="end" font-family="cursive" font-size="20" font-style="italic" letter-spacing="1.2" fill="#171b20" rotate="-2 1 -1">465</tspan></text>
+<text x="51" y="709"><tspan font-weight="700">13</tspan>   <tspan x="89">Other allowable expenses</tspan>   <tspan x="577">Cr</tspan> <tspan x="743" y="710" text-anchor="end" font-family="cursive" font-size="20" font-style="italic" letter-spacing="1.2" fill="#171b20" rotate="1 -2 1">740</tspan></text>
+<text x="51" y="743"><tspan font-weight="700">14</tspan>   <tspan x="89">Vehicle expenses</tspan>   <tspan x="338" y="745" font-family="cursive" font-size="18.5" font-style="italic" letter-spacing=".55" fill="#171b20" rotate="-2 1 -1 2 0 0 -1 1 0 -2 0 1 -1 1 0">3,000 km × 0.42</tspan>   <tspan x="577" y="743">Cr</tspan> <tspan x="743" y="745" text-anchor="end" font-family="cursive" font-size="20" font-style="italic" letter-spacing="1.2" fill="#171b20" rotate="-1 0 2 -2 1">1,260</tspan></text>
+<text x="51" y="777"><tspan font-weight="700">15</tspan>   <tspan x="89" font-weight="700">Total expenses</tspan>   <tspan x="330" font-size="13.3">Add boxes 10 to 14</tspan>   <tspan x="577">Cr</tspan> <tspan x="743" y="779" text-anchor="end" font-family="cursive" font-size="20" font-style="italic" letter-spacing="1.2" fill="#171b20" rotate="-2 1 -1 1 0">7,220</tspan></text>
+<text x="51" y="811"><tspan font-weight="700">16</tspan>   <tspan x="89" font-weight="700">Trading result</tspan>   <tspan x="330" font-size="13.3">Take box 15 from box 9</tspan></text>
+<text x="57" y="852"><tspan font-size="15.5" font-weight="700">Profit</tspan>   <tspan x="155">Cr</tspan> <tspan x="383" y="854" text-anchor="end" font-family="cursive" font-size="22" font-style="italic" letter-spacing="1.3" fill="#171b20" rotate="-1 2 -1 0 -2 1">31,180</tspan></text>
+<text x="414" y="852"><tspan font-size="15.5" font-weight="700">Loss</tspan>   <tspan x="512">Cr</tspan> <tspan x="741" y="854" text-anchor="end" font-family="cursive" font-size="32" font-style="italic" fill="#171b20" rotate="-2">—</tspan></text>
+<text x="51" y="898"><tspan font-weight="700">17</tspan>   <tspan x="89" font-size="13.5">Did you use an estimate in any of the figures above?</tspan>   <tspan x="479" font-size="11.5">Y = Yes</tspan>   <tspan x="553" font-size="11.5">N = No</tspan></text>
+<rect x="704" y="877" width="32" height="32" fill="#fff" stroke="#285c84" stroke-width="1.2"/>
+<text x="656" y="898"><tspan font-size="13.5" font-weight="700">Code</tspan>   <tspan x="712" y="902" font-size="23" font-style="italic" font-family="cursive" fill="#171b20" rotate="-3">N</tspan></text>
+</g>
+<rect x="43" y="930" width="714" height="33" fill="#154b78"/>
+<text x="54" y="952" font-size="17" font-weight="700" fill="white">Part C   Declaration</text>
+<rect x="43" y="963" width="714" height="46" fill="#e6f1f8"/>
+<path d="M43 1009H142V1063H43ZM493 1009H554V1063H493Z" fill="#e6f1f8"/>
+<g fill="none" stroke="#5a88aa" stroke-width=".85"><path d="M43 963V1063H757V963M43 1009H757M142 1009V1063M493 1009V1063M554 1009V1063"/><path d="M155 1053H478M567 1053H744" stroke-width=".65" stroke="#8ba9c0"/></g>
+<text x="55" y="982" font-size="13.2">I declare that the particulars I have given on this return are complete and correct to the best of my<tspan x="55" y="999"> knowledge and belief.</tspan></text>
+<text x="55" y="1041" font-size="14.3"><tspan font-weight="700">Signature</tspan>   <tspan x="174" y="1048" font-family="cursive" font-size="31" font-style="italic" fill="#171b20" letter-spacing="-.7" rotate="-5 -3 -2 -2 -5 -3 -4 -2 -3 -2">Dov Pettis</tspan></text>
+<path d="M163 1047C172 1056 196 1055 223 1050S288 1046 309 1049C324 1051 339 1047 345 1043" stroke="#171b20" stroke-width="1.15" stroke-linecap="round" fill="none"/>
+<text x="505" y="1041" font-size="14.3"><tspan font-weight="700">Date</tspan>   <tspan x="569" y="1045" font-family="cursive" font-size="19.5" font-style="italic" letter-spacing=".25" fill="#171b20" rotate="-2 1 0 -2 0 1 -1 0 -2 0 1 -1 2 -1">18 / 02 / 2027</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,505 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "INDEX, LEGEND AND TITLE BLOCK",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [
+    "wiring-drawing-number"
+   ],
+   "items": [
+    "SITE / WORKSHOP = MILLBROOK PRECISION ENGINEERING — BAY 4 WORKSHOP",
+    "PACK TITLE = WORKSHOP WIRING DIAGRAM PACK – COMPRESSOR, SENSOR LOOP AND LATHE SUPPLY",
+    "CONTRACTOR = FERROW ELECTRICAL SERVICES LTD",
+    "DRAWING NO. = FES-2024-117",
+    "REVISION = C",
+    "DATE = 2024-06-03",
+    "DRAWN BY = D. FERROW",
+    "CHECKED BY = M. AKHTAR",
+    "SUPPLY SYSTEM = 400 V / 230 V 50 Hz, TN-C-S",
+    "SCALE = SCHEMATIC — NOT TO SCALE",
+    "ISSUE STATUS = AS-INSTALLED RECORD"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "DRAWING PACK TITLE BLOCK",
+   "type": "form"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "DWG REF",
+     "SECTION",
+     "DIAGRAM TITLE",
+     "PRIMARY EQUIPMENT"
+    ],
+    [
+     "DWG 01",
+     "1",
+     "INDEX, SYMBOL LEGEND AND TITLE BLOCK",
+     "PACK WIDE"
+    ],
+    [
+     "DWG 02",
+     "2",
+     "400 V THREE-PHASE SUPPLY AND MAIN DRIVE",
+     "DB2, Q1, HSR-22, M1"
+    ],
+    [
+     "DWG 03",
+     "2",
+     "CONTROL SUPPLY, STAR-DELTA INTERLOCKS AND HC-3 OUTPUTS",
+     "T1, K0–K3, F4–F6, HC-3"
+    ],
+    [
+     "DWG 04",
+     "2",
+     "HSR-22 CONTROL CUBICLE BACKPLATE AND TERMINAL LAYOUT",
+     "X1, X2, X3, S1, M2, Y1"
+    ],
+    [
+     "DWG 05",
+     "3",
+     "PX-416 PRESSURE TRANSMITTER M12 LOOP SCHEMATIC",
+     "PX-416, CON-B1, X2, HC-3"
+    ],
+    [
+     "DWG 06",
+     "3",
+     "HC-3 TERMINAL STRIP X2 DETAIL AND SERIES TEST POINT",
+     "X2, B1, B2, HC-3"
+    ],
+    [
+     "DWG 07",
+     "4",
+     "LATHE SINGLE-PHASE SUPPLY AND EMERGENCY STOP",
+     "DB2, Q2, LATHE E-STOP"
+    ]
+   ],
+   "text": "ALL SCHEMATICS DRAWN IN DE-ENERGISED RESTING STATE WITH ISOLATORS OPEN AND SAFETY CONTACTS UNACTUATED.",
+   "title": "DRAWING PACK INDEX",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "CODE",
+     "GRAPHICAL SYMBOL",
+     "DESCRIPTION"
+    ],
+    [
+     "Q",
+     "ROTARY BREAK SWITCH WITH PADLOCK TAG",
+     "LOCKABLE LOAD-BREAKING ISOLATOR"
+    ],
+    [
+     "F (FUSE)",
+     "RECTANGLE WITH CONTINUOUS CENTRE LINE",
+     "CARTRIDGE FUSE LINK IN CARRIER"
+    ],
+    [
+     "F (OL)",
+     "SQUARE THERMAL STEP ELEMENT",
+     "BIMETALLIC THERMAL OVERLOAD RELAY"
+    ],
+    [
+     "K (COIL)",
+     "OPEN RECTANGLE WITH A1 / A2 TERMINALS",
+     "CONTACTOR OR RELAY OPERATING COIL"
+    ],
+    [
+     "K (CONT)",
+     "ANGLED SWITCH BLADE (NO / NC)",
+     "POWER OR AUXILIARY SWITCHING CONTACT"
+    ],
+    [
+     "T",
+     "COUPLED COIL ARCS WITH CORE LINE",
+     "DOUBLE-WOUND CONTROL TRANSFORMER"
+    ],
+    [
+     "M",
+     "CIRCLE WITH 3~ OR 1~ MARKING",
+     "ROTATING AC INDUCTION MOTOR"
+    ],
+    [
+     "B / P",
+     "CIRCLE WITH PROCESS STEM",
+     "FIELD TRANSDUCER OR SENSOR"
+    ],
+    [
+     "X",
+     "HOLLOW CIRCLE WITH TERMINAL NUMBER",
+     "DIN-RAIL SCREW OR DISCONNECT TERMINAL"
+    ],
+    [
+     "PE",
+     "THREE-BAR EARTH SYMBOL IN CIRCLE",
+     "PROTECTIVE EARTH BONDING POINT"
+    ]
+   ],
+   "text": "LEGEND DEFINES GRAPHICAL SYMBOLS AND DEVICE LETTER CODES ONLY. REFER TO INDIVIDUAL DIAGRAMS FOR CONDUCTOR DETAILS.",
+   "title": "ELECTRICAL SYMBOL LEGEND",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1. ALL WORK TO COMPLY WITH APPLICABLE WIRING REGULATIONS AND MACHINE SAFETY REQUIREMENTS. 2. DO NOT SCALE FROM SCHEMATICS. 3. ISOLATE AND PROVE DEAD AT ALL TERMINALS BEFORE OPENING ENCLOSURES. 4. ALL WIRE FERRULES TO CARRY TERMINAL NUMBER MARKINGS MATCHING THESE DRAWINGS; ENGINEERING NOTES REFER TO TERMINAL NUMBERS ONLY. 5. MAINTAIN MINIMUM 50 mm BEND RADIUS ON ALL FIXED CABLES.",
+   "title": "GENERAL INSTALLATION NOTES",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "COMPRESSOR POWER AND CONTROL",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "400 V THREE-PHASE SUPPLY AND MAIN DRIVE",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "wiring-compressor-supply-colours"
+   ],
+   "items": [
+    "DB2 — WORKSHOP DISTRIBUTION BOARD 2 (WAY 4, 400 V 3~ 50 Hz)",
+    "F1 / F2 / F3 — MAIN FUSE CARRIERS AT DB2",
+    "CABLE W101 (DB2 TO Q1)",
+    "L1 — BROWN (DB2:L1 TO Q1:1)",
+    "L2 — BLACK (DB2:L2 TO Q1:3)",
+    "L3 — GREY (DB2:L3 TO Q1:5)",
+    "N — BLUE (PARKED AT Q1:N)",
+    "PE — GREEN/YELLOW (DB2:PE TO Q1:PE)",
+    "Q1 — TARNLOCK TL-80/4P LOCKABLE ISOLATOR (80 A AC-23A)",
+    "HSR-22 INCOMING TERMINALS X1:1, X1:2, X1:3, X1:PE",
+    "K0 — PHASE SEQUENCE & LOSS MONITOR",
+    "K1 MAIN / K2 DELTA / K3 STAR CONTACTORS",
+    "F4 — BIMETALLIC OVERLOAD RELAY",
+    "M1 — 22 kW 3~ INDUCTION MOTOR (400 V D / 690 V Y)"
+   ],
+   "rows": [],
+   "text": "Technical three-phase power schematic on a crisp drafting grid. On the left, distribution board DB2 Way 4 shows outgoing fuse carriers F1, F2, F3 and neutral and earth bars. Cable W101 runs horizontally to the wall-mounted lockable rotary isolator Q1. Conductor colours are drawn clearly on the wires between DB2 and Q1: L1 is drawn in brown from DB2:L1 to Q1:1, L2 is drawn in black from DB2:L2 to Q1:3, L3 is drawn in grey from DB2:L3 to Q1:5, PE is drawn in green/yellow alternating stripes from DB2:PE to Q1:PE earth stud, and the unused neutral core is drawn in blue terminating on a shrouded spare terminal at Q1:N. Downstream of Q1 (terminals Q1:2, Q1:4, Q1:6), uncoloured schematic lines enter the HSR-22 compressor cabinet at terminal block X1:1, X1:2, X1:3 and X1:PE, feeding phase-sequence monitor K0, main contactor K1, delta contactor K2, star contactor K3 (bridged at top terminals), overload relay F4 in the delta leg, and six-terminal induction motor M1 (U1/V1/W1 and U2/V2/W2) with frame earth bonded to X1:PE.",
+   "title": "DWG 02 — 400 V THREE-PHASE SUPPLY FROM DB2 TO ISOLATOR Q1 AND HSR-22 MAIN DRIVE",
+   "type": "figure"
+  },
+  {
+   "facts": [
+    "wiring-compressor-fuse"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "ENGINEERING NOTE 2.1 — MAIN SUPPLY SPECIFICATION: FEEDER CABLE W101 FROM DISTRIBUTION BOARD DB2 WAY 4 TO LOCAL ISOLATOR Q1 IS 5G16 mm² Cu, PROTECTED BY 63 A aM MAIN FUSES (F1, F2, F3) AT DB2. TERMINATE PHASE CONDUCTORS WITH CRIMPED COPPER LUGS TORQUED TO 4.5 Nm AT Q1 AND X1:1 TO X1:3. VERIFY CLOCKWISE PHASE ROTATION (L1–L2–L3) AT TERMINALS X1:1, X1:2 AND X1:3 PRIOR TO FIRST START; INCORRECT PHASE ROTATION CAUSES THE HC-3 CONTROLLER TO TRIP ON E07 AND INHIBIT COMPRESSOR START.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "CONTROL TRANSFORMER, STARTER LOGIC AND SAFETY INTERLOCKS",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "F5 — 2 A gG PRIMARY FUSE (X1:1 / X1:2)",
+    "T1 — MERIDIAN CT-160 (400 V / 24 V AC, 160 VA)",
+    "F6 — 6 A gG SECONDARY FUSE (X3:1 / X3:2)",
+    "PSU1 — MERIDIAN PS-24DC (24 V AC / 24 V DC 2.0 A)",
+    "HC-3 POWER INPUTS X3:3 (+24 V DC), X3:4 (0 V DC)",
+    "S1 — KELDON ES-40M LOCAL E-STOP (NC, X3:5–X3:6)",
+    "K0 (11–14) — PHASE MONITOR OK CONTACT",
+    "F4 (95–96) — OVERLOAD TRIP NC CONTACT",
+    "TS1 — OIL SEPARATOR HIGH-TEMP NC SWITCH (X3:7–X3:8)",
+    "HC-3 SAFETY INPUT DI1 (X3:9)",
+    "DO1 (X3:11) -> K1 MAIN CONTACTOR COIL (A1/A2)",
+    "DO2 (X3:12) -> K3 STAR COIL VIA K2:21–22 NC",
+    "DO3 (X3:13) -> K2 DELTA COIL VIA K3:21–22 NC",
+    "DO4 (X3:14) -> Y1 LOAD/UNLOAD SOLENOID VALVE",
+    "DO5 (X3:15) -> K4 COOLING FAN CONTACTOR (M2)"
+   ],
+   "rows": [],
+   "text": "Monochrome ladder-style IEC control schematic for the Halbrook Rotary Systems HSR-22 compressor cubicle. Upper left shows a 400 V tap from X1:1 and X1:2 through double-pole fuse carrier F5 (2 A gG) to control transformer T1 (400 V / 24 V AC, 160 VA), protected on the secondary side by fuse F6 (6 A gG) feeding the 24 V AC control bus (X3:1, X3:2) and regulated supply PSU1 (24 V DC, 2.0 A) powering HC-3 terminals X3:3 and X3:4. The hardwired safety chain runs through local emergency stop S1 (X3:5–X3:6), phase monitor K0 (11–14), overload F4 (95–96), and oil separator thermal switch TS1 (X3:7–X3:8) to HC-3 input DI1 (X3:9) and the contactor common enable line. Five HC-3 relay outputs drive K1 main contactor (DO1), K3 star contactor through K2 NC interlock 21–22 (DO2), K2 delta contactor through K3 NC interlock 21–22 plus mechanical interlock dashed link (DO3), intake solenoid Y1 (DO4), and cooling fan contactor K4 for motor M2 (DO5). All wires carry terminal numbers only, with no wire colours depicted.",
+   "title": "DWG 03 — HSR-22 CONTROL SUPPLY, STAR-DELTA INTERLOCKS AND HC-3 OUTPUTS",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [
+    "NOTE 2.2 — STAR-TO-DELTA CHANGEOVER TIME IN HC-3 PARAMETER P14 IS SET TO 6.0 s WITH A 60 ms OPEN-TRANSITION PAUSE BETWEEN K3 DROP-OUT AND K2 PULL-IN.",
+    "NOTE 2.3 — OVERLOAD RELAY F4 SITS INSIDE THE DELTA PHASE LEG; SET TRIP DIAL TO 24.0 A (0.58 x 41.2 A MOTOR FULL-LOAD CURRENT).",
+    "NOTE 2.4 — EMERGENCY STOP S1 (X3:5–X3:6) REMOVES 24 V AC COIL SUPPLY DIRECTLY FROM K1, K2 AND K3 INDEPENDENTLY OF HC-3 FIRMWARE.",
+    "NOTE 2.5 — FIT RC SUPPRESSORS ACROSS COIL TERMINALS A1–A2 ON K1, K2, K3, K4 AND Y1 TO LIMIT SWITCHING TRANSIENTS.",
+    "NOTE 2.6 — TERMINALS X3:15 AND X3:16 PROVIDE A VOLT-FREE SUMMARY FAULT CONTACT (MAX 230 V AC, 2 A) FOR WORKSHOP ALARM INDICATION."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "CONTROL CUBICLE LAYOUT AND COMPONENT SCHEDULE",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "ENCLOSURE — 600 H x 500 W x 250 D mm, IP54",
+    "TOP RAIL: K0, T1, PSU1, F5, F6",
+    "MID RAIL: K1, F4, K2, K3 (MECH. INTERLOCK), K4",
+    "X1 — POWER TERMINALS (X1:1–X1:3, X1:N, X1:PE)",
+    "X3 — CONTROL TERMINALS (X3:1–X3:16)",
+    "X2 — ANALOGUE TERMINALS (X2:1–X2:12, X2:PE)",
+    "METALLIC EMC SEGREGATION BARRIER BETWEEN X3 AND X2",
+    "GL1 FEEDER W101 / GL2 M1 LEADS / GL3 M2 FAN / GL4 CABLE W201",
+    "DOOR CUT-OUT: HC-3 CONTROLLER & S1 E-STOP BUTTON"
+   ],
+   "rows": [],
+   "text": "Monochrome orthogonal backplate layout drawing of the HSR-22 sheet-steel control cubicle (600 mm H x 500 mm W x 250 mm D). Top DIN rail holds phase monitor K0, transformer T1, DC unit PSU1, and fuses F5 and F6. Middle rail holds contactors K1 (with overload F4 clipped below), mechanically interlocked pair K2 and K3, and fan contactor K4, framed by horizontal slotted wiring ducts. Bottom terminal rail is partitioned left to right into incoming power block X1, control terminal strip X3, a bolted metallic EMC divider plate, and low-voltage analogue strip X2. Bottom gland plate shows brass armoured gland GL1 for feeder W101, motor glands GL2 and GL3, and instrumentation gland GL4 for cable W201. A small inset at lower right shows the door-mounted HC-3 fascia and mushroom emergency stop S1. No wire colours are shown.",
+   "title": "DWG 04 — HSR-22 CONTROL CUBICLE BACKPLATE AND TERMINAL LAYOUT",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "TAG",
+     "MANUFACTURER / MODEL",
+     "RATING / SETTING",
+     "LOCATION"
+    ],
+    [
+     "Q1",
+     "TARNLOCK TL-80/4P",
+     "80 A AC-23A, 4-POLE, IP65 LOCKABLE",
+     "WALL BESIDE HSR-22"
+    ],
+    [
+     "K0",
+     "CROMFORD ELECTRIC PRM-400",
+     "400 V 3~ PHASE SEQ & LOSS",
+     "CUBICLE TOP RAIL"
+    ],
+    [
+     "K1 / K2",
+     "CROMFORD ELECTRIC MC-32",
+     "32 A AC-3, 24 V AC COIL",
+     "CUBICLE MID RAIL"
+    ],
+    [
+     "K3",
+     "CROMFORD ELECTRIC MC-25",
+     "25 A AC-3, 24 V AC COIL",
+     "CUBICLE MID RAIL"
+    ],
+    [
+     "K4",
+     "CROMFORD ELECTRIC MC-09",
+     "9 A AC-3, 24 V AC COIL",
+     "CUBICLE MID RAIL"
+    ],
+    [
+     "F4",
+     "CROMFORD ELECTRIC TOR-32",
+     "18–26 A RANGE, SET 24.0 A",
+     "BELOW K1"
+    ],
+    [
+     "T1",
+     "MERIDIAN MAGNETICS CT-160",
+     "400 V / 24 V AC, 160 VA",
+     "CUBICLE TOP RAIL"
+    ],
+    [
+     "PSU1",
+     "MERIDIAN MAGNETICS PS-24DC",
+     "24 V AC IN / 24 V DC 2.0 A OUT",
+     "CUBICLE TOP RAIL"
+    ],
+    [
+     "M1",
+     "HALBROOK ROTARY SYSTEMS HSR-22",
+     "22 kW, 400 V 3~ 50 Hz, 41.2 A FLC",
+     "COMPRESSOR SKID"
+    ],
+    [
+     "M2",
+     "HALBROOK CF-075",
+     "0.75 kW, 400 V 3~ 50 Hz, 1.9 A FLC",
+     "COOLER SHROUD"
+    ],
+    [
+     "Y1",
+     "VELTOR VALVES SV-24A",
+     "24 V AC, 12 VA, NORMALLY CLOSED",
+     "INTAKE MANIFOLD"
+    ]
+   ],
+   "text": "PANEL-INTERNAL INCOMING LINKS (Q1 TO X1) ARE 16 mm² Cu; STAR-DELTA MOTOR LEADS ARE 6 mm² Cu; CONTROL WIRING IS 1.0 mm² Cu. RE-TORQUE POWER TERMINALS AFTER 30 DAYS OF SERVICE.",
+   "title": "HSR-22 COMPRESSOR COMPONENT AND SETTING SCHEDULE",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "SENSOR LOOP TO HC-3 CONTROLLER",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "PX-416 DISCHARGE PRESSURE TRANSMITTER LOOP",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "wiring-sensor-loop-colours"
+   ],
+   "items": [
+    "B1 — NORVIK PX-416 PRESSURE TRANSMITTER (0–16 BAR G)",
+    "CON-B1 — M12 4-PIN A-CODED CONNECTOR (IP67)",
+    "PIN 1: BROWN -> X2:5 (+24 V DC)",
+    "PIN 2: WHITE -> X2:6 (AI1)",
+    "PIN 3: NC / PIN 4: NC",
+    "CABLE W201 — SCREENED INSTRUMENTATION LEAD",
+    "SHIELD ISOLATED AT SENSOR END (INSULATED SLEEVE)",
+    "SHIELD BONDED TO PE AT PANEL END ONLY (EMC CLAMP)",
+    "HC-3 CONTROLLER TERMINAL STRIP X2",
+    "X2:5 (+24 V DC LOOP SUPPLY)",
+    "X2:6 (AI1 ANALOGUE INPUT 1)",
+    "X2:PE (PANEL EARTH BUSBAR)"
+   ],
+   "rows": [],
+   "text": "Detailed instrumentation loop schematic on a clean drafting grid. On the left, the Norvik PX-416 discharge pressure transmitter is shown threaded into a G1/4 BSP manifold port with a 4-pin M12 A-coded field connector (CON-B1) and an enlarged pin-face inset marking Pins 1 to 4. Cable W201 runs rightward into the dashed HSR-22 control cabinet boundary box to terminal strip X2. Wire colours are drawn and labelled inside this figure: from M12 Pin 1, a brown conductor runs to terminal X2:5 (+24 V DC loop supply); from M12 Pin 2, a white conductor (drawn white with crisp outlines) runs to terminal X2:6 (AI1 analogue input 1). M12 Pins 3 and 4 are marked NC. A dashed braided shield symbol encloses the pair along W201: at the PX-416 sensor end, the shield is cropped back and sealed inside an insulated sleeve labelled SHIELD ISOLATED AT SENSOR END; at the panel end only, the shield drain drops through an EMC saddle clamp to the panel earth busbar X2:PE, labelled SHIELD BONDED TO PE AT PANEL END ONLY. Inside the HC-3 block on the right, internal circuitry depicts the +24 V DC loop source feeding X2:5 and a 250 Ohm shunt resistor between X2:6 (AI1) and internal 0 V reference.",
+   "title": "DWG 05 — PX-416 PRESSURE TRANSMITTER M12 CABLE TO HC-3 TERMINAL STRIP X2",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "ENGINEERING NOTE 3.1 — ANALOGUE LOOP OPERATION: PRESSURE TRANSMITTER PX-416 IS CONNECTED AS A 2-WIRE 4–20 mA LOOP POWERED DIRECTLY FROM THE HC-3 CONTROLLER ACROSS TERMINALS X2:5 (+24 V DC) AND X2:6 (AI1). NO SEPARATE EXTERNAL LOOP POWER UNIT IS INSTALLED. THE HC-3 ANALOGUE INPUT CONTINUOUSLY SUPERVISES LOOP CURRENT: A SIGNAL BELOW 3.8 mA TRIGGERS FAULT E09 (SENSOR OPEN CIRCUIT / UNDER-RANGE) AND EXECUTES AN IMMEDIATE CONTROLLED COMPRESSOR STOP.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "TERMINAL STRIP X2 DETAIL AND LOOP CALIBRATION",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "TERMINAL STRIP X2 — RYDALE RT-2.5D",
+    "X2:1 / X2:2 / X2:3 — B2 NORVIK TT-120 PT100 PROBE",
+    "X2:4 — SPARE",
+    "X2:5 — PX-416 +24 V DC (KNIFE DISCONNECT TERMINAL)",
+    "X2:6 — PX-416 AI1 (KNIFE DISCONNECT TERMINAL)",
+    "SERIES MILLIAMMETER TEST POINT AT OPENED X2:6 LINK",
+    "X2:7 / X2:8 — AI2 SPARE (LINKED WHEN UNUSED)",
+    "X2:9–X2:12 — REMOTE START / STOP DIGITAL INPUTS",
+    "X2:PE — PANEL EARTH TERMINAL"
+   ],
+   "rows": [],
+   "text": "Monochrome terminal-strip detail drawing of the 12-way DIN-rail block X2 (Rydale Terminals RT-2.5D) and earth terminal X2:PE. Top side is marked INTERNAL TO HC-3 CONTROLLER and bottom side is marked FIELD WIRING. Terminals X2:1, X2:2 and X2:3 terminate the 3-wire Pt100 oil separator temperature sensor B2 (Norvik TT-120); X2:4 is spare; X2:5 (+24 V DC) and X2:6 (AI1) feature hinged knife-disconnect test blades with a dashed callout showing a portable milliammeter clipped in series across the opened X2:6 disconnect blade for live loop checks without disturbing field terminations. Terminals X2:7 and X2:8 are reserved for spare channel AI2, and X2:9 through X2:12 carry remote start/stop digital inputs. Only terminal numbers are shown; no wire colours appear.",
+   "title": "DWG 06 — HC-3 TERMINAL STRIP X2 WIRING DETAIL AND SERIES TEST POINT",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "LOOP CURRENT (mA)",
+     "PRESSURE (BAR G)",
+     "HC-3 DISPLAY / STATE",
+     "CHECK / ACTION"
+    ],
+    [
+     "< 3.8 mA",
+     "UNDER-RANGE",
+     "FAULT E09",
+     "CHECK X2:5, X2:6 AND CON-B1 CONTINUITY"
+    ],
+    [
+     "4.0 mA",
+     "0.0 BAR G",
+     "ATMOSPHERIC ZERO",
+     "VERIFY ON VENTED DISCHARGE MANIFOLD"
+    ],
+    [
+     "11.0 mA",
+     "7.0 BAR G",
+     "LOAD CUT-IN (P01)",
+     "SOLENOID Y1 ENERGISED"
+    ],
+    [
+     "12.5 mA",
+     "8.5 BAR G",
+     "UNLOAD CUT-OUT (P02)",
+     "SOLENOID Y1 DE-ENERGISED"
+    ],
+    [
+     "14.0 mA",
+     "10.0 BAR G",
+     "HIGH-PRESSURE WARNING",
+     "ALARM W04 — INSPECT UNLOADER VALVE"
+    ],
+    [
+     "20.0 mA",
+     "16.0 BAR G",
+     "FULL SCALE SPAN",
+     "MAXIMUM CALIBRATED TRANSDUCER LIMIT"
+    ],
+    [
+     "> 21.5 mA",
+     "OVER-RANGE",
+     "FAULT E10",
+     "INSPECT FOR SHORT ACROSS X2:5–X2:6"
+    ]
+   ],
+   "text": "HC-3 INPUT BURDEN IS 250 OHM (1.0 V AT 4.0 mA, 5.0 V AT 20.0 mA). MAXIMUM PERMITTED TOTAL LOOP RESISTANCE IS 500 OHM AT 24 V DC NOMINAL.",
+   "title": "PX-416 LOOP SCALING AND HC-3 DIAGNOSTIC THRESHOLDS",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1. ROUTE CABLE W201 IN DEDICATED FLEXIBLE CONDUIT AT LEAST 150 mm CLEAR OF 400 V FEEDER W101 AND MOTOR LEADS; CROSS POWER RUNS AT 90 DEGREES ONLY. 2. TIGHTEN M12 COUPLING NUT ON CON-B1 TO 0.6 Nm TO MAINTAIN IP67 INGRESS SEAL. 3. VERIFY 4.0 mA (+/- 0.05 mA) AT ZERO GAUGE PRESSURE VIA KNIFE DISCONNECT X2:6 PRIOR TO HANDOVER AND RECORD AS-LEFT VALUES ON THE CABINET DOOR TEST LABEL.",
+   "title": "INSTRUMENTATION ROUTING AND COMMISSIONING NOTES",
+   "type": "aside"
+  }
+ ]
+}

@@ -1,0 +1,287 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Tallypay Merchant Terms of Service — Version 4.2",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Effective Date: June 1, 2025 | Tallypay Inc. Legal Team | 418 Cedarcrest Terrace, Suite 400, Columbus, OH 43215",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1. Welcome and Key Definitions",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.1 Here's the Deal",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Welcome to Tallypay. Here's the deal: you run a real small business—a neighborhood bakery, a bike repair shop, a weekend ceramics studio—and you want to accept card payments without decoding fifty pages of bank jargon. We built Tallypay to keep getting paid straightforward. Still, moving money across card rails carries real legal obligations and financial risks, so this Merchant Terms of Service (the \"Agreement\") is a legally binding contract between you (\"Merchant,\" \"you,\" or \"your\") and Tallypay Inc., a Delaware corporation located at 418 Cedarcrest Terrace, Suite 400, Columbus, OH 43215 (\"Tallypay,\" \"we,\" \"us,\" or \"our\").",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "By opening a Tallypay account, dipping a card on a Tallypay reader, embedding our web checkout, or otherwise using the Services on or after June 1, 2025, you agree to every part of this Agreement: the pricing terms in Section 2, the payout and reserve rules in Section 3, the dispute procedures in Section 4, our hold and termination rights in Section 5, and the governing law and binding arbitration terms in Section 6. If you enroll a company, partnership, or LLC, you confirm that you have authority to bind that entity. If these terms don't work for you, please don't activate your account or submit live payments.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "We write in plain language and include short callout boxes like this one to highlight how things work in practice. Those boxes are only navigation aids—the numbered sections control if there is ever a question about what this Agreement requires.",
+   "title": "Plain-English Note",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "1.2 Key Definitions",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Throughout Sections 1 through 6, capitalized terms carry the meanings defined below:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\"Business Day\" means Monday through Friday, excluding United States federal banking holidays observed by the Federal Reserve System and any day on which commercial banks in Columbus, Ohio are closed by law. Daily settlement cut-offs referenced in Section 3—including our 5:00 p.m. Eastern Time cut-off—run on Business Days, so activity arriving after cut-off or on a weekend rolls to the next Business Day.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\"Card Network\" means any payment card association or debit network supported by Tallypay, including Visa, Mastercard, American Express, and Discover, together with their operating rules, technical standards, and fee schedules.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\"Dashboard\" means the password-protected web portal and merchant mobile app where you manage your account, review sales and fee statements, update your Settlement Account, receive fee notices under Section 2.5, and respond to disputes under Section 4.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\"Payout\" means the transfer of net settled Transaction proceeds from Tallypay to your designated U.S. bank account (your \"Settlement Account\") after we deduct applicable fees under Section 2, customer refunds, Chargebacks and assessments under Section 4, and any Reserve or hold applied under Section 3 or Section 5. Routine Payouts move by ACH on the timeline in Section 3, while eligible accounts may request an expedited \"Instant Payout\" subject to the fee in Section 2.1.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\"Processed Volume\" means the gross dollar total of all card-present, keyed-in, and online Transactions submitted through your account and authorized by a Card Network during a measurement period, before subtracting fees, refunds, or Chargebacks.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "terms-def-reserve"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "\"Reserve\" means funds Tallypay keeps back from your Payouts—or requires you to fund separately under Section 3—as protection against potential losses from refunds, Chargebacks, unpaid fees, or Card Network penalties. If Tallypay observes elevated risk on your account, such as a sudden refund spike, sharp jumps in average ticket size, or rising dispute volume, a Reserve can equal up to 25% of your last 90 days of Processed Volume and can be held for up to 120 days after your account closes, after which any remaining balance is released to your Settlement Account under Section 3.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\"Services\" means Tallypay's payment processing, card-reader software, online checkout tools, Payout delivery, and Dashboard reporting provided under this Agreement. \"Transaction\" means any card-based purchase, authorization, void, or refund you submit through the Services.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2. Fees",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.1 Standard Fee Schedule",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "We dislike surprise fees as much as you do. Rather than burying you in dozens of shifting interchange categories, Tallypay uses simple flat-rate pricing for everyday card acceptance and optional rapid transfers. Every Transaction and Payout you initiate through the Services is governed by the standard rates in Table 2.1, together with the situational charges outlined in Section 2.3.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "terms-fees"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Service / Transaction Type",
+     "How It Applies",
+     "Rate"
+    ],
+    [
+     "Card-present (tap or chip)",
+     "In-person contactless tap, digital wallet tap, or EMV chip dip on a Tallypay reader",
+     "2.7% + $0.25"
+    ],
+    [
+     "Keyed-in or online",
+     "Manually typed card details, phone orders, saved-card billing, or web checkout",
+     "3.4% + $0.30"
+    ],
+    [
+     "Instant Payout",
+     "Optional expedited transfer of available Payout funds to an eligible debit card or bank account",
+     "1.5% of amount"
+    ],
+    [
+     "Standard Payout",
+     "Scheduled ACH settlement to your Settlement Account under Section 3",
+     "$0.00 (included)"
+    ]
+   ],
+   "text": "Percentage rates apply to the gross Transaction or Payout total, including sales tax and tips collected from your customer.",
+   "title": "Table 2.1 — Tallypay Standard Merchant Fee Schedule",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.2 How We Calculate and Collect Fees",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "You will not receive a monthly invoice for ordinary processing fees. As Transactions settle, Tallypay automatically deducts the applicable rate from Table 2.1 before sending your Payout under Section 3. Percentage amounts round to the nearest whole cent using standard half-up rounding, and fixed per-transaction charges apply to every settled purchase regardless of order size.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "When you issue a full or partial customer refund, Tallypay pulls the refunded purchase amount from your pending Payout balance—or debits your Settlement Account if pending funds fall short—but the processing fee charged on the original sale is non-refundable. If your pending Payouts cannot cover owed fees, Chargebacks under Section 4, or a Reserve under Section 3, you authorize Tallypay to debit your Settlement Account by ACH or offset the deficit from future Payouts.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.3 Ancillary Charges and Pass-Through Costs",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Most small merchants pay only the flat rates in Section 2.1. Certain uncommon events trigger separate charges:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Chargeback Administration: Each cardholder dispute carries a non-refundable $15.00 handling fee in addition to the disputed sale amount, as detailed in Section 4.",
+    "Cross-Border Cards: Cards issued outside the United States carry an extra 1.0% international processing surcharge to cover cross-border Card Network settlement costs.",
+    "Returned ACH Debits: If an ACH debit to your Settlement Account returns unpaid for insufficient funds or an invalid account number, we may charge a $20.00 return fee and hold Payouts under Section 5 until you update your bank details in the Dashboard.",
+    "Card Network Fines: Any penalty or special compliance assessment imposed on Tallypay by a Card Network due to your breach of this Agreement is passed through to you at actual cost."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.4 Taxes and Billing Errors",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Fees in this Section 2 exclude any sales, use, excise, or similar taxes imposed on Tallypay's Services. If the law requires us to collect tax on our fees, we will list it separately on your Dashboard statement and collect it with your regular fees. You remain responsible for calculating and remitting all taxes on the goods or services you sell.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "You can review an itemized fee breakdown in the Dashboard at any time. If you spot a calculation error, email billing@tallypayhq.com within 60 days of the statement date. Once we verify a mistake, we will credit your Settlement Account within five Business Days; charges not flagged within 60 days are final.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "2.5 Changes to Fees",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Payment network economics and banking costs evolve, so Tallypay may change any fee in this Section 2—or introduce a new fee—by giving you at least 30 days' advance written notice. We deliver fee notices to the primary email address on file and post a prominent alert in your Dashboard. Updated pricing applies only to Transactions and Payouts initiated on or after the effective date, never retroactively to settled sales. If you disagree with a fee change, you may close your account under Section 5 before the effective date without penalty; continuing to process payments afterward means you accept the updated fees.",
+   "title": "",
+   "type": "para"
+  }
+ ]
+}

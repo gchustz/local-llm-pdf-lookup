@@ -1,0 +1,710 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "4. Box-by-Box Guide (Parts A to C)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Follow these steps if you’re filling in IR-3S. Have your trading records for 1 January to 31 December 2026 handy. You’ll also need your provincial taxpayer number and, if you have one, the registration number for your trading name.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "On a paper return, use dark blue or black ink. If you make a mistake, draw a line through the entry and write the correct entry alongside it. Put your initials beside the change. Please leave the shaded strip down the right of the form clear for our use.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "You should keep the small change in your figures",
+   "text": "Each money box has a narrow space on the right for cents. Carry the cents through when you add up a column or work out the business share of a bill. If you have a whole number of crowns to enter, put 00 in the cents space.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Step 1. Tell us about yourself and your trade (Part A)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If we’ve printed any of your details in Part A, please check them, even if you’ve already told us about a change. You can correct a printed entry in the same way as an entry you’ve made yourself. There’s a separate space for a previous address under Box 5.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 1 – Provincial taxpayer number",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Enter all nine digits, including any zeros at the beginning. You’ll find the number just above your name on your notice of assessment. Use the number we gave you as an individual. You keep it when you move to another district or take up a different trade.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If you’ve applied for a number and are still waiting for it, tick ‘Applied for’ and leave the nine spaces empty. Please give us a daytime contact number in Box 6 in case we need help matching your application to your return.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 2 – Your full name",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Write your family name on the first line and your given names on the second. If you go by a short form of your first name when you’re trading, you’ll have room to give that name in Box 7. Leave out titles such as Mr or Dr.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 3 – Date of birth",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Give the day first, then the month, then all four digits of the year. For example, if you were born on 6 April 1988, write 06 04 1988. We use this entry to help distinguish between taxpayers with the same name.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 4 – Home address",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Give the address where you live on the day you fill in the return. Include your flat or unit number, the name of the town or village and the postal district. If your home is on a rural route, give the holding name and route number as well.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If you spend part of the week away from home to attend markets or visit customers, give the address you usually come home to. Keep the details of your regular trading place for Box 8.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 5 – Postal address",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Tick ‘As above’ if you’d like us to write to you at your home address. Otherwise, fill in the lines provided. You can use a post office box here. If someone else takes in your post, put ‘Care of’ and their name on the first line.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Have you moved since you last filed a return? In the smaller space at the foot of Box 5, give the house number or name and postal district we last wrote to. Fill this in even if you’ve ticked ‘As above’.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 6 – How we can reach you",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Give a telephone number, including the area code, where we can reach you during the day. There’s room beside the number for a good time to call. For instance, if you’re usually serving customers until noon, you can write ‘After 12’.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You can also give an email address for a receipt when we enter your return. Please take particular care with dots and dashes. Giving an email address here won’t change where we send your assessment.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 7 – Trading name and registration number",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Enter the name your customers see on your receipts, stall sign or online shop. If you trade under the name you gave in Box 2, tick ‘Own name’. If you use two shop names for the same trade, put the second one on the spare line.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Copy the letters and figures of your trading name registration number into the spaces below the name. Leave these spaces empty if you have no registered trading name. A pitch number or the number issued to you by a booking service won’t fit here.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 8 – Kind of trade and trading place",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "In a few words, tell us what you make, sell or do for customers. ‘Repairing clocks’ or ‘Selling fruit from a van’ gives us enough detail. If you do several things in the course of your trade, start with the one that brought in the most money in 2026.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Give the address of your main shop, workshop or pitch. If you work from home, tick ‘Home’. If you travel from place to place and have no fixed pitch, tick ‘Mobile’ and give the town or district where you usually start your rounds.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Blue box • Trading for part of the year",
+   "text": "Use the two date lines at the bottom of Box 8 if you started or gave up this trade in 2026. A winter break or a spell away through illness doesn’t count as giving up your trade. If you traded throughout the year, leave both lines empty.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Step 2. Add up what came in (Part B)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 9 – Turnover",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Start with all the money you received from customers for goods or work during the year. Count cash, card payments, bank transfers and payments credited to you by a selling or booking service. Include tips you kept, delivery charges you collected and any amounts customers paid towards the cost of materials.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For IR-3S, use the date you received the money. Say you finished a job in December 2025 and the customer paid you in January 2026. The payment goes on this return. If you finished another job in December 2026 and you’re still waiting for payment at the end of the year, leave that job out.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Count a card sale on the day the customer paid. A card payment taken on 31 December belongs in this year’s takings even if the card company put the money in your bank on 2 January. For sales through a digital platform, use the date the proceeds became available for you to draw.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Add up your daily takings. If your till total includes card sales, tick those sales off against your card statements as you go.",
+    "Add any customer payments that didn’t go through the till, including deposits you received towards orders.",
+    "Take off money you gave back to customers for returned goods or cancelled work during 2026. Check first whether your daily totals already allow for those repayments.",
+    "Enter the result in Box 9. If you had no takings, enter 0.00."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "You should check what the customer paid",
+   "text": "A booking service collects 80 crowns from your customer, keeps 6 crowns for its service and sends you 74 crowns. Include 80 crowns in your takings. You can enter the 6 crowns with your other selling costs in Box 15.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Leave out money you borrowed, savings you put into the business and transfers between your own accounts. If you bank a week’s cash takings each Friday, the paying-in slip is a useful check on your cash book. You’ve already counted those sales when you added up the daily figures.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Step 3. Enter your running costs (Part B)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Use Boxes 10 to 16 for the business expenses you paid during 2026. Sort your bills and receipts into the groups below. Enter each payment once. Where you’ve had a credit from a supplier, take it off the amount you paid in the same group. Put 0.00 in any expense box you don’t use.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For a bill that covers both home and trade, work out the share you can reasonably put down to your trade before you make your entry. Keep a note of how you worked it out. Section 5 gives more help with dividing up costs and tells you which purchases to leave out.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 10 – Goods and materials",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Include goods you bought to sell again and materials you used to make or repair things for customers. You can include carriage charged by your supplier, along with packing materials that go out with the goods. Take off trade discounts and the cost of anything you took home for your own use.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For example, if you bought twelve identical baskets for 96 crowns and kept two for yourself, leave out 16 crowns. Enter the remaining 80 crowns with your other purchases. Use what you paid for the baskets when you do this calculation.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 11 – Help with your trade",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Enter wages you paid to assistants, including casual help on busy days. Use wages before deductions and add any employer contributions you paid. If you paid another trader to carry out part of a customer’s order for you, include their charge here too.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Leave out drawings for yourself, even if you take the same amount out of the till each week and call it your wages. Keep a record of who helped you, the dates they worked and what you paid them.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 12 – Premises and pitches",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Add up rent for your shop, workroom, lock-up or regular pitch. Include daily charges for hiring a stall, as well as the business share of heating, lighting, water and cleaning. If a single rent payment covers light and heat, the full payment goes in once.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Check an itemised market bill line by line. Put the hire of the space and any tables here. Set aside any item marked ‘levy’ until you reach Box 17. Leave out a key deposit that you’re entitled to get back when you hand in the key.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 13 – Tools, upkeep and repairs",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Enter the cost of small hand tools, replacement parts and supplies you use to keep your equipment in working order. Include what you paid for servicing and for hiring equipment by the hour or day. Repairs to your trading vehicle go in Box 14.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If you bought a substantial piece of equipment that you expect to use for several years, check ‘Equipment you keep’ in Section 5 before you enter anything here. Keep the bill showing the purchase price separate from your ordinary repair bills.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 14 – Vehicle expenses",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Add together the amounts you paid for fuel, oil, tyres, servicing, repairs, vehicle insurance and annual registration. If you also use the vehicle privately, use your distance records to work out how much of this total belongs to your trade.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Take the opening distance reading away from the closing reading to find the total distance travelled in the year.",
+    "Divide the distance you travelled on business by the total distance.",
+    "Multiply your running costs by the result. Add parking charges and road tolls you paid on business journeys."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Suppose your van covered 10,000 kilometres, of which 7,500 were for business. You can enter three quarters of your running costs, plus the business parking charges and tolls. If you changed vans during the year, do the calculation for each van separately and add the two answers.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Amber box • Check your journeys",
+   "text": "A trip from your shop to collect supplies counts as a business journey. Your usual journey from home to open up the shop is private. If you took a detour on the way back from a delivery to visit a friend, leave out the extra distance.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 15 – Selling and office costs",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Include advertising, stationery, postage, card handling charges and commissions on sales. Add the business share of telephone and internet bills. If a selling service sends you a monthly statement, look for charges taken straight from your sales balance as well as charges collected from your bank account.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 16 – Other running costs",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Use this box for allowable running costs that have no space of their own elsewhere on the return. Examples include public liability cover, trade association subscriptions and charges for taking away trade waste. Give a short description on the dotted line. If you’ve grouped several small amounts together, name the two largest items and keep your full list.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Step 4. Check for an adjustment (Part B)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 17 – adj. code",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The little square takes one letter. Choose it from the table below. Keep the amount beside you for Step 5. There’s no space for a money entry beside the letter.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Which letter goes in Box 17?",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "Code",
+     "When to use it",
+     "What to do with the amount"
+    ],
+    [
+     "R",
+     "You received a refund of municipal stall fees during 2026.",
+     "Add the refund to your income."
+    ],
+    [
+     "M",
+     "You paid a market levy to a private market operator. This code is new for 2026.",
+     "Add the levy to your expenses."
+    ],
+    [
+     "N",
+     "You have no adjustment to make.",
+     "Carry your figures forward unchanged."
+    ]
+   ],
+   "facts": [
+    "box17-adjust-codes"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If you have several entries for the same letter, add them together first. If both R and M apply, take the smaller total away from the larger and use the letter for the larger total. Carry only the difference into Step 5. If the totals are equal, enter N. Keep both totals with your working figures.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Step 5. Work out your result (Part C)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "You’ll need the figure from Box 22 when you fill in Box 19. It’s quite all right to leave Box 19 open while you finish the lower part of the form. On a paper return, a pencil mark in the margin can help you find your place again.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 18 – Total trading income",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Copy the figure from Box 9 here, making any addition to income called for in Step 4. Check that you’ve included sales from all the places where you traded, even if you only spent a day or two at one of them.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 19 – Total allowable expenses",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Add Boxes 10 to 16 and Box 22. Make any addition to expenses called for in Step 4 and enter the total here. If you’re using a calculator, it’s worth adding the column again from the bottom up. Box 18 sits close to the foot of the expense column and is easy to pick up by mistake.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 20 – Profit",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If Box 18 is larger than Box 19, take Box 19 away from Box 18. Enter the answer in Box 20 and put 0.00 in Box 21. If the two totals are the same, put 0.00 in both boxes.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 21 – Loss",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If Box 19 is larger than Box 18, take Box 18 away from Box 19. Enter the answer in Box 21 and put 0.00 in Box 20. Write the loss as an ordinary amount, without a minus sign or brackets.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Step 6. Finish the two entries at the foot of Part C",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 22 – Permit fees",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Claim the full amount you paid for street trading permits during 2026 in Box 22. If you paid in instalments, use the dates on your receipts to pick out this year’s payments. Include a renewal paid in December even if the new permit starts in January.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "box22-permit-fee"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "If you paid at a district counter and the receipt also covers pitch hire, use the separate amounts shown on the receipt. Once you’ve made your entry, go back to Box 19 and finish your calculation. Enter 0.00 here if you had nothing to claim.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Box 23 – Digital platform income",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "How much of Box 9 came through websites or apps that arranged orders or bookings and collected payment for you? Enter that part here. Use the amount before the platform took its charges, allowing for any money you returned to customers. Add the figures together if you used more than one platform.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Leave out sales where you advertised online and the customer came to your stall and paid you directly. A card reader you use to take payment at the stall doesn’t by itself make the sale a platform sale. If you had no platform sales, enter 0.00.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "You should count each sale just once",
+   "text": "Box 23 gives us a breakdown of your turnover. You’ve already included these sales in Box 9, so leave Box 18 as it stands. If all your orders came through a platform, it’s quite usual for Boxes 9 and 23 to show the same amount.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "WEATHER AT SEA (d12)",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "OK. You've got your ship, you've got your crew of absolute lunatics, you've got a barrel of something that might be rum. Now the sky wants a word. Roll a d12 once every watch (that's every four hours, don't be lazy) or whenever the story gets too comfy. Sea doesn't care about your plot. Sea is a bastard and we love her.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Weather at Sea (roll d12 each watch)",
+   "text": "Stack results if you roll the same thing twice: two fogs is just a worse fog. Scribble your own on the back of a beer mat.",
+   "items": [],
+   "rows": [
+    [
+     "d12",
+     "Weather",
+     "What it does"
+    ],
+    [
+     "1–2",
+     "Sea fog",
+     "Thick wet grey for 1d4 hours. Everyone has disadvantage on Perception checks beyond 30 ft. Bells and horns get very popular."
+    ],
+    [
+     "3",
+     "Dead calm",
+     "No wind. Sails hang like laundry. Tempers rise. Roll morale or someone starts a fight over the last pickle."
+    ],
+    [
+     "4",
+     "Fair breeze",
+     "Gentle wind from behind. Gain a bonus half-day of travel. Sing something filthy."
+    ],
+    [
+     "5",
+     "Drizzle",
+     "Annoying, cold, nobody dies. Torches and tinder are soggy until dry."
+    ],
+    [
+     "6",
+     "Gulls everywhere",
+     "A screaming cloud of birds follows the ship. Land is near (1d6 leagues). Also everything is covered in poop."
+    ],
+    [
+     "7",
+     "Steady wind",
+     "Good sailing, nothing to report. Enjoy it. It won't last."
+    ],
+    [
+     "8",
+     "Glassy swell",
+     "Long slow rollers. DC 10 Constitution save or the green-faced landlubber aboard loses their breakfast."
+    ],
+    [
+     "9",
+     "Hard rain",
+     "Lashing downpour for 1d6 hours. Fill the water casks. Lookouts squint at disadvantage past 60 ft."
+    ],
+    [
+     "10",
+     "Rolling gale",
+     "Strong wind, big waves. Crew must pass a DC 12 check to keep the deck cargo lashed or lose 1d4 crates."
+    ],
+    [
+     "11",
+     "Ghost lights",
+     "Pale green fire dances on the masts. Probably harmless. Possibly a sign. Sailors will not shut up about it."
+    ],
+    [
+     "12",
+     "Black Squall",
+     "A wall of ink-dark cloud rolls in with a scream. Ships may still leave harbour on a DC 18 navigation check. Succeed and you ride it out; fail and the captain has some explaining to do."
+    ]
+   ],
+   "facts": [
+    "tables-sea-fog",
+    "tables-weather-squall-dc18"
+   ]
+  },
+  {
+   "type": "aside",
+   "title": "Dregs says",
+   "text": "Black Squall is my favourite. Roll it on purpose when the players get smug. Describe the sound first: like a thousand wet cats and one very angry church organ.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Making weather weird",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Roll twice and take the one that hurts more.",
+    "Roll a d4: on a 1 the weather turns at midnight.",
+    "Let the cook predict it. He is wrong 4 times out of 5, but when he's right it's terrifying.",
+    "Rain on a Tuesday means the ship's cat is sulking. Nobody knows why. Don't ask."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "QUICK NPC NAMES & QUIRKS",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Need a deckhand NOW? Roll a d20. Names are mixed-up nonsense on purpose. Steal them, swap them, write them on your arm. The quirk is the useful bit. Play it big.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Sailors, Scoundrels & Barflies (d20)",
+   "text": "Mix first names with the nicknames from the next zine if you can find it. I lost mine.",
+   "items": [],
+   "rows": [
+    [
+     "d20",
+     "Name",
+     "Quirk"
+    ],
+    [
+     "1",
+     "Bosun Mags Tarrow",
+     "Whistles every time she lies, which is constantly."
+    ],
+    [
+     "2",
+     "Pellam 'Nine-Toes' Voss",
+     "Won't say which toe he's missing. Different story every time."
+    ],
+    [
+     "3",
+     "Old Sloe",
+     "Talks to a boot. The boot, he insists, talks back."
+    ],
+    [
+     "4",
+     "Quill Hanrahan",
+     "Writes down everything you say. Reads it back wrong."
+    ],
+    [
+     "5",
+     "Tilda Brack",
+     "Hugs strangers. Hard. With rib-cracking enthusiasm."
+    ],
+    [
+     "6",
+     "Ozzik the Damp",
+     "Always soaking wet, even on land, even indoors."
+    ],
+    [
+     "7",
+     "Captain Corvin Slate",
+     "Refuses to admit the ship is sinking."
+    ],
+    [
+     "8",
+     "Mim",
+     "Tiny, silent, carries three knives and a very large spoon."
+    ],
+    [
+     "9",
+     "Dunnage Pike",
+     "Collects teeth. Pays well. Don't ask whose."
+    ],
+    [
+     "10",
+     "Fenwick Gall",
+     "Terrified of fish. Works as a fisherman."
+    ],
+    [
+     "11",
+     "Sister Brine",
+     "Preaches to the tide. Has a following of two crabs."
+    ],
+    [
+     "12",
+     "Rook Ellory",
+     "Cheats at dice and is hilariously bad at it."
+    ],
+    [
+     "13",
+     "Gutterwick Sam",
+     "Sings only the last line of every song."
+    ],
+    [
+     "14",
+     "Marrow Quenn",
+     "Wears eleven hats and will trade any of them."
+    ],
+    [
+     "15",
+     "Haddie Drum",
+     "Counts everything out loud. Stairs, coins, your sins."
+    ],
+    [
+     "16",
+     "Big Pru",
+     "Gentle giant. Cries at weddings, funerals and soup."
+    ],
+    [
+     "17",
+     "Jonty Skiff",
+     "Swears he's the rightful king of a puddle."
+    ],
+    [
+     "18",
+     "Corabeth Nye",
+     "Sleepwalks. Always towards the nearest rope."
+    ],
+    [
+     "19",
+     "Smudge",
+     "Nobody remembers hiring Smudge. Nobody dares ask."
+    ],
+    [
+     "20",
+     "The Admiral (a goat)",
+     "Wears a tiny coat. Gives orders by headbutt."
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Scribbled in the margin",
+   "text": "Roll on this table twice and have the two NPCs hate each other. Instant tavern drama. You're welcome. Now go be loud.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

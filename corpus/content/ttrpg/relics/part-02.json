@@ -1,0 +1,477 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Weapons & Armour of the Tide",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The old armoury at Dolemouth has two doors, of which the lesser opens upon a flight of green steps going down into the harbour. By this door the greater part of the collection came in. There was formerly an allowance of three copper pennies to any boatman who would bring up a piece bearing the town mark, and a penny for the trouble of bringing up a piece upon which the mark had quite worn away. The reader will readily conceive which of the two classes is the better represented.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I have had the liberty of the presses there for three successive winters. The names in the first column below are those by which the several pieces are known to the keeper, whose grandfather had the keeping of them before him. Where two pieces go by one name I have distinguished them by the colour of the furniture.[1]",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table VII. Arms and defensive apparel of the lower coast",
+   "text": "A bonus in the second column applies to attack rolls with the weapon. The damage given includes the virtue of the piece. Add the wielder’s usual ability modifier. For defensive apparel the second column gives the Armour Class afforded to the wearer.",
+   "items": [],
+   "rows": [
+    [
+     "Piece",
+     "Bonus or AC",
+     "Damage",
+     "Particular virtue"
+    ],
+    [
+     "Tidecaller Trident",
+     "+1",
+     "1d8+1 piercing",
+     "Once per turn a hit pushes the target 10 ft away from the wielder."
+    ],
+    [
+     "Little Dole, white grip",
+     "+1",
+     "1d4+1 slashing",
+     "The bearer can feel through the grip the beating of any living heart within 5 ft, even in utter darkness."
+    ],
+    [
+     "Little Dole, red grip",
+     "+1",
+     "1d4+1 slashing",
+     "On drawing the blade the bearer may shed bright light in a 15-ft cone from its point until it is sheathed."
+    ],
+    [
+     "Barrelman’s Crook",
+     "+2",
+     "1d6+2 bludgeoning",
+     "As a reaction when a willing creature within 10 ft falls, catch it and draw it to an unoccupied space beside you."
+    ],
+    [
+     "Wickwater Bow",
+     "+1",
+     "1d6+1 piercing",
+     "An arrow loosed from this bow carries a thread of pale fire along its course. The thread hangs in the air until the beginning of your next turn."
+    ],
+    [
+     "Old Mother Gant’s Sleeve",
+     "AC +1",
+     "—",
+     "Once between dawns the wearer may put a hand into the sleeve and take out a dry woollen blanket."
+    ],
+    [
+     "Jack of Nine Ferries",
+     "AC 14 + Dex modifier (max 2)",
+     "—",
+     "The wearer may walk upon a submerged road at ordinary speed, however strong the current across it."
+    ],
+    [
+     "Pennybright Buckler",
+     "AC +2",
+     "—",
+     "When a creature misses you with a melee attack, you may use your reaction to give it disadvantage on its next sight-based check before the end of its next turn."
+    ],
+    [
+     "Hood of the Sounding Boy",
+     "AC 12 + Dex modifier",
+     "—",
+     "While wholly under water the wearer can hear speech uttered in the air directly overhead at a distance of up to 60 ft."
+    ]
+   ],
+   "facts": [
+    "relics-tidecaller-trident"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Notes upon the several pieces",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There is a pretty conceit upon the socket of the trident. A company of very little men in long coats appear to be carrying the iron upon their shoulders. Turn the piece about and you will see on the other side the backs of the same gentlemen, with their coat tails blown quite over their heads. I counted eleven pairs of legs and, with the assistance of a glass, twelve hats.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The two Little Doles were worn together by the sworn searcher of the lazaret boats. In the account of his fees he is allowed a separate sum for the maintenance of each, the white having a considerable advantage over the red in this respect. A person carrying the white piece soon acquires the habit of laying a thumb along the flat of the grip to quiet the incessant news of his own heart. This leaves him sensible of all the others.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The crook requires both hands. A creature caught by it must be of the bearer’s size or smaller, and there must be room for the creature to pass between the place of its arrest and the place where it is to be set down. The little brass bell on the bend rings very sweetly on these occasions. It has neither tongue nor hole for one.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Of the reckoning of a dawn at sea",
+   "text": "Allow the first appearance of the upper limb of the sun at the vessel’s home port. The coast people keep a small painted dial for this purpose on voyages of any length. In play it will generally answer to take the hour at which the morning watch is relieved. A change of ship occasions no fresh allowance.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Mother Gant’s article may be worn over either arm and in company with ordinary armour. Its allowance to AC is lost while that arm carries a shield. The blanket is of excellent quality, a little short for a tall man, and invariably bears in one corner a darn in the shape of a pear. At the ensuing dawn it comes away in the fingers like so much wood ash.[2]",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For the purposes of the jack a road is any way over which a wheeled cart has gone regularly in the memory of a living person. I owe this curious particular to the ferryman at Upper Selt, who in his youth drove a cart twice weekly over the old salt way and is now much solicited to take good care of his health.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "[1] Furniture here includes the grips, bindings, bosses and such other small work as a purchaser might order to his fancy. The colour of the leather on the scabbards has led to a good deal of confusion at Dolemouth.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "[2] A specimen kept in a closely stoppered preserve jar lasted until a quarter past six. The sun rose that morning at fourteen minutes past.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Spells of Salt and Reed",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A stranger going down the coast will hear much the same charm sung to six or seven different airs. At the mouth of the Vey the singers draw breath together in the middle of a word, a practice exceedingly troublesome to a pupil who has learnt his part farther up the river. I have accordingly given the measure of the longer operations in minutes. For the shorter ones a single good breath will commonly suffice.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The particulars in the last column belong to the description of each spell and should be read with it. All saves called for in this table are made against the caster’s spell save DC. A little provision of the common perishable ingredients may conveniently be kept in the hollow foot of a travelling inkstand.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table VIII. A register of coast spells",
+   "text": "An asterisk denotes a spell which may be cast as a ritual by adding 10 minutes to the casting time.",
+   "items": [],
+   "rows": [
+    [
+     "Spell",
+     "Level",
+     "School",
+     "Principal operation"
+    ],
+    [
+     "Bead of the Ebb",
+     "0",
+     "Divination",
+     "Find how long a wet object has been out of the water, to the nearest hour."
+    ],
+    [
+     "Candlewick Reed",
+     "0",
+     "Transmutation",
+     "Make a single reed give light above or below the water."
+    ],
+    [
+     "Aunt Lissel’s Dry Seat*",
+     "1",
+     "Abjuration",
+     "Keep a square of cloth and its occupants dry."
+    ],
+    [
+     "Borrowed Hail",
+     "1",
+     "Illusion",
+     "Throw a short greeting to a point within hearing of a distant listener."
+    ],
+    [
+     "Brine Ward",
+     "—",
+     "—",
+     "see Revisions"
+    ],
+    [
+     "Gather the Loose Ends*",
+     "2",
+     "Transmutation",
+     "Join the parted ends of a length of cordage."
+    ],
+    [
+     "Sleep of the Cockle",
+     "2",
+     "Enchantment",
+     "One creature failing a Wis save falls asleep while the tide turns."
+    ],
+    [
+     "Mirecall",
+     "3",
+     "Conjuration",
+     "Mud spreads in a 20-ft radius. Creatures in the mud that fail a Str save are restrained."
+    ],
+    [
+     "The Long Ferry*",
+     "4",
+     "Conjuration",
+     "Bring a covered ferry to an unoccupied berth."
+    ],
+    [
+     "Glass of the Last Rain",
+     "5",
+     "Divination",
+     "Witness a passage of events reflected in fallen rain."
+    ]
+   ],
+   "facts": [
+    "relics-mirecall"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Bead of the Ebb",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Bead of the Ebb",
+   "text": "Draw a little of the moisture off the object with the tip of a finger and let it run down the nail. As the bead travels it checks once for each hour to be reckoned. At twenty-four it falls away altogether, and you learn only that a full day or more has elapsed. A fresh immersion begins the reckoning anew. A shower of rain upon an object taken from the sea has no effect upon the count.[3]",
+   "items": [
+    "Casting time: 1 action",
+    "Range: Touch",
+    "Components: S",
+    "Duration: Instantaneous"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Candlewick Reed",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Candlewick Reed",
+   "text": "Pinch the pith at the upper joint and roll it a little between finger and thumb. A small green flame appears there, giving bright light for 10 ft and dim light for a further 10 ft. It gives off very little heat. The light goes out if the reed is broken or if you cast the spell again. A reed growing upon its own root will flower the following morning, whatever the season.",
+   "items": [
+    "Casting time: 1 action",
+    "Range: Touch",
+    "Components: V, S, M (a jointed reed)",
+    "Duration: 1 hour"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "[3] The distinction is of some consequence in settling claims to goods cast up on the forelands, where it rains on an average five afternoons out of seven.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Aunt Lissel’s Dry Seat",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Aunt Lissel’s Dry Seat",
+   "text": "Spread a cloth no greater than 6 ft square upon a reasonably even surface. Rain, spray and water dripping from above turn aside at its edges. Up to four Medium or smaller creatures seated upon the cloth enjoy the same convenience, together with whatever they hold in their laps. A creature standing up loses the benefit until it sits down again. Water rising through the floor comes through in the ordinary way. The cloth may be lifted by its four corners and carried with the company aboard, a favourite amusement at the midsummer fair on Lissel Green.",
+   "items": [
+    "Casting time: 1 minute",
+    "Range: Touch",
+    "Components: V, S, M (a cloth and four apple pips)",
+    "Duration: 8 hours"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Borrowed Hail",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Borrowed Hail",
+   "text": "Cup a hand behind the ear and speak a greeting of twelve words or fewer. Choose a point you can see within range. Your words issue from that point in the voice of the last person to have addressed you by name. They are audible there to the same distance as a hearty shout. A listener acquainted with the speaker may make an Int (Investigation) check against your spell save DC to discover the peculiar double intake of breath which betrays this art. You hear any answer by your own unaided ears.",
+   "items": [
+    "Casting time: 1 action",
+    "Range: 300 ft",
+    "Components: V, S",
+    "Duration: Instantaneous"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Gather the Loose Ends",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Gather the Loose Ends",
+   "text": "Hold one end of a parted rope and whistle through the teeth of the comb. Its fellow comes creeping by the shortest open way to your hand, where the two knit together. Both ends must be within range throughout the casting. The travelling end can draw up to 20 lb behind it. A heavier burden, a fast knot about a post or the firm grasp of a creature willing to keep it brings the operation to an end. The join may afterwards be known by a little curl of hair of the caster’s own colour growing out of the lay.",
+   "items": [
+    "Casting time: 1 minute",
+    "Range: 90 ft",
+    "Components: V, S, M (a horn comb with at least three teeth)",
+    "Duration: Instantaneous"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Sleep of the Cockle",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Sleep of the Cockle",
+   "text": "Choose a creature you can see that can hear the clicking of the shells. The spell takes effect only in the quarter hour on either side of local high or low water. The sleeper curls up as comfortably as circumstances permit and is unconscious. Damage wakes it at once. Another creature within reach may spend an action to wake it by rubbing its wrists. On waking, the subject has a strong impression of having left a small sum of money somewhere about the house.",
+   "items": [
+    "Casting time: 1 action",
+    "Range: 30 ft",
+    "Components: V, M (the two valves of one cockle)",
+    "Duration: Concentration, up to 10 minutes"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Mirecall",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Mirecall",
+   "text": "Choose a point on earth, sand or gravel that you can see within range. The ground gives a long sigh, readily heard at a distance of 60 ft. Carry out the operation in the register immediately, and again for each creature entering the affected ground for the first time on a turn. A creature already caught may repeat its save at the end of each of its turns, freeing itself on a success. The whole expanse is difficult terrain for the duration. A board laid across it sinks under the weight of a traveller unless supported at both ends upon firm ground. When the spell expires the ground resumes its former consistency and all those still held are released. Footprints remain in considerable perfection.",
+   "items": [
+    "Casting time: 1 action",
+    "Range: 120 ft",
+    "Components: V, S, M (a twist of rushes about a lump of potter’s clay)",
+    "Duration: Concentration, up to 1 minute"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Long Ferry",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "The Long Ferry",
+   "text": "There must be water at least 3 ft deep at the berth. The boat comes stern first out of a bank of vapour, with a lamp already lit in the little cabin. It admits eight Medium creatures or their equivalent in smaller passengers, and up to 400 lb of baggage. Tell the lamp the name of a landing on the same body of water which you have visited in person. The boat proceeds thither at 6 miles an hour by the shortest navigable course. You may bid it wait, and as often bid it go on. At the close of the voyage the lamp goes out. Allow the passengers 1 minute to disembark before the timbers come apart and drift away. The same allowance obtains if the hour runs out upon open water.[4]",
+   "items": [
+    "Casting time: 10 minutes",
+    "Range: 60 ft",
+    "Components: V, S, M (a silver fare penny, which the spell consumes)",
+    "Duration: 1 hour"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "[4] There is a stout cork cushion beneath each seat. These keep their substance for a further hour, a particular which deserves to be more generally known.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Glass of the Last Rain",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Glass of the Last Rain",
+   "text": "Dip the glass into a pool left by the most recent fall of rain and bring it level with your eyes. Upon its surface you see what a person lying at the edge of the pool might have seen reflected there during the shower. Choose any one minute of the fall to begin with. The scene runs forward at its natural pace and in perfect silence until the rain ceases or the spell ends. You may turn the glass to examine another quarter of the prospect. A roof or an awning since removed will occasion many a disappointing view. Two persons looking over your shoulders may share the spectacle, provided they keep their heads quite still.",
+   "items": [
+    "Casting time: 1 minute",
+    "Range: Touch",
+    "Components: V, S, M (a shallow glass dish with a black enamelled back, worth at least 25 gp)",
+    "Duration: Concentration, up to 10 minutes"
+   ],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

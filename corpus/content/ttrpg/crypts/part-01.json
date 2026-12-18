@@ -1,0 +1,438 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "On the Restless Dead",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "In the little hours of the morning, when the sea is down and the boats lie over on their bellies in the gut, we go round with a wooden mallet and try the lids of the tombs. A good bed of mortar gives back a pretty even note all the way round. Where there is a hollow we put down a little dab of limewash. By breakfast there are generally three or four white marks to be seen from the refectory window. It is a comfort to the brethren to see how few they are.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There are nine acres under our care at the House of the Bitter Guest, besides the ground we have lost to the sea. Of the many thousands laid down here in the expectation of a long sleep, I doubt whether as many as a hundred have ever turned over of their own accord. Yet I have spent the better part of my life in their service, and two good fingers of my left hand are buried somewhere in the nine acres.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I offer these particulars chiefly for the benefit of those newly appointed to the keeping of a country yard. There will be a great temptation, at the first sound of a disturbance under the flags, to have the whole place up.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "What brings them up",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A man has the habit of living. All the little offices of the body come at length to be done with very small expense of thought. Consider how far along the road to a familiar house you may get in a brown study, and how neatly you lift your feet over the bad step at the door. There is a good deal of this faculty left in a body when the dearer faculties have gone out of it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "For this reason we give particular attention to the burial of persons lately come off a long watch, to mothers dead in the first days of their lying-in, and to those poor creatures who have spent years attending upon a sickbed. We get somebody to take the duty over at the graveside. A few plain words in the hearing of the deceased will do. The substitute ought to know enough of the business to ask an intelligent question or two.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "I have the keys, Aunt. Does the brown hen still want lifting down in the morning?",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Such was the whole of the service performed by a little girl at the interment of old Mistress Pelliver, who had been out twice in a fortnight and on the second occasion had got nearly as far as the poultry house. We have had no further trouble there.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Another common cause is the lodging of two persons in a grave made over by deed to one of them. Here the fault usually lies with the parish. There is a peculiar scraping, very like the noise of a knife spreading cold dripping on bread, by which an experienced ear can tell that the occupants are endeavouring to make a division of the available earth. Get the deed out and settle the matter while both parties are still amenable to reason.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Of the dead who rise for the pleasure of doing us an injury I can give a less satisfactory account. Some had the taste in life. In others it seems to come on with the first considerable improvement in their circumstances underground. A handsome vault, a succession of little gifts, the visits of persons who kneel to ask favours, all these things have a bad effect upon a disposition inclined to vanity. I should be glad to see the begging grate taken out of every family chapel on the coast.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The use of salt",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Carry dry salt in a bladder with a quill set in the neck. Cut the quill well up towards the feather or you will spend a miserable time on your knees waiting for the stuff to run out. In laying a line across a doorway begin a little way up the jamb on either hand, taking advantage of the joint where the upright stone is let into the sill.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "An unbroken line of salt bars passage to undead of less than CR 5. Those of CR 5 or above can pass over it at half speed.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "crypts-salt-line"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The breadth of a straw is sufficient. On a stair lay the salt close in under the lip of the step above, where the skirts of your companions are less likely to sweep it away. In a wet place a shallow wooden trough is a great convenience. We have several made to the measure of the doors in the lower house, each with a little handle at either end.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "A small point of discipline",
+   "text": "The brother who lays the salt is to pick it up again. He will thereby acquire an interest in the whereabouts of every soul who went in with him. At the House of the Bitter Guest we used to give the latter duty to the youngest present, on the grounds that he could best bend his back. We lost a very sweet young man by this arrangement.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Lesser Dead",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I have put in this company those of the dead who are still bound to the exercise of some particular calling. One can generally discover what they will be about tomorrow by going to the trouble of observing them today. Allow a little latitude in the case of those whose hours of employment were governed by the tide.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Ashen Chorister",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "At the burning houses of the outer coast it was once customary to maintain a choir of six poor pensioners. For the price of a bed and two hot meals a day they sang in relays throughout the burning, taking up the names of the deceased in the order in which the barrows came to the door. In a hard winter a name might have to be sung to a great many different tunes before the bearer of it was quite consumed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The pensioners had the privilege of burial in the warm earth under the flues. When a flue falls in, as most of them have done by now, there is sometimes enough of the pensioner left to come up through the hearth and take a place on the singing bench.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Ashen Chorister",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "Field",
+     "Value"
+    ],
+    [
+     "Kind",
+     "Medium undead"
+    ],
+    [
+     "CR",
+     "1/2"
+    ],
+    [
+     "AC",
+     "11"
+    ],
+    [
+     "HP",
+     "13 (3d8)"
+    ],
+    [
+     "Speed",
+     "25 ft."
+    ],
+    [
+     "Abilities",
+     "Str 8, Dex 12, Con 10, Int 7, Wis 13, Cha 14"
+    ],
+    [
+     "Skills",
+     "Perception +3, Performance +4"
+    ],
+    [
+     "Senses",
+     "Darkvision 60 ft., passive Perception 13"
+    ],
+    [
+     "Immunities",
+     "Poison damage, exhaustion, poisoned condition"
+    ],
+    [
+     "Languages",
+     "Understands the local coast speech. Sings only names."
+    ],
+    [
+     "Bench hook",
+     "Melee attack +3, reach 5 ft., one target. Hit 4 (1d6 + 1) piercing damage."
+    ],
+    [
+     "Dirge",
+     "As an action the chorister begins to sing. Living creatures within 30 ft. that hear it have disadvantage on concentration checks. The song lasts until the chorister falls silent, is incapacitated or uses its bench hook."
+    ],
+    [
+     "Catch breath",
+     "Reaction, when another chorister within 30 ft. stops singing. The chorister immediately begins its own dirge."
+    ]
+   ],
+   "facts": [
+    "crypts-chorister"
+   ]
+  },
+  {
+   "type": "figure",
+   "title": "Singing masks from the hearth at Dunlow Sump. The middle example retains its original ties.",
+   "text": "A close pen-and-wash study of three Ashen Chorister masks laid on a worn singing bench, viewed slightly from above. Show one full face, one turned a quarter to the right and the third tipped back against the wall to expose the underside of the chin. Each is a thin convex shell of smoke-stained white clay. On the broad brow of each mask paint the same clearly legible sigil of a closed eye, a single bowed black eyelid with five short downward lashes, enclosed in a fine circle. Give this device ample clear space and keep it visible on all three examples. Below it, two plain round peepholes and a long projecting mouthpiece pierced like a pepper pot. Frayed linen tapes trail from the ears of the middle mask. Lay a few crumbs of charcoal in the groove along the front of the bench. No lettering.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "crypts-mask-sigil"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The hook is a little iron crook such as a seated singer might use to draw the bench nearer the fire without getting up. A chorister will put it into the corner of a visitor's mouth and pull gently at first. Anyone willing to come along to the bench and sit down may do so without injury. There is usually room for one more, though the old fellows have to hitch along a bit to make it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Once seated, the visitor will be handed a slip of very greasy paper bearing the next name. On about half the slips recoverable at Dunlow Sump the writing has run away to a little blue pool at the bottom. Any name sung with a good will is accepted in such a case. A singer who gives his own name will hear it taken up in the other burning houses along the coast over the course of the next few nights.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Keeping the count",
+   "text": "Set out six small counters for a full bench and turn up a counter whenever its owner takes up the tune. A singer needs both hands to get a proper purchase on the hook. If the whole bench can be induced to lay hands on a particularly stubborn visitor at once, there will be a blessed interval of quiet until somebody gets a turn to sing again.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "To put a bench to rest, draw the fire and rake the hearth down to the brick. A single live coal tucked away in a corner will keep them sitting up till morning. Cold hearths present a little difficulty. In these we kindle a small fire of our own and let the singers see us put it out.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Drowned Lamplighter",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I have some acquaintance with this officer, having served a winter in the lamp room on the long mole at Grell. My predecessor went over the low side in a fog with the evening can still slung over his shoulder. For eleven weeks I had the benefit of his company on the outward walk. He always passed me at the seventh standard, going at a tremendous pace for a man up to his middle in solid masonry.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I put the Drowned Lamplighter here on the strength of its regular habits. The lesser chroniclers badly underrate it. I have seen what becomes of a boat's crew who take the moving light for a friendly indication of the way into harbour.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Drowned Lamplighter",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "Field",
+     "Value"
+    ],
+    [
+     "Kind",
+     "Medium undead"
+    ],
+    [
+     "CR",
+     "5"
+    ],
+    [
+     "AC",
+     "14"
+    ],
+    [
+     "HP",
+     "71 (11d8 + 22)"
+    ],
+    [
+     "Speed",
+     "35 ft., swim 50 ft."
+    ],
+    [
+     "Abilities",
+     "Str 18, Dex 14, Con 14, Int 10, Wis 16, Cha 15"
+    ],
+    [
+     "Saves",
+     "Str +7, Wis +6"
+    ],
+    [
+     "Skills",
+     "Athletics +7, Perception +6"
+    ],
+    [
+     "Senses",
+     "Darkvision 90 ft., passive Perception 16"
+    ],
+    [
+     "Resistances",
+     "Cold, fire"
+    ],
+    [
+     "Immunities",
+     "Poison damage, exhaustion, poisoned condition"
+    ],
+    [
+     "Languages",
+     "Coast speech and the whistle calls of the mole hands"
+    ],
+    [
+     "Lamp round",
+     "On its accustomed route the lamplighter can move through stone and timber as through water. It must end its turn with the lamp above the surface."
+    ],
+    [
+     "Two blows",
+     "The lamplighter makes two attacks with its raising pole."
+    ],
+    [
+     "Raising pole",
+     "Melee attack +7, reach 10 ft., one target. Hit 11 (2d6 + 4) bludgeoning damage plus 4 (1d8) cold damage. Once per turn on a hit it may draw the target up to 10 ft. towards it."
+    ],
+    [
+     "Harbour light (recharge 5–6)",
+     "The lamplighter uncovers its lamp. Each living creature within 60 ft. that sees the flame must make a DC 14 Wisdom save. On a failure it uses its reaction, if available, to move up to its speed towards the flame by the most direct route, even over an edge or into deep water."
+    ],
+    [
+     "Snuff out",
+     "Bonus action. One ordinary flame the lamplighter can see within 30 ft. goes out."
+    ]
+   ],
+   "facts": [
+    "crypts-lamplighter-cr5"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The first evidence of a visit to a sea vault is a row of little wet crescents high up on the wall. These are made by the bottom of the can as the lamplighter leans over to attend to the niches. The oil it dispenses is a thick yellow stuff terribly attractive to eels. After a few visits the floor about the foot of the stair will be alive with them.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "It takes considerable liberties with the extent of its round. At Grell the old mole stone was carted inland for the building of a handsome range of tombs on the hill. On the evening of their dedication the light went bobbing up through the turnip fields, much to the delight of a party of small boys who followed it all the way to the hill and came home with their pockets full of eels.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Taking over the round",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The office carries a small brass tally, split lengthwise through the letters of the keeper's name. One half goes out with the can. The other hangs on a nail just inside the lamp room door. Where the lamp room has gone to ruin it is worth looking for the door itself, whole doors being much prized in these parts for laying across the tops of sheep pens.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Present the house half at the last light on the round and hold out a hand for the can. The lamplighter will bring the two pieces together and run a thumbnail down the join. If satisfied, it delivers up the can, pole and lamp in that order, steps down into the sea and goes away under water at an easy walking pace. Have somebody by you to take the pole. It is nearly fourteen feet long and very awkward to manage with a full can on the other arm.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "The last light at Grell is the little red one over the pay window. It took me the better part of eleven weeks to think of it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

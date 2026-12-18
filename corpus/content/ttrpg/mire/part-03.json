@@ -1,0 +1,184 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Mother Brackwater’s Bargain",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A little way beyond the chapel the towpath goes under for good. Here the party must take to the boats again, or go up to the waist in water sufficiently cold to give a fellow a pain in the teeth. There is a light burning out on the water to the east. From the chapel steps it looks very much like the stern light of the missing ferry.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "You come round a long tongue of reeds and see what looks like the winter store of a very prosperous eel fisher. Hundreds of wicker traps lie heaped up on a little island, the bottom ones sunk deep in the mud. Smoke leaks out through the wickerwork in a dozen places. High up on the heap a lamp swings on the end of a crooked stick.\n\nAs you draw nearer, somebody takes the stick in.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The House of Many Mouths",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The island is a great wad of roots held together by an old ferry chain. It turns very slowly on its mooring. Allow a few minutes for the front door to come round if the adventurers have pulled up on the wrong side. There is a good deal of evidence of visitors here, chiefly in the form of clay pipes stuck by their stems into the bank. There are a few little pipes for children, too.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Mother Brackwater is a reed-crone of tremendous antiquity. She remembers when the bed of the fen was good grazing land and has a few hard things to say about the quality of the butter even then. She lives in a snug hollow in the middle of the heap. The traps immediately about her hearth have been plastered inside with yellow clay, on which she has drawn a rather pretty design of dancing hares.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "A long brown arm comes out of a hole low down in the heap and lays a square of carpet on the mud for you to wipe your feet on. A second arm follows, holding up a curtain of sacking. By the red light of a little stove you can see a third arm busy turning something in a pan.\n\n“Well, well. What comes to breakfast with its bed on its back and all its good knives out?”",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "She likes an answer, however silly. Those who oblige her get a hot barley cake apiece, fried in the fat of some small water bird. There is room for four guests indoors if two are willing to sit on the woodbox. Mother can conduct quite a satisfactory conversation with anybody outside by putting her head up the narrow end of one of the traps.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "News of the Ferry",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The lamp is indeed the ferryman’s. He left it here to have a new bottom soldered on and went off in considerable haste at the sound of a bell out on the flats. Mother has finished the job. She will gladly let the party take it along to him. Asked where he went, she wets a finger in her mouth and draws three little loops on the stove top.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "“Three times round the little crook, once about the great. Who’ll be there to take his penny when he comes up to the gate? A gentleman in a coat of green, with a fine white smile where his belly’s been.”",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The little crook is a very pronounced bend in the old river, easily picked out on the chapel map. The great crook has silted up since the map was made. Mother chuckles at the suggestion that she might put it in with a bit of charcoal. She has a much better proposition.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "A Little Something for the Pot",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "“What goes out warm between two rows of bone and comes home cold of a winter’s evening, long after the door’s been shut? Oh, I’ve a taste for it, dear. I can smell a lovely little bit of it on one of you now.”",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Here she takes down a blue earthenware pot and settles it between her knees. Let the players have a guess or two, then give them the terms plainly. Her sole price is the last words one adventurer spoke to somebody they love. The instant Mother claps the lid on the pot, those words are gone forever from the speaker’s memory.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "mire-brackwater-price"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "In exchange Mother grants the whole company safe passage through the fen for one day and one night. During that time they cannot lose their way and the referee makes no rolls for random encounters.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "mire-brackwater-boon"
+   ]
+  },
+  {
+   "type": "aside",
+   "title": "At the table",
+   "text": "Give the player a little time to think of the occasion. It can be quite an ordinary parting. A husband might have been sent back upstairs for a clean handkerchief. If the player would sooner keep the conversation private, have them cup a hand over their mouth and blow into it. Mother holds out the pot to catch the breath.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Mother tests the seal with a dab of spit and puts the pot away among a great many others under the woodbox. She then goes down to the water and gives the old chain a terrific shake. Away out in the fog a succession of little splashes can be heard, each a bit farther off than the one before.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "“What has a silver back and a hundred brown feet? Follow along behind it, my ducks. Mind you draw your feet in when it goes under the gate.”",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Off Across the Flats",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A line of water rats swimming nose to tail makes a beautiful silver wake in the lamplight. They wait at each turning for the hindmost boat to come up. At the last turning they scramble out on a half-submerged lintel and sit up to wash their whiskers. Beyond lies the court of the Fen-King. The rats squeal horribly if anybody tries to coax them across the threshold.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Should the company decline the bargain, Mother asks them to put the carpet inside before they go. They can pick up the old river by sounding with a pole for its gravel bottom. Allow two hours for each attempt at finding the great crook (DC 15 Wisdom check), rolling for trouble on the flats as usual.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

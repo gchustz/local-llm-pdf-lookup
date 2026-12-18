@@ -1,0 +1,401 @@
+{
+ "queries": [
+  {
+   "query": "ordinance about open flames near picker room, whats the fine",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "minutes-flame-ordinance"
+   ],
+   "answer": "Ordinance No. 31 (1923) banned open flame within fifty feet of any picker room or wool store. The fine was up to $25 for each offence.",
+   "id": "historical-tune-1-01"
+  },
+  {
+   "query": "who did the council hire to survey the town and how much",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "minutes-survey-commission"
+   ],
+   "answer": "The council minutes of 8 December 1924 name Ezra M. Lindqvist, C.E., at $375. The 1926 survey certificate also names Ezra M. Lindqvist, although the Sentinel's 18 September 1925 hearing notice names O. H. Lindqvist.",
+   "id": "historical-tune-1-02",
+   "proof": [
+    "that Ezra M. Lindqvist, C.E., be engaged to make a full survey and plat of the Town, for a fee of Three Hundred Seventy-five Dollars ($375.00)",
+    "a public hearing upon Mr. O. H. Lindqvist's completed town survey and the schedule of proposed new street names",
+    "I, Ezra M. Lindqvist, Civil Engineer, do hereby certify that the accompanying plat and the schedules annexed to it were prepared by me"
+   ]
+  },
+  {
+   "query": "where were people supposed to send money for the mill hands relief",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "newspaper-relief-coupon"
+   ],
+   "answer": "A clip-out coupon in the Sentinel asked readers to send their donations to the Sentinel office on Front Street.",
+   "id": "historical-tune-1-03"
+  },
+  {
+   "query": "bench mark 1 location elevation",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "survey-benchmark"
+   ],
+   "answer": "Bench Mark No. 1 is a chiselled cross on the mill's stone door sill. Its elevation is 412.7 feet above datum.",
+   "id": "historical-tune-1-04"
+  },
+  {
+   "query": "tanners bottom renamed to what in the survey",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "survey-rename-riverside"
+   ],
+   "answer": "The 1926 survey renamed Tanner's Bottom as Riverside Ward.",
+   "id": "historical-tune-1-05"
+  },
+  {
+   "query": "total damage estimate mill fire 1922 council",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "minutes-fire-loss"
+   ],
+   "answer": "The council's loss table put the total fire damage at $18,500.",
+   "id": "historical-tune-1-06"
+  },
+  {
+   "query": "how much did the insurance pay out after the fire",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "letters-insurance-payout"
+   ],
+   "answer": "According to Greta's letters, Pellam Mutual Fire Insurance Co. paid the family $11,200.",
+   "id": "historical-tune-1-07"
+  },
+  {
+   "query": "weavers hourly pay when mill reopened",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "newspaper-wage-table"
+   ],
+   "answer": "In 1923, weavers at the reopened mill were paid 42 cents an hour.",
+   "id": "historical-tune-1-08"
+  },
+  {
+   "query": "relief fund total and who gave biggest",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "newspaper-relief-fund"
+   ],
+   "answer": "The Mill Hands' Relief Fund reached $612.40. Corriwen Savings Bank gave the most, at $100.00.",
+   "id": "historical-tune-1-09"
+  },
+  {
+   "query": "how many hydrants in town 1923, any in tanners bottom?",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "minutes-hydrant-table"
+   ],
+   "answer": "The town had 14 fire hydrants in 1923. Only one of them was in Tanner's Bottom.",
+   "id": "historical-tune-1-10"
+  },
+  {
+   "query": "which paper had the notice for the hearing on new street names",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "newspaper-hearing-notice"
+   ],
+   "answer": "The Corriwen Falls Weekly Sentinel carried it. The hearing on the survey and the new street names was set for Friday 2 October 1925 at the Grange Hall.",
+   "id": "historical-tune-1-11"
+  },
+  {
+   "query": "which source spells it vandermullen",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "newspaper-surname-vandermullen"
+   ],
+   "answer": "The Corriwen Falls Weekly Sentinel spells the family name 'Vandermullen'.",
+   "id": "historical-tune-1-12"
+  },
+  {
+   "query": "where's the flooding complaint from tanners botom residents",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "minutes-tanners-bottom"
+   ],
+   "answer": "It is in the Common Council minutes: in 1924, residents of Tanner's Bottom petitioned the council about flooding below the mill race. The area was later renamed Riverside Ward.",
+   "id": "historical-tune-1-13"
+  },
+  {
+   "query": "which doc lists who owned lot 17 on elm st",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "survey-lot-17"
+   ],
+   "answer": "The 1926 Survey and Plat has it in its schedule of lots and owners. Lot 17 on Elm Street covers 1.84 acres and is owned by H. Vandermeulen.",
+   "id": "historical-tune-1-14"
+  },
+  {
+   "query": "fire picture in sentinel - which wall came down, what engine is there",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "newspaper-fire-engraving"
+   ],
+   "answer": "The Sentinel's halftone of the fire shows the collapsed west wall and the hand-drawn pumper of Hose Company No. 1.",
+   "id": "historical-tune-1-15"
+  },
+  {
+   "query": "new bridge at pellam ford photo date stone",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "newspaper-bridge-photo"
+   ],
+   "answer": "The photo of the new concrete bridge shows a date stone in the parapet that reads '1925'.",
+   "id": "historical-tune-1-16"
+  },
+  {
+   "query": "family photo 1925 whitsun what does the mill look like behind them",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "letters-whitsun-photo"
+   ],
+   "answer": "The Whitsun 1925 photograph of Hendrik, Greta, Pieter and Jan shows a new square brick tower on the rebuilt mill.",
+   "id": "historical-tune-1-17"
+  },
+  {
+   "query": "what's the mill labelled as on the plat map",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "survey-map-mill-label"
+   ],
+   "answer": "The plat map labels it 'Corriwen Woolen Co. — Bldg. B (formerly Mill No. 2)'.",
+   "id": "historical-tune-1-18"
+  },
+  {
+   "query": "gap between fire loss and what insurance covered",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "minutes-fire-loss",
+    "letters-insurance-payout"
+   ],
+   "answer": "The council minutes of 10 April 1922 estimate $18,500 in losses, including $550 for town hose. Greta's letter of 18 May 1922 reports an insurance payment of $11,200. Neither gives the uncovered amount. You'll have to assess the gap.",
+   "id": "historical-tune-1-19",
+   "proof": [
+    "Town hose, Fire Company | $550.00\nTotal | $18,500.00",
+    "the Pellam Mutual Fire Insurance Co. have paid us $11,200 for our loss in the fire."
+   ]
+  },
+  {
+   "query": "greta's 1924 address gallows lane - what street is that now",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "letters-gallows-lane-address",
+    "survey-rename-elm"
+   ],
+   "answer": "A 1924 envelope is addressed to Mrs. H. Vandermeulen, No. 4 Gallows Lane. The 1926 survey renamed Gallows Lane as Elm Street, so the address became Elm Street.",
+   "id": "historical-tune-1-20"
+  },
+  {
+   "query": "did the part of the mill where the fire started ever get rebuilt",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "letters-floor-sketch",
+    "survey-map-ruin-hatch"
+   ],
+   "answer": "Pieter's drawing enclosed with Greta's 16 March 1922 letter marks the north-end dye house as the starting point. The council minutes of 12 March 1923 grant permission for north-wall and chimney repairs. The 1926 plat marks the north end 'burnt ruin 1922, not rebuilt'. You'll have to judge what that establishes about any later rebuilding.",
+   "id": "historical-tune-1-21",
+   "proof": [
+    "The dye house occupies the full breadth of the north end of the mill",
+    "“here it started” on a slant and drawn a long pencil arrow from just beneath them, its emphatic dark point well inside the dye house beside the left vat.",
+    "an application for a permit to repair with brick the north wall and the boiler-house chimney of his property on Mill Road",
+    "Corriwen Woolen Co. — Bldg. B (formerly Mill No. 2) | burnt ruin 1922, not rebuilt"
+   ]
+  },
+  {
+   "query": "vandermolen vandermeulen vandermullen which source uses which",
+   "before": [],
+   "type": "comparison",
+   "hard": true,
+   "facts": [
+    "minutes-surname-vandermolen",
+    "letters-surname-vandermeulen",
+    "newspaper-surname-vandermullen"
+   ],
+   "answer": "The council minutes (14 February 1921) use Vandermolen. Greta's letters (6 May 1921) and the 1926 survey use Vandermeulen. The Sentinel (17 March 1922) uses Vandermullen.",
+   "id": "historical-tune-1-22",
+   "proof": [
+    "the lease of Mill No. 2 at Pellam Ford to Hendrik Vandermolen runs five years at $240 a year",
+    "Yours very affectionately,\nGreta Vandermeulen",
+    "reducing the landmark Vandermullen Mill at Pellam Ford to a smoldering ruin",
+    "1 | Elm Street | Hendrik Vandermeulen | 60.0 | 6,600"
+   ]
+  },
+  {
+   "query": "looms before fire vs after reopening",
+   "before": [],
+   "type": "comparison",
+   "hard": true,
+   "facts": [
+    "letters-loom-count",
+    "newspaper-reopening"
+   ],
+   "answer": "In 1921, Greta reported eleven looms, two of them idle waiting for parts. The rebuilt mill reopened on Monday 1 October 1923 with fourteen looms.",
+   "id": "historical-tune-1-23"
+  },
+  {
+   "query": "mill fire date - was it the 11th or 14th march 1922?",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "minutes-fire-date",
+    "newspaper-fire-date",
+    "letters-fire-weekday"
+   ],
+   "answer": "The council minutes of 10 April 1922 give Saturday 11 March. The Sentinel of 17 March gives Tuesday night, 14 March. Greta's letter of Thursday 16 March says 'Tuesday night last'. You'll have to decide which date to accept.",
+   "id": "historical-tune-1-24",
+   "proof": [
+    "the committee's report upon the fire at Mill No. 2 on Saturday, 11 March last.",
+    "A calamitous visitation of fire descended upon our thriving community on Tuesday night, March 14",
+    "Thursday 16 March 1922\nMy dear Margriet,",
+    "an account of the fire on Tuesday night last."
+   ]
+  },
+  {
+   "query": "council vote on tearing down the burned mill passed right?",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "minutes-condemn-motion",
+    "minutes-margin-note"
+   ],
+   "answer": "No. The typed minutes record Pruett's condemnation motion as 'Carried, four to three'. A pencil margin note corrects this to 'LOST 3–4 — clerk's error, Harker voted nay', dated 9 May 1922 and initialled J.T.W., so the motion actually failed.",
+   "id": "historical-tune-1-25"
+  },
+  {
+   "query": "mill no 2 story start to finish 1921-1926",
+   "before": [],
+   "type": "overview",
+   "hard": true,
+   "facts": [
+    "minutes-lease-rent",
+    "newspaper-fire-date",
+    "newspaper-reopening",
+    "survey-map-mill-label"
+   ],
+   "answer": "The council minutes of 14 February 1921 record a five-year lease to Hendrik Vandermolen from 1 March at $240 a year. The fire is dated 11 March 1922 in the 10 April minutes and 14 March in the 17 March Sentinel. The Sentinel of 5 October 1923 reports reopening on 1 October with fourteen looms. Greta's Whitsun 1925 photo shows a new brick tower. The 1926 plat calls the mill 'Corriwen Woolen Co. — Bldg. B (formerly Mill No. 2)' and marks its north end 'burnt ruin 1922, not rebuilt'.",
+   "id": "historical-tune-1-26",
+   "proof": [
+    "the lease of Mill No. 2 at Pellam Ford to Hendrik Vandermolen runs five years at $240 a year",
+    "the committee's report upon the fire at Mill No. 2 on Saturday, 11 March last.",
+    "the newly rebuilt mill reopened on Monday, October 1, 1923, with fourteen looms humming in brisk, unbroken cadence",
+    "Corriwen Woolen Co. — Bldg. B (formerly Mill No. 2) | burnt ruin 1922, not rebuilt"
+   ]
+  },
+  {
+   "query": "who bought the mill after hendrik's lease ran out",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "The library doesn't say who bought the mill. The closest it gets is the 1921 five-year lease to Hendrik and the 1926 plat label 'Corriwen Woolen Co. — Bldg. B'.",
+   "id": "historical-tune-1-27"
+  },
+  {
+   "query": "hendrik vandermeulen death date",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "None of the documents gives Hendrik's date of death. The latest trace of him is the 1926 survey, which lists H. Vandermeulen as owner of Lot 17 on Elm Street.",
+   "id": "historical-tune-1-28"
+  },
+  {
+   "query": "architect or builder for the rebuilt mill tower",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "The library doesn't name an architect or builder. The closest it comes is the Whitsun 1925 photo showing the new square brick tower and the Sentinel's report of the October 1923 reopening.",
+   "id": "historical-tune-1-29"
+  },
+  {
+   "query": "margriet's replies to greta from lindhaven",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "The library has only Greta's letters to Margriet, not Margriet's replies.",
+   "id": "historical-tune-1-30"
+  },
+  {
+   "query": "how much was the rent",
+   "before": [
+    "who got the lease on mill no 2 in 1921"
+   ],
+   "type": "follow-up",
+   "hard": false,
+   "facts": [
+    "minutes-lease-rent"
+   ],
+   "answer": "The council minutes of 14 February 1921 set the rent at $240 a year, payable in quarterly installments of $60, for five years from 1 March 1921.",
+   "id": "historical-tune-1-31",
+   "proof": [
+    "Regular Meeting, Monday, February 14, 1921",
+    "for the term of five (5) years from the first day of March, 1921, at an annual rental of Two Hundred Forty Dollars ($240.00), payable quarterly in equal installments of Sixty Dollars ($60.00)"
+   ]
+  },
+  {
+   "query": "and pellam ford itself, new name?",
+   "before": [
+    "what did the plat map call the old mill"
+   ],
+   "type": "follow-up",
+   "hard": false,
+   "facts": [
+    "survey-rename-mill-street"
+   ],
+   "answer": "The 1926 survey renamed Pellam Ford as Mill Street Crossing.",
+   "id": "historical-tune-1-32"
+  }
+ ]
+}

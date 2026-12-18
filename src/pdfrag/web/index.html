@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF Library</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1 class="sr">PDF Library</h1>
+  <nav aria-label="Views">
+    <button id="tab-ask" aria-current="page">Ask</button>
+    <button id="tab-library">Library <span id="count" class="badge" hidden></span></button>
+    <button id="tab-settings">Settings and help</button>
+  </nav>
+  <div id="doing"><p id="busy" role="status"></p><progress id="busy-bar" max="100" value="0" aria-label="Progress" hidden></progress></div>
+</header>
+<div id="notice" role="status" tabindex="-1" hidden></div>
+
+<main id="ask">
+  <form id="form">
+    <label for="q" class="sr">Question or search words</label>
+    <input id="q" type="search" autocomplete="off" autofocus placeholder="Ask your PDFs, or type a few words to search">
+    <button type="submit" id="go">Get answer</button>
+    <button type="button" id="stop" hidden>Stop</button>
+  </form>
+  <p id="soon" class="step" role="status" hidden></p>
+  <div id="options">
+    <label id="read-filter" hidden><input type="checkbox" id="only-read" checked> <span>Skip the documents that I left out of answers</span></label>
+    <label id="show">Show <select id="kind"><option value="">all pages</option><option value="1">pages with a matching picture</option></select></label>
+    <button type="button" id="save" class="link" hidden>Save this conversation…</button>
+    <button type="button" id="fresh" class="link" hidden>New conversation</button>
+  </div>
+  <div id="cols">
+    <div id="left">
+      <section id="setup" hidden aria-labelledby="setup-title">
+        <h2 id="setup-title">One download before you start</h2>
+        <p>This app reads and answers with language models that run on this computer. They are <strong id="setup-size"></strong> and are downloaded once, from huggingface.co. After that the app works without the internet, and your documents never leave this computer.</p>
+        <progress id="setup-bar" max="1" value="0" hidden></progress>
+        <p id="setup-state" role="status"></p>
+        <button id="setup-go">Download</button> <button id="setup-stop" hidden>Pause</button>
+        <p class="step">You can add documents now. They are indexed as soon as the download is done.</p>
+      </section>
+      <section id="welcome" hidden>
+        <h2>Add your PDFs to start</h2>
+        <p>Choose files or a whole folder. Each document can be searched as soon as it is indexed.</p>
+        <button id="welcome-files">Add PDFs…</button> <button id="welcome-folder">Add a folder…</button>
+      </section>
+      <p id="hint" class="step" hidden></p>
+      <ol id="turns"></ol>
+      <details id="past" hidden><summary id="past-title">Earlier in this conversation</summary><ol id="earlier"></ol></details>
+      <section id="results" aria-label="Matching pages"></section>
+    </div>
+    <aside id="viewer" hidden aria-label="Page">
+      <strong id="viewer-title"></strong>
+      <div id="viewer-bar">
+        <span id="viewer-page"></span>
+        <button id="smaller" aria-label="Smaller">−</button>
+        <button id="bigger" aria-label="Bigger">+</button>
+        <button id="prev" aria-label="Previous page">‹</button>
+        <button id="next" aria-label="Next page">›</button>
+        <button id="close" aria-label="Close page">×</button>
+      </div>
+      <p id="viewer-aged" class="aged" hidden></p>
+      <p id="viewer-acts"><button id="open" class="link">Open the PDF</button> <button id="copy-page" class="link">Copy the text of this page</button> <span id="viewer-note" role="status"></span></p>
+      <div id="sheet" tabindex="0" aria-label="Page image"><img id="page" alt=""><div id="marks"></div></div>
+    </aside>
+  </div>
+</main>
+
+<main id="library" hidden>
+  <div id="adding">
+    <button id="pick-files">Add PDFs…</button>
+    <button id="pick-folder">Add a folder…</button>
+    <span>or drop PDF files anywhere in this window</span>
+    <span id="look" role="group" aria-label="View"><button id="as-list" aria-pressed="true">List</button><button id="as-covers" aria-pressed="false">Covers</button></span>
+    <input type="file" id="files" accept="application/pdf,.pdf" multiple hidden>
+  </div>
+  <form id="path-form" hidden>
+    <label for="path">Folder or file on this computer</label>
+    <input id="path" placeholder="Full path to a file or folder" autocomplete="off">
+    <label><input type="checkbox" id="watch" checked> Keep watching for new files</label>
+    <button>Add</button>
+  </form>
+  <div id="bulk">
+    <label for="filter">Filter</label>
+    <input id="filter" placeholder="Title or folder" autocomplete="off">
+    <label for="which">Show</label>
+    <select id="which"><option value="">All</option><option value="read">Used in answers</option><option value="unread">Left out of answers</option><option value="trouble">With problems</option></select>
+    <button id="mark-read">Use in answers</button>
+    <button id="mark-unread" title="For books that you haven't read yet: nothing in them is given away then">Leave out of answers</button>
+    <button id="again" title="Read the file once more from the start">Read again</button>
+    <button id="remove" title="Your PDF files stay where they are">Remove</button>
+    <span id="picked" role="status"></span>
+  </div>
+  <ul id="covers" hidden></ul>
+  <table id="list">
+    <thead><tr><th title="Select all shown"><input type="checkbox" id="all" aria-label="Select all shown"></th><th data-sort="title"><button>Title</button></th><th data-sort="kind"><button>Kind</button></th><th data-sort="date"><button>Date</button></th><th data-sort="pages" class="num"><button>Pages</button></th><th data-sort="read"><button title="Leave out books that you haven't read yet, so that nothing in them is given away">In answers</button></th><th>State</th></tr></thead>
+    <tbody id="docs"></tbody>
+  </table>
+  <p id="empty" hidden>No documents yet. Add a folder of PDFs to start. Everything stays on this computer.</p>
+  <ul id="folders"></ul>
+</main>
+<main id="settings" hidden>
+  <section>
+    <h2>Answers</h2>
+    <fieldset><legend>What the app does with a question</legend>
+      <label><input type="radio" name="answers" value="1"> Find the pages and write an answer</label>
+      <label><input type="radio" name="answers" value="0"> Only find the pages. Needs far less memory.</label>
+    </fieldset>
+    <fieldset><legend>How much the language model reads at once</legend>
+      <label><input type="radio" name="ctx" value="8192"> Less, for a graphics card with 8 GB</label>
+      <label><input type="radio" name="ctx" value="16384"> Normal, for 10 GB or more</label>
+      <label><input type="radio" name="ctx" value="24576"> More, for 12 GB or more</label>
+    </fieldset>
+    <fieldset id="set-model"><legend>Language model</legend></fieldset>
+    <p id="set-state" role="status" class="step"></p>
+  </section>
+  <section>
+    <h2>Privacy</h2>
+    <p>Everything runs on this computer: reading, searching and answering. The app opens no connection to the internet except for the model download that you start yourself, and it collects nothing about you. It never changes your PDF files.</p>
+    <p>Your library is stored in <code id="set-home"></code>, the models in <code id="set-models"></code>. Files that you drop on the window are copied into the library folder; files that you add with the buttons stay where they are and are only read. To remove every trace, remove the app and delete these two folders.</p>
+  </section>
+  <section>
+    <h2>Help</h2>
+    <dl>
+      <dt>Asking</dt><dd>Write a question or a few words. Matching pages appear first, then the answer. The numbers like [1] open the page that a statement comes from.</dd>
+      <dt>Books that you haven't read yet</dt><dd>In the library, switch "In answers" to "Left out" for one book, or tick many and press "Leave out of answers". Answers then leave them out, so that nothing in them is given away. Switch it back when you have read the book. A box under the question lets you search everything after all.</dd>
+      <dt>Scanned pages</dt><dd>They are read with text recognition. When the computer is idle, pages with tables and numbers are read a second time, more closely.</dd>
+      <dt>Files that change or go</dt><dd>In a watched folder, new and changed files are indexed by themselves. A document that you remove from the library stays out until you add it again.</dd>
+      <dt>A wrong answer</dt><dd>Open the cited page and check. The model can misread a page, above all a poor scan.</dd>
+      <dt>Keys</dt><dd><kbd>/</kbd> goes to the question box, <kbd>←</kbd> and <kbd>→</kbd> turn the page that is open, <kbd>Esc</kbd> stops an answer or closes the page.</dd>
+      <dt>Licences</dt><dd>This app is built from open software. <a href="notices.txt" target="_blank">Read the licences.</a></dd>
+    </dl>
+  </section>
+</main>
+<div id="drop" hidden>Drop PDF files to add them</div>
+<script src="app.js"></script>
+</body>
+</html>

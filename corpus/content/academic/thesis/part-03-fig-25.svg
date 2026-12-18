@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+<defs>
+<linearGradient id="glass" x1="0" x2="1"><stop offset="0" stop-color="#dfe8ef"/><stop offset="0.3" stop-color="#f6f9fb"/><stop offset="1" stop-color="#c9d6e0"/></linearGradient>
+<linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a735c"/><stop offset="1" stop-color="#5a4636"/></linearGradient>
+<linearGradient id="band" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9dde2"/><stop offset="1" stop-color="#e8ebee"/></linearGradient>
+<marker id="ah" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#2f4a6b"/></marker>
+</defs>
+<rect width="800" height="520" fill="#fdfdfc"/>
+<rect x="20" y="30" width="410" height="460" rx="6" fill="#fff" stroke="#9aa3ad"/>
+<rect x="440" y="30" width="340" height="460" rx="6" fill="#fff" stroke="#9aa3ad"/>
+<circle cx="40" cy="50" r="8" fill="#2f4a6b"/>
+<circle cx="460" cy="50" r="8" fill="none" stroke="#2f4a6b" stroke-width="2"/>
+<g>
+<rect x="125" y="90" width="220" height="340" fill="url(#band)" opacity="0.8"/>
+<g stroke="#e3e6ea" stroke-width="1">
+<path d="M70 90H400M70 175H400M70 345H400M70 430H400"/>
+<path d="M70 90V430M180 90V430M290 90V430M400 90V430"/>
+</g>
+<path d="M70 260H400" stroke="#555" stroke-width="1.2" stroke-dasharray="6 4"/>
+<path d="M70 430H405" stroke="#222" stroke-width="1.5"/>
+<path d="M70 90V430" stroke="#222" stroke-width="1.5"/>
+<path d="M235 90V430" stroke="#aaa" stroke-width="0.8"/>
+<g stroke="#222" stroke-width="1.3">
+<path d="M70 436V430M125 436V430M180 436V430M235 436V430M290 436V430M345 436V430M400 436V430"/>
+<path d="M64 90H70M64 175H70M64 260H70M64 345H70M64 430H70"/>
+</g>
+<path d="M125 163L345 357" stroke="#1d3557" stroke-width="3" fill="none"/>
+<path d="M125 226L345 294" stroke="#777" stroke-width="2.4" stroke-dasharray="9 5" fill="none"/>
+<path d="M125 246.4L345 273.6" stroke="#4a5568" stroke-width="2.4" stroke-dasharray="2 4" stroke-linecap="round" fill="none"/>
+<g fill="#1d3557"><circle cx="125" cy="163" r="3.5"/><circle cx="345" cy="357" r="3.5"/><circle cx="235" cy="260" r="4"/></g>
+<g fill="#777"><circle cx="125" cy="226" r="3"/><circle cx="345" cy="294" r="3"/></g>
+<g fill="#4a5568"><circle cx="125" cy="246.4" r="3"/><circle cx="345" cy="273.6" r="3"/></g>
+<g stroke-width="2.5" fill="none">
+<path d="M60 460H110" stroke="#1d3557" stroke-width="3"/>
+<path d="M60 475H110" stroke="#777" stroke-dasharray="9 5"/>
+<path d="M60 490H110" stroke="#4a5568" stroke-dasharray="2 4" stroke-linecap="round"/>
+</g>
+</g>
+<g>
+<ellipse cx="530" cy="450" rx="75" ry="8" fill="#000" opacity="0.1"/>
+<path d="M495 130H565V170C565 185 590 195 590 225V440Q590 450 580 450H480Q470 450 470 440V225C470 195 495 185 495 170Z" fill="url(#glass)" stroke="#5b6b7b" stroke-width="2"/>
+<rect x="490" y="105" width="80" height="25" rx="4" fill="#9aa5b1" stroke="#4a5568" stroke-width="1.5"/>
+<path d="M496 112H564" stroke="#e5e9ed" stroke-width="2"/>
+<path d="M470 360H590V440Q590 450 580 450H480Q470 450 470 440Z" fill="url(#soil)"/>
+<path d="M470 360Q500 352 530 360T590 358" fill="none" stroke="#6b5642" stroke-width="2"/>
+<g fill="#c5b49c" opacity="0.8"><circle cx="490" cy="385" r="2.5"/><circle cx="520" cy="405" r="3"/><circle cx="555" cy="380" r="2.5"/><circle cx="570" cy="425" r="3"/><circle cx="495" cy="430" r="2.5"/><circle cx="535" cy="435" r="2"/></g>
+<path d="M480 235V350" stroke="#fff" stroke-width="5" opacity="0.5"/>
+<path d="M505 345V235" stroke="#2f4a6b" stroke-width="4" marker-end="url(#ah)" fill="none"/>
+<path d="M552 345V235" stroke="#6b7a8c" stroke-width="4" stroke-dasharray="1 0" marker-end="url(#ah)" fill="none"/>
+<path d="M556 290H620" stroke="#8a97a6" stroke-width="1.5" stroke-dasharray="3 3"/>
+</g>
+<g>
+<rect x="620" y="170" width="150" height="150" rx="4" fill="#f7f9fb" stroke="#4a5568" stroke-width="1.5"/>
+<path d="M635 300H758M635 300V185" stroke="#222" stroke-width="1.5"/>
+<path d="M635 300v5M666 300v5M697 300v5M728 300v5M758 300v5" stroke="#222"/>
+<path d="M635 215H758" stroke="#555" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M635 215C665 216 690 230 710 250S745 270 758 272" stroke="#1d3557" stroke-width="3" fill="none"/>
+<circle cx="635" cy="215" r="3.5" fill="#1d3557"/>
+<circle cx="758" cy="272" r="3.5" fill="#1d3557"/>
+<path d="M752 218V268" stroke="#777" stroke-width="1" marker-end="url(#ah)"/>
+</g>
+</svg>

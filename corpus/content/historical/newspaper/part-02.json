@@ -1,0 +1,362 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "THE CORRIWEN FALLS WEEKLY SENTINEL",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Published Every Friday by Thaddeus R. Boyle, Editor and Proprietor. Subscription: $1.50 per Annum in Advance; Single Copies Five Cents. An Independent Journal Devoted to the Commercial Advancement, Civic Pride, and Domestic Felicity of Corriwen Falls and the Corriwen Valley.",
+   "title": "Vol. XXXIV, No. 12 — Friday, March 24, 1922",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "CORRIWEN FALLS RALLIES NOBLY TO ITS IDLED MILL HANDS",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "If any doubter beyond our valley borders ever questioned the warmth of heart and breadth of purse that animate the citizens of Corriwen Falls, the splendid outpouring of the past six days has answered him completely. No sooner had the temporary stoppage at the mill thrown scores of industrious operatives and their families out of their customary wage than our merchants, bankers, pastors, and householders stepped forward with one accord to see that want shall find no foothold in this thriving community. Under the energetic stewardship of the Citizens' Relief Committee, orders for flour, fuel, and staples have already reached the most pressing households, sustaining the sturdy workingmen whose daily toil has long been the sinew of our commerce.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Sentinel takes unfeigned pride in printing below the opening roll of subscribers to the Mill Hands' Relief Fund. From the generous leadership of our foremost financial institution down to the pennies cheerfully gathered by the Grammar School pupils, the roll honors the entire township. Let no citizen hold back because his means are modest; in a work of neighborly mercy, the widow's mite and the merchant's draft stand side by side. Readers who have not yet subscribed will find a convenient blank printed directly beneath the list.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "To the Editor of the Sentinel: Permit me, on behalf of the Citizens' Relief Committee, to return our heartfelt gratitude to the many friends who have supplied provisions, cordwood, and ready money this week. Every voucher is issued upon careful inquiry and with due regard for the self-respect of our worthy townspeople. Spring is at hand, work will surely resume before long, and until the whistles sound again our valley will never suffer an honest neighbor's hearth to grow cold. — Rev. Amos T. Holbrook, Secretary.",
+   "title": "",
+   "type": "quote"
+  },
+  {
+   "facts": [
+    "newspaper-relief-fund"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Subscriber",
+     "Amount"
+    ],
+    [
+     "Corriwen Savings Bank",
+     "$100.00"
+    ],
+    [
+     "First National Bank of Corriwen Falls",
+     "$50.00"
+    ],
+    [
+     "Corriwen Falls Board of Trade",
+     "$50.00"
+    ],
+    [
+     "Odd Fellows Lodge No. 142",
+     "$40.00"
+    ],
+    [
+     "Hon. Augustus P. Mercer",
+     "$35.00"
+    ],
+    [
+     "First Methodist Episcopal Church (Special Collection)",
+     "$32.75"
+    ],
+    [
+     "Corriwen Lumber & Coal Co.",
+     "$25.00"
+    ],
+    [
+     "B. & G. Dry Goods Emporium",
+     "$25.00"
+    ],
+    [
+     "Knights of Pythias, Castle Hall",
+     "$25.00"
+    ],
+    [
+     "St. Jude's Parish Aid Society",
+     "$22.50"
+    ],
+    [
+     "The Corriwen Falls Weekly Sentinel",
+     "$20.00"
+    ],
+    [
+     "Dr. Silas W. Pettigrew",
+     "$20.00"
+    ],
+    [
+     "Ladies' Civic Improvement League",
+     "$18.40"
+    ],
+    [
+     "Employees of the Corriwen Creamery",
+     "$16.50"
+    ],
+    [
+     "H. Vandermullen",
+     "$15.00"
+    ],
+    [
+     "J. T. Haggerty, Livery & Drayage",
+     "$15.00"
+    ],
+    [
+     "Judge Walter B. Alcott",
+     "$15.00"
+    ],
+    [
+     "Corriwen Volunteer Hose Co. No. 1",
+     "$15.00"
+    ],
+    [
+     "Presbyterian Sunday School",
+     "$14.25"
+    ],
+    [
+     "O. R. Finch, Apothecary",
+     "$12.50"
+    ],
+    [
+     "A. L. Kowalski, Boot & Shoe Repair",
+     "$10.00"
+    ],
+    [
+     "Mrs. Martha T. Dinsmore",
+     "$10.00"
+    ],
+    [
+     "Grange Hall No. 89",
+     "$10.00"
+    ],
+    [
+     "Pupils of the Grammar School (Penny Collection)",
+     "$6.75"
+    ],
+    [
+     "Cash (\"A Sympathizer\")",
+     "$5.00"
+    ],
+    [
+     "Sundry Small Subscriptions under $2.00",
+     "$3.75"
+    ],
+    [
+     "Total",
+     "$612.40"
+    ]
+   ],
+   "text": "Subscriptions received up to Thursday noon are acknowledged above; subsequent contributions will appear in next Friday's edition.",
+   "title": "Mill Hands' Relief Fund — Roll of Subscribers",
+   "type": "table"
+  },
+  {
+   "facts": [
+    "newspaper-relief-coupon"
+   ],
+   "items": [
+    "Pledge = I enclose $____ for the Mill Hands' Relief Fund.",
+    "Name = ______________________________",
+    "Address = ______________________________",
+    "Send Donations To = The Sentinel office on Front Street, Corriwen Falls",
+    "Remittance = Clip along border and mail or deliver with cash, check, or postal money order."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "CLIP-OUT SUBSCRIPTION COUPON — MILL HANDS' RELIEF FUND",
+   "type": "form"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "EDITORIAL OBSERVATIONS — SPRING ROADS AND CIVIC ENTERPRISE",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Now that the March sun is drawing the frost from the hillsides, the Sentinel respectfully urges the Village Trustees to put the road drag and gravel wagons upon the River Turnpike at the earliest practicable morning. Nothing sooner turns the farmer's team toward a rival trading point than hub-deep clay at the town line. Good roads are the golden arteries of a country marketplace, and every dollar wisely laid out on crushed stone returns tenfold across our merchants' counters before autumn.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "While our slumbering cousins over at Kestrel Ford still debate whether to mend their splintered boardwalks, Corriwen Falls marches forward with new concrete curbing along Maple Avenue and electric street globes that turn night into noon. Ours is a town of doers rather than doubters, and even the passing cloud at the mill cannot dim the commercial destiny of this favored valley. Boost Corriwen Falls wherever you travel, trade with your home merchants, and keep your Sentinel subscription paid in advance!",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "LOCAL BREVITIES AND PERSONAL MENTION",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The spring freshet in the Corriwen River crested Tuesday morning without troubling the stone abutments of the lower wagon bridge, though drift timber kept Road Commissioner Elmer Vance and his crew busy with pike poles until noon. — Miss Clara Vandermullen returned Wednesday evening from a fortnight's visit with relatives in Alderwick; she will entertain the Thursday Sewing Circle at the Vandermullen residence on Elm Terrace next week. — Postmaster Gideon Shaw reports a brisk flow of spring seed catalogues and reminds R.F.D. Route 2 patrons to straighten leaning mailboxes before the April inspection.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Hearty congratulations to the Corriwen High School Debating Society, which won a unanimous verdict over visiting speakers from Bramble Hollow Academy on Friday evening last on the question of municipal water filtration; Master Arthur Clegg's closing rebuttal fairly brought down the house. — Squire Reuben T. Halstead has acquired a handsome new closed sedan and was seen piloting it briskly up Church Street on Wednesday afternoon. — Blacksmith Peter Lindholm is running late hours at his forge to accommodate farmers sharpening plowshares for spring turning.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "CHURCH, LODGE, AND VILLAGE NOTICES",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "First Methodist Episcopal Church: Choir rehearsal Saturday evening at seven-thirty sharp; full attendance desired for the Easter cantata.",
+    "Corriwen Lodge No. 142, I.O.O.F.: Stated communication Tuesday at eight o'clock in Odd Fellows Hall; work in the second degree, refreshments following.",
+    "Corriwen Cornet Band: Practice resumes Monday night at seven-forty-five above Firehouse No. 1; former members and promising brass players welcome.",
+    "Public Vendue: Farm implements, two sound bay work mares, dairy utensils, and household furniture at the late Pringle homestead, North Ridge Road, Saturday, March 25, at ten o'clock, rain or shine."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "CORRIWEN FALLS PRODUCE AND MARKET QUOTATIONS",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Commodity",
+     "Unit",
+     "Price"
+    ],
+    [
+     "Creamery Butter, prime",
+     "per lb.",
+     "$0.38"
+    ],
+    [
+     "Strictly Fresh Eggs",
+     "per doz.",
+     "$0.26"
+    ],
+    [
+     "Yellow Shelled Corn",
+     "per bu.",
+     "$0.62"
+    ],
+    [
+     "Heavy White Oats",
+     "per bu.",
+     "$0.44"
+    ],
+    [
+     "Table Potatoes, No. 1",
+     "per bu.",
+     "$1.05"
+    ],
+    [
+     "Dressed Fowls",
+     "per lb.",
+     "$0.24"
+    ],
+    [
+     "Clover Hay, baled",
+     "per ton",
+     "$17.50"
+    ],
+    [
+     "New Maple Syrup, fancy",
+     "per gal.",
+     "$2.10"
+    ]
+   ],
+   "text": "Furnished weekly by the Corriwen Produce Exchange; prime stock brings prompt cash settlement.",
+   "title": "Weekly Market Prices Corrected to Thursday, March 23, 1922",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "BUSINESS ANNOUNCEMENTS AND SPRING BARGAINS",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Ladies of Corriwen Falls! Our buyers have returned from the metropolitan wholesale houses laden with the freshest triumphs of the spring season. Fast-color ginghams, crisp percales, jaunty straw millinery, and tailored serge suits await your inspection at prices that defy competition. Visit our Men's Annex for stout indigo overalls and work gloves priced down to bedrock.",
+   "title": "B. & G. DRY GOODS EMPORIUM — GRAND SPRING OPENING!",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Shake off winter languor with Finch's Celebrated Compound Sarsaparilla—a time-tested blood purifier and invigorator, 75 cents the large bottle. For stubborn March coughs, rely on our Pine-Tar & Honey Balsam. Fresh garden seeds, fine soaps, and sickroom sundries always in stock; physicians' prescriptions compounded with scrupulous fidelity at any hour.",
+   "title": "O. R. FINCH, LICENSED APOTHECARY — SPRING TONICS & SEEDS",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Seasoned hemlock framing, clear cedar shingles, lime, and Portland cement now on hand in ample supply. Planning a new poultry house, porch, or barn roof? Bring us your measurements for a cheerful estimate. Clean chestnut and stove coal delivered promptly against late-March cold snaps.",
+   "title": "CORRIWEN LUMBER & COAL CO. — BUILD THIS SPRING!",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "WANTED — Neat, reliable girl for general housework in small family; good wages. Apply Mrs. E. C. Bramwell, Maple Avenue. FOR SALE — 1919 Ford Touring Car in capital running order, four good tires and new side curtains; priced right for cash. Inquire Haggerty's Livery. LOST — Lady's tortoiseshell comb between the Depot and Church Street Tuesday; reward from Miss Minnie Slocum. STRAYED — Red-and-white heifer calf from pasture on North Ridge Road; owner will pay charges. Silas Crandall.",
+   "title": "CLASSIFIED COLUMNS — SMALL ADS THAT BRING BIG RESULTS",
+   "type": "aside"
+  }
+ ]
+}

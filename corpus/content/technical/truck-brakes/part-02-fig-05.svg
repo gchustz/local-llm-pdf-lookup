@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="Helvetica, Arial, sans-serif" font-size="15">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f4f1"/><stop offset="1" stop-color="#dcdcd6"/></linearGradient>
+<radialGradient id="rot" cx="0.5" cy="0.5" r="0.5"><stop offset="0.45" stop-color="#9a9a9a"/><stop offset="0.8" stop-color="#c4c4c4"/><stop offset="1" stop-color="#7d7d7d"/></radialGradient>
+<linearGradient id="cal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8554a"/><stop offset="0.5" stop-color="#b92a24"/><stop offset="1" stop-color="#7a1713"/></linearGradient>
+<radialGradient id="pis" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#f06a5e"/><stop offset="0.6" stop-color="#b52a23"/><stop offset="1" stop-color="#6e130f"/></radialGradient>
+<linearGradient id="car" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b9bcc0"/><stop offset="1" stop-color="#8d9298"/></linearGradient>
+<linearGradient id="hose" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#222"/><stop offset="0.4" stop-color="#555"/><stop offset="1" stop-color="#1a1a1a"/></linearGradient>
+</defs>
+<rect width="800" height="640" fill="url(#bg)"/>
+<ellipse cx="400" cy="590" rx="300" ry="18" fill="#000" opacity="0.12"/>
+<!-- rotor -->
+<g>
+<ellipse cx="330" cy="330" rx="215" ry="250" fill="#6f6f6f"/>
+<ellipse cx="320" cy="325" rx="210" ry="245" fill="url(#rot)"/>
+<ellipse cx="320" cy="325" rx="170" ry="200" fill="none" stroke="#777" stroke-width="2" opacity="0.6"/>
+<ellipse cx="270" cy="330" rx="70" ry="85" fill="#555"/>
+<ellipse cx="266" cy="326" rx="55" ry="68" fill="#8a8a8a"/>
+<g fill="#444"><circle cx="266" cy="270" r="7"/><circle cx="320" cy="300" r="7"/><circle cx="325" cy="360" r="7"/><circle cx="266" cy="388" r="7"/><circle cx="212" cy="360" r="7"/><circle cx="210" cy="300" r="7"/></g>
+</g>
+<!-- carrier -->
+<path d="M470 150 L590 140 L600 500 L470 510 L500 420 L500 240 Z" fill="url(#car)" stroke="#555" stroke-width="2"/>
+<path d="M470 150 L590 140 L592 190 L500 200 Z" fill="#fff" opacity="0.25"/>
+<!-- boots -->
+<g>
+<path d="M520 190 q-14 10 0 20 q14 10 0 20 l36 0 q-14 -10 0 -20 q14 -10 0 -20 z" fill="#1c1c1c" stroke="#000"/>
+<path d="M520 410 q-14 10 0 20 q14 10 0 20 l36 0 q-14 -10 0 -20 q14 -10 0 -20 z" fill="#1c1c1c" stroke="#000"/>
+</g>
+<!-- caliper body -->
+<path d="M440 175 Q430 120 520 120 L650 125 Q710 130 710 190 L710 460 Q710 520 650 525 L520 530 Q430 530 440 470 Z" fill="url(#cal)" stroke="#4a0d0a" stroke-width="3"/>
+<!-- ears -->
+<path d="M470 215 L560 200 L560 232 L470 245 Z" fill="#a52620" stroke="#4a0d0a" stroke-width="2"/>
+<path d="M470 410 L560 425 L560 455 L470 445 Z" fill="#a52620" stroke="#4a0d0a" stroke-width="2"/>
+<!-- housings -->
+<ellipse cx="610" cy="215" rx="85" ry="72" fill="url(#pis)" stroke="#4a0d0a" stroke-width="3"/>
+<ellipse cx="610" cy="430" rx="85" ry="72" fill="url(#pis)" stroke="#4a0d0a" stroke-width="3"/>
+<ellipse cx="590" cy="195" rx="40" ry="26" fill="#fff" opacity="0.2"/>
+<ellipse cx="590" cy="410" rx="40" ry="26" fill="#fff" opacity="0.2"/>
+<!-- hose -->
+<rect x="560" y="288" width="140" height="54" rx="10" fill="url(#hose)"/>
+<rect x="545" y="282" width="26" height="66" rx="5" fill="#c8a24a" stroke="#6b5518" stroke-width="2"/>
+<path d="M700 315 Q750 315 760 360 L765 470" fill="none" stroke="#222" stroke-width="22" stroke-linecap="round"/>
+<path d="M700 308 Q745 308 752 352" fill="none" stroke="#777" stroke-width="3" opacity="0.6"/>
+<!-- bleed nipple -->
+<rect x="596" y="116" width="16" height="22" fill="#d6b24f" stroke="#6b5518" stroke-width="2"/>
+<rect x="599" y="100" width="10" height="18" fill="#c9a23f" stroke="#6b5518" stroke-width="2"/>
+<circle cx="604" cy="98" r="4" fill="#444"/>
+<!-- guide pin bolts (small) -->
+<g fill="#c9ccd0" stroke="#333" stroke-width="2">
+<circle cx="500" cy="228" r="11"/><circle cx="500" cy="430" r="11"/></g>
+<g fill="none" stroke="#333" stroke-width="2"><path d="M493 228h14M493 430h14"/></g>
+<!-- carrier bolts (large) -->
+<g fill="#d8dadd" stroke="#333" stroke-width="3">
+<circle cx="550" cy="160" r="18"/><circle cx="550" cy="480" r="18"/></g>
+<g fill="none" stroke="#333" stroke-width="2"><path d="M538 160h24M538 480h24"/></g>
+<!-- labels -->
+<g fill="#111">
+<text x="20" y="40">Rotor</text>
+<text x="620" y="60">Bleed nipple</text>
+<text x="20" y="600">Guide pin boot</text>
+<text x="590" y="590">Hose connection</text>
+<text x="20" y="90">Guide pin bolts</text>
+<text x="20" y="130">Carrier bolts</text>
+<text x="620" y="40">Carrier</text>
+</g>
+<g fill="none" stroke="#111" stroke-width="1.5">
+<path d="M60 46 L150 140 L230 200"/>
+<path d="M650 65 L610 98"/>
+<path d="M105 600 L300 590 L525 450 M210 600 L525 213"/>
+<path d="M720 363 Q690 355 680 335"/>
+<path d="M130 95 L400 95 L470 100 M400 95 L490 220 L500 424"/>
+<path d="M120 135 L430 135 L532 155 M430 135 L450 330 L536 475"/>
+<path d="M680 45 L640 120 L585 143"/>
+</g>
+<path d="M610 596 L640 590 L600 345" fill="none" stroke="#111" stroke-width="1.5"/>
+</svg>

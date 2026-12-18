@@ -1,0 +1,96 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "5. Discussion",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We set out to repeat, as closely as practicable, the 2014 subsoil priming protocol using loess from Brackwater Ridge. Primed carbon loss, defined throughout as the absolute difference in cumulative CO2-C (µg C per g dry soil) between exudate-amended and water-only controls, was −3% of control respiration, with a confidence interval that spans zero comfortably. We therefore found no evidence of exudate-induced priming in this soil under these conditions. We do not read this as evidence that priming is absent from subsoils in general, nor as a refutation of the earlier result in the soil where it was first observed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Why the effect may not have appeared",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "We think two features of our study, both documented in Section 2, are the most plausible explanations, and we state them plainly. First, the soil was air-dried and rewetted before incubation, which is a departure from the original handling. Drying and rewetting is known to flush and then deplete readily available organic matter, and we suspect that the labile pool on which an exudate pulse would normally act had been depleted by the time the incubation began. Second, the exudate dose we applied was lower than the dose used in the original work. We chose it to match the lower end of the field estimates we had available at the time of preregistration, but it may have been too small to trigger a response in microbial communities that are, in subsoil, often strongly energy limited.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "rep-stated-reasons"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "These two explanations are not mutually exclusive, and our design cannot separate them. Both were chosen or imposed before data were collected, and neither was adjusted after we saw the results. Other differences, such as the mineralogy of Brackwater Ridge loess relative to the original material, the age of the sampled cores, and small differences in incubation temperature control, may also contribute, and we have no data that would let us rank them.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Statistical power",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Our preregistered sensitivity analysis showed that, given the replicate number, the observed control variance and a two-sided test at α = 0.05, the study had 0.8 power to detect a 25% priming effect. A true effect of that size or larger would therefore probably have been seen. Smaller effects, say of 10% or less, would often have been missed, and our data are compatible with a modest positive or negative response of that magnitude. The null result should be read with this limit in mind. In particular, we would not claim equivalence with zero; we claim only that an effect as large as 25% is unlikely in the system we tested.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "rep-power"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Limitations",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The study used a single soil, a single exudate mixture and a single incubation temperature. Respiration was measured by infrared gas analysis at the intervals given in Section 3, and we did not partition the evolved CO2 by source, so we cannot say whether any small shifts reflect changes in soil-derived carbon or in the microbial turnover of the added substrate. We also did not measure microbial biomass at the end of the incubation, which would have helped to interpret the dose question.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Toward a joint study",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The original protocol was clearly described, and that clarity is what made a close replication possible. We would welcome the chance to run a joint study with the original group. A sensible design would use field-moist soil from both sites, include the original dose alongside our lower one, and be analysed under a shared preregistered plan, with samples split between laboratories. Such a design would settle whether handling, dose or soil identity accounts for the difference, and we would be glad to share our raw respiration records and scripts to help plan it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

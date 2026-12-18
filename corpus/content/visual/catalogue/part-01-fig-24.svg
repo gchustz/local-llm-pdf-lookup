@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9d2c4"/><stop offset="1" stop-color="#b9afa0"/></linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9783f"/><stop offset="1" stop-color="#c8924f"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe6f5"/><stop offset="1" stop-color="#fbf3dc"/></linearGradient>
+<linearGradient id="elm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b98650"/><stop offset="1" stop-color="#8a5c32"/></linearGradient>
+<linearGradient id="ash" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8b985"/><stop offset=".5" stop-color="#ecd3a2"/><stop offset="1" stop-color="#c29d68"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4" stop-opacity=".7"/><stop offset="1" stop-color="#fff3c4" stop-opacity=".1"/></linearGradient>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></radialGradient>
+</defs>
+<rect width="800" height="1000" fill="url(#wall)"/>
+<rect x="0" y="640" width="800" height="360" fill="url(#floor)"/>
+<rect x="0" y="625" width="800" height="18" fill="#efe8d8"/>
+<rect x="0" y="640" width="800" height="5" fill="#6e4a28" opacity=".5"/>
+<!-- window -->
+<rect x="70" y="60" width="330" height="560" fill="#f1ece0"/>
+<rect x="95" y="85" width="280" height="510" fill="url(#sky)"/>
+<path d="M95 480 L375 430 L375 595 L95 595Z" fill="#9fb78a" opacity=".6"/>
+<path d="M95 520 Q200 470 375 500 L375 595 L95 595Z" fill="#7d9a6c" opacity=".7"/>
+<g fill="#f1ece0"><rect x="231" y="85" width="8" height="510"/><rect x="95" y="260" width="280" height="8"/><rect x="95" y="420" width="280" height="6"/></g>
+<rect x="55" y="610" width="360" height="16" fill="#e6dfce"/>
+<!-- floor boards -->
+<g stroke="#6e4a28" stroke-width="2" opacity=".55">
+<path d="M0 700 H800"/><path d="M0 770 H800"/><path d="M0 855 H800"/><path d="M0 960 H800"/></g>
+<g stroke="#6e4a28" stroke-width="1.5" opacity=".4"><path d="M180 645 L100 700 M520 645 L560 700 M120 700 V770 M600 700 V770 M300 770 V855 M700 770 V855 M200 855 V960 M480 855 V960"/></g>
+<g stroke="#8a5a2c" stroke-width="1" opacity=".35" fill="none">
+<path d="M20 720 Q200 712 400 722 T780 718"/><path d="M0 745 Q250 740 500 748 T800 744"/><path d="M0 800 Q300 792 600 802 T800 798"/><path d="M0 830 Q250 826 500 833 T800 829"/><path d="M0 890 Q300 884 600 893 T800 889"/><path d="M0 925 Q250 920 500 928 T800 924"/></g>
+<!-- sunlight patch -->
+<path d="M95 640 L375 640 L720 960 L330 1000 L100 1000Z" fill="url(#beam)" opacity=".7"/>
+<!-- shadow of chair -->
+<g fill="#3a2410" opacity=".4">
+<path d="M440 880 L690 960 L670 975 L420 900Z"/>
+<path d="M500 840 L800 900 L800 915 L490 860Z"/>
+<g><path d="M455 905 L740 985 L725 995 L440 920Z" opacity=".7"/></g>
+<path d="M420 780 L620 880 L612 892 L410 795Z"/>
+<path d="M380 770 L560 850 L552 862 L372 786Z"/>
+<path d="M460 760 L690 850 L680 862 L450 776Z"/>
+<path d="M340 750 L470 810 L462 822 L332 765Z"/>
+<path d="M510 740 L760 830 L752 842 L502 754Z"/>
+</g>
+<ellipse cx="430" cy="885" rx="150" ry="22" fill="#2a1808" opacity=".35"/>
+<!-- chair legs back -->
+<g stroke="#5e3b1c" stroke-width="12" stroke-linecap="round">
+<path d="M345 740 L335 880"/><path d="M505 740 L520 880"/></g>
+<path d="M360 880 H500" stroke="#6b4425" stroke-width="7"/>
+<!-- front legs -->
+<g stroke="#8a5a2f" stroke-width="16" stroke-linecap="round">
+<path d="M305 760 L290 920"/><path d="M545 760 L565 920"/></g>
+<g stroke="#b88652" stroke-width="4" stroke-linecap="round"><path d="M301 770 L287 915"/><path d="M541 770 L561 915"/></g>
+<!-- H stretcher -->
+<path d="M292 855 L563 855" stroke="#7a4f28" stroke-width="10" stroke-linecap="round"/>
+<path d="M298 872 L552 872" stroke="#9a6a3a" stroke-width="3" opacity=".6"/>
+<path d="M425 835 L425 880" stroke="#7a4f28" stroke-width="9"/>
+<path d="M335 840 L520 840" stroke="#7a4f28" stroke-width="9" stroke-linecap="round" opacity=".0"/>
+<!-- seat -->
+<path d="M285 735 Q290 705 330 700 L520 700 Q565 705 570 735 Q575 765 545 775 L310 775 Q280 765 285 735Z" fill="url(#elm)"/>
+<path d="M300 722 Q330 712 425 714 Q520 712 555 722" stroke="#d9a76c" stroke-width="3" fill="none" opacity=".7"/>
+<path d="M300 745 Q425 755 555 745" stroke="#5e3b1c" stroke-width="1.5" fill="none" opacity=".5"/>
+<path d="M310 775 L545 775 L540 790 Q425 800 315 790Z" fill="#5e3b1c"/>
+<!-- spindles -->
+<g stroke="url(#ash)" stroke-width="9" stroke-linecap="round">
+<path d="M340 705 L335 330"/><path d="M380 705 L378 320"/><path d="M425 705 L425 315"/><path d="M470 705 L472 320"/><path d="M510 705 L515 330"/></g>
+<g stroke="#fff4d6" stroke-width="2" opacity=".6" stroke-linecap="round">
+<path d="M338 700 L334 340"/><path d="M378 700 L376 330"/><path d="M423 700 L423 325"/><path d="M468 700 L470 330"/><path d="M508 700 L513 340"/></g>
+<!-- hoop -->
+<path d="M320 705 L312 420 Q305 250 425 240 Q545 250 538 420 L530 705" fill="none" stroke="#7a5430" stroke-width="20" stroke-linecap="round"/>
+<path d="M320 705 L312 420 Q305 250 425 240 Q545 250 538 420 L530 705" fill="none" stroke="url(#ash)" stroke-width="14" stroke-linecap="round"/>
+<path d="M326 690 L319 420 Q314 262 425 250" fill="none" stroke="#fff6dd" stroke-width="2.5" opacity=".7"/>
+<!-- cross rail -->
+<path d="M322 410 Q425 400 530 410" stroke="#b78e58" stroke-width="12" fill="none" stroke-linecap="round"/>
+<rect width="800" height="1000" fill="url(#vig)"/>
+</svg>

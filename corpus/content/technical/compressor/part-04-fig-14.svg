@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="Helvetica, Arial, sans-serif"><defs><linearGradient id="body" x1="0" x2="1"><stop offset="0" stop-color="#bdbdbd"/><stop offset="0.3" stop-color="#f4f4f4"/><stop offset="0.7" stop-color="#e2e2e2"/><stop offset="1" stop-color="#a8a8a8"/></linearGradient><linearGradient id="oil" x1="0" x2="1"><stop offset="0" stop-color="#8a8a8a"/><stop offset="0.5" stop-color="#b8b8b8"/><stop offset="1" stop-color="#8f8f8f"/></linearGradient><linearGradient id="metal" x1="0" x2="1"><stop offset="0" stop-color="#999"/><stop offset="0.5" stop-color="#eee"/><stop offset="1" stop-color="#999"/></linearGradient><radialGradient id="glass" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e6e6e6"/></radialGradient><clipPath id="clip"><circle cx="330" cy="240" r="72"/></clipPath></defs>
+<rect width="800" height="700" fill="#fff"/>
+<rect x="10" y="10" width="780" height="680" fill="none" stroke="#000" stroke-width="1"/>
+<ellipse cx="330" cy="640" rx="170" ry="12" fill="#d8d8d8"/>
+<g stroke="#000" stroke-width="2">
+<path d="M200 90 Q200 60 330 60 Q460 60 460 90 L460 560 Q460 585 330 585 Q200 585 200 560 Z" fill="url(#body)"/>
+<path d="M200 130 H460 M200 520 H460" fill="none" stroke-width="1"/>
+<rect x="215" y="585" width="20" height="40" fill="#ccc"/><rect x="425" y="585" width="20" height="40" fill="#ccc"/>
+<rect x="205" y="622" width="40" height="8" fill="#bbb"/><rect x="415" y="622" width="40" height="8" fill="#bbb"/>
+<rect x="305" y="42" width="50" height="22" fill="url(#metal)"/>
+<rect x="298" y="34" width="64" height="10" rx="3" fill="#ddd"/>
+<path d="M345 40 H315" stroke-width="1"/>
+<circle cx="330" cy="240" r="90" fill="url(#metal)"/>
+<circle cx="330" cy="240" r="80" fill="#fff"/>
+<g fill="#444" stroke="none"><circle cx="330" cy="158" r="4"/><circle cx="330" cy="322" r="4"/><circle cx="248" cy="240" r="4"/><circle cx="412" cy="240" r="4"/></g>
+</g>
+<circle cx="330" cy="240" r="72" fill="url(#glass)" stroke="#000" stroke-width="2"/>
+<g clip-path="url(#clip)"><rect x="250" y="224" width="160" height="100" fill="url(#oil)"/>
+<path d="M258 224 Q294 218 330 224 T402 224" fill="none" stroke="#000" stroke-width="1.5"/>
+<g stroke="#666" stroke-width="0.8"><path d="M270 245 L300 275 M300 245 L330 275 M330 245 L360 275 M360 245 L390 275"/></g>
+<rect x="268" y="184" width="14" height="0" fill="none"/></g>
+<g stroke="#000" stroke-width="2"><path d="M262 198 H398" /><path d="M262 282 H398"/></g>
+<text x="404" y="196" font-size="11" font-weight="bold" text-anchor="start" fill="#000" transform="translate(-95 0)">MAX</text>
+<text x="309" y="297" font-size="11" font-weight="bold" fill="#000" transform="translate(-26 0)">MIN</text>
+<path d="M455 198 V282" stroke="#000" stroke-width="1" fill="none" opacity="0"/>
+<g stroke="#000" stroke-width="1.2" fill="none"><path d="M480 198 V282 M474 198 H486 M474 282 H486"/></g>
+<!-- drain valve -->
+<g stroke="#000" stroke-width="2"><rect x="455" y="525" width="40" height="22" fill="url(#metal)"/><rect x="495" y="520" width="14" height="32" fill="#ccc"/><circle cx="530" cy="536" r="0" /><rect x="509" y="530" width="30" height="12" fill="url(#metal)"/><path d="M524 530 V500 M510 500 H538" stroke-width="5"/></g>
+<!-- leaders -->
+<g stroke="#000" stroke-width="1" fill="none"><path d="M355 45 L560 45 L600 45"/><path d="M400 200 L560 150 H600" opacity="0"/><path d="M400 175 L560 130 H600"/><path d="M480 240 H600"/><path d="M539 545 L600 575"/><path d="M200 300 L120 300 L100 300" opacity="0"/><path d="M200 400 H110"/></g>
+<g font-size="15" fill="#000"><text x="606" y="50">Oil filler plug</text><text x="606" y="135">Sight glass</text><text x="606" y="245">Correct level range</text><text x="606" y="580">Oil drain valve</text><text x="20" y="395" font-size="15">Separator tank</text></g>
+<circle cx="480" cy="240" r="2.5" fill="#000"/><circle cx="400" cy="175" r="2.5" fill="#000"/><circle cx="355" cy="45" r="2.5" fill="#000"/><circle cx="539" cy="545" r="2.5" fill="#000"/>
+</svg>

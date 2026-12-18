@@ -1,0 +1,228 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "NPC Roster",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A visitor who tries to navigate Gullwrack by street map alone will be lost by noon and fleeced by dusk. Lanes shift whenever a warehouse leans too hard on its pilings, tavern signs blow down in November gales and get nailed back over the wrong doorway, and half the quays carry three names depending on whether you ask a customs clerk, a cod-salter, or a drunkard trying to remember where he tied his skiff. The only chart that holds its ink in this port is a list of names. Know who weighs the salt, who greases the hinges, and who refuses to sit with their back to the harbour fog, and you will find your way anywhere in town.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "\"Never ask a Gullwrack man what he does for a living; ask him what he owes, and who holds the chit. You will learn his trade twice as fast and his loyalties thrice over.\" — Overheard on the Fishmarket steps, attributed to an elderly cooper whose name nobody could agree on.",
+   "title": "",
+   "type": "quote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "What follows is a working ledger of twelve fixtures you are likeliest to meet during a fortnight ashore. I have left out the high magistrates—who rarely descend from the cliffside terrace unless a ship burns loudly enough to spoil their supper—and kept to the people who actually turn the capstans, keep the keys, and pass whispers over warm ale. Treat their wants as openings and their secrets as live coals: useful in a stove, ruinous in a pocket.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "port-harbourmaster",
+    "port-fence"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Name",
+     "Role",
+     "Look",
+     "Want",
+     "Secret"
+    ],
+    [
+     "Quill Dannaway",
+     "Harbourmaster",
+     "One-eyed, salt-cured mariner in a patched navy greatcoat; his tame cormorant, Bishop, rides perpetually on his leather-guarded left shoulder.",
+     "To bully the merchant syndics into funding a spring dredging of the silted east channel before three lumber coasters run aground.",
+     "Quietly doctors the tonnage tallies for a single smuggling sloop whose skipper pulled him half-drowned from a February rip-tide."
+    ],
+    [
+     "Silla 'Pennywhistle' Marrow",
+     "Fence who does business at the Tarred Rope",
+     "Sparrow-thin woman in an oiled-canvas cloak, whistling shrill tunes through a chipped front tooth while polishing brass coat-buttons.",
+     "A fresh-faced runner unknown to the harbour watch who can haul a crate of unstamped pewter inland before the tide turns.",
+     "Buys back pawned wedding rings belonging to drowned deckhands and leaves them anonymously on their widows' windowsills after dark."
+    ],
+    [
+     "Aldous Craggs",
+     "Senior pitch-boiler and tar-yard factor",
+     "Barrel-shouldered artisan with forearms stained mahogany from pine resin, wearing a singed wool cap even in sweltering midsummer calms.",
+     "Exclusive rights to fell wind-thrown spruce along the inland ridge so he can undercut the rival caulking-works across the estuary.",
+     "Cuts his cheapest seam-pitch with rendered skate oil, which seals a hull neatly for six weeks and rots the oakum by the seventh."
+    ],
+    [
+     "Oona Kettler",
+     "Tide-bell keeper and harbour weather-scribe",
+     "Tall, silver-braided woman with ink-darkened knuckles, wrapped in layered oilskins and wearing a brass pocket barometer on a tarred cord.",
+     "Council silver to hang a second fog-bell on the outer shingle spit before an autumn coal brig breaks up on Sawtooth Bar.",
+     "Hides a locked tide-ledger recording strange warm currents she suspects come from something massive shifting beneath the outer kelp beds."
+    ],
+    [
+     "Bramwell Vetch",
+     "Master net-mender and informal quay arbitrator",
+     "Stooped, mild-eyed grandfather with rope-hardened palms, a bone netting needle tucked behind one ear, and wire-mended spectacles.",
+     "To retire to a dry stone cottage above the salt-spray line without leaving his quarrelling nephews to bankrupt the net-loft.",
+     "Knows which herring crew slashed the mooring hawsers of the magistrate's yacht last winter and keeps the discarded blade under his floor."
+    ],
+    [
+     "Maren Solt",
+     "Head ledger clerk at the Old Salt-House",
+     "Sharp-chinned young woman in an immaculate grey kirtle, endlessly chewing dried liquorice root to drown out the reek of pickled sprats.",
+     "A seat on the Port Audit Board so she can open the herring-tithe books and corner three aldermen skimming brine barrels.",
+     "Copies departing cargo manifests after closing hour and sells sailing dates to privateer sloops loitering two coves south of the point."
+    ],
+    [
+     "Gideon 'Barnacle' Pym",
+     "Retired wreck-diver and salvage dealer",
+     "Thick-chested old salt with sun-bleached brows, a scarred left ear, and a canvas satchel clinking with verdigris-coated ship fittings.",
+     "A quiet backer to fund one final summer dive on the sunken grain-ship Kestrel's Bride before winter swells crush her stern.",
+     "Reached that wreck four years ago, glimpsed something pale and six-limbed nesting in the captain's cabin, and never told a soul why he fled."
+    ],
+    [
+     "Tamsin Rook",
+     "Dockside apothecary and kelp-dyer",
+     "Compact woman with saffron-stained fingernails and a braided belt clattering with stoppered vials smelling of clove, vinegar, and charred wrack.",
+     "Two baskets of fresh blister-wrack harvested from the sea-caves at spring ebb to finish her autumn batch of lung-fever syrup.",
+     "Her popular sleeping tonic is harmless dulse and boiled poppy-husk, but she distils a far deadlier nightshade oil for one masked buyer."
+    ],
+    [
+     "Hector Durn",
+     "Watch-sergeant of the Lower Quays",
+     "Bull-necked, gravel-voiced veteran in a salt-pitted brigandine vest, leaning on a leaded ash cudgel notched along the grip with old bets.",
+     "Forty silver groats to buy out his younger sister's indenture from the tallow-chandler before the master moves his workshop upriver.",
+     "Leaves the south postern gate unlatched every second new moon in return for pressed figs, decent leaf tobacco, and a modest purse."
+    ],
+    [
+     "Perrin Caldecott",
+     "Broadsheet printer and street pamphleteer",
+     "Ink-smudged, twitchy youth with slipping spectacles, coat pockets bulging with damp ballads, and a folding wooden press bolted to a handcart.",
+     "A harbour scandal lively enough to shift two hundred penny-sheets to the incoming cod fleet without getting his type-cases pitched overboard.",
+     "Prints passable counterfeit quarantine stamps in his garret after midnight, though he prices them so timidly he barely covers the red ink."
+    ],
+    [
+     "Vespera Hallow",
+     "Ship-chandler and storm-lantern maker",
+     "Composed, silver-templed matron whose bun is skewered with a brass compass needle, carrying the clean tang of turpentine and whale tallow.",
+     "To trace a missing crate of blown storm-glass globes that vanished between the customs yard and her shop on Fog-Bell Lane.",
+     "Maintains a concealed shrine to the Drowned Watch beneath her cellar flagstones, where anxious bosuns drop silver pins before crossing the shoals."
+    ],
+    [
+     "Nils 'Corkscrew' Bramble",
+     "Estuary ferryman and scull-boatman",
+     "Sun-leathered oarsman in mismatched woollen mittens, sporting a lopsided grin and a skiff patched with biscuit tins hammered over nail-holes.",
+     "A watertight cedar dory to replace his weeping tub before the harbour surveyor condemns it and ruins his crossing trade.",
+     "Knows a submerged gravel bar walkable at dead low spring tide and leads runaway debtors across it by night for triple fare."
+    ]
+   ],
+   "text": "Note: All twelve entries reflect the state of local alliances as observed during the mackerel season. Prices, grudges, and tavern seating arrangements are subject to sudden revision after any storm that brings wreck-timber ashore.",
+   "title": "Selected Residents, Traders, and Quiet Powers of Gullwrack",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "In Gullwrack, a surname tells you only which parish a person's grandfather fled; the by-name tells you whether to shake their hand or count your fingers afterward. Never use a local's nickname until they have poured you a second mug or sold you something slightly damp. Likewise, do not mistake a tavern chalk-slate for casual hospitality. Most merchants keep running credit with half the town, and settling someone else's three-shilling fish-and-porter score will buy you a friend far faster than flashing gold coin on the bar.",
+   "title": "A Word on Nicknames and Tallies",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Selected Field Profiles",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Most disagreements along the wharves end in shouted insults and a bruised shin, yet travellers do occasionally misjudge a tide-watcher's temper or wander through the wrong gate after curfew. The two profiles below offer quick table-ready numbers for representative locals if parley gives way to iron.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Kind: Human, seasoned coastal specialist",
+    "Armour Class: 12 (heavy oiled-canvas coat)",
+    "Hit Points: 28 (5d8 + 5)",
+    "Speed: 30 ft.",
+    "Attributes: Str 10 (+0), Dex 12 (+1), Con 13 (+1), Int 15 (+2), Wis 16 (+3), Cha 11 (+0)",
+    "Skills: Navigation +6, Weather-Lore +7, Perception +5, Local History +4",
+    "Attacks: Brass Bell-Mallet (+2 to hit, 1d6 bludgeoning); Iron Gaff-Hook (+2 to hit, 1d6 piercing, reach 5 ft.)",
+    "Spells (3/day total, Wis-based): Lull the Chop (calms a 30-foot patch of surf for ten minutes); Fog-Sight (sees clearly through mist and spray for one hour); Brass-Bell Ward (rings a warning chime whenever a vessel or creature crosses a chosen slipway)",
+    "Gear: Pocket barometer, tide tables, storm lantern, three wax-sealed signal flares"
+   ],
+   "rows": [],
+   "text": "Oona prefers dry irony to violence, retreating up the iron ladder of her bell-tower if cornered and sounding three rapid strokes to summon the pier watch.",
+   "title": "Oona Kettler, Tide-Bell Keeper",
+   "type": "record"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Kind: Human, veteran harbour guard",
+    "Armour Class: 15 (salt-pitted brigandine vest)",
+    "Hit Points: 39 (6d8 + 12)",
+    "Speed: 30 ft.",
+    "Attributes: Str 15 (+2), Dex 11 (+0), Con 14 (+2), Int 10 (+0), Wis 13 (+1), Cha 12 (+1)",
+    "Skills: Intimidation +5, Streetwise +4, Athletics +4, Perception +3",
+    "Attacks: Leaded Ash Cudgel (+4 to hit, 1d8 + 2 bludgeoning; target knocked prone on a failed Str save DC 12); Heavy Boathook (+4 to hit, 1d6 + 2 piercing, can pull target 5 ft.)",
+    "Traits: Quayside Footing (ignores slippery timber and slick cobbles); Harbour Whistle (calls two nearby watchmen in 1d4 rounds)",
+    "Gear: Copper-tipped cudgel, brass watch-whistle, iron manacles, tin box of cheap snuff"
+   ],
+   "rows": [],
+   "text": "Hector fights to bruise rather than kill, since dead sailors trigger awkward inquiries from the cliffside bailiffs and cut into his evening side-income.",
+   "title": "Hector Durn, Lower Quays Watch-Sergeant",
+   "type": "record"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Passing Faces Along the Wharves",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Herring-gutters on the north stage: fiercely loyal sisters who work by tallow-lamp before dawn and know every gossiping deckhand by the cut of his boots.",
+    "Rope-walk apprentices: barefoot lads sprinting backwards along the hemp-sheds, willing to carry a folded note across town for a copper farthing and a dried plum.",
+    "Tar-boys and caulking runners: soot-cheeked children hauling smoking iron pots between drydocks; step aside when they shout, for hot pitch respects neither velvet nor rank.",
+    "Ballast-heavers: quiet, thick-wristed labourers who spend long afternoons shovelling wet shingle into empty holds and never repeat what they overhear unless paid in rum."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A silver groat in Gullwrack buys four days of plain fish stew, two nights in a dry loft, or a single unquestioned ride across the estuary after the fog-bell stops ringing.",
+   "title": "",
+   "type": "footnote"
+  }
+ ]
+}

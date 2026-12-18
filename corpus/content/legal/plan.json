@@ -1,0 +1,723 @@
+{
+ "summary": "A personal PDF library for Dana Okafor, a fictional tenant who also runs a small alterations shop, Okafor Thread & Button. Dana rents Unit 4B at 218 Linnet Street, Brackenford, and the shop at Unit 3, 41 Corvel Street, Brackenford. Three disputes run through the six documents:\n\n1. **Apartment deposit:** what Dana is owed back on the apartment deposit.\n2. **Shop roof leak:** who has to fix the shop roof leak that soaked stock, and whether insurance pays.\n3. **Card payments:** why the card payment company is holding back part of the shop's money.\n\nThe four required features are:\n\n- **Replaced deposit clause:** Amendment No. 1 deletes and replaces the lease's deposit section (Section 5). The deposit drops from $2,400 to $1,800 and the return deadline from 30 to 21 days.\n- **Defined term:** The shop lease defines \"Structural Elements\" in clause 1.14 so that it leaves out the roof membrane. That changes the later repair clauses (9.1 and 9.2), which put the membrane on the tenant.\n- **Exclusion partly restored:** The insurance excludes roof leaks and seepage in Section IV 4(c). Endorsement LM-WB-04 puts back sudden storm-caused leaks only, with a $10,000 cap and a $1,000 deductible.\n- **Handbook against lease:** Handbook Rule 6.3 bans client visits to flats. Lease Section 14.2 allows up to 5 client visits a week by appointment.\n\nThere is also a quieter mismatch: the shop lease requires $50,000 of contents cover, but the policy declarations show only $40,000 at the shop.\n\nThere are 44 facts, and 10 of them can only be seen in figures.",
+ "docs": [
+  {
+   "id": "lease",
+   "title": "Residential Lease Agreement – Unit 4B, 218 Linnet Street",
+   "author": "Miriam Castell, Property Manager, Harrowgate Residential LLC",
+   "date": "2024-08-12",
+   "synopsis": "A standard residential lease on the landlord's own form, written in plain but firm landlord language with numbered sections, between Harrowgate Residential LLC and Dana Okafor for Unit 4B, 218 Linnet Street, Brackenford. It covers rent, the original deposit terms (later replaced), repairs, a home-occupation permission, and schedules with a floor plan and move-in photos.",
+   "sections": [
+    {
+     "title": "Sections 1–2: Parties, Premises and Term",
+     "brief": "Opening recitals naming Harrowgate Residential LLC (registered office 9 Quarry Row, Brackenford) as Landlord and Dana Okafor as Tenant. Describe the premises as Unit 4B, a one-bedroom flat on the fourth floor of 218 Linnet Street, Brackenford. Section 2 sets a fixed 12-month term from 1 September 2024 to 31 August 2025, which then rolls over month to month. Keep the voice formal and second-person-free ('the Tenant shall').",
+     "pages": 2,
+     "facts": [
+      "lease-parties",
+      "lease-term"
+     ]
+    },
+    {
+     "title": "Section 3: Rent and Charges",
+     "brief": "Section 3.1 sets the rent; give it in a small table with columns Item / Amount / Due. Rent is $1,350 per month, due on the 1st, paid by bank transfer to the Landlord's operating account. Mention that utilities other than water are the Tenant's. Refer forward to Section 5 for the deposit.",
+     "pages": 2,
+     "facts": [
+      "lease-rent"
+     ]
+    },
+    {
+     "title": "Section 5: Security Deposit",
+     "brief": "The ORIGINAL deposit clause, which Amendment No. 1 later deletes. Section 5.1: the Tenant pays a security deposit of $2,400 (two months' rent) on signing. Section 5.2: allowed deductions are unpaid rent and damage beyond fair wear and tear, judged against the Schedule C condition report. Section 5.3: the deposit, less deductions, is returned within 30 days after the Tenant leaves and hands back the keys. Nothing is said about which account holds the deposit or about itemized photos.",
+     "pages": 2,
+     "facts": [
+      "lease-deposit-amount",
+      "lease-deposit-return"
+     ]
+    },
+    {
+     "title": "Section 9: Repairs and Condition",
+     "brief": "Section 9.1: the Tenant reports repairs in writing through the Harrowgate tenant portal. Section 9.2: the Landlord fixes emergencies (no heat, flooding, gas) within 24 hours and non-urgent items within 14 days of a written request. Section 9.4: the Tenant must know where the water shutoff is and use it during leaks; refer to Schedule B. Include a reproduced move-in photo (Figure 9-1, from Schedule C). The 20 cm scratch must be visible ONLY in the photo and its marked circle, not described in the text, which should just say 'see Figure 9-1'.",
+     "pages": 3,
+     "facts": [
+      "lease-repair-request",
+      "lease-movein-scratch"
+     ]
+    },
+    {
+     "title": "Section 14: Use of Premises and Home Occupation",
+     "brief": "Section 14.1: the unit is for residential use. Section 14.2 allows a quiet home occupation. The Tenant may see business clients by appointment, up to 5 visits a week, between 9:00 and 19:00, with no signage and no stock deliveries by freight. Section 14.3 says the Tenant must also follow 'reasonable building rules', but that this Lease controls if they conflict. Do not mention the residents' association by name.",
+     "pages": 2,
+     "facts": [
+      "lease-home-occupation"
+     ]
+    },
+    {
+     "title": "Schedules B and C and Signatures",
+     "brief": "Schedule B is a floor plan drawing of Unit 4B with rooms labelled. The main water shutoff valve is marked by a blue triangle symbol in the hall cupboard beside the bathroom door. This location appears ONLY in the drawing and its legend; no prose states it. Schedule C is the move-in condition checklist, with tick-box rooms and short notes. End with signature blocks for Miriam Castell for the Landlord and Dana Okafor, dated 12 August 2024.",
+     "pages": 3,
+     "facts": [
+      "lease-shutoff-valve"
+     ]
+    },
+    {
+     "title": "Notices and Boilerplate",
+     "brief": "Short closing provisions. Notices go in writing to the addresses in Section 1. Also cover entire agreement, severability, and amendments only in writing signed by both parties, which sets up the later amendment document. Quoting section numbers is fine. This section has no searchable facts.",
+     "pages": 2,
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "lease-amendments",
+   "title": "Amendments No. 1 and No. 2 to Residential Lease – Unit 4B, 218 Linnet Street",
+   "author": "Pell & Arkwright LLP, counsel to Harrowgate Residential LLC",
+   "date": "2025-08-04",
+   "synopsis": "Two short amendments drafted by the landlord's solicitors in terse legal style, each citing the 12 August 2024 lease by section number. Amendment No. 1 (10 March 2025) deletes and replaces Section 5 on the deposit. Amendment No. 2 (4 August 2025) changes the rent in Section 3.1 and adds a parking clause with a map.",
+   "sections": [
+    {
+     "title": "Amendment No. 1 – Security Deposit (dated 10 March 2025)",
+     "brief": "Recitals cite the Lease dated 12 August 2024 between Harrowgate Residential LLC and Dana Okafor. Clause 1: 'Section 5 of the Lease is deleted in its entirety and replaced with the following.' New 5.1: the deposit is $1,800, and the Landlord refunds the $600 difference within 14 days. New 5.2: the deposit is held in a separate deposit account at Fenwick Mutual Savings, account ending 4471. New 5.3: the deposit is returned within 21 days of the Tenant leaving, with an itemized statement of any deductions and dated photographs. Clause 2: all other terms are unchanged. Signed by both parties.",
+     "pages": 2,
+     "facts": [
+      "amend-deposit-amount",
+      "amend-deposit-return",
+      "amend-deposit-account"
+     ]
+    },
+    {
+     "title": "Amendment No. 2 – Rent and Parking (dated 4 August 2025)",
+     "brief": "Clause 1 amends Section 3.1: from 1 September 2025 monthly rent is $1,410. Clause 2 adds a new Section 22 (Parking). The Tenant gets one assigned space, shown on Exhibit P, for $0 extra. Exhibit P is a car-park map that shows the space number (P-17, in the rear row by the bin enclosure) ONLY in the drawing. The text says only 'the space shaded on Exhibit P'. Signed by both parties.",
+     "pages": 2,
+     "facts": [
+      "amend-rent-increase",
+      "amend-parking-space"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shop-lease",
+   "title": "Commercial Lease – Unit 3, 41 Corvel Street",
+   "author": "Tobias Wren, Leasing Agent, Corvel Street Commercial Partners LP",
+   "date": "2024-02-15",
+   "synopsis": "A dense commercial lease in landlord-friendly style, with articles and capitalised defined terms. Corvel Street Commercial Partners LP lets Unit 3, 41 Corvel Street, Brackenford to Dana Okafor trading as Okafor Thread & Button. The key trap is that the definition of 'Structural Elements' (1.14) excludes the roof membrane, which shifts roof repairs onto the tenant under Article 9.",
+   "sections": [
+    {
+     "title": "Basic Terms Summary",
+     "brief": "A one-table summary sheet. Landlord: Corvel Street Commercial Partners LP. Tenant: Dana Okafor t/a Okafor Thread & Button. Premises: Unit 3, 41 Corvel Street, Brackenford, about 78 m². Term: 5 years from 1 March 2024. Base Rent: $2,150 per month. Permitted use: tailoring, alterations and sale of sewing notions. Add a note that the articles control over the summary.",
+     "pages": 2,
+     "facts": [
+      "shop-basic-rent"
+     ]
+    },
+    {
+     "title": "Article 1: Definitions",
+     "brief": "About twenty alphabetical definitions, among them 'Business Day', 'Common Areas', 'Premises' and 'Roof Covering'. Clause 1.14 defines 'Structural Elements' as foundations, load-bearing walls, floor slabs and roof framing and joists. It expressly EXCLUDES the Roof Covering: membrane, flashing, gutters and downpipes above the Premises. Clause 1.15 defines 'Roof Covering'. Use dry, dense drafting.",
+     "pages": 3,
+     "facts": [
+      "shop-def-structural"
+     ]
+    },
+    {
+     "title": "Articles 4–6: Rent, Additional Rent and Common Area Charges",
+     "brief": "Article 4 covers payment of Base Rent. Article 6 covers common area maintenance (CAM) charges, with a table of Tenant's Proportionate Share. Unit 3's share is 11.5% of building CAM costs, billed quarterly and reconciled each year. Cross-reference the Basic Terms Summary.",
+     "pages": 3,
+     "facts": [
+      "shop-cam-share"
+     ]
+    },
+    {
+     "title": "Article 9: Repairs and Maintenance",
+     "brief": "Clause 9.1: the Landlord repairs Structural Elements (as defined in 1.14) at its own cost. Clause 9.2: the Tenant keeps everything else in repair, including the Roof Covering above the Premises, so the roof membrane is the Tenant's job even though 'roof' work sounds like the Landlord's. Clause 9.3: the Tenant must have the roof inspected twice a year. Clause 9.4: the Landlord starts Structural Element repairs within 10 Business Days of written notice. Write it so a lay reader could easily misread 9.1.",
+     "pages": 4,
+     "facts": [
+      "shop-roof-responsibility",
+      "shop-repair-start"
+     ]
+    },
+    {
+     "title": "Article 12: Insurance and Indemnity",
+     "brief": "Clause 12.1: the Tenant must carry contents and stock insurance of at least $50,000 and public liability of $1,000,000. Clause 12.2: Corvel Street Commercial Partners LP must be named as additional insured. Clause 12.3: the Tenant sends certificates every year. Clause 12.5: the Tenant indemnifies the Landlord for damage caused by failing to maintain anything under 9.2.",
+     "pages": 3,
+     "facts": [
+      "shop-insurance-required"
+     ]
+    },
+    {
+     "title": "Article 18: Default and Remedies",
+     "brief": "Clause 18.1: the Tenant has 15 days after written notice to cure a monetary default and 30 days to cure a non-monetary default, such as a repair failure under 9.2. Clause 18.3: the Landlord may do the repair itself and charge the cost plus 10% as Additional Rent. Cross-reference Article 9.",
+     "pages": 3,
+     "facts": [
+      "shop-cure-period"
+     ]
+    },
+    {
+     "title": "Exhibit B: Roof Plan",
+     "brief": "A roof plan drawing of the whole building, with the roof area above Unit 3 hatched and labelled 'Zone R-3' and roof drain 'D-2' marked at its north-east corner. These labels appear ONLY in the drawing. The only caption is 'Exhibit B – Roof Plan (not to scale)'.",
+     "pages": 2,
+     "facts": [
+      "shop-roof-zone"
+     ]
+    },
+    {
+     "title": "Exhibit D: Signage, and Execution Page",
+     "brief": "Exhibit D is a shopfront elevation drawing. The fascia sign box is dimensioned at 2.4 m wide by 0.6 m high, and those dimensions appear ONLY on the drawing. Then the execution page: signed by Tobias Wren for the Landlord and Dana Okafor, dated 15 February 2024.",
+     "pages": 2,
+     "facts": [
+      "shop-sign-size"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "insurance",
+   "title": "Larkspur Mutual Renter's and Contents Policy – Policy LMR-3308-2215 with Endorsements",
+   "author": "Larkspur Mutual Insurance Company, Personal Lines Underwriting",
+   "date": "2025-03-20",
+   "synopsis": "A plain-language insurer policy ('we' and 'you') covering Dana Okafor's belongings at the flat and her business property at the shop. It has declarations, definitions, a water exclusion, claim conditions with a flowchart, Endorsement LM-WB-04, which partly restores water cover, and an illustrated coverage guide.",
+   "sections": [
+    {
+     "title": "Declarations Page",
+     "brief": "A form-style declarations page with labelled boxes. Policy number LMR-3308-2215. Named insured Dana Okafor. Policy period 1 April 2025 to 1 April 2026. Location 1: 218 Linnet Street, Unit 4B, personal contents limit $30,000. Location 2: 41 Corvel Street, Unit 3, business property limit $40,000. Standard deductible $500. Endorsements attached: LM-WB-04.",
+     "pages": 2,
+     "facts": [
+      "ins-declarations"
+     ]
+    },
+    {
+     "title": "Section I: Definitions",
+     "brief": "Definitions in bold, explained in friendly language. Definition 7: 'Sudden and accidental' means damage that starts abruptly and is discovered within 72 hours of starting. Damage that builds up over weeks is not sudden. Note that this definition controls the endorsement.",
+     "pages": 2,
+     "facts": [
+      "ins-def-sudden"
+     ]
+    },
+    {
+     "title": "Section II: Coverage A – Personal Property",
+     "brief": "Describe the named perils (fire, theft, burst pipes and so on). Special limit: business property kept at Location 1, the flat, is covered only up to $2,500. Business property at Location 2 is covered up to the declared limit. Write it with 'you' and 'we'.",
+     "pages": 3,
+     "facts": [
+      "ins-home-business-limit"
+     ]
+    },
+    {
+     "title": "Section IV: Exclusions",
+     "brief": "A list of exclusions. Paragraph 4(c) is the water exclusion. It covers water from continuous or repeated seepage, leaks through roofs, gutters or flashing, and rain entering through any opening, whatever the cause. Add a boxed note: 'Some exclusions may be changed by endorsement – check your Declarations.'",
+     "pages": 3,
+     "facts": [
+      "ins-water-exclusion"
+     ]
+    },
+    {
+     "title": "Section V: Conditions and Making a Claim",
+     "brief": "Text: notify us within 30 days of discovering the loss, and send a signed proof of loss within 60 days. Then a flowchart, Figure V-1, with the steps: Report, then Protect property, then Photograph, then Adjuster visit, then Settlement. The rule that damaged items must be kept until the adjuster has inspected them appears ONLY in a flowchart box ('Do NOT throw away damaged items until adjuster visit') and not in the prose.",
+     "pages": 3,
+     "facts": [
+      "ins-claim-notice",
+      "ins-claims-flowchart"
+     ]
+    },
+    {
+     "title": "Endorsement LM-WB-04: Sudden Water Escape and Storm Roof Leak",
+     "brief": "Endorsement LM-WB-04 amends Section IV, paragraph 4(c), at both locations. Cover is restored for sudden and accidental (Definition 7) escape of water, and for rain entering through a roof that a windstorm or hail has first damaged. Sublimit $10,000 per occurrence, separate deductible $1,000. Continuous seepage and leaks from wear, rot or lack of maintenance stay excluded. Write it in formal endorsement style with an 'All other terms unchanged' line.",
+     "pages": 3,
+     "facts": [
+      "ins-endorse-water"
+     ]
+    },
+    {
+     "title": "Illustrated Guide: Is My Water Damage Covered?",
+     "brief": "A two-page cutaway drawing of a building with numbered scenes and tick or cross icons. The verdicts appear ONLY in the figure. A burst pipe under the sink gets a green tick. Rain through a window left open gets a red cross. A roof leak after a hailstorm gets an amber tick labelled 'with LM-WB-04'. A slow drip from a worn roof seam gets a red cross. Only a short intro sentence goes in the text.",
+     "pages": 2,
+     "facts": [
+      "ins-illustration"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "terms",
+   "title": "Tallypay Merchant Terms of Service, Version 4.2",
+   "author": "Tallypay Inc. Legal Team",
+   "date": "2025-06-01",
+   "synopsis": "Terms from a payment processor for small merchants, written in a breezy startup style ('Here's the deal') but legally binding. They cover fees, payouts, reserves and holds, chargebacks, and arbitration. This document explains why Tallypay can hold back part of the shop's card sales.",
+   "sections": [
+    {
+     "title": "1. Welcome and Key Definitions",
+     "brief": "A friendly intro, then the definitions. 'Reserve' means funds Tallypay keeps from your payouts. It can be up to 25% of your last 90 days of processed volume and can be held for up to 120 days after your account closes, if Tallypay sees elevated risk such as a refund spike. Also define 'Payout' and 'Business Day'.",
+     "pages": 2,
+     "facts": [
+      "terms-def-reserve"
+     ]
+    },
+    {
+     "title": "2. Fees",
+     "brief": "A fee table. Card-present (tap or chip): 2.7% + $0.25. Keyed-in or online: 3.4% + $0.30. Instant payout: 1.5% of amount. Add a line that fees can change on 30 days' notice.",
+     "pages": 2,
+     "facts": [
+      "terms-fees"
+     ]
+    },
+    {
+     "title": "3. Payouts and Reserves",
+     "brief": "Text explains that payouts reach your bank and that a Reserve (see Section 1) can apply. Figure 3-1 is a timeline graphic. The specific timings appear ONLY in the figure: standard payout 2 Business Days after the sale (T+2), and a Reserve released in three equal parts at days 30, 60 and 90 after it is imposed.",
+     "pages": 3,
+     "facts": [
+      "terms-payout-timeline"
+     ]
+    },
+    {
+     "title": "4. Disputes and Chargebacks",
+     "brief": "When a customer disputes a charge, Tallypay deducts the amount plus a $15 chargeback fee. You have 7 days to upload evidence through the dashboard. List tips for evidence.",
+     "pages": 2,
+     "facts": [
+      "terms-chargeback-fee"
+     ]
+    },
+    {
+     "title": "5. Account Holds and Termination",
+     "brief": "Tallypay may pause payouts. It will email you within 2 Business Days of a hold, with a reason code such as R-04 (refund rate) or R-07 (identity check). Cover how to appeal, and termination by either side.",
+     "pages": 2,
+     "facts": [
+      "terms-hold-notice"
+     ]
+    },
+    {
+     "title": "6. Governing Law, Arbitration and Contact",
+     "brief": "Disputes go to binding individual arbitration. You can opt out by writing within 30 days of accepting these Terms, to Tallypay Inc., Attn: Arbitration Opt-Out, 500 Ferrous Avenue, Suite 12, Kestrel Bay. A short section.",
+     "pages": 1,
+     "facts": [
+      "terms-arbitration"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "handbook",
+   "title": "Living at Linnet Street: Residents' Association Handbook, 2025 Edition",
+   "author": "Hollis Abernethy, Secretary, Linnet Street Residents' Association",
+   "date": "2025-01-15",
+   "synopsis": "A warm, chatty neighbourly guide from the volunteer committee covering noise, business activity, bins, parking, balconies, dues and complaints. It claims its rules bind all residents whatever their individual tenancy, and its Rule 6.3 directly conflicts with the lease's home-occupation clause.",
+   "sections": [
+    {
+     "title": "Welcome from the Committee",
+     "brief": "A friendly letter from Hollis Abernethy introducing the association and the handbook. It states that 'these rules apply to every resident regardless of the terms of individual tenancy agreements', with Harrowgate Residential's endorsement mentioned loosely. No searchable facts.",
+     "pages": 1,
+     "facts": []
+    },
+    {
+     "title": "Quiet Hours and Noise",
+     "brief": "Quiet hours are 22:00–07:00 Sunday to Thursday and 23:00–08:00 on Friday and Saturday nights. Add tips on rugs and on washing-machine timing.",
+     "pages": 2,
+     "facts": [
+      "hb-quiet-hours"
+     ]
+    },
+    {
+     "title": "Using Your Home: Rule 6",
+     "brief": "Rule 6.1 allows working from home. Rule 6.3 says no resident may receive customers, clients or business visitors at their unit, because of building security and the buzzer system. Explain the reason in a kindly tone. This directly contradicts lease Section 14.2, but the handbook does not mention the lease.",
+     "pages": 2,
+     "facts": [
+      "hb-no-business-visitors"
+     ]
+    },
+    {
+     "title": "Bins, Recycling and Bulky Waste",
+     "brief": "General guidance on sorting waste. A courtyard map, Figure 4, shows the bin store behind 'Gate C'. The collection day ('Thursday before 07:00') is printed ONLY on the map's callout. Bulky waste is collected by arrangement.",
+     "pages": 2,
+     "facts": [
+      "hb-bin-map"
+     ]
+    },
+    {
+     "title": "Parking, Visitors and Bicycles",
+     "brief": "General courtesy text and the bike-room code process. A site sketch, Figure 5, shows four visitor bays labelled V1–V4 beside the front entrance, with a 3-hour limit marked on a sign icon. All of this appears ONLY in the sketch.",
+     "pages": 2,
+     "facts": [
+      "hb-visitor-parking"
+     ]
+    },
+    {
+     "title": "Balconies and Common Areas",
+     "brief": "No storage of boxes, furniture or goods on balconies. No laundry visible above the railing. No barbecues. Keep corridors clear.",
+     "pages": 2,
+     "facts": [
+      "hb-balcony"
+     ]
+    },
+    {
+     "title": "Dues, Complaints and Mediation",
+     "brief": "Voluntary dues of $15 a month. Complaints go in writing to the Secretary. The committee offers free volunteer mediation within 21 days of a written complaint. Give committee office hours as Tuesdays 18:00–20:00 in the community room.",
+     "pages": 3,
+     "facts": [
+      "hb-mediation"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "lease-parties",
+   "doc": "lease",
+   "statement": "Landlord is Harrowgate Residential LLC (9 Quarry Row, Brackenford); tenant is Dana Okafor; premises are Unit 4B, 218 Linnet Street, Brackenford.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "lease-term",
+   "doc": "lease",
+   "statement": "Fixed term of 12 months from 1 September 2024 to 31 August 2025, then month to month.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "lease-rent",
+   "doc": "lease",
+   "statement": "Section 3.1: monthly rent is $1,350, due on the 1st.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "lease-deposit-amount",
+   "doc": "lease",
+   "statement": "Original Section 5.1: security deposit of $2,400 (two months' rent).",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "lease-deposit-return",
+   "doc": "lease",
+   "statement": "Original Section 5.3: deposit returned within 30 days after move-out and key return.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "lease-repair-request",
+   "doc": "lease",
+   "statement": "Section 9: repair requests go in writing via the tenant portal; the landlord fixes emergencies within 24 hours and non-urgent items within 14 days.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "lease-movein-scratch",
+   "doc": "lease",
+   "statement": "Move-in photo Figure 9-1 shows a circled 20 cm scratch on the kitchen counter that was already there at move-in.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "lease-home-occupation",
+   "doc": "lease",
+   "statement": "Section 14.2: the tenant may see business clients by appointment, up to 5 visits a week, 9:00–19:00, with no signage; Section 14.3 says the lease controls over building rules.",
+   "where": "text",
+   "conflicts_with": [
+    "hb-no-business-visitors"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "lease-shutoff-valve",
+   "doc": "lease",
+   "statement": "Schedule B floor plan marks the main water shutoff valve (blue triangle) in the hall cupboard beside the bathroom door.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "amend-deposit-amount",
+   "doc": "lease-amendments",
+   "statement": "Amendment No. 1 (10 March 2025) replaces Section 5: the deposit is now $1,800, and the $600 difference is refunded within 14 days.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": [
+    "lease-deposit-amount"
+   ]
+  },
+  {
+   "id": "amend-deposit-return",
+   "doc": "lease-amendments",
+   "statement": "New Section 5.3: deposit returned within 21 days of move-out, with an itemized statement and dated photographs.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": [
+    "lease-deposit-return"
+   ]
+  },
+  {
+   "id": "amend-deposit-account",
+   "doc": "lease-amendments",
+   "statement": "New Section 5.2: the deposit is held in a separate account at Fenwick Mutual Savings, account ending 4471.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "amend-rent-increase",
+   "doc": "lease-amendments",
+   "statement": "Amendment No. 2 amends Section 3.1: rent is $1,410 per month from 1 September 2025.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": [
+    "lease-rent"
+   ]
+  },
+  {
+   "id": "amend-parking-space",
+   "doc": "lease-amendments",
+   "statement": "Exhibit P map shades assigned parking space P-17 in the rear row beside the bin enclosure.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "shop-basic-rent",
+   "doc": "shop-lease",
+   "statement": "Shop base rent is $2,150 per month for a 5-year term from 1 March 2024, for Unit 3, 41 Corvel Street (about 78 m²).",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "shop-def-structural",
+   "doc": "shop-lease",
+   "statement": "Clause 1.14 defines 'Structural Elements' as foundations, load-bearing walls, floor slabs and roof framing, expressly excluding the Roof Covering (membrane, flashing, gutters, downpipes).",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "shop-cam-share",
+   "doc": "shop-lease",
+   "statement": "Article 6: the tenant's proportionate share of common area costs is 11.5%, billed quarterly.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "shop-roof-responsibility",
+   "doc": "shop-lease",
+   "statement": "Clauses 9.1 and 9.2, read with definition 1.14: the landlord repairs only Structural Elements, so the tenant must repair the roof membrane above the shop, and 9.3 requires roof inspections twice a year.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "shop-repair-start",
+   "doc": "shop-lease",
+   "statement": "Clause 9.4: the landlord must start Structural Element repairs within 10 Business Days of written notice.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "shop-insurance-required",
+   "doc": "shop-lease",
+   "statement": "Clause 12.1: the tenant must carry at least $50,000 contents and stock insurance and $1,000,000 public liability, with the landlord named as additional insured.",
+   "where": "text",
+   "conflicts_with": [
+    "ins-declarations"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "shop-cure-period",
+   "doc": "shop-lease",
+   "statement": "Clause 18.1: 15 days to cure a monetary default and 30 days for a non-monetary one; under 18.3 the landlord may do the repair and charge cost plus 10%.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "shop-roof-zone",
+   "doc": "shop-lease",
+   "statement": "Exhibit B roof plan hatches the roof above Unit 3 as 'Zone R-3' with roof drain 'D-2' at its north-east corner.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "shop-sign-size",
+   "doc": "shop-lease",
+   "statement": "Exhibit D elevation dimensions the fascia sign at 2.4 m wide by 0.6 m high.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ins-declarations",
+   "doc": "insurance",
+   "statement": "Policy LMR-3308-2215, 1 April 2025 to 1 April 2026: $30,000 contents at the flat, $40,000 business property at the shop, $500 deductible.",
+   "where": "form",
+   "conflicts_with": [
+    "shop-insurance-required"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "ins-def-sudden",
+   "doc": "insurance",
+   "statement": "Definition 7: 'sudden and accidental' means damage that starts abruptly and is discovered within 72 hours of starting.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ins-home-business-limit",
+   "doc": "insurance",
+   "statement": "Business property kept at the flat (Location 1) is covered only up to $2,500.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ins-water-exclusion",
+   "doc": "insurance",
+   "statement": "Section IV 4(c) excludes continuous seepage, leaks through roofs, gutters or flashing, and rain entering through any opening.",
+   "where": "text",
+   "conflicts_with": [
+    "ins-endorse-water"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "ins-claim-notice",
+   "doc": "insurance",
+   "statement": "Report a loss within 30 days of discovering it and send a signed proof of loss within 60 days.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ins-claims-flowchart",
+   "doc": "insurance",
+   "statement": "Figure V-1 flowchart: do NOT throw away damaged items until the adjuster has visited.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "ins-endorse-water",
+   "doc": "insurance",
+   "statement": "Endorsement LM-WB-04 partly restores cover excluded by 4(c): sudden and accidental water escape, and rain through a roof first damaged by windstorm or hail. $10,000 sublimit, $1,000 deductible; seepage and wear-related leaks stay excluded.",
+   "where": "text",
+   "conflicts_with": [
+    "ins-water-exclusion"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "ins-illustration",
+   "doc": "insurance",
+   "statement": "Illustrated guide: burst pipe covered; rain through an open window not covered; roof leak after hail covered with LM-WB-04; slow drip from a worn roof seam not covered.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "terms-def-reserve",
+   "doc": "terms",
+   "statement": "A 'Reserve' can be up to 25% of the last 90 days of processed volume and held up to 120 days after the account closes.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "terms-fees",
+   "doc": "terms",
+   "statement": "Fees: card-present 2.7% + $0.25; keyed or online 3.4% + $0.30; instant payout 1.5%.",
+   "where": "table",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "terms-payout-timeline",
+   "doc": "terms",
+   "statement": "Figure 3-1: standard payouts arrive T+2 Business Days, and a Reserve is released in three equal parts at days 30, 60 and 90.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "terms-chargeback-fee",
+   "doc": "terms",
+   "statement": "Each chargeback costs $15 plus the disputed amount; evidence must be uploaded within 7 days.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "terms-hold-notice",
+   "doc": "terms",
+   "statement": "Tallypay emails notice of a payout hold within 2 Business Days with a reason code, such as R-04 (refund rate) or R-07 (identity check).",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "terms-arbitration",
+   "doc": "terms",
+   "statement": "Arbitration opt-out by letter within 30 days to Tallypay Inc., Attn: Arbitration Opt-Out, 500 Ferrous Avenue, Suite 12, Kestrel Bay.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "hb-quiet-hours",
+   "doc": "handbook",
+   "statement": "Quiet hours are 22:00–07:00 Sunday to Thursday and 23:00–08:00 on Friday and Saturday nights.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "hb-no-business-visitors",
+   "doc": "handbook",
+   "statement": "Rule 6.3: no resident may receive customers, clients or business visitors at their unit.",
+   "where": "text",
+   "conflicts_with": [
+    "lease-home-occupation"
+   ],
+   "replaces": []
+  },
+  {
+   "id": "hb-bin-map",
+   "doc": "handbook",
+   "statement": "Figure 4 map: the bin store is behind Gate C in the courtyard, collected Thursday before 07:00.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "hb-visitor-parking",
+   "doc": "handbook",
+   "statement": "Figure 5 sketch: visitor bays V1–V4 beside the front entrance, 3-hour limit.",
+   "where": "figure",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "hb-balcony",
+   "doc": "handbook",
+   "statement": "No storage of boxes, furniture or goods on balconies; no laundry visible above the railing; no barbecues.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  },
+  {
+   "id": "hb-mediation",
+   "doc": "handbook",
+   "statement": "Written complaints go to the Secretary; free volunteer mediation is offered within 21 days; committee office hours are Tuesdays 18:00–20:00 in the community room.",
+   "where": "text",
+   "conflicts_with": [],
+   "replaces": []
+  }
+ ]
+}

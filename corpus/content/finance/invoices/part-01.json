@@ -1,0 +1,569 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Cover Sheet and Index",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Hollin Ridge Joinery Ltd — Accounts Office Bundle: Supplier Invoices 2024. Compiled on 10 January 2025 by Denise Fairbairn, Accounts Assistant, at Unit 4, Hollin Ridge Mill, Todmorden Road, Hebden Bridge, West Yorkshire, HX7 8QR (Company Reg. No. 08419263; VAT Reg. No. GB 214 7831 09). Bundle Reference: HRJ/ACC/2024/SUP-01. Financial Year: 1 January 2024 to 31 December 2024.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "This bundle brings together scanned copies of the principal trade supplier invoices received during the 2024 calendar year for our four core material and plant accounts: Brannock Hardwoods Ltd, Fenwright Fixings Ltd, Tallis Glue & Finishes Ltd, and Ostler Plant Hire Ltd. Source sheets were pulled from the accounts office purchase-ledger lever-arch binders and fed through the Canon multifunction scanner at 300 dpi in full colour so that supplier letterheads, delivery dockets, and office annotations remain legible for the year-end review with our external accountants. Credit memos, petty-cash trade counter slips, and utility bills are archived separately in Binder B (HRJ/ACC/2024/MISC-02). Within each supplier divider, invoices are arranged in chronological order by date of issue. Monetary values are intentionally excluded from this index; please refer to the individual supplier sheets for all pricing, VAT, and settlement figures.",
+   "title": "Accounts Office Filing & Scanning Notes",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Supplier / Section",
+     "Invoice / Document No.",
+     "Trade Category",
+     "Page"
+    ],
+    [
+     "Cover sheet and index",
+     "HRJ/ACC/2024/SUP-01",
+     "Office index",
+     "1"
+    ],
+    [
+     "Brannock Hardwoods Ltd",
+     "INV-7405",
+     "Hardwood timber",
+     "2"
+    ],
+    [
+     "Brannock Hardwoods Ltd",
+     "INV-7712",
+     "Hardwood timber",
+     "3"
+    ],
+    [
+     "Brannock Hardwoods Ltd",
+     "INV-7940",
+     "Hardwood timber",
+     "4"
+    ],
+    [
+     "Brannock Hardwoods Ltd",
+     "INV-8188",
+     "Hardwood timber",
+     "5"
+    ],
+    [
+     "Fenwright Fixings Ltd",
+     "FF-2024-0311",
+     "Fixings & ironmongery",
+     "6"
+    ],
+    [
+     "Fenwright Fixings Ltd",
+     "FF-2024-0684",
+     "Fixings & ironmongery",
+     "7"
+    ],
+    [
+     "Fenwright Fixings Ltd",
+     "FF-2024-1042",
+     "Fixings & ironmongery",
+     "8"
+    ],
+    [
+     "Tallis Glue & Finishes Ltd",
+     "TGF-4409",
+     "Adhesives & finishes",
+     "9"
+    ],
+    [
+     "Tallis Glue & Finishes Ltd",
+     "TGF-4782",
+     "Adhesives & finishes",
+     "10"
+    ],
+    [
+     "Tallis Glue & Finishes Ltd",
+     "TGF-5116",
+     "Adhesives & finishes",
+     "11"
+    ],
+    [
+     "Ostler Plant Hire Ltd",
+     "OPH-11904",
+     "Plant & forklift hire",
+     "12"
+    ],
+    [
+     "Ostler Plant Hire Ltd",
+     "OPH-12371",
+     "Plant & forklift hire",
+     "13"
+    ],
+    [
+     "Accounts Office",
+     "Reconciliation note",
+     "Year-end ledger note",
+     "14"
+    ]
+   ],
+   "text": "All twelve supplier invoices listed above correspond to signed goods-received notes held in the workshop office. Originals remain filed in the grey four-drawer cabinet behind reception under \"2024 Trade Creditors\".",
+   "title": "Index of Scanned Supplier Invoices (FY 2024)",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Prepared and checked for completeness by Denise Fairbairn, Accounts Assistant, on 10 January 2025 (accounts@hollinridgejoinery.co.uk). Queries concerning timber specifications, site deliveries, or purchase-order approvals should be directed to Gareth Aldridge, Workshop Manager. Queries regarding bank remittances or purchase-ledger postings should be referred to the accounts desk on extension 204.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Brannock Hardwoods Invoices",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Brannock Hardwoods Ltd — Tax Invoice INV-7405",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "BRANNOCK HARDWOODS LTD — Timber Importers, Hardwood Merchants & Kiln Dryers. Wharf Sawmills, Canal Basin Road, Selby, North Yorkshire, YO8 4LP. Telephone: 01757 440 218 | Sales Desk: sales@brannockhardwoods.co.uk | Accounts: ledger@brannockhardwoods.co.uk. Company Registration No. 04192854 | VAT Registration No. GB 763 4109 22 | FSC Chain-of-Custody Certificate No. BH-COC-004819.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Supplier = Brannock Hardwoods Ltd",
+    "Invoice Number = INV-7405",
+    "Invoice Date = 14 February 2024",
+    "Customer Account = HRJ-019",
+    "Customer = Hollin Ridge Joinery Ltd, Unit 4, Hollin Ridge Mill, Todmorden Road, Hebden Bridge, HX7 8QR",
+    "Delivery Site = Hollin Ridge Mill Timber Yard, Bay 2 Dry Store",
+    "Customer Purchase Order = HRJ-2024-0112",
+    "Delivery Note Reference = BH-DN-6142",
+    "Dispatch Date = 12 February 2024",
+    "Job / Bench Reference = Calderbridge Library Panelling",
+    "Payment Terms = 30 days net from invoice date",
+    "Settlement Due Date = 15 March 2024",
+    "Invoice Total (including VAT at 20%) = £10,464.00"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "Brannock Hardwoods Ltd — Tax Invoice Form (INV-7405)",
+   "type": "form"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Stock Code",
+     "Description of Timber & Services",
+     "Quantity",
+     "Unit Price (£)",
+     "Net Amount (£)"
+    ],
+    [
+     "BH-BCH-32",
+     "Kiln-dried steamed European beech boards, 32 mm x 175 mm, square-edged, prime joinery grade",
+     "4.50 m3",
+     "920.00",
+     "4,140.00"
+    ],
+    [
+     "BH-WAL-25",
+     "American black walnut boards, 25 mm x 150 mm, FAS grade, kiln-dried to 9–11% MC",
+     "1.20 m3",
+     "2,850.00",
+     "3,420.00"
+    ],
+    [
+     "BH-OAK-BAT",
+     "Kiln-dried European oak moulding battens, 25 mm x 50 mm, random lengths 2.4 m–3.0 m",
+     "180 lengths",
+     "4.50",
+     "810.00"
+    ],
+    [
+     "BH-DEL-STD",
+     "Flatbed timber haulage and HIAB crane offload to Hebden Bridge yard",
+     "1 load",
+     "350.00",
+     "350.00"
+    ],
+    [
+     "—",
+     "Net Subtotal",
+     "—",
+     "—",
+     "8,720.00"
+    ],
+    [
+     "—",
+     "VAT at 20%",
+     "—",
+     "—",
+     "1,744.00"
+    ]
+   ],
+   "text": "FSC Mix 70% certified applies to stock codes BH-BCH-32 and BH-OAK-BAT; FSC 100% applies to BH-WAL-25. All board measurements taken at full sawn nominal thickness prior to customer planing.",
+   "title": "Schedule of Goods and Charges — INV-7405",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Kiln & Yard Notes: Steamed beech drawn from Kiln Batch KD-24-019 (tested 10.2% moisture content prior to sheeting); black walnut drawn from Kiln Batch KD-24-022 (9.6% MC). Dispatched on Brannock vehicle YK69 HVD, driver T. Kelshaw; signed off at Hollin Ridge Mill by G. Aldridge with bearer sticks retained on vehicle. Terms & Remittance: Please quote invoice number INV-7405 on all BACS transfers to Northern Counties Commercial Bank, Sort Code 40-31-18, Account No. 61482093, Account Name: Brannock Hardwoods Ltd. Claims for shortage, transit wetting, or grading discrepancy must be notified in writing within seven days of delivery. Legal title to all timber remains vested in Brannock Hardwoods Ltd until cleared payment is received in full.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Brannock Hardwoods Ltd — Tax Invoice INV-7712",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "BRANNOCK HARDWOODS LTD — Timber Importers, Hardwood Merchants & Kiln Dryers. Wharf Sawmills, Canal Basin Road, Selby, North Yorkshire, YO8 4LP. Telephone: 01757 440 218 | Sales Desk: sales@brannockhardwoods.co.uk | Accounts: ledger@brannockhardwoods.co.uk. Company Registration No. 04192854 | VAT Registration No. GB 763 4109 22 | FSC Chain-of-Custody Certificate No. BH-COC-004819.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "invoice-brannock-total"
+   ],
+   "items": [
+    "Supplier = Brannock Hardwoods Ltd",
+    "Invoice Number = INV-7712",
+    "Invoice Date = 28 May 2024",
+    "Customer Account = HRJ-019",
+    "Customer = Hollin Ridge Joinery Ltd, Unit 4, Hollin Ridge Mill, Todmorden Road, Hebden Bridge, HX7 8QR",
+    "Delivery Site = Hollin Ridge Mill Timber Yard, Main Racking Shed",
+    "Customer Purchase Order = HRJ-2024-0418",
+    "Delivery Note Reference = BH-DN-6609",
+    "Dispatch Date = 24 May 2024",
+    "Job / Bench Reference = Ilkley Vicarage Staircase & Doors",
+    "Payment Terms = 30 days net from invoice date",
+    "Settlement Due Date = 27 June 2024",
+    "Total Payable (including VAT at 20%) = £14,388.00"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "Brannock Hardwoods Ltd — Tax Invoice Form (INV-7712)",
+   "type": "form"
+  },
+  {
+   "facts": [
+    "invoice-brannock-lines"
+   ],
+   "items": [],
+   "rows": [
+    [
+     "Stock Code",
+     "Description of Timber & Services",
+     "Quantity",
+     "Unit Price (£)",
+     "Net Amount (£)"
+    ],
+    [
+     "BH-OAK-50",
+     "Kiln-dried European oak boards, 50 mm x 200 mm, square-edged, prime joinery grade",
+     "6.40 m3",
+     "1,500.00",
+     "9,600.00"
+    ],
+    [
+     "BH-ASH-38",
+     "Kiln-dried white ash boards, 38 mm x 150 mm, square-edged, light colour selection",
+     "2.00 m3",
+     "1,000.00",
+     "2,000.00"
+    ],
+    [
+     "BH-DEL-LRG",
+     "Delivery — articulated flatbed haulage and HIAB crane offload to Hebden Bridge yard",
+     "1 load",
+     "390.00",
+     "390.00"
+    ],
+    [
+     "—",
+     "Net Subtotal",
+     "—",
+     "—",
+     "11,990.00"
+    ],
+    [
+     "—",
+     "VAT at 20%",
+     "—",
+     "—",
+     "2,398.00"
+    ]
+   ],
+   "text": "FSC Mix 70% certified applies to stock codes BH-OAK-50 and BH-ASH-38. Packs strapped on two 100 mm x 100 mm bearers with waterproof polythene top covers for yard offloading.",
+   "title": "Schedule of Goods and Charges — INV-7712",
+   "type": "table"
+  },
+  {
+   "facts": [
+    "invoice-brannock-stamp"
+   ],
+   "items": [
+    "PAID 18/06/24",
+    "DF"
+   ],
+   "rows": [],
+   "text": "Close-up scanned image of a slightly tilted red-ink rubber stamp impression stamped across the lower right white margin of the scanned Brannock Hardwoods invoice sheet. The stamp features a crisp double-ruled rectangular border in slightly uneven crimson stamp-pad ink, with bold uppercase sans-serif block lettering across the upper half reading \"PAID 18/06/24\" (the date digits showing the slightly heavier inking of an adjustable rotating rubber date-band stamp). Immediately beneath the date in the lower right corner inside the red rectangular frame, the handwritten initials \"DF\" are neatly penned in fine blue ballpoint ink. Subtle off-white laser-printer paper texture and a few faint grey scanner dust specks appear behind the stamp.",
+   "title": "",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Kiln & Yard Notes: European oak packs drawn from Kiln Batch KD-24-118 (average moisture content 10.4% on pin-meter check before dispatch); white ash drawn from Kiln Batch KD-24-121 (9.8% MC, clean straight grain selected per workshop request). Delivered by Brannock flatbed vehicle YK69 HVD, driver T. Kelshaw, and tallied off the bed into the main racking shed by G. Aldridge with no split ends reported. Terms & Remittance: Please quote invoice number INV-7712 on all BACS transfers to Northern Counties Commercial Bank, Sort Code 40-31-18, Account No. 61482093, Account Name: Brannock Hardwoods Ltd. Any discrepancy in pack count, cubic tally, or seasoning condition must be reported within seven days of receipt. Title to the goods remains with Brannock Hardwoods Ltd pending full settlement.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Brannock Hardwoods Ltd — Tax Invoice INV-7940",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "BRANNOCK HARDWOODS LTD — Timber Importers, Hardwood Merchants & Kiln Dryers. Wharf Sawmills, Canal Basin Road, Selby, North Yorkshire, YO8 4LP. Telephone: 01757 440 218 | Sales Desk: sales@brannockhardwoods.co.uk | Accounts: ledger@brannockhardwoods.co.uk. Company Registration No. 04192854 | VAT Registration No. GB 763 4109 22 | FSC Chain-of-Custody Certificate No. BH-COC-004819.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Supplier = Brannock Hardwoods Ltd",
+    "Invoice Number = INV-7940",
+    "Invoice Date = 19 August 2024",
+    "Customer Account = HRJ-019",
+    "Customer = Hollin Ridge Joinery Ltd, Unit 4, Hollin Ridge Mill, Todmorden Road, Hebden Bridge, HX7 8QR",
+    "Delivery Site = Hollin Ridge Mill Timber Yard, Bay 1 Covered Rack",
+    "Customer Purchase Order = HRJ-2024-0691",
+    "Delivery Note Reference = BH-DN-7018",
+    "Dispatch Date = 16 August 2024",
+    "Job / Bench Reference = Mytholmroyd Barn Refit & Conservatory Frames",
+    "Payment Terms = 30 days net from invoice date",
+    "Settlement Due Date = 18 September 2024",
+    "Invoice Total (including VAT at 20%) = £11,100.00"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "Brannock Hardwoods Ltd — Tax Invoice Form (INV-7940)",
+   "type": "form"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Stock Code",
+     "Description of Timber & Services",
+     "Quantity",
+     "Unit Price (£)",
+     "Net Amount (£)"
+    ],
+    [
+     "BH-CHY-32",
+     "Kiln-dried American cherry boards, 32 mm x 150 mm, FAS prime grade, square-edged",
+     "2.50 m3",
+     "1,640.00",
+     "4,100.00"
+    ],
+    [
+     "BH-SAP-50",
+     "Kiln-dried sapele boards, 50 mm x 225 mm, quarter-sawn exterior joinery stock",
+     "3.00 m3",
+     "1,120.00",
+     "3,360.00"
+    ],
+    [
+     "BH-OAK-SKT",
+     "European oak skirting blanks, 25 mm x 180 mm, planed all round, 2.7 m fixed lengths",
+     "90 lengths",
+     "16.00",
+     "1,440.00"
+    ],
+    [
+     "BH-DEL-STD",
+     "Flatbed timber haulage and HIAB crane offload to Hebden Bridge yard",
+     "1 load",
+     "350.00",
+     "350.00"
+    ],
+    [
+     "—",
+     "Net Subtotal",
+     "—",
+     "—",
+     "9,250.00"
+    ],
+    [
+     "—",
+     "VAT at 20%",
+     "—",
+     "—",
+     "1,850.00"
+    ]
+   ],
+   "text": "FSC 100% certified applies to BH-CHY-32 and BH-SAP-50; FSC Mix 70% applies to BH-OAK-SKT. Skirting blanks supplied wrapped in breathable transit film in bundles of ten.",
+   "title": "Schedule of Goods and Charges — INV-7940",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Kiln & Yard Notes: American cherry drawn from Kiln Batch KD-24-205 (9.4% MC); quarter-sawn sapele drawn from Kiln Batch KD-24-211 (11.8% MC, suitable for external casement and conservatory frame fabrication). Oak skirting blanks machined in our Selby planing mill on 14 August 2024 and checked for warp prior to bundling. Delivered by driver M. Rawson on vehicle YK71 BNF and received in good dry order by workshop chargehand P. Whitaker. Terms & Remittance: Please quote invoice number INV-7940 on BACS payments to Northern Counties Commercial Bank, Sort Code 40-31-18, Account No. 61482093, Account Name: Brannock Hardwoods Ltd. Notice of shortage or surface damage must be received within seven days of delivery. Goods remain the property of Brannock Hardwoods Ltd until paid for in full.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Brannock Hardwoods Ltd — Tax Invoice INV-8188",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "BRANNOCK HARDWOODS LTD — Timber Importers, Hardwood Merchants & Kiln Dryers. Wharf Sawmills, Canal Basin Road, Selby, North Yorkshire, YO8 4LP. Telephone: 01757 440 218 | Sales Desk: sales@brannockhardwoods.co.uk | Accounts: ledger@brannockhardwoods.co.uk. Company Registration No. 04192854 | VAT Registration No. GB 763 4109 22 | FSC Chain-of-Custody Certificate No. BH-COC-004819.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Supplier = Brannock Hardwoods Ltd",
+    "Invoice Number = INV-8188",
+    "Invoice Date = 7 November 2024",
+    "Customer Account = HRJ-019",
+    "Customer = Hollin Ridge Joinery Ltd, Unit 4, Hollin Ridge Mill, Todmorden Road, Hebden Bridge, HX7 8QR",
+    "Delivery Site = Hollin Ridge Mill Timber Yard, Bay 2 Dry Store",
+    "Customer Purchase Order = HRJ-2024-0904",
+    "Delivery Note Reference = BH-DN-7495",
+    "Dispatch Date = 5 November 2024",
+    "Job / Bench Reference = Winter Stock & Skipton Hall Treads",
+    "Payment Terms = 30 days net from invoice date",
+    "Settlement Due Date = 7 December 2024",
+    "Invoice Total (including VAT at 20%) = £9,504.00"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "Brannock Hardwoods Ltd — Tax Invoice Form (INV-8188)",
+   "type": "form"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Stock Code",
+     "Description of Timber & Services",
+     "Quantity",
+     "Unit Price (£)",
+     "Net Amount (£)"
+    ],
+    [
+     "BH-CHS-38",
+     "English sweet chestnut boards, 38 mm x 200 mm, kiln-dried, square-edged joinery grade",
+     "3.20 m3",
+     "1,250.00",
+     "4,000.00"
+    ],
+    [
+     "BH-OAK-TRD",
+     "Quarter-sawn European oak stair treads, 40 mm x 280 mm x 1,200 mm, edge-glued blanks",
+     "32 treads",
+     "65.00",
+     "2,080.00"
+    ],
+    [
+     "BH-ASH-25",
+     "Kiln-dried white ash boards, 25 mm x 150 mm, square-edged, prime cabinet grade",
+     "1.50 m3",
+     "980.00",
+     "1,470.00"
+    ],
+    [
+     "BH-DEL-STD",
+     "Flatbed timber haulage and HIAB crane offload to Hebden Bridge yard (winter fuel tariff)",
+     "1 load",
+     "370.00",
+     "370.00"
+    ],
+    [
+     "—",
+     "Net Subtotal",
+     "—",
+     "—",
+     "7,920.00"
+    ],
+    [
+     "—",
+     "VAT at 20%",
+     "—",
+     "—",
+     "1,584.00"
+    ]
+   ],
+   "text": "FSC Mix 70% certified applies to BH-CHS-38, BH-OAK-TRD, and BH-ASH-25. Stair tread blanks supplied interleaved with corrugated card and banded on a single pallet.",
+   "title": "Schedule of Goods and Charges — INV-8188",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Kiln & Yard Notes: English sweet chestnut sourced from Sussex woodland thinning and dried in Kiln Batch KD-24-289 (10.6% MC); white ash drawn from Kiln Batch KD-24-293 (9.9% MC). Oak stair tread blanks laminated with D4 moisture-resistant PVA and sanded to 100 grit before dispatch. Delivered on Brannock flatbed vehicle YK69 HVD, driver T. Kelshaw, and signed off under cover by G. Aldridge. Terms & Remittance: Please quote invoice number INV-8188 on all BACS settlements to Northern Counties Commercial Bank, Sort Code 40-31-18, Account No. 61482093, Account Name: Brannock Hardwoods Ltd. Any query concerning quantity, machining, or moisture reading must be advised in writing within seven days of receipt. Title remains with Brannock Hardwoods Ltd until cleared payment is received in full.",
+   "title": "",
+   "type": "para"
+  }
+ ]
+}

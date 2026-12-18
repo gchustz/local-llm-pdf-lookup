@@ -1,0 +1,785 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Notes to the financial statements",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "1. Basis of preparation and material accounting policies",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Corvane Timber Supplies plc is a public limited company incorporated and domiciled in England and Wales. The Group's financial statements for the year ended 31 March 2025 have been prepared in accordance with UK-adopted international accounting standards and under the historical cost convention. They are presented in pounds sterling, rounded to the nearest hundred thousand (£m) unless stated otherwise. Totals may differ from the sum of individual figures by rounding, although every table in these notes has been checked to cast.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Directors have reviewed trading forecasts, covenant headroom and the committed facilities available to the Group for a period of at least twelve months from the date of approval of this report. They have concluded that it is appropriate to prepare the financial statements on a going concern basis.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "Revenue",
+   "text": "Revenue comprises the invoiced value of timber, sheet materials, joinery and related products supplied to customers, net of VAT, rebates and returns. It is recognised when control passes to the customer, which is on collection from a branch or on delivery for orders carried by our own fleet. Revenue from online orders is recognised on dispatch.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "Property, plant and equipment",
+   "text": "Property, plant and equipment is stated at cost less accumulated depreciation and any impairment. Land is not depreciated. Corvane depreciates on a straight-line basis: buildings over 40 years, fleet vehicles over 5 years. Plant and equipment is depreciated over periods of between 3 and 12 years according to its expected use. Residual values and useful lives are reviewed at each reporting date.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "rival-depreciation-policy"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "Inventories",
+   "text": "Inventories are valued at the lower of cost and net realisable value. Cost is calculated on a weighted average basis and, for goods manufactured by the Group, includes direct labour and an appropriate share of production overheads. Provision is made for slow-moving and damaged stock.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "Leases",
+   "text": "The Group recognises a right-of-use asset and a lease liability for each branch, yard and vehicle lease with a term of more than twelve months. Right-of-use assets are depreciated over the shorter of the lease term and the asset's useful life. Payments on short-term and low-value leases are charged to the income statement as incurred.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "2. Segmental analysis of revenue",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Group is managed through three divisions, which are the operating segments reported to the Board. Inter-divisional sales are eliminated on consolidation and are not material. All revenue arises in the United Kingdom and the Republic of Ireland.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Revenue by division",
+   "text": "Revenue is stated after the elimination of inter-divisional sales.",
+   "items": [],
+   "rows": [
+    [
+     "Division",
+     "2025 £m"
+    ],
+    [
+     "Trade merchanting",
+     "236.9"
+    ],
+    [
+     "Timber manufacturing",
+     "98.3"
+    ],
+    [
+     "Retail and online",
+     "76.8"
+    ],
+    [
+     "Total revenue",
+     "412.0"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "3. Operating profit",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Operating profit is stated after charging distribution costs, which include the running costs of the Group's delivery fleet, and administrative expenses. The analysis below follows the layout of the consolidated income statement.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Analysis of operating profit",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2025 £m"
+    ],
+    [
+     "Revenue",
+     "412.0"
+    ],
+    [
+     "Cost of sales",
+     "(301.4)"
+    ],
+    [
+     "Gross profit",
+     "110.6"
+    ],
+    [
+     "Distribution costs",
+     "(41.2)"
+    ],
+    [
+     "Administrative expenses",
+     "(32.3)"
+    ],
+    [
+     "Operating profit",
+     "37.1"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Operating profit is arrived at after charging the depreciation and amortisation shown below. The Group's EBITDA, which is used in the alternative performance measures section of this report, is derived by adding these charges back.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Reconciliation of operating profit to EBITDA",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2025 £m"
+    ],
+    [
+     "Operating profit",
+     "37.1"
+    ],
+    [
+     "Depreciation of owned property, plant and equipment",
+     "15.2"
+    ],
+    [
+     "Depreciation of right-of-use assets",
+     "4.1"
+    ],
+    [
+     "Amortisation of software and intangible assets",
+     "1.3"
+    ],
+    [
+     "Total depreciation and amortisation",
+     "20.6"
+    ],
+    [
+     "EBITDA",
+     "57.7"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "4. Auditor's remuneration",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Fees payable to the Company's auditor",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2025 £m"
+    ],
+    [
+     "Audit of the Company and consolidated financial statements",
+     "0.42"
+    ],
+    [
+     "Audit-related assurance services (interim review)",
+     "0.05"
+    ],
+    [
+     "Total",
+     "0.47"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "5. Employees and Directors",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Staff costs",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2025 £m"
+    ],
+    [
+     "Wages and salaries",
+     "78.4"
+    ],
+    [
+     "Social security costs",
+     "8.1"
+    ],
+    [
+     "Pension costs: defined contribution plans",
+     "3.6"
+    ],
+    [
+     "Total staff costs",
+     "90.1"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Average monthly number of employees",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "Function",
+     "2025 number"
+    ],
+    [
+     "Branch and sales",
+     "1,640"
+    ],
+    [
+     "Distribution",
+     "520"
+    ],
+    [
+     "Manufacturing",
+     "410"
+    ],
+    [
+     "Head office and support",
+     "180"
+    ],
+    [
+     "Total",
+     "2,750"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Of the total staff costs shown, £2.1m (not separately included in the table above) relates to share-based payments and is reported within wages and salaries. Details of Directors' remuneration are given in the Remuneration Committee report.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "6. Finance costs and income",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Net finance costs",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2025 £m"
+    ],
+    [
+     "Interest on bank borrowings",
+     "3.9"
+    ],
+    [
+     "Interest on lease liabilities",
+     "1.2"
+    ],
+    [
+     "Finance costs",
+     "5.1"
+    ],
+    [
+     "Interest receivable on deposits",
+     "(0.3)"
+    ],
+    [
+     "Net finance costs",
+     "4.8"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Operating profit of £37.1m less net finance costs of £4.8m gives a profit before tax of £32.3m.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "7. Taxation",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Income tax expense",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2025 £m"
+    ],
+    [
+     "Current tax",
+     "7.6"
+    ],
+    [
+     "Deferred tax",
+     "0.5"
+    ],
+    [
+     "Total tax charge",
+     "8.1"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The tax charge for the year is higher than the amount that would result from applying the UK corporation tax rate of 25% to profit before tax. The differences are explained below.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Reconciliation of the tax charge",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2025 £m"
+    ],
+    [
+     "Profit before tax",
+     "32.3"
+    ],
+    [
+     "Tax at 25%",
+     "8.1"
+    ],
+    [
+     "Expenses not deductible for tax purposes",
+     "0.3"
+    ],
+    [
+     "Adjustments in respect of prior years",
+     "(0.3)"
+    ],
+    [
+     "Total tax charge",
+     "8.1"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The effective rate of tax for the year was 25.1%. Profit for the year after tax was £24.2m.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "8. Earnings per share",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Basic earnings per share is calculated by dividing the profit attributable to shareholders by the weighted average number of ordinary shares in issue during the year, excluding shares held by the employee benefit trust. Profit for the year was £24.2m and the weighted average number of shares was 80.6 million, giving basic earnings per share of 30.0 pence. Dilution from share options is not material.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "9. Property, plant and equipment",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Movements in property, plant and equipment (owned assets)",
+   "text": "Right-of-use assets are shown separately in note 13. Additions include £3.4m of assets in the course of construction, mainly at the Group's sawmill in Cumbria.",
+   "items": [],
+   "rows": [
+    [
+     "£m",
+     "Land and buildings",
+     "Fleet vehicles",
+     "Plant and equipment",
+     "Total"
+    ],
+    [
+     "Cost at 1 April 2024",
+     "168.0",
+     "62.5",
+     "94.3",
+     "324.8"
+    ],
+    [
+     "Additions",
+     "6.4",
+     "11.2",
+     "8.1",
+     "25.7"
+    ],
+    [
+     "Disposals",
+     "(1.0)",
+     "(7.3)",
+     "(2.4)",
+     "(10.7)"
+    ],
+    [
+     "Cost at 31 March 2025",
+     "173.4",
+     "66.4",
+     "100.0",
+     "339.8"
+    ],
+    [
+     "Accumulated depreciation at 1 April 2024",
+     "52.0",
+     "31.4",
+     "48.6",
+     "132.0"
+    ],
+    [
+     "Charge for the year",
+     "4.2",
+     "7.9",
+     "3.1",
+     "15.2"
+    ],
+    [
+     "Disposals",
+     "(0.6)",
+     "(6.5)",
+     "(2.2)",
+     "(9.3)"
+    ],
+    [
+     "Accumulated depreciation at 31 March 2025",
+     "55.6",
+     "32.8",
+     "49.5",
+     "137.9"
+    ],
+    [
+     "Net book value at 31 March 2025",
+     "117.8",
+     "33.6",
+     "50.5",
+     "201.9"
+    ],
+    [
+     "Net book value at 1 April 2024",
+     "116.0",
+     "31.1",
+     "45.7",
+     "192.8"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The depreciation charge of £15.2m is included in cost of sales, distribution costs and administrative expenses according to the use of the asset. Fleet vehicles disposed of during the year were replaced under the Group's rolling renewal programme, which continued at pace during 2025. No impairment of property, plant and equipment was identified.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "10. Inventories",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Inventories at 31 March 2025",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2025 £m"
+    ],
+    [
+     "Raw materials",
+     "18.6"
+    ],
+    [
+     "Work in progress",
+     "4.2"
+    ],
+    [
+     "Finished goods and goods for resale",
+     "71.9"
+    ],
+    [
+     "Total inventories",
+     "94.7"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The cost of inventories recognised as an expense within cost of sales was £296.8m. Inventory provisions at the year end stood at £3.2m.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "11. Trade and other receivables",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Trade and other receivables at 31 March 2025",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2025 £m"
+    ],
+    [
+     "Trade receivables, gross",
+     "58.3"
+    ],
+    [
+     "Loss allowance",
+     "(1.9)"
+    ],
+    [
+     "Trade receivables, net",
+     "56.4"
+    ],
+    [
+     "Prepayments",
+     "6.2"
+    ],
+    [
+     "Other receivables",
+     "2.1"
+    ],
+    [
+     "Total",
+     "64.7"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A large proportion of trade receivables is covered by credit insurance. The loss allowance is calculated using a provision matrix based on days overdue and historical loss experience, adjusted for current conditions in the construction sector.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "12. Borrowings",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Borrowings at 31 March 2025",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2025 £m"
+    ],
+    [
+     "Revolving credit facility drawings",
+     "48.0"
+    ],
+    [
+     "Term loan",
+     "20.0"
+    ],
+    [
+     "Total bank borrowings",
+     "68.0"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The revolving credit facility of £90.0m matures in 2028. The term loan is repayable in full in 2027. Both are unsecured and carry interest at SONIA plus a margin that depends on leverage. The Group complied with all financial covenants throughout the year.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "13. Lease liabilities",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Lease liabilities at 31 March 2025",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "",
+     "2025 £m"
+    ],
+    [
+     "Due within one year",
+     "5.2"
+    ],
+    [
+     "Due after more than one year",
+     "26.3"
+    ],
+    [
+     "Total lease liabilities",
+     "31.5"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The depreciation charge on right-of-use assets was £4.1m and interest on lease liabilities was £1.2m, as reported in notes 3 and 6.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "14. Share capital",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "At 31 March 2025 the Company had 81.2 million ordinary shares of 10 pence each in issue, fully paid, giving a nominal value of £8.1m. Of these, 0.6 million shares were held by the employee benefit trust to satisfy awards under the Group's long-term incentive plan, which explains the difference from the weighted average number used in note 8.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "15. Events after the reporting period",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There were no events after the reporting period that require adjustment to, or disclosure in, these financial statements.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

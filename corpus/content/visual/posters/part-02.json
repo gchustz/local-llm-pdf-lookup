@@ -1,0 +1,300 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Theatre posters",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Theatre work reached the print shops later in the cycle than gigs did, and it shows. Venues commissioned in smaller runs, usually between sixty and a hundred and fifty sheets, and expected the poster to survive a month in a window rather than a weekend on a hoarding. Stocks are heavier, inks are fewer, and the lettering tends to be quieter. Nobody here is shouting over a guitar amp.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Plates are arranged by venue, then by season. Dimensions are given height first, in millimetres. Where a poster was reprinted, only the first run is shown.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Wexmoor Playhouse",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Playhouse favoured a single designer for three seasons, and the run is the most coherent set in the folio. The Glass Shepherd poster was printed in three colours: a flat ochre, a slate blue and a near-black, laid on an uncoated cream sheet so that the paper does the work of a fourth tone. The shepherd is a cut-out figure holding a crook that doubles as the stem of the title lettering. Registration is deliberately loose on the blue.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "posters-shepherd-colours"
+   ]
+  },
+  {
+   "type": "figure",
+   "title": "Plate 14. The Glass Shepherd, Wexmoor Playhouse. 594 × 420 mm.",
+   "text": "A portrait theatre poster on cream stock. A tall, flat, cut-out shepherd in slate blue stands on an ochre hill holding a crook; title lettering in near-black curls around the crook. Along the lower third sits a printed date line in plain black capitals. Crossing that date line from upper left to lower right is a bold diagonal overprint in bright red, in a stencil-like capital face, slightly misregistered, with a visible edge where the red ink overlaps the black beneath. The overprint reads as a late addition, applied by hand or on a second pass. Keep the remaining text small: a venue name at the foot and a thin rule under the title.",
+   "items": [
+    "3 MARCH 2019",
+    "POSTPONED: 21 APRIL",
+    "The Glass Shepherd",
+    "Wexmoor Playhouse"
+   ],
+   "rows": [],
+   "facts": [
+    "posters-shepherd-date-original",
+    "posters-shepherd-postponed"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Copies with the overprint are scarcer than those without, since most of the stock had already gone out to the shops and libraries on the mailing list. The Playhouse kept eleven clean sheets in the office.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Plate 15. Salt for the Lamplighter",
+   "items": [
+    "Venue: Wexmoor Playhouse",
+    "Season: autumn 2018",
+    "Format: 508 × 381 mm",
+    "Process: two-colour screenprint, green and rust",
+    "Stock: 170 gsm buff",
+    "Run: 100"
+   ],
+   "text": "A cramped, comic poster; the lamplighter's ladder runs off the top edge. The salt of the title is represented by a scatter of white dots left unprinted.",
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Tidemill Hall",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Tidemill Hall is a converted grain store with a raked floor and one very good staircase. Its posters are tall and narrow to fit the board in the stairwell, and they are the least ornamented in the book. Typefaces are a condensed grotesque throughout. The designers worked from a short list of inks and rarely used more than two.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Plate 21. Ballast",
+   "items": [
+    "Venue: Tidemill Hall",
+    "Season: spring 2017",
+    "Format: 700 × 250 mm",
+    "Process: two-colour screenprint, grey and orange",
+    "Stock: 150 gsm white",
+    "Run: 80"
+   ],
+   "text": "A column of stacked crates rises to the title. The orange appears only on the topmost crate.",
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Plate 22. The Long Interval",
+   "items": [
+    "Venue: Tidemill Hall",
+    "Season: winter 2019",
+    "Format: 700 × 250 mm",
+    "Process: one-colour screenprint, black on pale yellow stock",
+    "Run: 90"
+   ],
+   "text": "A clock face with no hands. Most copies carry a fingerprint in the lower margin, which is the printer's and not part of the design.",
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Companies without a house",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Touring and fringe companies paid for their own posters and usually paid late. These sheets are the most improvised in the folio: borrowed photographs, hand-cut stencils, and in one case a poster printed on the reverse of a misprinted gig sheet. The ghost of the earlier job can be read through the stock under raking light.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Plate 28. Mrs Okonkwo Requests the Pleasure",
+   "items": [
+    "Company: Second Drawer Theatre",
+    "Year: 2021",
+    "Format: 420 × 297 mm",
+    "Process: three-colour screenprint, pink, teal, black",
+    "Run: 60"
+   ],
+   "text": "Invitation-card layout with a deckled border cut by hand. Tour dates are listed in a column down the right.",
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Plate 29. Understudy",
+   "items": [
+    "Company: Hollis & Pike",
+    "Year: 2022",
+    "Format: 420 × 297 mm",
+    "Process: one-colour screenprint, blue-black",
+    "Run: 40"
+   ],
+   "text": "A silhouette printed twice, slightly offset, so the second figure reads as a shadow or as a replacement. Opinions differ.",
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "A note on runs",
+   "text": "Run figures come from printers' job sheets where they survive and from the editor's own counting where they do not. Treat any number ending in zero with suspicion.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Printers' index",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The tables below match posters to the shops that printed them. Plate numbers refer to this folio. Where a job was split between shops, the shop that printed the colour layers is named. Addresses are given as they appeared on invoices or in the margin of the sheet; several shops have since moved.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 1. Theatre posters by venue and print shop",
+   "text": "Plates 15 and 21 were printed on the same press week, according to the invoice numbers.",
+   "items": [],
+   "rows": [
+    [
+     "Venue or company",
+     "Plates",
+     "Print shop",
+     "Address"
+    ],
+    [
+     "Wexmoor Playhouse",
+     "14, 15",
+     "Corbel Press",
+     "Unit 4, Anvil Yard"
+    ],
+    [
+     "Tidemill Hall",
+     "21, 22",
+     "Ferrule & Sons",
+     "Bristow Lane"
+    ],
+    [
+     "Second Drawer Theatre",
+     "28",
+     "Little Gannet Print",
+     "Harrow Wharf"
+    ],
+    [
+     "Hollis & Pike",
+     "29",
+     "Little Gannet Print",
+     "Harrow Wharf"
+    ]
+   ],
+   "facts": [
+    "posters-printer-index"
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Table 2. Print shops, in alphabetical order",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "Print shop",
+     "Active in folio",
+     "Press type",
+     "Remarks"
+    ],
+    [
+     "Corbel Press",
+     "2016–2019",
+     "Manual four-station carousel",
+     "Closed 2020"
+    ],
+    [
+     "Ferrule & Sons",
+     "2016–2022",
+     "Flatbed, hand-pulled",
+     "Family firm; takes small runs"
+    ],
+    [
+     "Little Gannet Print",
+     "2020–2022",
+     "Semi-automatic",
+     "Shared studio"
+    ],
+    [
+     "Marrow Street Workshop",
+     "2016–2018",
+     "Manual single-station",
+     "Gig work only"
+    ],
+    [
+     "Sixth Lamp",
+     "2018–2022",
+     "Manual four-station carousel",
+     "Gig work, some theatre"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Shops not listed above supplied no more than one plate each and are credited in the individual captions where known. Anonymous jobs are marked as such in the plate lists and have been left out of the index rather than guessed.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "Spelling of shop names follows the printed sheet, not the company registers. Ferrule & Sons uses the ampersand on every invoice seen.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

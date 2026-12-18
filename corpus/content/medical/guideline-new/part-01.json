@@ -1,0 +1,186 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Management of Orvane Fever in Adult Inpatients — Second Edition",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Northmere Regional Clinical Guidelines Group. Chair: Dr Kwabena Ostrander-Leigh. Issued 22 September 2025.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "Fictional material notice",
+   "text": "This document is fictional test material. Orvane fever, quenzaprine (QZP), the Orvane Severity Score and every trial, service and body named here are invented. Nothing in it is medical advice, and none of the doses, thresholds or procedures may be used in any real clinical setting.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Purpose and scope",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Applies to adults (18 years and over) admitted with suspected or confirmed Orvane fever.",
+    "Covers diagnosis, severity grading, quenzaprine therapy, monitoring and infection control.",
+    "Does not cover children, pregnancy or outpatient follow-up; see local pathways.",
+    "Intended for admitting physicians, ward pharmacists, nurses in charge and infection control staff.",
+    "Local protocols may add to this guideline. They should not weaken it without documented reason."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "What's changed since edition 1",
+   "text": "Headings only. Values are given in the sections named.",
+   "items": [
+    "New maximum dose: see Quenzaprine dosing and renal adjustment",
+    "eGFR-based renal table: see Quenzaprine dosing and renal adjustment",
+    "OSS score (Orvane Severity Score): see Diagnosis and severity",
+    "Trough target: see Monitoring and infection control",
+    "Isolation period: see Monitoring and infection control",
+    "Online reporting of adverse events: see Appendix: adverse-event reporting"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "How to use this edition",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Read the changes box first. Several edition 1 habits no longer apply.",
+    "Discard printed copies of edition 1, including laminated bedside cards and the old creatinine clearance wall chart.",
+    "Pharmacy order sets and the ward prescribing template are updated to match this edition.",
+    "Section numbers are stable; cross-references in the text use them.",
+    "Recommendations are graded in the margin of the full evidence document, not here. This summary gives actions only."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Development and review",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Drafted by the guidelines group with input from infectious diseases, nephrology, pharmacy, nursing and infection control.",
+    "Consumer representative reviewed the final draft.",
+    "Conflicts of interest declared and held on file by the group secretary.",
+    "Scheduled review: three years from issue, or sooner if new safety information emerges.",
+    "Comments to the group secretary through the regional guidelines office."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Abbreviations",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Abbreviations used in this guideline",
+   "text": "",
+   "items": [],
+   "rows": [
+    [
+     "Abbreviation",
+     "Meaning"
+    ],
+    [
+     "eGFR",
+     "Estimated glomerular filtration rate"
+    ],
+    [
+     "OSS",
+     "Orvane Severity Score"
+    ],
+    [
+     "QZP",
+     "Quenzaprine"
+    ],
+    [
+     "IV",
+     "Intravenous"
+    ],
+    [
+     "PPE",
+     "Personal protective equipment"
+    ],
+    [
+     "ICU",
+     "Intensive care unit"
+    ]
+   ],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Diagnosis and severity",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "Suspect Orvane fever with fever, night sweats and joint pain after exposure to river-silt or marsh water.",
+    "Send blood for the Orvane antigen assay and a baseline renal panel before the first dose.",
+    "Do not delay treatment for assay results in a patient who looks unwell.",
+    "Record the OSS at admission and again every 24 hours.",
+    "Score every patient. Do not rely on gestalt alone.",
+    "Patients scoring in the upper bands should be reviewed by a senior physician within the hour and considered for ICU referral.",
+    "Document the score, the time and the assessor in the notes."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The scoring components, point values and band cut-offs are printed on the OSS card in the ward folder and in the electronic order set.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

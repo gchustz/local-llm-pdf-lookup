@@ -1,0 +1,255 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Part 2 – Simplified Accounting",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "6. Entitlement to make a simplified return",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(1) A small trader may make a simplified return for a tax year beginning on or after 1 January 2026 if the turnover of the trader for that year does not exceed Cr 55,000.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "reg-threshold"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(2) Where a small trader carries on trade for part only of a tax year, the amount specified in subsection (1) shall be reduced to an amount bearing the same proportion to the amount so specified as the number of days in that part bears to the number of days in the tax year.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(3) In reckoning the number of days for the purposes of subsection (2) —",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "(a) the day on which the trader commences to carry on trade and the day on which the trader ceases to carry on trade shall each be included, and where those days are the same day it shall be counted once only,",
+    "(b) where the trader carries on trade during two or more separate periods in the year, the days in those periods shall be added together, and",
+    "(c) a day comprised in more than one such period shall be counted once only."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(4) A trader shall be taken to carry on trade during any interval in which the premises ordinarily used for the trade are closed for repairs, for the taking of stock or for the customary annual holiday of the trader or the persons employed in the trade.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(5) Where it is the practice of a trader to attend a market on particular days of the week or month, the intervals between successive attendances in the ordinary course of that practice form part of the period during which the trader carries on trade. The like provision applies in respect of attendance at a succession of markets at different places.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(6) An amount arrived at under subsection (2) which includes a fraction of a crown shall be rounded up to the next whole crown.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(7) For the purpose of ascertaining the turnover of a small trader who carries on more than one trade, the turnover of all the trades carried on by that trader on the trader’s own account shall be taken together, whether or not the trades are carried on under the same name or at the same place.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(8) Where goods held for sale in one of the trades referred to in subsection (7) are transferred to another of them, no amount shall be brought into account in respect of the transfer, notwithstanding that a charge for the goods is entered in the books of either trade.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(9) In ascertaining turnover there shall be deducted from the proceeds of a sale the amount of any allowance actually made to the purchaser in respect of goods returned or of a deficiency in the quantity or quality of the goods delivered. A deduction shall be made under this subsection only to the extent that the proceeds have been brought into account without the allowance.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(10) Where an allowance falling within subsection (9) is made after the close of the tax year in which the proceeds were brought into account, the deduction shall be made in ascertaining turnover for the year in which the allowance is made.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(11) A sum received by a trader by way of deposit on a case, bottle or other returnable receptacle shall be left out of account so long as the purchaser is entitled on returning the receptacle to repayment of the sum. If the right to repayment expires, the sum shall be brought into account on the day on which that right expires.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(12) The date on which particulars of a trade are entered in the register shall not of itself determine the date of commencement of the trade for the purposes of this section.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "7. Election for simplified accounting",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(1) A small trader wishing to exercise the entitlement conferred by section 6 shall elect for simplified accounting by completing the declaration of election in the simplified return for the tax year concerned.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(2) An election takes effect on delivery of the return to the Registrar and has effect in respect of the whole of the period during which the trader carried on trade in the tax year to which the return relates.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(3) The declaration shall bear the registration number of the trader and shall specify —",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "(a) the tax year for which the election is made,",
+    "(b) the name under which each trade to which the election extends is carried on,",
+    "(c) where section 6(2) applies, the first and last days of each period taken into account and the total number of days so taken into account, and",
+    "(d) the turnover for the year ascertained in accordance with section 6."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(4) Where the space provided in the declaration is insufficient for the particulars required by paragraph (b) or (c) of subsection (3), the particulars may be set out on a separate sheet bearing the registration number of the trader and annexed to the return. A sheet so annexed forms part of the declaration.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(5) An election extends to every trade the turnover of which falls to be taken into account under section 6(7). An omission from the declaration of the name of any such trade does not exclude that trade from the operation of the election.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(6) The declaration shall be signed by the trader or, where the trader is by reason of illness or absence from the Province unable to sign, by a person authorised in writing by the trader to sign returns on the trader’s behalf. A person signing in that capacity shall state beside the signature the person’s full name and the capacity in which the person signs.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(7) An authority to prepare accounts or to deliver a return to the Registrar does not of itself constitute authority to sign a declaration under subsection (6).",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(8) A trader who has delivered an ordinary return for a tax year may make an election for that year by delivering, on or before the last day allowed for delivery of the ordinary return, a simplified return marked in the space provided for the purpose as being in substitution for the return previously delivered.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(9) An election may be withdrawn by delivery to the Registrar, within the time allowed under subsection (8), of an ordinary return accompanied by a notice of withdrawal signed in the manner required for the declaration of election. The notice shall identify the return to which it relates by its date of delivery or by the number shown on the acknowledgement of receipt.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(10) On receipt of a return in substitution for an earlier return under subsection (8) or (9), the Registrar shall cause the particulars of the substitution to be entered against the earlier return and shall retain both returns under the registration number of the trader.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(11) Where time for delivery of an ordinary return has been extended in the case of a particular trader, the references in subsections (8) and (9) to the time allowed for delivery include the period of the extension.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(12) An election for one tax year has no effect for any succeeding tax year. The use by a trader of the same books or form of account in successive years shall give rise to no presumption that an election has been made for any of those years.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "(13) Neither the making nor the withdrawal of an election relieves a trader of any duty under Part 3 in respect of a record made or received before the date of the election or withdrawal.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

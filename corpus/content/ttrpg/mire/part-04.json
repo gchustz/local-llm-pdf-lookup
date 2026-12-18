@@ -1,0 +1,402 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "The Fen-King's Husk",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Below the chapel, at the foot of the long flight of green steps, is a landing with a pair of mooring rings. Here the chapel folk used to take a boat for the last little bit of the journey to their king. The boat is still here, upside down against the roof of the passage. It takes a good deal of persuading to get it down.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "There is scarcely a hand's breadth of air above the water in this passage. A character willing to duck under and feel along the right-hand wall comes up in the king's hall after 15 feet. There is plenty of air in the hall. Indeed, a little breeze blows through it, carrying the sweet, rather sickly smell of a hayrick going bad at the heart.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "You come up among the legs of a great many chairs. Above your head, through a lattice of split cane, you can see the pale belly of a man in a wet shirt. Somebody has tied him down across the seats of three chairs pushed together. His fingers trail in the water beside your cheek.\n\nAway at the far end of the hall a great black figure sits very still, with its feet in a dish of silver. A small brown bird hops about in the dish, picking between the toes.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The king's hall",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The hall is an oval, 80 feet long from the mouth of the passage to the back of the throne and 50 feet across at its widest. Its walls are the great interwoven roots of the island willows. Daylight comes down in dusty green shafts through holes in the vault, 25 feet overhead. The largest of these holes, directly over the throne, will admit a person of ordinary build.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The following heights are measured from the brick floor. At first the water is 3 feet deep. Keep a die or a pencil mark beside the map to show the present depth, and tell the players whenever the water comes up over something they can see.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "The guest benches. Two banks of tall chairs, each 20 feet long and 10 feet wide, stand either side of a central aisle. Their seats are 5 feet up. They are pegged to stout runners and quite safe to stand on. Grell lies on the near end of the left bank.",
+    "The supper board. A single plank of bog oak, 30 feet long and 5 feet wide, runs down the middle of the aisle on trestles 4 feet high. It floats free of the trestles as soon as the water gets underneath it. It will bear three people quite comfortably.",
+    "The king's step. A crescent of brickwork 6 feet high takes up the last 15 feet of the hall. A short stair at either horn leads up to the throne. The silver dish is a skin of foil beaten over a shallow hollow in the brick.",
+    "The buttery. Behind the right bank of chairs, an iron grille as big as a cottage door lies flat on the floor. Below it is a steep chute down which the kitchen folk once tipped the supper leavings. See Opening the buttery, below."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Characters on foot in water above the knee move at half speed. Once it gets over their heads they must swim or find something to hang on to. For convenience, allow an unencumbered swimmer half their usual speed and dispense with rolls to swim except at the open buttery. There is a surprising amount of good handhold in the walls.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "An audience",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The little bird is busy pulling a length of fine red wool out of the king's foot. It has got quite a nest together in the hollow of his ear. The king allows this small liberty. He also allows his guests to come in, take their places and say a few words over the supper. He has been waiting a very long time for somebody to say grace.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Give the party a little time to look about and make arrangements. The Husk gets up if anyone touches the bonds, sets foot on the king's step or addresses it by its old name. Otherwise it waits until the first person finishes speaking, however short the speech. If everybody keeps quiet, Grell comes round after a minute and asks, rather loudly, who's got his boots.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "You hear a sound like a sheet being torn slowly down the middle. The great fellow gets to his feet, leaving a good bit of his back stuck to the chair. Under the black skin you see armfuls of wet rushes, all neatly bundled and sewn up with red wool. He puts a finger to his lips. You can hear water running somewhere very close at hand.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Fen-King's Husk",
+   "text": "The Husk understands the old speech of Hollowmere. It can make a fair imitation of the noise of a man clearing his throat.",
+   "items": [],
+   "rows": [
+    [
+     "Field",
+     "Value or effect"
+    ],
+    [
+     "Kind",
+     "Large undead"
+    ],
+    [
+     "CR",
+     "8"
+    ],
+    [
+     "AC",
+     "16"
+    ],
+    [
+     "HP",
+     "136"
+    ],
+    [
+     "Speed",
+     "30 ft., swim 40 ft."
+    ],
+    [
+     "Abilities",
+     "Str 20, Dex 10, Con 18, Int 9, Wis 15, Cha 13"
+    ],
+    [
+     "Saves",
+     "Str +8, Con +7, Wis +5"
+    ],
+    [
+     "Senses",
+     "Sees in darkness to 60 ft. Can feel movement in water touching its body out to 30 ft."
+    ],
+    [
+     "Immunities",
+     "Poison damage, disease, exhaustion and fear. Requires no air."
+    ],
+    [
+     "Multiattack",
+     "Makes two slam attacks."
+    ],
+    [
+     "Slam",
+     "Melee attack +8 to hit, reach 10 ft., one target. Hit deals 2d8 + 5 bludgeoning damage."
+    ],
+    [
+     "Drowning Grasp",
+     "In place of one slam, the Husk seizes a creature within 5 ft. and forces its head under water unless it succeeds on a DC 16 Str save. The captive is restrained and takes 2d6 damage at the start of each of its turns while submerged. It or an adjacent ally may use an action to repeat the save, freeing the captive on a success. The Husk can hold only one captive at a time."
+    ],
+    [
+     "Lair action",
+     "On initiative 20, losing ties, the Husk raises the water level throughout the hall by one foot. This action ceases when the Husk dies."
+    ]
+   ],
+   "facts": [
+    "mire-fenking-statblock"
+   ]
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Getting Grell loose",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Two turns of tarred cord hold the ferryman at the ankles and another two at the elbows. A character with a cutting edge can free either end as an action. Grell has the odd knack, common among the boatmen hereabouts, of getting his hands round in front of him with his elbows tied. Give him a knife and he'll see to his own ankles on his next turn.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Grell has 7 HP left, moves 25 feet and swims as well as he walks. He acts last in the round. If the water covers his face while he is bound, put three counters on his chair. Take one away at the end of each of his turns spent under water. When the last goes he falls unconscious. He dies at the end of his following turn unless somebody gets his face clear. Even a hand under his chin will do for the first few inches.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "aside",
+   "title": "A favour from Mother",
+   "text": "If the party came away from Mother Brackwater's with the little twist of salt, this is a good place to use it. Sprinkled on the tongue, it allows a person to breathe muddy water until the next sunrise. There is enough for one mouthful. Mother took considerable pains to keep the paper dry, and a wet thumb will go straight through it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Opening the buttery",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A brass stirrup hangs from a chain on the wall above the grille. Pulling it down a yard lifts the grille on its hinges. This takes an action and a DC 14 Strength check. Two people putting their weight on the stirrup together succeed automatically. There is a hook to catch it on, readily found by touch.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "While the grille is up, drain away 2 feet of water at the end of each round, down to a minimum depth of 1 foot. A swimmer passing within 10 feet of the opening must make a DC 13 Strength save or be swept against the bars of the raised lid and held there until the end of the round. The current gives out quite suddenly when the floor begins to show through the mud.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "How the Husk fights",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "On its first turn the Husk comes straight down the supper board, striking at anybody in reach. It still has some idea of the duties of a host and gives particular attention to a guest who has brought a light to table. It takes hold of the light-bearer as soon as it can and carries them off towards the deep water by the steps.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "With a captive in hand it moves at half speed and clubs away with its free fist. It lets go immediately if someone climbs into the throne. Getting that person out becomes its sole concern. A quick fellow can give it a thoroughly miserable evening by hopping up on the seat and slipping out through the roots behind it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Once reduced to half its hit points, the Husk takes to swimming beneath the chairs, coming up through the cane to strike. A broken seat leaves a hole big enough to fall through. Mark it on the map. If the buttery is running, the Husk spends its next action knocking the chain off the hook, provided it saw somebody work the thing. It has no particular interest in Grell once he's off the chairs.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "At the killing blow all the stitches give way together. The rushes spread out in a thick yellow raft, and for a moment the hall smells wonderfully of high summer. Somewhere in the mess is a little hard knot of gold. Anyone sifting the rushes with a pole will hear it knock against the wood.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Aftermath & Rewards",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "With the king gone, the roots overhead begin to draw apart. By the time the party have gathered up their belongings there is a good broad way out into the evening, up a slope of slippery black bark. They come out under the willows a stone's throw from the chapel landing. All along the village street the frogs are singing again.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "If Grell comes home",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "quote",
+   "title": "",
+   "text": "You see a lantern go bobbing away from the ferry house. Then the door opens wide and out they all come, some carrying lamps, one still carrying a plate with a bit of fried fish on it. Grell stops beside you to tuck his shirt in. ‘I'd be obliged,’ he says, ‘if we could leave out the business about the chairs.’",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Grell's sister Vey makes up beds for everybody in the loft. Come morning she pays whatever was promised for the search and puts a little stone bottle of pear cordial in each traveller's pack. For as long as Grell has the ferry, the party and their beasts can cross on his account. He draws the line at wagons laden with stone, having had trouble with one of those before.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Over breakfast Grell remembers a passenger on his last run, a young woman with a blue sailmaker's palm buckled about her hand. She paid him to put in at the chapel and went ashore carrying a sack that kicked. He waited till dusk. The next thing he remembers clearly is the bird pulling hairs out of his chest.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "If Grell is lost",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Vey meets the party alone. She asks where he was found, whether he spoke and, last of all, whether they brought him back. If they have his body she sits up with it in the ferry house all night. Otherwise she sets his Sunday coat afloat on a hurdle with a lighted dip in either sleeve. She pays the search money in the morning in either event.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The ferry lies idle for nine days. On the tenth, Vey cuts a foot off the long sweep to suit her reach and takes up the run herself. Clearing out the little locker under the stern seat, she finds a blue leather sailmaker's palm with a gull and three nails stamped into the wrist. She keeps it for the party, wrapped in a scrap of clean linen.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Reed Crown",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The gold knot in the rushes unfolds into a circlet of exquisitely jointed reed stems. The Reed Crown is worth 750 gp and allows its wearer to speak with marsh birds. The little brown bird from the hall will happily sit on the wearer's thumb for the journey home, explaining at considerable length what it takes to raise a family in a damp house.",
+   "items": [],
+   "rows": [],
+   "facts": [
+    "mire-reed-crown-750"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Most birds reckon distance in easy flights and time in meals. For directions it helps enormously to have a particular tree in mind. The herons know every landing on the fen and take a professional interest in the contents of fishing boats. They are dreadful gossips.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "Back to Gullwrack",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Any of the following may give the party occasion to go downriver again. Allow a day for the trip in a hired skiff, a little longer if the wind is in the east.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "",
+   "text": "",
+   "items": [
+    "The gull and nails. Blue hand leathers are issued to the apprentices at Orra Sill's sail loft on the Gullwrack quay. Orra has been sleeping downstairs by the cutting table since a girl in her employ came home soaking wet and tried to sew the back door shut.",
+    "Supper leavings. A boy dredging for lost anchors in Gullwrack harbour brings up a whole string of silver spoons tied together with red wool. Each bears the name of a household in Hollowmere. Vey would dearly like to know how far up the channel the boy had his dredge out.",
+    "A message for Mother. On the first fine morning a heron arrives at the ferry with a child's wooden shoe in its bill. Inside is a rent receipt for a cellar in Gullwrack's old salt market, made out to Mother Brackwater. Six months have been paid in advance. The heron has been trying for a week to get somebody to give it a fish for this."
+   ],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

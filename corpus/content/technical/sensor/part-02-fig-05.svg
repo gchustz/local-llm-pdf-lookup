@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="Helvetica, Arial, sans-serif">
+<defs>
+<radialGradient id="bg" cx="50%" cy="50%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9ecef"/></radialGradient>
+<linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f4"/><stop offset="0.5" stop-color="#b8bcc0"/><stop offset="1" stop-color="#6e7378"/></linearGradient>
+<linearGradient id="ring2" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#e8e8e8"/><stop offset="1" stop-color="#8a8f94"/></linearGradient>
+<radialGradient id="ins" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#4a4d52"/><stop offset="1" stop-color="#16181a"/></radialGradient>
+<radialGradient id="pin" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff6c8"/><stop offset="0.5" stop-color="#d9b03a"/><stop offset="1" stop-color="#7a5d12"/></radialGradient>
+<linearGradient id="brown" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a5a2c"/><stop offset="1" stop-color="#5e3314"/></linearGradient>
+</defs>
+<rect width="800" height="520" fill="url(#bg)"/>
+<rect x="8" y="8" width="784" height="504" fill="none" stroke="#000" stroke-width="1"/>
+<!-- connector -->
+<ellipse cx="406" cy="268" rx="152" ry="152" fill="#000" opacity="0.12"/>
+<circle cx="400" cy="260" r="150" fill="url(#ring)" stroke="#000" stroke-width="2.5"/>
+<g stroke="#000" stroke-width="1" opacity="0.5">
+<path d="M400 110V122M437 115L434 126M470 130L464 140M498 152L490 160M520 180L510 186M535 215L524 218M538 260H526M535 305L524 302M520 340L510 334M498 368L490 360M470 390L464 380M437 405L434 394M400 410V398M363 405L366 394M330 390L336 380M302 368L310 360M280 340L290 334M265 305L276 302M262 260H274M265 215L276 218M280 180L290 186M302 152L310 160M330 130L336 140M363 115L366 126" fill="none"/>
+</g>
+<circle cx="400" cy="260" r="128" fill="url(#ring2)" stroke="#000" stroke-width="2"/>
+<circle cx="400" cy="260" r="112" fill="#d5d8db" stroke="#000" stroke-width="1.5"/>
+<circle cx="400" cy="260" r="100" fill="url(#ins)" stroke="#000" stroke-width="2"/>
+<path d="M400 160A100 100 0 0 1 480 200" fill="none" stroke="#fff" stroke-width="2" opacity="0.3"/>
+<!-- keyway -->
+<path d="M390 148H410V172H390Z" fill="#d5d8db" stroke="#000" stroke-width="1.5"/>
+<path d="M392 160H408V172H392Z" fill="#16181a" stroke="#000" stroke-width="1.5"/>
+<!-- pins -->
+<g stroke="#000" stroke-width="1.8">
+<circle cx="361" cy="221" r="17" fill="#2a2d30"/><circle cx="361" cy="221" r="12" fill="url(#pin)"/><circle cx="361" cy="221" r="4" fill="#5a4410"/>
+<circle cx="439" cy="221" r="17" fill="#2a2d30"/><circle cx="439" cy="221" r="12" fill="url(#pin)"/><circle cx="439" cy="221" r="4" fill="#5a4410"/>
+<circle cx="439" cy="299" r="17" fill="#2a2d30"/><circle cx="439" cy="299" r="12" fill="url(#pin)"/><circle cx="439" cy="299" r="4" fill="#5a4410"/>
+<circle cx="361" cy="299" r="17" fill="#2a2d30"/><circle cx="361" cy="299" r="12" fill="url(#pin)"/><circle cx="361" cy="299" r="4" fill="#5a4410"/>
+</g>
+<!-- numbers -->
+<g font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">
+<text x="386" y="227">1</text><text x="414" y="227">2</text>
+<text x="414" y="305">3</text><text x="386" y="305">4</text>
+</g>
+<!-- leaders -->
+<g fill="none" stroke="#000" stroke-width="1.5">
+<path d="M349 213L300 130H190"/>
+<path d="M451 213L500 130H610"/>
+<path d="M451 307L500 390H610"/>
+<path d="M349 307L300 390H190"/>
+</g>
+<g fill="#000"><circle cx="361" cy="221" r="2.5"/><circle cx="439" cy="221" r="2.5"/><circle cx="439" cy="299" r="2.5"/><circle cx="361" cy="299" r="2.5"/></g>
+<!-- labels -->
+<rect x="36" y="119" width="22" height="22" fill="url(#brown)" stroke="#000" stroke-width="1.5"/>
+<text x="66" y="136" font-size="18" fill="#000">+Vs (brown)</text>
+<rect x="628" y="119" width="22" height="22" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="658" y="136" font-size="18" fill="#000">Iout (white)</text>
+<text x="190" y="378" font-size="18" fill="#000" text-anchor="end">n.c.</text>
+<text x="620" y="378" font-size="18" fill="#000">n.c.</text>
+</svg>

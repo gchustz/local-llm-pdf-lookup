@@ -1,0 +1,423 @@
+{
+ "queries": [
+  {
+   "query": "names of the two flatmates in the kettle comic",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "comic-cast-names"
+   ],
+   "answer": "The flatmates are Dov Ketteridge, a repairman, and Pim Achterberg, a freelance accountant.",
+   "id": "visual-tune-1-01"
+  },
+  {
+   "query": "fixed by friday opening hours",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "comic-shop-hours"
+   ],
+   "answer": "Dov says Fixed by Friday opens at 8:30 and closes at 5.",
+   "id": "visual-tune-1-02"
+  },
+  {
+   "query": "who printed the tidemill hall posters",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "posters-printer-index"
+   ],
+   "answer": "Paper Weather’s printers’ indexes credit Tidemill Press for Brass Orchard and Ferrule & Sons, Bristow Lane, for the theatre posters Ballast and The Long Interval (plates 21 and 22).",
+   "id": "visual-tune-1-03",
+   "proof": [
+    "The Brass Orchard poster for Tidemill Hall was a screenprint run of 120.",
+    "Tidemill Press | Tidemill | Brass Orchard",
+    "Tidemill Hall | 21, 22 | Ferrule & Sons | Bristow Lane"
+   ]
+  },
+  {
+   "query": "which magazine covers did mina do",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "portfolio-editorial-client"
+   ],
+   "answer": "Mina illustrated the covers of The Tidewater Review in spring 2024.",
+   "id": "visual-tune-1-04"
+  },
+  {
+   "query": "glass shepard poster how many colours",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "posters-shepherd-colours"
+   ],
+   "answer": "The Glass Shepherd poster for the Wexmoor Playhouse was printed in three colours.",
+   "id": "visual-tune-1-05"
+  },
+  {
+   "query": "brass orchard print run",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "posters-brass-orchard-run"
+   ],
+   "answer": "The Brass Orchard poster for Tidemill Hall was screenprinted in a run of 120.",
+   "id": "visual-tune-1-06"
+  },
+  {
+   "query": "price of the ochre wren chair",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "cat-price-wren-side",
+    "cat-wren-side-look"
+   ],
+   "answer": "The ochre one is the Wren Side Chair, which costs £240. The errata insert doesn't change that price.",
+   "id": "visual-tune-1-07"
+  },
+  {
+   "query": "how many copies first edition lamplighters errand",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "silent-colophon-edition"
+   ],
+   "answer": "The colophon says the first edition was 300 numbered copies, published by Harrowgate Small Press in March 2021.",
+   "id": "visual-tune-1-08"
+  },
+  {
+   "query": "what's the rent now in upstairs at the kettle",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "comic-rent-new",
+    "comic-rent-old"
+   ],
+   "answer": "It's £695 a month from 1 June, according to the landlord's rent notice. That replaces the £640 Pim mentions earlier.",
+   "id": "visual-tune-1-09"
+  },
+  {
+   "query": "hollin delivery charge",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "cat-delivery-new",
+    "cat-delivery-old"
+   ],
+   "answer": "Under the errata insert, delivery is a flat £40 and free on orders over £600. This replaces the £35 per order in the main price list.",
+   "id": "visual-tune-1-10"
+  },
+  {
+   "query": "which book has the birdcage lantern thing, blue glass",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "silent-blue-lantern"
+   ],
+   "answer": "It's in The Lamplighter's Errand, on a market stall on page 6, panel 4. That's the only place it appears.",
+   "id": "visual-tune-1-11"
+  },
+  {
+   "query": "where does the raincoat woman actually get a name",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "portfolio-marisol-name"
+   ],
+   "answer": "Only in Mina Okafor-Strand's Selected Work. Her character sheet names her Marisol Quint, the ferry-keeper's daughter.",
+   "id": "visual-tune-1-12"
+  },
+  {
+   "query": "which pdf has seat height of the wren chairs",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "cat-wren-shared-spec"
+   ],
+   "answer": "The Hollin & Daughters Spring Collection 2024 catalogue. Both Wren chairs are listed with a 46 cm seat height, a solid ash frame and a rush seat.",
+   "id": "visual-tune-1-13"
+  },
+  {
+   "query": "comic where green bob lady walks past a shop window",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "comic-raincoat-cameo"
+   ],
+   "answer": "Upstairs at the Kettle. On page 9 an unnamed woman with a green bob, a crescent scar and a mustard raincoat walks past the shop window.",
+   "id": "visual-tune-1-14"
+  },
+  {
+   "query": "ferry funnel colour lamplighter",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "silent-ferry-funnel"
+   ],
+   "answer": "The night ferry's funnel is green with two white bands.",
+   "id": "visual-tune-1-15"
+  },
+  {
+   "query": "time on the clock in the lighthouse",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "silent-lighthouse-clock"
+   ],
+   "answer": "The lighthouse wall clock shows ten past four.",
+   "id": "visual-tune-1-16"
+  },
+  {
+   "query": "number on the post box at the end",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "silent-postbox-17"
+   ],
+   "answer": "She posts the letter into a red pillar box numbered 17.",
+   "id": "visual-tune-1-17"
+  },
+  {
+   "query": "lantern moths poster date and venue hidden in the wings",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "posters-moths-date-venue"
+   ],
+   "answer": "'14 OCT' and 'GULLHAVEN CORN EXCHANGE' are worked into the moths' wing patterns.",
+   "id": "visual-tune-1-18"
+  },
+  {
+   "query": "the chair they fix in the kettle comic is it one of the hollin chairs",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "comic-chair-repair",
+    "cat-wren-side-look"
+   ],
+   "answer": "Upstairs at the Kettle, chapter 1, shows an ochre chair with square tapered legs and bare wood showing at the seat edge. The Hollin catalogue’s Wren Side Chair has the same colour and leg shape, with a woven rush seat. The comic gives no maker, so the identification is yours to judge.",
+   "id": "visual-tune-1-19",
+   "proof": [
+    "It's painted a rich earthy ochre all over, rubbed through to bare wood at the front edge of the seat.",
+    "Four straight square-section legs taper evenly from broad square shoulders to small square feet.",
+    "The solid ash frame is finished in warm ochre, with four straight square tapered legs narrowing cleanly toward the floor, a hand-woven natural river rush envelope seat"
+   ]
+  },
+  {
+   "query": "every place the mustard raincoat woman turns up",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "silent-protagonist-look",
+    "comic-raincoat-cameo",
+    "portfolio-marisol-name"
+   ],
+   "answer": "The Lamplighter’s Errand (March 2021) follows an unnamed green-haired woman with a mustard coat and a scar under her left eye. A similar woman passes the shop in Upstairs at the Kettle, page 9. Mina’s portfolio names her design for the 2020 novel Marisol Quint and shows the scar under her right eye. Whether all three depict the same woman is yours to judge.",
+   "id": "visual-tune-1-20",
+   "proof": [
+    "She is tall, with a cropped green bob, a crescent-shaped scar under her LEFT eye (on the viewer's right as she faces us) and a mustard raincoat",
+    "a tall woman with a neat green bob, a crescent scar high on her near cheek and a mustard raincoat walks past in profile",
+    "The character I am proudest of is Marisol Quint, the ferry-keeper's daughter.",
+    "a small pale crescent-shaped scar is clearly drawn beneath her right eye (the eye on the viewer's left in the front view)"
+   ]
+  },
+  {
+   "query": "2 teal wren chairs delivered total cost",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "cat-wren-dining-look",
+    "cat-errata-wren-dining",
+    "cat-delivery-new"
+   ],
+   "answer": "The Hollin catalogue shows the Wren Dining Chair in teal. Its errata insert sets the price at £275 each from 1 March 2024 and delivery at £40, free on orders over £600. You’ll need to calculate the delivered total for two.",
+   "id": "visual-tune-1-21",
+   "proof": [
+    "The solid ash frame is finished in deep teal, with four lathe-turned bobbin legs shaped with continuous rounded bead profiles from top to floor",
+    "Reluctantly, therefore, the Wren Dining Chair rises to £275 from 1 March 2024.",
+    "Orders confirmed before that date remain honoured at the earlier printed price, and our compact Wren Side Chair is unaffected by this change.",
+    "Replacing the earlier delivery charge printed in the ordering table, delivery becomes a flat £40, and is free on orders over £600."
+   ]
+  },
+  {
+   "query": "difference between the two wren chairs",
+   "before": [],
+   "type": "comparison",
+   "hard": false,
+   "facts": [
+    "cat-wren-side-look",
+    "cat-wren-dining-look",
+    "cat-wren-shared-spec"
+   ],
+   "answer": "The Hollin catalogue shows the Side Chair in ochre with square tapered legs and the Dining Chair in teal with turned bobbin legs. Both descriptions give ash frames, rush seats and 46 cm seat heights. The price list instead specifies ash or oak and solid saddle seats. The Side is 45 × 46 × 84 cm (£240), the taller-backed Dining 46 × 48 × 89 cm (£275 from 1 March 2024 under the errata).",
+   "id": "visual-tune-1-22",
+   "proof": [
+    "Both the ochre finish and the crisp square tapered legs are unmistakably visible.",
+    "Both the teal finish and the turned bobbin legs are unmistakably visible.",
+    "HD-101 | Wren Side Chair | Oiled English ash or oak; shaped solid saddle seat | 45 × 46 × 84 cm | 4–5 weeks | £240",
+    "HD-102 | Wren Dining Chair | Oiled English ash or oak; taller spindle back, solid saddle seat | 46 × 48 × 89 cm | 4–5 weeks | £255"
+   ]
+  },
+  {
+   "query": "mina day rate old vs new",
+   "before": [],
+   "type": "comparison",
+   "hard": false,
+   "facts": [
+    "portfolio-day-rate-old",
+    "portfolio-day-rate-new"
+   ],
+   "answer": "The About page gives £320 a day. The rates table raises it to £380 from 1 July 2025, and that's the current rate.",
+   "id": "visual-tune-1-23"
+  },
+  {
+   "query": "scar under which eye, left or right?",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "silent-protagonist-look",
+    "portfolio-scar-side"
+   ],
+   "answer": "The two sources disagree. The Lamplighter's Errand draws the crescent scar under her left eye, but Mina's Marisol turnaround sheet puts it under her right.",
+   "id": "visual-tune-1-24"
+  },
+  {
+   "query": "did mina do the lantern moths poster",
+   "before": [],
+   "type": "comparison",
+   "hard": true,
+   "facts": [
+    "posters-moths-credit",
+    "portfolio-moths-claim"
+   ],
+   "answer": "Mina’s portfolio says she designed the 2017 Pearl Street Wash House poster herself. Paper Weather credits the 2018 Gullhaven Corn Exchange poster to Odd Pilgrim Studio. They show different posters.",
+   "id": "visual-tune-1-25",
+   "proof": [
+    "I designed the Lantern Moths poster entirely on my own in 2017, before I had any affiliation with a studio.",
+    "LANTERN MOTHS | WITH THE SUNDAY BATHERS | PEARL STREET WASH HOUSE | FRIDAY 6 OCTOBER | DOORS 7.30 | £5 ON THE DOOR | ALL AGES",
+    "14 OCT | GULLHAVEN CORN EXCHANGE",
+    "The design is credited to Odd Pilgrim Studio, 2018."
+   ]
+  },
+  {
+   "query": "what's in the paper weather poster book roughly",
+   "before": [],
+   "type": "overview",
+   "hard": true,
+   "facts": [
+    "posters-moths-credit",
+    "posters-brass-orchard-run",
+    "posters-shepherd-colours",
+    "posters-printer-index"
+   ],
+   "answer": "Paper Weather collects regional screenprinted gig and theatre posters from 2016–2022, with captions and printers’ indexes. Examples include Lantern Moths, Brass Orchard and The Glass Shepherd. For Tidemill Hall, the indexes credit Tidemill Press for Brass Orchard and Ferrule & Sons for theatre plates 21 and 22.",
+   "id": "visual-tune-1-26",
+   "proof": [
+    "This folio gathers screenprinted gig and theatre posters made in and around the region between 2016 and 2022.",
+    "The Brass Orchard poster for Tidemill Hall was a screenprint run of 120.",
+    "Tidemill Press | Tidemill | Brass Orchard",
+    "Tidemill Hall | 21, 22 | Ferrule & Sons | Bristow Lane"
+   ]
+  },
+  {
+   "query": "and what date was it on",
+   "before": [
+    "glass shepard poster how many colours"
+   ],
+   "type": "follow-up",
+   "hard": true,
+   "facts": [
+    "posters-shepherd-date-original",
+    "posters-shepherd-postponed"
+   ],
+   "answer": "The printed date is 3 March 2019, but a red diagonal overprint reads 'POSTPONED: 21 APRIL'. So 21 April is the later date.",
+   "id": "visual-tune-1-27"
+  },
+  {
+   "query": "her portfolio says 2020 tho, which is right",
+   "before": [
+    "how many copies first edition lamplighters errand"
+   ],
+   "type": "follow-up",
+   "hard": true,
+   "facts": [
+    "silent-colophon-edition",
+    "portfolio-errand-year"
+   ],
+   "answer": "Mina’s portfolio dates the novel to 2020. The Lamplighter’s Errand colophon dates Harrowgate Small Press’s first edition of 300 numbered copies to March 2021. Neither explains the difference, so you’ll need to decide which date applies.",
+   "id": "visual-tune-1-28",
+   "proof": [
+    "First edition of 300 numbered copies, published by Harrowgate Small Press in March 2021.",
+    "I designed her for Tamsin Oyelaran's novel The Lamplighter's Errand, which was published in 2020, and she appears on the cover and in a set of chapter-opening spot illustrations inside."
+   ]
+  },
+  {
+   "query": "what does the letter say lamplighter",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "The library doesn't say. The comic is wordless, and the closest it gets is showing her post the letter into pillar box 17 at dawn.",
+   "id": "visual-tune-1-29"
+  },
+  {
+   "query": "hollin oak bench price",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [],
+   "answer": "The Hollin catalogue’s seating price list gives £360 for the small two-seat oak Bramley Bench and £440 for the large three-seat version, including VAT.",
+   "id": "visual-tune-1-30",
+   "proof": [
+    "HD-109 | Bramley Bench (Small) | Oiled English oak; through-wedged tenons, seats two | 130 × 36 × 45 cm | 4–5 weeks | £360",
+    "HD-110 | Bramley Bench (Large) | Oiled English oak; through-wedged tenons, seats three | 175 × 36 × 45 cm | 4–5 weeks | £440"
+   ]
+  },
+  {
+   "query": "who printed lantern moths",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [],
+   "answer": "Paper Weather’s printers’ index lists Odd Pilgrim Studio, Gullhaven, for the 2018 Lantern Moths poster. Mina’s portfolio does not name a printer for her 2017 poster.",
+   "id": "visual-tune-1-31",
+   "proof": [
+    "A printers' index follows the plates, listing the workshops by name and town.",
+    "Odd Pilgrim Studio | Gullhaven | Lantern Moths",
+    "The design is credited to Odd Pilgrim Studio, 2018."
+   ]
+  },
+  {
+   "query": "mina flat fee for a book cover",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "The portfolio doesn't give a per-cover fee. The closest is her day rate, which is £380 from 1 July 2025 (previously £320).",
+   "id": "visual-tune-1-32"
+  }
+ ]
+}

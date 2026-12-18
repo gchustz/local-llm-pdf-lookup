@@ -1,0 +1,320 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Appendices",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Appendix A: Data and Code Availability",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "th-raw-data-archive"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "All raw experimental data from this thesis—including unprocessed isotope-ratio mass spectrometry peak files, headspace gas concentration logs, gravimetric moisture records, and the full suite of analysis scripts behind Chapters 3 through 5—are deposited in the University of Kestrel Downs institutional repository under accession KD-SOIL-0193. Preparing this archive proved more humbling than I had anticipated. When I went back to my 2017 incubation folders during Chapter 4, much of the detective work came from untangling intermediate spreadsheets where blank corrections had been pasted over raw readings. Rather than leave the same trap for a future student, or for myself five years from now, the deposit preserves every instrument export intact alongside scripted routines that rebuild each summary table and figure from scratch.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Tabular records are stored as plain UTF-8 comma-separated files accompanied by header dictionaries detailing units, analytical detection limits, and calibration run dates for the Kestrel Downs Isotope Facility reference gases. Individual vessels follow a four-part code naming site, chapter, treatment, and bench replicate (for example, AF-C3-CTL-04 denotes Alder Fen, Chapter 3, unamended control, jar 4). Whenever a jar cracked on the bench or failed a septum pressure check, I kept its original identifier in the raw tables and flagged the lost readings instead of renumbering the remaining replicates.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "01_irms_exports/: unprocessed chromatogram tables and drift-standard checks across all 2018–2021 analytical batches.",
+    "02_headspace_flux/: raw CO2 mixing ratios, calibrated headspace volumes, dry soil masses, and empty blank-jar readings.",
+    "03_rewetting_logs/: daily gravimetric water additions and pre-incubation schedules for the Chapter 5 moisture-history series.",
+    "04_analysis_scripts/: self-contained scripts computing time-varying end-members, two-source mixing partitions, and replicate power curves.",
+    "MANIFEST_SHA256.txt: complete file inventory, variable definitions, and verification checksums generated on 2021-09-24."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Appendix B: Raw Jar Tables",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Because the complete experimental record spans more than two hundred incubation vessels across two subsoils and five pre-incubation durations, I include two foundational jar-level tables here in print. Table B.1 compiles the unamended Alder Fen subsoil controls (55–75 cm) used to document end-member δ13C drift over 28 days in Chapter 3. Table B.2 reports the individual replicate fluxes and bulk respired isotope signatures from the Chalkwell Ridge subsoil (60–80 cm) in Chapter 4's re-evaluation of glucose priming. The larger rewetting matrices from Chapter 5 are held in full within the archived digital files.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Jar ID",
+     "Dry soil (g)",
+     "Day 3 flux",
+     "Day 3 δ13C",
+     "Day 14 flux",
+     "Day 14 δ13C",
+     "Day 28 flux",
+     "Day 28 δ13C",
+     "Bench note"
+    ],
+    [
+     "AF-C3-CTL-01",
+     "50.1",
+     "4.82",
+     "-23.8",
+     "3.15",
+     "-25.2",
+     "2.04",
+     "-26.4",
+     "OK"
+    ],
+    [
+     "AF-C3-CTL-02",
+     "49.8",
+     "5.11",
+     "-23.6",
+     "3.42",
+     "-25.0",
+     "2.19",
+     "-26.2",
+     "OK"
+    ],
+    [
+     "AF-C3-CTL-03",
+     "50.3",
+     "4.65",
+     "-24.0",
+     "2.98",
+     "-25.4",
+     "1.95",
+     "-26.6",
+     "OK"
+    ],
+    [
+     "AF-C3-CTL-04",
+     "50.0",
+     "4.94",
+     "-23.9",
+     "—",
+     "—",
+     "—",
+     "—",
+     "Septum leak day 11; excluded"
+    ],
+    [
+     "AF-C3-CTL-05",
+     "49.7",
+     "5.28",
+     "-23.7",
+     "3.36",
+     "-25.1",
+     "2.27",
+     "-26.3",
+     "OK"
+    ],
+    [
+     "AF-C3-CTL-06",
+     "50.2",
+     "4.71",
+     "-24.1",
+     "3.09",
+     "-25.5",
+     "1.88",
+     "-26.7",
+     "OK"
+    ],
+    [
+     "AF-C3-CTL-07",
+     "49.9",
+     "5.03",
+     "-23.8",
+     "3.24",
+     "-25.2",
+     "2.11",
+     "-26.5",
+     "Re-crimped day 7"
+    ],
+    [
+     "AF-C3-CTL-08",
+     "50.1",
+     "4.89",
+     "-23.9",
+     "3.18",
+     "-25.3",
+     "2.06",
+     "-26.4",
+     "OK"
+    ]
+   ],
+   "text": "Fluxes are blank-corrected against three empty glass jars incubated on the same rack; dashes indicate measurements omitted following headspace pressure loss.",
+   "title": "Table B.1. Raw jar-level CO2-C efflux (μg C g⁻¹ d⁻¹) and respired δ13C (‰) for unamended Alder Fen subsoil controls (55–75 cm, 60% WHC, 20 °C), Chapter 3.",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Jar ID",
+     "Treatment",
+     "Dry soil (g)",
+     "Cum. CO2-C (μg g⁻¹)",
+     "Bulk δ13C (‰)",
+     "Soil-derived C (μg g⁻¹)",
+     "Status"
+    ],
+    [
+     "CW-C4-CTL-01",
+     "Control",
+     "50.0",
+     "79.4",
+     "-25.9",
+     "79.4",
+     "Included"
+    ],
+    [
+     "CW-C4-CTL-02",
+     "Control",
+     "50.2",
+     "96.2",
+     "-25.7",
+     "96.2",
+     "Included"
+    ],
+    [
+     "CW-C4-CTL-03",
+     "Control",
+     "49.9",
+     "85.1",
+     "-26.0",
+     "85.1",
+     "Included"
+    ],
+    [
+     "CW-C4-CTL-04",
+     "Control",
+     "50.1",
+     "98.7",
+     "-25.6",
+     "98.7",
+     "Included"
+    ],
+    [
+     "CW-C4-CTL-05",
+     "Control",
+     "49.8",
+     "77.8",
+     "-25.9",
+     "77.8",
+     "Included"
+    ],
+    [
+     "CW-C4-CTL-06",
+     "Control",
+     "50.3",
+     "92.0",
+     "-25.7",
+     "92.0",
+     "Included"
+    ],
+    [
+     "CW-C4-GLU-01",
+     "Glucose",
+     "50.1",
+     "176.4",
+     "-19.2",
+     "95.6",
+     "Included"
+    ],
+    [
+     "CW-C4-GLU-02",
+     "Glucose",
+     "49.9",
+     "188.2",
+     "-19.4",
+     "104.6",
+     "Included"
+    ],
+    [
+     "CW-C4-GLU-03",
+     "Glucose",
+     "50.0",
+     "169.5",
+     "-18.8",
+     "87.1",
+     "Included"
+    ],
+    [
+     "CW-C4-GLU-04",
+     "Glucose",
+     "50.2",
+     "—",
+     "—",
+     "—",
+     "Rim crack day 9"
+    ],
+    [
+     "CW-C4-GLU-05",
+     "Glucose",
+     "49.7",
+     "181.0",
+     "-19.3",
+     "99.3",
+     "Included"
+    ],
+    [
+     "CW-C4-GLU-06",
+     "Glucose",
+     "50.1",
+     "172.8",
+     "-19.0",
+     "91.2",
+     "Included"
+    ],
+    [
+     "CW-C4-GLU-07",
+     "Glucose",
+     "49.8",
+     "191.4",
+     "-19.5",
+     "107.7",
+     "Included"
+    ],
+    [
+     "CW-C4-GLU-08",
+     "Glucose",
+     "50.0",
+     "166.9",
+     "-19.0",
+     "88.1",
+     "Included"
+    ]
+   ],
+   "text": "Soil-derived C in glucose-amended jars is partitioned using the 21-day flux-weighted control end-member (-25.8‰) rather than the fixed Day 1 baseline (-23.4‰) applied in Varga-Holt and Okafor-Lindqvist (2017).",
+   "title": "Table B.2. Raw 21-day cumulative respiration and bulk respired δ13C for Chalkwell Ridge subsoil (60–80 cm) in the Chapter 4 revisit (C4 glucose substrate, -11.4‰).",
+   "type": "table"
+  }
+ ]
+}

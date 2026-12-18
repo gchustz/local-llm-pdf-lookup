@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460">
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c0e8f8"/>
+      <stop offset="1" stop-color="#e5f5fc"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="460" fill="#ffffff"/>
+  <path d="M40 244 C80 188.50 120 138 160 138 C200 138 240 188.50 280 244 C320 299.50 360 350 400 350 C440 350 480 299.50 520 244 C560 188.50 600 138 640 138 C680 138 720 188.50 760 244 L760 426 L40 426 Z" fill="url(#water)"/>
+  <g fill="none" stroke="#93a8b5" stroke-width="1.4" stroke-dasharray="5 5">
+    <path d="M160 67 V132 M640 67 V132"/>
+    <path d="M169 138 H400"/>
+  </g>
+  <path d="M40 244 H760" fill="none" stroke="#577887" stroke-width="1.8" stroke-dasharray="9 6"/>
+  <path d="M40 244 C80 188.50 120 138 160 138 C200 138 240 188.50 280 244 C320 299.50 360 350 400 350 C440 350 480 299.50 520 244 C560 188.50 600 138 640 138 C680 138 720 188.50 760 244" fill="none" stroke="#12688f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#6246a5" stroke="#6246a5" stroke-linejoin="round">
+    <path d="M162 67 H638" fill="none" stroke-width="2.5"/>
+    <path d="M160 67 L174 61.5 L171 67 L174 72.5 Z M640 67 L626 61.5 L629 67 L626 72.5 Z" stroke-width="1"/>
+    <path d="M160 58 V76 M640 58 V76" fill="none" stroke-width="1.5"/>
+  </g>
+  <text x="400" y="43" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="600" fill="#6246a5">Wavelength, L</text>
+  <g fill="#c65327" stroke="#c65327" stroke-linejoin="round">
+    <path d="M400 140 V348" fill="none" stroke-width="2.5"/>
+    <path d="M400 138 L394.5 152 L400 149 L405.5 152 Z M400 350 L394.5 336 L400 339 L405.5 336 Z" stroke-width="1"/>
+    <path d="M391 138 H409" fill="none" stroke-width="1.5"/>
+  </g>
+  <text x="419" y="205" font-family="sans-serif" font-size="19" font-weight="600" fill="#b74720">Wave height, H</text>
+  <g stroke="#263f4e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M104 108 H126 L157 135"/>
+    <path d="M397 353 L365 385 H343"/>
+  </g>
+  <g fill="#ffffff" stroke="#12688f" stroke-width="2.5">
+    <circle cx="160" cy="138" r="4"/>
+    <circle cx="400" cy="350" r="4"/>
+    <circle cx="640" cy="138" r="4"/>
+  </g>
+  <g font-family="sans-serif" fill="#203b4b">
+    <text x="96" y="114" text-anchor="end" font-size="19" font-weight="600">Crest</text>
+    <text x="333" y="391" text-anchor="end" font-size="19" font-weight="600">Trough</text>
+    <text x="54" y="273" font-size="17" font-weight="500">Still water level (SWL)</text>
+  </g>
+  <g fill="#12688f" stroke="#12688f" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M692 109 H753" fill="none" stroke-width="3"/>
+    <path d="M759 109 L744 102 L747 109 L744 116 Z" stroke-width="1"/>
+  </g>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d9aa3"/><stop offset="1" stop-color="#d9d6c8"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.6" r="0.6"><stop offset="0" stop-color="#ffc861"/><stop offset="0.5" stop-color="#e8721e"/><stop offset="1" stop-color="#5a1c08"/></radialGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5a40"/><stop offset="1" stop-color="#6b4331"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e6a62"/><stop offset="1" stop-color="#4a4640"/></linearGradient>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/>
+<!-- clouds -->
+<ellipse cx="520" cy="60" rx="140" ry="30" fill="#7b8791" opacity=".7"/>
+<ellipse cx="700" cy="110" rx="110" ry="24" fill="#8995a0" opacity=".7"/>
+<ellipse cx="400" cy="120" rx="80" ry="16" fill="#f1efe2" opacity=".8"/>
+<!-- rooftops background right -->
+<polygon points="330,300 330,210 400,160 470,210 470,300" fill="#7a5c4c"/>
+<polygon points="600,300 600,190 690,140 800,200 800,300" fill="#69503f"/>
+<polygon points="460,300 460,240 520,205 600,245 600,300" fill="#85685a"/>
+<rect x="420" y="170" width="16" height="40" fill="#5a4034"/>
+<rect x="650" y="110" width="18" height="45" fill="#4e382d"/>
+<!-- rain streaks faint -->
+<g stroke="#e8eef2" stroke-width="1" opacity=".5"><path d="M60 20l-6 22M120 60l-6 22M200 30l-6 22M260 90l-6 22M300 40l-6 22M340 100l-6 22"/></g>
+<!-- bakery building -->
+<rect x="0" y="120" width="340" height="400" fill="url(#wall)"/>
+<g stroke="#4d2f22" stroke-width="2" opacity=".6"><path d="M0 170h340M0 220h340M0 270h340M0 320h340M0 370h340M0 420h340M0 470h340"/></g>
+<polygon points="-10,130 170,60 350,130 350,150 -10,150" fill="#3f2a22"/>
+<!-- oven -->
+<path d="M30 520V280a120 120 0 0 1 240 0V520z" fill="#a8a095"/>
+<path d="M60 520V285a90 90 0 0 1 180 0V520z" fill="#2a1409"/>
+<path d="M75 500V290a75 75 0 0 1 150 0V500z" fill="url(#glow)"/>
+<path d="M90 420h120M90 460h120" stroke="#3a1a08" stroke-width="4"/>
+<!-- loaves in oven -->
+<g fill="#c8661c" stroke="#7a3410" stroke-width="2"><ellipse cx="115" cy="410" rx="28" ry="14"/><ellipse cx="180" cy="408" rx="30" ry="14"/><ellipse cx="145" cy="450" rx="30" ry="14"/><ellipse cx="200" cy="452" rx="22" ry="12"/></g>
+<!-- ground -->
+<rect x="0" y="500" width="800" height="100" fill="url(#gr)"/>
+<path d="M0 540h800M0 575h800" stroke="#38342f" stroke-width="2"/>
+<ellipse cx="560" cy="560" rx="70" ry="8" fill="#8fa3b0" opacity=".5"/>
+<!-- peel -->
+<rect x="160" y="395" width="260" height="9" rx="3" fill="#b88a4e" transform="rotate(-12 160 395)"/>
+<ellipse cx="170" cy="395" rx="40" ry="10" fill="#c99a5c" transform="rotate(-12 170 395)"/>
+<g transform="rotate(-12 170 395)"><ellipse cx="160" cy="388" rx="26" ry="10" fill="#d0782a" stroke="#7a3410" stroke-width="2"/><ellipse cx="205" cy="388" rx="24" ry="9" fill="#c8661c" stroke="#7a3410" stroke-width="2"/></g>
+<!-- baker -->
+<g>
+<path d="M285 520l-8-150q0-30 30-35l40 0q28 5 28 35l-6 150z" fill="#f2efe6" stroke="#bbb5a5" stroke-width="2"/>
+<path d="M300 380q25 20 55 0" stroke="#bbb5a5" fill="none" stroke-width="2"/>
+<rect x="290" y="440" width="70" height="75" fill="#e4dfd0"/>
+<circle cx="335" cy="320" r="27" fill="#e0a984"/>
+<path d="M308 312q0-35 27-35t28 35z" fill="#fff" stroke="#bbb5a5" stroke-width="2"/>
+<rect x="308" y="296" width="55" height="14" fill="#fff" stroke="#bbb5a5" stroke-width="2"/>
+<circle cx="327" cy="322" r="2.5" fill="#2a1a10"/><circle cx="348" cy="320" r="2.5" fill="#2a1a10"/>
+<path d="M326 335q10 5 20-1" stroke="#7a3a2a" stroke-width="2" fill="none"/>
+<path d="M320 312l10-3M345 310l10 2" stroke="#4a3020" stroke-width="2"/>
+<!-- arm to peel -->
+<path d="M300 370l-60 22" stroke="#f2efe6" stroke-width="20" stroke-linecap="round"/>
+<circle cx="238" cy="393" r="9" fill="#e0a984"/>
+<!-- arm offering roll -->
+<path d="M368 370l50 20" stroke="#f2efe6" stroke-width="20" stroke-linecap="round"/>
+<circle cx="425" cy="395" r="9" fill="#e0a984"/>
+<ellipse cx="438" cy="384" rx="14" ry="10" fill="#c8802e" stroke="#7a3410" stroke-width="2"/>
+</g>
+<!-- customers: three in line, last is woman -->
+<!-- customer 1 -->
+<g>
+<rect x="470" y="440" width="18" height="75" fill="#3a4a5a"/><rect x="492" y="440" width="18" height="75" fill="#33414f"/>
+<path d="M462 445l6-90q4-20 30-20t30 20l6 90z" fill="#5b7a8c"/>
+<circle cx="498" cy="318" r="19" fill="#d9a07c"/>
+<path d="M480 314q4-24 20-22t18 20q-18-10-38 2z" fill="#3a2a20"/>
+<path d="M470 360l-16 38" stroke="#5b7a8c" stroke-width="14" stroke-linecap="round"/>
+<circle cx="452" cy="402" r="7" fill="#d9a07c"/><circle cx="452" cy="396" r="6" fill="#e3b53c" stroke="#8a6a10"/>
+</g>
+<!-- customer 2 -->
+<g>
+<rect x="565" y="445" width="18" height="70" fill="#4a3a30"/><rect x="587" y="445" width="18" height="70" fill="#3d2f27"/>
+<path d="M556 450l6-85q4-20 30-20t30 20l6 85z" fill="#9a5a3a"/>
+<circle cx="592" cy="330" r="19" fill="#c28a66"/>
+<path d="M573 328q2-26 20-24t20 24q-20-10-40 0z" fill="#222"/>
+<path d="M565 368l-16 36" stroke="#9a5a3a" stroke-width="14" stroke-linecap="round"/>
+<circle cx="547" cy="408" r="7" fill="#c28a66"/><circle cx="546" cy="402" r="6" fill="#e3b53c" stroke="#8a6a10"/>
+</g>
+<!-- woman -->
+<g>
+<path d="M670 520l-4-110h50l-4 110z" fill="#6b3f5a"/>
+<path d="M660 520q-8 0-4 8h30q4-8-4-8zM706 520q-6 0-2 8h30q4-8-4-8z" fill="#2b1a1a"/>
+<path d="M655 420l8-70q6-20 32-20t32 20l8 70z" fill="#b5497a"/>
+<path d="M655 420q40 20 80 0v12q-40 20-80 0z" fill="#8a3560"/>
+<circle cx="695" cy="312" r="20" fill="#e3b08c"/>
+<path d="M674 316q-4-34 22-34t22 34q-4-16-22-16t-22 16zM674 316q-8 30 0 50l10-8z" fill="#5a2a1a"/>
+<circle cx="700" cy="314" r="2" fill="#2a1a10"/><path d="M696 326q5 2 9 0" stroke="#7a3a2a" fill="none" stroke-width="1.5"/>
+<path d="M722 360l14 36" stroke="#b5497a" stroke-width="13" stroke-linecap="round"/>
+<circle cx="738" cy="400" r="7" fill="#e3b08c"/><circle cx="740" cy="394" r="6" fill="#e3b53c" stroke="#8a6a10"/>
+<path d="M668 360l-12 30" stroke="#b5497a" stroke-width="13" stroke-linecap="round"/>
+<path d="M742 290q6-8 4-18M752 296q10-4 14-14" stroke="#555" stroke-width="1" fill="none" opacity="0"/>
+</g>
+<!-- shake motion marks -->
+<path d="M678 290q-8 4-8 12M716 290q8 4 8 12" stroke="#444" stroke-width="2" fill="none"/>
+<!-- steam -->
+<path d="M400 340q-10-20 5-35t0-30" stroke="#fff" stroke-width="4" fill="none" opacity=".4"/>
+</svg>

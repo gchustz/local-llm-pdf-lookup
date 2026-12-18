@@ -1,0 +1,338 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "title": "",
+   "text": "Shoreline Creatures",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The reader who has followed my advice in the previous chapter will have bought stout boots, a notebook with an oilcloth cover, and a flask of something warming. He will now be standing on a beach at an unreasonable hour, because the tide does not consult our convenience. I have arranged the creatures below in the order in which one is most likely to meet them as one walks seaward from the dune grass: the crabs first, being tiresomely common, and the wyrms last, being (I am pleased to report) not common at all.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "A word on method. Every beast here has been observed by me personally, or by a correspondent whose handwriting I trust. Where I have relied on a fisherman's account I have said so, and where the fisherman was plainly drunk I have said that too. Measurements are given in feet because my tape is marked in feet, and distances are given in paces because my legs are not.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Shrike Crab",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Of all the shore's inhabitants, the Shrike Crab is the one I would least like to see added to a stew, for the simple reason that it would object. It is a squat, slate-blue crab about the size of a hay cart wheel, with a carapace so crusted in limpets and dried weed that the unwary mistake it for a rock pool's retaining wall. It takes its name from the habit, first recorded by a Mistress Orrel of Dunmarrow, of impaling prey (small gulls, stray eels, once a surveyor's theodolite) upon the spiked ridge of its back and leaving them there to ripen.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "It lies half-buried in wet shingle at the lower tideline and waits. Prey that steps within a pace is seized by one pincer and presented to the other, which does the cutting. I have watched this performance from a distance of forty paces through a borrowed spyglass and I do not propose to repeat the experiment. The creature is not clever, but it is patient, and patience in a crab is a considerable thing.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 2-1: The Shrike Crab",
+   "text": "The Shrike Crab is slow on land but surprisingly quick in water, where its speed is doubled.",
+   "items": [],
+   "rows": [
+    [
+     "Characteristic",
+     "Value"
+    ],
+    [
+     "Challenge Rating",
+     "2"
+    ],
+    [
+     "Armor Class",
+     "15 (natural armor, barnacle crust)"
+    ],
+    [
+     "Hit Points",
+     "39"
+    ],
+    [
+     "Speed",
+     "20 ft., swim 40 ft."
+    ],
+    [
+     "Attacks",
+     "Two pincers, 2d8 each"
+    ],
+    [
+     "Senses",
+     "Tremorsense 30 ft."
+    ],
+    [
+     "Habitat",
+     "Shingle, tidal flats, low rock shelves"
+    ]
+   ],
+   "facts": [
+    "best-shrike-crab"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "As to tactics: the crab does not pursue beyond the wet line of the sand, and a party that retreats three or four paces above the high-water wrack is quite safe. I record this with some embarrassment, having learned it by running a great deal further than necessary.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Kelp Hound",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Kelp Hound is neither a hound nor, strictly, made of kelp, but the common name is so thoroughly fixed in coastal speech that I should be doing the reader a disservice by correcting it in the heading. It is a lean, long-legged, otter-furred predator whose pelt is matted with ribbons of brown wrack, so that a pack lying in the shallows resembles nothing so much as a drift of rotting weed. They hunt at slack water, in groups of three to seven, and they communicate by a low, clicking whine that carries remarkably well over wet sand.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The animal's chief peculiarity is its mouth. The gums secrete a greenish bile, which pools along the lower teeth and enters the wound with every bite. Fishwives of the northern coast keep a poultice of crushed samphire and vinegar for the purpose, and I am bound to say that it seems to do some good, though I suspect the vinegar of doing most of it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "table",
+   "title": "Table 2-2: Kelp Hound Bite",
+   "text": "Poisoned creatures suffer the usual penalties on attack rolls and ability checks. A hound will usually bite once and then withdraw to the water to wait for the venom to take hold.",
+   "items": [],
+   "rows": [
+    [
+     "Feature",
+     "Effect"
+    ],
+    [
+     "Bite attack",
+     "+4 to hit, 1d6 piercing"
+    ],
+    [
+     "Venom",
+     "DC 12 Constitution save or the target is poisoned"
+    ],
+    [
+     "Duration",
+     "1 hour, or until a successful remedy"
+    ],
+    [
+     "Pack tactic",
+     "Advantage when an ally is adjacent to the target"
+    ]
+   ],
+   "facts": [
+    "best-kelp-hound-dc"
+   ]
+  },
+  {
+   "type": "aside",
+   "title": "A Note on Taming",
+   "text": "Several correspondents have written to ask whether a Kelp Hound might be raised from a whelp as a sort of aquatic terrier. It may not. A Mr. Pellam of Saltwick kept one for eleven weeks and now keeps a wooden hand. The animals are loyal only to the tide.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Saltcoil Wyrm",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "Here we reach the grandee of the shoreline, and I must ask the reader's patience while I describe it properly, for it has been vilified by ballad-singers and flattered by pamphleteers, and neither party has troubled to look at it closely. The Saltcoil Wyrm is a long, limbless, serpentine creature of a dull pewter colour, whose scales are rimed with crystalline salt that it renews by lying in tidal pools until the water evaporates around it. When it moves across dry shingle the crystals rasp and chime, a sound that old fishermen call \"the sea counting its coins.\"",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "It is a creature of the deep caves beneath sea-cliffs, emerging at the spring tides to hunt seals, stranded porpoises, and on rare occasions the livestock of careless farms. It does not breathe fire, or frost, or anything more exotic than damp air. Its principal weapon is the coil: it wraps the quarry, draws tight, and then simply waits, for the salt on its scales leaches moisture from whatever it grips and weakens the victim long before the muscle does its work.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I have prepared the accompanying plate from sketches made at Gannet Stair, where one specimen lay sunning itself on a ledge for the better part of an afternoon. The human figure beside it is drawn to the same scale and is, I should add, a faithful likeness of my assistant Mr. Tobias Hale, who stood very still and said very little.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "figure",
+   "title": "Plate 2-A: The Saltcoil Wyrm, compared with a human silhouette",
+   "text": "A naturalist's engraving-style plate, black ink on cream paper with fine cross-hatching. A long pewter-coloured serpentine wyrm lies in loose S-curves along a rocky shelf at low tide, its scales drawn with tiny crystalline flecks of salt, its blunt head raised slightly at the right. Beneath it, drawn exactly to the same scale along a horizontal baseline, stands a small solid-black silhouette of an adult human, shown at the left so the viewer can judge how enormous the wyrm is. A thin dimension line with arrowheads runs the full length of the wyrm, from snout to tail tip, with the measurement written on it. A short vertical dimension line beside the human silhouette carries its own label. Light wave lines and a few tide pools in the background.",
+   "items": [
+    "Saltcoil Wyrm",
+    "Human silhouette",
+    "40 ft"
+   ],
+   "rows": [],
+   "facts": [
+    "best-saltcoil-length"
+   ]
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The wyrm is solitary, long-lived and apparently uninterested in treasure, a point on which I differ from the balladeers. Its caves contain bones, driftwood, and a startling quantity of bottles, but nothing that a sensible dragon would hoard. I conclude that it collects only what the sea gives it.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Saltcoil Wyrm",
+   "text": "The creature is cautious of fire and will retreat from a sustained torch flame, though it returns when the light is gone.",
+   "items": [
+    "Type: Large monstrosity",
+    "Challenge Rating: 6",
+    "Alignment: Unaligned",
+    "Speed: 30 ft., swim 50 ft., burrow 10 ft. (sand only)",
+    "Attacks: Bite and constrict",
+    "Special: Salt Rime (creatures grappled take drying damage at the start of each of their turns)",
+    "Vulnerability: Fresh water (acid-like effect, sparingly)",
+    "Habitat: Sea caves, spring-tide ledges"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Lantern Whelk",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The Lantern Whelk is a mollusc of the greatest charm and the smallest danger, and I include it chiefly for the relief of the reader's nerves. It is a spiral-shelled creature about the size of a man's head, whose mantle glows a soft amber at dusk. Villagers of the eastern shore gather the empty shells and set them on windowsills; the glow is said to fade within a fortnight of the animal's death, though I have kept one alive in a saucer for three months and can report that it is an excellent houseguest.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "The glow serves, I believe, to lure the small fish on which it feeds. It also, unfortunately, lures children, and the tide-warden of Corran Quay keeps a bell for the purpose of calling them home.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Lantern Whelk",
+   "text": "Harmless unless provoked, whereupon it withdraws into its shell and weeps a sticky film.",
+   "items": [
+    "Type: Small beast",
+    "Challenge Rating: 1/8",
+    "Alignment: Unaligned",
+    "Speed: 5 ft., swim 15 ft.",
+    "Light: Amber glow, dim light in a 10 ft. radius",
+    "Habitat: Rock pools, harbour walls"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "subheading",
+   "title": "",
+   "text": "The Barnacle Mimic",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "I come now to the creature that has cost me the most sleep. The Barnacle Mimic is a patient ambusher that disguises itself as a cluster of encrusted rocks upon a harbour pier or the hull of a wrecked boat. Its surface is a hard, pale, ridged plate, indistinguishable from the genuine article until it moves. The tell, which I owe to a lighterman of Quillhaven, is that the real barnacle closes in the sun and the false one does not.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "para",
+   "title": "",
+   "text": "What lies beneath the crust is a gelatinous, grey-pink mass bristling with fine feeding tendrils. It grips prey with a sticky adhesive that dries hard in moments, and it digests slowly, so that a victim may remain alive within it for several hours. I will not dwell on this. I will say only that the harbourmasters of three towns have, at my urging, begun the practice of tapping questionable pilings with a stick before mooring.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "record",
+   "title": "Barnacle Mimic",
+   "text": "Its adhesive can be loosened with strong vinegar or a quantity of fresh water, which is why the careful sailor keeps a cask at hand.",
+   "items": [
+    "Type: Medium ooze",
+    "Challenge Rating: 3",
+    "Alignment: Unaligned",
+    "Speed: 10 ft., climb 10 ft.",
+    "Special: False Appearance; Adhesive (grappled creatures are stuck until freed)",
+    "Senses: Blindsight 30 ft.",
+    "Habitat: Piers, hulls, harbour walls"
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "list",
+   "title": "Field Precautions for the Shore",
+   "text": "",
+   "items": [
+    "Study the tide table before leaving the house, not after.",
+    "Tap suspicious rocks with a stick, from a distance.",
+    "Never feed a Kelp Hound, however pitiful.",
+    "Keep vinegar and fresh water in the pack.",
+    "Walk with a companion who runs slower than you."
+   ],
+   "rows": [],
+   "facts": []
+  },
+  {
+   "type": "footnote",
+   "title": "",
+   "text": "Mistress Orrel's journal, held in the parish chest at Dunmarrow, is a model of its kind, though the penmanship declines markedly in the later volumes.",
+   "items": [],
+   "rows": [],
+   "facts": []
+  }
+ ]
+}

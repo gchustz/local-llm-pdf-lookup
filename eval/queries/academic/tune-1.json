@@ -1,0 +1,449 @@
+{
+ "queries": [
+  {
+   "query": "what mechanism did the loess jar exudate paper propose for the priming",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "base-nitrogen-mining"
+   ],
+   "answer": "The 2014 baseline paper proposes microbial nitrogen mining. Its discussion cites a subsoil C:N ratio of 9.8, although Table 1 gives 8.4.",
+   "id": "academic-tune-1-01",
+   "proof": [
+    "We propose microbial nitrogen mining as the mechanism.",
+    "its C:N ratio is 9.8, which is the signature of heavily microbially processed material",
+    "Total N (%) | 0.29 | 0.05\nC:N | 10.7 | 8.4"
+   ]
+  },
+  {
+   "query": "temp and moisture the varnmoor jars were kept at",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "base-incubation-conditions"
+   ],
+   "answer": "The 2014 baseline incubation (§3) used 15 °C and 60% water-holding capacity. The 2017 methods paper's Lower Varnmoor example (§4) used 18 °C and field-moist soil, without specifying a moisture percentage.",
+   "id": "academic-tune-1-02",
+   "proof": [
+    "Jars were incubated in the dark at 15 °C and 60% water-holding capacity, with n = 6 per treatment and depth combination.",
+    "The soil was a sandy loam from the upper 10 cm of the grass ley at Lower Varnmoor.",
+    "The jars stood in the dark at 18 °C."
+   ]
+  },
+  {
+   "query": "why do the replication authors think they got no priming",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "rep-stated-reasons"
+   ],
+   "answer": "They give two reasons. Air-drying and rewetting used up the labile pool, and their exudate dose was lower than in the original study.",
+   "id": "academic-tune-1-03"
+  },
+  {
+   "query": "field injection paper ph cutoff below which no priming happens",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "ft-ph-threshold"
+   ],
+   "answer": "The field-trial paper proposes that priming is absent in soils below pH 4.5.",
+   "id": "academic-tune-1-04"
+  },
+  {
+   "query": "thesis incubator overheated jars excluded which cabinet",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "th-cabinet-b"
+   ],
+   "answer": "Incubator Cabinet B rose to 21 °C on day 11, so its jars were excluded.",
+   "id": "academic-tune-1-05"
+  },
+  {
+   "query": "dose threshold per pulse the review says you need for priming to show up",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "rev-dose-threshold"
+   ],
+   "answer": "The 2023 review proposes a threshold of about 30 µg C g⁻¹ soil per pulse.",
+   "id": "academic-tune-1-06"
+  },
+  {
+   "query": "how many monte carlo iterations in the two pool isotope methods paper",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "meth-monte-carlo"
+   ],
+   "answer": "The methods paper specifies 10,000 draws under Uncertainty propagation and 20,000 estimates for the Varnmoor example in Table 3.",
+   "id": "academic-tune-1-07",
+   "proof": [
+    "We propagate uncertainty by making 10,000 Monte Carlo draws, each draw yielding a complete calculation of P.",
+    "The limits in parentheses are the 2.5 and 97.5 percentiles of 20 000 Monte Carlo estimates."
+   ]
+  },
+  {
+   "query": "preregistration number for the brackwater replication",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "rep-prereg"
+   ],
+   "answer": "It was preregistered on the Open Soil Registry as OSR-2018-0417.",
+   "id": "academic-tune-1-08"
+  },
+  {
+   "query": "min replicate jars per treatment recomended, was it 5?",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "meth-replicates-5",
+    "th-replicates-8"
+   ],
+   "answer": "Yes. The 2017 methods paper (§5) recommends at least five. The 2021 thesis abstract says seven, while §4.5 recommends eight for low-contrast assays and explicitly replaces earlier four-jar advice. Section 6.4 recommends eight for subsoils below 1% organic carbon or a pilot variance check. You must decide which guidance applies.",
+   "id": "academic-tune-1-09",
+   "proof": [
+    "Allow at least 5 replicate jars per treatment, including the water treatment.",
+    "I therefore recommend increasing experimental replication to at least seven independent jars per treatment, paired with concurrent control-jar isotopic measurements at every sampling point.",
+    "I now recommend at least 8 replicate jars per treatment for natural-abundance or low-contrast subsoil priming incubations; this recommendation explicitly replaces the four-jar advice published in Varga-Holt and Okafor-Lindqvist (2017).",
+    "Use at least eight independent replicates (n ≥ 8) per treatment in subsoils below 1% organic carbon, or establish replication from a pilot variance check."
+   ]
+  },
+  {
+   "query": "accession no for the raw data from the old carbon thesis",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "th-raw-data-archive"
+   ],
+   "answer": "The raw data is archived in the university repository under accession KD-SOIL-0193.",
+   "id": "academic-tune-1-10"
+  },
+  {
+   "query": "which paper injected exudate at 40 cm every 10 days through the summer",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "ft-injection-volume"
+   ],
+   "answer": "The 2018 in situ field paper on four upland sites did this. It injected 15 mL of ARE at 40 cm every 10 days from May to September.",
+   "id": "academic-tune-1-11"
+  },
+  {
+   "query": "which one mentions a drought summer at one of the sites",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "ft-lisdune-drought"
+   ],
+   "answer": "The 2018 four-site field injection paper. It reports that summer 2016 rainfall at Lisdune Flats was 38% below the long-term average.",
+   "id": "academic-tune-1-12"
+  },
+  {
+   "query": "where did i read that theres only one multisite field trial of subsoil priming",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "rev-field-gap"
+   ],
+   "answer": "The 2023 review 'Subsoil priming by root exudates: a decade of contested evidence' makes this point.",
+   "id": "academic-tune-1-13"
+  },
+  {
+   "query": "which study reported power analysis like 0.8 to detect 25% effect",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "rep-power"
+   ],
+   "answer": "The 2019 preregistered replication with Brackwater Ridge loess reports 0.8 power to detect a 25% priming effect.",
+   "id": "academic-tune-1-14"
+  },
+  {
+   "query": "what day did primed co2 peak in the original jars and how much above control",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "base-peak-day4"
+   ],
+   "answer": "In the 2014 figure, primed CO2 peaked on day 4 after the first pulse at 2.7 times the control rate.",
+   "id": "academic-tune-1-15"
+  },
+  {
+   "query": "layout of the injection ports around the gas chamber, square grid?",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "ft-port-photo"
+   ],
+   "answer": "The grid is hexagonal, not square. Six ports are spaced 30 cm apart around a central gas chamber.",
+   "id": "academic-tune-1-16"
+  },
+  {
+   "query": "what are the gates in the review's three gate model",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "rev-conceptual-diagram"
+   ],
+   "answer": "The review's diagram shows three gates: carbon supply, nitrogen demand and pH.",
+   "id": "academic-tune-1-17"
+  },
+  {
+   "query": "how much did control respiration drop after rewetting in the replication",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "rep-rewet-flush"
+   ],
+   "answer": "The replication's figure shows control respiration falling by 61% over the first 10 days as the rewetting flush faded.",
+   "id": "academic-tune-1-18"
+  },
+  {
+   "query": "is the low exudate dose enough to explain the failed replication given the threshold idea",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "base-are-dose",
+    "rep-dose-20",
+    "rev-dose-threshold"
+   ],
+   "answer": "The 2014 baseline (§3) used 50 µg C g⁻¹ per pulse, the 2019 replication (§3) used 20, and the 2023 review (§3.3) proposes a provisional threshold of about 30. The replication (§5) says dose and handling cannot be separated. You must judge whether dose alone explains the result.",
+   "id": "academic-tune-1-19",
+   "proof": [
+    "Three ARE pulses of 50 µg C g⁻¹ soil were added on days 0, 7 and 14, giving a cumulative addition of 150 µg C g⁻¹.",
+    "We therefore used three pulses of 20 µg C g⁻¹ because of limited labelled glucose, applied at days 1, 20 and 40 of the incubation.",
+    "I suggest a provisional threshold of about 30 µg C g⁻¹ dry soil per pulse for the appearance of priming.",
+    "Because the dose and the handling were changed together, we cannot say how much each contributed."
+   ]
+  },
+  {
+   "query": "acidic podzol site negative priming does it fit the ph story",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "ft-ostergaard-ph",
+    "ft-ostergaard-neg6",
+    "ft-ph-threshold"
+   ],
+   "answer": "Yes. Ostergaard Heath is a sandy podzol at pH 4.3 and showed −6% priming. That fits the field paper's proposal that priming is absent below pH 4.5.",
+   "id": "academic-tune-1-20"
+  },
+  {
+   "query": "how big does end member drift need to be to kill the priming estimate and did anyone actually see that much drift",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "meth-sensitivity-18",
+    "th-endmember-drift",
+    "rev-endmember-pitfall"
+   ],
+   "answer": "The 2017 methods paper's Varnmoor estimate crosses zero just beyond 1.8‰ depletion relative to controls (Figure 3). The 2021 thesis reports −1.5‰ over 21 days (Figure 3.4) and −3.02‰ over 28 days (Table 4.1). The 2023 review (§4.1) reports a 2.6‰ fall. These are observed changes over time. You must judge how they relate to the modelled displacement.",
+   "id": "academic-tune-1-21",
+   "proof": [
+    "Make the crossing of the dashed rule just to the right of the 1.8 tick clearly visible, with a fine vertical dotted guide from the crossing to the lower axis.",
+    "Day 0 mean: −25.2‰ | Day 21 mean: −26.7‰ | Net 21-day drift: −1.5‰",
+    "Between Day 1 and Day 28, the archived 2016 control jars shifted by −3.02‰",
+    "In the unamended lower Bt material from Fallowstairs the δ¹³C of evolved CO₂ fell by 2.6‰ between days 3 and 18"
+   ]
+  },
+  {
+   "query": "subsoil depth definition 2014 jars vs the field trial",
+   "before": [],
+   "type": "comparison",
+   "hard": true,
+   "facts": [
+    "base-subsoil-def",
+    "ft-subsoil-def"
+   ],
+   "answer": "The 2014 baseline (§1) defines subsoil as 30–60 cm. The 2018 field trial gives 25–50 cm in §1 but uses 35–65 cm in its results and discussion (§§4.1 and 5.1).",
+   "id": "academic-tune-1-22",
+   "proof": [
+    "In this paper, subsoil means the 30–60 cm depth interval.",
+    "Throughout this trial, we define subsoil as the mineral soil sitting directly below the plough layer, from 25 to 50 cm depth.",
+    "Weather contrasts between the two experimental years produced markedly different physical conditions within the 35–65 cm operational subsoil across all four upland locations.",
+    "Defining subsoil operationally as the 35–65 cm mineral zone—strictly below the shallow upland turf layer and historic plough sole—isolated a genuinely energy-limited horizon"
+   ]
+  },
+  {
+   "query": "topsoil vs subsoil priming in the first loess paper",
+   "before": [],
+   "type": "comparison",
+   "hard": false,
+   "facts": [
+    "base-priming-38",
+    "base-topsoil-null"
+   ],
+   "answer": "Subsoil showed +38% soil-derived CO2 over 21 days. Topsoil (0–15 cm) showed only +4%, which was not significant.",
+   "id": "academic-tune-1-23"
+  },
+  {
+   "query": "was soil end member assumed constant or does it drift, which is right",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "meth-endmember",
+    "th-endmember-drift",
+    "th-drift-correction-eq"
+   ],
+   "answer": "The 2017 methods paper assumes a constant −26.4‰ (Choice of end-members). The 2014 baseline reports no control drift (Results). The 2021 thesis reports −1.5‰ over 21 days (Figure 3.4) and uses a time-varying end-member (§4.3). The 2023 review (§4.1) recommends measurement at every harvest. You must judge which assumption applies.",
+   "id": "academic-tune-1-24",
+   "proof": [
+    "For the calculations below we take the mean δ¹³C of CO₂ evolved by the unamended controls, −26.4‰, as the soil end-member and assume that it remains constant for the entire incubation.",
+    "showed no drift in their 13C values and were used throughout as the baseline for priming.",
+    "Day 0 mean: −25.2‰ | Day 21 mean: −26.7‰ | Net 21-day drift: −1.5‰",
+    "On this evidence I recommend measuring the soil end-member in companion unamended vessels at every harvest."
+   ]
+  },
+  {
+   "query": "how long pre incubation after rewetting dried soil, 14 days enough?",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "rev-rewetting",
+    "th-pre-incubation",
+    "th-rewet-recovery"
+   ],
+   "answer": "The 2023 review (§4.2) recommends at least 14 days. The 2021 thesis found +5% at 14 days (non-significant) and +17% at 21 days (Figure 5.2). It recommends 14–21 days with stable respiration and isotope readings (§§5.6 and 6.4). You must judge whether 14 days is enough for your soil.",
+   "id": "academic-tune-1-25",
+   "proof": [
+    "For soils that have been dried I suggest a minimum pre-incubation of 14 days after rewetting, at the temperature and water content intended for the experiment.",
+    "At 14 days: dark slate circle at mean +5% (CI -2% to +12%), with direct text label '+5% (ns)' above the upper whisker.",
+    "At 21 days: warm terracotta filled circle clearly elevated at mean +17% (CI +11% to +23%, with all eight individual replicate points falling between +9% and +25%)",
+    "basal CO2 efflux has fallen within 10% of an asymptotic plateau, and daily drift in unamended respired δ13C sits below analytical repeatability (here, roughly 0.1‰ d⁻¹)."
+   ]
+  },
+  {
+   "query": "overall is exudate subsoil priming real or not across everything",
+   "before": [],
+   "type": "overview",
+   "hard": true,
+   "facts": [
+    "base-priming-38",
+    "rep-priming-null",
+    "rev-meta-19",
+    "rev-decline",
+    "th-synthesis-claim"
+   ],
+   "answer": "The 2014 baseline reports +38% (Table 2), the 2019 replication −3% (non-significant, Table 2), and the 2018 field trial +22% pooled (Table 3). The 2023 review pools 14 studies at +19% (95% CI 7–31%, Figure 2). The 2021 thesis concludes priming is real and under 15% (§6.1), although Figure 5.2 reports significant +17% after 21 days of pre-incubation. You must draw the overall conclusion.",
+   "id": "academic-tune-1-26",
+   "proof": [
+    "Pooled (2016–2017) | 32 | 45.9 ± 3.3 | 56.0 ± 4.4 | 18.3 ± 1.0 | +22% | +12 to +32 | <0.001",
+    "Random effects | ◆ +19% (95% CI 7–31%)",
+    "net priming across the deep horizons studied here stays under 15% of basal soil respiration.",
+    "with bold direct text label '+17%*' printed prominently above the upper whisker so that it is visually unmistakable that priming recovered to +17% only after a 21-day pre-incubation."
+   ]
+  },
+  {
+   "query": "priming result at lisdune flats specifically",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "No priming value is identified for Lisdune Flats. The field trial lists it in §2, but Figure 4 names Corrach Fell (+41%), Tarnbeck Rigg (+34%), Glenvannoch Bank (+19%) and Ostergaard Heath (−6%).",
+   "id": "academic-tune-1-27",
+   "proof": [
+    "Four commercial and common-grazing upland parcels—Varnmoor, Corrach Fell, Lisdune Flats, and Ostergaard Heath—were chosen to capture the range of soils and sward management typical of cool maritime uplands",
+    "Corrach Fell | +41% | Tarnbeck Rigg | +34% | Glenvannoch Bank | +19% | Ostergaard Heath | −6% | Experimental site"
+   ]
+  },
+  {
+   "query": "did anyone use 15n tracer to actually test the n mining hypothesis",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "No document reports a 15N test. The 2014 baseline discussion explicitly says it did not follow 15N. Its later Results report declining mineral N, although §5 says mineral N was not measured. The 2018 field trial (§4.4) reports increased mineral N in 2016.",
+   "id": "academic-tune-1-28",
+   "proof": [
+    "We did not measure extracellular enzyme activity or follow 15N, either of which would test the mechanism more directly.",
+    "We have not measured enzyme activities or mineral nitrogen, so the explanation is a proposal",
+    "Extractable mineral nitrogen in the subsoil ARE jars fell below that of the controls after the first pulse and remained lower to the end",
+    "Extractable mineral nitrogen (KCl-extractable NH₄⁺-N plus NO₃⁻-N) in the 35–65 cm horizon increased noticeably under ARE injection during 2016 (+2.5 mg N kg⁻¹ dry soil over controls, p = 0.009)"
+   ]
+  },
+  {
+   "query": "microbial biomass or enzyme assays in exudate jars",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [],
+   "answer": "The baseline paper (Results) measured microbial biomass by chloroform fumigation extraction at day 21. Biomass increased in both soils, proportionally more in subsoil. Its discussion says extracellular enzyme activity was not measured. The thesis (§5.2.2) also reports pre-dosing microbial biomass assays.",
+   "id": "academic-tune-1-29",
+   "proof": [
+    "Microbial biomass carbon, measured by chloroform fumigation extraction at day 21, was higher in ARE jars than in controls in both soils, but the increase was proportionally larger in the subsoil.",
+    "We did not measure extracellular enzyme activity or follow 15N, either of which would test the mechanism more directly.",
+    "Pre-dosing harvests were assayed for 0.05 M K2SO4-extractable dissolved organic carbon (DOC) and chloroform fumigation–extraction microbial biomass carbon (MBC; extraction factor 0.45; Dahlstrom and Perera, 1994)"
+   ]
+  },
+  {
+   "query": "exudate priming in permafrost or tropical subsoils",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "The library doesn't cover permafrost or tropical soils. All its studies use temperate loess or upland sites, and the review covers 14 studies from 2012–2022.",
+   "id": "academic-tune-1-30"
+  },
+  {
+   "query": "ok and how did they define priming vs the original paper",
+   "before": [
+    "replication of loess exudate study that found nothing, what was the actual number"
+   ],
+   "type": "follow-up",
+   "hard": true,
+   "facts": [
+    "rep-priming-null",
+    "rep-priming-def",
+    "base-priming-def"
+   ],
+   "answer": "The 2014 baseline (§3) uses percentage excess cumulative soil-derived CO₂ at day 21. The 2019 replication (§3) uses absolute excess soil-derived C over 60 days. Its second Discussion instead describes an absolute cumulative CO₂-C difference and says it did not partition by source.",
+   "id": "academic-tune-1-31",
+   "proof": [
+    "Here the priming effect is defined as absolute excess soil-derived C (mg C kg⁻¹) over 60 days",
+    "Primed carbon loss, defined throughout as the absolute difference in cumulative CO2-C (µg C per g dry soil) between exudate-amended and water-only controls, was −3% of control respiration",
+    "we did not partition the evolved CO2 by source, so we cannot say whether any small shifts reflect changes in soil-derived carbon or in the microbial turnover of the added substrate.",
+    "the percentage increase in cumulative soil-derived CO2 in ARE-treated jars over the mean of the control jars at day 21."
+   ]
+  },
+  {
+   "query": "what about pooled across all sites, and did 2016 vs 2017 differ",
+   "before": [
+    "which site in the injection field study primed the most"
+   ],
+   "type": "follow-up",
+   "hard": false,
+   "facts": [
+    "ft-mean-priming-22",
+    "ft-year-effect"
+   ],
+   "answer": "Pooled priming across the four sites was +22%. It was +29% in 2016 but only +14% in 2017.",
+   "id": "academic-tune-1-32"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f1e4"/><stop offset="1" stop-color="#e9e2cf"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d4d4d4"/><stop offset="0.5" stop-color="#fafafa"/><stop offset="1" stop-color="#b5b5b5"/></linearGradient>
+<linearGradient id="tube" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bdbdbd"/><stop offset="0.45" stop-color="#f4f4f4"/><stop offset="1" stop-color="#8f8f8f"/></linearGradient>
+<radialGradient id="diff" cx="0.4" cy="0.38" r="0.7"><stop offset="0" stop-color="#f2f2f2"/><stop offset="1" stop-color="#8d8d8d"/></radialGradient>
+</defs>
+<rect width="800" height="900" fill="url(#bg)"/>
+<rect x="12" y="12" width="776" height="876" fill="none" stroke="#333" stroke-width="1.5"/>
+<text x="400" y="52" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#111">FRONT</text>
+<!-- ground shadow hatching -->
+<g stroke="#c8c0aa" stroke-width="0.8">
+<path d="M60 120 L90 90 M70 160 L110 120 M60 220 L130 150"/>
+<path d="M740 120 L710 90 M730 160 L690 120 M740 220 L670 150"/>
+</g>
+<!-- front wheels -->
+<g fill="#eceae2" stroke="#777" stroke-width="1.2">
+<rect x="190" y="225" width="64" height="125" rx="8"/>
+<rect x="546" y="225" width="64" height="125" rx="8"/>
+</g>
+<g stroke="#999" stroke-width="0.8">
+<path d="M200 235 V340 M210 235 V340 M220 235 V340 M230 235 V340 M240 235 V340"/>
+<path d="M556 235 V340 M566 235 V340 M576 235 V340 M586 235 V340 M596 235 V340"/>
+</g>
+<!-- front axle stubs light -->
+<path d="M254 288 H346 M454 288 H546" stroke="#777" stroke-width="1.5" fill="none"/>
+<!-- rear wheels -->
+<g fill="#eceae2" stroke="#777" stroke-width="1.2">
+<rect x="118" y="635" width="78" height="130" rx="8"/>
+<rect x="604" y="635" width="78" height="130" rx="8"/>
+</g>
+<g stroke="#999" stroke-width="0.8">
+<path d="M128 645 V755 M140 645 V755 M152 645 V755 M164 645 V755 M176 645 V755 M186 645 V755"/>
+<path d="M614 645 V755 M626 645 V755 M638 645 V755 M650 645 V755 M662 645 V755 M672 645 V755"/>
+</g>
+<!-- chassis rails -->
+<g stroke="#111" stroke-width="2.2" fill="url(#steel)">
+<rect x="340" y="100" width="22" height="740"/>
+<rect x="438" y="100" width="22" height="740"/>
+</g>
+<g stroke="#555" stroke-width="1" fill="none"><path d="M351 100 V840 M449 100 V840"/></g>
+<!-- rail cross members -->
+<rect x="340" y="95" width="120" height="14" fill="url(#steel)" stroke="#111" stroke-width="2"/>
+<rect x="340" y="830" width="120" height="14" fill="url(#steel)" stroke="#111" stroke-width="2"/>
+<!-- front crossmember -->
+<rect x="362" y="278" width="76" height="44" fill="url(#steel)" stroke="#111" stroke-width="2"/>
+<rect x="372" y="265" width="56" height="70" fill="#e8e8e8" stroke="#000" stroke-width="5"/>
+<g fill="#444"><circle cx="380" cy="274" r="2.5"/><circle cx="420" cy="274" r="2.5"/><circle cx="380" cy="326" r="2.5"/><circle cx="420" cy="326" r="2.5"/></g>
+<!-- gearbox -->
+<path d="M368 380 H432 L426 460 H374 Z" fill="url(#steel)" stroke="#111" stroke-width="2"/>
+<path d="M380 395 H420 M378 415 H422 M376 435 H424" stroke="#666" stroke-width="1"/>
+<!-- propeller shaft -->
+<rect x="393" y="460" width="14" height="75" fill="url(#tube)" stroke="#111" stroke-width="2"/>
+<rect x="388" y="535" width="24" height="18" rx="3" fill="#ddd" stroke="#111" stroke-width="2"/>
+<rect x="393" y="553" width="14" height="80" fill="url(#tube)" stroke="#111" stroke-width="2"/>
+<rect x="388" y="630" width="24" height="16" rx="3" fill="#ddd" stroke="#111" stroke-width="2"/>
+<!-- rear axle tube -->
+<rect x="196" y="691" width="408" height="18" fill="url(#tube)" stroke="#111" stroke-width="2.2"/>
+<!-- leaf springs -->
+<g stroke="#111" stroke-width="1.8" fill="#cfcfcf">
+<rect x="262" y="590" width="16" height="220" rx="6"/>
+<rect x="522" y="590" width="16" height="220" rx="6"/>
+</g>
+<g stroke="#222" stroke-width="1.4" fill="#e2e2e2">
+<rect x="264" y="610" width="12" height="180" rx="4"/><rect x="524" y="610" width="12" height="180" rx="4"/>
+<rect x="266" y="635" width="8" height="130" rx="3"/><rect x="526" y="635" width="8" height="130" rx="3"/>
+</g>
+<g fill="#fff" stroke="#111" stroke-width="2"><circle cx="270" cy="590" r="6"/><circle cx="270" cy="810" r="6"/><circle cx="530" cy="590" r="6"/><circle cx="530" cy="810" r="6"/></g>
+<!-- spring seats -->
+<g fill="#d8d8d8" stroke="#111" stroke-width="2.2">
+<rect x="248" y="672" width="44" height="56" rx="3"/>
+<rect x="508" y="672" width="44" height="56" rx="3"/>
+</g>
+<g fill="none" stroke="#111" stroke-width="1.2"><rect x="254" y="680" width="32" height="40"/><rect x="514" y="680" width="32" height="40"/></g>
+<!-- U-bolts -->
+<g stroke="#111" stroke-width="2" fill="#bbb">
+<rect x="250" y="660" width="5" height="80"/><rect x="285" y="660" width="5" height="80"/>
+<rect x="510" y="660" width="5" height="80"/><rect x="545" y="660" width="5" height="80"/>
+</g>
+<g fill="#fff" stroke="#111" stroke-width="1.6">
+<circle cx="252.500" cy="660" r="5"/><circle cx="252.500" cy="740" r="5"/><circle cx="287.500" cy="660" r="5"/><circle cx="287.500" cy="740" r="5"/>
+<circle cx="512.500" cy="660" r="5"/><circle cx="512.500" cy="740" r="5"/><circle cx="547.500" cy="660" r="5"/><circle cx="547.500" cy="740" r="5"/>
+</g>
+<!-- differential -->
+<rect x="340" y="683" width="120" height="34" fill="url(#tube)" stroke="#111" stroke-width="2"/>
+<circle cx="400" cy="700" r="44" fill="url(#diff)" stroke="#111" stroke-width="2.5"/>
+<circle cx="400" cy="700" r="33" fill="none" stroke="#444" stroke-width="1.2"/>
+<g fill="#333"><circle cx="400" cy="672" r="2.5"/><circle cx="400" cy="728" r="2.5"/><circle cx="372" cy="700" r="2.5"/><circle cx="428" cy="700" r="2.5"/><circle cx="380" cy="680" r="2.5"/><circle cx="420" cy="680" r="2.5"/><circle cx="380" cy="720" r="2.5"/><circle cx="420" cy="720" r="2.5"/></g>
+<!-- red X -->
+<path d="M360 660 L440 740 M440 660 L360 740" stroke="#d40000" stroke-width="9" stroke-linecap="butt" fill="none"/>
+<!-- black arrows -->
+<g fill="#000">
+<path d="M400 305 L412 275 L403 275 L403 205 L397 205 L397 275 L388 275 Z"/>
+<path d="M225 703 L236 731 L228 731 L228 785 L222 785 L222 731 L214 731 Z"/>
+<path d="M575 703 L586 731 L578 731 L578 785 L572 785 L572 731 L564 731 Z"/>
+</g>
+<!-- leaders -->
+<g stroke="#222" stroke-width="0.8" fill="none">
+<path d="M440 172 L400 205"/>
+<path d="M112 858 L224 788"/>
+<path d="M688 858 L576 788"/>
+<path d="M640 600 L552 676"/>
+</g>
+<!-- labels -->
+<g font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#111">
+<text x="440" y="168">Crossmember centre pad</text>
+<text x="40" y="878">Axle tube</text>
+<text x="640" y="878">Axle tube</text>
+<text x="620" y="594">Spring seat</text>
+</g>
+</svg>

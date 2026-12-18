@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 780" width="800" height="780" font-family="Helvetica, Arial, sans-serif" font-size="9.5">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9e9e9"/></linearGradient>
+<linearGradient id="bx" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f4"/><stop offset="1" stop-color="#d2d2d2"/></linearGradient>
+<linearGradient id="mt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bdbdbd"/></linearGradient>
+<radialGradient id="mush" cx="0.4" cy="0.3" r="0.8"><stop offset="0" stop-color="#9a9a9a"/><stop offset="1" stop-color="#333333"/></radialGradient>
+</defs>
+<rect x="0" y="0" width="800" height="780" fill="url(#bg)"/>
+<rect x="8" y="8" width="784" height="764" fill="none" stroke="#000" stroke-width="1.6"/>
+<rect x="12" y="12" width="776" height="756" fill="none" stroke="#555" stroke-width="0.6"/>
+
+<g fill="none" stroke="#000" stroke-width="1.2">
+<!-- X1 terminal block -->
+<rect x="22" y="62" width="36" height="84" fill="url(#mt)"/>
+<circle cx="40" cy="80" r="4.5" fill="#fff"/><circle cx="40" cy="128" r="4.5" fill="#fff"/>
+<path d="M44.500,80 H126 M44.500,128 H126 M170,80 H290 M170,128 H290"/>
+<!-- F5 -->
+<rect x="118" y="60" width="60" height="90" rx="3" stroke-dasharray="5 3" stroke-width="0.9"/>
+<rect x="126" y="73" width="44" height="14" fill="#fff"/><rect x="126" y="121" width="44" height="14" fill="#fff"/>
+<path d="M126,80 H170 M126,128 H170" stroke-width="0.7"/>
+<path d="M148,87 V121" stroke-dasharray="3 2" stroke-width="0.8"/>
+<!-- T1 -->
+<path d="M290,80 a6,6 0 0 0 0,12 a6,6 0 0 0 0,12 a6,6 0 0 0 0,12 a6,6 0 0 0 0,12"/>
+<path d="M324,80 a6,6 0 0 1 0,12 a6,6 0 0 1 0,12 a6,6 0 0 1 0,12 a6,6 0 0 1 0,12"/>
+<path d="M304,74 V134 M310,74 V134" stroke-width="1.6"/>
+<path d="M324,80 H400 M324,128 H400 M440,80 H540 M440,128 H540"/>
+<!-- F6 -->
+<rect x="392" y="60" width="56" height="90" rx="3" stroke-dasharray="5 3" stroke-width="0.9"/>
+<rect x="400" y="73" width="40" height="14" fill="#fff"/><rect x="400" y="121" width="40" height="14" fill="#fff"/>
+<path d="M400,80 H440 M400,128 H440" stroke-width="0.7"/>
+<path d="M420,87 V121" stroke-dasharray="3 2" stroke-width="0.8"/>
+<circle cx="490" cy="80" r="3.5" fill="#fff"/><circle cx="490" cy="128" r="3.5" fill="#fff"/>
+<!-- PSU1 -->
+<rect x="543" y="69" width="100" height="76" fill="#bbb" stroke="none"/>
+<rect x="540" y="66" width="100" height="76" fill="url(#bx)"/>
+<path d="M540,142 L640,66" stroke-width="0.9"/>
+<path d="M552,124 q6,-12 12,0 t12,0" />
+<path d="M604,86 h20 M604,93 h20" stroke-dasharray="0"/>
+<path d="M640,80 H670 M640,128 H670"/>
+<!-- HC-3 power block -->
+<rect x="670" y="62" width="36" height="84" fill="url(#mt)"/>
+<circle cx="688" cy="80" r="4.5" fill="#fff"/><circle cx="688" cy="128" r="4.5" fill="#fff"/>
+<path d="M692.500,80 H745 V215 H40 V260"/>
+<path d="M692.500,128 H739 a6,6 0 0 1 12,0 H765 V700"/>
+</g>
+
+<!-- chain -->
+<g fill="none" stroke="#000" stroke-width="1.2">
+<path d="M40,260 H100 M160,260 H285 M315,260 H485 M515,260 H570 M630,260 H680 V300"/>
+<circle cx="40" cy="260" r="3" fill="#000"/>
+<circle cx="100" cy="260" r="3.5" fill="#fff"/><circle cx="160" cy="260" r="3.5" fill="#fff"/>
+<circle cx="570" cy="260" r="3.5" fill="#fff"/><circle cx="630" cy="260" r="3.5" fill="#fff"/>
+<circle cx="680" cy="260" r="3" fill="#000"/>
+<!-- S1 -->
+<path d="M115,260 L145,246 M145,260 V246" stroke-width="1.4"/>
+<circle cx="115" cy="260" r="2" fill="#000"/>
+<path d="M130,253 V238" stroke-dasharray="3 2" stroke-width="0.9"/>
+<path d="M118,238 a12,8 0 0 1 24,0 z" fill="url(#mush)"/>
+<rect x="124" y="236" width="12" height="4" fill="#666" stroke-width="0.6"/>
+<!-- K0 NO -->
+<path d="M285,260 L310,246" stroke-width="1.4"/>
+<circle cx="285" cy="260" r="2" fill="#000"/><circle cx="315" cy="260" r="2" fill="#000"/>
+<rect x="272" y="238" width="56" height="30" stroke-dasharray="3 2" stroke-width="0.6"/>
+<!-- F4 NC with thermal -->
+<path d="M485,260 L515,246 M515,260 V246" stroke-width="1.4"/>
+<circle cx="485" cy="260" r="2" fill="#000"/>
+<path d="M500,253 l0,-4 l-3,-3 l6,-3" stroke-width="0.8"/>
+<rect x="472" y="238" width="56" height="30" stroke-dasharray="3 2" stroke-width="0.6"/>
+<!-- TS1 NC thermal -->
+<path d="M585,260 L615,246 M615,260 V246" stroke-width="1.4"/>
+<circle cx="585" cy="260" r="2" fill="#000"/>
+<path d="M600,253 V244 h-7" stroke-width="0.9"/>
+</g>
+
+<!-- HC-3 box -->
+<rect x="29" y="304" width="760" height="450" rx="7" fill="#8c8c8c" opacity="0.6"/>
+<rect x="25" y="300" width="760" height="450" rx="7" fill="url(#bx)" stroke="#000" stroke-width="1.6"/>
+<rect x="25" y="300" width="760" height="9" rx="4" fill="#9a9a9a" stroke="#000" stroke-width="0.6"/>
+<circle cx="680" cy="300" r="5" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<g fill="none" stroke="#000" stroke-width="1.2">
+<path d="M680,305 V335 H90 V700"/>
+<circle cx="90" cy="335" r="3" fill="#000"/>
+<!-- rows -->
+<g id="r1">
+<path d="M90,380 H112 M160,380 H186 M194,380 H540 M580,380 H765"/>
+<path d="M112,380 L156,368" stroke-width="1.4"/><circle cx="112" cy="380" r="2.5" fill="#000"/><circle cx="160" cy="380" r="2.5" fill="#fff"/>
+<circle cx="190" cy="380" r="4" fill="#000"/>
+<rect x="540" y="368" width="40" height="24" fill="#fff"/><path d="M548,368 V392 M572,368 V392" stroke-width="0.5"/>
+<circle cx="765" cy="380" r="3" fill="#000"/>
+</g>
+<g>
+<path d="M90,460 H112 M160,460 H186 M194,460 H465 M495,460 H540 M580,460 H765"/>
+<path d="M112,460 L156,448" stroke-width="1.4"/><circle cx="112" cy="460" r="2.5" fill="#000"/><circle cx="160" cy="460" r="2.5" fill="#fff"/>
+<circle cx="190" cy="460" r="4" fill="#000"/>
+<path d="M465,460 L495,447 M495,460 V447" stroke-width="1.4"/><circle cx="465" cy="460" r="2" fill="#000"/>
+<rect x="540" y="448" width="40" height="24" fill="#fff"/>
+<circle cx="765" cy="460" r="3" fill="#000"/>
+</g>
+<g>
+<path d="M90,540 H112 M160,540 H186 M194,540 H465 M495,540 H540 M580,540 H765"/>
+<path d="M112,540 L156,528" stroke-width="1.4"/><circle cx="112" cy="540" r="2.5" fill="#000"/><circle cx="160" cy="540" r="2.5" fill="#fff"/>
+<circle cx="190" cy="540" r="4" fill="#000"/>
+<path d="M465,540 L495,527 M495,540 V527" stroke-width="1.4"/><circle cx="465" cy="540" r="2" fill="#000"/>
+<rect x="540" y="528" width="40" height="24" fill="#fff"/>
+<circle cx="765" cy="540" r="3" fill="#000"/>
+</g>
+<!-- mechanical interlock -->
+<path d="M560,472 V528" stroke-dasharray="4 3" stroke-width="1.1"/>
+<path d="M553,478 H567 M553,522 H567" stroke-width="1.1"/>
+<g>
+<path d="M90,620 H112 M160,620 H186 M194,620 H540 M580,620 H765"/>
+<path d="M112,620 L156,608" stroke-width="1.4"/><circle cx="112" cy="620" r="2.5" fill="#000"/><circle cx="160" cy="620" r="2.5" fill="#fff"/>
+<circle cx="190" cy="620" r="4" fill="#000"/>
+<rect x="540" y="608" width="40" height="24" fill="#fff"/><path d="M548,630 L572,610" stroke-width="0.9"/><path d="M552,608 V632 M568,608 V632" stroke-width="0.5"/>
+<circle cx="765" cy="620" r="3" fill="#000"/>
+</g>
+<g>
+<path d="M90,700 H112 M160,700 H186 M194,700 H540 M580,700 H765"/>
+<path d="M112,700 L156,688" stroke-width="1.4"/><circle cx="112" cy="700" r="2.5" fill="#000"/><circle cx="160" cy="700" r="2.5" fill="#fff"/>
+<circle cx="190" cy="700" r="4" fill="#000"/>
+<rect x="540" y="688" width="40" height="24" fill="#fff"/>
+<circle cx="765" cy="700" r="3" fill="#000"/>
+<path d="M560,712 V728 H647" stroke-dasharray="4 3" stroke-width="1.1"/>
+<circle cx="660" cy="728" r="13" fill="url(#mt)"/>
+<path d="M651,728 q4.500,-8 9,0 t9,0" stroke-width="1"/>
+</g>
+</g>
+
+<!-- labels -->
+<g fill="#000">
+<text x="30" y="52">F5 — 2 A gG PRIMARY FUSE (X1:1 / X1:2)</text>
+<text x="372" y="52">F6 — 6 A gG SECONDARY FUSE (X3:1 / X3:2)</text>
+<text x="190" y="172">T1 — MERIDIAN CT-160 (400 V / 24 V AC, 160 VA)</text>
+<text x="590" y="164" text-anchor="middle">PSU1 — MERIDIAN PS-24DC (24 V AC / 24 V DC 2.0 A)</text>
+<text x="735" y="193" text-anchor="end">HC-3 POWER INPUTS X3:3 (+24 V DC), X3:4 (0 V DC)</text>
+<text x="40" y="292">S1 — KELDON ES-40M LOCAL E-STOP (NC, X3:5–X3:6)</text>
+<text x="290" y="232" text-anchor="middle">K0 (11–14) — PHASE MONITOR OK CONTACT</text>
+<text x="572" y="232" text-anchor="end">F4 (95–96) — OVERLOAD TRIP NC CONTACT</text>
+<text x="665" y="292" text-anchor="end">TS1 — OIL SEPARATOR HIGH-TEMP NC SWITCH (X3:7–X3:8)</text>
+<text x="668" y="322" text-anchor="end">HC-3 SAFETY INPUT DI1 (X3:9)</text>
+<text x="210" y="366">DO1 (X3:11) -&gt; K1 MAIN CONTACTOR COIL (A1/A2)</text>
+<text x="210" y="446">DO2 (X3:12) -&gt; K3 STAR COIL VIA K2:21–22 NC</text>
+<text x="210" y="526">DO3 (X3:13) -&gt; K2 DELTA COIL VIA K3:21–22 NC</text>
+<text x="210" y="606">DO4 (X3:14) -&gt; Y1 LOAD/UNLOAD SOLENOID VALVE</text>
+<text x="210" y="686">DO5 (X3:15) -&gt; K4 COOLING FAN CONTACTOR (M2)</text>
+</g>
+<g fill="none" stroke="#000" stroke-width="0.6">
+<rect x="20" y="758" width="760" height="6"/>
+<path d="M200,758 V764 M400,758 V764 M600,758 V764"/>
+</g>
+</svg>

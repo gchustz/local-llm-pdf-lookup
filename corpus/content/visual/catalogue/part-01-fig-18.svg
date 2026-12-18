@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9d2c4"/><stop offset="1" stop-color="#b9ae9c"/></linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a5a3c"/><stop offset="1" stop-color="#4a3322"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe6f5"/><stop offset="1" stop-color="#f6f3e0"/></linearGradient>
+<linearGradient id="ash" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8bd90"/><stop offset="0.5" stop-color="#ecd5aa"/><stop offset="1" stop-color="#bf9f70"/></linearGradient>
+<linearGradient id="elm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a87444"/><stop offset="0.5" stop-color="#8a5a30"/><stop offset="1" stop-color="#6b4222"/></linearGradient>
+<linearGradient id="light" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6d0" stop-opacity="0.7"/><stop offset="1" stop-color="#fff6d0" stop-opacity="0"/></linearGradient>
+<radialGradient id="shadow"><stop offset="0" stop-color="#000" stop-opacity="0.5"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="1000" fill="url(#wall)"/>
+<rect y="720" width="800" height="280" fill="url(#floor)"/>
+<g stroke="#3a2616" stroke-opacity="0.4" stroke-width="2"><path d="M0 790H800M0 870H800M0 960H800"/><path d="M200 720V790M520 720V790M80 790V870M360 790V870M650 790V870M230 870V960M500 870V960M760 870V960"/></g>
+<rect y="705" width="800" height="18" fill="#efe9dc"/>
+<!-- window -->
+<rect x="70" y="90" width="330" height="520" fill="#8c7a60"/>
+<rect x="88" y="108" width="294" height="484" fill="url(#sky)"/>
+<circle cx="300" cy="230" r="90" fill="#fff" opacity="0.5"/>
+<path d="M88 520Q180 440 250 500T382 470V592H88Z" fill="#8fae7a"/>
+<path d="M88 560Q200 500 382 545V592H88Z" fill="#6d9160"/>
+<g stroke="#f1ece0" stroke-width="12"><path d="M235 108V592M88 350H382"/></g>
+<rect x="60" y="610" width="350" height="20" fill="#efe9dc"/>
+<path d="M70 630H400L440 720H30Z" fill="url(#light)" opacity="0.0"/>
+<path d="M88 592L382 592L620 940L300 940Z" fill="#fff4c8" opacity="0.28"/>
+<!-- curtain -->
+<path d="M0 60H70V690H0Z" fill="#c9b79a"/><path d="M20 60V690M45 60V690" stroke="#a89573" stroke-width="4"/>
+<!-- shadow -->
+<ellipse cx="480" cy="885" rx="250" ry="45" fill="url(#shadow)"/>
+<!-- back legs -->
+<path d="M395 760L370 880L388 884L420 770Z" fill="#b99a6c"/>
+<path d="M570 760L600 876L618 870L596 760Z" fill="#b99a6c"/>
+<!-- spindles -->
+<g fill="url(#ash)" stroke="#a88655" stroke-width="1">
+<path d="M388 590L400 585L420 735L402 740Z"/>
+<path d="M425 570L437 568L452 730L436 734Z"/>
+<path d="M463 558L475 557L482 725L468 727Z"/>
+<path d="M502 555L514 555L514 722L500 722Z"/>
+<path d="M540 558L552 559L546 725L532 727Z"/>
+<path d="M577 566L589 568L578 730L564 735Z"/>
+<path d="M610 580L621 584L605 738L591 742Z"/>
+</g>
+<!-- armbow -->
+<path d="M300 600C290 470 340 440 480 440C640 440 700 480 690 590C688 610 672 608 670 590C668 520 620 480 480 480C370 480 335 510 338 610Z" fill="url(#ash)" stroke="#a88655" stroke-width="2"/>
+<path d="M310 590C305 500 350 462 480 460C610 460 660 495 672 560" fill="none" stroke="#fff" stroke-opacity="0.45" stroke-width="4"/>
+<path d="M290 592C282 560 300 540 316 560L346 640L316 645Z" fill="#d8bd90"/>
+<path d="M690 590C690 570 676 570 672 590L650 650L682 656Z" fill="#d8bd90"/>
+<!-- front legs -->
+<path d="M335 770L300 930L324 936L368 780Z" fill="url(#ash)" stroke="#a88655"/>
+<path d="M640 770L675 925L699 918L668 768Z" fill="url(#ash)" stroke="#a88655"/>
+<path d="M312 880L650 890" stroke="#b99a6c" stroke-width="0"/>
+<!-- seat -->
+<path d="M320 735C380 700 600 695 690 735C705 760 660 790 500 795C350 795 300 775 320 735Z" fill="url(#elm)"/>
+<path d="M340 735C420 712 600 712 672 736C620 756 400 760 340 735Z" fill="#6b4222" opacity="0.7"/>
+<g fill="none" stroke="#4d2e15" stroke-opacity="0.55" stroke-width="1.5">
+<path d="M350 738C430 726 590 726 662 738"/><path d="M370 745C450 737 570 738 640 746"/><path d="M335 765C420 782 600 782 685 760"/><path d="M380 780C450 788 560 788 630 780"/><path d="M410 724C470 718 560 718 620 726"/></g>
+<path d="M330 740C400 710 560 705 660 725" fill="none" stroke="#d6a56d" stroke-width="3" opacity="0.6"/>
+</svg>

@@ -1,0 +1,118 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Tides and Coasts: An Introduction",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Second Edition",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Prof. Helen Marrack-Osei — Department of Physical Oceanography, University of Porthaven",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Second edition, 15 January 2021. Published by Alder & Fen Academic Press, Porthaven. All rights reserved. No part of this publication may be reproduced or transmitted in any form without written permission from the publisher.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Contents",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Preface to the Second Edition",
+    "Chapter 1: Tide-generating forces — Gravitational attraction in the Earth–Moon–Sun system; The equilibrium tide; Spring and neap cycles; Declination, orbital eccentricity and diurnal inequality",
+    "Chapter 2: Real tides in ocean basins — Tidal waves in finite water depth; Coriolis deflection and Kelvin waves; Amphidromic systems and co-tidal charts; Continental shelves, estuaries and tidal bores",
+    "Chapter 3: Waves in deep and shallow water — Wave geometry and phase speed; Dispersion and group velocity; Shoaling, refraction and diffraction; Wave breaking and nearshore setup",
+    "Chapter 4: Coastal processes and landforms — Sediment supply and thresholds of motion; Longshore currents and sediment drift; Beaches, spits and barrier systems; Cliffs, saltmarshes and shoreline management",
+    "Appendix: Symbols, units and reference constants",
+    "Index"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Preface to the Second Edition",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "This textbook is written for first-year undergraduates in oceanography, marine science, physical geography and coastal engineering who are encountering the mechanics of tides, waves and shorelines for the first time. Its pace is deliberately unhurried. Each physical mechanism is introduced first in a simplified form so that the governing balance of forces is plain to see; only once that picture is secure are the complications of real ocean basins and irregular coastlines brought in. The mathematical requirements have been kept modest: the book needs only school algebra. Whenever a rate of change or a cumulative transport is required, the idea is developed geometrically or laid out step by step in a worked example.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The material is arranged in four chapters that move progressively from planetary forcing to the beach face. Chapter 1 develops the tide-generating forces of the Moon and Sun and constructs the idealised equilibrium tide. Chapter 2 explains why observed tides depart so sharply from that simple model once continents, seabed friction and the Earth's rotation intervene. Chapter 3 turns to wind-generated surface waves, following them from open ocean swells into the surf zone. Chapter 4 examines how waves and tidal currents mobilise sediment and shape coastal landforms. Numbered figures, worked examples and end-of-chapter summary tables are included throughout as anchors for study. In practice, few stretches of coast behave as cleanly as a single diagram suggests, and the reader will meet frequent cautions where local seabed shape or weather alters the textbook pattern.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [
+    "tb-chart-datum-lat"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "A brief word on vertical reference levels will prevent misunderstanding later in the course. Throughout this book, every height is measured from chart datum, which is taken as Lowest Astronomical Tide (LAT)—the lowest water level expected to occur under average meteorological conditions and any combination of astronomical influences. Choosing LAT as the shared zero keeps predicted tidal levels positive in nearly all ordinary circumstances, matching the hydrographic charts and tide tables that students encounter in fieldwork. In practice, a strong area of high atmospheric pressure or a persistent offshore wind can still depress the sea surface below chart datum, a meteorological qualification examined in Chapter 2.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "SI units (metres, seconds and kilograms) are used throughout this text. In practice, mariners and harbour authorities still express distances in nautical miles and speeds in knots, so conversion factors are given in the Appendix where they assist comparison with real tidal charts. Students are encouraged to work through each numerical example with pencil and calculator before turning to the summary tables.",
+   "title": "A note on units and worked examples",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "For this second edition, several figures in Chapters 2 and 3 have been redrawn so that co-tidal patterns and wave refraction are easier to follow, and two new worked examples on estuarine distortion and beach profiles have been added. I remain grateful to the colleagues and first-year classes at Porthaven whose questions showed where an explanation still needed extra care.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Helen Marrack-Osei, Porthaven, January 2021",
+   "title": "",
+   "type": "para"
+  }
+ ]
+}

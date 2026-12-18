@@ -1,0 +1,723 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Fenwright Fixings Invoices",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Invoice F-2291 — 15 February 2024",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Supplier: Fenwright Fixings Ltd, Units 11–12, Calder Park Trading Estate, Wakefield, WF2 7UA",
+    "Telephone & Email: 01924 555 814 | sales@fenwrightfixings.co.uk | accounts@fenwrightfixings.co.uk",
+    "Trade Counter Hours: Monday–Friday 07:30–17:00, Saturday 08:00–12:00",
+    "Registrations: VAT Reg. No. GB 418 7729 63 | Company Reg. No. 03941827 (England & Wales)",
+    "Invoiced To: Hollin Ridge Joinery Ltd, Unit 4, Old Mill Yard, Hebden Road, Mytholmroyd, West Yorkshire, HX7 5DL",
+    "Customer Account: HRJ-041 (Approved 30-Day Trade Credit)",
+    "Purchase Order: PO-2024-0118 (dated 09 February 2024)",
+    "Delivery Note: DN-88412 — Delivered 14 February 2024, signed R. Sutcliffe",
+    "Site / Contract Ref: St. Aidan's Hall Oak Doors & Panelling"
+   ],
+   "rows": [],
+   "text": "TAX INVOICE — Issued from Wakefield Central Trade Distribution. All architectural ironmongery and stainless fasteners supplied to BS EN hardware grades stated on customer purchase order.",
+   "title": "Fenwright Fixings Ltd — Invoice Header (F-2291)",
+   "type": "record"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Stock Code",
+     "Description",
+     "Unit",
+     "Qty",
+     "Unit Price",
+     "Line Net"
+    ],
+    [
+     "FF-SCR-4050",
+     "4.0 x 50 mm A2 stainless countersunk woodscrews (box of 200)",
+     "Box",
+     "25",
+     "£11.40",
+     "£285.00"
+    ],
+    [
+     "FF-SCR-5080",
+     "5.0 x 80 mm A2 stainless countersunk woodscrews (box of 100)",
+     "Box",
+     "20",
+     "£14.75",
+     "£295.00"
+    ],
+    [
+     "FF-HNG-102B",
+     "102 x 76 mm solid brass ball-bearing butt hinges, Grade 13",
+     "Pair",
+     "36",
+     "£18.50",
+     "£666.00"
+    ],
+    [
+     "FF-LCK-76S",
+     "76 mm architectural 5-lever sashlock, satin brass forend & strike",
+     "Each",
+     "12",
+     "£31.25",
+     "£375.00"
+    ],
+    [
+     "FF-BOL-150B",
+     "150 mm lever-action flush bolt, satin brass",
+     "Each",
+     "10",
+     "£16.90",
+     "£169.00"
+    ],
+    [
+     "FF-DWL-1060",
+     "10 x 60 mm fluted beech dowels (bag of 500)",
+     "Bag",
+     "8",
+     "£14.50",
+     "£116.00"
+    ],
+    [
+     "FF-ANC-10120",
+     "M10 x 120 mm zinc-plated sleeve anchors (box of 50)",
+     "Box",
+     "6",
+     "£26.50",
+     "£159.00"
+    ],
+    [
+     "FF-CAR-STD",
+     "Palletised regional delivery charge (Calder Valley van route)",
+     "Drop",
+     "1",
+     "£85.00",
+     "£85.00"
+    ]
+   ],
+   "text": "All lines dispatched complete from Wakefield warehouse stock; no back-ordered items remain on PO-2024-0118. Standard 20.0% UK VAT applies to all hardware and palletised carriage.",
+   "title": "Invoice F-2291 — Itemised Supply Schedule",
+   "type": "table"
+  },
+  {
+   "facts": [
+    "invoice-fenwright-total"
+   ],
+   "items": [
+    "Supplier = Fenwright Fixings Ltd",
+    "Invoice Number = F-2291",
+    "Invoice Date = 15 February 2024",
+    "Customer Account = HRJ-041 (Hollin Ridge Joinery Ltd)",
+    "Order / Delivery Ref = PO-2024-0118 / DN-88412",
+    "Net Subtotal = £2,150.00",
+    "VAT at 20.0% = £430.00",
+    "Invoice Total Due = £2,580.00",
+    "Payment Terms = 30 days end of month (Due 31 March 2024)",
+    "BACS Remittance = Yorkshire Trade Bank | Sort Code 05-08-42 | Account 61490823 | Quote HRJ-041",
+    "Accounts Office Stamp = Received 16/02/2024; matched to PO & DN; Nominal 5020 (Ironmongery & Fixings); Checked D. Fairbairn 19/02/2024; Paid BACS 28/03/2024"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "Fenwright Fixings Ltd — Invoice F-2291 Summary & Accounts Verification Box",
+   "type": "form"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Terms of Sale: Any shortage, transit damage, or picking discrepancy must be reported in writing to our Wakefield trade desk within 48 hours of delivery, quoting the delivery note number. Non-faulty stock returned in original unopened packaging within 14 days is subject to a 15% restocking and inspection charge; bespoke or specially plated ironmongery is non-returnable. Legal title to all goods remains vested in Fenwright Fixings Ltd until cleared payment is received in full. Overdue accounts may incur statutory interest at 8% above the Bank of England base rate under the Late Payment of Commercial Debts (Interest) Act 1998.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Invoice F-2584 — 22 May 2024",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Supplier: Fenwright Fixings Ltd, Units 11–12, Calder Park Trading Estate, Wakefield, WF2 7UA",
+    "VAT / Company Reg: GB 418 7729 63 | Co. No. 03941827",
+    "Invoiced To: Hollin Ridge Joinery Ltd, Unit 4, Old Mill Yard, Hebden Road, Mytholmroyd, HX7 5DL",
+    "Customer Account: HRJ-041",
+    "Purchase Order: PO-2024-0274 (dated 16 May 2024)",
+    "Delivery Note: DN-91065 — Delivered 21 May 2024, signed M. Halstead",
+    "Site / Contract Ref: Cragg Vale Casement Windows (Batch 2)"
+   ],
+   "rows": [],
+   "text": "TAX INVOICE — Standard parcel consignment dispatched via Wakefield regional carrier. Carriage waived under trade-account threshold for standard parcels exceeding £750.00 net.",
+   "title": "Fenwright Fixings Ltd — Invoice Header (F-2584)",
+   "type": "record"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Stock Code",
+     "Description",
+     "Unit",
+     "Qty",
+     "Unit Price",
+     "Line Net"
+    ],
+    [
+     "FF-CAS-250B",
+     "250 mm forged-brass casement stay with two pins, aged bronze",
+     "Each",
+     "24",
+     "£14.20",
+     "£340.80"
+    ],
+    [
+     "FF-FAS-115B",
+     "115 mm spoon-end casement fastener, aged bronze, mortice plate",
+     "Each",
+     "24",
+     "£12.80",
+     "£307.20"
+    ],
+    [
+     "FF-HNG-76S",
+     "76 x 50 mm stormproof cranked window hinges, stainless steel",
+     "Pair",
+     "24",
+     "£9.50",
+     "£228.00"
+    ],
+    [
+     "FF-DRP-1200",
+     "1200 mm acoustic & draught perimeter weatherseal, brown (pack of 10)",
+     "Pack",
+     "4",
+     "£38.50",
+     "£154.00"
+    ],
+    [
+     "FF-BRAD-1832",
+     "18-gauge 32 mm stainless finishing brads (box of 5,000)",
+     "Box",
+     "5",
+     "£21.40",
+     "£107.00"
+    ],
+    [
+     "FF-PINS-25S",
+     "25 mm glazing sprig pins, sherardised (500 g tub)",
+     "Tub",
+     "6",
+     "£8.50",
+     "£51.00"
+    ],
+    [
+     "FF-SIL-310C",
+     "Low-modulus neutral-cure glazing silicone, clear, 310 ml (box of 12)",
+     "Box",
+     "2",
+     "£56.00",
+     "£112.00"
+    ]
+   ],
+   "text": "Aged-bronze casement stays and fasteners pulled from single foundry finishing batch (Lot AB-44) for colour consistency across elevations. Standard parcel carriage £0.00 (order above £750.00 net).",
+   "title": "Invoice F-2584 — Itemised Supply Schedule",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Supplier = Fenwright Fixings Ltd",
+    "Invoice Number = F-2584",
+    "Invoice Date = 22 May 2024",
+    "Customer Account = HRJ-041 (Hollin Ridge Joinery Ltd)",
+    "Order / Delivery Ref = PO-2024-0274 / DN-91065",
+    "Net Subtotal = £1,300.00",
+    "VAT at 20.0% = £260.00",
+    "Invoice Total Due = £1,560.00",
+    "Payment Terms = 30 days end of month (Due 30 June 2024)",
+    "BACS Remittance = Yorkshire Trade Bank | Sort Code 05-08-42 | Account 61490823 | Quote HRJ-041",
+    "Accounts Office Stamp = Received 23/05/2024; Nominal 5020 (Ironmongery & Fixings); Checked D. Fairbairn 28/05/2024; Paid BACS 27/06/2024"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "Fenwright Fixings Ltd — Invoice F-2584 Summary & Accounts Verification Box",
+   "type": "form"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Workshop bench queried screw-pack count on two cartons of stormproof hinges on 22 May. Telephoned Fenwright trade desk (spoke with Gareth); confirmed loose fixing packs had been taped inside the weatherseal sleeve. M. Halstead verified all 24 pairs complete on 23 May — cleared for June month-end payment run. — D.F.",
+   "title": "Accounts Office Marginal Note (F-2584)",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Invoice F-2916 — 09 October 2024",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Supplier: Fenwright Fixings Ltd, Units 11–12, Calder Park Trading Estate, Wakefield, WF2 7UA",
+    "VAT / Company Reg: GB 418 7729 63 | Co. No. 03941827",
+    "Invoiced To: Hollin Ridge Joinery Ltd, Unit 4, Old Mill Yard, Hebden Road, Mytholmroyd, HX7 5DL",
+    "Customer Account: HRJ-041",
+    "Purchase Order: PO-2024-0489 (dated 07 October 2024)",
+    "Delivery Note: DN-95304 — Delivered 08 October 2024, signed T. Broadbent",
+    "Site / Contract Ref: Q4 Staircase Contracts & Bench Stock — Savile Park"
+   ],
+   "rows": [],
+   "text": "TAX INVOICE — Express pre-10:00 courier dispatch requested by customer workshop. Standard trade terms and retention-of-title provisions apply as stated on previous statements.",
+   "title": "Fenwright Fixings Ltd — Invoice Header (F-2916)",
+   "type": "record"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Stock Code",
+     "Description",
+     "Unit",
+     "Qty",
+     "Unit Price",
+     "Line Net"
+    ],
+    [
+     "FF-HNG-75P",
+     "75 mm Parliament projection hinges, satin chrome",
+     "Pair",
+     "16",
+     "£22.50",
+     "£360.00"
+    ],
+    [
+     "FF-HND-BRK",
+     "Heavy-duty wall handrail brackets, satin chrome, 3-hole rose",
+     "Each",
+     "30",
+     "£7.40",
+     "£222.00"
+    ],
+    [
+     "FF-ZIP-120",
+     "Zipbolt UT 10.600 angled rail-bolt connectors (pack of 10)",
+     "Pack",
+     "12",
+     "£29.50",
+     "£354.00"
+    ],
+    [
+     "FF-SCR-6120",
+     "6.0 x 120 mm yellow-passivated structural timber screws, T30 (box of 50)",
+     "Box",
+     "14",
+     "£18.00",
+     "£252.00"
+    ],
+    [
+     "FF-CAP-12OAK",
+     "12 mm solid European oak tapered screw-hole pellets (bag of 250)",
+     "Bag",
+     "10",
+     "£13.20",
+     "£132.00"
+    ],
+    [
+     "FF-BIS-20B",
+     "No. 20 compressed beech joining biscuits (box of 1,000)",
+     "Box",
+     "4",
+     "£27.50",
+     "£110.00"
+    ],
+    [
+     "FF-CAR-AM",
+     "Pre-10:00 timed morning delivery surcharge",
+     "Drop",
+     "1",
+     "£35.00",
+     "£35.00"
+    ]
+   ],
+   "text": "Timed pre-10:00 courier drop authorised by T. Broadbent to keep Savile Park staircase fitting team on schedule. Oak pellets matched to European kiln-dried stock.",
+   "title": "Invoice F-2916 — Itemised Supply Schedule",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Supplier = Fenwright Fixings Ltd",
+    "Invoice Number = F-2916",
+    "Invoice Date = 09 October 2024",
+    "Customer Account = HRJ-041 (Hollin Ridge Joinery Ltd)",
+    "Order / Delivery Ref = PO-2024-0489 / DN-95304",
+    "Net Subtotal = £1,465.00",
+    "VAT at 20.0% = £293.00",
+    "Invoice Total Due = £1,758.00",
+    "Payment Terms = 30 days end of month (Due 30 November 2024)",
+    "BACS Remittance = Yorkshire Trade Bank | Sort Code 05-08-42 | Account 61490823 | Quote HRJ-041",
+    "Accounts Office Stamp = Received 10/10/2024; Nominal 5020 / 5025 (Fixings & Consumables); Checked D. Fairbairn 14/10/2024; Paid BACS 28/11/2024"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "Fenwright Fixings Ltd — Invoice F-2916 Summary & Accounts Verification Box",
+   "type": "form"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Fenwright Fixings Ltd — Registered Office: Units 11–12, Calder Park Trading Estate, Wakefield, WF2 7UA. Registered in England & Wales No. 03941827. Please email BACS remittance advices to accounts@fenwrightfixings.co.uk quoting account code HRJ-041 to prevent misallocation.",
+   "title": "",
+   "type": "footnote"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Tallis Glue & Finishes Invoices",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [
+    "invoice-tallis-logo"
+   ],
+   "items": [
+    "TALLIS GLUE & FINISHES LTD",
+    "EST. 1978",
+    "INDUSTRIAL ADHESIVES · LACQUERS · WOOD CARE",
+    "Sovereign Works, Station Lane, Mirfield, WF14 8NL"
+   ],
+   "rows": [],
+   "text": "Monochrome black-ink line-art letterhead banner printed across the top of an A4 trade invoice on lightly textured off-white paper. On the left side sits a crisp engraved-style line drawing of an open cylindrical metal paint tin with its curved wire bail handle resting down one side and a flat-bristle decorator's brush laid diagonally across the open top rim of the tin, the bristle end overhanging one edge and the tapered wooden handle projecting past the other. Fine parallel line shading models the curved wall of the tin and the metal ferrule of the brush. To the right of the drawing, divided by a neat double horizontal rule, the company name appears in bold traditional serif capitals above the establishment year, trade tagline, and Mirfield works address.",
+   "title": "",
+   "type": "figure"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Invoice TG-0384 — 12 April 2024",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Supplier: Tallis Glue & Finishes Ltd, Sovereign Works, Station Lane, Mirfield, West Yorkshire, WF14 8NL",
+    "Contacts: Tel. 01924 555 309 | Orders: orders@tallisfinishes.co.uk | Technical Desk: lab@tallisfinishes.co.uk",
+    "Registrations: VAT Reg. No. GB 291 6048 15 | Company Reg. No. 01384519",
+    "Customer Account: 4082-HRJ — Hollin Ridge Joinery Ltd, Unit 4, Old Mill Yard, Mytholmroyd, HX7 5DL",
+    "Invoice Date / Due Date: 12 April 2024 / 10 May 2024 (Strictly 28 days net)",
+    "Customer Order No: PO-2024-0209",
+    "Dispatch Reference: DES-44108 — Own-fleet ADR vehicle, delivered 11 April 2024, signed K. Greenwood",
+    "Workshop Reference: Spray Booth & Bench Refill — Spring Joinery Run"
+   ],
+   "rows": [],
+   "text": "VAT INVOICE — Supplied from Mirfield blending and trade depot. Technical support on catalyst ratios, curing temperatures, and substrate preparation is available from our laboratory desk Monday to Friday, 08:00 to 16:30.",
+   "title": "Tallis Glue & Finishes Ltd — Invoice Details (TG-0384)",
+   "type": "record"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Product Code",
+     "Description & Batch Reference",
+     "Pack",
+     "Qty",
+     "Unit Rate",
+     "Amount"
+    ],
+    [
+     "TG-PVA-D4-25",
+     "TallisBond D4 waterproof PVA wood adhesive (Batch 2403-B14)",
+     "25 kg jerrycan",
+     "4",
+     "£68.50",
+     "£274.00"
+    ],
+    [
+     "TG-PU-30-5",
+     "RapidSet 30-minute polyurethane structural adhesive (Batch 2403-P09)",
+     "5 kg bottle",
+     "6",
+     "£34.25",
+     "£205.50"
+    ],
+    [
+     "TG-LAC-AC20",
+     "Clear acid-catalyst wood lacquer, 20% dead-flat sheen (Batch 2402-L88)",
+     "5 L drum",
+     "8",
+     "£46.00",
+     "£368.00"
+    ],
+    [
+     "TG-CAT-AC1",
+     "Acid-catalyst hardener additive, 10% mix ratio (Batch 2402-H11)",
+     "1 L bottle",
+     "4",
+     "£14.75",
+     "£59.00"
+    ],
+    [
+     "TG-SLR-NC5",
+     "High-build nitrocellulose sanding sealer (Batch 2403-S04)",
+     "5 L drum",
+     "6",
+     "£32.50",
+     "£195.00"
+    ],
+    [
+     "TG-THN-AC25",
+     "Cellulose & AC spray gun wash thinners, UN 1263 (Batch 2403-T18)",
+     "25 L steel drum",
+     "2",
+     "£58.00",
+     "£116.00"
+    ],
+    [
+     "TG-OIL-HW5",
+     "Satin hardwax floor & stair oil, clear (Batch 2401-W22)",
+     "2.5 L container",
+     "5",
+     "£39.50",
+     "£197.50"
+    ],
+    [
+     "TG-ADR-CAR",
+     "ADR compliant flammable-goods delivery fee (own vehicle)",
+     "Consignment",
+     "1",
+     "£25.00",
+     "£25.00"
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "Net Total",
+     "£1,440.00"
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "VAT (20.0%)",
+     "£288.00"
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "Invoice Total",
+     "£1,728.00"
+    ]
+   ],
+   "text": "All reactive adhesives, hardeners, and lacquers carry full production batch codes for workshop COSHH records. Standard 20.0% VAT applies to all supplied goods and ADR delivery.",
+   "title": "Invoice TG-0384 — Goods Supplied & VAT Summary",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Store all PVA and catalysed coatings frost-free between 5°C and 25°C, away from direct heat sources, and rotate stock strictly in batch-number order. Recommended unopened shelf life is six months from manufacture for D4 PVA and acid-catalyst hardeners. Current Safety Data Sheets (Rev. 2024-01) have been emailed to your spray-shop contact and are available on request from lab@tallisfinishes.co.uk. Empty, bung-sealed 25 L steel solvent drums may be returned for reconditioning on our next Mirfield van call.",
+   "title": "Storage, COSHH & Container Return Notice",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Invoice Reference = TG-0384",
+    "Account Number = 4082-HRJ",
+    "Due Date = 10 May 2024 (28 days net)",
+    "Amount Remitted = £1,728.00",
+    "Payee Bank = Calder & Aire Commercial Bank | Sort Code 09-04-16 | Account 38201944",
+    "Nominal Ledger = 5030 (Adhesives & Surface Finishes)",
+    "Delivery Verified = K. Greenwood — 11/04/2024 (all seals intact, SDS filed in spray booth)",
+    "Accounts Office Sign-Off = Checked D. Fairbairn 16/04/2024; Paid BACS 09/05/2024"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "Tallis Glue & Finishes Ltd — Remittance Advice & Accounts Stamp (TG-0384)",
+   "type": "form"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Invoice TG-0519 — 05 September 2024",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Supplier: Tallis Glue & Finishes Ltd, Sovereign Works, Station Lane, Mirfield, WF14 8NL",
+    "VAT / Company Reg: GB 291 6048 15 | Co. No. 01384519",
+    "Customer Account: 4082-HRJ — Hollin Ridge Joinery Ltd, Unit 4, Old Mill Yard, Mytholmroyd, HX7 5DL",
+    "Invoice Date / Due Date: 05 September 2024 / 03 October 2024 (Strictly 28 days net)",
+    "Customer Order No: PO-2024-0432",
+    "Dispatch Reference: DES-46892 — Own-fleet ADR vehicle, delivered 04 September 2024, signed R. Sutcliffe",
+    "Workshop Reference: External Oak Entrance Screens & Autumn Spray Stock"
+   ],
+   "rows": [],
+   "text": "VAT INVOICE — Exterior microporous joinery coating system supplied to specification for exposed West Yorkshire oak frames, together with bench staining and preparation sundries.",
+   "title": "Tallis Glue & Finishes Ltd — Invoice Details (TG-0519)",
+   "type": "record"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Product Code",
+     "Description & Batch Reference",
+     "Pack",
+     "Qty",
+     "Unit Rate",
+     "Amount"
+    ],
+    [
+     "TG-EXT-PR5",
+     "Microporous exterior timber primer, translucent oak (Batch 2408-E07)",
+     "5 L container",
+     "6",
+     "£44.50",
+     "£267.00"
+    ],
+    [
+     "TG-EXT-TC5",
+     "UV-stabilised exterior satin topcoat, clear (Batch 2408-E19)",
+     "5 L container",
+     "6",
+     "£52.00",
+     "£312.00"
+    ],
+    [
+     "TG-END-GR1",
+     "Wax emulsion end-grain sealer for hardwood joinery (Batch 2407-G03)",
+     "1 L bottle",
+     "8",
+     "£11.25",
+     "£90.00"
+    ],
+    [
+     "TG-STN-MO1",
+     "Spirit-based wood stain, Medium Jacobean Oak (Batch 2408-M12)",
+     "1 L bottle",
+     "10",
+     "£13.80",
+     "£138.00"
+    ],
+    [
+     "TG-TCK-50",
+     "Resin-impregnated lint-free tack cloths (box of 50)",
+     "Box",
+     "4",
+     "£19.50",
+     "£78.00"
+    ],
+    [
+     "TG-FIL-OAK1",
+     "Two-part polyester wood filler, natural oak, with hardener",
+     "1.5 kg tub",
+     "6",
+     "£15.00",
+     "£90.00"
+    ],
+    [
+     "TG-ADR-CAR",
+     "ADR compliant flammable-goods delivery fee (own vehicle)",
+     "Consignment",
+     "1",
+     "£25.00",
+     "£25.00"
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "Net Total",
+     "£1,000.00"
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "VAT (20.0%)",
+     "£200.00"
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "Invoice Total",
+     "£1,200.00"
+    ]
+   ],
+   "text": "Translucent exterior primer and UV satin topcoat supplied from matching August 2024 production runs. Apply end-grain sealer to all exposed tenon shoulders prior to priming.",
+   "title": "Invoice TG-0519 — Goods Supplied & VAT Summary",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Invoice Reference = TG-0519",
+    "Account Number = 4082-HRJ",
+    "Due Date = 03 October 2024 (28 days net)",
+    "Amount Remitted = £1,200.00",
+    "Payee Bank = Calder & Aire Commercial Bank | Sort Code 09-04-16 | Account 38201944",
+    "Nominal Ledger = 5030 (Adhesives & Surface Finishes)",
+    "Delivery Verified = R. Sutcliffe — 04/09/2024 (checked against PO-2024-0432)",
+    "Accounts Office Sign-Off = Checked D. Fairbairn 10/09/2024; Paid BACS 02/10/2024"
+   ],
+   "rows": [],
+   "text": "",
+   "title": "Tallis Glue & Finishes Ltd — Remittance Advice & Accounts Stamp (TG-0519)",
+   "type": "form"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Tallis Glue & Finishes Ltd — Sovereign Works, Station Lane, Mirfield, WF14 8NL. Registered in England No. 01384519. Settlement strictly 28 days net from invoice date; claims for leaked containers or short delivery must be notified within three working days of receipt. Property in goods passes only upon receipt of cleared funds.",
+   "title": "",
+   "type": "footnote"
+  }
+ ]
+}

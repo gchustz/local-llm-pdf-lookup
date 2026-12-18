@@ -1,0 +1,196 @@
+{
+ "blocks": [
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3. Dates and Penalties",
+   "title": "",
+   "type": "heading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.1 Prescribed Filing Dates",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "filing-deadline-2025"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Every individual required to render an income return for Tax Year 2025, covering the fiscal period from 1 January 2025 to 31 December 2025, shall deliver Form IR-3 or Form IR-3S to the Revenue Office within the statutory period appointed for the mode of submission elected. For Tax Year 2025, an online return filed through the Revenue Office electronic portal is due on or before 31 January 2026, whereas a paper return is due on or before 15 January 2026. No return shall be deemed duly delivered unless it is complete in every material particular, properly signed, and accompanied by all required schedules.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "For electronic submissions, the date of delivery shall be the receipt timestamp recorded by the Revenue Office server in Vessmark Standard Time, closing at 23:59 hours on the appointed day. Where a paper return is sent by post, the taxpayer shall allow adequate transit time; compliance is governed by actual receipt at the Central Returns Registry, not by the date of posting or any postmark. A taxpayer delivering a paper return at a district counter shall retain the date-stamped counterfoil. If an appointed paper filing date falls on a Sunday or public holiday of Vessmark, delivery on the next business day shall be accepted; no such rule extends electronic filing.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A return submitted without the signature of the taxpayer (or both signatures in the case of a joint return), lacking a valid Taxpayer Identification Number, or omitting mandatory schedules shall be returned as defective. A defective submission does not interrupt the running of statutory time and is treated as undelivered until a duly completed replacement reaches the Registry.",
+   "title": "Defective and Unsigned Returns",
+   "type": "aside"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.2 Extensions of Time",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A taxpayer prevented from filing within the statutory period by extraordinary cause may apply in writing on Form EX-2 for a fixed deferment at least fourteen days before the applicable due date, stating the specific grounds with documentary proof. No deferment is granted as of right; where approved, written notice of the revised delivery date shall be issued. A filing deferment never postpones payment of estimated tax.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The Revenue Office will not ordinarily grant an extension of time on any of the following grounds:",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [
+    "Ordinary press of business, seasonal workload, or administrative backlog in the taxpayer's trade or profession.",
+    "Delay by an employer, financial institution, or paying agent in issuing annual income certificates, where provisional figures may be ascertained from personal records.",
+    "Absence from Vessmark on private commercial travel or personal leave.",
+    "Change of accounting practitioner or neglect on the part of an appointed representative."
+   ],
+   "rows": [],
+   "text": "",
+   "title": "",
+   "type": "list"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.3 Late-Filing Penalty and Statutory Interest",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [
+    "old-late-penalty"
+   ],
+   "items": [],
+   "rows": [],
+   "text": "Where the taxpayer fails to deliver Form IR-3 or Form IR-3S by the prescribed due date, and no written deferment is in force, the Revenue Office shall assess a late-filing penalty of Cr 100 plus 1% per month of the unpaid tax. The monthly charge shall be reckoned upon the balance of Tax Year 2025 liability remaining unpaid at the close of each calendar month following the due date, with any part of a month counted as a complete month. The fixed component of the penalty remains payable notwithstanding that the final assessment discloses a nil balance or a refundable overpayment.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Statutory interest operates apart from the late-filing penalty. Unpaid tax accrues daily interest from the statutory payment date until credited to the Treasury account at the reference rate gazetted annually by the Ministry of Finance, and is not subject to remission. Remittances shall be applied first to interest, secondly to penalties, and lastly to principal tax.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.4 Inaccurate Returns and Retention of Records",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The taxpayer shall exercise reasonable diligence in verifying every entry. Where examination discloses understated income, an overstated deduction, or an omitted source, the Inspector of Assessments may levy an additional surcharge under Part VII of the Revenue Administration Act, graduated for carelessness, gross negligence, or wilful concealment. A taxpayer discovering an error after filing shall submit a replacement marked \"AMENDED\" in block capitals; unprompted disclosure prior to official enquiry shall be weighed in mitigation.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "The taxpayer shall preserve all ledgers, invoices, bank statements, receipts, and working papers supporting the figures returned on Form IR-3 or Form IR-3S for five full years from the close of the tax year. Failure to produce supporting documentation upon written requisition by an authorised officer renders the taxpayer liable to a separate default fine and empowers the Revenue Office to issue an estimated assessment.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "3.5 Remission, Objections, and Administrative Time Limits",
+   "title": "",
+   "type": "subheading"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "A taxpayer showing that late delivery arose from reasonable excuse—such as sudden hospitalisation, immediate household bereavement, or destruction of records by fire or flood—may petition the Collector of Revenue in writing for remission with corroborating proof. Financial hardship does not constitute reasonable excuse. A taxpayer aggrieved by a penalty assessment or refusal of remission may lodge a written Notice of Objection with the Board of Review within thirty days of the notice date, provided all undisputed tax is remitted pending determination.",
+   "title": "",
+   "type": "para"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [
+    [
+     "Requirement or Action",
+     "Prescribed Limit",
+     "Form or Instrument"
+    ],
+    [
+     "Close of Tax Year 2025",
+     "31 December 2025",
+     "Forms IR-3 and IR-3S"
+    ],
+    [
+     "Application for filing deferment",
+     "At least 14 days before applicable due date",
+     "Form EX-2"
+    ],
+    [
+     "Voluntary correction of return error",
+     "Prior to notice of official enquiry",
+     "Amended Form IR-3 / IR-3S"
+    ],
+    [
+     "Objection to penalty assessment",
+     "Within 30 days of assessment notice",
+     "Notice to Board of Review"
+    ],
+    [
+     "Retention of books and vouchers",
+     "Until 31 December 2030 (5 years)",
+     "Statutory records"
+    ]
+   ],
+   "text": "Note: Written petitions, deferment applications, and paper returns under this section shall be dispatched to the Revenue Office address stated in Section 6 of these Notes.",
+   "title": "Table 3.1 — Principal Administrative Time Limits (Tax Year 2025)",
+   "type": "table"
+  },
+  {
+   "facts": [],
+   "items": [],
+   "rows": [],
+   "text": "Currency figures in these Notes are expressed in Vessmark Crowns (Cr). Statutory citations refer to the Revenue Administration Act (Consolidated Text, 2021) as in force on 15 September 2025.",
+   "title": "",
+   "type": "footnote"
+  }
+ ]
+}
