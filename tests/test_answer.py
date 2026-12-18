@@ -21,6 +21,8 @@ class Chat:
             if self.points is None:
                 raise ValueError("cut off")
             return {"points": self.points}
+        if schema is plain.CHECK_SCHEMA:
+            return {"missing": getattr(self, "missing", "")}
         return self.whole
 
     def stream(self, messages):
@@ -406,6 +408,10 @@ def test_a_future_year_is_not_a_question_about_the_past_and_an_unnamed_year_is_f
     assert not plain.past("What is the rent in 2099?") and plain.past("What was the rent in 1999?") and plain.past("What did it used to cost?")
     assert plain.unyeared("Is the fee charged in 2027?", "The fee is charged for the rest of the Term (2024 to 2026).") == ["2027"]
     assert plain.unyeared("Is the fee charged in 2025?", "The fee is charged for 2025 and 2026.") == []
+    tax = "[3] Income Return Instructions 2026, p. 2\nIf you file online, you must send us your 2026 return by 31 January 2027."
+    lease = "[1] Residential Lease, p. 3\nThe parking space is granted at no charge for the remainder of the Term."
+    assert plain.unyeared("can my landlord put up the rent for the parking space in 2027", lease + "\n\n" + tax) == ["2027"]
+    assert plain.unyeared("is the parking space free in 2027", lease + " Until 31 August 2027.\n\n" + tax) == []
 
 
 def test_a_clock_time_only_a_picture_gives_is_called_the_apps_reading():
@@ -419,8 +425,208 @@ def test_a_code_in_the_question_leads_to_the_name_and_amount_of_its_page():
     hits = [{"title": "Invoice F-2291 Fenwright Fixings", "passages": [{"text": "Invoice F-2291. Total due 2,580.00 by 31 Mar. Deposit 120.00."}]}]
     assert plain.hop("Was invoice F-2291 paid?", hits) == "Fenwright Fixings 2,580.00"
     assert plain.hop("Was the invoice paid?", hits) is None
+    bundle = [{"title": "Supplier invoices 2024 — Hollin Ridge Joinery Ltd (accounts office bundle)", "passages": [{"text":
+               "Supplier Fenwright Fixings Ltd Invoice Number F-2291 Bill to Hollin Ridge Joinery Ltd Woodscrews 120.00 Total 2,580.00"}]}]
+    assert plain.hop("when did we pay invoice F-2291", bundle) == "Fenwright Fixings 2,580.00"  # the firm on the page, not the bundle's holder
+    head = [{**bundle[0], "doc": 1, "page": 7, "passages": [{"text": "Supplier Fenwright Fixings Ltd Invoice Number F-2291"}]}]
+    assert plain.hop("when did we pay invoice F-2291", head) is None
+    pages = {7: "Brannock Hardwoods Ltd Net Subtotal 7,920.00 Invoice Total 9,504.00 Supplier Fenwright Fixings Ltd Invoice Number F-2291",
+             8: "Net Subtotal: £2,150.00 VAT at 20.0%: £430.00 Invoice Total Due: £2,580.00 Hollin Ridge Joinery Ltd"}
+    assert plain.hop("when did we pay invoice F-2291", head, lambda doc, n: pages.get(n, "")) == "Fenwright Fixings 2,580.00"  # read on from the code
 
 
 def test_a_question_about_what_a_plan_shows_is_recognised():
     assert plain.LABEL.search("What is the mill labelled on the plat?") and plain.LABEL.search("which building is marked on the map")
     assert not plain.LABEL.search("When was the mill built?")
+
+
+def test_a_denials_closest_pages_go_to_the_detail_asked_about_in_the_settings_document():
+    """ux-4 collector: after the lighthouse page, the lamp room and the clock page of the same story, not a lecture page that says clock and
+    time nor a second lighthouse page; a page from another document that adds nothing stays in its place (the bookkeeper's bank page)."""
+    import types
+    pages = [("comic", 15), ("comic", 22), ("notes", 7), ("comic", 19), ("comic", 16)]
+    quotes = [(1, "A lighthouse at night.", "picture"), (2, "The lighthouse from the sea.", "picture"),
+              (3, "Set the clock and note the time of the tide.", "passage"), (4, "A gold clock shows the time.", "picture"),
+              (5, "A round clock on the wall.", "picture")]
+    src = types.SimpleNamespace(pages=pages, old={})
+    near, _ = plain.closest("Your documents don't say this.", src, quotes, question="time on the clock in the lighthouse")
+    assert near == [1, 4, 5]
+    pages = [("invoices", 7), ("invoices", 8), ("bank", 4), ("invoices", 10)]
+    quotes = [(1, "Invoice F-2291", "passage"), (2, "Order ref", "passage"), (3, "Fenwright invoice 2,580.00", "passage"), (4, "Invoice", "passage")]
+    near, _ = plain.closest("Your documents don't say this.", types.SimpleNamespace(pages=pages, old={}), quotes, question="when did we pay invoice F-2291")
+    assert near == [1, 2, 3]
+
+
+def test_a_denial_that_goes_on_to_a_finding_keeps_its_marker():
+    """ux-4 bookkeeper: "... do not state the date F-2291 was paid, but a payment of 2,580.00 ... was made on 14 March [1]" lost its marker."""
+    text = "The documents do not state the date invoice F-2291 was paid, but a payment of 2,580.00 to Fenwright Fixings was made on 14 March 2024 [1]."
+    assert plain.unmarked(text) == text
+    assert plain.unmarked("Your documents do not say what a limiting reagent is. [1]") == "Your documents do not say what a limiting reagent is."
+
+
+def test_two_documents_of_the_same_kind_are_named_in_the_direct_answer(tmp_path):
+    """ux-4 tenant: the residential and the commercial lease were joined in one paragraph without saying which said what."""
+    import types
+    s = Store(tmp_path / "library.db")
+    home = s.add_doc("a", tmp_path / "home.pdf", "Residential Lease Agreement – Unit 4B")
+    shop = s.add_doc("b", tmp_path / "shop.pdf", "Commercial Lease – Unit 3, Corvel Street")
+    src = types.SimpleNamespace(pages=[(home, 5), (shop, 9)], store=s)
+    text = "The Landlord may enter on the notice required by law [1]. For repairs the Landlord may enter on written notice [2].\n\nAlso in your documents:\n- x [2]"
+    got = plain.told_apart(text, src)
+    assert '("Residential Lease Agreement – Unit 4B") [1].' in got and '("Commercial Lease – Unit 3, Corvel Street") [2].' in got and got.endswith("- x [2]")
+    hand = s.add_doc("c", tmp_path / "hand.pdf", "Handbook")
+    src.pages = [(home, 5), (hand, 1)]
+    assert plain.told_apart(text, src) == text  # different kinds tell themselves apart
+
+
+def test_a_where_question_gets_the_document_and_page_in_front():
+    """g23/g24: find-source answers that named the page scored 8.40, the rest 7.32; the writer mostly ignored the rule asking for it."""
+    import types
+    src = types.SimpleNamespace(pages=[(1, 14), (2, 3)], name=lambda n: ['"Slides" (2 Mar 2024), page 14', '"Book", page 3 - OLD EDITION, replaced by X'][n - 1])
+    text = "The mnemonic is SPRING [1].\n\nAlso in your documents:\n- x [2]"
+    assert plain.located(text, src, "where's the mnemonic spring") == 'In "Slides" (2 Mar 2024), page 14: ' + text
+    assert plain.located(text, src, "ginger snaps or pegs which one") == text  # not a where question
+    assert plain.located(text, src, "where do the bins go") == text  # a place in the world, not in the documents
+    assert plain.located("It is on page 14 of the slides [1].", src, "which doc has the mnemonic") == "It is on page 14 of the slides [1]."
+    assert plain.located("Your documents don't say this.", src, "which doc has it") == "Your documents don't say this."
+    assert plain.located("See [2].", src, "which doc has it") == 'In "Book", page 3: See [2].'
+    both = types.SimpleNamespace(pages=[(1, 14), (1, 3), (2, 5)], name=lambda n: f'"Slides" (2 Mar 2024), page {[14, 3, 5][n - 1]} (parts dated 2 Mar 2024, 1 Apr 2024)')
+    assert plain.located("See [1][2], not [3].", both, "which doc has it") == 'In "Slides" (2 Mar 2024), pages 3 and 14: See [1][2], not [3].'
+    assert plain.located("The Slides give SPRING [1].", src, "which doc has it") == "The Slides give SPRING [1]."  # named already
+
+
+def test_a_short_answer_gets_what_its_passage_adds_word_for_word():
+    """g23+g24: 21 of 94 common answers at 7 to 8 left out a condition or second value that the cited passage gives."""
+    shown = {1: ' "Lease", page 4\nPets are allowed with written consent, and only one cat or one dog under 10 kg may be kept.'}
+    chat = Chat()
+    chat.missing = "only one cat or one dog under 10 kg may be kept"
+    got = plain.checked(chat, "can i keep a dog", "Pets are allowed with written consent [1].\n\nAlso in your documents:\n- x [2]", shown)
+    assert got == "Pets are allowed with written consent [1]. Only one cat or one dog under 10 kg may be kept [1].\n\nAlso in your documents:\n- x [2]"
+    chat.missing = "only one cat, if the landlord agrees"  # not in the passage: nothing is added
+    assert plain.checked(chat, "can i keep a dog", "Pets are allowed with written consent [1].", shown) == "Pets are allowed with written consent [1]."
+    chat.missing = "with written consent"  # already said
+    assert plain.checked(chat, "can i keep a dog", "Pets are allowed with written consent [1].", shown) == "Pets are allowed with written consent [1]."
+    assert plain.checked(chat, "can i keep a dog", "Your documents don't say this.", shown) == "Your documents don't say this."
+
+
+def test_an_answer_is_written_at_temperature_0_and_warmer_only_when_asked_again(store):
+    class Warm(Chat):
+        def stream(self, messages, warm=0):
+            warms.append(warm)
+            yield from super().stream(messages)
+
+    warms = []
+    for again in (False, True):
+        list(plain.answer(store, Vectors(), Warm("Answer: Behind Gate C [1]."), "Where is the bin store?", again=again))
+    assert warms == [0, plain.AGAIN] and plain.AGAIN > 0
+
+
+def test_a_denied_value_is_corrected_from_the_list_under_it():
+    also = "\n\nAlso in your documents:\n"
+    spot = "- Lease amendments (4 Aug 2025): The assigned space is P-17 [1][2].\n"
+    out = plain.corrected("Your documents do not say that parking spot P-7 is yours." + also + spot + "- Handbook (2025): No spaces are allocated [3].")
+    assert out == "Your documents give P-17, not P-7: The assigned space is P-17 [1][2].\n\nAlso in your documents:\n- Handbook (2025): No spaces are allocated [3]."
+    growth = "Your documents do not say that revenue growth from 2023 to 2024 was 23%."
+    assert plain.corrected(growth + also + "- Accounts (2025): Total revenue increased by 11.6% from 2023 to 2024 [1].") == (
+        "Your documents give 11.6%, not 23%: Total revenue increased by 11.6% from 2023 to 2024 [1].")
+    for same in (growth + also + "- Accounts (2025): The tax rate was 19% [1].",  # another share, of something else
+                 growth + also + "- Accounts (2025): Revenue rose by 11.6% from 2023 to 2024, costs by 4% [1].",  # which one?
+                 "Your documents do not say that anyone used a 15N tracer." + also + "- Paper (2014): The authors did not follow 15N [1].",
+                 "Your documents do not say how long it is." + also + spot, "The space is P-17 [1]." + also + spot, growth):
+        assert plain.corrected(same) == same
+
+
+def test_a_passage_of_a_bundle_is_named_with_the_date_of_its_part(tmp_path):
+    from pdfrag import evidence
+    s, vec = Store(tmp_path / "library.db"), Vectors().texts([0])[0]
+    bank = s.add_doc("b", tmp_path / "bank.pdf", "Statements 2024")
+    months = [("31 January", "FEE 1.00"), ("29 February", "FEE 2.00"), ("31 March", "FEE 3.00"), ("30 April", "FEE 4.00")]
+    texts = [f"Sort code 11-22-33\n\nStatement date: {d} 2024\n\nThe month in short.\n\nCharging period 1 May to 31 May 2023\n\n{fee} was taken." for d, fee in months]
+    texts[1] = "A last word on January.\n\n| 30 Jan | x |\n\n" + texts[1]
+    for n, text in enumerate(texts, 1):
+        s.add_page(bank, n, "text", text, "", (600, 800), 1.0, False)
+        s.add_passages(bank, [(n, "text", "", text, [0, 0, 10, 10], vec)])
+    s.finish_doc(bank, 4, "done", "2025-01-03")
+    report = s.add_doc("r", tmp_path / "report.pdf", "Report")
+    s.add_page(report, 1, "text", "Report\n\n31 March 2024\n\nAll is well.", "", (600, 800), 1.0, False)
+    s.finish_doc(report, 1, "done", "2024-06-01")
+    sources = answer.Sources(s)
+    n, m, k = sources.number(bank, 2), sources.number(bank, 3), sources.number(report, 1)
+    evidence.pack(sources, [(n, "FEE 2.00 was taken.", "quote"), (m, "Sort code 11-22-33", "quote"), (k, "All is well.", "quote")], "fee")
+    assert sources.name(m) == '"Statements 2024" (31 Mar 2024), page 3'  # the head over "Statement date", not the charging period
+    assert sources.name(n) == '"Statements 2024" (29 Feb 2024), page 2'
+    assert "31 Mar 2024" not in sources.name(k)  # one date of its own is not a bundle
+    sources.part(n, texts[1], [0])
+    assert "(parts dated 29 Feb 2024, 31 Jan 2024)" in sources.name(n)
+
+
+def test_a_line_names_the_page_that_it_cites(store):
+    sources = answer.Sources(store)
+    doc = store.db.execute("SELECT id FROM docs").fetchone()[0]
+    sources.number(doc, 2), sources.number(doc, 3)
+    line = 'Yes [1].\n\nAlso in your documents:\n- "Handbook" (2 Mar 2024), page 10: Quiet hours start at 22:00 [2].'
+    assert plain.paged(line, sources) == line.replace("page 10", "page 3")
+    for same in (line.replace("page 10", "page 3"), line.replace("Handbook", "Lease"), "See page 10: it is there [2].", line.replace(" [2]", "")):
+        assert plain.paged(same, sources) == same
+
+
+@pytest.fixture
+def papers(tmp_path):
+    s, vec = Store(tmp_path / "library.db"), Vectors().texts([0])[0]
+    for key, title, dated, pages in (("f", "Field study across four sites", "2018-11-05", ["Priming was significant."]),
+                                     ("l", "Commercial Lease", "2024-02-15", ["The Landlord may enter."]),
+                                     ("a", "Amendments to Residential Lease", "2025-08-04", ["One cat is allowed."]),
+                                     ("b", "Bank statements", "2025-01-03", ["14 Mar FENWRIGHT FF 240306 2,580.00", "Paid for invoice F-2291."])):
+        doc = s.add_doc(key, tmp_path / f"{key}.pdf", title)
+        for n, text in enumerate(pages, 1):
+            s.add_page(doc, n, "text", text, "", (600, 800), 1.0, False)
+            s.add_passages(doc, [(n, "text", "", text, [0, 0, 10, 10], vec)])
+        s.finish_doc(doc, len(pages), "done", "")
+        with s.writing() as db:
+            db.execute("UPDATE docs SET dated = ? WHERE id = ?", (dated, doc))
+    out = answer.Sources(s)
+    ids = dict(s.db.execute("SELECT title, id FROM docs").fetchall())
+    for title, page in (("Field study across four sites", 1), ("Commercial Lease", 1), ("Amendments to Residential Lease", 1), ("Bank statements", 1), ("Bank statements", 2)):
+        out.number(ids[title], page)
+    return out
+
+
+def test_no_other_paper_takes_the_place_of_one_that_was_left_out(papers):
+    left, ask = ["No priming in loess: a replication"], "did the replication find priming in the subsoil"
+    out = plain.stand_in("The replication found a significant effect [1].", ask, left, papers)
+    assert out == ('You left "No priming in loess: a replication" out of answers, and the question seems to be about it: none of the documents in use is it.'
+                   ' They say: "Field study across four sites" found a significant effect [1].')
+    denied = plain.stand_in("Your documents don't say this.", ask, left, papers)
+    assert denied.startswith("You left") and "They say" not in denied
+    for text, q, gone in (("It was significant [1].", ask, []), ("It was significant [1].", "was the effect significant", left),
+                          ("The replication was left out of answers [1].", ask, left)):
+        assert plain.stand_in(text, q, gone, papers) == text
+
+
+def test_a_payment_matched_by_firm_and_amount_is_called_probable(papers):
+    pages = {papers.pages[3], papers.pages[4]}
+    out = plain.matched("F-2291 was paid on 14 March 2024 [4].", papers, pages, "when did we pay invoice f-2291")
+    assert out.endswith("This is the probable payment: the bank line has the same firm and amount but doesn't name F-2291.")
+    for text in ("It was paid on 14 March [5].", "It was probably paid on 14 March [4].", "It is for $10 [1].", "Your documents don't say this."):
+        assert plain.matched(text, papers, pages, "when did we pay invoice F-2291") == text
+
+
+def test_a_line_names_the_document_that_it_cites(papers):
+    also = "Yes [1].\n\nAlso in your documents:\n"
+    assert plain.paged(also + "- Commercial Lease (15 Feb 2024), page 9: One cat is allowed [3].", papers) == (
+        also + '- "Amendments to Residential Lease" (4 Aug 2025): One cat is allowed [3].')
+    for line in ("- Commercial Lease (15 Feb 2024): The Landlord may enter [2].", "- Rent: 300 a month [3].", "- Commercial Lease: both say so [2][3]."):
+        assert plain.paged(also + line, papers) == also + line
+
+
+def test_a_citation_keeps_the_date_of_its_part_when_one_quote_is_not_found(tmp_path, monkeypatch):
+    s, vec = Store(tmp_path / "library.db"), Vectors().texts([0])[0]
+    doc = s.add_doc("n", tmp_path / "paper.pdf", "Sentinel")
+    text = "A fund for the mill hands.\n\n# Friday, October 5, 1923\n\nWeavers are paid 42 cents an hour."
+    s.add_page(doc, 1, "text", text, "", (600, 800), 1.0, False)
+    s.add_passages(doc, [(1, "text", "", text, [0, 0, 10, 10], vec)])
+    s.finish_doc(doc, 1, "done", "1922-03-17")
+    sources = answer.Sources(s)
+    sources.number(doc, 1)
+    monkeypatch.setattr(answer.places, "quoted", lambda *a: ["not on the page at all", "Weavers are paid 42 cents an hour."])
+    assert answer.done("Weavers are paid 42 cents an hour [1].", sources)["citations"][1]["dated"] == "1923-10-05"

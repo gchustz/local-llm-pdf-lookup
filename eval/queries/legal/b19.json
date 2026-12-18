@@ -1,0 +1,66 @@
+{
+ "queries": [
+  {
+   "query": "how many days do i get to fix it if shop landlord says im in default",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "shop-cure-period"
+   ],
+   "answer": "Shop lease §18.1 allows 15 days after written notice for monetary defaults and 30 for other breaches. Longer repairs may qualify for extra time if begun within 30 days and pursued continuously, except for damage risks or Article 12 defaults. Section 18.2 lists defaults with no cure period.",
+   "id": "legal-tune-1-05",
+   "proof": [
+    "the failure continues for fifteen (15) days after written notice from the Landlord",
+    "the failure continues for thirty (30) days after written notice from the Landlord specifying the failure",
+    "Where a Non-Monetary Default cannot reasonably be cured within thirty days, the Tenant must have begun the cure within that period and must pursue it continuously",
+    "The following are Events of Default without any requirement of notice or cure period"
+   ]
+  },
+  {
+   "query": "when does the flat lease end, is it month to month now",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "lease-term"
+   ],
+   "answer": "Residential Lease §§2.1 and 2.3 sets the fixed term from 1 September 2024 through 31 August 2025, followed automatically by a monthly tenancy unless terminated. You'll need to establish whether it was terminated.",
+   "id": "legal-tune-1-13",
+   "proof": [
+    "beginning on 1 September 2024 and ending on 31 August 2025, both dates inclusive, and shall thereafter run from month to month unless brought to an end in accordance with this Agreement.",
+    "Neither party need sign a fresh letting agreement for the monthly tenancy to take effect."
+   ]
+  },
+  {
+   "query": "landlords official address for sending letters harrowgate",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "lease-parties"
+   ],
+   "answer": "The Residential Lease (12 August 2024) gives Harrowgate's registered office as 9 Quarry Row, Brackenford. Amendments 1 and 2 (10 March and 4 August 2025) give its principal office as 740 Halcyon Avenue, Suite 310, Alderbrook. Lease §15 directs notices to the Property Manager at the Section 1 address, which is missing. The documents don't establish which address to use.",
+   "id": "legal-tune-1-14",
+   "proof": [
+    "Harrowgate Residential LLC, whose registered office is at 9 Quarry Row, Brackenford",
+    "A notice to the Landlord should be marked for the attention of the Property Manager.",
+    "having its principal office at 740 Halcyon Avenue, Suite 310, Alderbrook",
+    "Either party may give the other a new address for notices by written notice delivered in the same manner."
+   ]
+  },
+  {
+   "query": "can i break the corvel st lease early",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [],
+   "answer": "Shop lease §12.7 allows either party to terminate within 30 days of the landlord's architect certifying that restoration cannot reasonably be completed within 180 days following casualty damage that makes the premises wholly unfit for business. No general tenant break right is shown. You'll need to determine whether the stated conditions apply.",
+   "id": "legal-tune-1-29",
+   "proof": [
+    "If the damage renders the Premises wholly unfit for the Tenant's business and the Landlord's architect certifies that restoration cannot reasonably be completed within one hundred and eighty (180) days",
+    "either party may terminate this Lease by notice given within thirty (30) days after the certificate."
+   ]
+  }
+ ]
+}

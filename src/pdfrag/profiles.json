@@ -3,7 +3,7 @@
     "gemma-4-12b-qat": {
       "name": "Gemma 4 12B",
       "default": true,
-      "measured": "Tested in December 2026: answers rated 7.5 of 10 on average, about 5 seconds for an answer. Needs a graphics card with 10 GB.",
+      "measured": "Tested in December 2026: answers rated 7.5 of 10 on average, about 5 seconds for an answer on an NVIDIA RTX 3090. Needs a graphics card with 10 GB.",
       "card_gb": 10,
       "ctx": {
         "8": 8192,
@@ -37,10 +37,10 @@
             "-b",
             2048,
             "-ub",
-            512
+            576
           ],
-          "need_mib": 9320,
-          "note": "need_mib: our servers' peak while adding and answering (2026-12-16); quality level with sharp on visual and historical (+0.00 +- 0.39)"
+          "need_mib": 9416,
+          "note": "need_mib: our servers' peak while adding and answering (2026-12-18: measured 9,375 MiB with -ub 576 beside whole embedder on RTX 3090, +96 MiB over -ub 512, unlocks full 560 image tokens with no llama-server cap warning); quality level with sharp on visual and historical (+0.00 +- 0.39)"
         },
         {
           "name": "kv8",
@@ -51,7 +51,7 @@
             "-b",
             2048,
             "-ub",
-            512
+            576
           ],
           "args": [
             "-ctk",
@@ -59,7 +59,7 @@
             "-ctv",
             "q8_0"
           ],
-          "need_mib": 9029,
+          "need_mib": 9125,
           "note": "need_mib: our servers' peak while adding and answering (2026-12-16); all on the card, the cache of the context in 8 bits"
         },
         {
@@ -71,7 +71,7 @@
             "-b",
             2048,
             "-ub",
-            512
+            576
           ],
           "args": [
             "-ctk",
@@ -79,7 +79,7 @@
             "-ctv",
             "q8_0"
           ],
-          "need_mib": 8992,
+          "need_mib": 9088,
           "note": "need_mib: our servers' peak while adding and answering (2026-12-16); the cache in 8 bits and half the context"
         },
         {
@@ -91,10 +91,10 @@
             "-b",
             2048,
             "-ub",
-            512,
+            576,
             "--no-mmproj-offload"
           ],
-          "need_mib": 8989,
+          "need_mib": 9085,
           "note": "need_mib: our servers' peak while adding and answering (2026-12-16); the part that reads pictures runs on the processor"
         },
         {
@@ -106,7 +106,7 @@
             "-b",
             2048,
             "-ub",
-            512
+            576
           ],
           "args": [
             "-ctk",
@@ -115,7 +115,7 @@
             "q8_0"
           ],
           "ctx": 12288,
-          "need_mib": 8457,
+          "need_mib": 8553,
           "note": "a smaller file of the same model (IQ4_XS) with the cache in 8 bits; need_mib: our servers' peak while adding and answering (2026-12-16); quality on visual and historical against the reference model +0.02 +- 0.61"
         },
         {
@@ -196,6 +196,27 @@
       "document": "title: {title} | text: ",
       "query": "task: search result | query: ",
       "notes": "2026-12-15: right page among the first 5 for 0.97 of the technical questions, about 30 ms a search"
+    }
+  },
+  "ocr": {
+    "glm-ocr": {
+      "name": "GLM-OCR",
+      "default": true,
+      "measured": "Measured December 2026: 1.85 s/page on RTX 3090, 2,544 MiB alone / 3,741 MiB beside whole search model; 0.75-0.84% invented-word rate across 11 domains.",
+      "need_mib": 3800,
+      "args": [
+        "-c",
+        8192,
+        "-np",
+        1,
+        "-ngl",
+        99,
+        "-b",
+        2048,
+        "-ub",
+        2048,
+        "--jinja"
+      ]
     }
   }
 }

@@ -17,16 +17,50 @@ URL = "nvidia.com/drivers"
 # Per CUDA major version: the first driver series that runs it, and the oldest card it supports (compute capability).
 NEEDS = {12: {"driver": "528", "cc": (5, 0), "cards": "a GeForce GTX 900 series card"},
          13: {"driver": "580", "cc": (7, 5), "cards": "a GeForce RTX 20 series card"}}
+# CUDA minor releases whose PTX toolchain needs a newer driver series than the major's baseline.
+NEEDS_MINOR = {(12, 4): "550", (12, 6): "560", (12, 8): "570", (12, 9): "575"}
 QUIET = {"creationflags": subprocess.CREATE_NO_WINDOW} if os.name == "nt" else {}
+
+
+def bundled_version(server):
+    """The CUDA (major, minor) version of the runtime beside llama-server, or None for a build without CUDA."""
+    folder = pathlib.Path(server).parent
+    best = None
+    for f in folder.iterdir() if folder.is_dir() else ():
+        if m := re.fullmatch(r"cudart64_(\d+)\.dll|libcudart\.so\.(\d+)(?:\.(\d+))?(?:\..*)?", f.name, re.I):
+            ver = (int(m[1] or m[2]), int(m[3]) if m[3] else 0)
+            if best is None or ver > best:
+                best = ver
+    return best
 
 
 def bundled(server):
     """The CUDA major version of the runtime beside llama-server, or None for a build without CUDA."""
+    ver = bundled_version(server)
+    return ver[0] if ver else None
+
+
+def bundled_vulkan(server):
+    """True when the Vulkan backend library sits beside llama-server."""
     folder = pathlib.Path(server).parent
-    for f in folder.iterdir() if folder.is_dir() else ():
-        if m := re.fullmatch(r"cudart64_(\d+)\.dll|libcudart\.so\.(\d+)(\..*)?", f.name, re.I):
-            return int(m[1] or m[2])
-    return None
+    return any(re.fullmatch(r"(?:lib)?ggml-vulkan\.(?:dll|so(?:\.\d+)*)", f.name, re.I) for f in (folder.iterdir() if folder.is_dir() else ()))
+
+
+SOFTWARE_VULKAN = re.compile(r"llvmpipe|lavapipe|swiftshader|softpipe", re.I)
+
+
+def vulkan_ready(server):
+    """True when a Vulkan llama-server sees at least one hardware Vulkan GPU with memory (never software renderers or CPU)."""
+    try:
+        said = subprocess.run([str(server), "--list-devices"], stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=20, **QUIET).stdout
+    except (OSError, subprocess.SubprocessError, UnicodeDecodeError):
+        return False
+    for line in said.splitlines():
+        if re.search(r"\bVulkan\d+:", line) and not SOFTWARE_VULKAN.search(line):
+            m = re.search(r"(\d+)\s+MiB\s+free", line)
+            if m and int(m[1]) > 0:
+                return True
+    return False
 
 
 class Driver:
@@ -76,15 +110,23 @@ def driver_number():
 
 
 def check(server, driver=Driver, number=driver_number):
-    """None when the card and its driver can run the bundled llama.cpp, or when it has no CUDA. Otherwise what the window says:
+    """None when the card and its driver can run the bundled llama.cpp, or when it has no CUDA/Vulkan check to fail. Otherwise what the window says:
     {"title", "why", "do", "kind": "none" | "driver" | "card", "need": driver series, "found": driver version or ""}."""
-    major = bundled(server) if server else None
-    if major is None:
+    ver = bundled_version(server) if server else None
+    if ver is None:
+        if server and bundled_vulkan(server) and not vulkan_ready(server):
+            return {"kind": "none", "need": "", "found": "", "title": "No supported graphics card was found",
+                    "why": "PDF Library runs its models on a GPU (NVIDIA CUDA or Vulkan) and never falls back to the processor. No usable Vulkan graphics device was found.",
+                    "do": "Install current graphics drivers with Vulkan support (or NVIDIA drivers for CUDA), then start PDF Library again."}
         return None
+    major, minor = ver
     need = NEEDS.get(major, NEEDS[max(NEEDS)])  # a newer CUDA than known: at least the newest known one's cards
-    driver_need = f"NVIDIA driver {need['driver']} or newer" if major in NEEDS else f"an NVIDIA driver for CUDA {major}"
+    need_driver = NEEDS_MINOR.get(ver, need["driver"])
+    cuda_label = f"CUDA {major}.{minor}" if minor else f"CUDA {major}"
+    known = ver in NEEDS_MINOR or major in NEEDS
+    driver_need = f"NVIDIA driver {need_driver} or newer" if known else f"an NVIDIA driver for {cuda_label}"
     after = "then start PDF Library again."
-    none = {"kind": "none", "need": need["driver"], "found": "", "title": "No NVIDIA graphics card was found",
+    none = {"kind": "none", "need": need_driver, "found": "", "title": "No NVIDIA graphics card was found",
             "why": f"PDF Library runs its models on an NVIDIA graphics card: {need['cards']} or newer, with {driver_need}."
                    " Either this computer has no such card, or its driver is not installed.",
             "do": f"If this computer has an NVIDIA card, install its driver from {URL} (or with the NVIDIA App), {after}"}
@@ -93,10 +135,10 @@ def check(server, driver=Driver, number=driver_number):
         speaks = d.version()
     except (OSError, AttributeError):
         return none
-    if speaks // 1000 < major:
+    if speaks < major * 1000 + minor * 10:
         found = number()
-        return {"kind": "driver", "need": need["driver"], "found": found, "title": "The NVIDIA driver is too old",
-                "why": f"PDF Library needs {driver_need}" + (f" (CUDA {major})" if major in NEEDS else "") + ". This computer has "
+        return {"kind": "driver", "need": need_driver, "found": found, "title": "The NVIDIA driver is too old",
+                "why": f"PDF Library needs {driver_need}" + (f" ({cuda_label})" if known else "") + ". This computer has "
                        + (f"driver {found}" if found else "an older driver") + f", which supports CUDA {speaks // 1000}.{speaks % 1000 // 10} at most.",
                 "do": f"Update the driver from {URL} or with the NVIDIA App, restart the computer, {after}"}
     cards = d.cards()

@@ -21,9 +21,13 @@ def write(target, modules, llama, models, used_models):
         if not body:
             bare.append(f"{name} ({kind or 'licence not stated'})")
         parts.append(f"{'=' * 100}\n{name} {dist.version}   {kind}\n{meta.get('Home-page') or ''}\n\n{body}")
-    for f in sorted(pathlib.Path(llama).iterdir()):
-        if "LICENSE" in f.name.upper():
-            parts.append(f"{'=' * 100}\nllama.cpp: {f.name}\n\n{f.read_text(encoding='utf-8', errors='replace').strip()}")
+    llama_dirs = [pathlib.Path(p) for p in (llama if isinstance(llama, (list, tuple)) else [llama])]
+    seen_llama = set()
+    for folder in llama_dirs:
+        for f in sorted(folder.iterdir()):
+            if "LICENSE" in f.name.upper() and f.name not in seen_llama:
+                seen_llama.add(f.name)
+                parts.append(f"{'=' * 100}\nllama.cpp: {f.name}\n\n{f.read_text(encoding='utf-8', errors='replace').strip()}")
     used = "\n".join(f"- {m['title'] if 'title' in m else k}: {m.get('licence') or m.get('license') or 'see the model page'}, https://huggingface.co/{m.get('repo', '')}"
                      for k, m in json.loads(pathlib.Path(models).read_text(encoding="utf-8")).items() if k in used_models)
     head = ("PDF Library contains the following software of other people. Their licences are printed below.\n\n"

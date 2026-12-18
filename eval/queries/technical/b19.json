@@ -1,0 +1,28 @@
+{
+ "queries": [
+  {
+   "query": "t350 handbrake cable adjust",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [],
+   "answer": "The T350 brake guide (§3, steps 17–18) says to settle the pedal and check both drums turn freely, take up cable slack at the equaliser until either drum drags, then back off until both turn freely. Hold the adjusting nut while tightening the locknut. Apply and release the parking brake twice and recheck both drums.",
+   "id": "technical-tune-1-28",
+   "proof": [
+    "Press and release the foot brake slowly several times until the pedal height settles. Check that both drums turn freely with the pedal released.",
+    "You can now take up the slack at the cable equaliser. Stop as soon as either drum begins to drag, then back off until both turn freely.",
+    "Hold the adjusting nut while you tighten the locknut.",
+    "Apply and release the parking brake twice and check both drums again."
+   ]
+  },
+  {
+   "query": "bl1840 tailstock alignment",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "The BL-1840 manual has no tailstock alignment procedure. The closest maintenance item is the cross-slide gib adjustment (backlash no more than 0.05 mm).",
+   "id": "technical-tune-1-30"
+  }
+ ]
+}

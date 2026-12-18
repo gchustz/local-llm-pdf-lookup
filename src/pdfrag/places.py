@@ -68,17 +68,24 @@ def told_by(claim, text, shown=(), most=8):
 
 def quoted(claim, parts, text, most=3, room=330):
     """The parts of a page that an answer took something from, word for word, short enough to be read below it. Table rows come with their column names."""
-    names = {}
+    names, header = {}, set()
     for block in split(text):
         if is_table(block):
+            header.add(block.split("\n")[0])  # column names alone show nothing (ux-4 technician: [1] showed "Part Number; Description; Qty per Vehicle")
             rows = [[c.strip() for c in r.strip().strip("|").split("|")] for r in block.split("\n") if r.strip() and not re.fullmatch(r"[|\s:-]+", r)]
             for line in block.split("\n"):
                 names[line] = rows[0] if len(rows) > 1 and not line.startswith(block.split("\n")[0]) else []
     stem = lambda t: {w if NUMBER.search(w) else w[:5] for w in words(re.sub(r"\[\d+\]", " ", t)) if w not in STOP}
     out, want = [], stem(claim)
     worth = lambda p: sum(3 if NUMBER.search(w) else 1 for w in want & stem(p))
-    parts = [p for p in parts if not p.startswith("#")]
     values = {w for w in want if NUMBER.search(w) and not YEAR.fullmatch(w)}
+    parts = [p for p in parts if p not in header] or parts  # but a page whose table only begins there has nothing else to show
+    heads, parts = [p for p in parts if p.startswith("#")], [p for p in parts if not p.startswith("#")]
+    if heads and not parts:  # g23: 18 of 847 sources had nothing under them, the claim's best part being a heading (the mill reopened ... fourteen looms)
+        body = told_by(claim, re.sub(r"(?m)^#.*$", "", text))
+        held = lambda ps: len(values & set().union(*(stem(p) for p in ps))) if ps else -1
+        heading = re.sub(r"^#+\s*", "", heads[0])
+        parts = body if body and held(body) >= held([heading]) else [heading]  # the heading only when it alone holds the claim's values
     if values and any(values & stem(p) for p in parts):  # the quote shows the claimed value, not the heading or a neighbour (ux-1: technician, game master)
         parts = sorted(parts, key=lambda p: -len(values & stem(p)))
         parts = [p for p in parts if values & stem(p)] + [p for p in parts if not values & stem(p) and worth(window(claim, " ".join(p.split()), room)) >= 4]

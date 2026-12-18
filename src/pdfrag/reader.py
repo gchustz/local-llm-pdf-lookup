@@ -90,7 +90,7 @@ class Reader:
         return self._ask("page", i)
 
     def crop(self, i, box, words=False, most=1000):
-        """Returns (PNG bytes at most that many pixels wide or high, the text that OCR finds in it if words)."""
+        """Returns (PNG bytes at most that many pixels wide or high, "")."""
         return self._ask("crop", i, box, words, most)
 
     def runs(self, i):
@@ -101,6 +101,10 @@ class Reader:
         """Returns JPEGs of the page, sharp enough for a vision model to read: the whole page, or its columns (gaps: where to cut, in points,
         after turning the page by tilt degrees), each in that many strips from top to bottom."""
         return self._ask("scan", i, parts, gaps, tilt)
+
+    def scan_info(self, i):
+        """Pure-geometry layout and 200-DPI smoothed column JPEGs for GPU OCR of one scanned page."""
+        return self._ask("scan_info", i)
 
     def close(self):
         if self.proc is not None and self.proc.is_alive():
@@ -180,7 +184,6 @@ def _serve(pipe, path, password):
         try:
             if name == "open":
                 before, worker = worker, _Worker(*args)
-                worker._ocr = before._ocr  # takes a second to load
                 before.pdf.close()
                 pipe.send((True, worker.info))
                 continue
@@ -199,6 +202,21 @@ def language_like(text):
         return False
     latin = re.findall(r"\b[a-zà-ÿ]{4,}\b", text)
     return len(latin) < 12 or sum(bool(re.search("[aeiouyà-ÿ]", w)) for w in latin) > 0.8 * len(latin)
+
+
+def _noise_ratio(image):
+    """Share of isolated impulse pixels (salt-and-pepper noise on degraded 1-bit scans)."""
+    from . import layout
+    return layout.noise_ratio(image)
+
+
+def _smooth_speckled(image, dpi=200):
+    """Turn heavy salt-and-pepper binary noise into clean anti-aliased greyscale; leaves clean scans untouched."""
+    if _noise_ratio(image) < 0.005:
+        return image
+    from PIL import ImageFilter, ImageOps
+    radius = max(0.9, 1.2 * (dpi / 200.0))
+    return ImageOps.autocontrast(image.convert("L").filter(ImageFilter.GaussianBlur(radius))).convert("RGB")
 
 
 class _Worker:
@@ -223,7 +241,6 @@ class _Worker:
         whole = lambda t: (t or "").encode("utf-16", "surrogatepass").decode("utf-16", "replace").strip()  # half a character can't be stored
         self.info = {"pages": len(self.pdf), "title": whole(meta.get("Title")), "author": whole(meta.get("Author")),
                      "created": meta.get("CreationDate") or "", "note": note}
-        self._ocr = None
 
     def render(self, i, dpi=200, box=None):
         page = self.pdf[i]
@@ -232,15 +249,6 @@ class _Worker:
         crop = (0, 0, 0, 0) if box is None else (max(0, box[0]), max(0, h - box[3]), max(0, w - box[2]), max(0, box[1]))
         return page.render(scale=scale, crop=crop).to_pil().convert("RGB"), scale
 
-    def ocr(self, image):
-        """Returns [(quad, text, score)]."""
-        import numpy as np
-        if self._ocr is None:
-            from rapidocr import RapidOCR
-            self._ocr = RapidOCR(params={"Global.log_level": "error", "EngineConfig.onnxruntime.intra_op_num_threads": 4})
-        r = self._ocr(np.asarray(image))
-        return list(zip(r.boxes.tolist(), r.txts, r.scores)) if r.txts else []
-
     def page(self, i):
         from . import layout
         page = self.pdf[i]
@@ -248,17 +256,18 @@ class _Worker:
         extra = self.notes(i, raw.frame)
         text = " ".join(s.text for ss in raw.by_dir.values() for s in ss)
         area = raw.w * raw.h
-        scanned = any((b[2] - b[0]) * (b[3] - b[1]) > 0.5 * area for b in raw.images)
+        # Only treat a page that already has a clean digital text layer as a partial-OCR scan when an image covers >82% of the page (a full-page scan, not a cover illustration or diagram).
+        scanned = any((b[2] - b[0]) * (b[3] - b[1]) > 0.82 * area for b in raw.images)
         good = language_like(text)
         status, note = "text", ""
         if not good or (scanned and raw.letters < 300):
             seen = self.read_scan(i, raw)
-            found = sum(len(s.text) for ss in seen.by_dir.values() for s in ss)
-            if not good or found > 1.5 * raw.letters:
-                note = "" if found or not raw.letters else "text layer unreadable"
+            est = sum(max(1.0, (b[2] - b[0]) / max(4.0, (b[3] - b[1]) * 0.52)) for b in seen.scan_boxes)
+            if not good or est > 1.5 * raw.letters:
+                note = "" if seen.scan_boxes or not raw.letters else "text layer unreadable"
                 if raw.letters >= 20 and not good:
                     note = "text layer unreadable, read with OCR"
-                raw, status = seen, "ocr" if found >= 20 else "image-only"
+                raw, status = seen, "ocr" if est >= 20 else "image-only"
                 if status == "image-only":
                     raw.figs = raw.figs or [(0, 0, raw.w, raw.h)]
         if extra:
@@ -266,48 +275,18 @@ class _Worker:
         return raw, status, note
 
     def read_scan(self, i, raw):
-        """A layout.Page made from OCR instead of the text layer."""
+        """Pure-geometry scan analysis (no CPU OCR): locates figures and physical text-line boxes for GPU OCR without mutating raw."""
+        import copy
         from . import layout
-        image, scale = self.render(i)
-        found, turn = self.ocr(image), 0
-        letters = lambda got: sum(len(t) for _, t, _ in got)
-        if letters(found) < 400:  # specks, as on old photocopies, hide the lines from the OCR; blurred, they don't
-            from PIL import ImageFilter
-            soft = image.filter(ImageFilter.GaussianBlur(1))
-            again = self.ocr(soft)
-            if letters(again) > 1.5 * letters(found) + 50:
-                image, found = soft, again
-        tall = [abs(q[2][1] - q[0][1]) > 1.5 * abs(q[2][0] - q[0][0]) for q, t, _ in found if len(t) > 3]
-        if len(tall) > 3 and sum(tall) > 0.6 * len(tall):  # a page scanned sideways: try both ways round
-            tries = [(sum(s * len(t) for _, t, s in got), k, got) for k in (1, 3) for got in [self.ocr(image.rotate(90 * k, expand=True))]]
-            _, turn, found = max(tries, key=lambda x: x[:2])
-        segs = []
-        corners = lambda quad: (min(p[0] for p in quad) / scale, min(p[1] for p in quad) / scale, max(p[0] for p in quad) / scale, max(p[1] for p in quad) / scale)
-        raw.seen = [(raw.frame.back(turn, corners(quad)), text) for quad, text, _ in found]  # where it really stands, before straightening
-        # Straighten a skewed scan: turn all points by the usual slope of the long lines.
-        slopes = sorted((q[1][1] - q[0][1]) / (q[1][0] - q[0][0]) for q, _, _ in found if q[1][0] - q[0][0] > 15 * scale * 5)
-        slope = slopes[len(slopes) // 2] if len(slopes) > 4 else 0.0
-        for quad, text, score in found:
-            quad = [(x + slope * y, y - slope * x) for x, y in quad]
-            xs, ys = [p[0] / scale for p in quad], [p[1] / scale for p in quad]
-            x0, y0, x1, y1 = min(xs), min(ys), max(xs), max(ys)
-            # A slanted line's box is higher than its letters, so take the height along its left edge.
-            size = max(4.0, min(y1 - y0, ((quad[3][0] - quad[0][0]) ** 2 + (quad[3][1] - quad[0][1]) ** 2) ** 0.5 / scale)) * 0.8
-            segs.append(layout.Seg(x0, y0, x1, y1, (y0 + y1) / 2 + 0.35 * size, size, text))
-        group = []  # OCR heights wobble by a tenth or two: give lines of nearly the same height one size
-        for s in sorted(segs, key=lambda s: s.size) + [None]:
-            if group and (s is None or s.size > 1.22 * group[0].size):
-                middle = group[len(group) // 2].size
-                for g in group:
-                    g.size = middle
-                group = []
-            group.append(s)
-        raw.by_dir = {turn: segs} if segs else {}
-        raw.score = sum(s * len(t) for _, t, s in found) / max(1, sum(len(t) for _, t, _ in found))
-        raw.across, raw.down, raw.fills = [], [], []
-        boxes = [raw.frame.back(turn, (s.x0, s.y0, s.x1, s.y1)) for s in segs]
-        raw.figs = layout.ink_figures(image, scale, boxes, raw.frame)
-        return raw
+        image, scale = self.render(i, dpi=150)
+        seen = copy.copy(raw)
+        seen.figs = layout.scan_figures(image, scale, raw.frame)
+        tilt, gaps = layout.image_columns(image, raw.w, raw.h)
+        seen.scan_boxes = layout.scan_line_boxes(image, raw.w, raw.h, gaps=gaps, tilt=tilt, fig_boxes=seen.figs)
+        seen.by_dir = {}
+        seen.score = 0.0
+        seen.across, seen.down, seen.fills = [], [], []
+        return seen
 
     def notes(self, i, frame):
         """Text that isn't in the page itself: filled form fields and comments."""
@@ -359,14 +338,18 @@ class _Worker:
 
     def scan(self, i, parts=1, gaps=(), tilt=0.0):
         whole = parts == 1 and not gaps
-        image, scale = self.render(i, dpi=150 if whole else 200)
+        dpi = 150 if whole else 200
+        image, _ = self.render(i, dpi=dpi)
+        pw, _ = self.pdf[i].get_size()
+        image = _smooth_speckled(image, dpi=dpi)
         if max(image.size) > 2000 and whole:
             image.thumbnail((2000, 2000))
         if tilt:
             image = image.rotate(tilt, resample=3, fillcolor=image.resize((1, 1)).getpixel((0, 0)))
         w, h, out = *image.size, []
+        sx = w / max(1.0, pw)
         over = h // 50 if parts > 1 else 0  # a line that the cut goes through is whole in one of the two
-        edges = [0, *(int(g * scale) for g in gaps), w]
+        edges = [0, *(int(round(g * sx)) for g in gaps), w]
         for x0, x1 in zip(edges, edges[1:]):
             for k in range(parts):
                 buf = io.BytesIO()
@@ -374,15 +357,42 @@ class _Worker:
                 out.append(buf.getvalue())
         return out
 
+    def scan_info(self, i):
+        """Render a scanned page once at 200 DPI and return its pure-geometry layout plus smoothed column JPEGs for GPU OCR."""
+        from . import layout
+        page = self.pdf[i]
+        raw = layout.Page(page)
+        pw, ph = raw.w, raw.h
+        image, scale = self.render(i, dpi=200)
+        if max(image.size) > 2000:
+            before = max(image.size)
+            image.thumbnail((2000, 2000))
+            scale *= max(image.size) / max(1, before)
+        noisy = layout.noise_ratio(image) >= 0.005
+        figs = layout.scan_figures(image, scale, raw.frame)
+        tilt, gaps = layout.image_columns(image, pw, ph)
+        n_tables, table_top = layout.ruled_table_clusters(image, figs, pw, ph)
+        has_table = n_tables > 0
+        line_boxes = layout.scan_line_boxes(image, pw, ph, gaps=gaps, tilt=tilt, fig_boxes=figs)
+        clean = _smooth_speckled(image, dpi=200)
+        if tilt:
+            clean = clean.rotate(tilt, resample=3, fillcolor=clean.resize((1, 1)).getpixel((0, 0)))
+        w, h, jpegs = *clean.size, []
+        sx = w / max(1.0, pw)
+        edges = [0, *(int(round(g * sx)) for g in gaps), w]
+        for x0, x1 in zip(edges, edges[1:]):
+            buf = io.BytesIO()
+            clean.crop((x0, 0, x1, h)).save(buf, "JPEG", quality=90)
+            jpegs.append(buf.getvalue())
+        return {"jpegs": jpegs, "noisy": noisy, "tilt": tilt, "gaps": gaps,
+                "has_table": has_table, "table_count": n_tables, "table_top": table_top, "line_boxes": line_boxes, "pw": pw, "ph": ph}
+
     def crop(self, i, box, words, most):
         w = max(1, box[2] - box[0])
         dpi = min(220, max(96, 72 * 1100 / w)) * max(1, most / 1000) if words or most >= 1000 else min(96, 72 * 1.5 * most / max(w, box[3] - box[1]))
         image, _ = self.render(i, dpi=dpi, box=box)
-        text = ""
-        if words:
-            text = " | ".join(t for _, t, s in self.ocr(image) if s > 0.6)
         if max(image.size) > most:
             image.thumbnail((most, most))
         buf = io.BytesIO()
         image.save(buf, "PNG")
-        return buf.getvalue(), text
+        return buf.getvalue(), ""

@@ -39,7 +39,7 @@ def main():
         appmod.mac_available = lambda: None  # on a Mac too: the card's figure from --list-devices, as on the Windows PC that this shows
         appmod.memory_users = lambda: [("Star Harbor", 5.9e9), ("Firefox", 4.1e8)] if full.exists() else []
         plain = appmod.App.state
-        appmod.App.state = lambda self: {**plain(self), "drive": "C:", "storage": True}  # as on the Windows PC that this shows
+        appmod.App.state = lambda self: {**plain(self), "drive": "C:", "storage": True, "platform": "win32"}  # as on the Windows PC that this shows
         app = appmod.App(home / "data")
         server = Server(app)
         app.start()
@@ -48,6 +48,7 @@ def main():
         b = browser(pw)
         vid = out / "video" / "trouble"
         page = b.new_page(viewport={"width": 1366, "height": 768}, record_video_dir=str(vid), record_video_size={"width": 1366, "height": 768})
+        page.on("pageerror", lambda e: print("page error:", str(e)[:400], flush=True))  # at once, not only at the end (ux-4: the window stopped following the app)
         page.goto(server.url)
         t = Task(page, out, "trouble", "Someone whose computer has problems", "Understand what is wrong and what to do (recorded on a slow computer without a graphics card: reading and searching take much longer in this log than they do for this person)")
         try:
@@ -60,7 +61,21 @@ def main():
         t.step("The graphics card has no room for the language model", "card-full")
         t.until("() => /handbook/i.test(document.getElementById('busy').textContent + document.getElementById('docs').textContent)", 120)
         t.ask("rules for bicycles", "not-yet-searchable", wait=False)
-        t.until("() => document.querySelector('.hit img')?.complete", 300)
+        try:
+            t.until("() => document.querySelector('.hit img')?.complete", 300)
+        except TimeoutError:  # say where adding stood (ux-4: it stayed at "Opening" for 5 minutes)
+            s = app.state()
+            print({k: s.get(k) for k in ("working", "queue", "log", "ready", "problem")}, flush=True)
+            for f in (home / "data").glob("*.log"):
+                print(f.name, f.read_text(errors="replace")[-3000:], flush=True)
+            import faulthandler
+            faulthandler.dump_traceback(all_threads=True)
+            box = []
+            threading.Thread(target=lambda: box.append(app.find("rules for bicycles", True)), daemon=True).start()
+            time.sleep(20)
+            print("search in 20 s:", "returned" if box else "still waiting", str(box)[:300], flush=True)
+            page.screenshot(path=str(out / "trouble-stuck.png"))
+            raise
         t.step("The document was added, and the page looked again by itself", "found-after-adding")
         t.ask("parking bays for visitors", "search-still-works", wait=False)
         t.click("#retry", "Pressed Try again while the card is still full", "still-full", 3500)

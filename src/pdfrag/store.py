@@ -47,6 +47,9 @@ CREATE VIRTUAL TABLE IF NOT EXISTS grams USING fts5(text, content='', contentles
 """
 
 
+_CONNS = threading.Lock()
+
+
 class Store:
     def __init__(self, path):
         pathlib.Path(path).parent.mkdir(parents=True, exist_ok=True)
@@ -61,10 +64,23 @@ class Store:
     def db(self):
         """This thread's own connection."""
         if not hasattr(self._local, "db"):
-            self._local.db = sqlite3.connect(self.path, timeout=30)
+            if getattr(self, "closed", False):
+                raise sqlite3.ProgrammingError("the library was closed")
+            self._local.db = sqlite3.connect(self.path, timeout=30, check_same_thread=False)  # only this thread uses it; close() may end it from another
             self._local.db.execute("PRAGMA foreign_keys = ON")
             self._local.db.execute("PRAGMA synchronous = NORMAL")
+            with _CONNS:  # not self._lock: matrix() holds that while it opens a connection. Connections of threads that ended are closed here.
+                self._all = [(t, c) for t, c in getattr(self, "_all", []) if t.is_alive() or c.close()] + [(threading.current_thread(), self._local.db)]
         return self._local.db
+
+    def close(self):
+        """End every thread's connection, so that the files can be moved or deleted (Windows keeps open files)."""
+        self.closed = True
+        with _CONNS:
+            for _, db in getattr(self, "_all", []):
+                with contextlib.suppress(sqlite3.Error):
+                    db.close()
+            self._all = []
 
     @contextlib.contextmanager
     def writing(self):

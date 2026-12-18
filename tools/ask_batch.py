@@ -18,9 +18,9 @@ import psutil
 
 ROOT = pathlib.Path(__file__).parents[1]
 sys.path.insert(0, str(ROOT / "src"))
-from pdfrag import answer as qa, plain, profiles, search  # noqa: E402
-from pdfrag.engine import Embedder  # noqa: E402
-from pdfrag.enrich import enrich  # noqa: E402
+from pdfrag import answer as qa, packs, plain, profiles, search  # noqa: E402
+from pdfrag.engine import Embedder, Ocr  # noqa: E402
+from pdfrag.enrich import enrich, ocr_pictures, ocr_scans  # noqa: E402
 from pdfrag.ingest import ingest  # noqa: E402
 from pdfrag.reader import Readers  # noqa: E402
 from pdfrag.store import Store  # noqa: E402
@@ -93,9 +93,12 @@ def main():
     a.add_argument("--limit", type=int, default=0)
     a.add_argument("--only", default="", help="only the questions with these endings: 08,13")
     a.add_argument("--out", required=True, type=pathlib.Path)
+    a.add_argument("--pack", default="generic", help="domain pack name (default: generic)")
     a.add_argument("domains", nargs="+")
     a.add_argument("--set", action="append", default=[], metavar="NAME=NUMBER", help="another setting of plain.py or search.py: PASSAGES=30, ANCHOR=0")
     a = a.parse_args()
+    os.environ.setdefault("PDFRAG_TODAY", __import__("datetime").date.today().isoformat())  # one date for the whole batch, also across midnight
+    pack = packs.load(a.pack)
     for name, value in (x.split("=") for x in a.set):
         mod = search if hasattr(search, name) else plain
         assert isinstance(getattr(mod, name), (int, float)), name
@@ -108,7 +111,30 @@ def main():
                 store = Store(a.db.format(domain=d.split(":")[0]))
                 for pdf in sorted((a.home / a.corpus / d.split(":")[0]).glob("*.pdf")):
                     t = time.time()
-                    print(f"{pdf.stem:18} {ingest(store, emb, pdf)} {time.time() - t:.1f} s", flush=True)
+                    print(f"{pdf.stem:18} {ingest(store, emb, pdf, pack=pack)} {time.time() - t:.1f} s", flush=True)
+        if a.enrich:
+            ocr_dir = a.home / "models" / profiles.default("ocr")
+            if ocr_dir.exists():
+                pending = []
+                for d in a.domains:
+                    store = Store(a.db.format(domain=d.split(":")[0]))
+                    docs = store.db.execute(
+                        "SELECT DISTINCT d.id, d.title FROM docs d "
+                        "WHERE d.status = 'done' AND d.enriched = 0 AND ("
+                        "EXISTS (SELECT 1 FROM pages p WHERE p.doc = d.id AND p.close = 1) OR "
+                        "EXISTS (SELECT 1 FROM passages ps WHERE ps.doc = d.id AND ps.kind = 'picture')"
+                        ") ORDER BY d.id"
+                    ).fetchall()
+                    if docs:
+                        pending.append((store, docs))
+                if pending:
+                    with Ocr(a.server, ocr_dir, log=a.out / "ocr.log") as ocr:
+                        for store, docs in pending:
+                            for doc, title in docs:
+                                t = time.time()
+                                ocr_scans(store, ocr, doc)
+                                ocr_pictures(store, ocr, doc)
+                                print(f"ocr {title[:55]:55} {time.time() - t:.1f} s", flush=True)
         model, mmproj = chat_files(a.home, a.chat)
         level = profiles.named(profiles.of("chat", pathlib.Path(model).parent.name), a.level, a.ctx) if a.level else {"ctx": a.ctx, "picture_args": None}
         with qa.Chat(a.server, model, mmproj, level["ctx"], *filter(None, a.args.split(",")), think=a.think, pictures=level["picture_args"], *level.get("args", ()),
@@ -117,7 +143,7 @@ def main():
                 store = Store(a.db.format(domain=d.split(":")[0]))
                 for doc, title in store.db.execute("SELECT id, title FROM docs WHERE status = 'done' AND enriched = 0").fetchall():
                     t = time.time()
-                    enrich(store, emb, chat, doc)
+                    enrich(store, emb, chat, doc, pack=pack)
                     print(f"enriched {title[:50]:50} {time.time() - t:.1f} s", flush=True)
             for item in a.domains:
                 domain, _, batch = item.partition(":")
@@ -136,8 +162,8 @@ def main():
                 for q in qs[:a.limit or None]:
                     history = []
                     for turn in q["before"] + [q["query"]]:
-                        t, first_hit, first_word, thought, tools, hits, raw = time.perf_counter(), None, None, None, [], [], None
-                        for e in plain.answer(store, emb, chat, turn, history, trace=True, crop=crop):
+                        t, first_hit, first_word, thought, tools, hits, raw, unchecked = time.perf_counter(), None, None, None, [], [], None, None
+                        for e in plain.answer(store, emb, chat, turn, history, trace=True, pack=pack, crop=crop):
                             now = time.perf_counter() - t
                             if "hits" in e:
                                 first_hit, hits = now, e["hits"]
@@ -149,6 +175,8 @@ def main():
                                 tools.append(["prompt", e["prompt"]])
                             elif "raw" in e:
                                 raw = e["raw"]
+                            elif "unchecked" in e:
+                                unchecked = e["unchecked"]
                             elif "evidence" in e:
                                 tools.append(["evidence", e["evidence"]])
                             elif "searches" in e:
@@ -159,15 +187,17 @@ def main():
                     cites = {n: {"doc": names[c["doc"]], "title": titles[c["doc"]], **{k: c.get(k) for k in ("dated", "page", "quotes", "pictures")}} for n, c in done["citations"].items()}
                     texts = {n: store.db.execute("SELECT text FROM pages WHERE doc = ? AND page = ?", (c["doc"], c["page"])).fetchone()[0][:9000]
                              for n, c in done["citations"].items()}
-                    out.append({"id": q["id"], "query": q["query"], "before": q["before"], "answer": done["text"], "raw": raw, "citations": cites,
+                    out.append({"id": q["id"], "query": q["query"], "before": q["before"], "answer": done["text"], "raw": raw, "unchecked": unchecked, "citations": cites,
                                 "cited_pages": texts, "unknown": done["unknown"], "tools": tools,
                                 "sources": [[names[d], titles[d], p, store.db.execute("SELECT text FROM pages WHERE doc = ? AND page = ?", (d, p)).fetchone()[0][:9000]]
                                             for d, p in done["seen"]],
                                 "top": [[names[h["doc"]], h["page"]] for h in hits[:8]], "pages_read": len(done["seen"]),
                                 "seconds": {"results": round(first_hit, 3), "first_word": round(first_word or total, 2), "total": round(total, 2)}})
                     print(f"{q['id']:22} {total:5.1f} s  {len(tools) - 1} tools  {q['query'][:60]!r} -> {re.sub(chr(10), ' ', done['text'])[:110]!r}", flush=True)
-                (a.out / f"{domain}-{batch}.json").write_text(json.dumps({"chat": a.chat, "ctx": level["ctx"], "level": a.level, "set": a.set, "answers": out},
-                                                                       ensure_ascii=False, indent=1), encoding="utf-8")
+                meta = {"chat": a.chat, "ctx": level["ctx"], "level": a.level, "set": a.set, "answers": out}
+                if a.pack != "generic":
+                    meta["pack"] = a.pack
+                (a.out / f"{domain}-{batch}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
                 readers.close()
                 for k in ("results", "first_word", "total"):
                     v = sorted(x["seconds"][k] for x in out)

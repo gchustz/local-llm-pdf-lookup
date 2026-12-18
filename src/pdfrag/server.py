@@ -38,6 +38,11 @@ def serve_address(given):
     return str(ip)
 
 
+def app_size(app):
+    from .app import POINTER, folder_size
+    return folder_size(app.home, skip=(POINTER,))
+
+
 def kept_token(home):
     """Server mode's token, kept in the data folder (readable by its owner only) so that the address stays the same between starts."""
     path = pathlib.Path(home) / "server-token"
@@ -151,7 +156,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
 
     def get_api_page(self):
         box = [float(v) for v in self.query["box"].split(",")] if self.query.get("box") else None
-        png = self.server.app.picture(int(self.query["doc"]), int(self.query["page"]), box, 2400 if self.query.get("large") else 320 if self.query.get("small") else 1000)
+        png = self.server.app.picture(int(self.query["doc"]), int(self.query["page"]), box, 320 if self.query.get("small") else 1000, int(self.query.get("width") or 0))
         self.reply(png, "image/png", Cache_Control="private, max-age=3600")
 
     def get_api_cover(self):
@@ -199,7 +204,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
         self.send_header("Cache-Control", "no-store")
         self.send_header("Connection", "close")
         self.end_headers()
-        events = app.ask(str(b["q"])[:4000], [(str(q), str(a)) for q, a in b.get("history", [])][-3:], not b.get("all"))
+        events = app.ask(str(b["q"])[:4000], [(str(q), str(a)) for q, a in b.get("history", [])][-3:], not b.get("all"), again=bool(b.get("again")))
         try:
             for e in events:
                 self.wfile.write(b"data: " + json.dumps(e, ensure_ascii=False).encode() + b"\n\n")
@@ -258,6 +263,31 @@ class Handler(http.server.BaseHTTPRequestHandler):
     def post_api_read(self):
         b = self.body()
         self.server.app.set_read(b["ids"], b["read"])
+        self.reply({"ok": True})
+
+    def get_api_where(self):
+        app = self.server.app
+        self.reply({**app.where(), "used": app_size(app)})
+
+    def post_api_move(self):
+        """Move the library and the models to another folder: one chosen in the desktop's own dialog, or the path given."""
+        b, app = self.body(), self.server.app
+        if b.get("pick"):
+            paths = self.server.desktop.pick(True) if self.server.desktop else []
+            if not paths:
+                return self.reply({"chosen": False})
+            to = paths[0]
+        else:
+            to = str(b["to"])
+        if b.get("check"):  # only say where it would go and whether it fits
+            target = app.move_target(to)
+            return self.reply({"chosen": True, "to": str(target)})
+        app.move(to)
+        self.reply({"chosen": True, "to": app.moving["to"]})
+
+    def post_api_read_waiting(self):
+        b = self.body()
+        self.server.app.set_read_waiting(str(b["path"]), bool(b["read"]))
         self.reply({"ok": True})
 
     def post_api_remove(self):

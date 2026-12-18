@@ -1,0 +1,399 @@
+{
+ "queries": [
+  {
+   "answer": "In The Tidewright's Compendium of Relics and Rites (2024-01-22), Mirecall is a level 3 conjuration that creates a 20-ft radius of mud, and creatures that fail a Strength save are restrained.",
+   "before": [],
+   "facts": [
+    "relics-mirecall"
+   ],
+   "hard": false,
+   "query": "that mud spell in the relics pdf what save is it and what happens if u fail",
+   "type": "lookup",
+   "id": "ttrpg-tune-2-01"
+  },
+  {
+   "answer": "In Gullwrack: Gazetteer of a Salt Port (2021-06-12), the nine seats on the Council of Nets are held by guild heads.",
+   "before": [],
+   "facts": [
+    "port-council-nine"
+   ],
+   "hard": false,
+   "query": "who actually holds the seats on gullwraks council of nets",
+   "type": "lookup",
+   "id": "ttrpg-tune-2-02"
+  },
+  {
+   "answer": "In Gullwrack: Gazetteer of a Salt Port (2021-06-12), Harbourmaster Quill Dannaway's tame bird is actually a cormorant rather than a crow, and its name is Bishop.",
+   "before": [],
+   "facts": [
+    "port-harbourmaster"
+   ],
+   "hard": false,
+   "query": "whats the gullwrack harbormasters pet crow called",
+   "type": "lookup",
+   "id": "ttrpg-tune-2-03"
+  },
+  {
+   "answer": "In Gullwrack: Gazetteer of a Salt Port (2021-06-12), the fence who does business at the Tarred Rope is Silla 'Pennywhistle' Marrow.",
+   "before": [],
+   "facts": [
+    "port-fence"
+   ],
+   "hard": false,
+   "query": "npc name for the fence working out of the tarred rope",
+   "type": "lookup",
+   "id": "ttrpg-tune-2-04"
+  },
+  {
+   "answer": "In ROLL ME, SAILOR #3 (2023-07-19), the worked example in the tavern generator is The Gilded Lamprey.",
+   "before": [],
+   "facts": [
+    "tables-tavern-gilded-lamprey"
+   ],
+   "hard": false,
+   "query": "in the punk zine tavern maker whats the example bar called",
+   "type": "lookup",
+   "id": "ttrpg-tune-2-05"
+  },
+  {
+   "answer": "In The Tidewright's Compendium of Relics and Rites (2024-01-22), the Tidecaller Trident is +1, deals 1d8+1 piercing damage, and pushes the target 10 ft on a hit once per turn.",
+   "before": [],
+   "facts": [
+    "relics-tidecaller-trident"
+   ],
+   "hard": false,
+   "query": "magic trident from the relics book whats the plus, dmg roll and knockback ft",
+   "type": "exact-value",
+   "id": "ttrpg-tune-2-06"
+  },
+  {
+   "answer": "In Gullwrack: Gazetteer of a Salt Port (2021-06-12), a room at the Drowned Anchor costs 5 sp.",
+   "before": [],
+   "facts": [
+    "port-drowned-anchor-prices"
+   ],
+   "hard": false,
+   "query": "how much for a room at the drowned anchor",
+   "type": "exact-value",
+   "id": "ttrpg-tune-2-07"
+  },
+  {
+   "answer": "In Brine & Bog: A Bestiary of Shore and Marsh (2022-02-08), the Shrike Crab is CR 2, AC 15, and HP 39, with two pincers dealing 2d8 damage each.",
+   "before": [],
+   "facts": [
+    "best-shrike-crab"
+   ],
+   "hard": false,
+   "query": "big pincer crab monster cr ac hp and pincer dmg",
+   "type": "exact-value",
+   "id": "ttrpg-tune-2-08"
+  },
+  {
+   "answer": "In The Tidewright's Compendium of Relics and Rites (2024-01-22), Brine Ward is a level 2 abjuration spell (with its revised duration of 1 hour).",
+   "before": [],
+   "facts": [
+    "relics-brine-ward-1hr"
+   ],
+   "hard": false,
+   "query": "what spell lvl is brine ward",
+   "type": "exact-value",
+   "id": "ttrpg-tune-2-09"
+  },
+  {
+   "answer": "In The Tidewright's Compendium of Relics and Rites (2024-01-22), spending 1 charge of the Lantern of the Drowned calls a CR 3 Drowned Lamplighter servant for 1 hour.",
+   "before": [],
+   "facts": [
+    "relics-lantern-drowned"
+   ],
+   "hard": false,
+   "query": "how long does the ghost servant from the drowned lantern stick around",
+   "type": "exact-value",
+   "id": "ttrpg-tune-2-10"
+  },
+  {
+   "answer": "The Bone-Tithe pressure-plate trap (DC 14 Wisdom save or compelled to leave an item behind) is in Below the Lychgate: Undead & Their Crypts (2022-11-02).",
+   "before": [],
+   "facts": [
+    "crypts-bone-tithe"
+   ],
+   "hard": false,
+   "query": "which pdf has that floor plate trap that makes u leave an item",
+   "type": "find-source",
+   "id": "ttrpg-tune-2-11"
+  },
+  {
+   "answer": "The Kelp Hound (whose bite forces a DC 12 Constitution save against being poisoned) is in Brine & Bog: A Bestiary of Shore and Marsh (2022-02-08).",
+   "before": [],
+   "facts": [
+    "best-kelp-hound-dc"
+   ],
+   "hard": false,
+   "query": "which book is the seaweed dog monster with the poison bite in",
+   "type": "find-source",
+   "id": "ttrpg-tune-2-12"
+  },
+  {
+   "answer": "Mother Brackwater, whose bargain price is the last words a character spoke to a loved one, appears in The Drowned Fen of Hollowmere (2020-10-30).",
+   "before": [],
+   "facts": [
+    "mire-brackwater-price"
+   ],
+   "hard": false,
+   "query": "where is the marsh witch who takes ur last words to a loved one",
+   "type": "find-source",
+   "id": "ttrpg-tune-2-13"
+  },
+  {
+   "answer": "The tentacled-tankard hangover doodle (roll a d6; on a 1 you lose your boots) is in ROLL ME, SAILOR #3 (2023-07-19).",
+   "before": [],
+   "facts": [
+    "tables-hangover-doodle"
+   ],
+   "hard": false,
+   "query": "which pdf had that octopus mug hangover doodle in the margin",
+   "type": "find-source",
+   "id": "ttrpg-tune-2-14"
+  },
+  {
+   "answer": "In Below the Lychgate: Undead & Their Crypts (2022-11-02), the lychgate crypt cross-section shows the ossuary well as 60 ft deep.",
+   "before": [],
+   "facts": [
+    "crypts-section-three-levels"
+   ],
+   "hard": false,
+   "query": "side view drawing of the crypt how deep is that bone well",
+   "type": "picture",
+   "id": "ttrpg-tune-2-15"
+  },
+  {
+   "answer": "In The Drowned Fen of Hollowmere (2020-10-30), the illustration of the drowned chapel bell shows an eel coiled through it.",
+   "before": [],
+   "facts": [
+    "mire-bell-inscription"
+   ],
+   "hard": false,
+   "query": "pic of the sunken church bell whats coiled thru it",
+   "type": "picture",
+   "id": "ttrpg-tune-2-16"
+  },
+  {
+   "answer": "In Gullwrack Props Pack: Letters, Posters & Notices for the Table (2019-09-14), the wax seal on the harbour notice shows a heron holding a key.",
+   "before": [],
+   "facts": [
+    "handouts-heron-seal"
+   ],
+   "hard": false,
+   "query": "the bird on the harbour notice wax stamp whats it holding",
+   "type": "picture",
+   "id": "ttrpg-tune-2-17"
+  },
+  {
+   "answer": "In Salt & Sedge Map Folio (2023-04-03), the lighthouse at the end of Gullwrack's east breakwater is labelled 'Corrow Light', and it appears only on the map.",
+   "before": [],
+   "facts": [
+    "maps-corrow-light"
+   ],
+   "hard": false,
+   "query": "whats the lighthouse out at the end of gullwrack pier called on the map",
+   "type": "picture",
+   "id": "ttrpg-tune-2-18"
+  },
+  {
+   "answer": "The sources disagree on the crypt's size: Below the Lychgate: Undead & Their Crypts (2022-11-02) shows three levels (I Receiving room, II Bed gallery, III Sorting chamber) with a 60 ft ossuary well, whereas Salt & Sedge Map Folio (2023-04-03) draws four levels. The map folio marks secret doors with S on all four levels (Level 1 Robing Niche to Reliquary Closet, Level 2 seaward wall to Tidal Sluice Chamber and Smugglers' Steps, opening only at low tide, Level 3 East Bier to Dry-Bone Crawl, and Level 4 Sealed Ossuary). Below the Lychgate details three traps: The Bone-Tithe (pressure plate; DC 14 Wisdom save or leave an item behind), The Mourning Sleeve (latch-hole sleeve gripping the wrist and alerting nearby dead; escape DC 16 Strength or 5 slashing damage), and The Widow's Measure (bier-stair tread sounding a brass note for burdens heavier than a swaddled child; DC 13 Constitution save or deafened 10 minutes, plus an immediate encounter roll).",
+   "before": [],
+   "facts": [
+    "crypts-section-three-levels",
+    "maps-crypt-four-levels",
+    "maps-tide-secret-door",
+    "crypts-bone-tithe"
+   ],
+   "hard": true,
+   "query": "prepping the lychgat dungeon, whats everything on its levels secret doors and traps",
+   "type": "synthesis",
+   "id": "ttrpg-tune-2-19",
+   "proof": [
+    "S marks secret doors; the one on level 2 opens only at low tide.",
+    "The pressure plate occupies the full width of the sill. Whoever treads on it must make a DC 14 Wisdom save or be compelled to leave an item of their own behind.",
+    "A black woollen sleeve hangs inside the hand hole by which the latch is lifted. It closes fondly about the wrist of anyone reaching through from the road side.",
+    "For every burden heavier than a swaddled child it sounds a great brass note in the gate roof. The bearer must succeed on a DC 13 Constitution save or be deafened for ten minutes."
+   ]
+  },
+  {
+   "answer": "In Below the Lychgate: Undead & Their Crypts (2022-11-02), rolling 17–18 on the Coastal Crypt d20 encounter table spawns 1d4 brine wights, listed as CR 5 each. In Brine & Bog: A Bestiary of Shore and Marsh (2022-02-08), a Brine Wight is CR 6, Medium undead, AC 15, HP 90, Speed 30 ft., with a touch draining 1d4 Constitution, resistances to cold and nonmagical bludgeoning/piercing/slashing, and vulnerability to fresh running water (1d6 damage per round of immersion). Because the two books disagree on CR (5 vs. 6), you will need to choose which to use.",
+   "before": [],
+   "facts": [
+    "best-brine-wight-cr6",
+    "crypts-coastal-d20"
+   ],
+   "hard": true,
+   "query": "running brine wights in a coastal crypt, what roll spawns em and whats their statblok",
+   "type": "synthesis",
+   "id": "ttrpg-tune-2-20",
+   "proof": [
+    "17–18 | 1d4 brine wights | 5",
+    "Brine Wight | 6 | 15 | 90 | Drains 1d4 Constitution",
+    "Type: Medium undead | Speed: 30 ft. | Senses: darkvision 60 ft.; tremorsense 30 ft. in wet sand | Resistances: cold; bludgeoning, piercing and slashing from nonmagical weapons"
+   ]
+  },
+  {
+   "answer": "In Brine & Bog: A Bestiary of Shore and Marsh (2022-02-08), the Sedge Widow is CR 5, AC 14, HP 82, has seven long fingers on each hand in her colour plate, and charges one year of life (with visible aging) for any bargain. In ROLL ME, SAILOR #3 (2023-07-19), Rumour 14 on the d20 table adds that Syndic Fenn has been rowing out to pay her.",
+   "before": [],
+   "facts": [
+    "best-sedge-widow-cr5",
+    "best-sedge-widow-price",
+    "best-sedge-widow-hands",
+    "tables-rumour-syndic-widow"
+   ],
+   "hard": true,
+   "query": "pcs might look for that swamp hag with weird hands, pull everything on her across my books",
+   "type": "synthesis",
+   "id": "ttrpg-tune-2-21"
+  },
+  {
+   "answer": "In The Drowned Fen of Hollowmere (2020-10-30), the Fen-King's Husk is CR 8, AC 16, HP 136, with a DC 16 Strength Drowning Grasp and an initiative 20 lair action that raises the water one foot. In Below the Lychgate: Undead & Their Crypts (2022-11-02), the Barrow Thane is CR 11, AC 18, HP 187, with Legendary Resistance 2/day and three legendary actions.",
+   "before": [],
+   "facts": [
+    "mire-fenking-statblock",
+    "crypts-barrow-thane"
+   ],
+   "hard": true,
+   "query": "two undead bbegs, what does hollowmere say for fen king husk vs lychgate for barrow thane",
+   "type": "comparison",
+   "id": "ttrpg-tune-2-22"
+  },
+  {
+   "answer": "In The Drowned Fen of Hollowmere (2020-10-30), Mudlark Ghouls are CR 1, AC 12, HP 22, deal 1d6+2 claw damage, and appear in packs of 1d4+2. In Below the Lychgate: Undead & Their Crypts (2022-11-02), the Ashen Chorister is CR 1/2, AC 11, HP 13, and its dirge imposes disadvantage on concentration.",
+   "before": [],
+   "facts": [
+    "mire-mudlark-ghouls",
+    "crypts-chorister"
+   ],
+   "hard": true,
+   "query": "low cr undead mooks, mudlark ghouls in the fen book vs those choir ghosts in the crypt book",
+   "type": "comparison",
+   "id": "ttrpg-tune-2-23"
+  },
+  {
+   "answer": "The two books disagree: a harbour notice in Gullwrack Props Pack: Letters, Posters & Notices for the Table (2019-09-14) sets the Low Quay curfew at the first bell after dusk, while Gullwrack: Gazetteer of a Salt Port (2021-06-12) states that the Low Quay gate shuts at the second bell after dusk.",
+   "before": [],
+   "facts": [
+    "handouts-notice-reeve-curfew",
+    "port-curfew-second-bell"
+   ],
+   "hard": true,
+   "query": "what time do they shut low quay at night, swore i read two diff bells",
+   "type": "contradiction",
+   "id": "ttrpg-tune-2-24"
+  },
+  {
+   "answer": "The books conflict on sailing in a Black Squall: on the d6 harbour weather table in Gullwrack: Gazetteer of a Salt Port (2021-06-12), a 6 means no ships leave harbour under any circumstances, whereas the weather at sea table in ROLL ME, SAILOR #3 (2023-07-19) says a 12 is a Black Squall in which ships may still leave on a DC 18 navigation check.",
+   "before": [],
+   "facts": [
+    "port-weather-squall",
+    "tables-weather-squall-dc18"
+   ],
+   "hard": true,
+   "query": "can a boat still leave harbor in a black squall or is it totally locked down",
+   "type": "contradiction",
+   "id": "ttrpg-tune-2-25"
+  },
+  {
+   "answer": "Gullwrack Props Pack: Letters, Posters & Notices for the Table (2019-09-14) provides four sections of in-world player handouts (with brief physical prep notes): Letters (Tobiah Grell's letter to his sister Mags refusing to cross after the new moon, and Anselm Wrigg's unpaid lamp-oil note to Master Dorrit Pask), Wanted Posters (smuggler Red Haskett for 200 gold crowns with a crab-tattoo woodcut, and Hetty Moss's stolen goat Biscuit for one silver mark and a pie), Harbour Notices (Lady-Reeve Corvina Ashcombe's Low Quay curfew at the first bell after dusk with a heron-and-key wax seal, the Merrow's Due manifest of 40 casks of lamp oil, and Bel's pencilled lost-mitten note), and Scraps & Oddments (Pawn Ticket No. 4417 from Ozias Brannock, Half a Shanty, The Torn Map Corner illustration, and a pencilled fish-wrapper note).",
+   "before": [],
+   "facts": [
+    "handouts-grell-letter",
+    "handouts-haskett-200",
+    "handouts-haskett-crab-tattoo",
+    "handouts-notice-reeve-curfew",
+    "handouts-heron-seal",
+    "handouts-merrows-due-manifest"
+   ],
+   "hard": true,
+   "query": "whats actually in the gullwrack props pdf so i know what to print for the table",
+   "type": "overview",
+   "id": "ttrpg-tune-2-26",
+   "proof": [
+    "Your account for the lamp oil, delivered at midsummer and again at Lammas, stands unpaid these nine weeks, and I am not a charity.",
+    "Name = Biscuit (answers to nothing) | Crime = Being took from the paddock behind the Tern & Tallow on the night of the fair, by person or persons unknown | Reward = One silver mark and a pie",
+    "Shop: Ozias Brannock, Pledges & Loans, back of the ropewalk | Item: 1 coat, blue, brass buttons (3 gone), moth-eaten at the cuff | Also: 1 clay pipe, cracked stem | Advanced: 6 shillings and a penny",
+    "Written in pencil on the back of a fish-wrapper: \"bread, tallow, 2 yds twine, ask Marn about the dog. DONT forget the dog.\""
+   ]
+  },
+  {
+   "answer": "The library doesn't give a population figure for Gullwrack. The closest sources are Gullwrack: Gazetteer of a Salt Port (2021-06-12), which covers the port's government, NPCs, taverns, and harbour rules, and the scaled harbour map in Salt & Sedge Map Folio (2023-04-03).",
+   "before": [],
+   "facts": [],
+   "hard": false,
+   "query": "how many ppl live in gullwrack, rough population",
+   "type": "unanswerable",
+   "id": "ttrpg-tune-2-27"
+  },
+  {
+   "answer": "The library doesn't include a stat block, CR, or HP for Mother Brackwater. The closest entries are her bargain price and safe-passage boon in The Drowned Fen of Hollowmere (2020-10-30), and the stat block for a different bargaining swamp hag, the Sedge Widow (CR 5, AC 14, HP 82), in Brine & Bog: A Bestiary of Shore and Marsh (2022-02-08).",
+   "before": [],
+   "facts": [],
+   "hard": false,
+   "query": "hollowmere swamp crone stat block cr hp in case pcs attack her",
+   "type": "unanswerable",
+   "id": "ttrpg-tune-2-28"
+  },
+  {
+   "answer": "In The Tidewright's Compendium of Relics and Rites (2024-01-22), Mirecall has a range of 120 ft and a duration of Concentration, up to 1 minute (when it expires, the ground resumes its former consistency and all those still held are released).",
+   "before": [],
+   "facts": [],
+   "hard": false,
+   "query": "mirecall spell casting range and how long the mud lasts",
+   "type": "exact-value",
+   "id": "ttrpg-tune-2-29",
+   "proof": [
+    "Casting time: 1 action | Range: 120 ft | Components: V, S, M (a twist of rushes about a lump of potter’s clay) | Duration: Concentration, up to 1 minute",
+    "When the spell expires the ground resumes its former consistency and all those still held are released."
+   ]
+  },
+  {
+   "answer": "In Gullwrack: Gazetteer of a Salt Port (2021-06-12), the proprietor of the Drowned Anchor is Branna Osk, a stocky former bosun.",
+   "before": [],
+   "facts": [],
+   "hard": false,
+   "query": "whos the barkeep at the drowned anchor",
+   "type": "lookup",
+   "id": "ttrpg-tune-2-30",
+   "proof": [
+    "Proprietor Branna Osk, a stocky former bosun, wears a silver-plated whistle on a tarred lanyard; when crews start hurling stools, one shrill blast restores order faster than the Harbour Watch."
+   ]
+  },
+  {
+   "answer": "Yes: The Drowned Fen of Hollowmere (2020-10-30) says the Reed Crown lets the wearer speak with marsh birds (and values it at 750 gp), whereas The Tidewright's Compendium of Relics and Rites (2024-01-22) says it requires attunement, lets the wearer breathe water for 1 hour per day, and is valued at 1,200 gp.",
+   "before": [
+    "that crown reward at the end of hollowmere, what does it let u do"
+   ],
+   "facts": [
+    "mire-reed-crown-750",
+    "relics-reed-crown-1200"
+   ],
+   "hard": true,
+   "query": "wait doesnt the magic items book give it a diff power",
+   "type": "follow-up",
+   "id": "ttrpg-tune-2-31"
+  },
+  {
+   "answer": "Rumour 3 in Gullwrack: Gazetteer of a Salt Port (2021-06-12) refers to the Drowned Lamplighter, and two books differ on its light lure. In Brine & Bog: A Bestiary of Shore and Marsh (2022-02-08), its Lure light forces a DC 13 Wisdom save or the target is charmed, moving toward the lantern by the most direct route without perceiving hazards (fresh save on taking damage). In Below the Lychgate: Undead & Their Crypts (2022-11-02), its Harbour light (recharge 5–6) forces each living creature within 60 ft. that sees the flame to make a DC 14 Wisdom save or use its reaction (if available) to move up to its speed towards the flame by the most direct route, even over an edge or into deep water. You will need to choose which stat block to use.",
+   "before": [
+    "that harbour rumour about something walking the breakwater on moonless nights"
+   ],
+   "facts": [
+    "port-rumour-lamplighter",
+    "best-lamplighter-cr3"
+   ],
+   "hard": true,
+   "query": "yeah that thing, whats its lure light save dc and effect",
+   "type": "follow-up",
+   "id": "ttrpg-tune-2-32",
+   "proof": [
+    "A creature charmed in this way moves toward the lantern by the most direct route and does not perceive hazards on the way.",
+    "Drowned Lamplighter | 3 | 13 | 45 | DC 13 Wis save or charmed",
+    "Each living creature within 60 ft. that sees the flame must make a DC 14 Wisdom save. On a failure it uses its reaction, if available, to move up to its speed towards the flame"
+   ]
+  }
+ ]
+}

@@ -8,7 +8,7 @@ import numpy as np
 
 from .layout import ITEM, VALUE, Block, lines, unwrap
 
-PAGE_NUMBER = re.compile(r"[\W_]*(?:page\s*)?(?:\d{1,4}|[ivxlc]{1,6})(?:\s*(?:/|of|de|von|sur)\s*\d+)?[\W_]*")
+PAGE_NUMBER = re.compile(r"[\s\-–—|·•()]*(?:page\.?\s*)?(?:\d{1,4}|[ivxlc]{1,6})(?:\s*(?:/|of|de|von|sur)\s*\d+)?[\s\-–—|·•()]*")
 TARGET, LIMIT = 900, 1500  # characters in a passage; a table row or paragraph is only cut when it alone passes LIMIT
 
 

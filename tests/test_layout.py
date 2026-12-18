@@ -181,6 +181,22 @@ def test_graph_in_thin_lines_on_a_scan_is_a_picture():
     assert layout.ink_figures(graph(False), 2.0, axis, Frame) == []
 
 
+def test_photo_on_a_large_broadsheet_scan_is_a_picture():
+    """A 170x150 pt photograph on a broadsheet newspaper page (< 4% of page area) must still be found."""
+    from PIL import Image, ImageDraw
+
+    class Broadsheet:
+        w, h = 791, 1134
+
+    im = Image.new("L", (Broadsheet.w * 2, Broadsheet.h * 2), 235)
+    d = ImageDraw.Draw(im)
+    d.rectangle((60, 620, 400, 920), fill=40)
+    found = layout.ink_figures(im, 2.0, [], Broadsheet)
+    assert len(found) == 1
+    x0, y0, x1, y1 = found[0]
+    assert x0 <= 40 and x1 >= 190 and y0 <= 320 and y1 >= 450
+
+
 def two_pages(first, second):
     """A table in four columns, ruled under its header, that fills one page and goes on on the next one under the same header."""
     def draw(c):
@@ -479,6 +495,12 @@ def test_a_line_whose_numbers_change_is_no_running_header():
         assert _left(_pages([f"Invoice No. {n}" for n in (1043, 1051, 1058, 1077)], score)) == [f"Invoice No. {n}" for n in (1043, 1051, 1058, 1077)]
         assert _left(_pages([f"Annual Report 2024 | {n}" for n in range(11, 23)], score)) == [""] * 12
         assert _left(_pages([f"Page {n} of 3" for n in (1, 2, 3)], score)) == [""] * 3
+
+
+def test_currency_and_bracket_values_in_margins_are_not_page_numbers():
+    kept = ["£695", "$240", "50%", "[2].", "1."]
+    assert _left(_pages(kept)) == kept
+    assert _left(_pages(["12", "- 12 -", "(3)", "iv", "Page 4 of 12"])) == [""] * 5
 
 
 def test_headers_of_a_long_scanned_book_are_found_in_seconds():

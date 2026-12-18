@@ -302,7 +302,7 @@ def ink_figures(image, scale, words, frame, cell=9.0):
         written = sum((w[2] - w[0]) * (w[3] - w[1]) for w in inside) / max(1, size)
         ink = len(group) * cell * cell / max(1, size)
         page = frame.w * frame.h
-        if min(box[2] - box[0], box[3] - box[1]) > 50 and (size > 0.04 * page and ink > 0.25 or 0.05 * page < size < 0.8 * page and ink > 0.05 and written < 0.12):
+        if min(box[2] - box[0], box[3] - box[1]) > 50 and (size > min(0.04 * page, 20000) and ink > 0.25 or 0.05 * page < size < 0.8 * page and ink > 0.05 and written < 0.12):
             for w in words:  # the numbers along the axes belong to it
                 if (w[2] - w[0] < 0.5 * (box[2] - box[0]) and w[0] < box[2] + 2 * cell and w[2] > box[0] - 2 * cell and w[1] < box[3] + 2 * cell and w[3] > box[1] - 2 * cell):
                     box = min(box[0], w[0]), min(box[1], w[1]), max(box[2], w[2]), max(box[3], w[3])
@@ -323,6 +323,638 @@ def islands(cells):
                     left.remove(n)
                     todo.append(n)
         yield group
+
+
+# --- scanned pages (pure image geometry, no OCR model) -------------------------------------------------------------
+
+def noise_ratio(image):
+    """Share of isolated impulse pixels (salt-and-pepper noise on degraded 1-bit scans)."""
+    import numpy as np
+    g = np.asarray(image.convert("L"), dtype=np.int16)
+    if g.shape[0] < 8 or g.shape[1] < 8:
+        return 0.0
+    p = np.pad(g, 1, mode="edge")
+    dark_nb = sum(
+        (p[dy:dy + g.shape[0], dx:dx + g.shape[1]] < 128).astype(np.int8)
+        for dy in range(3) for dx in range(3) if not (dy == 1 and dx == 1)
+    )
+    return float(np.mean(((g < 128) & (dark_nb <= 1)) | ((g >= 128) & (dark_nb >= 7))))
+
+
+def _max_run(mask):
+    """Longest contiguous True run in a 1-D boolean numpy array."""
+    import numpy as np
+    if not mask.any():
+        return 0
+    p = np.concatenate(([False], mask, [False]))
+    d = np.diff(p.astype(np.int8))
+    s, e = np.where(d == 1)[0], np.where(d == -1)[0]
+    return int((e - s).max()) if len(s) else 0
+
+
+def image_columns(image, page_w, page_h):
+    """Detect vertical column gutters on a scanned page purely from ink projection. Returns (tilt_deg, [x_pt, ...])."""
+    import numpy as np
+    from PIL import ImageFilter
+    im = image
+    if noise_ratio(im) >= 0.005:
+        im = im.convert("L").filter(ImageFilter.MedianFilter(3)).convert("RGB")
+    tw = 320
+    th = max(64, int(round(im.height * tw / max(1, im.width))))
+    g = np.asarray(im.convert("L").resize((tw, th), resample=2), dtype=np.float32)
+    paper = float(np.percentile(g, 85))
+    ink = (g < paper - 22.0).astype(np.float32)
+    body = ink[int(th * 0.18):int(th * 0.94), :]
+    bh = body.shape[0]
+    if bh < 16:
+        return 0.0, []
+    ys = np.arange(bh, dtype=np.float32) - bh / 2.0
+    best = (0.0, 0.0, [])
+    for tilt in (0.0, -0.5, 0.5, -1.0, 1.0, -1.5, 1.5):
+        if tilt == 0.0:
+            shifted = body
+        else:
+            shifts = np.round(ys * np.tan(np.radians(tilt))).astype(int)
+            shifted = np.zeros_like(body)
+            for r, s in enumerate(shifts):
+                if s == 0:
+                    shifted[r] = body[r]
+                elif s > 0:
+                    shifted[r, s:] = body[r, :-s]
+                else:
+                    shifted[r, :s] = body[r, -s:]
+        col_ink = shifted.mean(axis=0)
+        lo, hi = int(tw * 0.12), int(tw * 0.88)
+        gaps, start = [], None
+        for x in range(lo, hi):
+            if col_ink[x] < 0.015:
+                if start is None:
+                    start = x
+            elif start is not None:
+                if x - start >= 3:
+                    gaps.append((start, x))
+                start = None
+        if start is not None and hi - start >= 3:
+            gaps.append((start, hi))
+        valid, prev = [], 0.0
+        for a, b in gaps:
+            mid = (a + b) / 2.0
+            if mid - prev >= tw * 0.14 and tw - mid >= tw * 0.14:
+                if shifted[:, max(0, a - 25):a].mean() > 0.04 and shifted[:, b:min(tw, b + 25)].mean() > 0.04:
+                    valid.append((a, b))
+                    prev = mid
+        score = sum(b - a for a, b in valid)
+        if score > best[0]:
+            best = (score, tilt, [((a + b) / 2.0) * (page_w / tw) for a, b in valid])
+    return best[1], best[2]
+
+
+def ruled_table_clusters(image, fig_boxes=(), pw=612.0, ph=792.0):
+    """Count distinct ruled-table clusters on a scanned page, rejecting solid figures, comic panels and uniform lined notebook paper.
+    Returns (cluster_count, first_table_in_top_half)."""
+    import numpy as np
+    if fig_boxes and sum((b[2] - b[0]) * (b[3] - b[1]) for b in fig_boxes) > 0.40 * max(1.0, pw * ph):
+        return 0, False
+    noisy = noise_ratio(image) >= 0.005
+    w = 600
+    h = max(64, int(round(image.height * w / max(1, image.width))))
+    g = np.asarray(image.convert("L").resize((w, h), resample=2), dtype=np.float32)
+    paper = float(np.percentile(g, 85))
+    ink = g < (paper - 22.0)
+    for fx0, fy0, fx1, fy1 in fig_boxes:
+        ink[max(0, int(fy0 * h / max(1.0, ph))):min(h, int(fy1 * h / max(1.0, ph))),
+            max(0, int(fx0 * w / max(1.0, pw))):min(w, int(fx1 * w / max(1.0, pw)))] = False
+    passes = 2 if noisy else 1
+    h_dil = ink.copy()
+    for _ in range(passes):
+        h_dil[:, 1:] |= h_dil[:, :-1]
+        h_dil[:, :-1] |= h_dil[:, 1:]
+    row_cov = h_dil.mean(axis=1)
+    h_rules = []
+    for r in range(int(h * 0.05), int(h * 0.95)):
+        if row_cov[r] >= (0.40 if noisy else 0.42) and _max_run(h_dil[r]) >= w * (0.35 if noisy else 0.38):
+            if min(row_cov[max(0, r - 4)], row_cov[min(h - 1, r + 4)]) < (0.35 if noisy else 0.30):
+                if not h_rules or r > h_rules[-1] + 5:
+                    h_rules.append(r)
+    v_dil = ink.copy()
+    for _ in range(passes):
+        v_dil[1:, :] |= v_dil[:-1, :]
+        v_dil[:-1, :] |= v_dil[1:, :]
+    col_cov = v_dil.mean(axis=0)
+    v_rules = []
+    for c in range(int(w * 0.05), int(w * 0.95)):
+        if col_cov[c] >= 0.14 and _max_run(v_dil[:, c]) >= h * 0.12:
+            if min(col_cov[max(0, c - 4)], col_cov[min(w - 1, c + 4)]) < (0.30 if noisy else 0.25):
+                if not v_rules or c > v_rules[-1] + 5:
+                    v_rules.append(c)
+    if len(h_rules) >= 8 and len(v_rules) < 2:
+        gaps = np.diff(h_rules)
+        span = (h_rules[-1] - h_rules[0]) / max(1, h)
+        if float(np.std(gaps)) < 3.0 and span > 0.65:
+            return 0, False
+    found = (len(h_rules) >= 3) or (len(h_rules) >= 2 and len(v_rules) >= 2)
+    if not found:
+        # Skew-tolerant check for clean booktabs / short continuation tables with 1+ crisp dark horizontal rule (>= 68% width).
+        if noisy:
+            return 0, False
+        large_figs = [b for b in fig_boxes if (b[2] - b[0]) * (b[3] - b[1]) >= 0.20 * max(1.0, pw * ph)]
+        if sum((b[2] - b[0]) * (b[3] - b[1]) for b in large_figs) > 0.45 * max(1.0, pw * ph):
+            return 0, False
+        rgb = np.asarray(image.resize((w, h), resample=2), dtype=np.float32)
+        g_rgb = rgb.mean(axis=2)
+        chroma = rgb.max(axis=2) - rgb.min(axis=2)
+        paper_rgb = float(np.percentile(g_rgb, 85))
+        # Reject uniform lined notebook paper before checking single dark rules.
+        faint_cov = (g_rgb < (paper_rgb - 14.0)).mean(axis=1)
+        f_rules = []
+        for r in range(int(h * 0.05), int(h * 0.95)):
+            if faint_cov[r] >= 0.45 and (not f_rules or r > f_rules[-1] + 5):
+                f_rules.append(r)
+        if len(f_rules) >= 8 and float(np.std(np.diff(f_rules))) < 4.0 and (f_rules[-1] - f_rules[0]) / max(1, h) > 0.60:
+            return 0, False
+        dark = (g_rgb < (paper_rgb - 45.0)) & (chroma < 55.0)
+        for fx0, fy0, fx1, fy1 in large_figs:
+            dark[max(0, int(fy0 * h / max(1.0, ph))):min(h, int(fy1 * h / max(1.0, ph))),
+                 max(0, int(fx0 * w / max(1.0, pw))):min(w, int(fx1 * w / max(1.0, pw)))] = False
+        xs = np.arange(w, dtype=np.float32) - (w / 2.0)
+        row_idx = np.arange(h, dtype=np.int32)[:, None]
+        col_idx = np.arange(w)[None, :]
+        for deg in (0.0, -0.4, 0.4, -0.8, 0.8, -1.2, 1.2, -1.6, 1.6, -2.0, 2.0):
+            if deg:
+                shifts = np.round(xs * math.tan(math.radians(deg))).astype(np.int32)
+                ys = row_idx + shifts[None, :]
+                valid = (ys >= 0) & (ys < h)
+                aligned = dark[np.clip(ys, 0, h - 1), col_idx] & valid
+            else:
+                aligned = dark
+            hd = aligned.copy()
+            hd[:, 1:] |= aligned[:, :-1]
+            hd[:, :-1] |= aligned[:, 1:]
+            hd[1:, :] |= aligned[:-1, :]
+            hd[:-1, :] |= aligned[1:, :]
+            rc = hd.mean(axis=1)
+            for r in range(int(h * 0.04), int(h * 0.82)):
+                if rc[r] >= 0.65 and _max_run(hd[r]) >= w * 0.68:
+                    above = _max_run(hd[max(0, r - 6)])
+                    below = _max_run(hd[min(h - 1, r + 6)])
+                    if min(above, below) < w * 0.25:
+                        return 1, (r / max(1, h)) < 0.45
+        return 0, False
+    # Split h_rules into distinct vertical table clusters separated by a wide gap (> max(55 px, 3.2 * median row gap)).
+    gaps = [b - a for a, b in zip(h_rules, h_rules[1:])]
+    med_gap = statistics.median(gaps) if gaps else 20.0
+    split_gap = max(55.0, 3.2 * med_gap)
+    clusters = [[h_rules[0]]]
+    for r in h_rules[1:]:
+        if r - clusters[-1][-1] > split_gap:
+            clusters.append([r])
+        else:
+            clusters[-1].append(r)
+    real = [c for c in clusters if len(c) >= 2]
+    count = max(1, len(real))
+    top_half = (statistics.median(h_rules) / max(1, h)) < 0.45
+    return count, top_half
+
+
+def has_ruled_table(image, fig_boxes=(), pw=612.0, ph=792.0):
+    """Detect real horizontal/vertical table rules on a scanned page, rejecting solid figures, comic panels and uniform lined notebook paper.
+    Returns (has_table, table_in_top_half)."""
+    count, top_half = ruled_table_clusters(image, fig_boxes, pw, ph)
+    return count > 0, top_half
+
+
+def _text_like_line_boxes(image, pw, ph):
+    """Find thin, low-chroma text-line strips via pure geometry to mask prose before ink_figures()."""
+    import numpy as np
+    from PIL import ImageFilter
+    im = image
+    noisy = noise_ratio(im) >= 0.005
+    if noisy:
+        im = im.convert("L").filter(ImageFilter.MedianFilter(3)).convert("RGB")
+    tw = 800
+    th = max(100, int(round(im.height * tw / max(1, im.width))))
+    sx, sy = tw / max(1.0, pw), th / max(1.0, ph)
+    rgb = np.asarray(im.resize((tw, th), resample=2), dtype=np.float32)
+    g = rgb.mean(axis=2)
+    chroma = rgb.max(axis=2) - rgb.min(axis=2)
+    paper = float(np.percentile(g, 85))
+    ink = (g < (paper - (40.0 if noisy else 24.0))) & (chroma < 28.0)
+    nb = np.zeros_like(ink, dtype=np.int8)
+    nb[1:, :] += ink[:-1, :]
+    nb[:-1, :] += ink[1:, :]
+    nb[:, 1:] += ink[:, :-1]
+    nb[:, :-1] += ink[:, 1:]
+    ink = ink & (nb >= (2 if noisy else 1))
+    col_ink = ink[int(th * 0.18):int(th * 0.94), :].mean(axis=0)
+    gaps, start = [], None
+    for x in range(int(tw * 0.12), int(tw * 0.88)):
+        if col_ink[x] < 0.015:
+            if start is None:
+                start = x
+        elif start is not None:
+            if x - start >= 6:
+                gaps.append((start + x) // 2)
+            start = None
+    edges = [0, *gaps, tw]
+    boxes = []
+    for cx0, cx1 in zip(edges, edges[1:]):
+        cw = cx1 - cx0
+        if cw < 40:
+            continue
+        col = ink[:, cx0:cx1]
+        row_cnt = col.sum(axis=1)
+        floor = float(np.percentile(row_cnt, 25))
+        active = row_cnt >= max(floor + max(3.0, cw * 0.008), cw * 0.008)
+        y = 0
+        while y < th:
+            if active[y]:
+                y0 = y
+                while y < th and active[y]:
+                    y += 1
+                y1 = y
+                bh_pt = (y1 - y0) / sy
+                if 4.0 <= bh_pt <= 24.0:
+                    strip = col[y0:y1, :]
+                    xs = np.where(strip.sum(axis=0) >= 1)[0]
+                    if len(xs) >= 4:
+                        x0, x1 = int(xs[0]), int(xs[-1]) + 1
+                        if strip[:, x0:x1].mean() < 0.55:
+                            boxes.append(((cx0 + x0) / sx, y0 / sy, (cx0 + x1) / sx, y1 / sy))
+            else:
+                y += 1
+    return boxes
+
+
+def _is_sparse_chart(image, box, pw, ph):
+    """True when a candidate region on a clean scan is a sparse monochrome plot/chart with a tall vertical axis."""
+    import numpy as np
+    x0, y0, x1, y1 = box
+    w_pt, h_pt = x1 - x0, y1 - y0
+    if w_pt < 160.0 or h_pt < 100.0:
+        return False
+    im_w, im_h = image.size
+    crop = image.crop((
+        max(0, int(x0 * im_w / max(1.0, pw))), max(0, int(y0 * im_h / max(1.0, ph))),
+        min(im_w, int(x1 * im_w / max(1.0, pw))), min(im_h, int(y1 * im_h / max(1.0, ph))),
+    ))
+    if crop.width < 8 or crop.height < 8 or noise_ratio(crop) >= 0.005:
+        return False
+    cw = min(400, max(40, crop.width))
+    ch = max(40, int(round(crop.height * cw / max(1, crop.width))))
+    g = np.asarray(crop.convert("L").resize((cw, ch), resample=2), dtype=np.float32)
+    paper = float(np.percentile(g, 92))
+    ink = g < (paper - 30.0)
+    if not (0.015 <= float(ink.mean()) <= 0.12):
+        return False
+    v_ink = ink.copy()
+    v_ink[1:, :] |= ink[:-1, :]
+    v_ink[:-1, :] |= ink[1:, :]
+    axis_v = max(25, int(round(0.35 * ch)))
+    return any(_max_run(v_ink[:, c]) >= axis_v for c in range(cw))
+
+
+def _looks_like_figure(image, box, pw, ph):
+    """True when a candidate region on a scan is a photo, engraving, stamp, map or diagram rather than plain text."""
+    import numpy as np
+    from PIL import ImageFilter
+    x0, y0, x1, y1 = box
+    w_pt, h_pt = x1 - x0, y1 - y0
+    if min(w_pt, h_pt) < 48.0:
+        return False
+    im_w, im_h = image.size
+    crop = image.crop((
+        max(0, int(x0 * im_w / max(1.0, pw))), max(0, int(y0 * im_h / max(1.0, ph))),
+        min(im_w, int(x1 * im_w / max(1.0, pw))), min(im_h, int(y1 * im_h / max(1.0, ph))),
+    ))
+    if crop.width < 8 or crop.height < 8:
+        return False
+    cw = min(400, max(40, crop.width))
+    ch = max(40, int(round(crop.height * cw / max(1, crop.width))))
+    rgb = np.asarray(crop.resize((cw, ch), resample=2), dtype=np.float32)
+    if float(((rgb.max(axis=2) - rgb.min(axis=2)) > 28.0).mean()) >= 0.02:
+        return True
+    noisy = noise_ratio(crop) >= 0.005
+    gray_im = crop.convert("L").filter(ImageFilter.MedianFilter(3)) if noisy else crop.convert("L")
+    g = np.asarray(gray_im.resize((cw, ch), resample=2), dtype=np.float32)
+    paper = float(np.percentile(g, 92))
+    ink = g < (paper - 30.0)
+    if float(ink.mean()) >= 0.50:
+        return True
+    px_per_pt = ch / max(1.0, h_pt)
+    min_vstroke = max(12, int(round(26.0 * px_per_pt)))
+    v_ink = ink.copy()
+    v_ink[1:, :] |= ink[:-1, :]
+    v_ink[:-1, :] |= ink[1:, :]
+    tall_cols = sum(1 for c in range(cw) if v_ink[:, c].sum() >= min_vstroke and _max_run(v_ink[:, c]) >= min_vstroke)
+    if tall_cols >= 30:
+        return True
+    return _is_sparse_chart(image, box, pw, ph)
+
+
+def scan_figures(image, scale, frame):
+    """Locate photos, maps, stamps and drawings on a scanned page without OCR."""
+    tboxes = _text_like_line_boxes(image, frame.w, frame.h)
+    out = []
+    for b in ink_figures(image, scale, tboxes, frame):
+        if not _looks_like_figure(image, b, frame.w, frame.h):
+            continue
+        # Pad sparse monochrome plots to include axis titles and tick labels just outside the plot axes.
+        if _is_sparse_chart(image, b, frame.w, frame.h):
+            b = (max(0.0, b[0] - 48.0), max(0.0, b[1] - 18.0), min(frame.w, b[2] + 24.0), min(frame.h, b[3] + 54.0))
+        out.append(b)
+    return out
+
+
+def _suppress_rules(ink_bool):
+    """Zero out thin horizontal/vertical table and notebook rule lines before finding text line bands."""
+    h, w = ink_bool.shape
+    out = ink_bool.copy()
+    row_cov = out.mean(axis=1)
+    for y in range(h):
+        if row_cov[y] > 0.35:
+            above = row_cov[max(0, y - 3)] if y >= 3 else 0.0
+            below = row_cov[min(h - 1, y + 3)] if y + 3 < h else 0.0
+            if above < 0.30 and below < 0.30:
+                out[max(0, y - 1):min(h, y + 2), :] = False
+    col_cov = out.mean(axis=0)
+    for x in range(w):
+        if col_cov[x] > 0.25:
+            left = col_cov[max(0, x - 3)] if x >= 3 else 0.0
+            right = col_cov[min(w - 1, x + 3)] if x + 3 < w else 0.0
+            if left < 0.20 and right < 0.20:
+                out[:, max(0, x - 1):min(w, x + 2)] = False
+    return out
+
+
+def scan_line_boxes(image, pw, ph, gaps=(), tilt=0.0, fig_boxes=()):
+    """Find physical printed/handwritten text line boxes [(x0, y0, x1, y1), ...] in PDF points via pure image geometry."""
+    import numpy as np
+    from PIL import ImageFilter
+    im = image
+    noisy = noise_ratio(im) >= 0.005
+    if noisy:
+        im = im.convert("L").filter(ImageFilter.MedianFilter(3)).convert("RGB")
+    if tilt:
+        im = im.rotate(tilt, resample=3, fillcolor=im.resize((1, 1)).getpixel((0, 0)))
+    tw = 800
+    th = max(100, int(round(im.height * tw / max(1, im.width))))
+    sx, sy = tw / max(1.0, pw), th / max(1.0, ph)
+    g = np.asarray(im.convert("L").resize((tw, th), resample=2), dtype=np.float32)
+    paper = float(np.percentile(g, 85))
+    ink = g < (paper - (40.0 if noisy else 26.0))
+    nb = np.zeros_like(ink, dtype=np.int8)
+    nb[1:, :] += ink[:-1, :]
+    nb[:-1, :] += ink[1:, :]
+    nb[:, 1:] += ink[:, :-1]
+    nb[:, :-1] += ink[:, 1:]
+    ink = ink & (nb >= (2 if noisy else 1))
+    for fx0, fy0, fx1, fy1 in fig_boxes:
+        if (fx1 - fx0) * (fy1 - fy0) < 0.75 * pw * ph:
+            ink[max(0, int(fy0 * sy)):min(th, int(fy1 * sy)), max(0, int(fx0 * sx)):min(tw, int(fx1 * sx))] = False
+    ink = _suppress_rules(ink)
+
+    edges = [0, *(int(round(gx * sx)) for gx in gaps), tw]
+    min_band_px = max(4, int(round(4.5 * sy)))
+    boxes = []
+    for cx0, cx1 in zip(edges, edges[1:]):
+        cw = cx1 - cx0
+        if cw < 30:
+            continue
+        col = ink[:, cx0:cx1]
+        row_cnt = col.sum(axis=1)
+        kern = np.array([0.25, 0.5, 0.25], dtype=np.float32)
+        row_s = np.convolve(row_cnt.astype(np.float32), kern, mode="same")
+        floor = float(np.percentile(row_s, 25))
+        active = row_s >= max(floor + max(2.5, cw * 0.008), cw * 0.008)
+        bands, y = [], 0
+        while y < th:
+            if active[y]:
+                y0 = y
+                while y < th and active[y]:
+                    y += 1
+                if y - y0 >= min_band_px:
+                    bands.append((y0, y))
+            else:
+                y += 1
+        if not bands:
+            continue
+        hs = sorted(y1 - y0 for y0, y1 in bands)
+        med_h = min(16, hs[len(hs) // 2])
+        split_bands = []
+        for y0, y1 in bands:
+            bh = y1 - y0
+            if bh > max(16, int(med_h * 1.9)):
+                n_sub = max(2, int(round(bh / max(9, med_h * 1.2))))
+                step, prev = bh / n_sub, y0
+                for k in range(1, n_sub):
+                    lo = int(y0 + (k - 0.35) * step)
+                    hi = int(y0 + (k + 0.35) * step)
+                    cut = lo + int(np.argmin(row_s[lo:max(lo + 1, hi)]))
+                    if cut - prev >= min_band_px:
+                        split_bands.append((prev, cut))
+                    prev = cut
+                if y1 - prev >= min_band_px:
+                    split_bands.append((prev, y1))
+            else:
+                split_bands.append((y0, y1))
+        for y0, y1 in split_bands:
+            strip = col[y0:y1, :]
+            xs = np.where(strip.sum(axis=0) >= 1)[0]
+            if len(xs) < 4:
+                continue
+            x0, x1 = int(xs[0]), int(xs[-1]) + 1
+            if (x1 - x0) / sx < 12.0 or (y1 - y0) / sy < 5.0:
+                continue
+            boxes.append((
+                round((cx0 + x0) / sx, 1),
+                round(max(0.0, (y0 - 1) / sy), 1),
+                round((cx0 + x1) / sx, 1),
+                round(min(ph, (y1 + 1) / sy), 1),
+            ))
+    return boxes
+
+
+def align_text_to_boxes(text, line_boxes):
+    """Map stored Markdown text onto physical geometry line_boxes -> [([x0, y0, x1, y1], line_text), ...].
+    Weights each detected line box by its physical character capacity (width / (0.48 * height)) so short labels,
+    multi-line wrapped cells and full-width paragraphs align accurately to their printed lines."""
+    if not line_boxes or not text.strip():
+        return []
+    units = []
+    for raw in text.splitlines():
+        s = raw.strip()
+        if not s or re.fullmatch(r"[|\s:-]+", s):
+            continue
+        is_head = s.startswith("#")
+        clean = " ".join(re.sub(r"^#+\s*", "", s).replace("|", " ").split())
+        if clean:
+            units.append((clean, is_head))
+    if not units:
+        return []
+
+    caps = [max(8.0, (b[2] - b[0]) / max(4.5, 0.48 * (b[3] - b[1]))) for b in line_boxes]
+    med_cap = sorted(caps)[len(caps) // 2]
+    cum_cap = [0.0]
+    for c in caps:
+        cum_cap.append(cum_cap[-1] + c)
+    tot_cap = cum_cap[-1]
+    # Every separate Markdown line occupies at least one typical physical line's capacity (prevents metadata rows from collapsing).
+    demands = [max(med_cap, float(len(u))) for u, _ in units]
+    tot_dem = sum(demands)
+    n_boxes = len(line_boxes)
+
+    def box_at(frac):
+        target = frac * tot_cap
+        lo, hi = 0, n_boxes - 1
+        while lo < hi:
+            mid = (lo + hi) // 2
+            if cum_cap[mid + 1] < target:
+                lo = mid + 1
+            else:
+                hi = mid
+        return lo
+
+    runs, pos = [], 0.0
+    for (u, is_head), dem in zip(units, demands):
+        f0, f1 = pos / tot_dem, (pos + dem) / tot_dem
+        pos += dem
+        i0 = box_at(f0)
+        i1 = max(i0, box_at(max(f0, f1 - 1e-6)))
+        span = i1 - i0 + 1
+        words = u.split()
+        if span == 1 or len(words) <= 1 or is_head:
+            b0, b1 = line_boxes[i0], line_boxes[i1]
+            box = [min(b0[0], b1[0]), b0[1], max(b0[2], b1[2]), b1[3]] if span <= 2 else list(b0)
+            runs.append((box, u))
+        else:
+            sub_caps = caps[i0:i1 + 1]
+            sub_tot = sum(sub_caps)
+            w_chars = [len(wd) + 1 for wd in words]
+            tot_wc = sum(w_chars)
+            w_idx, c_acc, c_frac = 0, 0, 0.0
+            for k in range(span):
+                c_frac += sub_caps[k] / sub_tot
+                target = c_frac * tot_wc
+                chunk = []
+                while w_idx < len(words) and (k == span - 1 or c_acc < target or not chunk):
+                    chunk.append(words[w_idx])
+                    c_acc += w_chars[w_idx]
+                    w_idx += 1
+                if chunk:
+                    b = line_boxes[i0 + k]
+                    runs.append(([b[0], b[1], b[2], b[3]], " ".join(chunk)))
+    return runs
+
+
+_SCAN_HEAD_SKIP = re.compile(r"^(?:[•◦▪●○■□–—*-]\s|\d{1,2}\s+[a-z]|[£$€]\d|\d+[.)]\s+\S.{50,}|page\s+\d+|dear(?:est)?\s+|sir,?$|(?:yes|no|none|n/a|ok|total)$)", re.I)
+_SCAN_HEAD_LABEL = re.compile(
+    r"^(?:(?:(?:chapter|section|part|appendix|schedule|exhibit|article|bulletin|invoice|letter|notice|poster|table|amendment|memorandum|minutes|report|notes?|summary|overview|wanted|sessions?|(?:regular|special|annual)\s+meeting|meeting)\b)(?i:)|"
+    r"[A-Z][A-Z0-9 &'’:/-]{4,}$|.+?\(\s*d\d+\s*\)$)",
+)
+_SCAN_HEAD_KW = re.compile(
+    r"^(?:chapter|section|part|appendix|schedule|exhibit|article|bulletin|invoice|letter|notice|poster|table|amendment|memorandum|minutes|report|notes?|summary|overview|wanted|sessions?|(?:regular|special|annual)\s+meeting|meeting)\b",
+    re.I,
+)
+
+
+def restore_scan_headings(text, line_boxes):
+    """Restore Markdown heading prefixes (# / ##) on plain-text GPU OCR output using physical line-box heights and vertical spacing.
+    Leaves text that already carries Markdown headings untouched."""
+    if not text or not text.strip():
+        return text
+    raw_lines = text.splitlines()
+    if any(re.match(r"^#{1,3}\s+\S", l.strip()) for l in raw_lines):
+        return text
+    if not line_boxes:
+        return text
+
+    # Build capacity mapping from non-empty lines to physical line_boxes (same weighting as align_text_to_boxes).
+    caps = [max(8.0, (b[2] - b[0]) / max(4.5, 0.48 * (b[3] - b[1]))) for b in line_boxes]
+    med_cap = sorted(caps)[len(caps) // 2]
+    cum_cap = [0.0]
+    for c in caps:
+        cum_cap.append(cum_cap[-1] + c)
+    tot_cap = cum_cap[-1]
+    n_boxes = len(line_boxes)
+
+    # Estimate typical body line height from the wider prose boxes (or all boxes if few).
+    max_w = max(b[2] - b[0] for b in line_boxes)
+    wide_hs = sorted(b[3] - b[1] for b in line_boxes if (b[2] - b[0]) >= 0.50 * max_w)
+    all_hs = sorted(b[3] - b[1] for b in line_boxes)
+    body_h = (wide_hs[len(wide_hs) // 2] if len(wide_hs) >= 3 else all_hs[len(all_hs) // 2])
+    gaps = [max(0.0, line_boxes[k][1] - line_boxes[k - 1][3]) for k in range(1, n_boxes) if line_boxes[k][1] >= line_boxes[k - 1][1]]
+    med_gap = statistics.median(gaps) if gaps else 6.0
+
+    units = [(idx, l.strip()) for idx, l in enumerate(raw_lines) if l.strip() and not re.fullmatch(r"[|\s:-]+", l.strip())]
+    if not units:
+        return text
+    demands = [max(med_cap, float(len(s.replace("|", " ")))) for _, s in units]
+    tot_dem = sum(demands)
+
+    def box_at(frac):
+        target = frac * tot_cap
+        lo, hi = 0, n_boxes - 1
+        while lo < hi:
+            mid = (lo + hi) // 2
+            if cum_cap[mid + 1] < target:
+                lo = mid + 1
+            else:
+                hi = mid
+        return lo
+
+    out = list(raw_lines)
+    pos, promoted_top, skip_idx = 0.0, False, set()
+    for u_i, ((idx, s), dem) in enumerate(zip(units, demands)):
+        f0, f1 = pos / tot_dem, (pos + dem) / tot_dem
+        pos += dem
+        if idx in skip_idx:
+            continue
+        if s.startswith("|") or len(s) < 4 or len(s) > 95 or _SCAN_HEAD_SKIP.match(s):
+            continue
+        # Reject full sentences, salutations ending in comma, key-value lines with dates/amounts, and pure numbers.
+        if s.endswith(",") or (re.search(r"[.;!?]$", s) and not re.match(r"^(?:Table|Fig|Section|Part|Schedule|Article|Bulletin|Letter)\b", s, re.I)):
+            continue
+        if re.fullmatch(r"[\d\W]+", s) or (":" in s and re.search(r"[£$€]\s*\d|\b\d{4}-\d{2}-\d{2}\b|\b\d{1,2}/\d{1,2}/\d{2,4}\b", s) and u_i > 0):
+            continue
+        # Handle a 2-line wrapped title at the very top of a page (e.g. "Recipe Cards...\n(scanned)\n\n").
+        prev_blank = idx == 0 or not raw_lines[idx - 1].strip()
+        next_blank = idx + 1 >= len(raw_lines) or not raw_lines[idx + 1].strip() or raw_lines[idx + 1].strip().startswith("|")
+        if u_i == 0 and prev_blank and not next_blank and idx + 1 < len(raw_lines):
+            nxt = raw_lines[idx + 1].strip()
+            after_blank = idx + 2 >= len(raw_lines) or not raw_lines[idx + 2].strip()
+            if after_blank and nxt and len(nxt) <= 45 and not re.search(r"[.;!?,]$", nxt) and " · " not in nxt and not nxt.startswith("|"):
+                tall_top = max(line_boxes[k][3] - line_boxes[k][1] for k in range(0, min(n_boxes, 4)))
+                if tall_top >= 1.16 * body_h and len(s) + 1 + len(nxt) <= 110 and any(c.isupper() for c in s):
+                    out[idx] = f"# {s} {nxt}"
+                    out[idx + 1] = ""
+                    skip_idx.add(idx + 1)
+                    promoted_top = True
+                    continue
+        if not (prev_blank and next_blank):
+            continue
+        i0 = box_at(f0)
+        i1 = max(i0, box_at(max(f0, f1 - 1e-6)))
+        # Include neighboring box +/-1 for top line when a wrapped title sits across two boxes.
+        lo_b = max(0, i0 - (1 if u_i == 0 else 0))
+        hi_b = min(n_boxes - 1, i1 + (1 if u_i == 0 else 0))
+        tall = max(line_boxes[k][3] - line_boxes[k][1] for k in range(lo_b, hi_b + 1))
+        gap_above = (line_boxes[i0][1] - line_boxes[i0 - 1][3]) if i0 > 0 else med_gap * 2.0
+        # Require at least one uppercase letter (not a lowercase continuation fragment) and not a pure author·date byline.
+        if not any(c.isupper() for c in s) or " · " in s:
+            continue
+        words = s.split()
+        title_like = sum(w[0].isupper() or w.lower() in ("of", "the", "and", "for", "to", "in", "on", "at", "by", "a", "an", "with", "from", "as", "&", "-", "–", "—") for w in words if w) >= 0.7 * len(words)
+        is_h1 = (tall >= 1.32 * body_h and len(s) <= 95) or (u_i == 0 and tall >= 1.16 * body_h and len(s) <= 95)
+        is_label = bool(_SCAN_HEAD_KW.match(s) or _SCAN_HEAD_LABEL.match(s))
+        is_h2 = (tall >= 1.16 * body_h and len(s) <= 85) or (
+            len(s) <= 75 and (is_label or (gap_above >= 1.5 * med_gap and title_like and len(words) <= 7 and len(re.findall(r"\d+", s)) <= 1))
+        )
+        if is_h1 and not promoted_top:
+            out[idx] = f"# {s}"
+            promoted_top = True
+        elif is_h1 or is_h2:
+            out[idx] = f"## {s}"
+    return "\n".join(out)
 
 
 # --- lines and columns ---------------------------------------------------------------------------------------------

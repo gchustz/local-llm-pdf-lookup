@@ -30,7 +30,7 @@ class Site(http.server.BaseHTTPRequestHandler):
             self.send_header("Content-Length", "0")
             self.end_headers()
             return
-        path = self.server.files.get(self.path.rsplit("/", 1)[-1] if self.server.broken is False else "")
+        path = self.server.files.get(self.path if self.server.broken is False else "")
         if path is None:
             self.close_connection = True
             return
@@ -58,7 +58,8 @@ def main():
     wanted = json.loads((ROOT / "src/pdfrag/models.json").read_text())
     site = http.server.ThreadingHTTPServer(("127.0.0.1", int(sys.argv[4]) if serve else 0), Site)
     site.daemon_threads, site.broken = True, False
-    site.files = {f["name"]: models / m / f["name"] for m in (appmod.EMBED, appmod.CHAT) for f in wanted[m]["files"]}
+    site.files = {f"/{w['repo']}/resolve/{w['revision']}/{f['name']}": models / m / f["name"] for m, w in wanted.items() for f in w["files"]
+                  if (models / m / f["name"]).exists()}  # every model of the manifest, by its whole address: two models have files of one name
     threading.Thread(target=site.serve_forever, daemon=True).start()
     fetch.SITE = f"http://127.0.0.1:{site.server_port}"
     with tempfile.TemporaryDirectory(dir=models.parent) as home:
@@ -67,7 +68,7 @@ def main():
         server = Server(app, int(sys.argv[3])) if serve else Server(app)
         app.start()
         if serve:  # until it is killed (tools/win_first.sh kills it by its port); the temporary home goes with the next run's clean-up
-            print(server.url, "site", site.server_port, flush=True)
+            print(server.url, "site", site.server_port, "home", pathlib.Path(home).name, flush=True)
             try:
                 server.serve_forever()
             finally:

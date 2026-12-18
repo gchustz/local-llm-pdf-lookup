@@ -1,0 +1,15 @@
+{
+ "queries": [
+  {
+   "query": "where's the OSS escalation flowchart",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "new-oss-escalation-7"
+   ],
+   "answer": "It's Fig 1 in the 2nd edition Orvane fever guideline (2025). An OSS of 7 or more triggers senior review within 30 min.",
+   "id": "medical-tune-1-12"
+  }
+ ]
+}

@@ -1,6 +1,7 @@
 """The running app: one library, the local model servers, and a background worker that indexes and enriches."""
 import collections
 import contextlib
+import hashlib
 import http.client
 import io
 import json
@@ -11,6 +12,7 @@ import queue
 import re
 import shutil
 import sqlite3
+import statistics
 import subprocess
 import sys
 import threading
@@ -22,8 +24,8 @@ import psutil
 from . import answer as qa
 from . import document, fetch, gpu, guard, packs, places, plain, profiles
 from .editions import outdated
-from .engine import Finder, free_memory, mac_available, memory_users
-from .enrich import enrich
+from .engine import Finder, Ocr, OcrInterrupted, card_memory, free_memory, mac_available, memory_users
+from .enrich import enrich, ocr_pictures, ocr_scans
 from .ingest import ingest
 from .reader import ReaderError, Readers
 from .search import search
@@ -32,15 +34,16 @@ from .store import Store
 CHAT = profiles.default("chat")      # the defaults; the settings may name another model that has a profile
 EMBED = profiles.default("search")
 ROOM = 500e6  # bytes that must stay free on the disk
-# Leave room for macOS and other programs. With only 1 GiB reserved, a Mac reporting
-# 9.5 GB available swapped 810 MB within seconds of starting the Q3 model.
-MAC_KEEP_MIB = 3072
+# Leave room for macOS and other programs. kern.memorystatus_level counts compressible pages as
+# available: with 3 GiB reserved, a 16 GB Mac reporting 13.3 GB available (9.3 GB used) started
+# the full 12B QAT light level and swapped 528 MB on the first question; 4 GiB selects q3 instead.
+MAC_KEEP_MIB = 4096
 SWAP_IDLE = 90  # seconds without a question before a level that swaps (profiles.swapping) runs with the part that reads pictures
 SWAP_WAIT = 300  # seconds that a question waits for the server to be started again without that part
 SWAP_RETRY = 1800  # seconds before the pictures turn is tried again after it could not start
 
 
-PORTABLE = "portable.txt"  # beside the program: a portable copy, which keeps everything in the folder "data" next to it (Geo, 2026-12-17)
+PORTABLE = "portable.txt"  # beside the program: a portable copy, which keeps everything in the folder "data" next to it
 
 
 def portable(exe=None):
@@ -51,7 +54,11 @@ def portable(exe=None):
     return here / "data" if (here / PORTABLE).exists() else None
 
 
-def data_dir():
+POINTER = "location.json"  # in the usual data folder, after the library and models were moved elsewhere (for a library kept on another drive)
+
+
+def base_dir():
+    """Where the app keeps its data unless it was moved: PDFRAG_HOME, a portable copy's folder, or the system's place for app data."""
     if os.environ.get("PDFRAG_HOME"):
         return pathlib.Path(os.environ["PDFRAG_HOME"])
     if portable():
@@ -63,6 +70,33 @@ def data_dir():
     return pathlib.Path(os.environ.get("XDG_DATA_HOME") or pathlib.Path.home() / ".local/share") / "pdfrag"
 
 
+def data_dir():
+    """The data folder: the usual one, or where the user moved it. A moved folder that is not there (a drive not plugged in) is not
+    replaced by an empty new library: the app says so."""
+    base = base_dir()
+    try:
+        moved = json.loads((base / POINTER).read_text(encoding="utf-8"))["home"]
+    except (OSError, ValueError, KeyError, TypeError):
+        return base
+    if not (pathlib.Path(moved) / "library.db").exists():  # a drive that is not connected: no empty library in its place, and the window says so
+        LOST.append(moved)
+        return base
+    return pathlib.Path(moved)
+
+
+LOST = []  # a moved data folder that was not found at start
+
+
+def folder_size(folder, skip=()):
+    total = 0
+    for root, _, files in os.walk(folder):
+        for f in files:
+            if not (pathlib.Path(root) == pathlib.Path(folder) and f in skip):
+                with contextlib.suppress(OSError):
+                    total += (pathlib.Path(root) / f).stat().st_size
+    return total
+
+
 def free_up(short):
     """What the user is asked when written answers wait for memory: how much to free, in half gigabytes, rounded up."""
     gb = max(0.5, math.ceil(short / 2**30 * 2) / 2)
@@ -70,11 +104,23 @@ def free_up(short):
 
 
 def find_server(home):
-    """llama-server: shipped with the app, or in the data folder."""
+    """llama-server: shipped with the app, or in the data folder. When both CUDA and Vulkan builds are bundled (Linux),
+    prefer CUDA if a compatible NVIDIA driver and card are present, else Vulkan if a hardware Vulkan GPU is present;
+    never fall back to the processor."""
     name = "llama-server.exe" if sys.platform == "win32" else "llama-server"
     if os.environ.get("PDFRAG_LLAMA"):
         return pathlib.Path(os.environ["PDFRAG_LLAMA"])
     for root in (pathlib.Path(getattr(sys, "_MEIPASS", home)) / "llama", home / "llama"):
+        cuda, vulkan = root / "cuda" / name, root / "vulkan" / name
+        if cuda.is_file() or vulkan.is_file():
+            cuda_bad = gpu.check(cuda) if cuda.is_file() else {"kind": "none"}
+            if cuda.is_file() and cuda_bad is None and free_memory(cuda):
+                return cuda
+            if vulkan.is_file() and gpu.vulkan_ready(vulkan):
+                return vulkan
+            if cuda.is_file() and cuda_bad and cuda_bad.get("kind") in ("driver", "card"):
+                return cuda
+            return vulkan if vulkan.is_file() else cuda
         if found := sorted(root.rglob(name)):
             return found[-1]
     return None
@@ -130,11 +176,12 @@ class App:
         self.mode = None  # with a level that swaps: "pictures" while documents are described, "answers" otherwise; None for other levels
         self.asked = 0.0  # when the last question was asked or answered
         self.swap_failed = 0.0  # when the pictures turn last could not start
+        self.moving = getattr(self, "moving", None)  # {what, done, total, to, error}: the library and models being moved to another folder
 
     # --- models
 
     def needed(self):
-        return [self.model("search")] if self.setting("answers", "1") == "0" else [self.model("search"), self.model("chat")]
+        return [self.model("search")] if self.setting("answers", "1") == "0" else [self.model("search"), self.model("ocr"), self.model("chat")]
 
     def fetched(self):
         """What the download step fetches: the models needed, and on a Mac with 16 GB or less also the smallest file of the chat model, since
@@ -214,7 +261,7 @@ class App:
                     self.set_read([i for (i,) in self.store.db.execute("SELECT id FROM docs WHERE path = ?", (path,))], False)
                 self._seen(path)
                 self._unqueue(path)
-                self.note(f"{pathlib.Path(path).name}: " + told(result), good="" if result else "same")
+                self.note(f"{pathlib.Path(path).name}: " + (told(result) if result is not None else self._same(path)), good="" if result else "same")
                 threading.Thread(target=self._warm, args=(path,), daemon=True).start()  # its pages are the next ones to be looked at
             except Stopping:
                 return
@@ -244,11 +291,16 @@ class App:
 
     def choose(self, name, value):
         """Change a setting that the window may change; the language model starts again when it has to."""
+        if name == "pack" and value in packs.names():  # what the app looks for beyond pages; it holds from the next document that is read and the next question
+            self.set(name, value)
+            self.pack = packs.load(value)
+            return
         if not (name == "answers" and value in ("0", "1") or name == "ctx" and value in self.sizes() or name == "chat model" and value in profiles.PROFILES["chat"]):
             raise ValueError("no such setting")
         if self.setting(name, {"answers": "1", "ctx": "16384", "chat model": CHAT}[name]) == value:
             return
         self.set(name, value)
+        self.set("took", "[]")  # another model or another length: the times so far say nothing about it
         self.waiting += 1  # background work lets go of the model
         try:
             with self.asking:
@@ -264,12 +316,19 @@ class App:
         if self.embedder and not self.missing():
             threading.Thread(target=self._start_chat, daemon=True).start()
 
+    def _read_index(self):
+        """One search that nobody asked for: it brings the index from the disk, so that the first question needn't wait for it (ux-5: 9 s in the large library)."""
+        with contextlib.suppress(Exception):  # the app may be closing, or the library is busy: then the first question does it
+            self.find("contents", k=1)
+
     def _start_search(self):
         try:
             before = free_memory(self.server)
+            self.card = card_memory(self.server)
             self.embedder = Finder(self.server, self.models / self.model("search"), "-ngl", 99, log=self.home / "embedder.log")
             after = free_memory(self.server)
             self.search_mib = max(0, (before - after) / 2**20) if before is not None and after is not None else 0
+            threading.Thread(target=self._read_index, daemon=True).start()
             return True
         except Exception as e:
             why, do = self._reason("embedder.log", e)
@@ -319,18 +378,18 @@ class App:
                     self.problem = ""
                     return
                 files_of = lambda model: [self.models / model / f["name"] for f in manifest()[model]["files"]]
-                there = lambda x: all(f.exists() for f in files_of(x.get("model", want[2])))  # a level that runs a smaller file needs it downloaded
                 profile = profiles.of("chat", want[2])
                 free = free_memory(self.server)  # what the app has on the card: free now and what its small search model holds
                 room = None if free is None else free / 2**20 + getattr(self, "search_mib", 0)
                 mac = mac_available()  # on a Mac the card's memory is the computer's: what macOS can give without swapping, less some for the rest
                 if mac is not None:
                     room = min(x for x in (room, mac / 2**20 - MAC_KEEP_MIB + getattr(self, "search_mib", 0)) if x is not None)
+                there = lambda x: (mac is None or "--no-mmproj-offload" not in x.get("picture_args", ())) and all(f.exists() for f in files_of(x.get("model", want[2])))  # a level that runs a smaller file needs it downloaded; on a Mac everything stays on Metal
                 level = profiles.level(profile, int(want[1]), room, there, strict=mac is not None)
                 if os.environ.get("PDFRAG_LEVEL"):  # for measuring one level by itself, whatever fits
                     level = profiles.named(profile, os.environ["PDFRAG_LEVEL"], int(want[1]))
                 if level is None:  # nothing fits now; it starts by itself when other programs give memory back
-                    least = min((x.get("need_mib") or 0 for x in profile.get("levels", []) if there(x)), default=0) + profile.get("spare_mib", 0)
+                    least = min((x.get("need_mib") or 0 for x in profile.get("levels", []) if not profiles.swapping(x) and there(x)), default=0) + profile.get("spare_mib", 0)
                     need = (least + MAC_KEEP_MIB - getattr(self, "search_mib", 0)) * 2**20  # what macOS must count as available
                     self._fail("answers", "", free_up(need - (mac or 0)), need=need, free=mac)
                     self.stopping.wait(3)
@@ -462,6 +521,55 @@ class App:
             self.waiting -= 1
         self.try_again()
 
+    def _ocr_doc(self, doc, title):
+        """Run GPU OCR on any unfinished scanned pages and clean bitmap pictures of doc, swapping self.chat off the card first when VRAM is tight.
+        Returns True if enrichment can continue now, False if it yielded to a question or needs self.chat to restart first."""
+        todo = [pg for (pg,) in self.store.db.execute("SELECT page FROM pages WHERE doc = ? AND close = 1 ORDER BY page", (doc,))]
+        done = set(self.store.finished(doc, "ocr")) | set(self.store.finished(doc, "scan"))
+        need_scans = [pg for pg in todo if str(pg) not in done]
+        need_pics = []
+        if "pictures" not in self.store.finished(doc, "step"):
+            pic_done = set(self.store.finished(doc, "pic_ocr")) | set(self.store.finished(doc, "picture"))
+            need_pics = [
+                (pg, box) for pg, box in self.store.db.execute("SELECT page, box FROM passages WHERE doc = ? AND kind = 'picture' ORDER BY id", (doc,))
+                if f"{pg} {box}" not in pic_done
+            ]
+        if not need_scans and not need_pics:
+            return True
+        ocr_model = self.model("ocr")
+        ocr_dir = self.models / ocr_model
+        if not self.server or not ocr_dir.exists():
+            return True
+        need = ((profiles.of("ocr", ocr_model).get("need_mib") or 3800) + 1024) * 2**20
+        free = free_memory(self.server)
+        mac = mac_available()
+        # On a capped-level test (PDFRAG_LEVEL, e.g. 10 GB light on a 24 GB card) or tight card, swap chat off so peak stays within the level budget.
+        fits_beside = not os.environ.get("PDFRAG_LEVEL") and (free is None or free >= need) and (mac is None or mac - MAC_KEEP_MIB * 2**20 >= need)
+        swapped = False
+        if not fits_beside:
+            with self.asking:
+                if self.waiting or self.stopping.is_set():
+                    return False
+                old, self.chat = self.chat, None
+                if old:
+                    old.close()
+                    swapped = True
+        try:
+            with Ocr(self.server, ocr_dir, log=self.home / "ocr.log") as ocr:
+                stop = lambda: self.waiting > 0 or self.stopping.is_set()
+                if need_scans:
+                    self.working = {"file": title, "what": "reading scans", "done": 0, "total": len(need_scans), "later": True}
+                    ocr_scans(self.store, ocr, doc, self._progress, stop=stop)
+                if need_pics and not stop():
+                    self.working = {"file": title, "what": "reading picture labels", "done": 0, "total": len(need_pics), "later": True}
+                    ocr_pictures(self.store, ocr, doc, self._progress, stop=stop)
+            return not swapped
+        except OcrInterrupted:
+            return False
+        finally:
+            if swapped:
+                self.try_again()
+
     def _enrich_one(self):
         """Describe one more document when there is nothing else to do, books marked read first. A level that swaps describes only in its
         pictures turn: without the part that reads pictures, a document would be marked described without its pictures."""
@@ -470,6 +578,9 @@ class App:
             return
         (doc, title), chat = row, self.chat
         try:
+            if not self._ocr_doc(doc, title):
+                self.working = {}
+                return
             self.working = {"file": title, "what": "describing", "done": 0, "total": 0, "later": True}  # it can be searched already
             enrich(self.store, self.embedder, _Polite(self), doc, self._progress, self.pack)
         except Exception as e:
@@ -484,6 +595,20 @@ class App:
     def note(self, text, good=""):
         """good: what the window says in a message of its own: that a problem is over ("answers", "disk") or that a file was there already ("same")."""
         self.log.append({"at": time.time(), "text": text, "good": good})
+
+    def _same(self, path):
+        """A file that is in the library already: which document it is. A dropped copy of it is not kept (ux-3: student)."""
+        path = pathlib.Path(path)
+        try:
+            with open(path, "rb") as f:
+                sha = hashlib.file_digest(f, "sha256").hexdigest()
+            row = self.store.db.execute("SELECT title, path FROM docs WHERE sha256 = ? AND path != ?", (sha, str(path))).fetchone()
+        except OSError:
+            row = None
+        if path.parent == self.home / "files" and row:
+            with contextlib.suppress(OSError):
+                path.unlink()
+        return f"already in the library as “{document.shown_title(*row)}”" if row else told(None)
 
     def setting(self, name, default=""):
         row = self.store.db.execute("SELECT value FROM settings WHERE name = ?", (name,)).fetchone()
@@ -562,6 +687,12 @@ class App:
                 else:
                     self._queue([f])
 
+    def set_read_waiting(self, path, read):
+        """Use or leave out a file that waits to be added, or is being added: it is set so when it is done (ux-3: student)."""
+        with self.store.writing() as db:
+            db.execute("UPDATE queue SET unread = ? WHERE path = ?", (int(not read), str(path)))
+            db.execute("UPDATE docs SET read = ? WHERE path = ? AND status = 'working'", (int(bool(read)), str(path)))
+
     def set_read(self, ids, read):
         with self.store.writing() as db:
             db.executemany("UPDATE docs SET read = ? WHERE id = ?", [(int(bool(read)), int(i)) for i in ids])
@@ -580,6 +711,8 @@ class App:
         return out
 
     def state(self):
+        if self.moving and self.moving["what"] not in ("done", "failed"):
+            return {"moving": self.moving}  # the library is closed meanwhile
         docs = self.library()
         for d in docs:
             if d["status"] != "working":
@@ -591,8 +724,8 @@ class App:
         return {"docs": docs, "drive": self.home.drive, "storage": sys.platform in ("win32", "darwin"), "waiting": [{"file": p.name, "path": str(p), "read": str(p) not in unread, "again": self.again.get(str(p))} for p in jobs if (str(p.parent), p.name) not in have][:500], "disk": self.disk and {"free": self.disk, "need": ROOM},
                 "tries": self.tries[-9:], "queue": self.jobs.qsize(), "working": self.working, "problem": self.problem, "trouble": self.trouble if self.problem else {}, "missing": self.missing() if self.problem else [],
                 "ready": {"search": self.embedder is not None, "answers": self.chat is not None}, "mode": self.mode, "loading": self.loading.locked(), "search_only": self.setting("answers", "1") == "0", "log": list(self.log)[-8:], "platform": sys.platform,
-                "folders": json.loads(self.setting("folders", "[]")), "models": str(self.models), "home": str(self.home),
-                "download": self.fetching and self.fetching.state(), "ctx": self.setting("ctx", "16384"),
+                "folders": json.loads(self.setting("folders", "[]")), "models": str(self.models.resolve()), "home": str(self.home.resolve()), "moving": self.moving, "where": self.where(), "lost": LOST[-1] if LOST and self.home.resolve() == base_dir().resolve() else "",
+                "download": self.fetching and self.fetching.state(), "ctx": self.setting("ctx", "16384"), "pack": self.pack.name, "card": getattr(self, "card", None), "speed": statistics.median(took) if len(took := json.loads(self.setting("took", "[]"))) > 2 else None,
                 "chat_model": self.model("chat"), "lighter": self.chat is not None and getattr(self, "level", None) is not None
                 and self.level["name"] != (profiles.of("chat", self.model("chat")).get("levels") or [self.level])[0]["name"],
                 "smaller_file": self.chat is not None and bool((getattr(self, "level", None) or {}).get("model")),
@@ -612,7 +745,7 @@ class App:
             elsewhere = sorted({h["title"] for h in top if h["doc"] in unread})
         return {"hits": hits, "unread": elsewhere, "words": model is None}
 
-    def ask(self, q, history=(), read_only=True):
+    def ask(self, q, history=(), read_only=True, again=False):
         """Questions go before describing: with a level that swaps, in its pictures turn the model is started again for answers first."""
         self.waiting += 1
         try:
@@ -628,11 +761,12 @@ class App:
                 self.stopping.wait(0.2)
             with contextlib.ExitStack() as held:
                 held.callback(self.asking.release)
-                chat = self.chat if self.mode != "pictures" else None
+                chat, began = self.chat if self.mode != "pictures" else None, time.time()
                 if chat is None:
                     raise RuntimeError("the language model is not running")
                 try:
-                    yield from plain.answer(self.store, self.embedder, chat, q, history, read_only, pack=self.pack, crop=self.picture)
+                    yield from plain.answer(self.store, self.embedder, chat, q, history, read_only, pack=self.pack, crop=self.picture, again=again)
+                    self.set("took", json.dumps([*json.loads(self.setting("took", "[]")), round(time.time() - began, 1)][-9:]))  # what Settings says about the speed here
                 except (OSError, http.client.HTTPException, ValueError):
                     if self._chat_stopped(chat):
                         raise RuntimeError("the language model stopped. It starts again by itself: ask again in a minute") from None
@@ -641,12 +775,14 @@ class App:
             self.waiting -= 1
             self.asked = time.time()
 
-    def picture(self, doc, page, box=None, most=1000):
-        """PNG of a page or a part of it."""
+    def picture(self, doc, page, box=None, most=1000, width=0):
+        """PNG of a page or a part of it. most: pixels on its longer side; width: how wide a whole page has to be instead, within reason."""
         row = self.store.db.execute("SELECT d.path, p.width, p.height FROM docs d JOIN pages p ON p.doc = d.id WHERE d.id = ? AND p.page = ?",
                                     (doc, page)).fetchone()
         if row is None:
             raise KeyError("no such page")
+        if width and not box:
+            most = min(3000, max(300, round(width * max(1, (row[2] or 792) / (row[1] or 612)))))
         return self.readers.use(row[0], lambda reader: reader.crop(page - 1, box or (0, 0, row[1] or 612, row[2] or 792), False, most)[0])
 
     def place(self, doc, page, parts, keys=()):
@@ -732,6 +868,155 @@ class App:
                 for f in mine:
                     with contextlib.suppress(OSError):
                         f.unlink(missing_ok=True)
+
+    # --- where the data is kept
+
+    def where(self):
+        """Where the library and models are, and whether the user may move them."""
+        env_models = bool(os.environ.get("PDFRAG_MODELS"))
+        why_not = "A portable copy keeps everything in its own folder." if portable() else "The models folder is set from outside the app (PDFRAG_MODELS)." if env_models else ""
+        return {"home": str(self.home.resolve()), "models": str(self.models.resolve()), "can_move": not why_not, "why_not": why_not,
+                "free": shutil.disk_usage(self.home).free}
+
+    def move_target(self, dest):
+        """The folder that the data goes to: the chosen one if it is empty, otherwise a new folder in it."""
+        dest = pathlib.Path(dest).expanduser()
+        if not dest.is_absolute():
+            raise ValueError("Give the full path of a folder, for example D:\\PDF Library or /Volumes/Data/PDF Library.")
+        if dest.exists() and not dest.is_dir():
+            raise ValueError(f"{dest} is a file, not a folder.")
+        if dest.exists() and any(dest.iterdir()) and dest.resolve() != base_dir().resolve():
+            dest = dest / "PDF Library data"
+            if dest.exists() and any(dest.iterdir()):
+                raise ValueError(f"{dest} is already there and not empty. Choose an empty folder.")
+        return dest
+
+    def move(self, dest):
+        """Move the library and the models to another folder, for example on another drive. The app pauses meanwhile, then goes on from
+        there; the old folder is emptied once the copy has been checked. Returns at once; state()["moving"] tells how it goes."""
+        why_not = self.where()["why_not"]
+        if why_not:
+            raise ValueError(why_not)
+        if self.moving and self.moving["what"] not in ("done", "failed"):
+            raise ValueError("The library is being moved already.")
+        if self.fetching and self.fetching.thread.is_alive():
+            raise ValueError("Wait until the model download is done, or pause it, and move the library then.")
+        old, new = self.home.resolve(), self.move_target(dest)
+        new_r = new.resolve()
+        if new_r == old:
+            raise ValueError("The library is in that folder already.")
+        if old in new_r.parents or new_r in old.parents and new_r != base_dir().resolve():
+            raise ValueError("Choose a folder that is not inside the library's folder, nor around it.")
+        need = folder_size(old, skip=(POINTER,))
+        probe = next((p for p in [new, *new.parents] if p.exists()), None)
+        if probe is None:
+            raise ValueError(f"{new.anchor or new} does not exist. Is the drive connected?")
+        if shutil.disk_usage(probe).free < need + 500e6:
+            raise ValueError(f"There is not enough room there: the library and models need {need / 1e9:.1f} GB, and {shutil.disk_usage(probe).free / 1e9:.1f} GB is free.")
+        try:
+            new.mkdir(parents=True, exist_ok=True)
+            test = new / ".pdfrag-write-test"
+            test.write_bytes(b"x")
+            test.unlink()
+        except OSError as e:
+            raise ValueError(f"The app can't write to {new}: {e.strerror or e}.") from None
+        self.moving = {"what": "stopping", "done": 0, "total": need, "to": str(new), "from": str(old), "error": ""}
+        threading.Thread(target=self._move, args=(old, new), daemon=True).start()
+
+    def _stop_all(self):
+        self.stopping.set()
+        if self.fetching:
+            self.fetching.stopping.set()
+            self.fetching.thread.join(30)
+        if self.worker:
+            self.worker.join(60)
+        with self.loading:  # a language model that is being started has given up by now
+            pass
+        self.waiting += 1
+        with self.asking:  # a question being answered finishes first
+            for x in (self.chat, self.embedder, self.readers):
+                if x is not None:
+                    with contextlib.suppress(Exception):
+                        x.close()
+            self.chat = self.embedder = None
+        self.waiting -= 1
+        self.store.close()
+
+    def _move(self, old, new):
+        m, made = self.moving, []
+        log = list(self.log)
+        try:
+            self._stop_all()
+            m["what"] = "copying"
+            for root, dirs, files in os.walk(old):
+                rel = pathlib.Path(root).relative_to(old)
+                (new / rel).mkdir(parents=True, exist_ok=True)
+                for f in files:
+                    if rel == pathlib.Path(".") and f == POINTER:
+                        continue
+                    src, dst = pathlib.Path(root) / f, new / rel / f
+                    shutil.copy2(src, dst)
+                    made.append(dst)
+                    m["done"] += src.stat().st_size
+            m["what"] = "checking"
+            for dst in made:
+                src = old / dst.relative_to(new)
+                if src.stat().st_size != dst.stat().st_size:
+                    raise OSError(f"{dst.name} was not copied in full")
+            db = sqlite3.connect(new / "library.db")
+            try:
+                if db.execute("PRAGMA quick_check").fetchone()[0] != "ok":
+                    raise OSError("the copy of the library does not check out")
+                o, n = str(old / "files") + os.sep, str(new / "files") + os.sep  # dropped files live in the data folder: their paths change too
+                with db:
+                    for table in ("docs", "files", "queue"):
+                        db.execute(f"UPDATE {table} SET path = ? || substr(path, ?) WHERE substr(path, 1, ?) = ?", (n, len(o) + 1, len(o), o))
+            finally:
+                db.close()
+            base = base_dir().resolve()
+            if new.resolve() == base:
+                (base / POINTER).unlink(missing_ok=True)
+            else:
+                base.mkdir(parents=True, exist_ok=True)
+                tmp = base / (POINTER + ".new")
+                tmp.write_text(json.dumps({"home": str(new.resolve())}), encoding="utf-8")
+                os.replace(tmp, base / POINTER)
+        except Exception as e:
+            m.update(error=f"{e}. Nothing was changed: the library stays in {old}.")
+            for f in reversed(made):
+                with contextlib.suppress(OSError):
+                    f.unlink()
+            with contextlib.suppress(OSError):
+                for root, dirs, _ in sorted(os.walk(new), key=lambda x: -len(x[0])):
+                    pathlib.Path(root).rmdir() if pathlib.Path(root) != new else None
+            self._reopen(old, log, "failed")
+            return
+        m["what"] = "cleaning"
+        left = []
+        for item in old.iterdir():  # the old copy goes; the pointer stays where the app looks first
+            if item.name == POINTER:
+                continue
+            try:
+                shutil.rmtree(item) if item.is_dir() and not item.is_symlink() else item.unlink()
+            except OSError:
+                left.append(str(item))
+        if old != base_dir().resolve():
+            with contextlib.suppress(OSError):
+                old.rmdir()
+        m["left"] = left
+        self._reopen(new, log, "done")
+
+    def _reopen(self, home, log, end):
+        """Start again from that folder: the same object, so that the window's server keeps it. The move ends ("done" or "failed") only
+        when the library is open again, so that nobody asks a closed one."""
+        moving = self.moving
+        self.__init__(home)
+        self.moving = moving
+        self.log.extend(log)
+        if end == "done":
+            self.note(f"The library and the models are now in {home}." + (f" Some old files could not be deleted: {', '.join(moving['left'][:3])}." if moving.get("left") else ""), good="moved")
+        self.start()
+        moving["what"] = end
 
     def close(self):
         self.stopping.set()

@@ -1,0 +1,18 @@
+{
+ "queries": [
+  {
+   "query": "microbial biomass or enzyme assays in exudate jars",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [],
+   "answer": "The baseline paper (Results) measured microbial biomass by chloroform fumigation extraction at day 21. Biomass increased in both soils, proportionally more in subsoil. Its discussion says extracellular enzyme activity was not measured. The thesis (§5.2.2) also reports pre-dosing microbial biomass assays.",
+   "id": "academic-tune-1-29",
+   "proof": [
+    "Microbial biomass carbon, measured by chloroform fumigation extraction at day 21, was higher in ARE jars than in controls in both soils, but the increase was proportionally larger in the subsoil.",
+    "We did not measure extracellular enzyme activity or follow 15N, either of which would test the mechanism more directly.",
+    "Pre-dosing harvests were assayed for 0.05 M K2SO4-extractable dissolved organic carbon (DOC) and chloroform fumigation–extraction microbial biomass carbon (MBC; extraction factor 0.45; Dahlstrom and Perera, 1994)"
+   ]
+  }
+ ]
+}

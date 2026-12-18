@@ -98,8 +98,8 @@ class Chat(Engine):
                 if raw.startswith(b"data: ") and raw.strip() != b"data: [DONE]":
                     yield ((json.loads(raw[6:]).get("choices") or [{}])[0]).get("delta") or {}
 
-    def stream(self, messages, max_tokens=1400, warm=0.2):
-        """Yields text pieces, and None for each piece of hidden thinking."""
+    def stream(self, messages, max_tokens=1400, warm=0):
+        """Yields text pieces, and None for each piece of hidden thinking. warm: the temperature; see plain.AGAIN."""
         body = {"messages": messages, "max_tokens": max_tokens + (2500 if self.think else 0), "temperature": warm, "stream": True,
                 "chat_template_kwargs": {"enable_thinking": self.think}, **self.mute}
         for delta in self._pieces(body):
@@ -113,14 +113,38 @@ MONTHS = "january february march april may june july august september october no
 PRINTED = re.compile(r"\b(?:(\d{1,2})\s+(%s)|(%s)\.?\s+(\d{1,2}),?)\s+((?:1[6-9]|20)\d\d)\b" % ("|".join(MONTHS), "|".join(MONTHS)), re.I)
 
 
-def printed(head):
-    """The date printed at the head of a page, such as a newspaper's issue date (ux-2: the historian's source showed the library's date, 17 Mar 1922,
-    over a page dated October 5, 1923); None when the head has none."""
-    m = PRINTED.search(head)
-    if not m:
-        return None
-    d, month, year = (m[1], m[2], m[5]) if m[1] else (m[4], m[3], m[5])
-    return f"{year}-{MONTHS.index(month.lower()) + 1:02d}-{int(d):02d}"
+NOT_ISSUE = re.compile(r"\b(?:due|until|before|after|deadline|exams?|expir\w*|effective|valid|from|closing|opens?|starts?|ends?|ending|received|paid|"
+                       r"payable|takes? place|held|reopened|on or|begins?|beginning|commenc\w*|runs?|dispatch\w*|deliver\w*|shipped|ordered|order date|charging|charges?)\b", re.I)
+WEEKDAY = re.compile(r"\b(?:mon|tues|wednes|thurs|fri|satur|sun)day\b,?", re.I)
+
+
+def printed(text, last=False):
+    """The first date, or the last, that the text prints as its own; see issue_dates."""
+    found = None
+    for _, found in issue_dates(text):
+        if not last:
+            break
+    return found
+
+
+def issue_dates(text):
+    """(where its line ends, the date) for each date that a page prints as its own, such as a newspaper's issue date (ux-2: the historian's source showed the library's date, 17 Mar 1922,
+    over a page dated October 5, 1923). Only a date that heads something counts: a heading, a masthead (Vol. ..., a line
+    in capitals), "Issued ...", or a line that is little more than the date (a letter's "Corriwen Falls, 6 May 1921"). ux-4: the first date on a
+    page stood for it, so an invoice's due date, an exam date inside a slide and a date in an article's text were shown as the source's date."""
+    for m in PRINTED.finditer(text):
+        start, end = text.rfind("\n", 0, m.start()) + 1, text.find("\n", m.end()) % (len(text) + 1)
+        line = text[start:end].strip()
+        if not line.startswith("|"):  # a cell of a picture's text ([picture: ... | Corriwen Falls, 6 May 1921 | My own dear ...]); a table row stays whole
+            line = next(c for c in re.split(r"(?<=\|)|(?=\|)", line) if m[0] in c).strip(" |")
+        rest = re.sub(r"[\W\d_]+", " ", WEEKDAY.sub("", line.replace(m[0], ""))).strip()
+        issued = re.match(r"\W*(?:issued|dated|published)\b|#{1,2}\s|\W*V[oa]l\.\s*[XVILC\d]+", line, re.I)  # a heading or masthead says more after it
+        head = re.sub(r"[\W\d_]+", " ", WEEKDAY.sub("", line[:line.find(m[0])])).strip()
+        opens = len(head) <= 30 and not NOT_ISSUE.search(head)  # "Regular Meeting, Monday, 9 October 1922 Called to order ..."
+        if not (issued or opens or not NOT_ISSUE.search(line) and (rest and rest == rest.upper() or len(rest) <= 30)):
+            continue
+        d, month, year = (m[1], m[2], m[5]) if m[1] else (m[4], m[3], m[5])
+        yield end, f"{year}-{MONTHS.index(month.lower()) + 1:02d}-{int(d):02d}"
 
 
 def day(dated):
@@ -132,11 +156,14 @@ def day(dated):
         return dated
 
 
+BUNDLE = 1  # 1: a passage from a bundle of dated parts is named with the date of its part, as the window's citation shows it, and not with the bundle's
+
+
 class Sources:
     """Numbers every page that the model gets to see, so that a citation can be checked."""
 
     def __init__(self, store):
-        self.store, self.pages, self.numbers, self.boxes = store, [], {}, {}
+        self.store, self.pages, self.numbers, self.boxes, self.issues, self.parts = store, [], {}, {}, {}, {}
         self.old = outdated(store)
 
     def number(self, doc, page):
@@ -146,20 +173,56 @@ class Sources:
             self.numbers[key] = len(self.pages)
         return self.numbers[key]
 
-    def link(self, n):
-        """What the app needs in order to show source n: the document, the page and where the best passage stands."""
+    def link(self, n, at=None):
+        """What the app needs in order to show source n: the document, the page and where the best passage stands. at: where on the page the
+        quoted words stand; the date is the last one printed before them, here or on the pages before (a paper of several issues, an invoice
+        bundle), or else the page's head, or else the document's."""
         doc, page = self.pages[n - 1]
         title, dated = self.store.db.execute("SELECT title, coalesce(dated, '') FROM docs WHERE id = ?", (doc,)).fetchone()
-        head = (self.store.db.execute("SELECT text FROM pages WHERE doc = ? AND page = ?", (doc, page)).fetchone() or [""])[0][:600]
-        return {"doc": doc, "page": page, "title": title, "dated": printed(head) or dated, "box": self.boxes.get((doc, page))}
+        texts = dict(self.store.db.execute("SELECT page, text FROM pages WHERE doc = ? AND page BETWEEN ? AND ?", (doc, page - 5, page)).fetchall())
+        own = texts.get(page) or ""
+        when = printed(own[:at], last=True) if at is not None else printed(own[:600])
+        for p in range(page - 1, page - 6, -1):
+            if when or at is None:
+                break
+            when = printed(texts.get(p) or "", last=True)
+        return {"doc": doc, "page": page, "title": title, "dated": when or dated, "box": self.boxes.get((doc, page))}
+
+    def issued(self, doc):
+        """[(page, where its line ends, date)] of a document that is a bundle of dated parts: a year of bank statements, letters, minutes, a paper's
+        issues, a garden diary. [] for any other: it has four dates of its own at least, and one for every other page (annual reports print four)."""
+        if doc not in self.issues:
+            found = [(p, at, when) for p, text in self.store.db.execute("SELECT page, text FROM pages WHERE doc = ? ORDER BY page", (doc,))
+                     for at, when in issue_dates(text or "")]
+            pages = self.store.db.execute("SELECT count(*) FROM pages WHERE doc = ?", (doc,)).fetchone()[0]
+            self.issues[doc] = found if len({when for *_, when in found}) >= max(4, pages / 2) else []
+        return self.issues[doc]
+
+    def part(self, n, text, starts):
+        """Notes which dated parts of its document the passages of page n belong to: the last date printed at or above each (starts: where they begin in text),
+        or the one of a line such as "Statement date: ..." shortly under it, when it is the head of that statement."""
+        doc, page = self.pages[n - 1]
+        if BUNDLE and (dates := self.issued(doc)):
+            for at in sorted(starts):
+                line = text.find("\n", at + 1) % (len(text) + 1)  # a passage that opens with the date is under it
+                when = next((w for p, end, w in reversed(dates) if p < page or p == page and end <= line), None)
+                for p, end, w in dates:
+                    if p == page and line < end <= at + 600:
+                        if "\n|" not in text[at:text.rfind("\n", 0, end - 1) + 1] and text[at:at + 1] != "|" and re.search(r"\bdate\b", text[text.rfind("\n", 0, end - 1) + 1:end], re.I):
+                            when = w
+                        break
+                if when and when not in self.parts.setdefault((doc, page), []):
+                    self.parts[doc, page].append(when)
 
     def name(self, n):
         doc, page = self.pages[n - 1]
         title, dated = self.store.db.execute("SELECT title, dated FROM docs WHERE id = ?", (doc,)).fetchone()
+        own = self.parts.get((doc, page), [])
+        dated = own[0] if len(own) == 1 else dated
         new, whole = self.old.get(doc, (None, False))
         by = new and "\"{}\" ({})".format(*(day(x) if k else x for k, x in enumerate(self.store.db.execute("SELECT title, coalesce(dated, '') FROM docs WHERE id = ?", (new,)).fetchone()))).replace(" ()", "")
         mark = f" - OLD EDITION, replaced by {by}" if new and whole else f" - still in force, except for the clauses that {by} says it changes" if new else ""
-        return f"\"{title}\"{f' ({day(dated)})' if dated else ''}, page {page}{mark}"
+        return f"\"{title}\"{f' ({day(dated)})' if dated else ''}, page {page}{f' (parts dated {", ".join(map(day, own))})' if len(own) > 1 else ''}{mark}"
 
     def texts(self):
         """Everything that is written on each numbered page, pictures included."""
@@ -229,7 +292,17 @@ def done(text, sources):
         pictures = [b for _, m in all_of_it for b in m["boxes"]][:1]
         if pictures:  # the drawing itself is shown, not the words that stand in it
             parts = [p for p in parts if p.startswith("|") or re.search(r"[.;:!?](?:\s|$)", p)]
-        links[n] |= {"quotes": places.quoted(" ".join(c for c, _ in all_of_it), parts, page[n][0], 1 if len(told) > 4 else 2), "pictures": pictures}
+        quotes = places.quoted(" ".join(c for c, _ in all_of_it), parts, page[n][0], 1 if len(told) > 4 else 2)
+        for c, m in all_of_it[1:]:  # each sentence that cites this page gets its own line (ux-4 game master: the DC 16 sentence had none under [1])
+            own = places.quoted(c, [p for p in m["parts"] if p in parts], page[n][0], 1)
+            if own and own[0] not in quotes and len(quotes) < 4:
+                quotes.append(own[0])
+        at = [page[n][0].find(q.strip("… ")[:40]) for q in quotes if q.strip("… ")]
+        if at := [x for x in at if x >= 0]:  # ux-5 historian: one quote of two was not found, and the page printing 5 Oct 1923 was dated with the paper's first issue
+            links[n] = sources.link(n, min(at))
+        elif len(own := sources.parts.get(sources.pages[n - 1], [])) == 1:
+            links[n]["dated"] = own[0]
+        links[n] |= {"quotes": quotes, "pictures": pictures}
     return {"text": text, "unknown": [n for n in cited if n not in good], "citations": links, "marks": marks, "seen": sources.pages}
 
 

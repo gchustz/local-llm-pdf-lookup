@@ -1,0 +1,13 @@
+{
+ "queries": [
+  {
+   "query": "sedge widow lair actions",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "None of the books give the Sedge Widow lair actions. Brine & Bog only has her basic stats (CR 5, AC 14, HP 82) and her year-of-life bargain price.",
+   "id": "ttrpg-tune-1-28"
+  }
+ ]
+}

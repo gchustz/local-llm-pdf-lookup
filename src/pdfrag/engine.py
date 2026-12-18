@@ -79,6 +79,15 @@ def free_memory(server):
     return max((int(mib) * 2**20 for mib in re.findall(r"(\d+) MiB free", said)), default=None)
 
 
+def card_memory(server):
+    """MiB of memory on the largest graphics card, free or not; None if there is no card or it can't be asked."""
+    try:
+        said = subprocess.run([str(server), "--list-devices"], stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=20, **QUIET).stdout
+    except (OSError, subprocess.SubprocessError, UnicodeDecodeError):
+        return None
+    return max((int(mib) for mib in re.findall(r"\((\d+) MiB, \d+ MiB free\)", said)), default=None)
+
+
 class Engine:
     def __init__(self, server, model, *args, mmproj=None, log=None, start_timeout=180):
         with socket.socket() as s:
@@ -177,6 +186,56 @@ class Embedder(Engine):
         body = {"content": [{"prompt_string": self.marker, "multimodal_data": [base64.b64encode(data).decode()]}]}
         e = self.call("/embeddings", body)[0]["embedding"]
         return self._unit([e[0] if isinstance(e[0], list) else e])[0]
+
+
+class OcrInterrupted(Exception):
+    """Background OCR gave way to a question or shutdown."""
+
+
+class Ocr(Engine):
+    """Dedicated GPU vision-OCR model (e.g. GLM-OCR) run through llama-server on the GPU."""
+
+    profile = profiles.of("ocr", "")
+
+    def __init__(self, server, folder, *args, **kw):
+        folder = pathlib.Path(folder)
+        self.profile = profiles.of("ocr", folder.name)
+        model, mmproj = profiles.files(MANIFEST, folder.name if folder.name in MANIFEST else profiles.default("ocr"))
+        base = tuple(self.profile.get("args") or ("-c", 8192, "-np", 1, "-ngl", 99, "-b", 2048, "-ub", 2048, "--jinja"))
+        super().__init__(server, folder / model, *base, *args, mmproj=folder / mmproj if mmproj else None, **kw)
+
+    def read(self, image_bytes, prompt="Text Recognition:", max_tokens=2400, mime="image/jpeg", stop=None, check=None):
+        """Transcribe one page image on the GPU. Raises OcrInterrupted as soon as stop() is true."""
+        body = {
+            "messages": [{"role": "user", "content": [
+                {"type": "image_url", "image_url": {"url": f"data:{mime};base64," + base64.b64encode(image_bytes).decode()}},
+                {"type": "text", "text": prompt},
+            ]}],
+            "max_tokens": max_tokens,
+            "temperature": 0.0,
+        }
+        if stop is None and check is None:
+            return self.call("/v1/chat/completions", body, timeout=300)["choices"][0]["message"]["content"] or ""
+        req = urllib.request.Request(
+            f"http://{HOST}:{self.port}/v1/chat/completions",
+            json.dumps({**body, "stream": True}).encode(),
+            {"Content-Type": "application/json", "Authorization": f"Bearer {self.key}"},
+        )
+        parts, text = [], None
+        with urllib.request.urlopen(req, timeout=300) as r:
+            for raw in r:
+                if not (raw.startswith(b"data: ") and raw.strip() != b"data: [DONE]"):
+                    continue
+                if stop and stop():
+                    raise OcrInterrupted
+                delta = ((json.loads(raw[6:]).get("choices") or [{}])[0]).get("delta") or {}
+                parts.append(delta.get("content") or "")
+                if check and len(parts) % 40 == 0 and (text := check("".join(parts), len(parts))) is not None:
+                    break
+        if text is None:
+            text = "".join(parts)
+            text = (check(text, len(parts)) if check else None) or text
+        return text
 
 
 class Finder:

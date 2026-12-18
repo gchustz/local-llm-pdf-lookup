@@ -1,0 +1,20 @@
+{
+ "queries": [
+  {
+   "query": "which file is the receipt for paying 2025 tax",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "ff-payment-receipt"
+   ],
+   "answer": "The Provincial Revenue payment receipt in filled-forms shows Cr 3,118 paid on 22 January 2026, reference PRV-IR-VX-4471-208. It does not specify the tax year or confirm this was the 2025 balance.",
+   "id": "government-tune-1-14",
+   "proof": [
+    "Amount received = Cr 3,118 | Date paid = 22 January 2026 | Payment reference = PRV-IR-VX-4471-208",
+    "Taxpayer name | Tax reference number | Return type and year | Method of payment | Received by (officer or system)",
+    "It is not an assessment and does not confirm that a return has been accepted as correct."
+   ]
+  }
+ ]
+}

@@ -69,6 +69,40 @@ def test_settings_accept_only_known_values(app):
         app.choose("ctx", "999999")
 
 
+def test_the_library_type_changes_without_a_restart_of_the_language_model(app):
+    app.chat = chat = object()
+    app.choose("pack", "ttrpg")
+    assert app.state()["pack"] == app.pack.name == app.setting("pack", "generic") == "ttrpg" and app.chat is chat
+    app.choose("pack", "generic")
+    assert app.state()["pack"] == "generic"
+    with pytest.raises(ValueError):
+        app.choose("pack", "no such type")
+    app.chat = None
+
+
+def test_the_index_is_read_once_before_the_first_question(app, monkeypatch):
+    asked = []
+    monkeypatch.setattr(app, "find", lambda q, **k: asked.append(q))
+    app._read_index()
+    assert len(asked) == 1
+    monkeypatch.setattr(app, "find", lambda q, **k: 1 / 0)
+    app._read_index()  # it never stands in the way of the start
+
+
+def test_settings_name_the_card_and_the_speed_of_this_computer(app, monkeypatch):
+    import types
+
+    from pdfrag import engine
+    said = "Available devices:\n  CUDA0: T1000 (8192 MiB, 7000 MiB free)\n  BLAS: x (0 MiB, 0 MiB free)\n"
+    monkeypatch.setattr(engine.subprocess, "run", lambda *a, **k: types.SimpleNamespace(stdout=said))
+    assert engine.card_memory("llama-server") == 8192
+    assert app.state()["speed"] is None  # nothing is said before there are some answers
+    app.set("took", "[190, 4, 188, 193]")
+    assert app.state()["speed"] == 189
+    app.choose("ctx", "8192")  # the times were of another setting
+    assert app.state()["speed"] is None
+
+
 def test_plain_words():
     assert told({"text": 3}) == "3 pages added" and told({"ocr": 1}) == "1 page added (1 scanned)"
     assert told(None) == "already in the library" and "could not be read" in told({"failed": 1})
@@ -499,3 +533,224 @@ def test_a_question_after_a_switch_to_pictures_gets_the_answers_turn(swapping, m
     app._swap_check()
     assert app.mode == "pictures" and old.closed
     assert list(asked) == [False, 12288] and app.mode == "answers"
+
+
+def _wait_moved(app, timeout=30):
+    import time
+    end = time.time() + timeout
+    while app.moving and app.moving["what"] not in ("done", "failed") and time.time() < end:
+        time.sleep(0.05)
+    return app.moving
+
+
+def test_the_library_and_models_move_to_another_folder_and_back(tmp_path, monkeypatch):
+    """Keep the models and the library index on another drive. The copy is checked, the old folder is emptied, and the app goes on there."""
+    from pdfrag.app import POINTER, data_dir
+    base, other = tmp_path / "home", tmp_path / "drive" / "pdf"
+    monkeypatch.setenv("PDFRAG_HOME", str(base))
+    monkeypatch.delenv("PDFRAG_MODELS", raising=False)
+    monkeypatch.setenv("PDFRAG_LLAMA", str(tmp_path / "llama-server"))
+    app = App()
+    reopen, seen = App._reopen, []
+    monkeypatch.setattr(App, "_reopen", lambda self, *a: (seen.append(self.moving["what"]), reopen(self, *a)))
+    try:
+        (base / "models" / "m").mkdir(parents=True)
+        (base / "models" / "m" / "weights.gguf").write_bytes(b"w" * 5000)
+        (base / "files").mkdir()
+        dropped = base / "files" / "a.pdf"
+        dropped.write_bytes(b"%PDF-1.4 x")
+        with app.store.writing() as db:
+            db.execute("INSERT INTO docs(sha256, path, title, author, dated, status) VALUES ('s1', ?, 'A', '', '', 'done')", (str(dropped),))
+            db.execute("INSERT INTO docs(sha256, path, title, author, dated, status) VALUES ('s2', '/elsewhere/b.pdf', 'B', '', '', 'done')")
+        app.start()
+        with pytest.raises(ValueError):
+            app.move("relative/folder")
+        with pytest.raises(ValueError):
+            app.move(str(base / "models"))  # inside the library's folder
+        app.move(str(other))
+        m = _wait_moved(app)
+        assert m["what"] == "done", m
+        assert app.home == other and app.models == other / "models"
+        assert (other / "models" / "m" / "weights.gguf").read_bytes() == b"w" * 5000
+        assert sorted(p.name for p in base.iterdir()) == [POINTER]  # the old copy is gone, the pointer stays
+        assert data_dir() == other.resolve()
+        paths = dict(app.store.db.execute("SELECT title, path FROM docs"))
+        assert paths == {"A": str(other.resolve() / "files" / "a.pdf"), "B": "/elsewhere/b.pdf"}
+        assert any(l["good"] == "moved" for l in app.state()["log"])
+        assert app.state()["home"] == str(other.resolve())
+        app.move(str(base))  # and back where it started: no pointer any more
+        assert _wait_moved(app)["what"] == "done"
+        assert not (base / POINTER).exists() and not other.exists()
+        assert data_dir() == base and (base / "models" / "m" / "weights.gguf").exists()
+        assert dict(app.store.db.execute("SELECT title, path FROM docs"))["A"] == str(base.resolve() / "files" / "a.pdf")
+        assert seen == ["cleaning", "cleaning"]  # not said to be done before the library is open again
+    finally:
+        app.close()
+
+
+def test_a_move_that_does_not_fit_changes_nothing(app, tmp_path, monkeypatch):
+    import shutil
+    from collections import namedtuple
+    usage = namedtuple("usage", "total used free")
+    monkeypatch.setattr(shutil, "disk_usage", lambda p: usage(10, 10, 0))
+    with pytest.raises(ValueError, match="not enough room"):
+        app.move(str(tmp_path / "small"))
+    assert app.moving is None and not (tmp_path / "small").exists()
+
+
+def test_a_portable_copy_does_not_move(app, monkeypatch):
+    import pdfrag.app as A
+    monkeypatch.setattr(A, "portable", lambda exe=None: app.home)
+    with pytest.raises(ValueError, match="portable"):
+        app.move("/somewhere/else")
+
+
+def test_a_moved_library_on_a_drive_that_is_not_there_is_not_replaced(tmp_path, monkeypatch):
+    import json as j
+    import pdfrag.app as A
+    monkeypatch.setenv("PDFRAG_HOME", str(tmp_path / "home"))
+    (tmp_path / "home").mkdir()
+    (tmp_path / "home" / A.POINTER).write_text(j.dumps({"home": str(tmp_path / "gone")}))
+    monkeypatch.setattr(A, "LOST", [])
+    assert A.data_dir() == tmp_path / "home" and A.LOST == [str(tmp_path / "gone")]
+    assert not (tmp_path / "gone").exists()
+
+
+def test_a_move_that_fails_half_way_leaves_the_library_where_it_was(tmp_path, monkeypatch):
+    import shutil
+    from pdfrag.app import POINTER
+    base, other = tmp_path / "home", tmp_path / "drive"
+    monkeypatch.setenv("PDFRAG_HOME", str(base))
+    monkeypatch.delenv("PDFRAG_MODELS", raising=False)
+    monkeypatch.setenv("PDFRAG_LLAMA", str(tmp_path / "llama-server"))
+    app = App()
+    try:
+        (base / "models").mkdir()
+        for n in range(3):
+            (base / "models" / f"f{n}").write_bytes(b"x" * 100)
+        copied, real = [], shutil.copy2
+        def copy(src, dst):
+            if len(copied) == 2:
+                raise OSError(28, "No space left on device")
+            copied.append(dst)
+            return real(src, dst)
+        monkeypatch.setattr(shutil, "copy2", copy)
+        app.move(str(other))
+        m = _wait_moved(app)
+        assert m["what"] == "failed" and "stays in" in m["error"]
+        assert app.home == base and not (base / POINTER).exists()
+        assert sorted(p.name for p in (base / "models").iterdir()) == ["f0", "f1", "f2"]
+        assert not any(other.rglob("*")) if other.exists() else True
+        assert app.state()["docs"] == []  # the library works again
+    finally:
+        app.close()
+
+
+def test_mac_chooses_metal_only_levels_from_available_memory(swapping, monkeypatch):
+    """On a Mac, levels that offload the picture reader to the processor are never picked, and the free-up hint counts only levels that can start."""
+    from pdfrag import app as module
+    app, _ = swapping
+    monkeypatch.delenv("PDFRAG_LEVEL", raising=False)
+    # Tight enough to exclude small (8992 + 500 = 9492) and fit lean (8989 + 500 = 9489): must skip lean and pick q3 (7807 + 500 = 8307).
+    monkeypatch.setattr(module, "free_memory", lambda _: 12123 * 2**20)
+    monkeypatch.setattr(module, "mac_available", lambda: (module.MAC_KEEP_MIB + 9490) * 2**20)
+    app._start_chat()
+    assert app.level["name"] == "q3" and "--no-mmproj-offload" not in app.level["picture_args"]
+    # Tight enough to exclude q3 (8307) while q3lean (7800) would fit: must refuse to start on CPU and report free_up based on q3, not q3lean or q3swap.
+    app.chat, app.level = None, None
+    avail_mib = module.MAC_KEEP_MIB + 7900
+    monkeypatch.setattr(module, "mac_available", lambda: avail_mib * 2**20)
+    monkeypatch.setattr(app.stopping, "wait", lambda _: app.stopping.set() or True)
+    app._start_chat()
+    assert app.chat is None and app.problem == "answers"
+    assert app.trouble["need"] == (7807 + 500 + module.MAC_KEEP_MIB) * 2**20
+
+
+def test_mac_data_dir_uses_application_support(monkeypatch):
+    import pathlib
+    import sys
+    from pdfrag import app as module
+    monkeypatch.delenv("PDFRAG_HOME", raising=False)
+    monkeypatch.delattr(sys, "frozen", raising=False)
+    monkeypatch.setattr(sys, "platform", "darwin")
+    assert module.base_dir() == pathlib.Path.home() / "Library/Application Support/pdfrag"
+
+
+def test_ocr_doc_swaps_chat_off_tight_card_and_restarts(app, tmp_path, monkeypatch):
+    from pdfrag import app as module
+    doc = app.store.add_doc("sha-scan", tmp_path / "scan.pdf", "Scan")
+    app.store.add_page(doc, 1, "ocr", "", "", (612.0, 792.0), 0.0, True)
+    app.store.finish_doc(doc, 1)
+    (app.models / "glm-ocr").mkdir(parents=True)
+    app.server = tmp_path / "llama-server"
+
+    events = []
+    class FakeChatObj:
+        sees = True
+        def close(self):
+            events.append("chat-closed")
+
+    class FakeOcrCtx:
+        def __init__(self, server, folder, log=None):
+            events.append("ocr-started")
+        def __enter__(self): return self
+        def __exit__(self, *_): events.append("ocr-closed")
+
+    monkeypatch.setattr(module, "free_memory", lambda _: 1500 * 2**20)  # too tight to run beside chat
+    monkeypatch.setattr(module, "mac_available", lambda: None)
+    monkeypatch.setattr(module, "Ocr", FakeOcrCtx)
+    monkeypatch.setattr(module, "ocr_scans", lambda store, ocr, d, prog, stop=None: (events.append("ocr-ran"), store.finish(d, "ocr", 1, "{}")))
+    monkeypatch.setattr(app, "try_again", lambda: events.append("chat-restarted"))
+
+    app.chat = FakeChatObj()
+    # Swaps chat off card, runs OCR, closes OCR, restarts chat, returns False so enrich waits for chat to return
+    assert app._ocr_doc(doc, "Scan") is False
+    assert events == ["chat-closed", "ocr-started", "ocr-ran", "ocr-closed", "chat-restarted"]
+    assert app.chat is None
+    # Once work('ocr') is complete, _ocr_doc is a no-op and returns True
+    assert app._ocr_doc(doc, "Scan") is True
+
+    # With PDFRAG_LEVEL set (simulating a 10 GB card on a 24 GB card), _ocr_doc still swaps chat off even with abundant free VRAM
+    doc2 = app.store.add_doc("sha-scan-2", tmp_path / "scan2.pdf", "Scan2")
+    app.store.add_page(doc2, 1, "ocr", "", "", (612.0, 792.0), 0.0, True)
+    app.store.finish_doc(doc2, 1)
+    events.clear()
+    monkeypatch.setenv("PDFRAG_LEVEL", "light")
+    monkeypatch.setattr(module, "free_memory", lambda _: 14000 * 2**20)
+    app.chat = FakeChatObj()
+    assert app._ocr_doc(doc2, "Scan2") is False
+    assert events == ["chat-closed", "ocr-started", "ocr-ran", "ocr-closed", "chat-restarted"]
+
+
+def test_first_run_download_size_and_notices_include_ocr_model(app, tmp_path, monkeypatch):
+    import sys
+    from collections import namedtuple
+    from pdfrag import app as module
+
+    want = module.manifest()
+    ocr = app.model("ocr")
+    assert ocr in app.needed() and ocr in app.fetched()
+    assert want[ocr]["revision"] and want[ocr]["license"].lower() == "mit"
+    assert all(len(f["sha256"]) == 64 and f["size"] > 0 for f in want[ocr]["files"])
+
+    app.problem = "models"
+    monkeypatch.setattr(sys, "platform", "win32")
+    win_size = app.state()["size"]
+    assert f"{win_size / 1e9:.1f} GB" == "9.5 GB"
+
+    monkeypatch.setattr(sys, "platform", "darwin")
+    monkeypatch.setattr(module.psutil, "virtual_memory", lambda: namedtuple("vm", "total")(16 * 2**30))
+    mac16_size = app.state()["size"]
+    assert f"{mac16_size / 1e9:.1f} GB" == "15.3 GB"
+
+    # Third-party notices generator includes the OCR model's MIT license
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("notices", module.pathlib.Path(module.__file__).parents[2] / "packaging/notices.py")
+    notices = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(notices)
+    out = tmp_path / "NOTICES.txt"
+    llama_dir = tmp_path / "llama"
+    llama_dir.mkdir()
+    notices.write(out, [], llama_dir, module.pathlib.Path(module.__file__).with_name("models.json"), list(want))
+    text = out.read_text(encoding="utf-8")
+    assert f"- {ocr}: mit," in text

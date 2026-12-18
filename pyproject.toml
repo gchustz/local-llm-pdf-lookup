@@ -1,17 +1,15 @@
 [project]
 name = "pdfrag"
-version = "0.1.0b0"  # 0.1.0-beta
+version = "0.2.0b0"  # 0.2.0-beta
 description = "Local, private search and question answering over a personal PDF library"
 requires-python = ">=3.12,<3.15"
 dependencies = [
     "numpy>=2.5.5",
-    "onnxruntime>=1.32.0",
     "pikepdf>=10.18.4",
     "pillow>=13.0.0",
     "psutil>=7.2.2",
     "pypdfium2>=5.15.2",
     "pywebview>=6.2.1",
-    "rapidocr>=3.10.1",
 ]
 
 [build-system]

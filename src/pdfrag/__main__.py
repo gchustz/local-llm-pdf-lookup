@@ -68,12 +68,22 @@ def main():
                 webbrowser.open(server.url)
             server.serve_forever()
         else:
-            import webview
-            threading.Thread(target=server.serve_forever, daemon=True).start()
-            server.desktop = Desktop()
-            server.desktop.window = webview.create_window("PDF Library", server.url, width=1280, height=860, min_size=(420, 480))
-            from .app import portable
-            webview.start(storage_path=str(app.home / "window") if portable() else None)  # a portable copy keeps the window's own data beside it too
+            import os
+            try:
+                import webview
+                threading.Thread(target=server.serve_forever, daemon=True).start()
+                server.desktop = Desktop()
+                server.desktop.window = webview.create_window("PDF Library", server.url, width=1280, height=860, min_size=(420, 480))
+                from .app import portable
+                webview.start(storage_path=str(app.home / "window") if portable() else None)  # a portable copy keeps the window's own data beside it too
+            except Exception:
+                if not sys.platform.startswith("linux"):
+                    raise
+                server.desktop = None
+                print(server.url, flush=True)
+                if os.environ.get("DISPLAY") or os.environ.get("WAYLAND_DISPLAY"):
+                    webbrowser.open(server.url)
+                threading.Event().wait()
     except KeyboardInterrupt:
         pass
     finally:

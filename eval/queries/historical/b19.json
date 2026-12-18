@@ -1,0 +1,64 @@
+{
+ "queries": [
+  {
+   "query": "who did the council hire to survey the town and how much",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "minutes-survey-commission"
+   ],
+   "answer": "The council minutes of 8 December 1924 name Ezra M. Lindqvist, C.E., at $375. The 1926 survey certificate also names Ezra M. Lindqvist, although the Sentinel's 18 September 1925 hearing notice names O. H. Lindqvist.",
+   "id": "historical-tune-1-02",
+   "proof": [
+    "that Ezra M. Lindqvist, C.E., be engaged to make a full survey and plat of the Town, for a fee of Three Hundred Seventy-five Dollars ($375.00)",
+    "a public hearing upon Mr. O. H. Lindqvist's completed town survey and the schedule of proposed new street names",
+    "I, Ezra M. Lindqvist, Civil Engineer, do hereby certify that the accompanying plat and the schedules annexed to it were prepared by me"
+   ]
+  },
+  {
+   "query": "bench mark 1 location elevation",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "survey-benchmark"
+   ],
+   "answer": "Bench Mark No. 1 is a chiselled cross on the mill's stone door sill. Its elevation is 412.7 feet above datum.",
+   "id": "historical-tune-1-04"
+  },
+  {
+   "query": "tanners bottom renamed to what in the survey",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "survey-rename-riverside"
+   ],
+   "answer": "The 1926 survey renamed Tanner's Bottom as Riverside Ward.",
+   "id": "historical-tune-1-05"
+  },
+  {
+   "query": "which paper had the notice for the hearing on new street names",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "newspaper-hearing-notice"
+   ],
+   "answer": "The Corriwen Falls Weekly Sentinel carried it. The hearing on the survey and the new street names was set for Friday 2 October 1925 at the Grange Hall.",
+   "id": "historical-tune-1-11"
+  },
+  {
+   "query": "which doc lists who owned lot 17 on elm st",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "survey-lot-17"
+   ],
+   "answer": "The 1926 Survey and Plat has it in its schedule of lots and owners. Lot 17 on Elm Street covers 1.84 acres and is owned by H. Vandermeulen.",
+   "id": "historical-tune-1-14"
+  }
+ ]
+}

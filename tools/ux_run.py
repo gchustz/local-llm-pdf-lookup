@@ -8,9 +8,17 @@ import glob
 import json
 import os
 import pathlib
+import re
 import time
 
 from playwright.sync_api import expect, sync_playwright
+
+
+LISTEN = """() => { window.heard = []; const live = '[role=status], [role=alert], [aria-live]:not([aria-live=off])';
+  const start = () => new MutationObserver(list => { for (const m of list) { const e = (m.target.nodeType === 1 ? m.target : m.target.parentElement)?.closest(live);
+      const text = e && !e.closest('[hidden]') && e.innerText.replace(/\\s+/g, ' ').trim(); if (text && window.heard.at(-1) !== text) window.heard.push(text); } })
+    .observe(document.body, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['hidden'] });
+  document.body ? start() : addEventListener('DOMContentLoaded', start); }"""  # what the page announces by itself
 
 
 class Task:
@@ -54,6 +62,56 @@ class Task:
             self.log["keys"] += 1
         self.page.wait_for_timeout(wait)
         self.step(what, shot)
+
+    def focus(self):
+        """What a screen reader says about the element that has the focus: name, role, state and description, from the browser's accessibility tree."""
+        cdp = self.page.context.new_cdp_session(self.page)
+        try:
+            at = cdp.send("Runtime.evaluate", {"expression": "document.activeElement"})["result"]["objectId"]
+            node = cdp.send("Accessibility.getPartialAXTree", {"objectId": at, "fetchRelatives": False})["nodes"][0]
+        finally:
+            cdp.detach()
+        said = [node.get(k, {}).get("value", "") for k in ("name", "role", "description")]
+        said[2:2] = [f"{p['name']}: {p['value'].get('value')}" for p in node.get("properties", []) if p["name"] in ("checked", "expanded", "pressed", "selected")]
+        return ", ".join(str(x)[:260] for x in said if x)
+
+    def heard(self):
+        """What the page announced by itself since the last call."""
+        return self.page.evaluate("() => (window.heard || []).splice(0)")
+
+    def caption(self, text):
+        """A line of the recorder, not of the app, at the lower edge of the picture and the video."""
+        self.page.evaluate("""t => { let e = document.getElementById('recorder'); if (!t) return void e?.remove();
+            if (!e) { e = document.createElement('div'); e.id = 'recorder'; e.ariaHidden = 'true'; document.body.append(e);
+              Object.assign(e.style, { position: 'fixed', left: '0', right: '0', bottom: '0', zIndex: 99, background: '#000', color: '#fff', font: '14px/1.4 sans-serif', padding: '5px 12px', pointerEvents: 'none', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }); }
+            e.textContent = t; }""", text)
+
+    def press(self, keys, what, shot=None, wait=300):
+        """Keys, with a caption that shows them and what a screen reader says then."""
+        self.heard()
+        for k in keys.split(" "):
+            self.page.keyboard.press(k)
+            self.log["keys"] += 1
+        self.page.wait_for_timeout(wait)
+        said, news = self.focus(), self.heard()
+        self.caption(f"Recorder: key {keys}. Screen reader: {said}")
+        self.page.wait_for_timeout(500)
+        self.step(f"{what}. Key: {keys}. The focus is on: {said}" + (f". Announced: {' / '.join(news)[:300]}" if news else ""), shot)
+        self.caption("")
+
+    def tab_to(self, css, what, shot=None, most=40):
+        for n in range(1, most + 1):
+            self.page.keyboard.press("Tab")
+            self.log["keys"] += 1
+            if self.page.evaluate("css => document.activeElement.matches(css)", css):
+                break
+        else:
+            raise AssertionError(f"{css} is not within {most} Tabs")
+        said = self.focus()
+        self.caption(f"Recorder: key Tab, {n} times. Screen reader: {said}")
+        self.page.wait_for_timeout(500)
+        self.step(f"{what}. Key: Tab, {n} times. The focus is on: {said}", shot)
+        self.caption("")
 
     def ask(self, q, shot="answer", enter=True, wait=True, writing=False):
         """Type a question and wait for the answer; notes when the results, the first words and the whole answer came."""
@@ -153,7 +211,7 @@ def student(t, a):
     t.until("() => /already in the library/.test(document.getElementById('notice').textContent)", 60)
     t.step("Added the same file once more by mistake", "same-again")
     t.click("#as-covers", "Switched to covers", "covers", 2500)
-    t.click(t.page.locator("#covers .cover").first, "Opened a document by its cover", "opened", 1500)
+    t.click(t.page.locator("#covers .cover:not([disabled])").first, "Opened a document by its cover", "opened", 1500)
     t.click("#close", "Closed it again, back in the library", "back", 500)
     t.click("#as-list", "Switched to the list")
     row = t.page.locator("#docs tr", has_text="reading list")
@@ -175,8 +233,14 @@ def student(t, a):
 def screen_reader(t, _):
     """What a screen reader says, taken from the browser's accessibility tree."""
     t.step("The question page as a screen reader reads it:\n" + t.page.locator("body").aria_snapshot()[:1800])
+    t.heard()
     t.ask("hsr-22 oil change interval")
+    t.step("Announced by itself while the answer was written: " + " / ".join(t.heard())[:700])
     t.step("The page with an answer:\n" + t.page.locator("main#ask").aria_snapshot()[:2600])
+    t.tab_to("#turns .cite", "Moved to the first source of the answer", "source")
+    t.press("Enter", "Opened the source", "source-page", 1500)
+    t.press("Escape", "Went back to the answer", "back", 500)
+    t.tab_to("#results .hit", "Moved on to the first matching page", "matching-page")
     t.click("#tab-library", "Opened the library")
     t.step("The library:\n" + t.page.locator("main#library").aria_snapshot()[:2200])
 
@@ -188,15 +252,10 @@ def keyboard(t, _):
     expect(t.page.locator("#turns .answer").last).not_to_be_empty(timeout=90000)
     expect(t.page.locator("#stop")).to_be_hidden(timeout=90000)
     t.step("Answer complete", "answer")
-    for _ in range(30):
-        t.page.keyboard.press("Tab")
-        t.log["keys"] += 1
-        if t.page.evaluate("document.activeElement.className") == "cite":
-            break
-    t.step("Moved to the first source with Tab", "source-focused")
-    t.key("Enter", "Opened it with Enter", "opened", 1500)
-    t.key("ArrowRight", "Turned the page with the right arrow key", "turned", 1200)
-    t.key("Escape", "Closed the page with Escape", "closed")
+    t.tab_to("#turns .cite", "Moved to the first source", "source-focused")
+    t.press("Enter", "Opened it", "opened", 1500)
+    t.press("ArrowRight", "Turned the page", "turned", 1200)
+    t.press("Escape", "Closed the page", "closed")
 
 
 def model_ready(page, most=300):
@@ -214,6 +273,8 @@ def settings(t, _):
     t.page.wait_for_timeout(300)
     t.step("Read about privacy and the help", "help")
     t.page.mouse.wheel(0, -900)
+    t.click("input[name=pack][value=ttrpg]", "Chose the library type for game books", "library-type")
+    t.click("input[name=pack][value=generic]", "Set it back to any documents")
     t.click("input[name=answers][value='0']", "Turned answers off", "answers-off", 1500)
     t.click("#tab-ask", "Went to asking")
     t.ask("security deposit", "search-only", wait=False)
@@ -221,6 +282,7 @@ def settings(t, _):
     t.click("input[name=answers][value='1']", "Turned answers on again", "answers-on", 1500)
     t.page.wait_for_timeout(3000)  # the switch takes effect in the background
     model_ready(t.page)  # the next task asks
+    t.page.wait_for_function("() => document.querySelector('#set-state').textContent.includes('is running')", timeout=20000)  # the window looks every 2 s
     t.step("The language model is running again", "answers-ready")
 
 
@@ -252,19 +314,71 @@ def desktop(t, a):
     p.wait_for_timeout(2500)
     t.step("The download is done and the app asks for documents", "welcome")
     t.click("#welcome-folder", "Chose to add a folder: the system's folder dialog opens", None, 8000)
-    expect(p.locator("#docs tr", has_text="Searchable").first).to_be_visible(timeout=600000)
+    expect(p.locator("#docs tr", has_text="Ready").first).to_be_visible(timeout=600000)
     t.step("The first documents can be searched while the others are still being indexed", "first-ready")
-    expect(p.locator("#docs tr", has_text="Searchable")).to_have_count(p.locator("#docs tr").count(), timeout=1800000)
+    expect(p.locator("#docs tr", has_text="Ready")).to_have_count(p.locator("#docs tr").count(), timeout=1800000)
     t.step("All documents are indexed", "indexed")
     t.click("#tab-ask", "Went to asking")
     item = t.ask("how much notice before the landlord comes in", "answer")
     t.click(item.locator(".cite, ul.sources button.link").first, "Opened the first source of the answer", "page", 1500)
     t.click("#close", "Went back to the answer", "back", 400)
-    item = t.ask("what does the lease say about pets and is there a deposit for them", "second")
-    t.click(item.locator(".cite").last, "Opened the last source of the answer", "page2", 1500)
-    t.click("#close", "Went back to the answer", "back2", 400)
+    item = t.ask("what does the lease say about pets and is there a deposit for them", "second")  # the leases have no pet clause
+    near = item.locator(".cite, ul.sources button.link")  # a right "not in your documents" has no marker, maybe closest pages (install-1: the driver waited on a marker)
+    if near.count():
+        t.click(near.last, "Opened the last source or closest page of the answer", "page2", 1500)
+        t.click("#close", "Went back to the answer", "back2", 400)
+    else:
+        t.step("The answer says the documents don't cover this and lists no page to open")
     t.click("#tab-settings", "Opened settings and help", "settings", 800)
     t.click("#tab-library", "Opened the library", "library", 800)
+
+
+def desktop_ttrpg(t, a):
+    """The beta as a game master installs it: the models, the library type, a folder of game books, three questions, each checked on its page.
+    In a browser (rehearsal) the folder is typed, because there is no system dialog."""
+    p = t.page
+    if p.locator("#setup").is_visible():
+        t.click("#setup-go", "Started the download of the models", "downloading", 5000)
+        expect(p.locator("#setup")).to_be_hidden(timeout=3600000)
+        p.wait_for_timeout(2500)
+    t.step("The app is ready and asks for documents", "welcome")
+    t.click("#tab-settings", "Opened settings and help", "settings", 800)
+    if "TTRPG sourcebooks" not in p.locator("label", has=p.locator("input[name=pack][value=ttrpg]")).inner_text():
+        raise AssertionError("Library type does not offer TTRPG sourcebooks")
+    t.click("input[name=pack][value=ttrpg]", "Chose the library type TTRPG sourcebooks, before adding any book", "library-type", 1200)
+    if not p.evaluate("async () => (await (await fetch('api/state')).json()).pack === 'ttrpg'"):
+        raise AssertionError("the library type did not change")
+    t.click("#tab-ask", "Went back")
+    t.click("#welcome-folder", "Chose to add a folder", None, 1500)
+    if p.locator("#path-form").is_visible():
+        p.fill("#path", str(a.corpus / "ttrpg"))
+        t.click("#path-form button", "Typed the folder and added it")
+    expect(p.locator("#docs tr", has_text="Ready").first).to_be_visible(timeout=600000)
+    t.step("The first book can be searched while the others are still being added", "first-ready")
+    t.until("async () => { const s = await (await fetch('api/state')).json(); return s.docs.length >= 8 && !s.waiting.length && s.docs.every(d => d.status !== 'working'); }", 1800)
+    bad = p.evaluate("async () => (await (await fetch('api/state')).json()).docs.filter(d => d.status !== 'done').map(d => d.file + ': ' + d.note)")
+    p.wait_for_timeout(2500)
+    t.step("All books are added" + (f"; not readable: {bad}" if bad else ""), "added")
+    if bad:
+        raise AssertionError(f"could not be read: {bad}")
+    t.click("#tab-ask", "Went to asking")
+    wrong = []  # the beta must answer a stat block, a random table and a spell, each with a source (a release requirement, 2026-12-18); the facts are those of the synthetic books
+    for name, q, facts in (("stat-block", "fen king husk cr ac hp + the drowning grab dc", (r"\b8\b", r"\b16\b", r"\b136\b", r"DC\W*(?:of |is )?16")),
+                           ("random-table", "coastal crypt d20 encounter table, what shows up on a 17 or 18", (r"1d4", r"brine wight")),
+                           ("spell", "mirecall spell casting range and how long the mud lasts", (r"\b120\b", r"\b1 minute|one minute"))):
+        item = t.ask(q, name)
+        said = item.locator(".answer").inner_text()
+        missing = [f for f in facts if not re.search(f, said, re.I)]
+        if missing or not item.locator(".answer .cite").count():
+            wrong.append(f"{name}: " + (f"not in the answer: {missing}" if missing else "no source marker"))
+            t.step(f"CHECK FAILED, {wrong[-1]}")
+            if not item.locator(".cite").count():
+                continue
+        t.click(item.locator(".cite").first, "Opened the first source of the answer", f"{name}-page", 1500)
+        t.step(f"The page view shows: {p.locator('#viewer-title').inner_text()}, {p.locator('#viewer-page').inner_text()}, {p.locator('#marks > div').count()} marks")
+        t.click("#close", "Went back to the answer", f"{name}-back", 400)
+    if wrong:
+        raise AssertionError("; ".join(wrong))
 
 
 def first_run(t, a):
@@ -290,7 +404,7 @@ def first_run(t, a):
     p.fill("#path", str(a.corpus / "legal"))
     t.step("Typed the folder (in the desktop window this is a file dialog)")
     t.click("#path-form button", "Added it", "indexing", 5000)
-    expect(p.locator("#docs tr", has_text="Searchable").first).to_be_visible(timeout=180000)
+    expect(p.locator("#docs tr", has_text="Ready").first).to_be_visible(timeout=180000)
     t.step("The first documents can be searched while the others are still being indexed", "first-ready")
     t.click("#tab-ask", "Went to asking", "ask-page")
     t.ask("parking bays for visitors", "search", wait=False)
@@ -302,8 +416,13 @@ def first_run(t, a):
 def follows(**questions):
     """Somebody who checks each answer on the page that it comes from and goes back to it."""
     def run(t, _):
-        for name, q in questions.items():
+        for k, (name, q) in enumerate(questions.items()):
             item = t.ask(q, name)
+            if k:  # the same once more without the mouse: the panel could not judge keys, screen reader and the way back from clicks (ux-5: Astra, 14 tasks)
+                t.tab_to("#turns .cite, #turns ul.sources button", "Moved to the first source of the answer", f"{name}-focus")
+                t.press("Enter", "Opened it", f"{name}-page", 1500)
+                t.press("Escape", "Went back to the answer", f"{name}-back", 500)
+                continue
             t.click(item.locator(".cite, ul.sources button.link").first, "Opened the first source of the answer", f"{name}-page", 1500)
             t.click("#close", "Went back to the answer", f"{name}-back", 400)
     return run
@@ -313,6 +432,7 @@ TASKS = {
     "first-run": (first_run, "Someone who has just installed the app", "Download the models in spite of a bad connection, add a folder, find something", {}),
     "big-library": (big_library, "Someone with a large library", "Find their way in some 300 documents and get an answer as fast as in a small one", {}),
     "desktop": (desktop, "Someone who has just installed the program on Windows", "Download the models, add a folder, ask, check the page", {}),
+    "desktop-ttrpg": (desktop_ttrpg, "A game master who has just installed the beta on Windows", "Download the models, set the library type, add the game books, ask three questions and check each on its page", {}),
     "technician": (technician, "A workshop technician with a truck on the lift", "Find the torque for a bolt, check it on the page, get the part number", {}),
     "tenant": (tenant, "A tenant who types fast and makes mistakes", "Find what the lease says about the landlord's visits; ask something the papers don't answer", {}),
     "researcher": (researcher, "A researcher who compares papers", "Keep unread papers out of an answer, then compare two studies", {}),
@@ -369,7 +489,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("url")
     p.add_argument("out", type=pathlib.Path)
-    p.add_argument("--only", default=",".join(t for t in TASKS if t not in ("first-run", "big-library", "desktop")))
+    p.add_argument("--only", default=",".join(t for t in TASKS if t not in ("first-run", "big-library", "desktop", "desktop-ttrpg")))
     p.add_argument("--cdp", help="drive the window of an installed program through this debugging address instead of a fresh browser (the video is the desktop's)")
     p.add_argument("--education", action="store_true", help="the library also holds the education documents")
     p.add_argument("--site", type=int, help="port of the stand-in download site, for first-run")
@@ -403,11 +523,12 @@ def main():
                 opts |= {"record_video_dir": str(a.out / "video" / name), "record_video_size": opts["viewport"]}
             ctx = b.new_context(**opts)
             ctx.grant_permissions(["clipboard-read", "clipboard-write"])
+            ctx.add_init_script(f"({LISTEN})()")
             page = ctx.new_page()
             page.on("console", lambda m, n=name: trouble.append(f"{n}: {m.type} {m.text[:200]}") if m.type == "error" else None)
             page.on("pageerror", lambda e, n=name: trouble.append(f"{n}: {str(e)[:300]}"))
             page.goto(a.url)
-            if name not in ("first-run", "desktop"):  # each task starts with the language model running and loaded (ux-2: cook asked while it restarted)
+            if name not in ("first-run", "desktop", "desktop-ttrpg"):  # each task starts with the language model running and loaded (ux-2: cook asked while it restarted)
                 model_ready(page)
             if name == "student":  # the file that the student drops is not in the library yet, also after an earlier recording
                 page.evaluate(r"""async () => { const s = await (await fetch('api/state')).json(), ids = s.docs.filter(d => /^reading list(?: \(\d+\))?\.pdf$/.test(d.file)).map(d => d.id);

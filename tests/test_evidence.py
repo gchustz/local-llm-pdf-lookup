@@ -49,6 +49,9 @@ class Pages:
             self.pages.append((doc, page))
         return self.pages.index((doc, page)) + 1
 
+    def part(self, n, text, starts):
+        pass
+
     def name(self, n):
         return f"Lease, page {self.pages[n - 1][1]}"
 
@@ -269,3 +272,23 @@ def test_a_document_named_like_its_file_gets_the_title_of_its_card(tmp_path):
         s.finish_doc(doc, 1)
         enrich.card(s, Vectors(), Cards(), doc)
         assert s.db.execute("SELECT title FROM docs WHERE id = ?", (doc,)).fetchone()[0] == want
+
+
+def test_a_sentence_that_a_page_break_cuts_is_completed(tmp_path):
+    """g26 education-01: the prompt ended "chart datum, which is taken as Lowest", and so did the answer."""
+    from pdfrag import answer
+    from pdfrag.store import Store
+    s = Store(tmp_path / "library.db")
+    doc = s.add_doc("t", tmp_path / "tides.pdf", "Tides")
+    pages = ["# Preface\n\nWelcome. Every height is measured from chart datum, which is taken as Lowest",
+             "Astronomical Tide (LAT), the lowest level. Other things follow.\n\nThe sea is wide.", "Nothing is cut here.\n\nName of the ward and the bed", "Escalation: call the registrar."]
+    for n, text in enumerate(pages, 1):
+        s.add_page(doc, n, "text", text, "", (600, 800), 1.0, False)
+    s.finish_doc(doc, 4, "done", "")
+    sources = answer.Sources(s)
+    a, b, c = (sources.number(doc, n) for n in (1, 2, 3))
+    out = evidence.pack(sources, [(a, "measured from chart datum", "quote"), (b, "the lowest level", "quote"), (c, "Name of the ward and the bed", "quote")], "chart datum")
+    assert "taken as Lowest Astronomical Tide (LAT), the lowest level. (the end of this sentence is on page 2)" in out
+    assert "(from the foot of page 1: Every height is measured from chart datum, which is taken as Lowest) Astronomical Tide" in out
+    assert "Escalation" not in out
+    assert "page 2" not in evidence.pack(sources, [(b, "The sea is wide.", "quote")], "sea").split("\n", 1)[1]

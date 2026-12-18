@@ -1,0 +1,43 @@
+{
+ "queries": [
+  {
+   "query": "june 2024 statement closing bal",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "bank-june-summary"
+   ],
+   "answer": "June 2024 closed at £99,795.55. It opened at £97,310.40, with £61,402.50 in and £58,917.35 out.",
+   "id": "finance-tune-1-09"
+  },
+  {
+   "query": "which report has corvanes depreciation policy",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "rival-depreciation-policy"
+   ],
+   "answer": "The Corvane Timber Supplies Annual Report 2025 has it. Depreciation is straight-line: buildings over 40 years and fleet vehicles over 5 years.",
+   "id": "finance-tune-1-13"
+  },
+  {
+   "query": "where do i find our bank sort code / acct no",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "bank-account-number"
+   ],
+   "answer": "See the account details on the 2024 Wexmoor statements. January–March show 40-17-62, account ending 4471. April–June show 48-16-32, account 31608547. July–September show 23-84-16, account 60441827. October–December show 40-76-31, account 31680427.",
+   "id": "finance-tune-1-14",
+   "proof": [
+    "Wexmoor Business Current Account ending 4471     Sort code 40-17-62",
+    "Sort code: 48-16-32 | Account number: 31608547 | Statement number: 040 | Statement date: 30 April 2024",
+    "Sort code: 23-84-16 | Account number: 60441827 | Statement number: 043 | Statement date: 31 July 2024",
+    "Sort code: 40-76-31 | Account number: 31680427 | Statement number: 024 | Statement date: 31 December 2024"
+   ]
+  }
+ ]
+}

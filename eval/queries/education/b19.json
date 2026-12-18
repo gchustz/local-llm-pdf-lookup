@@ -1,0 +1,57 @@
+{
+ "queries": [
+  {
+   "query": "which pdf has the formula sheet with c = sqrt gh at the end",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "sl-formula-sheet",
+    "sl-constants-g"
+   ],
+   "answer": "The OCN 1140 lecture slides. Their last two slides are a data sheet with the formulas c = √(gh), L = gT²/2π and c = L/T, plus constants such as g = 9.81 m/s².",
+   "id": "education-tune-1-11"
+  },
+  {
+   "query": "form factor question with K1 0.30 O1 0.20 worked answer",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "ex-2023-q3-form-factor-answer"
+   ],
+   "answer": "It's in the past papers compilation, in the marking scheme for 2023 Q3. F = (0.30+0.20)/(0.90+0.30) = 0.50/1.20 ≈ 0.42, so the tide is mixed, mainly semidiurnal.",
+   "id": "education-tune-1-13"
+  },
+  {
+   "query": "tsunami speed worked example lecture",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [],
+   "answer": "The Weeks 5–6 tsunami slide gives c = √(gh). Textbook §3.4 gives roughly 700 km/h across the deep Pacific and √(9.8 × 10) ≈ 9.9 m/s in 10 m of water. The 2024 Q3(a) marking scheme works out 22.1 m/s at 50 m depth.",
+   "id": "education-tune-1-27",
+   "proof": [
+    "Ocean is shallow compared with this wavelength, so use c = √(gh)",
+    "Across the deep Pacific it races at roughly 700 km/h—comparable to a commercial jet airliner—while standing barely half a metre high at the surface, passing almost unnoticed beneath ships at sea.",
+    "As it reaches a continental shelf and enters water 10 m deep, its speed plunges to √(9.8 × 10) ≈ 9.9 m/s (about 36 km/h).",
+    "for a shelf depth d = 50 m and tsunami wavelength L ~ 100–200 km, d/L ≤ 5 × 10⁻⁴ ≪ 0.05) [1]. Phase speed: c = √(gd) = √(9.81 × 50) = √490.5 ≈ 22.1 m/s"
+   ]
+  },
+  {
+   "query": "storm surge definition and causes",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [],
+   "answer": "The Weeks 5–6 slides describe storm surge as water piled up by wind and low atmospheric pressure. Textbook §2.5 says falling pressure raises sea level, while onshore or offshore winds can raise or lower it by more than a metre over a shallow shelf.",
+   "id": "education-tune-1-28",
+   "proof": [
+    "Storm surge: wind and low pressure pile water up",
+    "Storm surge, tsunami, seiche, the wake of a ferry. All move water. None is a tide.",
+    "a drop of 10 hPa in atmospheric pressure raises sea level by roughly 0.10 m through the inverse barometer effect",
+    "strong onshore or offshore winds over a shallow shelf can add or subtract more than a metre of storm surge."
+   ]
+  }
+ ]
+}

@@ -15,8 +15,25 @@ STOP = set("a an and are can did do does for from had has have how i in is it me
            "was what when where which who why with you your w".split())
 
 
+CLITIC = re.compile(r"(?<=[^\W_])['\u2019](?:s|t|d|ll|re|ve|m)\b", re.I)  # "where's" was the terms "where" and "s"
+STOP |= {"don", "doesn", "didn", "isn", "aren", "wasn", "weren", "won", "can't"}
+
+
 def terms(q):
-    return [t for t in re.findall(r"[^\W_]+(?:[-./][^\W_]+)*", q) if t.casefold() not in STOP]
+    return [t for t in re.findall(r"[^\W_]+(?:[-./][^\W_]+)*", CLITIC.sub("", q)) if t.casefold() not in STOP]
+
+
+ENDING = 1  # 1: a word's ending is taken off before the prefix match, so that "assays" finds "assayed", "printed" "PRINTERS'" (g23 offline:
+#  the passages that held the answer rose from rank 34 to 8, 4 to 1 and 26 to 0 in the words list)
+
+
+def stem(t):
+    """The word without a plural, -ed, -ing or -ers ending, when at least four letters stay."""
+    low = t.casefold()
+    for end in ("ies", "ing", "ers", "ed", "es", "s"):
+        if low.endswith(end) and len(low) - len(end) >= 4 and not low.endswith("ss"):
+            return t[:-len(end)]
+    return t
 
 
 UNIT = re.compile(r"(\d+(?:\.\d+)?)([a-z]{1,3})", re.I)  # 24h, 5mg, 10ml: a table may write them apart (24 h), which is two words to the index (ux-3 nurse)
@@ -29,7 +46,9 @@ def _match(t, quoted):
     m = UNIT.fullmatch(t)
     if m:
         return f'({quoted(t)} OR ({quoted(m[1])} {quoted(m[2])}))'
-    return quoted(t) + ("*" if len(t) > 3 and t.isalpha() else "")
+    if len(t) > 3 and t.isalpha():
+        return quoted(stem(t) if ENDING else t) + "*"
+    return quoted(t)
 
 
 def _fts(store, table, query, docs):

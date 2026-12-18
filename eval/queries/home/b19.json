@@ -1,0 +1,28 @@
+{
+ "queries": [
+  {
+   "query": "joans frost date when can tomatoes go out",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "garden-last-frost"
+   ],
+   "answer": "Joan works to a last frost date of 10 May. She plants nothing tender outside before that date.",
+   "id": "home-tune-1-04"
+  },
+  {
+   "query": "matching hat how many to cast on",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [],
+   "answer": "Fernhollow leaflet FH-214, Matching Hat, gives 64 stitches for S/M and 72 stitches for L/XL.",
+   "id": "home-tune-1-30",
+   "proof": [
+    "Adult sizes S/M (L/XL), worked in the rnd from brim to crown on 40 cm circular needles, changing to dpns when sts no longer fit.",
+    "Brim: With 5.5 mm (US 9) 40 cm circular needle and MC, CO 64 (72) sts using a stretchy long-tail CO."
+   ]
+  }
+ ]
+}

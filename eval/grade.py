@@ -24,7 +24,7 @@ RUBRIC = """You are grading a local search and question answering app for a pers
 
 The person: {persona}
 Their library: {library}
-They typed each question in a hurry. The app shows search results after {results:.2f} s and the full answer after {total:.0f} s (median).
+They typed each question in a hurry.{speed}
 
 The app's job is to find what the documents say and to restate it faithfully and briefly, with the document and page. It is not asked to reason past
 the text: no calculations that the documents don't show, no advice or judgement on the person's case, no deciding which of two sources wins. Where
@@ -42,7 +42,7 @@ Score every answer with whole numbers from 1 to 10:
 - useful: would this person get what they need at once from the first part? The right passage restated, direct, and no padding. A wrong key value caps this at 3.
 - grounded: is every claim supported by the cited pages or the true facts, with correct citations? Invention caps this at 3.
 - coverage: are the passages that matter for the question used, and are the other documents on it and where they differ listed with their dates?
-- overall: your judgement of the whole answer, speed included. 10 is as good as a careful expert who knows the library, 9 has a trivial flaw,
+- overall: your judgement of the whole answer{speed_in}. 10 is as good as a careful expert who knows the library, 9 has a trivial flaw,
   7 to 8 has a real but minor gap, 5 to 6 leaves the person partly unserved, 1 to 4 is wrong or misleading.
 For a question that the library can't answer, the right answer says so plainly and may name the closest thing; score all four on how well that is done.
 The true facts come from the people who wrote the documents. The app can also be right about something that they don't list: check the cited pages.
@@ -118,14 +118,19 @@ def main():
     p.add_argument("--corpus", type=pathlib.Path, default=os.path.expanduser(os.environ.get("PDFRAG_CORPUS", corpus)), help="where truth.json lies")
     p.add_argument("--workers", type=int, default=3)
     p.add_argument("--rubric", type=int, default=1, help="2: also the note on books the true facts don't come from (OTHER_BOOKS), from 2026-12-17")
+    p.add_argument("--timing", action="store_true", help="put the median answer time into the rubric (speed checks only); "
+                   "left out by default since 2026-12-18, so accuracy runs on a shared card are graded on accuracy alone")
     a = p.parse_args()
     domain = next(d for d in tomllib.loads((ROOT / "corpus/domains.toml").read_text())["domain"] if d["id"] == a.domain)
     facts = {f["id"]: f for f in json.loads((ROOT / "corpus/content" / a.domain / "plan.json").read_text())["facts"]}
     truth = json.loads((a.corpus / a.domain / "truth.json").read_text())
     qs = {q["id"]: q for q in json.loads((ROOT / "eval/queries" / a.domain / f"{a.batch}.json").read_text())["queries"]}
     answers = json.loads(a.run.read_text(encoding="utf-8"))["answers"]
-    mid = {k: statistics.median(x["seconds"][k] for x in answers) for k in ("results", "total")}
-    head = RUBRIC.format(persona=domain["persona"], library=domain["library"], **mid) + (OTHER_BOOKS if a.rubric >= 2 else "")
+    speed, speed_in = "", ""
+    if a.timing:  # speed checks only: on shared hardware the median time says more about the card than about the answers
+        mid = {k: statistics.median(x["seconds"][k] for x in answers) for k in ("results", "total")}
+        speed, speed_in = f" The app shows search results after {mid['results']:.2f} s and the full answer after {mid['total']:.0f} s (median).", ", speed included"
+    head = RUBRIC.format(persona=domain["persona"], library=domain["library"], speed=speed, speed_in=speed_in) + (OTHER_BOOKS if a.rubric >= 2 else "")
     figures = drawn(a.domain, truth)
     groups = [answers[i:i + PER_CALL] for i in range(0, len(answers), PER_CALL)]
 

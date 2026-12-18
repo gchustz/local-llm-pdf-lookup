@@ -1,0 +1,133 @@
+{
+ "queries": [
+  {
+   "query": "names of the two flatmates in the kettle comic",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "comic-cast-names"
+   ],
+   "answer": "The flatmates are Dov Ketteridge, a repairman, and Pim Achterberg, a freelance accountant.",
+   "id": "visual-tune-1-01"
+  },
+  {
+   "query": "fixed by friday opening hours",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "comic-shop-hours"
+   ],
+   "answer": "Dov says Fixed by Friday opens at 8:30 and closes at 5.",
+   "id": "visual-tune-1-02"
+  },
+  {
+   "query": "who printed the tidemill hall posters",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "posters-printer-index"
+   ],
+   "answer": "Paper Weather’s printers’ indexes credit Tidemill Press for Brass Orchard and Ferrule & Sons, Bristow Lane, for the theatre posters Ballast and The Long Interval (plates 21 and 22).",
+   "id": "visual-tune-1-03",
+   "proof": [
+    "The Brass Orchard poster for Tidemill Hall was a screenprint run of 120.",
+    "Tidemill Press | Tidemill | Brass Orchard",
+    "Tidemill Hall | 21, 22 | Ferrule & Sons | Bristow Lane"
+   ]
+  },
+  {
+   "query": "which magazine covers did mina do",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [
+    "portfolio-editorial-client"
+   ],
+   "answer": "Mina illustrated the covers of The Tidewater Review in spring 2024.",
+   "id": "visual-tune-1-04"
+  },
+  {
+   "query": "price of the ochre wren chair",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "cat-price-wren-side",
+    "cat-wren-side-look"
+   ],
+   "answer": "The ochre one is the Wren Side Chair, which costs £240. The errata insert doesn't change that price.",
+   "id": "visual-tune-1-07"
+  },
+  {
+   "query": "what's the rent now in upstairs at the kettle",
+   "before": [],
+   "type": "exact-value",
+   "hard": false,
+   "facts": [
+    "comic-rent-new",
+    "comic-rent-old"
+   ],
+   "answer": "It's £695 a month from 1 June, according to the landlord's rent notice. That replaces the £640 Pim mentions earlier.",
+   "id": "visual-tune-1-09"
+  },
+  {
+   "query": "which book has the birdcage lantern thing, blue glass",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "silent-blue-lantern"
+   ],
+   "answer": "It's in The Lamplighter's Errand, on a market stall on page 6, panel 4. That's the only place it appears.",
+   "id": "visual-tune-1-11"
+  },
+  {
+   "query": "where does the raincoat woman actually get a name",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "portfolio-marisol-name"
+   ],
+   "answer": "Only in Mina Okafor-Strand's Selected Work. Her character sheet names her Marisol Quint, the ferry-keeper's daughter.",
+   "id": "visual-tune-1-12"
+  },
+  {
+   "query": "comic where green bob lady walks past a shop window",
+   "before": [],
+   "type": "find-source",
+   "hard": false,
+   "facts": [
+    "comic-raincoat-cameo"
+   ],
+   "answer": "Upstairs at the Kettle. On page 9 an unnamed woman with a green bob, a crescent scar and a mustard raincoat walks past the shop window.",
+   "id": "visual-tune-1-14"
+  },
+  {
+   "query": "who printed lantern moths",
+   "before": [],
+   "type": "lookup",
+   "hard": false,
+   "facts": [],
+   "answer": "Paper Weather’s printers’ index lists Odd Pilgrim Studio, Gullhaven, for the 2018 Lantern Moths poster. Mina’s portfolio does not name a printer for her 2017 poster.",
+   "id": "visual-tune-1-31",
+   "proof": [
+    "A printers' index follows the plates, listing the workshops by name and town.",
+    "Odd Pilgrim Studio | Gullhaven | Lantern Moths",
+    "The design is credited to Odd Pilgrim Studio, 2018."
+   ]
+  },
+  {
+   "query": "mina flat fee for a book cover",
+   "before": [],
+   "type": "unanswerable",
+   "hard": false,
+   "facts": [],
+   "answer": "The portfolio doesn't give a per-cover fee. The closest is her day rate, which is £380 from 1 July 2025 (previously £320).",
+   "id": "visual-tune-1-32"
+  }
+ ]
+}

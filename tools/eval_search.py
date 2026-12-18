@@ -14,10 +14,13 @@ import time
 
 ROOT = pathlib.Path(__file__).parents[1]
 sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from pdfrag import packs  # noqa: E402
 from pdfrag.engine import Embedder  # noqa: E402
 from pdfrag.ingest import ingest  # noqa: E402
 from pdfrag.search import search  # noqa: E402
 from pdfrag.store import Store  # noqa: E402
+from eval_evidence import Remembered  # noqa: E402
 
 
 def line(name, r):
@@ -31,12 +34,17 @@ def main():
     a.add_argument("--db", required=True)
     a.add_argument("--server", required=True)
     a.add_argument("--corpus", default="corpus8", help="folder under --home with DOMAIN/*.pdf and DOMAIN/truth.json")
+    a.add_argument("--pack", default="generic", help="domain pack name (default: generic)")
+    a.add_argument("--vectors", type=pathlib.Path, help="cached query vectors (.npz); skips starting the server when all queries are present")
     a.add_argument("--ingest", action="store_true")
     a.add_argument("--show", action="store_true", help="print the misses")
     a.add_argument("domains", nargs="+")
     a = a.parse_args()
+    pack = packs.load(a.pack)
     store = Store(a.db)
-    with Embedder(a.server, a.home / "models/embeddinggemma-2", "-ngl", 99) as emb:
+    make_emb = lambda: Embedder(a.server, a.home / "models/embeddinggemma-2", "-ngl", 99)
+    ctx_emb = Remembered(a.vectors, make_emb) if a.vectors and not a.ingest else make_emb()
+    with ctx_emb as emb:
         if a.ingest:
             for d in a.domains:
                 for pdf in sorted((a.home / a.corpus / d.split(":")[0]).glob("*.pdf")):
@@ -46,18 +54,25 @@ def main():
                         nonlocal t
                         spent[what] += time.time() - t
                         t = time.time()
-                    r = ingest(store, emb, pdf, progress)
+                    r = ingest(store, emb, pdf, progress, pack=pack)
                     print(f"{pdf.stem:18} {r}  " + "  ".join(f"{k} {v:.1f} s" for k, v in spent.items()), flush=True)
-        emb.query("warm up")
+        if not a.vectors:
+            emb.query("warm up")
         ranks, by_kind, by_domain, whole, times, misses = [], collections.defaultdict(list), collections.defaultdict(list), [], [], []
+        doc_stems = {i: pathlib.Path(p.replace("\\", "/")).stem for i, p in store.db.execute("SELECT id, path FROM docs")}
         for item in a.domains:
             domain, _, batch = item.partition(":")
             truth = json.loads((a.home / a.corpus / domain / "truth.json").read_text(encoding="utf-8"))
             for q in json.loads((ROOT / "eval/queries" / domain / f"{batch or 'tune-1'}.json").read_text(encoding="utf-8"))["queries"]:
                 t = time.perf_counter()
-                hits = search(store, emb, " ".join(q["before"][-1:] + [q["query"]]), k=20)
+                base_q = " ".join(q["before"][-1:] + [q["query"]])
+                extra_q = pack.queries(q["query"])
+                hits = search(store, emb, [base_q] + extra_q if extra_q else base_q, k=20)
+                entity_places = [(doc_stems[d], p) for d, p, _, _ in pack.look_up(store, q["query"], None) if d in doc_stems]
                 times.append((time.perf_counter() - t) * 1000)
-                places, mine = [(pathlib.Path(h["path"]).stem, h["page"]) for h in hits], []
+                search_places = [(pathlib.Path(h["path"].replace("\\", "/")).stem, h["page"]) for h in hits]
+                places = list(dict.fromkeys(entity_places + search_places)) if entity_places else search_places
+                mine = []
                 for f in q["facts"]:
                     want = {(truth[f]["doc"], p) for p in truth[f]["pages"]}
                     rank = next((i for i, p in enumerate(places, 1) if p in want), None)

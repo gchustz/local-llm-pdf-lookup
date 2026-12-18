@@ -266,6 +266,76 @@ def defined(db, doc, text, question, most=2):
     return out
 
 
+SIBLING = 2  # 1+: each page that is shown also shows its best sentence not yet shown, when that holds at least this many of the question's
+#  words (by their first five letters), with what stands round it. g23: in 3 of 35 low common answers the fact was the end of a passage that
+#  didn't rank, on a page shown through a weaker one (academic-29, education-28).
+SIBLING_ROOM = 500
+SIBLING_ALL = 1500  # characters for all of them together, outside the room: g25 gave them none of their own, and in 17 prompts they pushed
+#  29 page groups out (academic-22 lost the page with the answer); only 11 % of them were cited, many bare headings
+SIBLING_MIN = 80    # a sentence shorter than that (a heading, a label) is not shown on its own
+
+
+def sibling(db, sources, pages, question):
+    """{page number: (block, text)}: the best sentence on each shown page that isn't shown yet."""
+    from .search import STOP
+    want = {w[:5] for w in words(question) if len(w) > 2 and w not in STOP}
+    found = {}
+    if len(want) < SIBLING:
+        return found
+    stems = lambda t: {w[:5] for w in words(t)} & want
+    for n, have in pages.items():
+        doc, page = sources.pages[n - 1]
+        text = db.execute("SELECT text FROM pages WHERE doc = ? AND page = ?", (doc, page)).fetchone()[0]
+        blocks = split(text)
+        shown = " ".join(" ".join(words(t)) for _, t in have)
+        best = (SIBLING - 1, None, None)
+        for k, b in enumerate(blocks):
+            if k in [x for x, _ in have] or is_table(b) or b.lstrip().startswith("#"):
+                continue
+            for part in re.split(r"(?<=[.;:!?])\s+|\n+", b):
+                got = len(stems(part))
+                if got > best[0] and len(part) >= SIBLING_MIN and " ".join(words(part)) not in shown:
+                    best = (got, k, part)
+        if best[1] is not None:
+            k = best[1]
+            under = section_of(db, doc, page, blocks[k]) or titles(db, doc, page, blocks, k)
+            found[n] = (k, (f"({under}) " if under else "") + around(blocks[k], words(best[2]), SIBLING_ROOM))
+    return found
+
+
+ACROSS = 1  # 1: a sentence that runs over the foot of a page is completed from the next page, and one that a page opens with from the page before
+#  (g26 education-01: "every height is measured from chart datum, which is taken as Lowest"; 14 pages in 100 of the test libraries end like that)
+ACROSS_MOST = 300
+
+
+def broken(above, below):
+    """(the start of a sentence that the last block of a page leaves open, its rest in the first block of the next page), or None."""
+    above, below = above.strip(), below.strip()
+    if not above or not below or is_table(above) or is_table(below) or re.match(r"[#\[]", above) or re.match(r"[#\[\-•*|(]", below):
+        return None
+    if re.search(r"(?:[.!?:;…][\"'”’)\]*]*|\])$", above):
+        return None
+    start, rest = re.split(r"(?<=[.!?:;])\s+|\n+", above)[-1], re.split(r"(?<=[.!?;])\s+(?=[A-Z0-9(\"“])|\n+", below)[0]
+    if len(start.split()) < 4 or not below[0].islower() and (len(start.split()) < 8 or len(rest.split()) < 3 or ":" in rest[:60]):  # a form's last label and the next page's title
+        return None
+    return start[-ACROSS_MOST:], rest[:ACROSS_MOST]
+
+
+def across(db, doc, page, blocks, said):
+    """The text of a page that is shown, with the sentences completed that the page's two edges cut."""
+    if not blocks:
+        return said
+    beside = lambda p: split((db.execute("SELECT text FROM pages WHERE doc = ? AND page = ?", (doc, p)).fetchone() or ("",))[0] or "")  # noqa: E731
+    foot, head = blocks[-1].strip(), blocks[0].strip()
+    if foot[-40:] in said and (after := beside(page + 1)) and (cut := broken(foot, after[0])):
+        at = said.rfind(foot[-40:]) + len(foot[-40:])
+        said = f"{said[:at]} {cut[1]} (the end of this sentence is on page {page + 1}){said[at:]}"
+    if head[:40] in said and (before := beside(page - 1)) and (cut := broken(before[-1], head)):
+        at = said.find(head[:40])
+        said = f"{said[:at]}(from the foot of page {page - 1}: {cut[0]}) {said[at:]}"
+    return said
+
+
 def pack(sources, quotes, question, room=9000, wide=0):
     """Everything that the quotes stand for, grouped by page in the order of the quotes: the only text that the answer is written from.
 
@@ -313,16 +383,26 @@ def pack(sources, quotes, question, room=9000, wide=0):
             shown = [t for (t,) in db.execute("SELECT text FROM passages WHERE doc = ? AND page = ? AND kind = 'figure'", (doc, page)) if overlap(words(quote), t)[0] > 0.6]
             if shown and -1 not in [k for k, _ in pages[n]]:
                 pages[n].append((-1, f"[picture: {shown[0][:1200]}]"))
-    out, used = [], 0
+    extra = sibling(db, sources, pages, question) if SIBLING else {}
+    out, used, spare = [], 0, SIBLING_ALL
     said = {}
     for n in order:
         parts = [t for _, t in sorted(pages[n])]
         bare = [re.sub(r"^\([^\n]*?\) ", "", t) for t in parts]
         said[n] = "\n".join(t for k, t in enumerate(parts) if not any(bare[k] in b and (len(b) > len(bare[k]) or i < k) for i, b in enumerate(bare) if i != k))
     for n in order:
+        doc, page = sources.pages[n - 1]
+        text = db.execute("SELECT text FROM pages WHERE doc = ? AND page = ?", (doc, page)).fetchone()[0]
+        blocks = split(text)
+        sources.part(n, text, [max(0, text.find(blocks[k][:80])) for k, _ in pages[n] if 0 <= k < len(blocks)])
+        if ACROSS:
+            said[n] = across(db, doc, page, blocks, said[n])
         if said[n] and used < room:
             out.append(f"[{n}] {sources.name(n)}\n{said[n]}")
             used += len(out[-1])
+            if n in extra and len(extra[n][1]) <= spare and extra[n][1] not in said[n]:  # its own allowance: never pushes a page out
+                out[-1] += "\n" + extra[n][1]
+                spare -= len(extra[n][1])
     known = [" ".join(words(t)) for t in said.values()]
     for n in order[:4]:
         doc = sources.pages[n - 1][0]

@@ -47,15 +47,18 @@ main { padding: 18px 20px 60px; max-width: 1500px; margin: 0 auto; }
 .answer table { border-collapse: collapse; margin: 0 0 .8em; display: block; overflow-x: auto; }
 .answer td, .answer th { border: 1px solid var(--line); padding: 4px 9px; text-align: left; vertical-align: top; }
 .cite { border: 0; background: none; color: var(--accent); padding: 0 1px; font-size: .86em; text-decoration: underline; text-underline-offset: 2px; }
-.aged, .hit small.aged, #library td small.aged { color: var(--warn); font-size: 13.5px; margin: 0 0 6px; white-space: normal; }
+.aged, .hit small.aged, #library :is(td, tbody th) small.aged { color: var(--warn); font-size: 13.5px; margin: 0 0 6px; white-space: normal; }
 .step { color: var(--soft); font-size: 13.5px; margin: 0; }
 #past > h2 { font-size: 14px; margin: 22px 0 8px; color: var(--soft); } #hint { margin: 2px; font-size: 15px; }
 :is(#turns, #earlier) h3 { font-size: 13.5px; margin: 14px 0 0; padding-top: 10px; border-top: 1px solid var(--line); color: var(--soft); font-weight: 600; }
 .sources { margin: 6px 0 0; padding: 0; list-style: none; font-size: 13.5px; display: grid; gap: 10px; }
 .sources .link { text-align: left; font-weight: 600; text-decoration: none; } .sources .link:hover { text-decoration: underline; } .sources .aged { display: block; margin: 0; }
 .sources q { display: block; margin: 3px 0 0; padding-left: 10px; border-left: 3px solid var(--line); color: var(--soft); max-width: 100ch; overflow-wrap: anywhere; } .sources q::before { content: "“"; } .sources q::after { content: "”"; }
-.sources .cut { display: block; padding: 4px; margin-top: 6px; background: #fff; } .sources .cut img { display: block; max-width: min(340px, 100%); max-height: 190px; }
+.sources .cut { display: inline-block; width: fit-content; max-width: 100%; padding: 3px; margin: 6px 8px 0 0; background: #fff; vertical-align: top; } .sources .cut img { display: block; max-width: min(340px, 100%); max-height: 170px; }
+.sources .cut img.waits { width: 220px; height: 120px; background: repeating-linear-gradient(var(--line) 0 3px, transparent 3px 11px) center / 62% 60% no-repeat var(--bg); animation: wait 1s ease-in-out infinite alternate; }  /* still coming in: it looks like it, not like a blank picture (ux-3: nurse, historian) */
 #setup, #welcome, #settings section { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 16px 20px; margin-bottom: 14px; max-width: 80ch; }
+#setup, #welcome { margin: 28px auto; padding: 24px 30px; font-size: 16px; }  /* the one thing to do stands in the middle of the window (mac-1: it used the left part only) */
+#settings section { margin-inline: auto; }
 #setup h2, #welcome h2, #settings h2 { margin: 0 0 8px; font-size: 18px; }
 progress { width: 100%; height: 12px; accent-color: var(--accent); }
 fieldset { border: 0; padding: 0; margin: 0 0 14px; }
@@ -66,6 +69,7 @@ dt { font-weight: 600; } dd { margin: 0 0 10px; }
 kbd, code { font: 13px ui-monospace, Consolas, monospace; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; overflow-wrap: anywhere; }
 .acts { margin: 10px 0 0; display: flex; gap: 14px; font-size: 13.5px; }
 #results h2 { font-size: 14px; margin: 4px 0 8px; color: var(--soft); } #results h2.loud { font-size: 17px; color: var(--ink); } .stale > :not(h2) { opacity: .4; } .main { background: var(--accent); border-color: var(--accent); color: var(--on); font-weight: 600; } #late .line { display: block; margin-top: 8px; } #late progress { width: 260px; height: 10px; margin-right: 8px; vertical-align: 1px; } progress[value="0"] { animation: wait 1.4s ease-in-out infinite alternate; } @keyframes wait { to { opacity: .35; } } #soon { margin: 8px 2px 0; } #results > p { margin: 0 0 10px; }
+.hit:hover { border-color: var(--line); background: color-mix(in srgb, var(--accent) 5%, var(--card)); } .hit.open { border-color: var(--accent); box-shadow: inset 4px 0 0 var(--accent); }  /* the page that is open, never the one under the pointer (ux-3: first run) */
 .hit { display: flex; gap: 14px; width: 100%; text-align: left; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px; margin-bottom: 8px; }
 .hit img { box-sizing: border-box; width: 118px; height: 122px; object-fit: contain; background: var(--bg); border: 1px solid var(--line); flex: none; }
 .hit div { min-width: 0; } .hit p { max-width: 105ch; } .hit img.waits { background: repeating-linear-gradient(var(--line) 0 3px, transparent 3px 11px) center / 62% 76% no-repeat var(--bg); }  /* lines of text on a page */
@@ -77,30 +81,40 @@ kbd, code { font: 13px ui-monospace, Consolas, monospace; background: var(--bg);
 #results summary { font-size: 13.5px; margin: 16px 0 8px; color: var(--soft); font-weight: 600; cursor: pointer; width: fit-content; } #results details .hit { margin-bottom: 8px; }
 .hit img.waits { animation: wait 1s ease-in-out infinite alternate; } @media (prefers-reduced-motion: reduce) { .hit img.waits { animation: none; } }
 progress:not([value]) { appearance: none; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; } progress:not([value])::-webkit-progress-bar { background: repeating-linear-gradient(-45deg, var(--accent) 0 7px, var(--card) 7px 14px); opacity: .6; }  /* no share of anything: the whole bar looks the same */
-#library td .link { display: block; margin-top: 2px; } #library td input:disabled { opacity: .4; }
+#library :is(td, tbody th) .link { display: block; margin-top: 2px; } #library td input:disabled { opacity: .4; }
 #go { min-width: 136px; } ::placeholder { color: var(--soft); opacity: 1; } #notice .x { border: 0; background: none; padding: 0 6px; font-size: 20px; line-height: 24px; color: var(--soft); }
 mark { background: var(--hit); color: inherit; border-radius: 2px; }
-#viewer { flex: 0 0 48%; min-width: 0; position: sticky; top: 66px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
-#viewer-bar { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
-#viewer-title { display: block; margin-bottom: 6px; overflow-wrap: anywhere; }
+/* The page view is a pane of its own, pinned under the top bar: its header never scrolls away and opening it never moves the window (ux-3) */
+#viewer { flex: 0 0 55%; min-width: 0; position: sticky; top: calc(var(--head, 58px) + 10px); display: flex; flex-direction: column; max-height: var(--pane, calc(100vh - var(--head, 58px) - 20px)); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
+#viewer-head { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 6px; }
+#viewer-title { margin: 0; font-size: inherit; font-weight: 700; flex: 1; min-width: 0; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+#close { flex: none; font-weight: 600; white-space: nowrap; }
+#viewer-bar { display: flex; gap: 14px; align-items: center; margin-bottom: 6px; flex-wrap: wrap; }
+#viewer-bar .group { display: inline-flex; align-items: center; } #viewer-bar .group button { min-width: 34px; padding: 4px 10px; } #viewer-bar .group button:first-child { border-radius: 6px 0 0 6px; } #viewer-bar .group button:last-child { border-radius: 0 6px 6px 0; } #viewer-bar .group > :not(:first-child) { margin-left: -1px; }
+#zoom-level { min-width: 52px; text-align: center; font-size: 13px; color: var(--soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 5px 4px; font-variant-numeric: tabular-nums; }
 #viewer-page { color: var(--soft); white-space: nowrap; margin-right: auto; }
-#sheet { position: relative; max-height: calc(100vh - 150px); overflow: auto; }
+#sheet { position: relative; flex: 1 1 auto; min-height: 200px; overflow: auto; scrollbar-width: auto; scrollbar-color: var(--soft) var(--bg); }
+#sheet::-webkit-scrollbar { width: 12px; height: 12px; } #sheet::-webkit-scrollbar-thumb { background: var(--soft); border-radius: 6px; border: 3px solid var(--card); } #sheet::-webkit-scrollbar-track { background: var(--bg); }  /* a page wider than the pane shows that it is (ux-3: technician) */
 #sheet img { width: calc(var(--zoom, 1) * 100%); display: block; background: #fff; }
 #sheet img.waits { opacity: 0; min-height: 60vh; }  /* still coming in: not shown half drawn */
-#marks div { position: absolute; border: 2px solid #d08a00; background: rgba(255, 200, 40, .18); border-radius: 3px; pointer-events: none; }
-#marks:has(.line) div:not(.line) { border: 1px dashed #d08a00; background: rgba(255, 200, 40, .08); }
-#marks div.line { border: 3px solid #c25e00; background: rgba(255, 200, 40, .08); box-shadow: 0 0 0 2px rgba(255, 255, 255, .85); }  /* the value stays readable (ux-2: nurse) */
+/* One look, a highlighter: the passage tinted, the line with the claimed value tinted more and outlined clear of the letters; a picture only outlined, never tinted (ux-3: nurse's packet colour) */
+#marks div { position: absolute; background: rgba(255, 196, 0, .30); mix-blend-mode: multiply; border-radius: 4px; pointer-events: none; }
+#marks:has(.line) div:not(.line, .pic) { background: rgba(255, 196, 0, .16); }
+#marks div.line { background: rgba(255, 170, 0, .34); outline: 2px solid #c25e00; outline-offset: 0; }
+#marks div.pic { background: none; mix-blend-mode: normal; outline: 4px solid #c25e00; outline-offset: 1px; box-shadow: 0 0 0 6px rgba(255, 255, 255, .85); }
+#marks:not(:has(.pic ~ .pic)) div.pic { box-shadow: 0 0 0 6px rgba(255, 255, 255, .85), 0 0 0 9999px rgba(0, 0, 0, .12); }  /* one picture: the rest of the page dims, so a whole-picture mark can't pass for none (ux-4: collector) */
 #adding, #bulk, #path-form { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
-#adding span, #picked { color: var(--soft); font-size: 13.5px; }
+#adding span, #picked { color: var(--soft); font-size: 13.5px; } #picked { margin: 0 0 10px; min-height: 1.5em; }  /* a line of its own: the table stays where it is (ux-4: bookkeeper, student) */
+#path-help { flex-basis: 100%; margin: 0; }
 #path { flex: 1; min-width: 240px; }
 #library table { table-layout: fixed; width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); }
 #library th, #library td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; overflow-wrap: anywhere; }
-#library th:nth-child(1) { width: 40px; } #library th:nth-child(3) { width: 150px; } #library th:nth-child(4) { width: 112px; } #library th:nth-child(4) { width: 128px; } #library th:nth-child(5) { width: 74px; } #library th:nth-child(6) { width: 128px; } #library th:nth-child(7) { width: 350px; } .paused { color: #8a5a00; } #busy.paused { font-weight: 600; } @media (prefers-color-scheme: dark) { .paused { color: #f0b64a; } }
+#library th:nth-child(1) { width: 40px; } #library th:nth-child(3) { width: 150px; } #library th:nth-child(4) { width: 112px; } #library th:nth-child(4) { width: 128px; } #library th:nth-child(5) { width: 74px; } #library th:nth-child(6) { width: 128px; } #library th:nth-child(7) { width: 250px; } .paused { color: #8a5a00; } #busy.paused { font-weight: 600; } @media (prefers-color-scheme: dark) { .paused { color: #f0b64a; } }
 input[type=checkbox], input[type=radio] { width: 16px; height: 16px; margin: 0 4px 0 0; vertical-align: -2.5px; accent-color: var(--accent); } #library td > input[type=checkbox] { vertical-align: -3.5px; }
-#library th { white-space: nowrap; overflow-wrap: normal; font-size: 13px; color: var(--soft); }
-#library td small { color: var(--soft); display: block; } #docs td:last-child, #covers .none { white-space: pre-line; }
-#library th button { border: 0; background: none; padding: 0; font-weight: 600; color: var(--soft); }
-#library th[aria-sort=ascending] button::after { content: " ↑"; } #library th[aria-sort=descending] button::after { content: " ↓"; }
+#library thead th { white-space: nowrap; overflow-wrap: normal; font-size: 13px; color: var(--soft); } #docs th { font-weight: normal; }
+#library :is(td, tbody th) small { color: var(--soft); display: block; } #docs td:last-child, #covers .none { white-space: pre-line; }
+#library thead th button { border: 0; background: none; padding: 0; font-weight: 600; color: var(--soft); }
+#library thead th[aria-sort=ascending] button::after { content: " ↑"; } #library thead th[aria-sort=descending] button::after { content: " ↓"; }
 #viewer-acts { margin: 0 0 8px; font-size: 13.5px; } #viewer-acts button { margin-right: 14px; } #viewer-note { color: var(--soft); }
 #options select { padding: 2px 6px; font-size: 13.5px; }
 #look { margin-left: auto; display: flex; }
@@ -115,22 +129,47 @@ input[type=checkbox], input[type=radio] { width: 16px; height: 16px; margin: 0 4
 #covers small { color: var(--soft); overflow-wrap: anywhere; } #covers small.bad { color: #b3261e; }
 #covers .none { display: grid; place-items: center; aspect-ratio: 17 / 22; background: var(--bg); border: 1px dashed var(--line); border-radius: 4px; margin-bottom: 8px; color: var(--soft); font-size: 13px; }
 #cols.alone #left { display: none; } #cols.alone #viewer { flex: 1; max-width: 1000px; margin: 0 auto; }
+#cols:has(#viewer:not([hidden])) #left .answer { max-width: none; }
 #filter { width: 260px; }
 #covers .marks { margin-top: auto; display: grid; gap: 4px; font-size: 13px; }
 .why { margin: 4px 0 0; padding-left: 18px; font-size: 13px; }
 .num { text-align: right !important; font-variant-numeric: tabular-nums; }
 .bad { color: #b3261e; }
 @media (prefers-color-scheme: dark) { .bad, #covers small.bad { color: #ff9c92; } }
-#folders { color: var(--soft); font-size: 13.5px; padding-left: 18px; }
+#folders { color: var(--soft); font-size: 13.5px; list-style: none; margin: 0 0 12px; padding: 0; } #folders:empty { display: none; }
 #drop { position: fixed; inset: 0; display: grid; place-items: center; background: rgba(20, 85, 123, .88); color: #fff; font-size: 24px; z-index: 5; }
-@media (max-width: 900px) { #cols { flex-direction: column; } #viewer { position: static; flex: none; width: 100%; } #viewer-bar { position: sticky; top: 57px; z-index: 1; background: var(--card); padding: 8px 0; } #cols:has(#viewer:not([hidden])) #left { display: none; } #library th:nth-child(3), #library td:nth-child(3) { display: none; } }
+@media (max-width: 900px) { #cols { flex-direction: column; } #viewer { position: static; flex: none; width: 100%; } #viewer-bar { position: sticky; top: var(--head, 57px); z-index: 1; background: var(--card); padding: 8px 0; } #cols:has(#viewer:not([hidden])) #left { display: none; } #library th:nth-child(3), #library td:nth-child(3) { display: none; } }
 .use { font: inherit; font-size: 13px; border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; background: var(--bg); color: var(--soft); cursor: pointer; }
-.use.on { background: var(--accent); border-color: var(--accent); color: #fff; }
-#docs tr.out td:not(:last-child):not(:nth-child(6)), #covers li.out .cover { opacity: .55; }
+.use.on { background: color-mix(in srgb, var(--accent) 12%, var(--bg)); border-color: var(--accent); color: var(--accent); font-weight: 600; }  /* a state, not a call to action: not the colour of "Get answer" (ux-4: student, bookkeeper) */
+.use { white-space: nowrap; }
+.use.soon { border-style: dotted; font-weight: 400; background: var(--bg); }
+#docs tr.out .use, #covers li.out .use { border-style: dashed; }  /* left out: said by the switch, the row stays as readable as the others (ux-3: student) */
 #library > #viewer { position: static; max-width: 1000px; margin: 0 auto 16px; } #library:has(> #viewer:not([hidden])) > :not(#viewer) { display: none; }
 .aged-tag { font-weight: 600; color: #8a5a00; } @media (prefers-color-scheme: dark) { .aged-tag { color: #f0b64a; } }
 .use { min-height: 26px; }
 #docs td.none { color: var(--soft); font-size: 13px; }
 #past summary { cursor: pointer; font-weight: 600; color: var(--soft); margin: 8px 0; }
-.sources .cut img { min-width: 160px; min-height: 100px; background: var(--bg); }
+.sources .cut img:not(.waits) { background: #fff; }
+fieldset:disabled { opacity: .5; }
 .left-warn { border-left: 4px solid #c25e00; background: rgba(255, 170, 0, .1); padding: 6px 10px; margin: 6px 0; font-size: 14px; }
+#moving { position: fixed; inset: 0; z-index: 6; display: grid; place-items: center; background: rgba(0, 0, 0, .45); }
+#moving > div { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 22px 26px; width: min(560px, calc(100% - 40px)); }
+#moving h2 { margin: 0 0 12px; font-size: 18px; } #moving p { overflow-wrap: anywhere; }
+.where dd { margin: 0 0 10px; overflow-wrap: anywhere; } #move-form { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; } #move-form label { flex-basis: 100%; } #move-to { flex: 1; min-width: 260px; }
+#results, #answer { scroll-margin-top: calc(var(--head, 58px) + 12px); }
+.step.working:not(:empty)::before { content: ""; display: inline-block; width: 12px; height: 12px; margin-right: 8px; vertical-align: -1px; border: 2px solid var(--line); border-top-color: var(--accent); border-radius: 50%; animation: turn 0.9s linear infinite; }
+@keyframes turn { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .step.working:not(:empty)::before { animation-duration: 3s; } }
+.sources .cut { position: relative; }
+.sources .cut img.waits { background: var(--bg); }  /* a picture on its way: no lines of text that pass for a blank chart (ux-4: learner) */
+.sources .cut:has(img.waits)::after { content: "Loading the picture…"; position: absolute; inset: 0; display: grid; place-items: center; font-size: 13px; color: var(--soft); }
+body.empty #form, body.empty #options { display: none; }
+#welcome button { background: var(--accent); border-color: var(--accent); color: var(--on); font-weight: 600; }
+.sources.look { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); } .look-at { width: 100%; height: 100%; display: flex; flex-direction: column; gap: 6px; padding: 8px; text-align: left; font-size: 13px; }
+.look-at img { width: 100%; height: 130px; object-fit: contain; background: #fff; }
+.step[data-usual]:not(:empty)::after { content: " " attr(data-usual); }
+#library thead th[data-sort]:not([aria-sort]) button:is(:hover, :focus-visible)::after { content: " ↕"; }
+#stop { min-width: 136px; } #setup .step { margin-top: 16px; }
+.cite[aria-current] { background: var(--accent); color: var(--on); border-radius: 3px; text-decoration: none; }
+#setup:is(.failed, .waiting) progress { filter: grayscale(1); opacity: .6; } #setup:is(.failed, .waiting) #setup-state { border-left: 4px solid #c77700; padding-left: 10px; } #setup.failed #setup-state { font-weight: 600; }
+#filter::-webkit-search-cancel-button { opacity: 1; pointer-events: auto; }

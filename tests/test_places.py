@@ -98,3 +98,19 @@ def test_the_line_holding_the_value_is_pointed_at():
 def test_quotes_drop_list_bullets():
     page = "• Every gauge is checked before the shift.\n\n• The pressure must read 6 bar."
     assert places.quoted("The pressure must read 6 bar [1].", ["• The pressure must read 6 bar."], page) == ["The pressure must read 6 bar."]
+
+
+def test_a_claim_whose_best_part_is_a_heading_still_gets_a_quote():
+    """g23: 18 of 847 sources had nothing under them because the best part was a heading, and headings are not shown."""
+    text = "### Wage rates at the reopened mill, October 1, 1923\n\nThe newly rebuilt mill reopened on Monday, October 1, 1923, with fourteen looms running.\n"
+    claim = "The mill reopened on October 1, 1923, with fourteen looms [1]."
+    assert "fourteen looms" in places.quoted(claim, ["### Wage rates at the reopened mill, October 1, 1923"], text)[0]
+    text = "#### The maximum dose is 600 mg per 24 hours, reduced from 900 mg.\n\nCount every dose in the preceding 24 hours.\n"
+    claim = "The maximum dose is 600 mg per 24 hours, down from 900 mg [1]."
+    assert places.quoted(claim, ["#### The maximum dose is 600 mg per 24 hours, reduced from 900 mg."], text) == ["The maximum dose is 600 mg per 24 hours, reduced from 900 mg."]
+
+
+def test_a_tables_column_names_are_no_quote_when_a_row_is_there():
+    text = "| Part Number | Description | Qty per Vehicle |\n|---|---|---|\n| KMW-40218-B | Caliper bracket bolt | 4 |\n"
+    got = places.quoted("Part number KMW-40218-B, and 4 are required per vehicle [1].", ["| Part Number | Description | Qty per Vehicle |", "| KMW-40218-B | Caliper bracket bolt | 4 |"], text)
+    assert got == ["Part Number: KMW-40218-B; Description: Caliper bracket bolt; Qty per Vehicle: 4"]

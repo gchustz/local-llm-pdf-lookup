@@ -9,7 +9,7 @@ SRC = pathlib.Path(profiles.__file__).parent
 
 def test_every_model_with_a_profile_is_pinned_and_one_of_each_kind_is_the_default():
     manifest = json.loads((SRC / "models.json").read_text())
-    for kind in ("chat", "search"):
+    for kind in ("chat", "search", "ocr"):
         assert sum(bool(p.get("default")) for p in profiles.PROFILES[kind].values()) == 1
         for model, p in profiles.PROFILES[kind].items():
             assert model in manifest and p["name"] and p["measured"]

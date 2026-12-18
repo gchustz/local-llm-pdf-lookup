@@ -16,7 +16,7 @@ import types
 import numpy as np
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "src"))
-from pdfrag import answer as qa, evidence, plain, search  # noqa: E402
+from pdfrag import answer as qa, evidence, packs, plain, search  # noqa: E402
 from pdfrag.engine import Embedder  # noqa: E402
 from pdfrag.store import Store  # noqa: E402
 from ask_batch import ROOT  # noqa: E402
@@ -65,10 +65,12 @@ def main():
     a.add_argument("--ctx", type=int, default=16384)
     a.add_argument("--tries", type=pathlib.Path)
     a.add_argument("--vectors", type=pathlib.Path)
+    a.add_argument("--pack", default="generic", help="domain pack name (default: generic)")
     a.add_argument("--show", default="", help="print the misses of this try")
     a.add_argument("domains", nargs="+", help="domain=database")
     a.add_argument("--type", help="only questions of this type")
     a = a.parse_args()
+    pack = packs.load(a.pack)
     tries = {"as it is": {}}
     if a.tries:
         space = {}
@@ -83,17 +85,18 @@ def main():
             scores, size = {"text": [], "figure": [], "picture": [], "proof": []}, []
             times = []
             for item in a.domains:
-                domain, db = item.split("=")
+                spec, db = item.split("=")
+                domain, _, batch = spec.partition(":")
                 store = Store(a.home / db)
                 paths = dict(store.db.execute("SELECT id, path FROM docs"))
                 names = {i: pathlib.Path(p.replace("\\", "/")).stem for i, p in paths.items()}
                 truth = json.loads((a.home / "corpus8" / domain / "truth.json").read_text(encoding="utf-8"))
-                qs = json.loads((ROOT / f"eval/queries/{domain}/tune-1.json").read_text(encoding="utf-8"))["queries"]
+                qs = json.loads((ROOT / f"eval/queries/{domain}/{batch or 'tune-1'}.json").read_text(encoding="utf-8"))["queries"]
                 said = {q["query"]: q["answer"] for q in qs}
                 qs = [q for q in qs if a.type in (None, q["type"])]
                 for q in qs:
                     t, prompt = time.perf_counter(), None
-                    events = plain.answer(store, emb, chat, q["query"], [(b, said.get(b, "")) for b in q["before"]], trace=True)
+                    events = plain.answer(store, emb, chat, q["query"], [(b, said.get(b, "")) for b in q["before"]], trace=True, pack=pack)
                     for e in events:
                         if "prompt" in e:
                             prompt = e["prompt"]

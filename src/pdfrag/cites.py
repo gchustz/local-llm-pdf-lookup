@@ -32,6 +32,9 @@ def plain(text):
     return re.sub(r"\[([^\[\]\n]{1,80})\](?!\()", fix, text)
 
 
+RARE = 1  # 1: a word counts less the more of the shown passages hold it ("10" that is also "10 cm" elsewhere; g23 home-04 kept the wrong page)
+
+
 def mend(text, shown, enough=0.6, clearly=0.25):
     """Move a citation to the passage that its sentence was written from, if the cited one clearly isn't and that one clearly is.
 
@@ -40,17 +43,26 @@ def mend(text, shown, enough=0.6, clearly=0.25):
     if not shown:
         return text
     have = {n: set(weighed(t)) for n, t in shown.items()}
+    held = {}
+    for ws in have.values():
+        for w in ws:
+            held[w] = held.get(w, 0) + 1
 
     def fix(m):
         claim, cites = m[1], list(dict.fromkeys(int(n) for n in re.findall(r"\d+", m[2])))
         known, want = [n for n in cites if n in have], weighed(claim)
+        words_in = sum(want.values())  # how much the sentence says, before the rarity weights
+        raw_want = want
+        raw = lambda n: sum(v for w, v in raw_want.items() if w in have[n]) / words_in if words_in else 0
+        if RARE:
+            want = {w: v / held.get(w, 1) for w, v in want.items()}
         total = sum(want.values())
         share = lambda ns: sum(v for w, v in want.items() if any(w in have[n] for n in ns)) / total
-        if total >= 4:
+        if words_in >= 4:
             best = max(have, key=lambda n: share([n]))
-            if share([best]) >= enough and share([best]) - (share(known) if known else 0) >= clearly:
+            if raw(best) >= enough and share([best]) - (share(known) if known else 0) >= clearly:
                 known = [best]
-        elif total >= 2 and not (known and share(known)):  # a few words: only if the cited passage has none of them and a single one has them all
+        elif words_in >= 2 and not (known and share(known)):  # a few words: only if the cited passage has none of them and a single one has them all
             all_of_it = [n for n in have if share([n]) == 1]
             known = all_of_it if len(all_of_it) == 1 else known
         return claim.rstrip() + " " + "".join(f"[{n}]" for n in known) if known else claim.rstrip()

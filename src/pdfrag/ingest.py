@@ -20,13 +20,8 @@ def look_hash(png):
 
 
 def needs_close_reading(page, status):
-    """Fast OCR gets prose right and slips on numbers and tables, and its own confidence doesn't show where."""
-    if status != "ocr":
-        return status == "image-only"
-    runs = [s.text for ss in page.by_dir.values() for s in ss]
-    numbers = sum(any(c.isdigit() for c in w) for r in runs for w in r.split())
-    short = sum(len(r) < 25 for r in runs)
-    return page.score < 0.95 or numbers >= 8 or (len(runs) >= 12 and short > 0.45 * len(runs))
+    """Every scanned page is read on the GPU during enrichment; born-digital text pages are already complete."""
+    return status in ("ocr", "image-only")
 
 
 def blank(w=612.0, h=792.0):
@@ -69,7 +64,7 @@ def ingest(store, embedder, path, progress=lambda done, total, what: None, pack=
         store.set_title(doc, title)
         for i, (p, b, (status, note)) in enumerate(zip(pages, blocks, states), 1):
             store.add_page(doc, i, status, document.page_text(b), note, (p.w, p.h), p.score, needs_close_reading(p, status))
-            if status == "ocr":
+            if status == "ocr" and p.runs():
                 store.add_lines(doc, i, p.runs())
             if found := pack.entities(b):
                 store.set_entities(doc, i, found)
@@ -85,16 +80,13 @@ def ingest(store, embedder, path, progress=lambda done, total, what: None, pack=
         seen = {}
         for n, (page, _, section, text, box) in enumerate(figures, 1):
             try:
-                # a drawn chart has its labels in the page's own text; only in a photo or a bitmap do they have to be recognised
-                drawn = text.count("|") >= 3 and not any(layout.overlap(box, b) > 0.3 for b in pages[page - 1].images)
-                png, words = reader.crop(page - 1, box, words=states[page - 1][0] == "text" and not drawn)
+                png, _ = reader.crop(page - 1, box, words=False)
             except ReaderError:
                 continue
             mark = look_hash(png)
             seen[mark] = seen.get(mark, 0) + 1
             if seen[mark] > 2:
                 continue
-            text = "\n".join(x for x in (text, words) if x)
             rows = [(page, "picture", section, "", box, embedder.image(png))]
             if text:
                 rows.append((page, "figure", section, text, box, embedder.texts([(title, f"{section}\nPicture: {text}")])[0]))
