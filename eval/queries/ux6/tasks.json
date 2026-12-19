@@ -1,0 +1,154 @@
+[
+ {
+  "id": "ux6-technician-1",
+  "query": "caliper bracket bolt torque t350",
+  "before": []
+ },
+ {
+  "id": "ux6-technician-2",
+  "query": "part number for the new ones and how many",
+  "before": [
+   "caliper bracket bolt torque t350"
+  ]
+ },
+ {
+  "id": "ux6-tenant-1",
+  "query": "how much notise does the landlord have to give befor comming in",
+  "before": []
+ },
+ {
+  "id": "ux6-tenant-2",
+  "query": "can my landlord put up the rent for the parking space in 2027",
+  "before": [
+   "how much notise does the landlord have to give befor comming in"
+  ]
+ },
+ {
+  "id": "ux6-researcher-1",
+  "query": "did the replication find priming in the subsoil",
+  "before": []
+ },
+ {
+  "id": "ux6-researcher-2",
+  "query": "did the replication find priming in the subsoil, and how does that compare with the first study",
+  "before": [
+   "did the replication find priming in the subsoil"
+  ]
+ },
+ {
+  "id": "ux6-bookkeeper-1",
+  "query": "when did we pay invoice F-2291",
+  "before": []
+ },
+ {
+  "id": "ux6-student-1",
+  "query": "what is a limiting reagent",
+  "before": []
+ },
+ {
+  "id": "ux6-screen-reader-1",
+  "query": "hsr-22 oil change interval",
+  "before": []
+ },
+ {
+  "id": "ux6-cook-1",
+  "query": "red lentil soup how much stock",
+  "before": []
+ },
+ {
+  "id": "ux6-cook-2",
+  "query": "blue pot photo what colour was the ladle",
+  "before": [
+   "red lentil soup how much stock"
+  ]
+ },
+ {
+  "id": "ux6-nurse-1",
+  "query": "halvorine max mg per 24h",
+  "before": []
+ },
+ {
+  "id": "ux6-nurse-2",
+  "query": "halverine sachet colour",
+  "before": [
+   "halvorine max mg per 24h"
+  ]
+ },
+ {
+  "id": "ux6-historian-1",
+  "query": "weavers hourly pay when mill reopened",
+  "before": []
+ },
+ {
+  "id": "ux6-historian-2",
+  "query": "what's the mill labelled as on the plat map",
+  "before": [
+   "weavers hourly pay when mill reopened"
+  ]
+ },
+ {
+  "id": "ux6-learner-1",
+  "query": "when is the final exam and how much is it worth",
+  "before": []
+ },
+ {
+  "id": "ux6-learner-2",
+  "query": "harrowmere gauge plot spring and neap range",
+  "before": [
+   "when is the final exam and how much is it worth"
+  ]
+ },
+ {
+  "id": "ux6-trader-1",
+  "query": "fine for trading without permit first offense",
+  "before": []
+ },
+ {
+  "id": "ux6-trader-2",
+  "query": "how late can i trade in zone b",
+  "before": [
+   "fine for trading without permit first offense"
+  ]
+ },
+ {
+  "id": "ux6-collector-1",
+  "query": "who printed the tidemill hall posters",
+  "before": []
+ },
+ {
+  "id": "ux6-collector-2",
+  "query": "time on the clock in the lighthouse",
+  "before": [
+   "who printed the tidemill hall posters"
+  ]
+ },
+ {
+  "id": "ux6-game-master-1",
+  "query": "fen king husk cr ac hp + the drowning grab dc",
+  "before": []
+ },
+ {
+  "id": "ux6-game-master-2",
+  "query": "haskett poster sketch what tattoo",
+  "before": [
+   "fen king husk cr ac hp + the drowning grab dc"
+  ]
+ },
+ {
+  "id": "ux6-keyboard-1",
+  "query": "harrowmere gauge plot spring and neap range",
+  "before": []
+ },
+ {
+  "id": "ux6-large-1",
+  "query": "how much notice before the landlord comes in",
+  "before": []
+ },
+ {
+  "id": "ux6-large-2",
+  "query": "what does the lease say about pets and is there a deposit for them",
+  "before": [
+   "how much notice before the landlord comes in"
+  ]
+ }
+]

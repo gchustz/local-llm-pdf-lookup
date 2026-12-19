@@ -125,7 +125,15 @@ class Store:
 
     def add_lines(self, doc, page, runs):
         with self.writing():
-            self.db.execute("INSERT OR REPLACE INTO lines VALUES (?, ?, ?)", (doc, page, json.dumps([[*(round(v, 1) for v in b), t] for b, t in runs], ensure_ascii=False)))
+            rows = [
+                [
+                    *(round(v, 1) for v in r[0]),
+                    r[1],
+                    *([0 if r[2] else 3] if len(r) > 2 and isinstance(r[2], bool) else ([int(r[2])] if len(r) > 2 else [])),
+                ]
+                for r in runs
+            ]
+            self.db.execute("INSERT OR REPLACE INTO lines VALUES (?, ?, ?)", (doc, page, json.dumps(rows, ensure_ascii=False)))
 
     def add_passages(self, doc, items):
         """items: (page, kind, section, text, box, unit vector or None)."""

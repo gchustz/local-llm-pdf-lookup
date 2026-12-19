@@ -1,5 +1,7 @@
 # Proposal (draft 2, 2026-12-15)
 
+*A design note from early development, kept for its history. The app as it is now is described in README.md and docs/GUIDE.md.*
+
 A desktop app that searches and answers questions over a personal PDF library, entirely on
 the user's machine. This draft was written before the build. Each choice below is marked
 **decided** (a licence, size or design argument settles it) or **to measure** (a benchmark

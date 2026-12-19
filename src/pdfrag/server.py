@@ -140,6 +140,10 @@ class Handler(http.server.BaseHTTPRequestHandler):
     def asset(self, name):
         self.reply((WEB / name).read_bytes(), f"{mimetypes.guess_type(name)[0]}; charset=utf-8", Cache_Control="no-store")
 
+    def get_api_heading(self):
+        found = self.server.app.heading([int(d) for d in self.query.get("docs", "").split(",")[:30] if d])
+        self.reply({"doc": found[0], "heading": found[1]} if found else {})
+
     def get_app(self):
         self.asset("app.js")
 
@@ -177,7 +181,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
         b = self.body()
         if self.server.app.embedder is None:
             return self.reply({"error": "still starting"}, code=503)
-        self.reply(self.server.app.find(str(b["q"])[:2000], not b.get("all"), pictures=bool(b.get("pictures"))))
+        self.reply(self.server.app.find(str(b["q"])[:2000], not b.get("all"), pictures=bool(b.get("pictures")), before=str(b.get("before") or "")[:2000]))
 
     def get_api_problems(self):
         self.reply(self.server.app.problems(int(self.query["doc"])))
@@ -185,6 +189,10 @@ class Handler(http.server.BaseHTTPRequestHandler):
     def post_api_storage(self):
         self.server.app.storage()
         self.reply({})
+
+    def post_api_folder(self):
+        self.server.app.open_folder(str(self.body()["which"]))
+        self.reply({"ok": True})
 
     def post_api_open(self):
         self.server.app.open_file(int(self.body()["doc"]))
@@ -197,8 +205,8 @@ class Handler(http.server.BaseHTTPRequestHandler):
     def post_api_ask(self):
         b = self.body()
         app = self.server.app
-        if app.chat is None:
-            return self.reply({"error": "still starting"}, code=503)
+        if app.chat is None and not app.returning():
+            return self.reply({"error": "the language model is still starting. Ask again in a moment."}, code=503)
         self.send_response(200)
         self.send_header("Content-Type", "text/event-stream")
         self.send_header("Cache-Control", "no-store")
@@ -295,7 +303,8 @@ class Handler(http.server.BaseHTTPRequestHandler):
         self.reply({"ok": True})
 
     def post_api_download(self):
-        self.server.app.download(stop=bool(self.body().get("stop")))
+        b = self.body()
+        self.server.app.download(stop=bool(b.get("stop")), now=bool(b.get("now")))
         self.reply({"ok": True})
 
     def post_api_cancel(self):

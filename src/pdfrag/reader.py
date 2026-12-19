@@ -7,6 +7,7 @@ import io
 import multiprocessing as mp
 import multiprocessing.util  # registers its own exit handler first, so that ours runs before it
 import os
+import pathlib
 import re
 import threading
 import time
@@ -18,6 +19,10 @@ MAX_SIDE = 2600  # pixels of a page rendered for OCR
 
 _ending = []  # filled when the program ends: Python waits for its helper processes then, and a new one would make it wait forever
 atexit.register(_ending.append, True)
+
+
+BLANK = (b"%PDF-1.4\n1 0 obj<</Type/Catalog/Pages 2 0 R>>endobj\n2 0 obj<</Type/Pages/Kids[3 0 R]/Count 1>>endobj\n"
+         b"3 0 obj<</Type/Page/Parent 2 0 R/MediaBox[0 0 99 99]>>endobj\ntrailer<</Root 1 0 R>>\n%%EOF\n")
 
 
 class ReaderError(Exception):
@@ -106,6 +111,10 @@ class Reader:
         """Pure-geometry layout and 200-DPI smoothed column JPEGs for GPU OCR of one scanned page."""
         return self._ask("scan_info", i)
 
+    def scan_lines(self, i):
+        """Pure-geometry line boxes and 1D shape signatures for one scanned page (no JPEG encoding, used by realign)."""
+        return self._ask("scan_lines", i)
+
     def close(self):
         if self.proc is not None and self.proc.is_alive():
             self.proc.kill()
@@ -152,6 +161,29 @@ class Readers:
                 if fine:
                     self.free.append((key, reader))
                 self.change.notify_all()
+
+    def warm(self, folder, stop=lambda: False):
+        """Start the processes before they are needed, so that the first pages don't wait for them (ux-6: grey boxes instead of small pictures, all
+        three). They open an empty page of our own in that folder: a file of the user's would be locked on Windows from then on."""
+        blank = pathlib.Path(folder) / "blank.pdf"
+        blank.write_bytes(BLANK)
+        key = str(blank), os.path.getmtime(blank)
+        while not stop():
+            with self.change:
+                if len(self.free) + len(self.busy) >= self.most:
+                    return
+                self.busy.append(key)
+            reader = None
+            try:
+                reader = Reader(blank)
+            finally:
+                with self.change:
+                    self.busy.remove(key)
+                    if reader and stop():
+                        reader.close()
+                    elif reader:
+                        self.free.insert(0, (key, reader))  # the first to be used for another file
+                    self.change.notify_all()
 
     def let_go(self, path):
         """Nobody has this file open afterwards: Windows doesn't delete or replace open files."""
@@ -280,7 +312,7 @@ class _Worker:
         from . import layout
         image, scale = self.render(i, dpi=150)
         seen = copy.copy(raw)
-        seen.figs = layout.scan_figures(image, scale, raw.frame)
+        seen.figs = layout.scan_figures(image, scale, raw.frame, raw.images)
         tilt, gaps = layout.image_columns(image, raw.w, raw.h)
         seen.scan_boxes = layout.scan_line_boxes(image, raw.w, raw.h, gaps=gaps, tilt=tilt, fig_boxes=seen.figs)
         seen.by_dir = {}
@@ -363,29 +395,101 @@ class _Worker:
         page = self.pdf[i]
         raw = layout.Page(page)
         pw, ph = raw.w, raw.h
+        raw_img, scale = self.render(i, dpi=200)
+        image = raw_img
+        if max(image.size) > 2000:
+            before = max(image.size)
+            image = raw_img.copy()
+            image.thumbnail((2000, 2000))
+            scale *= max(image.size) / max(1, before)
+        noisy = layout.noise_ratio(image) >= 0.005
+        figs = layout.scan_figures(image, scale, raw.frame, raw.images)
+        tilt, gaps = layout.image_columns(image, pw, ph)
+        n_tables, table_top = layout.ruled_table_clusters(image, figs, pw, ph)
+        has_table = n_tables > 0
+        line_boxes = layout.scan_line_boxes(image, pw, ph, gaps=gaps, tilt=tilt, fig_boxes=figs)
+        broadsheet = bool(gaps and raw_img.height > 2200)
+        ocr_img = raw_img if broadsheet else image
+        if broadsheet and max(pw, ph) * (200 / 72) > max(raw_img.size) + 4:
+            # Keep true 200 DPI on large multi-column broadsheets before slicing into half-columns (MAX_SIDE caps whole-page renders to ~165 DPI).
+            ocr_img = page.render(scale=min(200 / 72, 3600 / max(1.0, pw, ph))).to_pil().convert("RGB")
+        clean = _smooth_speckled(ocr_img, dpi=200)
+        if tilt:
+            clean = clean.rotate(tilt, resample=3, fillcolor=clean.resize((1, 1)).getpixel((0, 0)))
+        w, h, jpegs, col_parts = *clean.size, [], 1
+        sx, sy = w / max(1.0, pw), h / max(1.0, ph)
+        edges = [0, *(int(round(g * sx)) for g in gaps), w]
+        if broadsheet and all(h > 2.4 * max(1, x1 - x0) for x0, x1 in zip(edges, edges[1:])):
+            col_parts = 2
+            for x0, x1 in zip(edges, edges[1:]):
+                for y0, y1 in ((0, int(h * 0.52)), (int(h * 0.48), h)):
+                    part = clean.crop((x0, y0, x1, y1))
+                    if max(part.size) > 1800:
+                        part.thumbnail((1800, 1800))
+                    buf = io.BytesIO()
+                    part.save(buf, "JPEG", quality=90)
+                    jpegs.append(buf.getvalue())
+        else:
+            for x0, x1 in zip(edges, edges[1:]):
+                buf = io.BytesIO()
+                clean.crop((x0, 0, x1, h)).save(buf, "JPEG", quality=90)
+                jpegs.append(buf.getvalue())
+        extra_bands = []
+        if not gaps and line_boxes:
+            def _band_jpg(y0_pt, y1_pt):
+                py0, py1 = max(0, int(round(y0_pt * sy))), min(h, int(round(y1_pt * sy)))
+                if py1 - py0 < 24:
+                    return None
+                buf = io.BytesIO()
+                clean.crop((0, py0, w, py1)).save(buf, "JPEG", quality=90)
+                return buf.getvalue()
+            has_top = False
+            for _, fy0, _, fy1 in figs:
+                if 0.14 * ph <= fy0 <= 0.55 * ph and (fy1 - fy0) >= 0.20 * ph and any(b[3] <= fy0 + 6.0 for b in line_boxes):
+                    jpg = _band_jpg(0.0, min(0.56 * ph, fy0 + 0.01 * ph))
+                    if jpg:
+                        extra_bands.append(("top", jpg))
+                        has_top = True
+                    break
+            for _, fy0, _, fy1 in figs:
+                if (fy1 - fy0) >= 0.25 * ph and 0.25 * ph <= fy1 <= 0.88 * ph and len(line_boxes) >= 3:
+                    if any(fy1 - 0.025 * ph <= b[1] <= fy1 + 0.045 * ph for b in line_boxes):
+                        jpg = _band_jpg(fy1 - 0.02 * ph, min(ph, fy1 + 0.065 * ph))
+                        if jpg:
+                            extra_bands.append(("caption", jpg))
+                        break
+            if not has_top:
+                top_bs = [b for b in line_boxes if b[1] <= 0.24 * ph]
+                for a, b in zip(top_bs, top_bs[1:]):
+                    if (b[1] - a[3]) >= 0.022 * ph and a[1] >= 0.05 * ph and a[3] <= 0.17 * ph:
+                        if sum(1 for x in top_bs if x[3] <= a[3] + 2.0) >= 2:
+                            jpg = _band_jpg(0.0, min(0.24 * ph, a[3] + 0.015 * ph))
+                            if jpg:
+                                extra_bands.append(("top_gap", jpg))
+                            break
+        return {"jpegs": jpegs, "col_parts": col_parts, "extra_bands": extra_bands, "noisy": noisy, "tilt": tilt, "gaps": gaps,
+                "has_table": has_table, "table_count": n_tables, "table_top": table_top, "line_boxes": line_boxes, "pw": pw, "ph": ph}
+
+    def scan_lines(self, i):
+        """Fast pure-geometry line boxes and 1D shape signatures for realigning stored text on one scanned page."""
+        from . import layout
+        page = self.pdf[i]
+        raw = layout.Page(page)
+        pw, ph = raw.w, raw.h
         image, scale = self.render(i, dpi=200)
         if max(image.size) > 2000:
             before = max(image.size)
             image.thumbnail((2000, 2000))
             scale *= max(image.size) / max(1, before)
-        noisy = layout.noise_ratio(image) >= 0.005
-        figs = layout.scan_figures(image, scale, raw.frame)
+        figs = layout.scan_figures(image, scale, raw.frame, raw.images)
         tilt, gaps = layout.image_columns(image, pw, ph)
-        n_tables, table_top = layout.ruled_table_clusters(image, figs, pw, ph)
-        has_table = n_tables > 0
-        line_boxes = layout.scan_line_boxes(image, pw, ph, gaps=gaps, tilt=tilt, fig_boxes=figs)
-        clean = _smooth_speckled(image, dpi=200)
-        if tilt:
-            clean = clean.rotate(tilt, resample=3, fillcolor=clean.resize((1, 1)).getpixel((0, 0)))
-        w, h, jpegs = *clean.size, []
-        sx = w / max(1.0, pw)
-        edges = [0, *(int(round(g * sx)) for g in gaps), w]
-        for x0, x1 in zip(edges, edges[1:]):
-            buf = io.BytesIO()
-            clean.crop((x0, 0, x1, h)).save(buf, "JPEG", quality=90)
-            jpegs.append(buf.getvalue())
-        return {"jpegs": jpegs, "noisy": noisy, "tilt": tilt, "gaps": gaps,
-                "has_table": has_table, "table_count": n_tables, "table_top": table_top, "line_boxes": line_boxes, "pw": pw, "ph": ph}
+        line_boxes, line_sigs = layout.scan_lines(image, pw, ph, gaps=gaps, tilt=tilt, fig_boxes=figs)
+        return {
+            "line_boxes": line_boxes,
+            "line_sigs": [[[round(v, 3) for v in row] for row in s.tolist()] if s is not None else None for s in line_sigs],
+            "pw": pw,
+            "ph": ph,
+        }
 
     def crop(self, i, box, words, most):
         w = max(1, box[2] - box[0])

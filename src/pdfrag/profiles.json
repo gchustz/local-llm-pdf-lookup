@@ -1,10 +1,15 @@
 {
   "chat": {
     "gemma-4-12b-qat": {
+      "quick": ["--spec-type", "ngram-simple"],
       "name": "Gemma 4 12B",
+      "plain": "The faster one: about 6 seconds for an answer on a fast graphics card (RTX 3090). Most of our testing was done with it.",
       "default": true,
+      "recommended": true,
+      "tier": 1,
       "measured": "Tested in December 2026: answers rated 7.5 of 10 on average, about 5 seconds for an answer on an NVIDIA RTX 3090. Needs a graphics card with 10 GB.",
       "card_gb": 10,
+      "mac_gb": 16,
       "ctx": {
         "8": 8192,
         "10": 16384,
@@ -33,25 +38,25 @@
           "ctx": 12288,
           "picture_args": [
             "--image-max-tokens",
-            560,
+            840,
             "-b",
             2048,
             "-ub",
-            576
+            896
           ],
-          "need_mib": 9416,
-          "note": "need_mib: our servers' peak while adding and answering (2026-12-18: measured 9,375 MiB with -ub 576 beside whole embedder on RTX 3090, +96 MiB over -ub 512, unlocks full 560 image tokens with no llama-server cap warning); quality level with sharp on visual and historical (+0.00 +- 0.39)"
+          "need_mib": 9618,
+          "note": "need_mib: our servers' peak while adding and answering (2026-12-19: measured 9,618 MiB = 9.39 GB across full 14-scanned-doc ingest/OCR/enrich at 840 image tokens, -ub 896 and ctx 12288 beside embedder on RTX 3090; 9,575 MiB on 10k-token answer + 840-token image + 4-slot embedder; keeps full 840-token scan and picture fidelity within the 9.5 GB 10 GB-card budget)"
         },
         {
           "name": "kv8",
           "ctx": 12288,
           "picture_args": [
             "--image-max-tokens",
-            560,
+            840,
             "-b",
             2048,
             "-ub",
-            576
+            896
           ],
           "args": [
             "-ctk",
@@ -59,19 +64,19 @@
             "-ctv",
             "q8_0"
           ],
-          "need_mib": 9125,
-          "note": "need_mib: our servers' peak while adding and answering (2026-12-16); all on the card, the cache of the context in 8 bits"
+          "need_mib": 9209,
+          "note": "need_mib: our servers' peak while adding and answering (2026-12-19: measured 9,209 MiB = 8.99 GB with 840 image tokens, -ub 896 and 8-bit KV cache beside embedder on RTX 3090; full 840-token scan and picture fidelity on a busy 10 GB card)"
         },
         {
           "name": "small",
           "ctx": 8192,
           "picture_args": [
             "--image-max-tokens",
-            560,
+            840,
             "-b",
             2048,
             "-ub",
-            576
+            896
           ],
           "args": [
             "-ctk",
@@ -79,8 +84,8 @@
             "-ctv",
             "q8_0"
           ],
-          "need_mib": 9088,
-          "note": "need_mib: our servers' peak while adding and answering (2026-12-16); the cache in 8 bits and half the context"
+          "need_mib": 9169,
+          "note": "need_mib: our servers' peak while adding and answering (2026-12-19: measured 9,169 MiB = 8.95 GB with 840 image tokens, -ub 896, 8-bit KV cache and 8k context beside embedder on RTX 3090)"
         },
         {
           "name": "lean",
@@ -184,6 +189,178 @@
           },
           "need_mib": 7040,
           "note": "q3 all on the graphics card, nothing on the processor, by taking turns (a small 8 GB card shared with other programs, a T1000, 2026-12-17): while documents wait to be described the server runs with the part that reads pictures and the smaller context of swap.ctx, else without it and with the whole context; chosen only by name (PDFRAG_LEVEL). need_mib measured on a shared 8 GB T1000 (2026-12-17, 61 documents, 882 pages, 22 questions): our servers' peak 7,037 MiB, in the answers turn while pages were read and the search model ran 4 slots (pictures turn 6,667, answering 6,399; the other program's 98 MiB left out). swap.ctx 6,144 rather than 4,096 so that a library card (9,000 characters and 500 tokens) and a close reading of a scan (a picture and up to 3,500 tokens) fit"
+        }
+      ]
+    },
+    "gpt-oss-20b-mxfp4": {
+      "name": "GPT-OSS 20B",
+      "plain": "A little faster than Gemma 4 12B, with slightly weaker answers.",
+      "recommended": false,
+      "tier": 2,
+      "measured": "Tested in December 2026 on academic (n=32): fast (3.8 s median on a shared RTX 3090, 12,963 MiB peak with the search model) but scored below Gemma 4 12B (7.4-7.6 vs 7.7-7.8). Uses Gemma 4 12B to describe pictures when documents are added.",
+      "card_gb": 16,
+      "mac_gb": 24,
+      "describer": "gemma-4-12b-qat",
+      "reasoning_effort": "low",
+      "ctx": {
+        "16": 16384,
+        "24": 24576
+      },
+      "mute": "",
+      "rules": "",
+      "notes": "Candidate text-only writer (ggml-org/gpt-oss-20b-GGUF MXFP4, 12.1 GB, Apache-2.0); low reasoning effort, reasoning channel kept out of answers; swaps to Gemma 4 12B for describing pictures; did not beat Gemma 4 12B on academic (7.59 Neon / 7.38 Opus vs 7.81 / 7.72)",
+      "spare_mib": 500,
+      "levels": [
+        {
+          "name": "full",
+          "ctx": 16384,
+          "picture_args": [],
+          "need_mib": 13000,
+          "note": "need_mib measured on RTX 3090 (2026-12-18, academic n=32, warm=0, ctx=16384 beside embeddinggemma-2): 12,963 MiB our servers alone; first_word p50 3.13 s, total p50 3.79 s / p90 7.09 s (shared card)"
+        },
+        {
+          "name": "kv8",
+          "ctx": 12288,
+          "picture_args": [],
+          "args": [
+            "-ctk",
+            "q8_0",
+            "-ctv",
+            "q8_0"
+          ],
+          "need_mib": 12600,
+          "note": "need_mib estimate from full 12,963 MiB with 8-bit KV cache at ctx=12288"
+        }
+      ]
+    },
+    "gemma-4-31b-qat": {
+      "name": "Gemma 4 31B",
+      "plain": "The better answers, and about twice the wait: about 12 seconds on a fast graphics card (RTX 3090).",
+      "recommended": true,
+      "tier": 3,
+      "measured": "Tested in December 2026: answers rated 7.8 of 10 on average (8.8 of 10 on common questions), about 12 seconds for an answer on an NVIDIA RTX 3090 (p90 18 s, first word 10 s). Needs a 24 GB graphics card or a Mac with 32 GB or more.",
+      "card_gb": 24,
+      "mac_gb": 32,
+      "ctx": {
+        "24": 16384,
+        "32": 24576
+      },
+      "mute": "<|channel>",
+      "rules": "",
+      "notes": "google/gemma-4-31B-it-qat-q4_0-gguf (17.65 GB + 1.20 GB mmproj, Apache-2.0); 24 GB cards and Macs with 32 GB or more",
+      "spare_mib": 500,
+      "levels": [
+        {
+          "name": "sharp",
+          "ctx": 16384,
+          "picture_args": [
+            "--image-max-tokens",
+            840,
+            "-b",
+            2048,
+            "-ub",
+            896
+          ],
+          "need_mib": 23200,
+          "note": "need_mib measured unshared on RTX 3090 (2026-12-18, academic n=32, warm=0, ctx=16384 with mmproj + embeddinggemma-2): 23,162 MiB our servers alone, 22,488 MiB over idle; first_word p50 9.76 s / p90 12.51 s, total p50 12.33 s / p90 18.41 s / max 21.90 s"
+        },
+        {
+          "name": "light",
+          "ctx": 12288,
+          "picture_args": [
+            "--image-max-tokens",
+            560,
+            "-b",
+            2048,
+            "-ub",
+            576
+          ],
+          "need_mib": 22450,
+          "note": "need_mib measured unshared on RTX 3090 (2026-12-18, ctx=12288 with mmproj + embeddinggemma-2): 22,385 MiB our servers alone (22,385 MiB over idle); first_word 7.9 s, total 10.6 s"
+        },
+        {
+          "name": "kv8",
+          "ctx": 12288,
+          "picture_args": [
+            "--image-max-tokens",
+            560,
+            "-b",
+            2048,
+            "-ub",
+            576
+          ],
+          "args": [
+            "-ctk",
+            "q8_0",
+            "-ctv",
+            "q8_0"
+          ],
+          "need_mib": 21450,
+          "note": "need_mib measured unshared on RTX 3090 (2026-12-18, ctx=12288 + q8_0 KV cache with mmproj + embeddinggemma-2): 21,361 MiB our servers alone (21,361 MiB over idle); fits 24 GB Windows desktop cards cleanly; first_word 7.9 s, total 10.8 s"
+        },
+        {
+          "name": "kv8swap",
+          "ctx": 12288,
+          "picture_args": [
+            "--image-max-tokens",
+            560,
+            "-b",
+            2048,
+            "-ub",
+            576
+          ],
+          "args": [
+            "-ctk",
+            "q8_0",
+            "-ctv",
+            "q8_0"
+          ],
+          "swap": {
+            "ctx": 6144
+          },
+          "need_mib": 20200,
+          "note": "takes turns with mmproj on fuller 24 GB cards; need_mib estimate from measured kv8 (21,361 MiB) minus 1.2 GB mmproj"
+        }
+      ]
+    },
+    "gpt-oss-120b-mxfp4": {
+      "name": "GPT-OSS 120B",
+      "plain": "Faster than Gemma 4 12B on a large Mac, with slightly weaker answers that keep less closely to the sources.",
+      "recommended": false,
+      "tier": 4,
+      "measured": "Tested in December 2026 on 160 questions (5 domains) on Apple silicon: faster than Gemma 4 12B (10 s median vs 15 s, p95 16 s), level on Opus (7.06 vs 7.12), below on Neon (7.21 vs 7.43), and weaker on grounding. Uses Gemma 4 12B to describe pictures when documents are added.",
+      "card_gb": 80,
+      "mac_gb": 96,
+      "describer": "gemma-4-12b-qat",
+      "reasoning_effort": "low",
+      "ctx": {
+        "80": 16384,
+        "96": 24576
+      },
+      "mute": "",
+      "rules": "",
+      "notes": "Text-only writer (ggml-org/gpt-oss-120b-GGUF MXFP4, 63.4 GB, Apache-2.0); low reasoning effort, reasoning channel kept out of answers; swaps to Gemma 4 12B for describing pictures; 160q across 5 domains (academic, education, finance, government, historical): Opus 7.06 vs 7.12 (-0.06 +- 0.22, grounded 7.72 vs 8.10), Neon 7.21 vs 7.43 (-0.23 +- 0.24, grounded 7.67 vs 8.32), Apple silicon total p50 10.0 s / p95 16.3 s vs 14.8 s / 27.2 s for 12B",
+      "spare_mib": 2000,
+      "levels": [
+        {
+          "name": "full",
+          "ctx": 16384,
+          "picture_args": [],
+          "need_mib": 68000,
+          "note": "need_mib estimate until measured on 96 GB+ Mac / 80 GB GPU"
+        },
+        {
+          "name": "kv8",
+          "ctx": 12288,
+          "picture_args": [],
+          "args": [
+            "-ctk",
+            "q8_0",
+            "-ctv",
+            "q8_0"
+          ],
+          "need_mib": 65000,
+          "note": "need_mib estimate until measured on 96 GB+ Mac / 80 GB GPU"
         }
       ]
     }

@@ -7,6 +7,19 @@ from .search import STOP
 NUMBER = re.compile(r"\d")
 PAGES = re.compile(r"[,;]?\s*\b(?:pages?|pp?\.)\s*\d+(?:\s*(?:-|–|to|and)\s*\d+)?", re.I)
 CITED = re.compile(r"([^\[\]]+?)((?:\s*\[\d+(?:\s*,\s*\d+)*\])+)")
+NORM = str.maketrans({
+    "\u2010": "-",  # hyphen
+    "\u2011": "-",  # non-breaking hyphen
+    "\u2012": "-",  # figure dash
+    "\u00a0": " ",  # no-break space
+    "\u202f": " ",  # narrow no-break space
+    "\u2007": " ",  # figure space
+})
+
+
+# the start of a sentence that a page break cut stands before the next page's text, but the page before holds it (historical-09 in g39: the fund's total led to
+# the coupon on the next page)
+FOOT = re.compile(r"\(from the foot of page \d+: (?:[^()]|\([^()]*\))*\) ?")
 
 
 def shown_in(given):
@@ -14,7 +27,7 @@ def shown_in(given):
     heads = list(re.finditer(r"^\[(\d+)\] \"", given, re.M))
     out = {}
     for h, end in zip(heads, [*(x.start() for x in heads[1:]), len(given)]):
-        out[int(h[1])] = out.get(int(h[1]), "") + " " + given[h.end() - 1:end]
+        out[int(h[1])] = out.get(int(h[1]), "") + " " + FOOT.sub("", given[h.end() - 1:end])
     return out
 
 
@@ -25,11 +38,33 @@ def weighed(text):
 
 
 def plain(text):
-    """[10, page 3] and [Passage 10; passage 12, p. 4] are markers too: they become [10] and [10][12]."""
+    """Normalise look-alike hyphens/spaces and citation brackets: [10, page 3], [Passage 10; passage 12, p. 4], and 【1】 become [10] and [10][12] without doubling."""
+    text = text.translate(NORM)
+
+    def lenticular(m):
+        head = re.sub(r":\d+", "", m[1].split("\u2020", 1)[0])
+        head = re.sub(r"\bpassages?\b", " ", PAGES.sub("", head), flags=re.I)
+        ns = list(dict.fromkeys(re.findall(r"\d+", head)))
+        return (" " + "".join(f"[{n}]" for n in ns)) if ns else ""
+
+    text = re.sub(r"[ \t]*\u3010([^\u3010\u3011\n]{1,80})\u3011", lenticular, text)
+
     def fix(m):
         rest = re.sub(r"\bpassages?\b", " ", PAGES.sub("", m[1]), flags=re.I)
         return "".join(f"[{n}]" for n in re.findall(r"\d+", rest)) if re.fullmatch(r"(?:\s|\d|[,;]|and)*\d(?:\s|\d|[,;]|and)*", rest) else m[0]
-    return re.sub(r"\[([^\[\]\n]{1,80})\](?!\()", fix, text)
+
+    text = re.sub(r"\[([^\[\]\n]{1,80})\](?!\()", fix, text)
+    # Collapse adjacent duplicate/spaced markers like [1] [1] or [1][1] -> [1]
+    text = re.sub(r"(\[\d+\](?:[ \t]*\[\d+\])+)", lambda m: "".join(f"[{n}]" for n in dict.fromkeys(re.findall(r"\d+", m[1]))), text)
+    # Collapse doubled markers across sentence punctuation like "foo [1]. [1]" -> "foo [1]."
+    def dedup_punct(m):
+        a = list(dict.fromkeys(re.findall(r"\d+", m[1])))
+        b = list(dict.fromkeys(re.findall(r"\d+", m[3])))
+        if set(b) <= set(a):
+            return "".join(f"[{n}]" for n in a) + m[2]
+        return m[0]
+    text = re.sub(r"((?:\[\d+\])+)([.!?])[ \t]+((?:\[\d+\])+)[.!?]?(?=$|[\s\n])", dedup_punct, text)
+    return text
 
 
 RARE = 1  # 1: a word counts less the more of the shown passages hold it ("10" that is also "10 cm" elsewhere; g23 home-04 kept the wrong page)

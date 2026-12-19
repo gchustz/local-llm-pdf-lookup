@@ -35,7 +35,7 @@ def main():
             def call(path, body=None):
                 r = urllib.request.Request(f"{url[1]}{path}?token={url[2]}", None if body is None else json.dumps(body).encode(), {"Content-Type": "application/json"})
                 return urllib.request.urlopen(r, timeout=30).read().decode("utf-8")
-            offered = re.search(r'name="pack" value="ttrpg">\s*TTRPG sourcebooks', call("/")) is not None
+            offered = re.search(r'name="pack" value="ttrpg">\s*[^<]*TTRPG', call("/")) is not None
             before = json.loads(call("/api/state"))["pack"]
             call("/api/set", {"name": "pack", "value": "ttrpg"})
             loaded = json.loads(call("/api/state"))["pack"]

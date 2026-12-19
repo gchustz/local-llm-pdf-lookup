@@ -1,6 +1,6 @@
 @echo off
 rem Builds the Windows program and its installer. Run it in the folder that holds app, venv, llama and nsis-3.13.
-rem Set APP to another folder with the code when jobs are running from app.
+rem Set APP to build from another folder with the code (default: app).
 if not defined APP set APP=app
 set PYTHONUTF8=1
 set LLAMA=%CD%\llama\b13335

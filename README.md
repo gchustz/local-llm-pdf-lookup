@@ -4,12 +4,12 @@ Search a folder of PDFs and get a short answer with links to the pages it came f
 Click a numbered citation to open the PDF at the highlighted passage. You can also
 look for pictures, search scanned pages and choose which books to include in answers.
 
-For tabletop RPG books, set **Library type** to **TTRPG sourcebooks** under
+For tabletop RPG books, set **Library type** to **Tabletop role-playing books (TTRPG)** under
 **Settings and help** before adding them: the app then also finds stat blocks, spells,
 magic items and random tables, and cites the page each comes from.
 
 **Your library stays on your computer.** After the initial model download, the app
-runs fully locally and works offline. Its servers listen only on `127.0.0.1`.
+runs fully locally and works offline. Its servers listen only on `127.0.0.1` (an optional `--serve ADDRESS` mode, off by default, listens instead on an address of a private VPN in the shared CGNAT range, for use from your own other devices).
 It sends no telemetry and uses no cloud inference.
 
 ## Install from GitHub Releases
@@ -72,7 +72,7 @@ services for synthetic test data only. Never give them your own PDFs or library.
 - At this model size, fine picture details such as clock hands, small initials and
   exact counts are unreliable.
 - On a base M1 16 GB Mac, memory is tight and written answers take about 60 s median (80 s slowest) while page search is instant. Close other large apps or switch to **Only find the pages** when memory is tight.
-- On an entry-level 8 GB Turing GPU such as an NVIDIA T1000 on Linux (`PDFRAG_LEVEL=q3swap`), written answers take about 190 s (below the recommended hardware for the under-a-minute target). Cards measured as meeting the under-a-minute target are NVIDIA GeForce RTX 3080 / 3090 class GPUs (10+ GB VRAM, ~5 s median / under 14 s p95) and Apple silicon 16 GB+ Macs (~60 s median on base M1).
+- On an entry-level 8 GB Turing GPU such as an NVIDIA T1000 on Linux (`PDFRAG_LEVEL=q3swap`), written answers take about 190 s (below the recommended hardware for the under-a-minute target). Measured on an NVIDIA GeForce RTX 3090: about 6 s median for a whole answer (under 14 s p95) with the 10 GB settings; a 10 GB RTX 3080 has less memory bandwidth and is estimated at a little slower and Apple silicon 16 GB+ Macs (~60 s median on base M1).
 
 AI agents wrote most of this project. It is provided **as is**, without warranty,
 under the [MIT licence](LICENSE). Third-party software and models have their own licences.

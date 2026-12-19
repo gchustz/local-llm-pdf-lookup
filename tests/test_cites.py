@@ -57,3 +57,19 @@ def test_a_marker_with_a_page_number_is_still_a_marker():
     assert plain("Both say so [6, p. 1; 7, pages 2-3] and [Passage 4].") == "Both say so [6][7] and [4]."
     assert plain("See [1, 2] and [3][4].") == "See [1][2] and [3][4]."
     assert plain("The form says [blank] and [page 3] and [10 mg, page 2].") == "The form says [blank] and [page 3] and [10 mg, page 2]."
+
+
+def test_lenticular_brackets_and_unicode_hyphens_spaces_are_normalised():
+    from pdfrag.cites import plain
+    # Lenticular CJK brackets converted and deduplicated against trailing [n]
+    assert plain("Registered as OSR-2018-0417\u30101\u3011. [1]") == "Registered as OSR-2018-0417 [1]."
+    assert plain("Registered as OSR-2018-0417\u30101\u3011. [1].") == "Registered as OSR-2018-0417 [1]."
+    assert plain("Registered as OSR-2018-0417\u30101\u3011 [1].") == "Registered as OSR-2018-0417 [1]."
+    assert plain("Registered as OSR-2018-0417\u30101\u3011.") == "Registered as OSR-2018-0417 [1]."
+    assert plain("Both\u30101, 2\u3011. [1][2] Next sentence [3].") == "Both [1][2]. Next sentence [3]."
+    assert plain("Line ref\u30101:2\u2020L10-L14\u3011. [1]") == "Line ref [1]."
+    assert plain("No number\u3010source\u3011. [1]") == "No number. [1]"
+    # U+2010/2011/2012 normalised to ASCII hyphen-minus; narrow/no-break spaces normalised to ASCII space; en/em dashes preserved
+    assert plain("IDs OSR\u20112018\u20110417, KD\u2010SOIL\u20120193, 50\u202f\u00b5g, 10\u00a0mg, 30\u201360 cm \u2014 noted [1].") == (
+        "IDs OSR-2018-0417, KD-SOIL-0193, 50 \u00b5g, 10 mg, 30\u201360 cm \u2014 noted [1]."
+    )

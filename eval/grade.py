@@ -119,7 +119,7 @@ def main():
     p.add_argument("--workers", type=int, default=3)
     p.add_argument("--rubric", type=int, default=1, help="2: also the note on books the true facts don't come from (OTHER_BOOKS), from 2026-12-17")
     p.add_argument("--timing", action="store_true", help="put the median answer time into the rubric (speed checks only); "
-                   "left out by default since 2026-12-18, so accuracy runs on a shared card are graded on accuracy alone")
+                   "left out by default since 2026-12-18, so accuracy runs are graded on accuracy alone (timings vary with other load on the card)")
     a = p.parse_args()
     domain = next(d for d in tomllib.loads((ROOT / "corpus/domains.toml").read_text())["domain"] if d["id"] == a.domain)
     facts = {f["id"]: f for f in json.loads((ROOT / "corpus/content" / a.domain / "plan.json").read_text())["facts"]}

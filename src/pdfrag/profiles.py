@@ -49,6 +49,27 @@ def swapping(level):
     return level.get("swap")
 
 
+def describer(profile):
+    """Another chat profile that reads pictures while documents are added, when this profile writes answers only (no mmproj), or None."""
+    return profile.get("describer")
+
+
+def fits(profile, room_mib, usable=None):
+    """Whether at least one non-swapping level of this profile fits in room_mib (or room_mib is unknown)."""
+    if room_mib is None:
+        return bool(profile.get("default"))
+    levels = profile.get("levels") or [{"name": "only"}]
+    sized = [x for x in levels if not swapping(x) and (usable is None or usable(x))]
+    return any(x.get("need_mib") is None or x["need_mib"] + profile.get("spare_mib", 0) <= room_mib for x in sized)
+
+
+def best_fit(kind, room_mib, usable_of=None):
+    """The highest-tier recommended profile of this kind that fits room_mib, falling back to the default."""
+    ok = [(p.get("tier", 0), m) for m, p in PROFILES[kind].items()
+          if p.get("recommended", p.get("default")) and fits(p, room_mib, usable_of(m) if usable_of else None)]
+    return max(ok)[1] if ok else default(kind)
+
+
 def named(profile, name, ctx):
     """The level of that name, as level() would give it: for measuring one level by itself."""
     for x in profile.get("levels") or []:
@@ -60,4 +81,4 @@ def named(profile, name, ctx):
 def files(manifest, model):
     """(the model file, the file for pictures or None) of a model in models.json."""
     names = [f["name"] for f in manifest[model]["files"]]
-    return next(n for n in names if not n.startswith("mmproj")), next((n for n in names if n.startswith("mmproj")), None)
+    return next(n for n in names if "mmproj" not in n), next((n for n in names if "mmproj" in n), None)

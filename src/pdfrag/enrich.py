@@ -8,7 +8,7 @@ import io
 import json
 import re
 
-from . import document, layout, places
+from . import clock, document, layout, places
 from .answer import with_legend
 from .packs import Pack
 from .reader import Reader, ReaderError, _smooth_speckled
@@ -17,23 +17,30 @@ CARD = {"type": "object", "additionalProperties": False, "required": ["title", "
     "title": {"type": "string"}, "kind": {"type": "string"}, "date": {"type": "string"}, "about": {"type": "string"},
     "topics": {"type": "array", "items": {"type": "string"}, "maxItems": 12}, "replaces": {"type": "string"}}}
 CARD_ASK = """Fill in a library card for this document.
-title: as printed. kind: what it is, in two to five words. date: the date that it carries (issue, edition, signing or effective date), written as
+title: as printed. kind: what it is, in two to five words. date: the document's own cover, header or latest issue date (not an earlier first-part date in a multi-part bundle), written as
 YYYY-MM-DD, YYYY-MM or YYYY; "" if it has none. about: two sentences on what it covers and who it is for. topics: the specific things
 that someone would look up in it. replaces: the document or edition that it amends, corrects or replaces, "" if it doesn't say."""
 PICTURE_ASK = """Describe this picture so that someone who half remembers it can find it, and so that specific questions about it can be answered.
 Start with what kind of picture it is and what it shows. Then give the visible details:
-- People, creatures, buildings and objects with their exact colours (part by part, if a thing has several), clothes, hairstyles, distinctive marks (scars, tattoos, breeds, furniture leg shapes, building materials such as brick or stone), poses and exact counts (including fingers, limbs, objects, panels or hooks when unusual or clearly countable); what is left, right, above, in front or behind; the background including anyone visible through windows or doorways. Say "their own left" or "their own right" for a body side (remembering that when a person faces the viewer, the viewer's left is the person's own right).
+- People, creatures, buildings and objects with their exact visible hues (part by part if an object has two colours — name the actual bright hue you see, such as orange, red, yellow, teal or dark brown, rather than defaulting brightly tinted or painted surfaces to light brown), clothes, hairstyles, distinctive marks (scars, tattoos, breeds, furniture leg shapes, building materials such as brick or stone), poses and exact counts (write both word and numeral, e.g. seven (7), for fingers, limbs, objects, panels, boxes, cells or hooks when unusual or clearly countable, plus numbered or lettered ranges concisely such as 0–11, 1–4 or A–G); what is left, right, above, in front or behind; the background including anyone visible through windows or doorways. Say "their own left" or "their own right" for a body side (remembering that when a person faces the viewer, the viewer's left is the person's own right).
 - Every legible label, price, number, date, time, axis, stamp, sign, overprint (including coloured text stamped over other text), carving, handwriting and clock face (tracing the short hour hand and long minute hand separately), quoted word for word.
-- Arrow and rotation directions (explicitly state clockwise or anticlockwise). For a map or plan, say where each labelled place lies, including vertical or rotated labels. For a chart, give its values and trend. For a wiring or technical drawing, say what connects to what. For multi-panel comics or multi-part sheets, describe each panel or view including background figures and objects without repeating long speech bubbles already given.
+- Arrow and rotation directions (explicitly state clockwise or anticlockwise). For a map or plan, say where each labelled place lies using compass directions (north, south-west, etc.), including vertical or rotated labels. For a chart, give its trend and printed values; for unlabelled points estimated from an axis, say "approximately" rather than stating an exact number. For a wiring or technical drawing, say what connects to what. For multi-panel comics or multi-part sheets, describe each panel or view including background figures and objects without repeating long speech bubbles already given.
+When items are numbered or lettered sequentially, always state both the count (word and numeral) and compact range (for example, "four numbered cells (1-4)" or "seven lettered boxes (A-G)").
 Only what is visible, in at most 260 words, no introduction."""
 
 TEXT_READ_ASK = """List every visible sign, stamp, overprint, title, label, price, date, time and number in this picture verbatim, keeping each phrase or line together on one line (never one word per line). Copy every digit exactly as printed. Only what is clearly legible, no introduction."""
 
-CLOCK_ASK = """Look ONLY at the clock face or watch in these images (the whole picture followed by overlapping zoomed quadrants).
-On a standard clock face: 12 (XII) is at the top, 2 (II) is upper-right, 3 (III) is right, 4 (IV) is lower-right, 6 (VI) is bottom, 9 (IX) is left.
-1. Where on the dial does the SHORTER (hour) hand point (direction on the face, e.g. lower-right, and its number or Roman numeral)?
-2. Where on the dial does the LONGER (minute) hand point (direction on the face, e.g. upper-right, and its number or Roman numeral; multiply by 5 for minutes)?
-3. Give the exact time as H:MM (and in words). If there is no legible clock face, reply: NO CLOCK"""
+RADIAL_ASK = """Look ONLY at the numbered radial lines around the centre point in this diagram.
+1. State the exact compact range of labels (for example: 0-11 h).
+2. State where 0 h sits (top, bottom, left or right) and where 3 h sits (left or right).
+3. Remember: if 0 h is at the top and 3 h is on the LEFT, the progression is ANTICLOCKWISE (Northern Hemisphere); if 0 h is at the top and 3 h is on the RIGHT, it is CLOCKWISE. State the progression direction clearly."""
+
+CHARACTER_MARK_ASK = """Inspect the faces closely in these four zoomed quadrants.
+1. Facial marks: look right beneath each eye and on the cheeks for any subtle scar, crescent mark, mole or tattoo. State its exact shape and which eye/side of the person's OWN face it is on (when a person faces the viewer, the viewer's LEFT is the person's OWN RIGHT).
+2. Hair and clothing details: briefly confirm hair style/colour and distinctive clothing or accessories.
+Be concise and report only what is actually visible."""
+
+VERIFY_DATES_ASK = """Look closely at this scanned page excerpt. List every printed 4-digit year or date you can read, each with the 3 to 5 words immediately before it, one per line. Read each digit directly from the image without assuming consecutive rows share the same year. If no 4-digit year appears, reply: NONE"""
 
 # Without the line on headings it writes them as plain lines, and then nobody knows which meeting or invoice a passage belongs to.
 SCAN_ASK = """Transcribe this page to Markdown, word for word and in reading order. Put each heading on a line of its own that starts with #, ## or ###, by its rank on the page.
@@ -45,11 +52,30 @@ VERIFY_NAME_ASK = """Look closely at this zoomed excerpt from a scanned page. On
 
 _TEXT_RETRY_CUE = re.compile(r"\b(stamp\w*|overprint\w*|crossed out|illegible|unclear|poster|plat\b|sign\b|notice|margin|carved|engraved)\b", re.I)
 _CLOCK_CUE = re.compile(
-    r"\b(?:wall\s+clock|clock\s+face|clock\s+tower|grandfather\s+clock|alarm\s+clock|pocket\s+watch|wristwatch|"
-    r"analog\s+clock|clock\s+(?:with|showing|shows|reads|reading|hands|on\s+the)|shows?\s+the\s+time)\b",
+    r"\b(?:wall\s+clock|clock\s+face|watch\s+face|clock\s+tower|grandfather\s+clock|alarm\s+clock|pocket\s+watch|wristwatch|"
+    r"analog\s+clock|(?:gold|silver|brass|round|hanging)\s+clock|"
+    r"clock\s+(?:with|showing|shows|reads|reading|hands|hangs|hanging|on\s+the)|shows?\s+the\s+time)\b|"
+    r"\bclock\b[^.?!\n]{0,40}\b(?:time|hands?|o['’]clock|\d{1,2}:\d{2})\b",
     re.I,
 )
-_NO_CLOCK_REPLY = re.compile(r"\b(?:no\s+clock|no\s+(?:traditional|standard|legible|analog)\s+clock)\b", re.I)
+_NO_CLOCK_REPLY = re.compile(r"\b(?:no\s+clock|no\s+(?:traditional|standard|legible|analog|two-handed)\s+clock)\b", re.I)
+_CLOCK_HAND_SENT = re.compile(
+    r"\b(?:hour\s+hand|minute\s+hand)\b|"
+    r"\b(?:its|the)\s+hands\b[^.?!\n]{0,60}\b(?:point\w*|set|show\w*|read\w*|o['’]clock|\d{1,2}:\d{2}|numeral|mark)\b|"
+    r"\b(?:clock|watch)\b[^.?!\n]{0,80}\b(?:points?|shows?|showing|reads?|reading|time|hands?|o['’]clock|\d{1,2}:\d{2}|approximately)\b|"
+    r"\b(?:time|o['’]clock|\d{1,2}:\d{2})\b[^.?!\n]{0,60}\b(?:clock|watch)\b",
+    re.I,
+)
+_CLOCK_CLAIM_SENT = re.compile(
+    r"\b(?:clock|watch)\b[^.?!\n]{0,80}\b(?:hangs?|hanging|wall|shows?|showing|reads?|reading|time|hands?|o['’]clock|\d{1,2}:\d{2}|approximately)\b",
+    re.I,
+)
+_RADIAL_CUE = re.compile(r"(?:\b0\s*h\b.{0,220}\b3\s*h\b|\b3\s*h\b.{0,220}\b0\s*h\b)", re.S | re.I)
+_CHARACTER_CUE = re.compile(r"\b(?:turnaround|character\s+(?:design\s+)?sheet|three-quarter|expression\s+sheet)\b", re.I)
+_YEAR_TOK = re.compile(r"\b(1[789]\d\d|20\d\d)\b")
+_CAPTION_LEAD = re.compile(r"^(?:fig(?:ure)?\.?|plate|chart|map|diagram|table|exhibit)\b", re.I)
+_BRACKET_FIELD = re.compile(r"\[[A-Za-z][A-Za-z0-9 /_-]{2,28}\]")
+_PIC_CODE_SIG = re.compile(r"\d|[£$€%]|\b[A-Z]{3,}\b")
 _NUM_TOK = re.compile(r"[A-Za-z0-9$£€#]+(?:[-–/:.,°'][A-Za-z0-9$£€°%]+)*")
 _PROP_TOK = re.compile(r"\b[A-Z][a-z]{3,}\b")
 _OCR_GARBLE_NUM = re.compile(r"(?:[0-9]l|^l[0-9]|[0-9]\.[lI]|:[0-9]*O|[0-9.]O[0-9]|^dl[0-9]|T\d+e$|/[A-Z]l$)")
@@ -59,24 +85,57 @@ def tokens(text):
     return re.findall(r"[^\W_]{3,}", text.casefold())
 
 
+_MD_SEP_ROW = re.compile(r"^\|\s*:?-{2,}:?\s*(?:\|\s*:?-{2,}:?\s*)+\|?$")
+
+
+def _chat_image_tokens(chat):
+    """Return the chat server's configured --image-max-tokens budget (default 840 when unknown)."""
+    val = getattr(chat, "image_tokens", None)
+    if isinstance(val, int) and val > 0:
+        return val
+    args = getattr(getattr(chat, "proc", None), "args", None) or ()
+    for i, tok in enumerate(args):
+        if str(tok) == "--image-max-tokens" and i + 1 < len(args):
+            try:
+                return int(args[i + 1])
+            except (TypeError, ValueError):
+                pass
+    return 840
+
+
 def _join_strips(chunks):
-    """Join overlapping vertical strips, dropping duplicated lines at strip boundaries."""
+    """Join overlapping vertical strips, dropping duplicated lines (and orphan table separators) at strip boundaries."""
     if len(chunks) <= 1:
         return "\n\n".join(chunks)
     out = chunks[0].splitlines()
     for ch in chunks[1:]:
         nxt = ch.splitlines()
-        tail = [i for i, l in enumerate(out) if l.strip()][-6:]
-        head = [i for i, l in enumerate(nxt) if l.strip()][:6]
+        tail = [i for i, l in enumerate(out) if l.strip()][-8:]
+        head = [i for i, l in enumerate(nxt) if l.strip()][:8]
         drop = 0
         for hi in head:
-            hl = re.sub(r"\W+", " ", nxt[hi].casefold()).strip()
-            if len(hl) < 12:
+            raw = nxt[hi].strip()
+            if _MD_SEP_ROW.match(raw):
                 continue
-            if any(difflib.SequenceMatcher(None, re.sub(r"\W+", " ", out[ti].casefold()).strip(), hl).ratio() > 0.72 for ti in tail):
+            hl = re.sub(r"\W+", " ", raw.casefold()).strip()
+            is_tbl = raw.startswith("|")
+            if len(hl) < (4 if is_tbl else 12):
+                continue
+            thresh = 0.80 if (is_tbl and len(hl) < 12) else 0.72
+            if any(difflib.SequenceMatcher(None, re.sub(r"\W+", " ", out[ti].casefold()).strip(), hl).ratio() > thresh for ti in tail):
                 drop = hi + 1
+        last_non_empty = next((l.strip() for l in reversed(out) if l.strip()), "")
+        rest = nxt[drop:]
+        if last_non_empty.startswith("|"):
+            while rest and (not rest[0].strip() or _MD_SEP_ROW.match(rest[0].strip())):
+                rest.pop(0)
+            if rest and rest[0].strip().startswith("|"):
+                while out and not out[-1].strip():
+                    out.pop()
+                out.extend(rest)
+                continue
         out.append("")
-        out.extend(nxt[drop:])
+        out.extend(rest)
     return "\n".join(out)
 
 
@@ -152,6 +211,136 @@ def _split_quads(png):
         c.save(buf, "PNG")
         out.append(buf.getvalue())
     return out
+
+
+_ABSENCE_LEAD = re.compile(
+    r"^(?:there\s+(?:are|is)\s+no\b|no\s+(?:legible|visible|printed|written|other|facial|distinctive)?\s*"
+    r"(?:label(?:s|ing|ling)?|prices?|numbers?|dates?|times?|axes|stamps?|signs?|overprints?|carvings?|handwriting|"
+    r"clock\s*faces?|clocks?|watches?|arrows?|rotation\s*directions?|text|words?|marks?|scars?|tattoos?)\b|"
+    r"(?:the\s+|this\s+)?(?:image|picture|illustration|drawing|photo(?:graph)?|panel|scene)\s+"
+    r"(?:contains?|shows?|has)\s+no\b)",
+    re.I,
+)
+_ABSENCE_ITEM = re.compile(
+    r"\b(?:label(?:s|ing|ling)?|prices?|numbers?|dates?|times?|axes|stamps?|signs?|overprints?|carvings?|handwriting|"
+    r"clock\s*faces?|clocks?|watches?|arrows?|rotation|directions?|text|words?|lettering|marks?|scars?|tattoos?)\b",
+    re.I,
+)
+_ABSENCE_POSITIVE = re.compile(r"\b(?:but|except|however|although|though|only|instead|shows?\s+(?!no\b))\b", re.I)
+
+
+def _strip_absence_boilerplate(text):
+    """Drop standalone sentences that merely echo prompt-checklist items as absent
+    (e.g. 'There are no legible labels, prices, dates, times, ..., or clock faces.'),
+    which pollute FTS search and confuse users in previews."""
+    if not text or not text.strip():
+        return text or ""
+    kept_paras = []
+    for para in text.split("\n"):
+        if not para.strip():
+            kept_paras.append(para)
+            continue
+        sents = re.split(r"(?<=[.!?])\s+", para.strip())
+        kept = [
+            s for s in sents
+            if not (_ABSENCE_LEAD.match(s) and _ABSENCE_ITEM.search(s) and not _ABSENCE_POSITIVE.search(s))
+        ]
+        if kept:
+            kept_paras.append(" ".join(kept))
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(kept_paras)).strip()
+
+
+_OCR_CONFUSABLES = ({"i", "l", "1"}, {"o", "0"})
+
+
+def _is_distinct_label_tok(w):
+    return len(w) >= 5 and (any(c.isdigit() for c in w) or sum(c.isupper() for c in w) >= 2 or (w[0].isupper() and any(c.islower() for c in w)))
+
+
+def _is_non_ocr_edit1(a, b):
+    """True when same-length tokens a and b differ by exactly 1 non-confusable character (not i/l/1 or o/0)."""
+    al, bl = a.casefold(), b.casefold()
+    if len(al) != len(bl) or al == bl:
+        return False
+    diffs = [(x, y) for x, y in zip(al, bl) if x != y]
+    if len(diffs) != 1:
+        return False
+    x, y = diffs[0]
+    return not any(x in grp and y in grp for grp in _OCR_CONFUSABLES)
+
+
+def _reconcile_pic_ocr_labels(words, clean_old):
+    """Guard against VLM cross-label assimilation on pictures that carry two look-alike labels
+    (e.g. two similar drug/part/model names differing by 1 character): when OCR/vector labels in clean_old
+    explicitly contain both tok_a and tok_b, and VLM prose places tok_a inside tok_b's exclusive 2-token context,
+    restore tok_b's verbatim spelling."""
+    if not words or not clean_old or " | " not in clean_old:
+        return words
+    segs = [seg.strip() for ln in clean_old.splitlines() if " | " in ln for seg in ln.split(" | ") if seg.strip()]
+    if len(segs) < 2:
+        return words
+    tok_ctx_after = collections.defaultdict(set)
+    tok_ctx_before = collections.defaultdict(set)
+    distinct_toks = {}
+    for seg in segs:
+        toks = re.findall(r"[A-Za-z0-9]+", seg)
+        for i, tok in enumerate(toks):
+            if not _is_distinct_label_tok(tok):
+                continue
+            key = tok.casefold()
+            distinct_toks.setdefault(key, tok)
+            if i + 2 < len(toks):
+                tok_ctx_after[key].add((toks[i + 1].casefold(), toks[i + 2].casefold(), toks[i + 1], toks[i + 2]))
+            if i >= 2:
+                tok_ctx_before[key].add((toks[i - 2].casefold(), toks[i - 1].casefold(), toks[i - 2], toks[i - 1]))
+    keys = list(distinct_toks)
+    if len(keys) < 2:
+        return words
+    out = words
+    for kb in keys:
+        tb = distinct_toks[kb]
+        for ka in keys:
+            if ka == kb or not _is_non_ocr_edit1(distinct_toks[ka], tb):
+                continue
+            ta = distinct_toks[ka]
+            a_after = {(c1, c2) for c1, c2, _, _ in tok_ctx_after[ka]}
+            a_before = {(c1, c2) for c1, c2, _, _ in tok_ctx_before[ka]}
+            for c1, c2, r1, r2 in tok_ctx_after[kb]:
+                if (c1, c2) in a_after:
+                    continue
+                pat = re.compile(r"\b" + re.escape(ta) + r"(\s+" + re.escape(r1) + r"\s+" + re.escape(r2) + r")\b", re.I)
+                out = pat.sub(lambda m, rep=tb: rep + m.group(1), out)
+            for c1, c2, r1, r2 in tok_ctx_before[kb]:
+                if (c1, c2) in a_before:
+                    continue
+                pat = re.compile(r"\b(" + re.escape(r1) + r"\s+" + re.escape(r2) + r"\s+)" + re.escape(ta) + r"\b", re.I)
+                out = pat.sub(lambda m, rep=tb: m.group(1) + rep, out)
+    return out
+
+
+def _reconcile_clock(words, clk):
+    """Reconcile a first-pass picture description with the verified close-up clock reading.
+    When clk is empty (e.g. an error), leave words unchanged; when it confirms NO CLOCK, drop
+    hallucinated clock-time sentences and emit no reading line; when a clock is confirmed
+    (an exact 'H:MM' or 'not certain'), drop unverified first-pass hand/time guesses and append
+    one canonical line: 'Close-up clock reading: <H:MM | not certain>'."""
+    if not clk or not clk.strip():
+        return words.strip()
+    no_clock = bool(_NO_CLOCK_REPLY.search(clk))
+    pat = _CLOCK_CLAIM_SENT if no_clock else _CLOCK_HAND_SENT
+    kept_paras = []
+    for para in words.split("\n"):
+        if not para.strip():
+            kept_paras.append(para)
+            continue
+        sents = re.split(r"(?<=[.!?])\s+", para.strip())
+        kept = [s for s in sents if not pat.search(s)]
+        if kept:
+            kept_paras.append(" ".join(kept))
+    cleaned = "\n".join(kept_paras).strip() or words.strip()
+    if no_clock:
+        return cleaned
+    return f"{cleaned}\nClose-up clock reading: {clk}"
 
 
 def _smooth_figure_png(png):
@@ -475,11 +664,12 @@ def html_tables_to_markdown(raw):
 
 
 def _merge_text_and_table(text_out, table_raw, top_first=False):
-    """Merge missing tables from Table Recognition into Text Recognition output without duplicating existing text."""
+    """Merge tables from Table Recognition into Text Recognition output: append missing tables, or replace flattened non-pipe rows with a Markdown table."""
     tables = html_tables_to_markdown(table_raw)
     if not tables:
         return text_out
-    have = set(re.findall(r"[a-z0-9]{2,}", (text_out or "").casefold()))
+    cur = text_out or ""
+    have = set(re.findall(r"[a-z0-9]{2,}", cur.casefold()))
     extra = []
     for tbl in tables:
         toks = re.findall(r"[a-z0-9]{2,}", tbl.casefold())
@@ -489,12 +679,139 @@ def _merge_text_and_table(text_out, table_raw, top_first=False):
         if overlap < 0.75:
             extra.append(tbl)
             have.update(toks)
+        elif "|" not in cur:
+            # Table Recognition parsed a real table whose text was already emitted as flattened non-pipe lines: swap those lines for the Markdown table.
+            tbl_set = set(toks)
+            lines = cur.splitlines()
+            matched = []
+            for idx, ln in enumerate(lines):
+                ltoks = re.findall(r"[a-z0-9]{2,}", ln.casefold())
+                if ltoks and sum(1 for t in ltoks if t in tbl_set) / len(ltoks) >= 0.65:
+                    matched.append(idx)
+            if matched:
+                lo, hi = matched[0], matched[-1]
+                # Keep replacing only when the span is compact (mostly matched lines, not unrelated prose in between).
+                non_blank = [i for i in range(lo, hi + 1) if lines[i].strip()]
+                if non_blank and len(matched) / len(non_blank) >= 0.70:
+                    cur = "\n".join([*lines[:lo], tbl, *lines[hi + 1:]])
     if not extra:
-        return text_out
+        return cur
     merged_tbl = "\n\n".join(extra)
-    if not (text_out or "").strip():
+    if not cur.strip():
         return merged_tbl
-    return f"{merged_tbl}\n\n{text_out.strip()}" if top_first else f"{text_out.strip()}\n\n{merged_tbl}"
+    return f"{merged_tbl}\n\n{cur.strip()}" if top_first else f"{cur.strip()}\n\n{merged_tbl}"
+
+
+def _merge_missing_band(base_text, band_text, position="top"):
+    """Prepend or insert lines from a cropped band whose meaningful tokens are absent from base_text."""
+    if not (band_text or "").strip():
+        return base_text
+    have = set(re.findall(r"[a-z0-9]{3,}", (base_text or "").casefold()))
+    keep = []
+    for raw in band_text.splitlines():
+        s = raw.strip()
+        if not s:
+            continue
+        toks = re.findall(r"[a-z0-9]{3,}", s.casefold())
+        if not toks:
+            continue
+        overlap = sum(1 for t in toks if t in have) / len(toks)
+        if overlap < 0.65:
+            keep.append(s)
+            have.update(toks)
+    if not keep:
+        return base_text
+    chunk = "\n\n".join(keep)
+    if not (base_text or "").strip():
+        return chunk
+    # When a top band recovers a footnote beneath a leading Markdown table, place it right after the table to preserve reading order.
+    if position == "top" and base_text.lstrip().startswith("|"):
+        lines = base_text.splitlines()
+        end = 0
+        while end < len(lines) and (not lines[end].strip() or lines[end].strip().startswith("|")):
+            end += 1
+        head = "\n".join(lines[:end]).rstrip()
+        tail = "\n".join(lines[end:]).lstrip()
+        return f"{head}\n\n{chunk}\n\n{tail}".strip()
+    return f"{chunk}\n\n{base_text.strip()}" if position in ("top", "top_gap", "caption") else f"{base_text.strip()}\n\n{chunk}"
+
+
+def _format_radial_reading(rad_text):
+    """Normalize spaced ranges like '0 h - 11 h' to '0-11 h' and derive clockwise/anticlockwise deterministically from reported 0 h / 3 h positions."""
+    if not (rad_text or "").strip():
+        return ""
+    norm = re.sub(r"\b(\d+)\s*h\s*[-–]\s*(\d+)\s*h\b", r"\1-\2 h", rad_text, flags=re.I)
+    low = norm.casefold()
+    top_0 = bool(re.search(r"\b0\s*h\b.{0,35}\btop\b", low))
+    left_3 = bool(re.search(r"\b3\s*h\b.{0,35}\bleft\b", low))
+    right_3 = bool(re.search(r"\b3\s*h\b.{0,35}\bright\b", low))
+    rng = re.search(r"\b(\d+-\d+\s*h)\b", norm, re.I)
+    r_txt = f" ({rng.group(1)})" if rng else ""
+    if top_0 and left_3 and not right_3:
+        return f"{norm}\nVerified radial direction{r_txt}: anticlockwise (Northern Hemisphere)."
+    if top_0 and right_3 and not left_3:
+        return f"{norm}\nVerified radial direction{r_txt}: clockwise."
+    return norm
+
+
+def _verify_noisy_dates(chat, reader, page_idx, text):
+    """Un-anchored strip year cross-check on single-column noisy scans: patches ONLY same-decade last-digit year slips, leaving prose untouched."""
+    if not text or not _YEAR_TOK.search(text):
+        return text
+    try:
+        parts = 5 if _chat_image_tokens(chat) < 800 else 3
+        strips = reader.scan(page_idx, parts, [], 0.0)
+    except ReaderError:
+        return text
+    if not strips:
+        return text
+    cands = []
+    for jpg in strips:
+        reply = (chat.ask([{"role": "user", "content": [
+            {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(jpg).decode()}},
+            {"type": "text", "text": VERIFY_DATES_ASK}]}], max_tokens=200, check=lambda t, _n: stuck(t)) or "").strip()
+        if not reply or re.fullmatch(r"\W*none\W*", reply, re.I):
+            continue
+        for ln in reply.splitlines():
+            for m in _YEAR_TOK.finditer(ln):
+                yr = m.group(1)
+                pre = ln[:m.start()]
+                words = set(re.findall(r"[a-z]{3,}", pre.casefold()))
+                nums = set(re.findall(r"\b\d{1,3}\b", pre))
+                if words or nums:
+                    cands.append((words, nums, yr))
+    if not cands:
+        return text
+    lines = text.splitlines()
+    for li, gl in enumerate(lines):
+        spans = list(_YEAR_TOK.finditer(gl))
+        if not spans:
+            continue
+        edits = []
+        for m in spans:
+            old_y = m.group(1)
+            win = gl[max(0, m.start() - 48):m.start()]
+            g_words = set(re.findall(r"[a-z]{3,}", win.casefold()))
+            g_nums = set(re.findall(r"\b\d{1,3}\b", win))
+            votes = collections.Counter()
+            for cw, cn, cy in cands:
+                if cy[:3] != old_y[:3]:
+                    continue  # same-decade gate: rejects decade/century hallucinations (e.g. 1926 -> 1956/1986)
+                w_sim = (len(cw & g_words) / len(cw)) if cw else 0.0
+                n_hit = bool(cn and g_nums and (cn & g_nums))
+                if (cw and w_sim >= 0.50 and (not cn or n_hit)) or (n_hit and w_sim >= 0.25):
+                    votes[cy] += 2 if n_hit else 1
+            if not votes:
+                continue
+            best_y, best_v = votes.most_common(1)[0]
+            if best_y != old_y and best_v > votes.get(old_y, 0):
+                edits.append((m.start(), m.end(), best_y))
+        if edits:
+            line = gl
+            for s, e, ny in sorted(edits, reverse=True):
+                line = line[:s] + ny + line[e:]
+            lines[li] = line
+    return "\n".join(lines)
 
 
 def _unseen_word_share(cand_text, ref_text):
@@ -629,11 +946,44 @@ def _clean_pic_ocr(raw):
             out.append(s)
     if not out:
         return ""
+    # Drop short single-token scraps (e.g. "Dri", "ea") that are strict prefixes or suffixes of a longer word already in the label line.
+    words_in = [w for p in out for w in re.findall(r"[a-z]{3,}", p.casefold())]
+    if words_in:
+        out = [p for p in out if not (re.fullmatch(r"[A-Za-z]{2,4}", p) and any(len(w) > len(p) and (w.startswith(p.casefold()) or w.endswith(p.casefold())) for w in words_in))]
+    if not out:
+        return ""
     joined = " | ".join(out)
+    # Reject hallucinated form-letter templates made of bracketed placeholders (e.g. "[Signature] | [Date] | [Company Name]").
+    if len(_BRACKET_FIELD.findall(joined)) >= 2 or all(_BRACKET_FIELD.fullmatch(p) for p in out):
+        return ""
+    # Drop tiny lowercase-only clipped scraps (e.g. "ther | him.") with no digits, no capitals and no 5+ char words.
+    toks = re.findall(r"[A-Za-z0-9]+", joined)
+    if toks and all(len(t) <= 4 for t in toks) and not any(c.isdigit() for c in joined) and not any(t[0].isupper() for t in toks):
+        return ""
     # Require at least one real 3+ char word/code across the whole label line so stray 2-char blips don't pollute photos.
     if not re.search(r"[A-Za-z]{3,}|[A-Za-z]\d+|\d[A-Za-z]|[£$€]\d|\d{4}", joined):
         return ""
     return joined[:1200]
+
+
+def _confirm_pic_ocr(ocr_lbl, words):
+    """True when GPU OCR picture text is corroborated as printed text rather than an invented caption or stray scrap on a textless picture."""
+    if not (ocr_lbl or "").strip():
+        return False
+    lbl_toks = set(re.findall(r"[a-z0-9]{3,}", ocr_lbl.casefold())) or set(re.findall(r"[a-z0-9]{2,}", ocr_lbl.casefold()))
+    if not lbl_toks:
+        return False
+    if _PIC_CODE_SIG.search(ocr_lbl):
+        # Drop tiny uncorroborated coded scraps (e.g. "Uni | nit 4") when zero tokens appear anywhere in the picture description.
+        if len(ocr_lbl) < 14:
+            d_toks = set(re.findall(r"[a-z0-9]{2,}", (words or "").casefold()))
+            return bool(lbl_toks & d_toks)
+        return True
+    # Plain prose / sentence-case OCR without digits, currency or ALL-CAPS codes (such as an OCR model captioning a wordless panel)
+    # is kept as printed text only when the independent picture description quotes at least 25% of its tokens.
+    quoted = " ".join(re.findall(r'["“]([^"”]+)["”]', words or "")).casefold()
+    q_toks = set(re.findall(r"[a-z0-9]{3,}", quoted)) or set(re.findall(r"[a-z0-9]{2,}", quoted))
+    return (len(lbl_toks & q_toks) / len(lbl_toks)) >= 0.25
 
 
 def ocr_pictures(store, ocr, doc, progress=lambda done, total, what: None, stop=None):
@@ -671,8 +1021,19 @@ def ocr_pictures(store, ocr, doc, progress=lambda done, total, what: None, stop=
                 progress(n, len(pending), "reading picture labels")
                 continue
             w, h = im.size
-            # Split wide landscape figures (e.g. side-by-side bays/diagrams) into 2 overlapping halves to keep small labels sharp and avoid cross-column confusion.
-            crops = [im.crop((0, 0, int(w * 0.56), h)), im.crop((int(w * 0.44), 0, w, h))] if (w >= 1.20 * h and w >= 700) else [im]
+            # Split wide landscape figures (e.g. side-by-side bays/diagrams) at the lowest-ink vertical column near centre
+            # so small labels stay sharp without slicing through words at a fixed cut.
+            if w >= 1.20 * h and w >= 700:
+                import numpy as np
+                g = np.asarray(im.convert("L"), dtype=np.float32)
+                paper = float(np.percentile(g, 85))
+                col_ink = (g < (paper - 22.0)).mean(axis=0)
+                lo, hi = int(w * 0.42), int(w * 0.58)
+                split_x = lo + int(np.argmin(col_ink[lo:hi])) if hi > lo else w // 2
+                pad = int(w * 0.06)
+                crops = [im.crop((0, 0, min(w, split_x + pad), h)), im.crop((max(0, split_x - pad), 0, w, h))]
+            else:
+                crops = [im]
             parts = []
             for c in crops:
                 buf = io.BytesIO()
@@ -707,8 +1068,16 @@ def ocr_scans(store, ocr, doc, progress=lambda done, total, what: None, stop=Non
                 out = (ocr.read(jpg, prompt="Text Recognition:", max_tokens=2400, stop=stop, check=check) or "").strip()
                 if out and not re.fullmatch(r"\W*no text\W*", out, re.I):
                     parts.append(out)
-            glm_text = "\n\n".join(parts)
+                elif info.get("col_parts", 1) > 1:
+                    parts.append("")
+            col_parts = int(info.get("col_parts") or 1)
+            if col_parts > 1 and len(parts) > 1:
+                cols = [_join_strips([c for c in parts[k:k + col_parts] if c]) for k in range(0, len(parts), col_parts)]
+                glm_text = "\n\n".join(c for c in cols if c)
+            else:
+                glm_text = "\n\n".join(parts)
             lboxes = info["line_boxes"]
+            raw_glm_lines = sum(1 for l in glm_text.splitlines() if l.strip())
             low_yield = len(lboxes) >= 8 and (len(glm_text) / len(lboxes)) < 22
             if info["has_table"] or low_yield:
                 tbl_parts = []
@@ -717,7 +1086,20 @@ def ocr_scans(store, ocr, doc, progress=lambda done, total, what: None, stop=Non
                     if tout:
                         tbl_parts.append(tout)
                 if tbl_parts:
-                    glm_text = _merge_text_and_table(glm_text, "\n".join(tbl_parts), top_first=info["table_top"])
+                    top_tbl = bool(info["table_top"]) and int(info.get("table_count", 1)) == 1
+                    glm_text = _merge_text_and_table(glm_text, "\n".join(tbl_parts), top_first=top_tbl)
+            # Recover top/caption bands that full-page OCR occasionally skips around large figures or top gaps.
+            for kind, band_jpg in info.get("extra_bands") or ():
+                if kind == "top_gap" and lboxes and raw_glm_lines >= 0.90 * len(lboxes):
+                    continue
+                bout = (ocr.read(band_jpg, prompt="Text Recognition:", max_tokens=700, stop=stop, check=check) or "").strip()
+                if bout and not re.fullmatch(r"\W*no text\W*", bout, re.I):
+                    before = glm_text
+                    glm_text = _merge_missing_band(glm_text, bout, position=kind)
+                    if kind == "top_gap" and glm_text != before and info["has_table"]:
+                        btbl = (ocr.read(band_jpg, prompt="Table Recognition:", max_tokens=700, stop=stop, check=check) or "").strip()
+                        if btbl:
+                            glm_text = _merge_text_and_table(glm_text, btbl, top_first=True)
             glm_text, _ = _normalize_ocr_tokens(glm_text)
             rec = {
                 "text": glm_text,
@@ -730,6 +1112,40 @@ def ocr_scans(store, ocr, doc, progress=lambda done, total, what: None, stop=Non
             }
             store.finish(doc, "ocr", page, json.dumps(rec, ensure_ascii=False))
             progress(n, len(pending), "reading scans")
+
+
+def _picture_union(pics):
+    """Union bounding box of valid picture boxes on a page, or [0, 0, 0, 0] if none."""
+    boxes = []
+    for _, _, box_s in pics:
+        try:
+            b = json.loads(box_s)
+        except ValueError:
+            continue
+        if isinstance(b, list) and len(b) == 4 and b[2] > b[0] and b[3] > b[1]:
+            boxes.append(b)
+    if not boxes:
+        return [0, 0, 0, 0]
+    return [
+        round(min(b[0] for b in boxes), 1),
+        round(min(b[1] for b in boxes), 1),
+        round(max(b[2] for b in boxes), 1),
+        round(max(b[3] for b in boxes), 1),
+    ]
+
+
+def _panel_runs(text, box):
+    """Short sentence-bounded runs anchored to a picture panel box so places.find matches any quoted sentence or paragraph."""
+    runs = []
+    for raw in text.splitlines():
+        raw = raw.strip()
+        if not raw:
+            continue
+        for sent in re.split(r"(?<=[.!?])\s+", raw):
+            ws = sent.split()
+            for k in range(0, len(ws), 8):
+                runs.append((box, " ".join(ws[k:k + 8])))
+    return runs
 
 
 def _passage_box(text, aligned):
@@ -789,12 +1205,16 @@ def rescan(store, embedder, chat, doc, progress=lambda done, total, what: None, 
                 # gated by '|' table output and <= 6% unseen words vs GPU OCR.
                 if chat.sees and has_table and not noisy and _needs_table_fallback(ocr_text, table_count):
                     try:
-                        chat_txt, fine = transcribe(chat, reader.scan(page - 1, 1, gaps, tilt), 2400, parts=1)
+                        parts0 = 2 if _chat_image_tokens(chat) < 800 else 1
+                        chat_txt, fine = transcribe(chat, reader.scan(page - 1, parts0, gaps, tilt), 2400, parts=parts0)
                         if not fine:
-                            chat_txt, fine = transcribe(chat, reader.scan(page - 1, 2, gaps, tilt), 2400, parts=2)
+                            chat_txt, fine = transcribe(chat, reader.scan(page - 1, parts0 + 1, gaps, tilt), 2400, parts=parts0 + 1)
                     except ReaderError:
                         chat_txt = ""
-                    if chat_txt.strip() and "|" in chat_txt and not _is_looping(chat_txt):
+                    # If GPU OCR already produced >= 1 table without flattened rows, only accept chat_txt when it actually adds another table.
+                    already_ok_table = _count_md_tables(ocr_text) >= 1 and not _needs_table_fallback(ocr_text, 1)
+                    adds_table = (not already_ok_table) or (_count_md_tables(chat_txt) > _count_md_tables(ocr_text))
+                    if chat_txt.strip() and "|" in chat_txt and adds_table and not _is_looping(chat_txt):
                         ocr_words = re.findall(r"[a-z]{4,}", ocr_text.casefold())
                         prose_chat = "\n".join(l for l in chat_txt.splitlines() if not l.strip().startswith("|"))
                         u_check = _unseen_word_share(prose_chat, ocr_text) if len(chat_txt) > 1.20 * max(1, len(ocr_text)) else _unseen_word_share(chat_txt, ocr_text)
@@ -803,6 +1223,9 @@ def rescan(store, embedder, chat, doc, progress=lambda done, total, what: None, 
                                 ocr_runs = [[*b, t] for b, t in layout.align_text_to_boxes(ocr_text, lboxes)]
                                 chat_txt = _verify_numbers(chat, reader, page - 1, chat_txt, ocr_runs, pw, ph, score=0.96)
                             text, _ = _normalize_ocr_tokens(chat_txt)
+                # On heavily speckled single-column scans with printed years, run an un-anchored 3-strip year cross-check (same-decade patch only; prose untouched).
+                if chat.sees and noisy and not gaps and _YEAR_TOK.search(text):
+                    text = _verify_noisy_dates(chat, reader, page - 1, text)
                 # Restore Markdown heading markers (# / ##) from physical line-box heights when plain-text OCR omitted them.
                 if text.strip() and lboxes:
                     text = layout.restore_scan_headings(text, lboxes)
@@ -820,7 +1243,7 @@ def rescan(store, embedder, chat, doc, progress=lambda done, total, what: None, 
                 else:
                     gaps, tilt, lboxes, noisy = [], 0.0, [], False
                 line_boxes_by_page[page] = lboxes
-                parts = 3 if noisy else 1
+                parts = 3 if noisy else (2 if _chat_image_tokens(chat) < 800 else 1)
                 text, fine = transcribe(chat, reader.scan(page - 1, parts, gaps, tilt), 2400, parts=parts)
                 if not fine:
                     text, fine = transcribe(chat, reader.scan(page - 1, parts + 1, gaps, tilt), 2400, parts=parts + 1)
@@ -831,31 +1254,141 @@ def rescan(store, embedder, chat, doc, progress=lambda done, total, what: None, 
                 blocks[page] = document.from_markdown(text)
             store.finish(doc, "scan", page, text if good else "")
             progress(n, len(todo), "reading scans closely")
-    ends = collections.Counter(document._key(b.text) for p in blocks.values() for b in {id(b): b for b in p[:1] + p[-1:]}.values() if b.text)
-    for page, p in blocks.items():  # running headers and page numbers
-        while p and p[-1].kind != "table" and (ends[document._key(p[-1].text)] > 2 or document.PAGE_NUMBER.fullmatch(p[-1].text.casefold())):
-            p.pop()
-        while p and p[0].kind != "table" and (ends[document._key(p[0].text)] > 2 or document.PAGE_NUMBER.fullmatch(p[0].text.casefold())):
-            p.pop(0)
-    for page, p in blocks.items():  # a table that goes on at the top of this page gets its header row back
-        last = blocks.get(page - 1) or [None]
-        a, b = last[-1], p[0] if p else None
-        if a and b and a.kind == b.kind == "table" and a.header and len(a.rows[0]) == len(b.rows[0]):
-            if [c.casefold() for c in b.rows[0]] != [c.casefold() for c in a.rows[0]]:
-                b.rows.insert(0, a.rows[0])
-            b.header = True
-    for page, made in zip(blocks, document.passages(blocks, blocks)):
-        final_text = document.page_text(blocks[page])
-        lboxes = line_boxes_by_page.get(page) or []
-        aligned = layout.align_text_to_boxes(final_text, lboxes) if lboxes else []
-        if aligned:
-            store.add_lines(doc, page, aligned)
-        items = [(kind, section, text, _passage_box(text, aligned)) for kind, section, text, _ in made]
-        vecs = embedder.texts([(title, f"{s}\n{t}" if s else t) for _, s, t, _ in items]) if items else []
-        store.set_entities(doc, page, pack.entities(blocks[page]))
-        store.replace_page(doc, page, final_text, "read closely", [(page, *i, v) for i, v in zip(items, vecs)])
+        ends = collections.Counter(document._key(b.text) for p in blocks.values() for b in {id(b): b for b in p[:1] + p[-1:]}.values() if b.text)
+        for page, p in blocks.items():  # running headers and page numbers
+            while p and p[-1].kind != "table" and (ends[document._key(p[-1].text)] > 2 or document.PAGE_NUMBER.fullmatch(p[-1].text.casefold())):
+                p.pop()
+            while p and p[0].kind != "table" and (ends[document._key(p[0].text)] > 2 or document.PAGE_NUMBER.fullmatch(p[0].text.casefold())):
+                p.pop(0)
+        for page, p in blocks.items():  # a table that goes on at the top of this page gets its header row back
+            last = blocks.get(page - 1) or [None]
+            a, b = last[-1], p[0] if p else None
+            if a and b and a.kind == b.kind == "table" and a.header and len(a.rows[0]) == len(b.rows[0]):
+                if [c.casefold() for c in b.rows[0]] != [c.casefold() for c in a.rows[0]]:
+                    b.rows.insert(0, a.rows[0])
+                b.header = True
+        prev_section = ""
+        for page, made in zip(blocks, document.passages(blocks, blocks)):
+            final_text = document.page_text(blocks[page])
+            pics = store.db.execute("SELECT id, section, box FROM passages WHERE doc = ? AND page = ? AND kind IN ('picture', 'figure') ORDER BY id", (doc, page)).fetchall()
+            fallback_box = _picture_union(pics)
+            has_fallback = fallback_box[2] > fallback_box[0] and fallback_box[3] > fallback_box[1]
+            lboxes, lsigs = line_boxes_by_page.get(page) or [], None
+            if hasattr(reader, "scan_lines"):
+                try:
+                    sinfo = reader.scan_lines(page - 1)
+                    lboxes = sinfo.get("line_boxes") or []
+                    lsigs = sinfo.get("line_sigs") or None
+                except ReaderError:
+                    pass
+            aligned_conf = layout.align_text_to_boxes(final_text, lboxes, with_confidence=True, line_sigs=lsigs) if lboxes else []
+            aligned = [(b, t) for b, t, _ in aligned_conf]
+            if aligned_conf:
+                store.add_lines(doc, page, aligned_conf)
+            elif has_fallback and final_text.strip():
+                # Text read from inside a drawing or comic panel has no standalone line boxes: anchor it to the panel box (margin 9, place not known, since it is the whole panel: 8 % of such lines stood within three lines).
+                store.add_lines(doc, page, [(b, t, 9) for b, t in _panel_runs(final_text, fallback_box)])
+            items = []
+            for kind, section, text, _ in made:
+                box = _passage_box(text, aligned)
+                if not (box[2] > box[0] and box[3] > box[1]) and has_fallback:
+                    box = fallback_box
+                items.append((kind, section, text, box))
+            vecs = embedder.texts([(title, f"{s}\n{t}" if s else t) for _, s, t, _ in items]) if items else []
+            store.set_entities(doc, page, pack.entities(blocks[page]))
+            store.replace_page(doc, page, final_text, "read closely", [(page, *i, v) for i, v in zip(items, vecs)])
+            # Propagate restored section headings onto scanned-page picture/figure passages that had empty section at ingest time.
+            if pics:
+                first_sec = next((s for _, s, _, _ in items if s), "")
+                with store.writing() as db:
+                    for pid, psec, pbox_s in pics:
+                        if psec:
+                            continue
+                        try:
+                            pbox = json.loads(pbox_s)
+                        except ValueError:
+                            continue
+                        above = [s for _, s, _, b in items if s and b[3] > 0 and b[1] <= pbox[1] + 18.0]
+                        sec = above[-1] if above else (prev_section or first_sec)
+                        if sec:
+                            db.execute("UPDATE passages SET section = ? WHERE id = ?", (sec, pid))
+            last_sec = next((s for _, s, _, _ in reversed(items) if s), "")
+            if last_sec:
+                prev_section = last_sec
+            elif page not in blocks:
+                prev_section = ""
     with store.writing() as db:
         db.execute("UPDATE pages SET close = 0 WHERE doc = ? AND close = 1", (doc,))
+
+
+def realign(store, doc=None, progress=lambda done, total, what: None, path_for=None):
+    """Recompute line positions and text/table passage boxes for scanned pages without running any model.
+    Leaves stored page text, passage text, embeddings, full-text index, entities, cards and pictures untouched.
+    Only pages that were read closely: on the others each line still has the box that the first reading measured for it, which no estimate betters.
+    Suitable both for upgrading existing libraries after an update and for refreshing positions without re-reading."""
+    import pathlib
+    if doc is not None:
+        docs = store.db.execute("SELECT id, path FROM docs WHERE id = ? AND status = 'done'", (doc,)).fetchall()
+    else:
+        docs = store.db.execute("SELECT id, path FROM docs WHERE status = 'done' ORDER BY id").fetchall()
+    jobs = []
+    for doc_id, raw_path in docs:
+        pages = store.db.execute(
+            "SELECT page, text FROM pages WHERE doc = ? AND status = 'ocr' AND close = 0 AND note = 'read closely' AND text != '' ORDER BY page",
+            (doc_id,),
+        ).fetchall()
+        if pages:
+            jobs.append((doc_id, raw_path, pages))
+    total = sum(len(pages) for _, _, pages in jobs)
+    done = updated = 0
+    for doc_id, raw_path, pages in jobs:
+        resolved = path_for(raw_path) if path_for is not None else raw_path
+        if not resolved or not pathlib.Path(resolved).exists():
+            done += len(pages)
+            progress(done, total, "aligning scans")
+            continue
+        try:
+            reader = Reader(resolved)
+        except ReaderError:
+            done += len(pages)
+            progress(done, total, "aligning scans")
+            continue
+        with reader:
+            for page, page_text in pages:
+                done += 1
+                try:
+                    info = reader.scan_lines(page - 1) if hasattr(reader, "scan_lines") else reader.scan_info(page - 1)
+                except ReaderError:
+                    progress(done, total, "aligning scans")
+                    continue
+                lboxes = info.get("line_boxes") or []
+                lsigs = info.get("line_sigs") or None
+                pics = store.db.execute(
+                    "SELECT id, section, box FROM passages WHERE doc = ? AND page = ? AND kind IN ('picture', 'figure') ORDER BY id",
+                    (doc_id, page),
+                ).fetchall()
+                fallback_box = _picture_union(pics)
+                has_fallback = fallback_box[2] > fallback_box[0] and fallback_box[3] > fallback_box[1]
+                aligned_conf = layout.align_text_to_boxes(page_text, lboxes, with_confidence=True, line_sigs=lsigs) if lboxes else []
+                aligned = [(b, t) for b, t, _ in aligned_conf]
+                if aligned_conf:
+                    store.add_lines(doc_id, page, aligned_conf)
+                elif has_fallback and page_text.strip():
+                    store.add_lines(doc_id, page, [(b, t, 9) for b, t in _panel_runs(page_text, fallback_box)])
+                p_rows = store.db.execute(
+                    "SELECT id, text FROM passages WHERE doc = ? AND page = ? AND kind IN ('text', 'table') ORDER BY id",
+                    (doc_id, page),
+                ).fetchall()
+                if p_rows:
+                    with store.writing() as db:
+                        for pid, ptxt in p_rows:
+                            box = _passage_box(ptxt, aligned)
+                            if not (box[2] > box[0] and box[3] > box[1]) and has_fallback:
+                                box = fallback_box
+                            db.execute("UPDATE passages SET box = ? WHERE id = ?", (json.dumps(box), pid))
+                updated += 1
+                progress(done, total, "aligning scans")
+    return updated
 
 
 def card(store, embedder, chat, doc):
@@ -875,6 +1408,22 @@ def card(store, embedder, chat, doc):
     out = chat.ask([{"role": "user", "content": f"File title: {prompt_title}\n\nFirst pages:\n{start}\n\nHeadings:\n{heads}\n\n{CARD_ASK}"}], CARD, 500)
     if (year := re.match(r"\s*(\d{4})", out["date"])) and year[1] not in f"{start}\n{heads}":
         out["date"] = ""  # a date the document does not carry (ux-3: a 1926 survey labelled 1986); the page's printed date or the file name's year stands in
+    if first_page and first_page[1]:
+        # When page 1's opening cover header (before the first ## sub-part) carries a single explicit ISO date (not a range),
+        # prefer it over an earlier sub-part date chosen from inside a multi-part bundle (e.g. Amendment No. 1 vs bundle cover date).
+        hdr = []
+        for raw_line in first_page[1].splitlines():
+            s = raw_line.strip()
+            if s.startswith("##"):
+                break
+            if s:
+                hdr.append(s)
+            if len(hdr) >= 5:
+                break
+        hdr_isos = re.findall(r"\b(?:1[789]|20)\d\d-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\d|3[01])\b", "\n".join(hdr))
+        is_range = bool(re.search(r"\bto\b|\d{4}\s*[-\u2013\u2014]\s*\d{4}", out["date"] or ""))
+        if len(hdr_isos) == 1 and not is_range and out["date"] != hdr_isos[0]:
+            out["date"] = hdr_isos[0]
     if out["title"].strip() and (nameless or scanned_p1):
         cand = " ".join(out["title"].split())[:200]
         # On a scanned document whose page 1 carries an explicit top-level H1 heading, never let the card replace it with a body line or sub-item heading.
@@ -904,12 +1453,32 @@ def pictures(store, embedder, chat, doc, progress=lambda done, total, what: None
             old = store.db.execute("SELECT text FROM passages WHERE doc = ? AND page = ? AND kind = 'figure' AND box = ?", (doc, page, box)).fetchone()
             status, pw, ph = page_info.get(page, ("text", 612.0, 792.0))
             clean_old = _clean_figure_text(old[0] if old else "", status)
-            ocr_lbl = (pic_ocr.get(f"{page} {box}") or "").strip()
-            if ocr_lbl and ocr_lbl.casefold() not in clean_old.casefold():
-                clean_old = f"{clean_old}\n{ocr_lbl}" if clean_old else ocr_lbl
             coords = json.loads(box)
+            # On scanned pages, captions are OCR'd in rescan() after ingest() created the picture box; attach an adjacent short caption line if present.
+            if status != "text" and not clean_old:
+                for psec, ptxt, pbox_s in store.db.execute("SELECT section, text, box FROM passages WHERE doc = ? AND page = ? AND kind = 'text' ORDER BY id", (doc, page)):
+                    cands = [psec.rpartition(" > ")[2].strip(), (ptxt.strip().splitlines() or [""])[0].strip()]
+                    try:
+                        pb = json.loads(pbox_s)
+                    except ValueError:
+                        pb = [0, 0, 0, 0]
+                    near_y = pb[3] > 0 and (-18.0 <= pb[1] - coords[3] <= 54.0 or -18.0 <= coords[1] - pb[3] <= 42.0 or pb[1] <= coords[3] <= pb[3])
+                    hit = next((c for c in cands if c and len(c) <= 240 and _CAPTION_LEAD.match(c)), "")
+                    if hit and (near_y or pb[3] == 0):
+                        clean_old = hit
+                        break
+            ocr_lbl = (pic_ocr.get(f"{page} {box}") or "").strip()
+            # Only pass coded/numeric/ALL-CAPS OCR labels into the picture prompt ahead of time; plain prose labels (which can be
+            # invented captions or lone words on textless pictures) wait for independent quote corroboration after the description.
+            deferred_lbl = ocr_lbl if (ocr_lbl and not _PIC_CODE_SIG.search(ocr_lbl)) else ""
+            if ocr_lbl and not deferred_lbl and ocr_lbl.casefold() not in clean_old.casefold():
+                if len(ocr_lbl) >= 14:
+                    clean_old = f"{clean_old}\n{ocr_lbl}" if clean_old else ocr_lbl
+                else:
+                    deferred_lbl = ocr_lbl
+            leg_box = with_legend(store.db, doc, page, coords)
             try:
-                png, _ = reader.crop(page - 1, with_legend(store.db, doc, page, coords), False, 1800)  # with 1,000 a brown ladle with an orange handle was an orange ladle
+                png, _ = reader.crop(page - 1, leg_box, False, 1800)  # with 1,000 a brown ladle with an orange handle was an orange ladle
             except ReaderError:
                 continue
             png_view = _smooth_figure_png(png) if status != "text" else png
@@ -918,14 +1487,32 @@ def pictures(store, embedder, chat, doc, progress=lambda done, total, what: None
             words = (chat.ask([{"role": "user", "content": [
                 {"type": "image_url", "image_url": {"url": "data:image/png;base64," + base64.b64encode(png_view).decode()}},
                 {"type": "text", "text": f"{PICTURE_ASK}\n\n{known}"}]}], max_tokens=500, check=lambda t, _n: stuck(t)) or "").strip()
-            # Focused overlapping 4-quadrant close-up (with whole picture first for dial orientation) when a clock face or watch is present.
+            words = _strip_absence_boilerplate(words) or words
+            words = _reconcile_pic_ocr_labels(words, clean_old)
+            # Localize, confirm and geometrically verify analog clock/watch faces: stores only "H:MM" or "not certain" (or drops line on NO CLOCK).
             if _CLOCK_CUE.search(words):
-                quads = [png_view, *_split_quads(png_view)]
-                clk = (chat.ask([{"role": "user", "content": [
+                clk = clock.read_picture_clock(reader, page - 1, coords, chat, pw, ph, check=lambda t, _n: stuck(t))
+                words = _reconcile_clock(words, clk)
+            # Selective radial-progression check on numbered radial/co-tidal charts (0 h .. 11 h) so clockwise vs anticlockwise is verified.
+            if _RADIAL_CUE.search(f"{clean_old}\n{words}"):
+                rad = (chat.ask([{"role": "user", "content": [
+                    {"type": "image_url", "image_url": {"url": "data:image/png;base64," + base64.b64encode(png_view).decode()}},
+                    {"type": "text", "text": RADIAL_ASK}]}], max_tokens=140, check=lambda t, _n: stuck(t)) or "").strip()
+                rad_fmt = _format_radial_reading(rad)
+                if rad_fmt:
+                    words = f"{words}\nRadial progression: {rad_fmt}"
+            # Selective zoomed facial-mark check on character turnaround/expression sheets (4 tight overlapping quadrants for full facial zoom).
+            if _CHARACTER_CUE.search(f"{clean_old}\n{words}"):
+                try:
+                    tight_png, _ = reader.crop(page - 1, coords, False, 1800)
+                except ReaderError:
+                    tight_png = png_view
+                quads = _split_quads(_smooth_figure_png(tight_png) if status != "text" else tight_png)
+                mark = _strip_absence_boilerplate(chat.ask([{"role": "user", "content": [
                     *({"type": "image_url", "image_url": {"url": "data:image/png;base64," + base64.b64encode(q).decode()}} for q in quads),
-                    {"type": "text", "text": CLOCK_ASK}]}], max_tokens=120, check=lambda t, _n: stuck(t)) or "").strip()
-                if clk and not _NO_CLOCK_REPLY.search(clk):
-                    words = f"{words}\nClose-up clock reading: {clk}"
+                    {"type": "text", "text": CHARACTER_MARK_ASK}]}], max_tokens=150, check=lambda t, _n: stuck(t)) or "")
+                if mark and not re.fullmatch(r"\W*none\W*", mark, re.I):
+                    words = f"{words}\nClose-up facial marks: {mark}"
             # Selective zoomed verbatim text pass for large non-chart figures with stamps, overprints, signs or unclear text
             bw, bh = max(0.0, coords[2] - coords[0]), max(0.0, coords[3] - coords[1])
             drawn = clean_old.count(" | ") >= 3
@@ -936,6 +1523,8 @@ def pictures(store, embedder, chat, doc, progress=lambda done, total, what: None
                     {"type": "text", "text": TEXT_READ_ASK}]}], max_tokens=160, check=lambda t, _n: stuck(t)) or "").strip()
                 if extra and not re.fullmatch(r"\W*no text\W*", extra, re.I):
                     words = f"{words}\nVisible text:\n{extra}"
+            if deferred_lbl and _confirm_pic_ocr(deferred_lbl, words) and deferred_lbl.casefold() not in clean_old.casefold():
+                clean_old = f"{clean_old}\n{deferred_lbl}" if clean_old else deferred_lbl
             text = (clean_old + "\n" if clean_old else "") + words
             store.replace_passage(doc, page, "figure", section, text, coords, embedder.texts([(title, f"{section}\nPicture: {text}")])[0])
             store.finish(doc, "picture", f"{page} {box}")

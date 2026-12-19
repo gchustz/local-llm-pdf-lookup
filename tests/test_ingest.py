@@ -205,8 +205,10 @@ def test_option_2b_html_table_merge_and_gated_rescan(store, tmp_path, monkeypatc
     assert len(md) == 1 and "| Rope | £12.50 |" in md[0]
     merged = enrich._merge_text_and_table("Summary note below.", html, top_first=True)
     assert merged.startswith("| Item | Price |") and merged.endswith("Summary note below.")
-    # Deduplicates when text already contains the table words
-    assert enrich._merge_text_and_table("Item Price Rope £12.50", html) == "Item Price Rope £12.50"
+    # Deduplicates when text already contains a Markdown pipe table; upgrades flattened plain lines to the Markdown table.
+    assert enrich._merge_text_and_table("| Item | Price |\n| --- | --- |\n| Rope | £12.50 |", html) == "| Item | Price |\n| --- | --- |\n| Rope | £12.50 |"
+    upgraded = enrich._merge_text_and_table("Item Price Rope £12.50\n\nBody note below.", html)
+    assert "| Item | Price |" in upgraded and "| Rope | £12.50 |" in upgraded and "Body note below." in upgraded
 
     assert enrich._unseen_word_share("Bench Mark cross stone door sill", "Bench Mark cross stone door sill") == 0.0
     assert enrich._unseen_word_share("brass plate Orleans Fulton Iowa", "stone door sill Corriwen Pellam") > 0.8
@@ -479,20 +481,35 @@ def test_card_protects_scanned_page1_h1_title(tmp_path):
 
 
 def test_pictures_clock_closeup_and_stuck_guard(tmp_path, monkeypatch):
-    import io
-    from PIL import Image
-    from pdfrag import enrich
+    import io, math
+    from PIL import Image, ImageDraw
+    from pdfrag import clock, enrich
     from pdfrag.store import Store
 
-    buf = io.BytesIO()
-    Image.new("RGB", (200, 200), (240, 240, 240)).save(buf, "PNG")
-    png_bytes = buf.getvalue()
+    def draw_clock(hh, mm, one_hand=False):
+        im = Image.new("RGB", (240, 240), (235, 232, 224))
+        dr = ImageDraw.Draw(im)
+        cx, cy, r = 120, 120, 76
+        dr.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(250, 248, 242), outline=(25, 25, 25), width=5)
+        ah = math.radians(((hh % 12) + mm / 60.0) * 30.0)
+        am = math.radians(mm * 6.0)
+        dr.line([cx, cy, cx + 0.48 * r * math.sin(ah), cy - 0.48 * r * math.cos(ah)], fill=(25, 25, 25), width=7)
+        if not one_hand:
+            dr.line([cx, cy, cx + 0.72 * r * math.sin(am), cy - 0.72 * r * math.cos(am)], fill=(25, 25, 25), width=4)
+        dr.ellipse([cx - 5, cy - 5, cx + 5, cy + 5], fill=(25, 25, 25))
+        b = io.BytesIO()
+        im.save(b, "PNG")
+        return b.getvalue()
+
+    clock_png = draw_clock(4, 10)
+    gauge_png = draw_clock(4, 10, one_hand=True)
 
     class FakeReader:
         def __init__(self, path): pass
         def __enter__(self): return self
         def __exit__(self, *_): pass
-        def crop(self, *_a): return png_bytes, ""
+        def crop(self, _pg, _box, _rot, size):
+            return (clock_png if size == 512 else clock_png), ""
 
     class DummyEmb:
         def texts(self, items):
@@ -501,15 +518,17 @@ def test_pictures_clock_closeup_and_stuck_guard(tmp_path, monkeypatch):
     calls = []
 
     class FakeChat:
-        def ask(self, msgs, max_tokens=500, check=None):
+        def ask(self, msgs, schema=None, max_tokens=500, check=None):
             assert check is not None
             content = msgs[0]["content"]
             prompt = content[-1]["text"]
             n_imgs = sum(1 for c in content if c["type"] == "image_url")
-            calls.append((n_imgs, prompt[:24]))
-            if prompt.startswith("Look ONLY at the clock"):
-                return "1. IV\n2. II\n3. 4:10 (four ten)"
-            return "A lighthouse room with a round wall clock showing Roman numerals."
+            calls.append((n_imgs, bool(schema), prompt[:24]))
+            if schema is clock.CLOCK_GRID_SCHEMA:
+                return {"has_clock": True, "cells": ["C3"]}
+            if schema is clock.CLOCK_CONFIRM_SCHEMA:
+                return {"has_clock": True}
+            return "A lighthouse room with a round wall clock. Its hands point to 2:20."
 
     monkeypatch.setattr(enrich, "Reader", FakeReader)
     monkeypatch.setattr(enrich, "with_legend", lambda db, doc, page, box: box)
@@ -521,11 +540,18 @@ def test_pictures_clock_closeup_and_stuck_guard(tmp_path, monkeypatch):
     s.finish_doc(doc, 1)
 
     enrich.pictures(s, DummyEmb(), FakeChat(), doc)
-    assert len(calls) == 2
-    assert calls[0][0] == 1
-    assert calls[1][0] == 5  # whole picture + 4 overlapping quadrants for dial-anchored clock close-up
+    assert len(calls) == 3
+    assert all(n == 1 for n, _, _ in calls)
     stored = s.db.execute("SELECT text FROM passages WHERE doc = ? AND kind = 'figure'", (doc,)).fetchone()[0]
-    assert "4:10" in stored and "Close-up clock reading:" in stored
+    assert stored.endswith("Close-up clock reading: 4:10")
+    assert "2:20" not in stored
+
+    # Ambiguous / single-hand clock crop withholds cleanly as "not certain" instead of guessing.
+    assert clock.read_clock_geom(clock_png) == "4:10"
+    assert clock.read_clock_geom(gauge_png) is None
+    assert clock.read_clock_geom(draw_clock(11, 20)) == "11:20"
+    assert clock.read_clock_geom(draw_clock(7, 45)) == "7:45"
+    assert clock.read_clock_geom(draw_clock(12, 0)) is None  # overlapping hands withheld
 
 
 def test_ruled_table_clusters_booktabs_skew_and_stamp():
@@ -571,6 +597,10 @@ def test_clean_pic_ocr_and_pictures_merges_labels(tmp_path, monkeypatch):
     assert enrich._clean_pic_ocr("```markdown\n```") == ""
     assert enrich._clean_pic_ocr("NO TEXT") == ""
     assert enrich._clean_pic_ocr("100") == ""
+    assert enrich._clean_pic_ocr("[Signature]\n[Date]\n[Company Name]\n[Address]\n[Phone Number]") == ""
+    assert enrich._clean_pic_ocr("ther\nhim.") == ""
+    assert enrich._clean_pic_ocr("XII I II III IV V VI VII VIII XIX") == "XII I II III IV V VI VII VIII XIX"
+    assert enrich._clean_pic_ocr("Sea\nDri\nea\nDrift") == "Sea | Drift"
     assert enrich._clean_pic_ocr("BAY A\nHalVORine 12 mg tabs\nBAY B\nHalVERine 25 g sachets\nBAY A") == (
         "BAY A | HalVORine 12 mg tabs | BAY B | HalVERine 25 g sachets"
     )
@@ -621,6 +651,20 @@ def test_clean_pic_ocr_and_pictures_merges_labels(tmp_path, monkeypatch):
     assert "HalVERine 25 g sachets" in stored
     assert "HalVERine 25 g sachets" in prompts[0]
 
+    # Plain-prose OCR hallucinations (lone words like "Bacteria" or wordless-panel captions) are withheld from the prompt
+    # and dropped unless the picture description independently quotes them; genuine quoted labels are kept.
+    assert not enrich._confirm_pic_ocr("Rain on the ground | Hand gripping a pole | Window view of water", "A silent comic panel in the rain with no text.")
+    assert not enrich._confirm_pic_ocr("Graph showing a curve that decreases as the volume increases.", 'A chart with axes "Time" and "Concentration".')
+    assert not enrich._confirm_pic_ocr("Uni | nit 4", "A company annual report cover.")
+    assert enrich._confirm_pic_ocr("Fennel seed | Smoked paprika | Orange zest", 'Spice jars labelled "Fennel seed", "Smoked paprika", and "Orange zest".')
+    assert enrich._confirm_pic_ocr("XII I II III IV V VI VII VIII XIX", "A lighthouse clock face with Roman numerals.")
+    s.add_passages(doc, [(1, "picture", "Bowls", "", [20.0, 400.0, 300.0, 650.0], vec)])
+    s.finish(doc, "pic_ocr", "1 [20.0, 400.0, 300.0, 650.0]", "Bacteria")
+    enrich.pictures(s, DummyEmb(), FakeChat(), doc)
+    bowl_txt = s.db.execute("SELECT text FROM passages WHERE doc = ? AND kind = 'figure' AND box = '[20.0, 400.0, 300.0, 650.0]'", (doc,)).fetchone()[0]
+    assert "Bacteria" not in bowl_txt
+    assert "Bacteria" not in prompts[-1]
+
 
 def test_read_scan_does_not_mutate_digital_page_with_large_cover_image(monkeypatch):
     from types import SimpleNamespace
@@ -645,3 +689,605 @@ def test_read_scan_does_not_mutate_digital_page_with_large_cover_image(monkeypat
     raw, status, _ = worker.page(0)
     assert status == "text"
     assert raw.by_dir[0][0].text == "Upstairs at the Kettle 2023-09-18 by Rafferty Nkemelu"
+
+
+def test_v16_single_col_cell_band_merge_noisy_dates_and_picture_captions(tmp_path, monkeypatch):
+    from pdfrag import document, enrich
+    from pdfrag.store import Store
+
+    # 1. Single-column bordered cells stay plain text instead of fragmenting into 1-column tables.
+    md = "# Wanted Poster\n\nReward\n\n| 200 gold crowns, paid in full on delivery |\n\nDeliver him to\n\n| The Reeve's Hall |"
+    blks = document.from_markdown(md)
+    assert not any(b.kind == "table" for b in blks)
+    joined = "\n".join(b.text for b in blks)
+    assert "200 gold crowns" in joined and "Reeve's Hall" in joined
+
+    # 2. _merge_missing_band prepends missing top/caption lines without duplicating existing lines,
+    #    and inserts a top-band footnote right after a leading Markdown table to keep reading order.
+    base = "Notes on sampling and interpretation\n\nSerum samples are collected in gel tubes."
+    band = "Creatinine, serum 45-110\nPotassium, serum 3.5-5.1\nNotes on sampling and interpretation"
+    merged = enrich._merge_missing_band(base, band, position="top_gap")
+    assert merged.startswith("Creatinine, serum 45-110") and merged.count("Notes on sampling") == 1
+    tbl_base = "| Code | Qty |\n| --- | --- |\n| A1 | 2 |\n\nNotes below."
+    tbl_merged = enrich._merge_missing_band(tbl_base, "FSC Mix 70% applies to code A1.", position="top")
+    assert tbl_merged.startswith("| Code | Qty |") and tbl_merged.index("FSC Mix 70%") < tbl_merged.index("Notes below.")
+
+    # 2b. _format_radial_reading normalizes spaced ranges and derives anticlockwise/clockwise deterministically from 0 h / 3 h positions.
+    rad = enrich._format_radial_reading("1. Range: 0 h - 11 h\n2. 0 h sits at the top; 3 h sits on the left.\n3. clockwise")
+    assert "0-11 h" in rad and "anticlockwise (Northern Hemisphere)" in rad
+
+    # 3. _verify_noisy_dates patches same-decade last-digit year slips while rejecting decade/century hallucinations.
+    class FakeReader:
+        def scan(self, page_idx, parts, gaps, tilt):
+            return [b"s0", b"s1", b"s2"]
+
+    replies = iter([
+        "thirteen day of June, 1956\nResolution No. 14, 1958",
+        "Resolution No. 14, 1925\nResolution No. 15, 1925\npublic hearing in October 1925",
+        "NONE",
+    ])
+
+    class FakeChat:
+        def ask(self, *_a, **_kw):
+            return next(replies)
+
+    noisy_ocr = (
+        "Dated this thirteenth day of June, 1926.\n"
+        "Galloway Lane | Elm Street | Council Resolution No. 14, 1926\n"
+        "Tanner's Bottom | Riverside | Council Resolution No. 15, 1926\n"
+        "Adopted after the public hearing in October 1926."
+    )
+    fixed = enrich._verify_noisy_dates(FakeChat(), FakeReader(), 1, noisy_ocr)
+    assert "thirteenth day of June, 1926." in fixed  # rejected 1956 (different decade)
+    assert "Resolution No. 14, 1925" in fixed
+    assert "Resolution No. 15, 1925" in fixed
+    assert "October 1925." in fixed
+
+    # 4. Scanned-page pictures() attaches adjacent OCR caption and triggers selective radial/character follow-ups.
+    assert enrich._RADIAL_CUE.search("0 h | 1 h | 2 h | 3 h | 11 h")
+    assert not enrich._RADIAL_CUE.search("North Sea map with arrows")
+    assert enrich._CHARACTER_CUE.search("Character design sheet: Front Three-quarter Side Back")
+
+    class PicReader:
+        def __init__(self, path): pass
+        def __enter__(self): return self
+        def __exit__(self, *_): pass
+        def crop(self, *_a): return b"fake-png", ""
+
+    class DummyEmb:
+        def texts(self, items):
+            return [__import__("numpy").zeros(4, dtype="float32") for _ in items]
+
+    prompts = []
+
+    class PicChat:
+        def ask(self, msgs, max_tokens=500, check=None):
+            prompts.append(msgs[0]["content"][-1]["text"])
+            return "A trend chart showing eGFR falling from 64 to 28."
+
+    monkeypatch.setattr(enrich, "Reader", PicReader)
+    monkeypatch.setattr(enrich, "with_legend", lambda db, doc, page, box: box)
+    s = Store(tmp_path / "cap.db")
+    doc = s.add_doc("c1", tmp_path / "labs.pdf", "Labs")
+    s.add_page(doc, 3, "ocr", "Figure 1. TP-031 Arlo Venn: eGFR trend", "read closely", (612, 792), 0.9, False)
+    vec = DummyEmb().texts([0])[0]
+    s.add_passages(doc, [
+        (3, "picture", "Renal panel", "", [60.0, 200.0, 540.0, 420.0], vec),
+        (3, "text", "Renal panel", "Figure 1. TP-031 Arlo Venn: eGFR trend", [60.0, 430.0, 500.0, 446.0], vec),
+    ])
+    s.finish_doc(doc, 3)
+    enrich.pictures(s, DummyEmb(), PicChat(), doc)
+    stored = s.db.execute("SELECT text FROM passages WHERE doc = ? AND kind = 'figure'", (doc,)).fetchone()[0]
+    assert "TP-031" in stored and "TP-031" in prompts[0]
+
+
+def test_rescan_anchors_text_without_line_boxes_to_picture_panel(tmp_path, monkeypatch):
+    import json
+    from pdfrag import enrich, places
+    from pdfrag.store import Store
+
+    class FakeReader:
+        def __init__(self, path): pass
+        def __enter__(self): return self
+        def __exit__(self, *_): pass
+
+    class DummyEmb:
+        def texts(self, items):
+            return [__import__("numpy").zeros(4, dtype="float32") for _ in items]
+
+    class DummyChat:
+        sees = False
+
+    monkeypatch.setattr(enrich, "Reader", FakeReader)
+    s = Store(tmp_path / "comic.db")
+    doc = s.add_doc("k1", tmp_path / "comic.pdf", "Comic")
+    vec = DummyEmb().texts([0])[0]
+    # Page 1: comic panel with speech-balloon OCR text and no standalone line boxes.
+    s.add_page(doc, 1, "ocr", "", "", (595.0, 842.0), 0.9, True)
+    s.add_passages(doc, [(1, "picture", "", "", [27.0, 27.0, 567.0, 351.0], vec)])
+    s.finish(doc, "ocr", 1, json.dumps({
+        "text": "Do you know what I'd quite like to do this morning?\nI'd quite like to go down to the baths.",
+        "has_table": False, "table_count": 0, "noisy": False, "gaps": [], "tilt": 0.0, "line_boxes": [],
+    }))
+    # Page 2: scanned text page with empty line boxes and no picture box keeps [0, 0, 0, 0].
+    s.add_page(doc, 2, "ocr", "", "", (595.0, 842.0), 0.9, True)
+    s.finish(doc, "ocr", 2, json.dumps({
+        "text": "Standalone scanned note without line geometry.",
+        "has_table": False, "table_count": 0, "noisy": False, "gaps": [], "tilt": 0.0, "line_boxes": [],
+    }))
+    s.finish_doc(doc, 2)
+
+    enrich.rescan(s, DummyEmb(), DummyChat(), doc)
+
+    p1_box = json.loads(s.db.execute("SELECT box FROM passages WHERE doc = ? AND page = 1 AND kind = 'text'", (doc,)).fetchone()[0])
+    assert p1_box == [27.0, 27.0, 567.0, 351.0]
+    p1_runs = [(r[:4], r[4]) for r in json.loads(s.db.execute("SELECT runs FROM lines WHERE doc = ? AND page = 1", (doc,)).fetchone()[0])]
+    assert places.merged(places.find("I'd quite like to go down to the baths.", p1_runs)) == [[27.0, 27.0, 567.0, 351.0]]
+
+    p2_box = json.loads(s.db.execute("SELECT box FROM passages WHERE doc = ? AND page = 2 AND kind = 'text'", (doc,)).fetchone()[0])
+    assert p2_box == [0, 0, 0, 0]
+    assert s.db.execute("SELECT runs FROM lines WHERE doc = ? AND page = 2", (doc,)).fetchone() is None
+
+
+def test_dp_align_respects_gaps_skips_footer_and_emits_confidence(tmp_path, monkeypatch):
+    import json
+    import numpy as np
+    from pdfrag import enrich, layout
+    from pdfrag.store import Store
+
+    # 1. Paragraph breaks + isolated page footer at y=804 must stay on y=60..226 without stretching to footer.
+    boxes = [
+        (60.0, 60.0, 520.0, 74.0),   # para 1 line 1 (full)
+        (60.0, 76.0, 240.0, 90.0),   # para 1 line 2 (short last line)
+        (60.0, 108.0, 520.0, 122.0), # para 2 line 1 (after 18pt paragraph gap)
+        (60.0, 124.0, 515.0, 138.0), # para 2 line 2 (full)
+        (60.0, 140.0, 280.0, 154.0), # para 2 line 3 (short last line)
+        (60.0, 172.0, 520.0, 186.0), # para 3 line 1 (after 18pt paragraph gap)
+        (60.0, 188.0, 510.0, 202.0), # para 3 line 2 (full)
+        (60.0, 204.0, 220.0, 218.0), # para 3 line 3 (short last line)
+        (60.0, 804.0, 520.0, 814.0), # stripped running footer 586pt below
+    ]
+    text = (
+        "First paragraph opens with a complete full-width line of ordinary prose and finishes on a short second line.\n\n"
+        "Second paragraph starts clearly below the vertical paragraph break, continues right across a second full line of printed words, and closes halfway across the page.\n\n"
+        "Third paragraph gives the page a realistic body length with another full line of ordinary text before ending cleanly near the left margin."
+    )
+    runs = layout.align_text_to_boxes(text, boxes, with_confidence=True)
+    assert len(runs) == 8
+    assert [r[0][1] for r in runs] == [60.0, 76.0, 108.0, 124.0, 140.0, 172.0, 188.0, 204.0]
+    assert all(r[2] == 0 and type(r[2]) is int for r in runs)
+    assert max(r[0][3] for r in runs) < 250.0  # never stretched down to the y=804 footer
+
+    # Page with a skipped top header line falls back to margin 1 (within one line), not 0 or 3.
+    with_hdr = [(60.0, 28.0, 190.0, 40.0), *boxes]
+    runs_m1 = layout.align_text_to_boxes(text, with_hdr, with_confidence=True)
+    assert len(runs_m1) == 8 and all(r[2] == 1 for r in runs_m1)
+
+    # Sparse page (< 8 line boxes, e.g. poster or comic caption strip) stays at wide margin 3;
+    # pages without enough line boxes (m_cnt > n_cnt) or only scattered scraps across a tall figure page emit margin 9 (place not known).
+    sparse = layout.align_text_to_boxes("Short poster title.\n\nBottom caption.", boxes[:2], with_confidence=True)
+    assert sparse and all(r[2] == 3 for r in sparse)
+    no_boxes = layout.align_text_to_boxes("First speech.\n\nSecond speech.\n\nThird speech.", boxes[:2], with_confidence=True)
+    assert no_boxes and all(r[2] == 9 for r in no_boxes)
+    scattered = layout.align_text_to_boxes(
+        "Line one.\n\nLine two.\n\nLine three.",
+        [(60.0, 30.0, 140.0, 42.0), (60.0, 50.0, 140.0, 62.0), (60.0, 620.0, 140.0, 632.0), (60.0, 650.0, 140.0, 662.0)],
+        with_confidence=True,
+    )
+    assert scattered and all(r[2] == 9 for r in scattered)
+
+    # 2. _suppress_rules_exact strips thin continuous horizontal/vertical borders without erasing printed text.
+    ink = np.zeros((100, 300), dtype=bool)
+    ink[10, 20:260] = True            # horizontal rule (240 px continuous)
+    ink[20:55, 20] = True             # vertical left box border (35 px continuous)
+    ink[20:55, 260] = True            # vertical right box border
+    for x in range(32, 240, 8):       # dashed character strokes (printed text line)
+        ink[30:40, x:x + 4] = True
+    cleaned = layout._suppress_rules_exact(ink)
+    assert cleaned[10, 20:260].sum() == 0
+    assert cleaned[20:55, 20].sum() == 0 and cleaned[20:55, 260].sum() == 0
+    assert cleaned[30:40, 32:240].sum() == ink[30:40, 32:240].sum()
+
+    # 3. store.add_lines preserves 6th confidence flag and enrich.realign() updates positions without altering text or vecs.
+    pdf = tmp_path / "scan.pdf"
+    pdf.write_bytes(b"%PDF-1.4\n")
+    s = Store(tmp_path / "realign.db")
+    doc = s.add_doc("r1", pdf, "Scan")
+    vec = np.ones(4, dtype="float32") * 0.5
+    s.add_page(doc, 1, "ocr", text, "read closely", (595.0, 842.0), 0.9, False)
+    s.add_passages(doc, [
+        (1, "text", "", text.split("\n\n")[0], [0, 0, 0, 0], vec),
+        (1, "text", "", text.split("\n\n")[1], [0, 0, 0, 0], vec),
+        (1, "text", "", text.split("\n\n")[2], [0, 0, 0, 0], vec),
+    ])
+    s.add_lines(doc, 1, [([0, 0, 10, 10], "stale")])
+    s.finish_doc(doc, 1)
+
+    before_text_vec = s.db.execute("SELECT id, text, vec FROM passages ORDER BY id").fetchall()
+
+    class MockReader:
+        def __init__(self, path): pass
+        def __enter__(self): return self
+        def __exit__(self, *_): pass
+        def scan_lines(self, idx):
+            return {"line_boxes": boxes, "line_sigs": [], "pw": 595.0, "ph": 842.0}
+
+    monkeypatch.setattr(enrich, "Reader", MockReader)
+    assert enrich.realign(s) == 1
+
+    after_text_vec = s.db.execute("SELECT id, text, vec FROM passages ORDER BY id").fetchall()
+    assert after_text_vec == before_text_vec
+    stored_lines = json.loads(s.db.execute("SELECT runs FROM lines WHERE doc = ? AND page = 1", (doc,)).fetchone()[0])
+    assert len(stored_lines) == 8 and all(len(r) == 6 and r[5] == 0 and type(r[5]) is int for r in stored_lines)
+    # Legacy boolean flags map cleanly to integer margins (True -> 0, False -> 3) while integers pass through.
+    s.add_lines(doc, 1, [([0, 0, 10, 10], "a", True), ([0, 12, 10, 22], "b", 1), ([0, 24, 10, 34], "c", False)])
+    mixed = json.loads(s.db.execute("SELECT runs FROM lines WHERE doc = ? AND page = 1", (doc,)).fetchone()[0])
+    assert [r[5] for r in mixed] == [0, 1, 3] and all(type(r[5]) is int for r in mixed)
+    pboxes = [json.loads(b) for (b,) in s.db.execute("SELECT box FROM passages WHERE doc = ? ORDER BY id", (doc,)).fetchall()]
+    assert pboxes[0][1] == 60.0 and pboxes[0][3] == 90.0
+    assert pboxes[1][1] == 108.0 and pboxes[1][3] == 154.0
+    assert pboxes[2][1] == 172.0 and pboxes[2][3] == 218.0
+
+
+def test_reconcile_clock_and_speckle_smoothing_guard():
+    """CLOCK_ASK reconciliation drops hallucinated clocks on NO CLOCK and drops conflicting first-pass guesses when confirmed;
+    _smooth_speckled smooths genuinely 1-bit speckled scans while leaving clean high-res line-art/text scans untouched."""
+    import numpy as np
+    from PIL import Image
+    from pdfrag import enrich, reader
+
+    p19 = (
+        "To the right is a rectangular window. "
+        "A gold clock hangs on the wall to the right of the lamp, showing a time of approximately 4:45. "
+        "Several floating spheres are scattered in the air."
+    )
+    assert enrich._CLOCK_CUE.search(p19)
+    out19 = enrich._reconcile_clock(p19, "NO CLOCK")
+    assert "4:45" not in out19 and "gold clock" not in out19
+    assert "rectangular window" in out19 and "floating spheres" in out19
+
+    p16 = (
+        "To the right, a white wall clock hangs. It has Roman numerals. "
+        "The short hour hand points towards the IV, and the long minute hand points towards the IX. "
+        "Its hands point to 10:10. Below the clock sits a small bench."
+    )
+    out16 = enrich._reconcile_clock(p16, "4:10")
+    assert "IX" not in out16 and "10:10" not in out16 and out16.endswith("Close-up clock reading: 4:10")
+    assert "white wall clock" in out16 and "small bench" in out16
+
+    out_unc = enrich._reconcile_clock(p16, "not certain")
+    assert "10:10" not in out_unc and out_unc.endswith("Close-up clock reading: not certain")
+
+    # Unrelated times of day (e.g. a train timetable) are preserved when a clock reading is confirmed.
+    station = "A station hall with a round clock on the wall. A board lists trains: Leeds departs 8:15, York 9:40. Two people wait."
+    out_st = enrich._reconcile_clock(station, "4:10")
+    assert "Leeds departs 8:15, York 9:40." in out_st and "Close-up clock reading: 4:10" in out_st
+
+    # An empty close-up reply (e.g. after a model error) leaves the original description unchanged.
+    assert enrich._reconcile_clock("The wall clock shows 4:10.", "") == "The wall clock shows 4:10."
+
+    # A clean high-res scan with fine thin strokes (like a 2000+ px broadsheet) must NEVER trigger _smooth_speckled.
+    clean_text = np.full((2000, 1400), 245, dtype=np.uint8)
+    for y in range(60, 1940, 24):
+        for x in range(80, 1320, 10):
+            clean_text[y:y + 10, x:x + 2] = 40
+    clean_im = Image.fromarray(clean_text).convert("RGB")
+    assert reader._smooth_speckled(clean_im, dpi=200) is clean_im
+
+    # A genuinely 1-bit speckled scan triggers smoothing cleanly.
+    rng = np.random.default_rng(7)
+    speckled = np.full((1000, 1000), 255, dtype=np.uint8)
+    speckled[rng.random(speckled.shape) < 0.04] = 0
+    speckled_im = Image.fromarray(speckled).convert("RGB")
+    assert reader._smooth_speckled(speckled_im, dpi=200) is not speckled_im
+
+
+def test_broadsheet_scan_info_keeps_200_dpi_before_slicing(tmp_path):
+    """A large multi-column broadsheet (> 900 pt tall) is rendered at true 200 DPI before slicing half-columns instead of being shrunk to MAX_SIDE."""
+    import io
+    from PIL import Image, ImageDraw
+    import pypdfium2
+    from pdfrag.reader import Reader
+
+    # Build a synthetic 791 x 1134 pt 2-column broadsheet PDF with two dense dark text columns separated by a center gutter.
+    pw, ph = 791, 1134
+    im = Image.new("RGB", (pw, ph), (255, 255, 255))
+    draw = ImageDraw.Draw(im)
+    for y in range(220, 1050, 18):
+        draw.rectangle([40, y, 360, y + 7], fill=(20, 20, 20))
+        draw.rectangle([430, y, 750, y + 7], fill=(20, 20, 20))
+    pdf_path = tmp_path / "broadsheet.pdf"
+    im.save(pdf_path, "PDF", resolution=72.0)
+
+    with Reader(pdf_path) as rd:
+        info = rd.scan_info(0)
+    assert info["col_parts"] == 2
+    assert len(info["jpegs"]) == 4  # 2 columns x 2 vertical halves
+    sizes = [Image.open(io.BytesIO(b)).size for b in info["jpegs"]]
+    # At true 200 DPI, 1134 pt = 3150 px -> 0.52 height = 1638 px (whereas MAX_SIDE=2600 capped it to 1352 px).
+    assert all(h >= 1550 for _, h in sizes), f"expected true 200 DPI half-columns >= 1550 px tall, got {sizes}"
+
+
+def test_readers_are_started_before_they_are_needed_without_holding_a_file(tmp_path):
+    from pdfrag.reader import Readers
+    mine = pdf(tmp_path / "mine.pdf", "A page of the user.")
+    readers = Readers(most=2)
+    try:
+        readers.warm(tmp_path)
+        assert len(readers.free) == 2 and {p for (p, _), _ in readers.free} == {str(tmp_path / "blank.pdf")}
+        had = {r.proc.pid for _, r in readers.free}
+        assert readers.use(mine, lambda r: (r.proc.pid in had, r.crop(0, (0, 0, 99, 99))[0][:4])) == (True, b"\x89PNG")
+        readers.warm(tmp_path)
+        assert len(readers.free) == 2
+    finally:
+        readers.close()
+
+
+def test_merge_scan_figures_keeps_whole_images_and_separate_pictures():
+    """merge_scan_figures collapses split boxes inside one embedded image or one framed scan while keeping separate pictures distinct."""
+    from PIL import Image, ImageDraw
+    from pdfrag import layout
+
+    pw, ph = 595.0, 842.0
+    blank = Image.new("RGB", (595, 842), (245, 245, 245))
+
+    # 1. Sub-page embedded images: 3 slices inside image 2 merge into 1 while image 1 stays separate (4 -> 2).
+    emb = [(28.0, 28.0, 567.0, 331.0), (28.0, 378.0, 567.0, 782.0)]
+    split4 = [(27.0, 27.0, 567.0, 333.0), (27.0, 351.0, 567.0, 432.0), (27.0, 450.0, 567.0, 540.0), (27.0, 585.0, 567.0, 783.0)]
+    merged_emb = layout.merge_scan_figures(split4, blank, pw, ph, emb)
+    assert len(merged_emb) == 2
+    assert merged_emb[1] == (27.0, 351.0, 567.0, 783.0)
+
+    # 2. Full-page scan with continuous outer frame bridging a carved 30 pt interior gap merges (2 -> 1).
+    framed = Image.new("RGB", (595, 842), (245, 245, 245))
+    dr = ImageDraw.Draw(framed)
+    dr.rectangle([65, 90, 520, 610], outline=(20, 20, 20), width=3)
+    merged_frame = layout.merge_scan_figures([(63.0, 90.0, 513.0, 198.0), (72.0, 230.0, 522.0, 468.0)], framed, pw, ph)
+    assert len(merged_frame) == 1 and merged_frame[0] == (63.0, 90.0, 522.0, 468.0)
+
+    # 3. Two separate pictures separated by clean paper (no connecting side borders) stay separate (2 -> 2).
+    separate = layout.merge_scan_figures([(72.0, 72.0, 513.0, 468.0), (54.0, 495.0, 540.0, 576.0)], blank, pw, ph)
+    assert len(separate) == 2
+
+    # 4. Overlapping boxes on a full-page scan merge into their union (2 -> 1).
+    overlap_m = layout.merge_scan_figures([(117.0, 108.0, 513.0, 477.0), (348.0, 45.0, 582.0, 351.0)], blank, pw, ph)
+    assert len(overlap_m) == 1 and overlap_m[0] == (117.0, 45.0, 582.0, 477.0)
+
+
+def test_card_prefers_single_cover_header_date_over_subpart_date(tmp_path):
+    """A single explicit ISO cover date on page 1 overrides an earlier sub-part date while preserving date ranges."""
+    from pdfrag import enrich
+    from pdfrag.store import Store
+
+    class DummyEmb:
+        def texts(self, items):
+            return [__import__("numpy").zeros(4, dtype="float32") for _ in items]
+
+    class FakeChat:
+        def __init__(self, date_reply):
+            self.date_reply = date_reply
+        def ask(self, *_a, **_kw):
+            return {
+                "title": "Amendments No. 1 and No. 2 to Residential Lease",
+                "kind": "Lease Amendments",
+                "date": self.date_reply,
+                "about": "Two amendments.",
+                "topics": ["lease"],
+                "replaces": "",
+            }
+
+    s = Store(tmp_path / "c.db")
+    d1 = s.add_doc("h1", tmp_path / "lease-amendments.pdf", "lease-amendments")
+    s.add_page(
+        d1, 1, "ocr",
+        "# Amendments No. 1 and No. 2 to Residential Lease\n\nCounsel LLP · 2025-08-04\n\n## AMENDMENT NO. 1\nDate: 10 March 2025\n",
+        "read closely", (612, 792), 1.0, False,
+    )
+    s.finish_doc(d1, 1)
+    enrich.card(s, DummyEmb(), FakeChat("2025-03-10"), d1)
+    assert s.db.execute("SELECT dated FROM docs WHERE id = ?", (d1,)).fetchone()[0] == "2025-08-04"
+
+    # A date-range cover header keeps its range untouched.
+    d2 = s.add_doc("h2", tmp_path / "letters.pdf", "letters")
+    s.add_page(d2, 1, "ocr", "# Letters, 1919-1925\nAuthor · 1919-09-02 to 1925-06-07\n", "read closely", (612, 792), 1.0, False)
+    s.finish_doc(d2, 1)
+    enrich.card(s, DummyEmb(), FakeChat("1919-09-02 to 1925-06-07"), d2)
+    assert s.db.execute("SELECT dated FROM docs WHERE id = ?", (d2,)).fetchone()[0] == "1919-09-02 to 1925-06-07"
+
+
+def test_align_single_col_sandwich_tightens_margin(monkeypatch):
+    """Inside one single-column wrapped paragraph, an isolated weak-signature line strictly sandwiched
+    between two m<=1 neighbours tightens to max(prev, next); edge lines, pairs of weak lines,
+    and multi-column pages do not tighten."""
+    import numpy as np
+    from pdfrag import layout
+
+    def sig(score):
+        a = np.zeros((3, 8), dtype=np.float32)
+        a[0, 0] = score
+        return a
+
+    monkeypatch.setattr(layout, "_sig_corr", lambda _t, img_sig: float(img_sig[0, 0]) if img_sig is not None else 0.0)
+
+    boxes = [
+        (60.0, 28.0, 190.0, 40.0),   # skipped running header -> forces m=1 baseline on body lines
+        (60.0, 60.0, 520.0, 74.0),   # para 1 line 1
+        (60.0, 76.0, 240.0, 90.0),   # para 1 line 2
+        (60.0, 108.0, 520.0, 122.0), # para 2 line 1 (runs[2])
+        (60.0, 124.0, 515.0, 138.0), # para 2 line 2 (runs[3]) <- sandwiched
+        (60.0, 140.0, 280.0, 154.0), # para 2 line 3 (runs[4]) <- edge
+        (60.0, 172.0, 520.0, 186.0), # para 3 line 1 (runs[5])
+        (60.0, 188.0, 510.0, 202.0), # para 3 line 2 (runs[6])
+        (60.0, 204.0, 510.0, 218.0), # para 3 line 3 (runs[7])
+        (60.0, 220.0, 220.0, 234.0), # para 3 line 4 (runs[8])
+    ]
+    text = (
+        "First paragraph opens with a complete full-width line of ordinary prose and finishes on a short second line.\n\n"
+        "Second paragraph starts clearly below the vertical paragraph break, continues right across a second full line of printed words, and closes halfway across the page.\n\n"
+        "Third paragraph gives the page a realistic body length with two full middle lines of ordinary workshop instructions covering torque limits, bracket bolts, and pre-applied threadlocker before ending cleanly near the left margin."
+    )
+
+    # 1. Sandwiched weak line (para 2 middle, boxes[4]) tightens from 3 to max(prev, next) (<= 1);
+    #    two adjacent weak lines (para 3 lines 2 & 3, boxes[7:9]) are NOT strictly sandwiched and stay 3.
+    sigs_mid = [sig(0.5)] * len(boxes)
+    sigs_mid[4] = sig(-0.2)
+    sigs_mid[7] = sig(-0.2)
+    sigs_mid[8] = sig(-0.2)
+    runs = layout.align_text_to_boxes(text, boxes, with_confidence=True, line_sigs=sigs_mid)
+    assert len(runs) == 9
+    assert runs[2][2] <= 1 and runs[4][2] <= 1
+    assert runs[3][2] == max(runs[2][2], runs[4][2])
+    assert runs[5][2] <= 1 and runs[8][2] <= 1
+    assert (runs[6][2], runs[7][2]) == (3, 3)
+
+    # 2. Edge weak line (para 2 last line, boxes[5]) is not sandwiched -> stays 3.
+    sigs_edge = [sig(0.5)] * len(boxes)
+    sigs_edge[5] = sig(-0.2)
+    runs_edge = layout.align_text_to_boxes(text, boxes, with_confidence=True, line_sigs=sigs_edge)
+    assert len(runs_edge) == 9
+    assert runs_edge[2][2] <= 1 and runs_edge[3][2] <= 1 and runs_edge[4][2] == 3
+
+    # 3. Multi-column page (n_cols >= 2) does NOT apply the sandwich rule (span_cc < 0.15 so line_cc decides).
+    col1 = [(40.0, 60.0 + 16.0 * i, 260.0, 72.0 + 16.0 * i) for i in range(6)]
+    col2 = [(320.0, 60.0 + 16.0 * i, 540.0, 72.0 + 16.0 * i) for i in range(6)]
+    boxes_2c = col1 + col2
+    sigs_2c = [sig(0.10)] * len(boxes_2c)
+    sigs_2c[1] = sig(-0.20)  # sandwiched inside col1 paragraph, but on a 2-col page
+    text_2c = (
+        "Left column paragraph runs across three narrow lines of printed prose cleanly from top to bottom here.\n\n"
+        "Second left paragraph continues smoothly down the rest of the first column on this broadsheet page.\n\n"
+        "Right column paragraph fills three narrow lines down the top half of the second column on this page.\n\n"
+        "Final right paragraph closes the lower half of the second column with another ordinary sentence."
+    )
+    runs_2c = layout.align_text_to_boxes(text_2c, boxes_2c, with_confidence=True, line_sigs=sigs_2c)
+    assert len(runs_2c) == 12
+    assert runs_2c[0][2] == 1 and runs_2c[2][2] == 1 and runs_2c[1][2] == 3
+
+
+def test_light_level_scan_strips_and_table_join(tmp_path, monkeypatch):
+    """Under low image-token budgets (< 800, e.g. 10 GB light=560), _chat_image_tokens detects the budget,
+    _join_strips keeps split Markdown tables contiguous without orphan separators or duplicate short rows,
+    table fallback requests parts=2, and _verify_noisy_dates requests 5 strips instead of 3."""
+    import json
+    import types
+    import numpy as np
+    from pdfrag import enrich
+    from pdfrag.store import Store
+
+    # 1. _chat_image_tokens reads proc.args and explicit attribute, defaulting to 840.
+    c_proc = types.SimpleNamespace(proc=types.SimpleNamespace(args=["llama-server", "--image-max-tokens", "560", "-ub", "576"]))
+    assert enrich._chat_image_tokens(c_proc) == 560
+    assert enrich._chat_image_tokens(types.SimpleNamespace(image_tokens=560)) == 560
+    assert enrich._chat_image_tokens(types.SimpleNamespace()) == 840
+
+    # 2. _join_strips joins a Markdown table spanning two overlapping halves without blank lines,
+    #    deduplicates short table rows, and drops an orphan |---|---| separator emitted by the bottom half.
+    top = "| Item | Qty |\n| --- | --- |\n| Bolt | 10 |\n| Nut | 20 |"
+    bot = "| Nut | 20 |\n| --- | --- |\n| Washer | 30 |"
+    joined = enrich._join_strips([top, bot])
+    assert joined == "| Item | Qty |\n| --- | --- |\n| Bolt | 10 |\n| Nut | 20 |\n| Washer | 30 |"
+
+    # 3. _verify_noisy_dates asks reader.scan for 5 strips at 560 tokens vs 3 at 840 tokens.
+    seen_parts = []
+
+    class FakeReader:
+        def __init__(self, _path=""): pass
+        def __enter__(self): return self
+        def __exit__(self, *_): pass
+        def scan(self, _idx, parts=1, _gaps=(), _tilt=0.0):
+            seen_parts.append(parts)
+            return [b"x"] * parts
+
+    class FakeChat:
+        sees = True
+        def __init__(self, tok):
+            self.image_tokens = tok
+        def ask(self, *_a, **_kw):
+            return "NONE"
+
+    enrich._verify_noisy_dates(FakeChat(560), FakeReader(), 0, "Council Resolution No. 14, 1925")
+    enrich._verify_noisy_dates(FakeChat(840), FakeReader(), 0, "Council Resolution No. 14, 1925")
+    assert seen_parts == [5, 3]
+
+    # 4. rescan table fallback requests parts=2 at 560 tokens vs parts=1 at 840 tokens.
+    for tok, want_parts in ((560, 2), (840, 1)):
+        got_parts = []
+        s = Store(tmp_path / f"t_{tok}.db")
+        pdf = tmp_path / f"inv_{tok}.pdf"
+        pdf.write_bytes(b"%PDF-1.4\n")
+        doc = s.add_doc(f"h{tok}", pdf, "Invoices")
+        s.add_page(doc, 1, "ocr", "Net Subtotal 100.00", "", (612.0, 792.0), 0.9, True)
+        s.finish(doc, "ocr", 1, json.dumps({
+            "text": "Net Subtotal 100.00",
+            "has_table": True,
+            "table_count": 1,
+            "noisy": False,
+            "gaps": [],
+            "tilt": 0.0,
+            "line_boxes": [],
+        }))
+        s.finish_doc(doc, 1)
+
+        class TblReader(FakeReader):
+            def scan(self, _idx, parts=1, _gaps=(), _tilt=0.0):
+                got_parts.append(parts)
+                return [b"jpg"] * parts
+
+        class TblChat(FakeChat):
+            def ask(self, *_a, **_kw):
+                return "| Item | Net |\n| --- | --- |\n| Subtotal | 100.00 |"
+
+        class DummyEmb:
+            def texts(self, items):
+                return [np.ones(4, dtype="float32") for _ in items]
+
+        monkeypatch.setattr(enrich, "Reader", TblReader)
+        enrich.rescan(s, DummyEmb(), TblChat(tok), doc)
+        s.close()
+        assert got_parts == [want_parts]
+
+
+def test_strip_absence_boilerplate():
+    """Prompt-checklist absence sentences are stripped before indexing and clock detection,
+    while genuine chart/scene descriptions that mention missing axis labels are kept."""
+    from pdfrag import enrich
+
+    raw = (
+        "A dark night illustration shows a white lighthouse on a rocky headland.\n\n"
+        "There are no legible labels, prices, dates, times, axes, stamps, signs, overprints, carvings, handwriting, or clock faces. "
+        "There are no arrows or rotation directions."
+    )
+    cleaned = enrich._strip_absence_boilerplate(raw)
+    assert cleaned == "A dark night illustration shows a white lighthouse on a rocky headland."
+    assert not enrich._CLOCK_CUE.search(cleaned)
+
+    assert enrich._strip_absence_boilerplate("There are no marks on the cheeks.") == ""
+    assert enrich._strip_absence_boilerplate("No text, numbers, or other labels are present.") == ""
+    assert enrich._strip_absence_boilerplate("There is no text or legible labeling in the image.") == ""
+
+    # Genuine chart / positive-clause descriptions stay intact.
+    keep_chart = "The y-axis has no labels but shows horizontal grid lines."
+    assert enrich._strip_absence_boilerplate(keep_chart) == keep_chart
+    keep_only = "There are no people or buildings visible, only the handwritten caption and textured paper."
+    assert enrich._strip_absence_boilerplate(keep_only) == keep_only
+
+
+def test_reconcile_pic_ocr_labels_fixes_cross_label_assimilation():
+    """When OCR/vector labels contain two look-alike identifiers (differing by 1 non-confusable char),
+    VLM prose that assimilates tok_a into tok_b's exclusive 2-token context is restored to tok_b,
+    while single-label OCR i/l slips (NeurIPS vs NeurlPS) are left untouched."""
+    from pdfrag import enrich
+
+    clean_old = "BAY A | HalVORine 12 mg tabs — Antiemetic | BAY B | HalVERine 25 g sachets — K+ Binder"
+    prose = (
+        'Shelf A1 holds a blue container labeled "HalVORine 12 mg tabs — Antiemetic". '
+        'Shelf B3 holds a white container labeled "HalVORine 25 g sachets — K+ Binder".'
+    )
+    fixed = enrich._reconcile_pic_ocr_labels(prose, clean_old)
+    assert 'labeled "HalVORine 12 mg tabs' in fixed
+    assert 'labeled "HalVERine 25 g sachets' in fixed
+
+    # Single-label OCR i/l slip must NOT overwrite correct VLM prose.
+    ocr_slip = "Conference | NeurlPS 2025 workshop | Track A"
+    vlm_ok = "The slide title reads NeurIPS 2025 workshop."
+    assert enrich._reconcile_pic_ocr_labels(vlm_ok, ocr_slip) == vlm_ok

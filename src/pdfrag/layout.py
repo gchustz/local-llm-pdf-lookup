@@ -651,7 +651,91 @@ def _looks_like_figure(image, box, pw, ph):
     return _is_sparse_chart(image, box, pw, ph)
 
 
-def scan_figures(image, scale, frame):
+def _border_connects(gray, paper, a, b, pw, ph):
+    """True when two vertically stacked, side-aligned figure boxes share continuous border/mount ink across their gap."""
+    h, w = gray.shape
+    sx, sy = w / max(1.0, pw), h / max(1.0, ph)
+    y0 = max(0, int(round(a[3] * sy)) - 2)
+    y1 = min(h, int(round(b[1] * sy)) + 2)
+    if y1 - y0 < 3:
+        return True
+    lx = (a[0] + b[0]) * 0.5
+    rx = (a[2] + b[2]) * 0.5
+    pad = max(3, int(round(14.0 * sx)))
+    lx0, lx1 = max(0, int(round(lx * sx)) - pad), min(w, int(round(lx * sx)) + pad + 1)
+    rx0, rx1 = max(0, int(round(rx * sx)) - pad), min(w, int(round(rx * sx)) + pad + 1)
+    if lx1 <= lx0 or rx1 <= rx0:
+        return False
+    l_strip = gray[y0:y1, lx0:lx1] < (paper - 18.0)
+    r_strip = gray[y0:y1, rx0:rx1] < (paper - 18.0)
+    return float(l_strip.any(axis=1).mean()) >= 0.75 and float(r_strip.any(axis=1).mean()) >= 0.75
+
+
+def merge_scan_figures(figs, image, pw, ph, embedded_images=()):
+    """Merge fragmented figure boxes on a scanned/image-only page without merging separate pictures.
+
+    1. Sub-page embedded PDF images: boxes whose majority lies inside the same sub-page embedded
+       image (area < 90% of page) merge into one union box per embedded image.
+    2. Touching or overlapping boxes (within 4 pt) on a full-page scan merge into their union.
+    3. Vertically stacked boxes with aligned side edges (<= 24 pt, gap <= 45 pt) bridged by
+       continuous left and right border/mount ink merge into their union.
+    """
+    if len(figs) <= 1:
+        return list(figs)
+    area = max(1.0, pw * ph)
+    sub_imgs = [im for im in (embedded_images or ()) if 0.02 * area < (im[2] - im[0]) * (im[3] - im[1]) < 0.90 * area]
+    if sub_imgs:
+        groups, ungrouped = {}, []
+        for f in figs:
+            best_i = max(range(len(sub_imgs)), key=lambda i: overlap(f, sub_imgs[i]))
+            if overlap(f, sub_imgs[best_i]) > 0.50:
+                groups.setdefault(best_i, []).append(f)
+            else:
+                ungrouped.append(f)
+        out = []
+        for idx in sorted(groups):
+            grp = groups[idx]
+            out.append(grp[0] if len(grp) == 1 else (
+                min(b[0] for b in grp), min(b[1] for b in grp), max(b[2] for b in grp), max(b[3] for b in grp),
+            ))
+        out.extend(ungrouped)
+        return out
+
+    import numpy as np
+    gray = np.asarray(image.convert("L"), dtype=np.float32)
+    paper = float(np.percentile(gray, 85))
+    cur = [tuple(float(v) for v in b) for b in figs]
+    changed = True
+    while changed and len(cur) > 1:
+        changed = False
+        cur.sort(key=lambda b: (b[1], b[0]))
+        nxt, used = [], [False] * len(cur)
+        for i in range(len(cur)):
+            if used[i]:
+                continue
+            a = cur[i]
+            for j in range(i + 1, len(cur)):
+                if used[j]:
+                    continue
+                b = cur[j]
+                touch = max(a[0], b[0]) <= min(a[2], b[2]) + 4.0 and max(a[1], b[1]) <= min(a[3], b[3]) + 4.0
+                vgap = b[1] - a[3]
+                aligned_frame = (
+                    0.0 < vgap <= 45.0
+                    and abs(a[0] - b[0]) <= 24.0
+                    and abs(a[2] - b[2]) <= 24.0
+                    and _border_connects(gray, paper, a, b, pw, ph)
+                )
+                if touch or aligned_frame:
+                    a = (min(a[0], b[0]), min(a[1], b[1]), max(a[2], b[2]), max(a[3], b[3]))
+                    used[j] = True
+                    changed = True
+            nxt.append(a)
+        cur = nxt
+    return cur
+
+
+def scan_figures(image, scale, frame, embedded_images=()):
     """Locate photos, maps, stamps and drawings on a scanned page without OCR."""
     tboxes = _text_like_line_boxes(image, frame.w, frame.h)
     out = []
@@ -662,7 +746,7 @@ def scan_figures(image, scale, frame):
         if _is_sparse_chart(image, b, frame.w, frame.h):
             b = (max(0.0, b[0] - 48.0), max(0.0, b[1] - 18.0), min(frame.w, b[2] + 24.0), min(frame.h, b[3] + 54.0))
         out.append(b)
-    return out
+    return merge_scan_figures(out, image, frame.w, frame.h, embedded_images)
 
 
 def _suppress_rules(ink_bool):
@@ -684,6 +768,328 @@ def _suppress_rules(ink_bool):
             if left < 0.20 and right < 0.20:
                 out[:, max(0, x - 1):min(w, x + 2)] = False
     return out
+
+
+def _suppress_rules_exact(ink_bool):
+    """Zero out thin continuous horizontal/vertical table, form-box, callout-box and notebook rule lines
+    without ever erasing dense lines of printed text."""
+    import numpy as np
+    h, w = ink_bool.shape
+    out = ink_bool.copy()
+    # 1. Horizontal rules: continuous unbroken horizontal ink runs >= 45 px with thin vertical profile (<= 3 px).
+    # Using continuous runs (not total row density) guarantees printed text lines are never mistaken for rules.
+    for y in range(h):
+        row = out[y]
+        if row.sum() < 45:
+            continue
+        p = np.concatenate(([False], row, [False]))
+        d = np.diff(p.astype(np.int8))
+        for s, e in zip(np.where(d == 1)[0], np.where(d == -1)[0]):
+            rlen = e - s
+            if rlen < 45:
+                continue
+            above = out[max(0, y - 2):y, s:e].mean() if y >= 2 else 0.0
+            below = out[y + 1:min(h, y + 3), s:e].mean() if y + 1 < h else 0.0
+            if (rlen >= int(w * 0.25) and above < 0.32 and below < 0.32) or (above < 0.18 and below < 0.18):
+                out[max(0, y - 1):min(h, y + 2), s:e] = False
+    # 2. Vertical rules & short box borders: continuous vertical ink runs >= 14 px with clear padding.
+    for x in range(w):
+        col = out[:, x]
+        if col.sum() < 14:
+            continue
+        p = np.concatenate(([False], col, [False]))
+        d = np.diff(p.astype(np.int8))
+        for y0, y1 in zip(np.where(d == 1)[0], np.where(d == -1)[0]):
+            vlen = y1 - y0
+            if vlen < 14:
+                continue
+            l_clear = out[y0:y1, max(0, x - 4):max(0, x - 1)].mean() < 0.08 if x >= 4 else True
+            r_clear = out[y0:y1, min(w, x + 2):min(w, x + 5)].mean() < 0.08 if x + 5 <= w else True
+            if (vlen >= int(h * 0.18) and (l_clear or r_clear)) or (l_clear and r_clear) or ((l_clear or r_clear) and vlen >= 24):
+                out[y0:y1, max(0, x - 1):min(w, x + 2)] = False
+    return out
+
+
+def _trim_strip_x(strip, noisy=False):
+    """Return clean (x0, x1) ink span of a horizontal line strip, trimming isolated outer margin speckles."""
+    import numpy as np
+    csum = strip.sum(axis=0)
+    cols = csum >= 1
+    if not cols.any():
+        return None
+    p = np.concatenate(([False], cols, [False]))
+    d = np.diff(p.astype(np.int8))
+    starts, ends = np.where(d == 1)[0], np.where(d == -1)[0]
+    # Merge small intra-character/word gaps (<= 14 px) into clusters.
+    clusters = []
+    for s, e in zip(starts, ends):
+        if clusters and s - clusters[-1][1] <= 14:
+            clusters[-1][1] = int(e)
+            clusters[-1][2] += int(csum[s:e].sum())
+        else:
+            clusters.append([int(s), int(e), int(csum[s:e].sum())])
+    min_mass = 12 if noisy else 6
+    # Trim isolated outer noise specks from left and right ends.
+    while len(clusters) > 1 and (clusters[0][1] - clusters[0][0] <= 5) and clusters[0][2] < min_mass and (clusters[1][0] - clusters[0][1] >= 16):
+        clusters.pop(0)
+    while len(clusters) > 1 and (clusters[-1][1] - clusters[-1][0] <= 5) and clusters[-1][2] < min_mass and (clusters[-1][0] - clusters[-2][1] >= 16):
+        clusters.pop()
+    # On noisy scans, also trim tiny edge clusters (< 8 px wide, low ink) separated by > 24 px from the main line.
+    if noisy:
+        while len(clusters) > 1 and (clusters[0][1] - clusters[0][0] <= 10) and clusters[0][2] < 20 and (clusters[1][0] - clusters[0][1] >= 24):
+            clusters.pop(0)
+        while len(clusters) > 1 and (clusters[-1][1] - clusters[-1][0] <= 10) and clusters[-1][2] < 20 and (clusters[-1][0] - clusters[-2][1] >= 24):
+            clusters.pop()
+    x0, x1 = clusters[0][0], clusters[-1][1]
+    if x1 - x0 < 4:
+        return None
+    return x0, x1
+
+
+_SIG_BINS = 48
+_SIG_NARROW = frozenset("il1.,':;!|I")
+_SIG_SEMI = frozenset("fjrt()[]{}-/\"")
+_SIG_WIDE = frozenset("mwMW@%")
+_SIG_ASC = frozenset("ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789bdfhklt!?$%&#()/[]")
+_SIG_DESC = frozenset("gjpqy,;()[]")
+
+
+def _strip_signature(strip):
+    """Extract a normalized (3, _SIG_BINS) horizontal shape profile (x-height body, ascender, descender) from a binary ink strip."""
+    import numpy as np
+    if strip.shape[0] < 4 or strip.shape[1] < 8:
+        return None
+    row_m = strip.mean(axis=1)
+    peak = float(row_m.max())
+    if peak <= 0.0:
+        return None
+    core = np.where(row_m >= 0.42 * peak)[0]
+    if len(core) == 0:
+        return None
+    yc0, yc1 = int(core[0]), int(core[-1]) + 1
+    mid_p = (strip[yc0:yc1, :].mean(axis=0) > 0.08).astype(np.float32)
+    top_p = (strip[:yc0, :].mean(axis=0) > 0.08).astype(np.float32) if yc0 >= 1 else np.zeros(strip.shape[1], dtype=np.float32)
+    bot_p = (strip[yc1:, :].mean(axis=0) > 0.08).astype(np.float32) if yc1 < strip.shape[0] else np.zeros(strip.shape[1], dtype=np.float32)
+    idx = np.linspace(0, strip.shape[1] - 1, _SIG_BINS)
+    xs = np.arange(strip.shape[1])
+    kern = np.array([0.2, 0.6, 0.2], dtype=np.float32)
+    out = np.vstack([
+        np.convolve(np.interp(idx, xs, mid_p), kern, mode="same"),
+        np.convolve(np.interp(idx, xs, top_p), kern, mode="same"),
+        np.convolve(np.interp(idx, xs, bot_p), kern, mode="same"),
+    ]).astype(np.float32)
+    # Zero-mean unit-norm per channel so dot product is direct Pearson correlation.
+    for ch in range(3):
+        v = out[ch] - float(out[ch].mean())
+        nrm = float(np.linalg.norm(v))
+        out[ch] = (v / nrm) if nrm > 1e-4 else 0.0
+    return out
+
+
+def _text_signature(s):
+    """Synthesize a normalized (3, _SIG_BINS) horizontal shape profile for candidate line text s."""
+    import numpy as np
+    s = s.strip()
+    if not s:
+        return None
+    spans = []
+    pos = 0.0
+    for ch in s:
+        if ch == " ":
+            w = 0.68
+            spans.append((pos + w, 0.0, 0.0, 0.0))
+        else:
+            w = 0.45 if ch in _SIG_NARROW else 0.65 if ch in _SIG_SEMI else 1.42 if ch in _SIG_WIDE else 1.15 if ch.isupper() else 1.0
+            spans.append((pos + w, 1.0, 1.0 if ch in _SIG_ASC else 0.0, 1.0 if ch in _SIG_DESC else 0.0))
+        pos += w
+    if pos <= 0.0:
+        return None
+    out = np.zeros((3, _SIG_BINS), dtype=np.float32)
+    step = pos / _SIG_BINS
+    k, n_sp = 0, len(spans)
+    for bi in range(_SIG_BINS):
+        c = (bi + 0.5) * step
+        while k + 1 < n_sp and spans[k][0] < c:
+            k += 1
+        out[0, bi] = spans[k][1]
+        out[1, bi] = spans[k][2]
+        out[2, bi] = spans[k][3]
+    kern = np.array([0.2, 0.6, 0.2], dtype=np.float32)
+    for ch in range(3):
+        v = np.convolve(out[ch], kern, mode="same")
+        v = v - float(v.mean())
+        nrm = float(np.linalg.norm(v))
+        out[ch] = (v / nrm) if nrm > 1e-4 else 0.0
+    return out
+
+
+def _sig_corr(tsig, bsig):
+    """Weighted 3-channel (word-gap, ascender, descender) correlation in [-1, 1] between normalized text and box signatures."""
+    if tsig is None or bsig is None:
+        return 0.0
+    # Normalized channels: dot product is cosine/Pearson correlation in [-1, 1].
+    return (
+        0.50 * float((tsig[0] * bsig[0]).sum())
+        + 0.30 * float((tsig[1] * bsig[1]).sum())
+        + 0.20 * float((tsig[2] * bsig[2]).sum())
+    )
+
+
+def _estimate_skew(im_g):
+    """Estimate small page skew (-2.0..+2.0 deg) by maximizing horizontal ink-row projection variance."""
+    import numpy as np
+    tw = 320
+    th = max(64, int(round(im_g.height * tw / max(1, im_g.width))))
+    small = im_g.resize((tw, th), resample=2)
+    g = np.asarray(small, dtype=np.float32)
+    paper = float(np.percentile(g, 85))
+    ink = (g < paper - 25.0).astype(np.float32)
+    # Trim 6% outer borders so scan frame edges don't dominate.
+    y0, y1 = int(th * 0.06), int(th * 0.94)
+    x0, x1 = int(tw * 0.06), int(tw * 0.94)
+    body = ink[y0:y1, x0:x1]
+    if body.size < 256 or body.mean() < 0.005:
+        return 0.0
+    bh, bw = body.shape
+    xs = np.arange(bw, dtype=np.float32) - bw / 2.0
+    base_var = float(body.sum(axis=1).var())
+    best_var, best_ang = base_var, 0.0
+    for ang in (-1.8, -1.4, -1.0, -0.7, -0.4, 0.4, 0.7, 1.0, 1.4, 1.8):
+        # Vertical shear approximating small-angle rotation (PIL rotate(+ang) is CCW, so right side moves UP -> dy = -x * tan(ang)).
+        shifts = np.round(-xs * np.tan(np.radians(ang))).astype(int)
+        acc = np.zeros(bh, dtype=np.float32)
+        for c in range(bw):
+            s = int(shifts[c])
+            col = body[:, c]
+            if s == 0:
+                acc += col
+            elif s > 0:
+                acc[s:] += col[:-s]
+            else:
+                acc[:s] += col[-s:]
+        v = float(acc.var())
+        if v > best_var:
+            best_var, best_ang = v, ang
+    return best_ang if best_var > base_var * 1.06 else 0.0
+
+
+def scan_lines(image, pw, ph, gaps=(), tilt=0.0, fig_boxes=()):
+    """Find physical printed/handwritten text line boxes [(x0, y0, x1, y1), ...] AND their 1D visual shape signatures."""
+    import math
+    import numpy as np
+    from PIL import ImageFilter
+    im = image
+    noisy = noise_ratio(im) >= 0.005
+    if noisy:
+        im = im.convert("L").filter(ImageFilter.MedianFilter(3)).convert("RGB")
+    eff_tilt = float(tilt or 0.0)
+    if eff_tilt == 0.0:
+        eff_tilt = _estimate_skew(im.convert("L"))
+    if eff_tilt:
+        im = im.rotate(eff_tilt, resample=3, fillcolor=im.resize((1, 1)).getpixel((0, 0)))
+    tw = max(800, min(1400, int(round(pw * 1.5))))
+    th = max(100, int(round(im.height * tw / max(1, im.width))))
+    sx, sy = tw / max(1.0, pw), th / max(1.0, ph)
+    im_g = im.convert("L").resize((tw, th), resample=2)
+    g = np.asarray(im_g, dtype=np.float32)
+    # Tight local paper background (~12 px window via 1/4-scale MaxFilter(3)) tracks inside shaded form boxes,
+    # zebra table rows and scan vignetting while staying 4x wider than character strokes so text pops out cleanly.
+    bg_im = im_g.resize((max(32, tw // 4), max(32, th // 4)), resample=2).filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(1.0)).resize((tw, th), resample=2)
+    bg = np.asarray(bg_im, dtype=np.float32)
+    ink = (bg - g) > (42.0 if noisy else 28.0)
+    nb = np.zeros_like(ink, dtype=np.int8)
+    nb[1:, :] += ink[:-1, :]
+    nb[:-1, :] += ink[1:, :]
+    nb[:, 1:] += ink[:, :-1]
+    nb[:, :-1] += ink[:, 1:]
+    ink = ink & (nb >= (2 if noisy else 1))
+    for fx0, fy0, fx1, fy1 in fig_boxes:
+        if (fx1 - fx0) * (fy1 - fy0) < 0.75 * pw * ph:
+            ink[max(0, int(fy0 * sy)):min(th, int(fy1 * sy)), max(0, int(fx0 * sx)):min(tw, int(fx1 * sx))] = False
+    ink = _suppress_rules_exact(ink)
+
+    edges = [0, *(int(round(gx * sx)) for gx in gaps), tw]
+    min_band_px = max(4, int(round(4.5 * sy)))
+    boxes, sigs = [], []
+    for cx0, cx1 in zip(edges, edges[1:]):
+        cw = cx1 - cx0
+        if cw < 30:
+            continue
+        col = ink[:, cx0:cx1]
+        row_cnt = col.sum(axis=1)
+        kern = np.array([0.25, 0.5, 0.25], dtype=np.float32)
+        row_s = np.convolve(row_cnt.astype(np.float32), kern, mode="same")
+        floor = float(np.percentile(row_s, 25))
+        active = row_s >= max(floor + max(2.5, cw * 0.008), cw * 0.008)
+        bands, y = [], 0
+        while y < th:
+            if active[y]:
+                y0 = y
+                while y < th and active[y]:
+                    y += 1
+                if y - y0 >= min_band_px:
+                    bands.append((y0, y))
+            else:
+                y += 1
+        if not bands:
+            continue
+        # Estimate single-line height in pixels (bounded by realistic point heights so tiny 5pt labels never trigger splits).
+        min_line_px = max(8, int(round(8.5 * sy)))
+        max_line_px = max(18, int(round(20.0 * sy)))
+        body_hs = sorted(y1 - y0 for y0, y1 in bands if min_line_px <= (y1 - y0) <= max_line_px)
+        hs = body_hs if len(body_hs) >= 3 else sorted(y1 - y0 for y0, y1 in bands)
+        med_h = min(max_line_px, max(min_line_px, hs[len(hs) // 3]))
+        split_bands = []
+        for y0, y1 in bands:
+            bh = y1 - y0
+            if bh > max(int(round(15.0 * sy)), int(med_h * 1.65)):
+                n_sub = max(2, int(round(bh / max(min_line_px, med_h * 1.05))))
+                step, prev = bh / n_sub, y0
+                cuts = []
+                for k in range(1, n_sub):
+                    lo = int(y0 + (k - 0.35) * step)
+                    hi = int(y0 + (k + 0.35) * step)
+                    seg = row_s[lo:max(lo + 1, hi)]
+                    cut = lo + int(np.argmin(seg))
+                    p_above = float(row_s[max(y0, cut - int(step)):cut].max()) if cut > y0 else 0.0
+                    p_below = float(row_s[cut + 1:min(y1, cut + int(step))].max()) if cut + 1 < y1 else 0.0
+                    min_p = min(p_above, p_below)
+                    if min_p > floor and float(row_s[cut] - floor) <= 0.42 * (min_p - floor):
+                        cuts.append(cut)
+                if cuts:
+                    for cut in cuts:
+                        if cut - prev >= min_band_px:
+                            split_bands.append((prev, cut))
+                        prev = cut
+                    if y1 - prev >= min_band_px:
+                        split_bands.append((prev, y1))
+                else:
+                    split_bands.append((y0, y1))
+            else:
+                split_bands.append((y0, y1))
+        for y0, y1 in split_bands:
+            span_x = _trim_strip_x(col[y0:y1, :], noisy=noisy)
+            if span_x is None:
+                continue
+            x0, x1 = span_x
+            if (x1 - x0) / sx < 12.0 or (y1 - y0) / sy < 5.0:
+                continue
+            bx0, by0, bx1, by1 = (cx0 + x0) / sx, max(0.0, (y0 - 1) / sy), (cx0 + x1) / sx, min(ph, (y1 + 1) / sy)
+            # Drop thin scan-frame border strips at the extreme top/bottom 1.3% edge of the page.
+            if (by1 < 0.013 * ph or by0 > 0.985 * ph) and (by1 - by0) < 12.0:
+                continue
+            # Map box center back to the un-rotated PDF coordinate frame when fine deskew was applied.
+            if eff_tilt and not tilt:
+                rad = math.radians(eff_tilt)
+                cx, cy = (bx0 + bx1) / 2.0 - pw / 2.0, (by0 + by1) / 2.0 - ph / 2.0
+                # PIL rotate(+ang) is CCW in screen coords (y-down): inverse is CW (+sin on y from +x).
+                ocx = cx * math.cos(rad) - cy * math.sin(rad) + pw / 2.0
+                ocy = cx * math.sin(rad) + cy * math.cos(rad) + ph / 2.0
+                hw, hh = (bx1 - bx0) / 2.0, (by1 - by0) / 2.0
+                bx0, by0, bx1, by1 = max(0.0, ocx - hw), max(0.0, ocy - hh), min(pw, ocx + hw), min(ph, ocy + hh)
+            boxes.append((round(bx0, 1), round(by0, 1), round(bx1, 1), round(by1, 1)))
+            sigs.append(_strip_signature(col[y0:y1, x0:x1]))
+    return boxes, sigs
 
 
 def scan_line_boxes(image, pw, ph, gaps=(), tilt=0.0, fig_boxes=()):
@@ -774,75 +1180,680 @@ def scan_line_boxes(image, pw, ph, gaps=(), tilt=0.0, fig_boxes=()):
     return boxes
 
 
-def align_text_to_boxes(text, line_boxes):
-    """Map stored Markdown text onto physical geometry line_boxes -> [([x0, y0, x1, y1], line_text), ...].
-    Weights each detected line box by its physical character capacity (width / (0.48 * height)) so short labels,
-    multi-line wrapped cells and full-width paragraphs align accurately to their printed lines."""
-    if not line_boxes or not text.strip():
-        return []
+_BULLET_LINE = re.compile(r"^(?:[•◦▪●○■□–—*-]|\d+[.)])\s+")
+
+
+def _parse_align_units(text, multi_col=False):
+    """Parse stored Markdown page text into structured units for whole-line geometry alignment."""
     units = []
+    blank_before = True
+    prev_kind = ""
     for raw in text.splitlines():
         s = raw.strip()
-        if not s or re.fullmatch(r"[|\s:-]+", s):
+        if not s:
+            blank_before = True
+            continue
+        if re.fullmatch(r"[|\s:-]+", s):
             continue
         is_head = s.startswith("#")
+        is_table = s.startswith("|") and "|" in s[1:]
+        is_bullet = bool(_BULLET_LINE.match(s))
+        kind = "head" if is_head else "table" if is_table else "bullet" if is_bullet else "prose"
         clean = " ".join(re.sub(r"^#+\s*", "", s).replace("|", " ").split())
-        if clean:
-            units.append((clean, is_head))
+        if not clean:
+            continue
+        cells = [c.strip() for c in s.strip("|").split("|") if c.strip()] if is_table else []
+        gap_before = blank_before or is_head or is_bullet or (prev_kind != kind and not (prev_kind == "table" and kind == "table"))
+        units.append({
+            "clean": clean,
+            "kind": kind,
+            "chars": len(clean),
+            "cells": cells,
+            "gap_before": gap_before,
+        })
+        blank_before = False
+        prev_kind = kind
+    # Mark flattened prose duplicates immediately preceding a Markdown table, and near-duplicate prose blocks
+    # from broadsheet half-column overlap joins (multi-column only), so they do not shift lines downward.
+    for k in range(len(units) - 1):
+        if units[k]["kind"] == "prose" and units[k + 1]["kind"] == "table":
+            tw = set(re.findall(r"[a-z0-9]{2,}", units[k + 1]["clean"].casefold()))
+            pw = set(re.findall(r"[a-z0-9]{2,}", units[k]["clean"].casefold()))
+            if len(tw) >= 3 and len(tw & pw) >= 0.80 * len(tw):
+                units[k]["dup_next"] = True
+    if multi_col:
+        for k in range(1, len(units)):
+            if units[k]["kind"] != "prose":
+                continue
+            wk = set(re.findall(r"[a-z]{4,}", units[k]["clean"].casefold()))
+            if len(wk) < 12:
+                continue
+            for prev_k in range(max(0, k - 2), k):
+                if units[prev_k]["kind"] != "prose" or units[prev_k].get("dup_next"):
+                    continue
+                wp = set(re.findall(r"[a-z]{4,}", units[prev_k]["clean"].casefold()))
+                if len(wp) >= 12 and len(wk & wp) / min(len(wk), len(wp)) >= 0.55:
+                    units[k]["dup_next"] = True
+                    break
+    return units
+
+
+def _box_features(line_boxes):
+    """Compute column grouping, local body height, intra-paragraph gap and per-box layout features."""
+    n = len(line_boxes)
+    cols = [0] * n
+    c = 0
+    for i in range(1, n):
+        if line_boxes[i][1] < line_boxes[i - 1][1] - 25.0:
+            c += 1
+        cols[i] = c
+    n_cols = c + 1
+    col_x0, col_x1, col_w, body_h, intra_gap = [0.0] * n_cols, [600.0] * n_cols, [400.0] * n_cols, [12.0] * n_cols, [4.0] * n_cols
+    for cid in range(n_cols):
+        idxs = [i for i in range(n) if cols[i] == cid]
+        xs0 = sorted(line_boxes[i][0] for i in idxs)
+        xs1 = sorted(line_boxes[i][2] for i in idxs)
+        col_x0[cid] = xs0[min(len(xs0) - 1, len(xs0) // 10)]
+        col_x1[cid] = xs1[max(0, (len(xs1) * 9) // 10 - (1 if len(xs1) > 1 else 0))]
+        col_w[cid] = max(60.0, col_x1[cid] - col_x0[cid])
+        wide_hs = sorted(line_boxes[i][3] - line_boxes[i][1] for i in idxs if (line_boxes[i][2] - line_boxes[i][0]) >= 0.45 * col_w[cid])
+        all_hs = sorted(line_boxes[i][3] - line_boxes[i][1] for i in idxs)
+        hs = wide_hs if len(wide_hs) >= 3 else all_hs
+        body_h[cid] = max(6.0, hs[len(hs) // 2])
+        pgaps = [
+            max(0.0, line_boxes[idxs[k]][1] - line_boxes[idxs[k - 1]][3])
+            for k in range(1, len(idxs))
+            if line_boxes[idxs[k]][1] >= line_boxes[idxs[k - 1]][1]
+        ]
+        pgaps.sort()
+        intra_gap[cid] = min(body_h[cid] * 0.85, max(0.5, pgaps[len(pgaps) // 4])) if pgaps else max(2.0, body_h[cid] * 0.25)
+
+    w = [max(4.0, b[2] - b[0]) for b in line_boxes]
+    h = [max(4.0, b[3] - b[1]) for b in line_boxes]
+    rel_w = [min(1.08, w[i] / col_w[cols[i]]) for i in range(n)]
+    rel_h = [h[i] / body_h[cols[i]] for i in range(n)]
+    indented = [(line_boxes[i][0] - col_x0[cols[i]]) > max(18.0, 1.8 * body_h[cols[i]]) for i in range(n)]
+    dy_before = [999.0] * n
+    is_huge_gap = [False] * n
+    is_para_gap = [False] * n
+    for i in range(1, n):
+        if cols[i] == cols[i - 1]:
+            dy = line_boxes[i][1] - line_boxes[i - 1][3]
+            dy_before[i] = dy
+            bh = body_h[cols[i]]
+            ig = intra_gap[cols[i]]
+            is_huge_gap[i] = dy > max(38.0, 3.2 * bh)
+            is_para_gap[i] = dy > max(ig + max(2.2, 0.24 * bh), ig * 1.45 + 1.2)
+    eff_w = [w[i] * (body_h[cols[i]] / max(0.75 * body_h[cols[i]], min(2.8 * body_h[cols[i]], h[i]))) for i in range(n)]
+    return {
+        "cols": cols, "col_x0": col_x0, "col_w": col_w, "body_h": body_h, "intra_gap": intra_gap,
+        "w": w, "h": h, "rel_w": rel_w, "rel_h": rel_h, "indented": indented,
+        "dy_before": dy_before, "is_huge_gap": is_huge_gap, "is_para_gap": is_para_gap, "eff_w": eff_w,
+    }
+
+
+def _take_prefix_words(words, target_chars):
+    """Take a leading word slice whose character length is closest to target_chars."""
+    out, acc = [], 0
+    for wd in words:
+        nxt = acc + len(wd) + (1 if out else 0)
+        if out and abs(nxt - target_chars) > abs(acc - target_chars):
+            break
+        out.append(wd)
+        acc = nxt
+        if acc >= target_chars:
+            break
+    return " ".join(out)
+
+
+def _take_suffix_words(words, target_chars):
+    """Take a trailing word slice whose character length is closest to target_chars."""
+    out, acc = [], 0
+    for wd in reversed(words):
+        nxt = acc + len(wd) + (1 if out else 0)
+        if out and abs(nxt - target_chars) > abs(acc - target_chars):
+            break
+        out.append(wd)
+        acc = nxt
+        if acc >= target_chars:
+            break
+    return " ".join(reversed(out))
+
+
+def _dp_align(units, line_boxes, feat, cpp, line_sigs=None, sig_cache=None):
+    """Run exact monotone whole-line DP for one page chars-per-point scale cpp.
+    When line_sigs is provided, adds 1D visual shape correlation (word-gaps, ascenders, descenders)
+    to anchor single-line units, stacked form pairs, and first/last lines of multi-line paragraphs."""
+    m_cnt, n_cnt = len(units), len(line_boxes)
+    cols, body_h, col_w = feat["cols"], feat["body_h"], feat["col_w"]
+    w, h, rel_w, rel_h = feat["w"], feat["h"], feat["rel_w"], feat["rel_h"]
+    indented, dy_before = feat["indented"], feat["dy_before"]
+    is_huge_gap, is_para_gap = feat["is_huge_gap"], feat["is_para_gap"]
+    caps = [max(4.0, feat["eff_w"][i] * cpp) for i in range(n_cnt)]
+    col_caps = [max(14.0, cw * cpp) for cw in col_w]
+    use_sig = bool(line_sigs) and len(line_sigs) == n_cnt
+    if use_sig:
+        import numpy as np
+        line_sigs = [None if s is None else np.asarray(s, dtype=np.float32) for s in line_sigs]
+    if use_sig and sig_cache is None:
+        sig_cache = {}
+
+    def _get_tsig(s):
+        v = sig_cache.get(s)
+        if v is None and s not in sig_cache:
+            v = _text_signature(s)
+            sig_cache[s] = v
+        return v
+
+    # Prefix sum of caps for O(1) span capacity queries.
+    pref = [0.0] * (n_cnt + 1)
+    for i, c in enumerate(caps):
+        pref[i + 1] = pref[i] + c
+
+    # Per-box skip costs:
+    # - Top prefix (head_skip): at most 1-2 running-header lines are cheap to skip; skipping body lines at top is expensive.
+    # - Bottom suffix (tail_skip): isolated footers (after a huge gap) are very cheap to skip; body lines are expensive.
+    # - Interior (mid_skip): narrow/isolated noise/caption boxes are moderate; full body lines are expensive.
+    head_skip = [0.0] * n_cnt
+    tail_skip = [0.0] * n_cnt
+    mid_skip = [0.0] * n_cnt
+    for i in range(n_cnt):
+        if i == 0:
+            head_skip[i] = 0.8 if (rel_w[i] < 0.55 or (n_cnt > 1 and is_para_gap[1] and not is_huge_gap[1])) else 1.5
+        elif i == 1:
+            head_skip[i] = 2.0
+        else:
+            head_skip[i] = 3.8
+        huge_adj = is_huge_gap[i] or (i + 1 < n_cnt and is_huge_gap[i + 1])
+        col_tail_noise = is_huge_gap[i] and (i + 1 == n_cnt or cols[i + 1] != cols[i])
+        mid_skip[i] = 0.35 if col_tail_noise else 1.35 if (huge_adj or rel_w[i] < 0.35 or rel_h[i] < 0.65) else 3.2
+    for i in range(n_cnt - 1, -1, -1):
+        if i >= n_cnt - 2 and (is_huge_gap[i] or (i > 0 and is_para_gap[i] and rel_w[i] < 0.50)):
+            tail_skip[i] = 0.35
+        elif i >= n_cnt - 2:
+            tail_skip[i] = 1.25
+        else:
+            tail_skip[i] = 3.2
+    pref_head = [0.0] * (n_cnt + 1)
+    pref_tail = [0.0] * (n_cnt + 1)
+    pref_mid = [0.0] * (n_cnt + 1)
+    for i in range(n_cnt):
+        pref_head[i + 1] = pref_head[i] + head_skip[i]
+        pref_tail[i + 1] = pref_tail[i] + tail_skip[i]
+        pref_mid[i + 1] = pref_mid[i] + mid_skip[i]
+
+    INF = 1e18
+    dp = [[INF] * (n_cnt + 1) for _ in range(m_cnt + 1)]
+    back = [[None] * (n_cnt + 1) for _ in range(m_cnt + 1)]
+    dp[0][0] = 0.0
+
+    for m in range(m_cnt):
+        u = units[m]
+        kind, chars, gap_before = u["kind"], u["chars"], u["gap_before"]
+        clean, cells = u["clean"], u["cells"]
+        u_words = clean.split()
+        u_sig = _get_tsig(clean) if use_sig else None
+        c0_sig = _get_tsig(cells[0]) if (use_sig and len(cells) == 2) else None
+        c1_sig = _get_tsig(cells[1]) if (use_sig and len(cells) == 2) else None
+        prev_u = units[m - 1] if m > 0 else None
+        is_tbl = kind == "table"
+        is_head = kind == "head"
+        is_bul = kind == "bullet"
+        is_kv_tbl = is_tbl and len(cells) == 2
+        rem_units = m_cnt - 1 - m
+
+        start_cost = [INF] * n_cnt
+        start_prev = [-1] * n_cnt
+        run_best = INF
+        run_j = -1
+        for a in range(m, n_cnt - rem_units):
+            if m == 0:
+                start_cost[a] = pref_head[a]
+                start_prev[a] = 0
+            else:
+                if a - 1 >= 0 and dp[m][a - 1] < INF:
+                    cand = dp[m][a - 1] - pref_mid[a - 1]
+                    if cand < run_best:
+                        run_best = cand
+                        run_j = a - 1
+                if run_best < INF:
+                    c_skip = run_best + pref_mid[a]
+                    if c_skip < start_cost[a]:
+                        start_cost[a] = c_skip
+                        start_prev[a] = run_j
+                if dp[m][a] < INF:
+                    b_cost = 0.0
+                    prev_b = a - 1
+                    same_col = cols[a] == cols[prev_b]
+                    if same_col:
+                        if is_tbl and prev_u["kind"] == "table" and is_huge_gap[a]:
+                            b_cost += 6.0
+                        elif gap_before and not is_para_gap[a] and rel_w[prev_b] >= 0.85 and abs(rel_h[a] - rel_h[prev_b]) < 0.18 and not indented[a] and not (is_tbl or prev_u["kind"] == "table" or is_bul):
+                            b_cost += 1.9
+                        if is_tbl and prev_u["kind"] == "table" and not is_para_gap[a]:
+                            b_cost -= 0.15
+                    c_adj = dp[m][a] + b_cost
+                    if c_adj < start_cost[a]:
+                        start_cost[a] = c_adj
+                        start_prev[a] = a
+
+        # Cache per-unit prefix/suffix text signatures by rounded target char bucket (fast!).
+        pref_sig_local, suff_sig_local = {}, {}
+
+        for a in range(m, n_cnt - rem_units):
+            sc = start_cost[a]
+            if sc >= INF:
+                continue
+            ccap = col_caps[cols[a]]
+            est = max(1.0, chars / ccap)
+            if is_tbl:
+                max_s = 1 if chars < 0.78 * ccap else min(4, max(2, int(est) + 2))
+                if a + 1 < n_cnt and cols[a + 1] == cols[a] and not is_huge_gap[a + 1]:
+                    if indented[a + 1] and not is_para_gap[a + 1]:
+                        max_s = max(max_s, 3)
+                    elif is_kv_tbl and (rel_w[a] < 0.45 or rel_h[a] < 0.88 * rel_h[a + 1]):
+                        max_s = max(max_s, 3)
+            elif is_head:
+                max_s = min(5, max(2, int(est * 2.2) + 2))
+            else:
+                max_s = min(28, max(3, int(est * 1.9) + 3))
+            max_b = min(n_cnt - 1 - rem_units, a + max_s - 1)
+
+            int_pen = 0.0
+            head_bonus = -0.35 if (is_head and rel_h[a] >= 1.15) else (1.1 if (not is_head and not is_tbl and rel_h[a] >= 1.45 and rel_w[a] < 0.85) else 0.0)
+            # First-line visual shape score for multi-line spans starting at box a.
+            first_corr = 0.0
+            if use_sig and max_b > a and len(u_words) >= 3 and line_sigs[a] is not None:
+                tb = max(8, int(round(caps[a] / 4.0)) * 4)
+                fs = pref_sig_local.get(tb)
+                if fs is None and tb not in pref_sig_local:
+                    fs = _get_tsig(_take_prefix_words(u_words, tb))
+                    pref_sig_local[tb] = fs
+                first_corr = _sig_corr(fs, line_sigs[a])
+
+            for b in range(a, max_b + 1):
+                if b > a:
+                    if cols[b] != cols[b - 1]:
+                        int_pen += 5.5 if (is_tbl or is_head) else 0.35
+                    elif is_huge_gap[b]:
+                        int_pen += 14.0
+                    elif is_para_gap[b]:
+                        if is_head and dy_before[b] <= 0.95 * max(h[b - 1], h[b]):
+                            int_pen += 0.35
+                        elif is_kv_tbl and b == a + 1 and rel_w[a] < 0.45 and rel_h[a] < 0.90 * rel_h[b]:
+                            int_pen += 0.15  # stacked form-field label above its input box
+                        else:
+                            int_pen += 3.2
+                    if is_tbl:
+                        tight = cols[b] == cols[b - 1] and dy_before[b] <= feat["intra_gap"][cols[b]] * 1.1 + 0.5
+                        stacked_kv = is_kv_tbl and b == a + 1 and (rel_w[a] < 0.45 or rel_h[a] < 0.88 * rel_h[b])
+                        if stacked_kv:
+                            int_pen -= 0.15
+                        elif indented[b] and cols[b] == cols[b - 1] and not is_para_gap[b]:
+                            int_pen -= 0.40
+                        elif tight and chars >= 0.85 * caps[a]:
+                            int_pen += 0.15
+                        elif rel_w[b] < 0.70 * rel_w[a]:
+                            int_pen += 0.35
+                        else:
+                            int_pen += 2.2 if chars < 1.15 * caps[a] else 0.75
+                    elif not is_head:
+                        is_form_pair = (b == a + 1) and (rel_h[a] < 0.85 * rel_h[b]) and (rel_w[a] < 0.45)
+                        if not is_form_pair and rel_w[b - 1] < 0.68 and rel_w[b] >= 0.72:
+                            int_pen += 2.6 * (0.72 - rel_w[b - 1]) / 0.72
+
+                if int_pen > 18.0:
+                    break
+                cap_sum = pref[b + 1] - pref[a]
+                sig_bonus = 0.0
+                if is_tbl:
+                    if b == a:
+                        len_cost = 1.4 * max(0.0, (chars - 1.25 * caps[a]) / max(15.0, caps[a]))
+                        if rel_w[a] < 0.25 and chars > 25:
+                            len_cost += 0.6
+                        if use_sig and line_sigs[a] is not None:
+                            sig_bonus = -2.2 * _sig_corr(u_sig, line_sigs[a])
+                    else:
+                        len_cost = 0.85 * abs(chars - cap_sum) / max(20.0, cap_sum)
+                        if use_sig and is_kv_tbl and b == a + 1 and c0_sig is not None and c1_sig is not None:
+                            sig_bonus = -1.6 * (_sig_corr(c0_sig, line_sigs[a]) + _sig_corr(c1_sig, line_sigs[b]))
+                elif b == a:
+                    err = abs(chars - caps[a]) / max(14.0, caps[a])
+                    len_cost = (2.1 if (is_head and chars < 0.40 * caps[a]) else 1.5) * min(err, 3.0)
+                    if chars > 1.35 * caps[a]:
+                        len_cost += 1.8 * (chars / caps[a] - 1.35)
+                    if use_sig and line_sigs[a] is not None and chars >= 10:
+                        sig_bonus = -2.4 * _sig_corr(u_sig, line_sigs[a])
+                else:
+                    body_cap = pref[b] - pref[a]
+                    last_cap = caps[b]
+                    err_tot = abs(chars - cap_sum) / max(18.0, cap_sum)
+                    rem = chars - 0.94 * body_cap
+                    if rem <= 0.0:
+                        last_pen = 1.6 * (1.0 - rem / max(12.0, last_cap))
+                    else:
+                        last_pen = 0.85 * min(2.5, abs(rem - last_cap) / max(14.0, last_cap))
+                    len_cost = 1.4 * min(err_tot, 2.5) + last_pen
+                    if use_sig and len(u_words) >= 3:
+                        last_corr = 0.0
+                        if line_sigs[b] is not None:
+                            tb_l = max(8, int(round(last_cap / 4.0)) * 4)
+                            ls = suff_sig_local.get(tb_l)
+                            if ls is None and tb_l not in suff_sig_local:
+                                ls = _get_tsig(_take_suffix_words(u_words, tb_l))
+                                suff_sig_local[tb_l] = ls
+                            last_corr = _sig_corr(ls, line_sigs[b])
+                        sig_bonus = -1.8 * (first_corr + last_corr)
+
+                ucost = head_bonus + int_pen + len_cost + sig_bonus
+                tot = sc + ucost
+                if tot < dp[m + 1][b + 1]:
+                    dp[m + 1][b + 1] = tot
+                    back[m + 1][b + 1] = (a, b, start_prev[a], len_cost + int_pen, -sig_bonus)
+
+    best_tot, best_j = INF, -1
+    for j in range(m_cnt, n_cnt + 1):
+        if dp[m_cnt][j] < INF:
+            tail = pref_tail[n_cnt] - pref_tail[j]
+            if dp[m_cnt][j] + tail < best_tot:
+                best_tot = dp[m_cnt][j] + tail
+                best_j = j
+    if best_j < 0:
+        return INF, None
+    spans = [None] * m_cnt
+    j = best_j
+    for m in range(m_cnt, 0, -1):
+        a, b, prev_j, geo_cost, sig_gain = back[m][j]
+        spans[m - 1] = (a, b, geo_cost, sig_gain)
+        j = prev_j
+    return best_tot, spans
+
+
+def _wrap_span_with_sigs(words, boxes, sub_caps, sub_sigs):
+    """Split words across span physical boxes optimizing both length fit and 1D visual shape correlation."""
+    n_w, n_b = len(words), len(boxes)
+    if n_b <= 1 or n_w <= n_b:
+        return None
+    sub_tot = sum(sub_caps)
+    w_pref = [0] * (n_w + 1)
+    for i, wd in enumerate(words):
+        w_pref[i + 1] = w_pref[i] + len(wd) + 1
+    tot_wc = max(1, w_pref[-1])
+    # Proportional word-break anchors so search band stays narrow and O(n_b * band^2).
+    exp_end = [0]
+    acc = 0.0
+    for k in range(n_b):
+        acc += sub_caps[k] / sub_tot
+        target = acc * tot_wc
+        idx = 0
+        while idx < n_w and w_pref[idx] < target:
+            idx += 1
+        exp_end.append(min(n_w, max(k + 1, idx)))
+    exp_end[-1] = n_w
+
+    INF = 1e18
+    band = 5
+    dp = [{0: 0.0}] + [{} for _ in range(n_b)]
+    prev = [{} for _ in range(n_b + 1)]
+    for k in range(n_b):
+        bsig = sub_sigs[k]
+        cap_k = max(8.0, sub_caps[k])
+        lo_e = n_w if k == n_b - 1 else max(k + 1, exp_end[k + 1] - band)
+        hi_e = n_w if k == n_b - 1 else min(n_w - (n_b - 1 - k), exp_end[k + 1] + band)
+        for s_idx, s_cost in dp[k].items():
+            for e_idx in range(max(s_idx + 1, lo_e), hi_e + 1):
+                seg_chars = w_pref[e_idx] - w_pref[s_idx] - 1
+                l_err = abs(seg_chars - cap_k) / max(14.0, cap_k)
+                c_sig = _sig_corr(_text_signature(" ".join(words[s_idx:e_idx])), bsig) if bsig is not None else 0.0
+                cost = s_cost + 1.2 * l_err - 1.6 * c_sig
+                if cost < dp[k + 1].get(e_idx, INF):
+                    dp[k + 1][e_idx] = cost
+                    prev[k + 1][e_idx] = (s_idx, c_sig)
+    if n_w not in dp[n_b]:
+        return None
+    out = [None] * n_b
+    cur = n_w
+    for k in range(n_b, 0, -1):
+        s_idx, c_sig = prev[k][cur]
+        out[k - 1] = (" ".join(words[s_idx:cur]), c_sig)
+        cur = s_idx
+    return out
+
+
+def align_text_to_boxes(text, line_boxes, with_confidence=False, line_sigs=None):
+    """Map stored Markdown text onto physical geometry line_boxes -> [([x0, y0, x1, y1], line_text), ...]
+    (or 3-tuples with an integer line margin in {0, 1, 3, 9} when with_confidence=True:
+    0 = sure/exact line, 1 = within one line, 3 = wider approximate area, 9 = place not known).
+    Uses monotone whole-line dynamic programming with a fitted page-level character scale, vertical block gaps,
+    heading heights, table-row structure, and optional 1D visual line-shape signatures."""
+    if not line_boxes or not text.strip():
+        return []
+    feat = _box_features(line_boxes)
+    units = _parse_align_units(text, multi_col=len(feat["col_w"]) >= 2)
     if not units:
         return []
+    # Exclude flattened-prose duplicates immediately preceding a Markdown table from DP consumption,
+    # then anchor them to the table's boxes after alignment so they never shift table rows downward.
+    dup_indices = {i for i, u in enumerate(units) if u.get("dup_next")}
+    dp_units = [u for i, u in enumerate(units) if i not in dup_indices]
+    if not dp_units:
+        dp_units, dup_indices = units, set()
+    m_cnt, n_cnt = len(dp_units), len(line_boxes)
+    page_bh = sorted(feat["body_h"])[len(feat["body_h"]) // 2]
+    cpp_prior = 1.0 / max(3.5, 0.48 * page_bh)
+    use_sig = bool(line_sigs) and len(line_sigs) == n_cnt
+    if use_sig:
+        import numpy as np
+        line_sigs = [None if s is None else np.asarray(s, dtype=np.float32) for s in line_sigs]
 
-    caps = [max(8.0, (b[2] - b[0]) / max(4.5, 0.48 * (b[3] - b[1]))) for b in line_boxes]
-    med_cap = sorted(caps)[len(caps) // 2]
-    cum_cap = [0.0]
-    for c in caps:
-        cum_cap.append(cum_cap[-1] + c)
-    tot_cap = cum_cap[-1]
-    # Every separate Markdown line occupies at least one typical physical line's capacity (prevents metadata rows from collapsing).
-    demands = [max(med_cap, float(len(u))) for u, _ in units]
-    tot_dem = sum(demands)
-    n_boxes = len(line_boxes)
+    best_cost, best_spans, best_cpp = 1e18, None, cpp_prior
+    if m_cnt <= n_cnt:
+        tot_chars = sum(u["chars"] for u in dp_units)
+        tot_eff = sum(feat["eff_w"])
+        cpp_emp = max(0.55 * cpp_prior, min(1.85 * cpp_prior, tot_chars / max(1.0, tot_eff)))
+        grid = sorted({round(cpp_prior * k, 5) for k in (0.72, 0.88, 1.0, 1.16, 1.36)} | {round(cpp_emp * k, 5) for k in (0.90, 1.05)})
+        sig_cache = {} if use_sig else None
+        for cpp in grid:
+            cost, spans = _dp_align(dp_units, line_boxes, feat, cpp, line_sigs=line_sigs, sig_cache=sig_cache)
+            if spans is not None and cost < best_cost:
+                best_cost, best_spans, best_cpp = cost, spans, cpp
 
-    def box_at(frac):
-        target = frac * tot_cap
-        lo, hi = 0, n_boxes - 1
-        while lo < hi:
-            mid = (lo + hi) // 2
-            if cum_cap[mid + 1] < target:
-                lo = mid + 1
-            else:
-                hi = mid
-        return lo
-
-    runs, pos = [], 0.0
-    for (u, is_head), dem in zip(units, demands):
-        f0, f1 = pos / tot_dem, (pos + dem) / tot_dem
-        pos += dem
-        i0 = box_at(f0)
-        i1 = max(i0, box_at(max(f0, f1 - 1e-6)))
-        span = i1 - i0 + 1
-        words = u.split()
-        if span == 1 or len(words) <= 1 or is_head:
+    if best_spans is None:
+        caps = [max(8.0, feat["eff_w"][i] * cpp_prior) for i in range(n_cnt)]
+        med_cap = sorted(caps)[n_cnt // 2]
+        cum_cap = [0.0]
+        for c in caps:
+            cum_cap.append(cum_cap[-1] + c)
+        tot_cap = cum_cap[-1]
+        demands = [max(med_cap, float(u["chars"])) for u in units]
+        tot_dem = sum(demands)
+        def _box_at(frac):
+            target = frac * tot_cap
+            lo, hi = 0, n_cnt - 1
+            while lo < hi:
+                mid = (lo + hi) // 2
+                if cum_cap[mid + 1] < target:
+                    lo = mid + 1
+                else:
+                    hi = mid
+            return lo
+        runs, pos = [], 0.0
+        for u, dem in zip(units, demands):
+            f0, f1 = pos / tot_dem, (pos + dem) / tot_dem
+            pos += dem
+            i0 = _box_at(f0)
+            i1 = max(i0, _box_at(max(f0, f1 - 1e-6)))
             b0, b1 = line_boxes[i0], line_boxes[i1]
-            box = [min(b0[0], b1[0]), b0[1], max(b0[2], b1[2]), b1[3]] if span <= 2 else list(b0)
-            runs.append((box, u))
+            box = [min(b0[0], b1[0]), b0[1], max(b0[2], b1[2]), b1[3]] if i1 - i0 <= 1 else list(b0)
+            runs.append((box, u["clean"], 9) if with_confidence else (box, u["clean"]))
+        return runs
+
+    caps = [max(4.0, feat["eff_w"][i] * best_cpp) for i in range(n_cnt)]
+    n_cols = len(feat["col_w"])
+    top_skips = best_spans[0][0]
+    mid_skips = sum(best_spans[k][0] - best_spans[k - 1][1] - 1 for k in range(1, m_cnt))
+    mean_geo = sum(sp[2] for sp in best_spans) / max(1, m_cnt)
+    tot_u_chars = sum(u["chars"] for u in dp_units)
+    tot_b_cap = sum(caps)
+    tot_ratio = tot_u_chars / max(1.0, tot_b_cap)
+    # Pages with large masked panels/drawings where text vastly exceeds detected line boxes (or only a tiny bottom strip exists) stay at margin 3.
+    severe_deficit = tot_u_chars > 1.55 * max(1.0, tot_b_cap) or (n_cnt <= 6 and m_cnt >= 3 and line_boxes[0][1] > 400.0)
+
+    # Check whole-table-block consistency for margin 0: a table block is exact only if every row in that contiguous table
+    # has zero adjacent skips, low geometry cost, real table width (not a narrow 2-column key-value list whose OCR may
+    # have invented a synthetic header row), and either 1 line or an indented 2-line wrapped cell.
+    tbl_block_ok = {}
+    k = 0
+    while k < m_cnt:
+        if dp_units[k]["kind"] != "table":
+            k += 1
+            continue
+        k_end = k
+        while k_end + 1 < m_cnt and dp_units[k_end + 1]["kind"] == "table":
+            k_end += 1
+        ok = (not severe_deficit) and n_cnt >= 8 and n_cols == 1 and mid_skips == 0 and top_skips <= 1 and mean_geo < 1.0
+        if ok:
+            row_rws = []
+            max_cells = 0
+            for ti in range(k, k_end + 1):
+                ta, tb, tgc, _ = best_spans[ti]
+                tspan = tb - ta + 1
+                sb = (ta - best_spans[ti - 1][1] - 1) if ti > 0 else top_skips
+                sa = (best_spans[ti + 1][0] - tb - 1) if ti + 1 < m_cnt else (n_cnt - 1 - tb)
+                ind_b = feat["indented"][tb] if tspan == 2 else False
+                max_cells = max(max_cells, len(dp_units[ti]["cells"]))
+                row_rws.append(max(feat["rel_w"][bi] for bi in range(ta, tb + 1)))
+                if (
+                    sb != 0 or sa != 0 or tgc >= 0.45
+                    or feat["cols"][ta] != feat["cols"][tb]
+                    or feat["is_huge_gap"][ta]
+                    or not (tspan == 1 or (tspan == 2 and ind_b))
+                    or (len(dp_units[ti]["cells"]) == 2 and tspan >= 2)
+                ):
+                    ok = False
+                    break
+            if ok and max_cells <= 2 and row_rws:
+                row_rws.sort()
+                if row_rws[len(row_rws) // 2] < 0.45:
+                    ok = False
+        for ti in range(k, k_end + 1):
+            tbl_block_ok[ti] = ok
+        k = k_end + 1
+
+    runs = []
+    for idx_u, (u, (a, b, geo_cost, sig_gain)) in enumerate(zip(dp_units, best_spans)):
+        span = b - a + 1
+        txt = u["clean"]
+        words = txt.split()
+        skip_before = (a - best_spans[idx_u - 1][1] - 1) if idx_u > 0 else top_skips
+        cross_col = feat["cols"][a] != feat["cols"][b]
+        huge_a = feat["is_huge_gap"][a]
+
+        def _line_margin(line_cc, span_cc):
+            if n_cnt <= 6 and m_cnt >= 3 and (line_boxes[-1][3] - line_boxes[0][1]) > 350.0:
+                return 9
+            if severe_deficit or n_cnt < 8 or cross_col:
+                return 3
+            # Level 0 (sure / exact solid highlight):
+            if mean_geo < 1.0 and top_skips <= 1:
+                if u["kind"] == "table":
+                    if tbl_block_ok.get(idx_u, False):
+                        return 0
+                elif not use_sig:
+                    if mid_skips == 0 and top_skips == 0 and not huge_a and geo_cost < 0.85:
+                        return 0
+                elif not (huge_a and line_cc < 0.45):
+                    if n_cols >= 2:
+                        if skip_before == 0 and geo_cost < 0.80 and line_cc >= 0.35 and span_cc >= 0.22:
+                            return 0
+                    elif mid_skips == 0 and top_skips == 0 and geo_cost < 1.10:
+                        if span_cc >= 0.08 and line_cc >= -0.05:
+                            return 0
+                    elif (
+                        mid_skips <= max(1, int(0.05 * n_cnt))
+                        and skip_before == 0
+                        and geo_cost < 0.90
+                        and span_cc >= 0.20
+                        and line_cc >= 0.14
+                    ):
+                        return 0
+            # Level 1 (tight +/-1 line dashed area):
+            if huge_a:
+                return 3
+            if n_cols >= 2:
+                if use_sig and geo_cost < 1.25 and (line_cc >= 0.05 or span_cc >= 0.15):
+                    return 1
+                return 3
+            if u["kind"] == "table":
+                if tot_ratio >= 0.78 and mid_skips <= 2 and top_skips <= 2 and skip_before == 0 and geo_cost < 0.80:
+                    if span == 1 or (use_sig and span == 2 and line_cc >= 0.08):
+                        return 1
+                return 3
+            if not use_sig:
+                if mean_geo < 1.40 and mid_skips <= max(2, int(0.10 * n_cnt)) and top_skips <= 2 and skip_before <= 1 and geo_cost < 1.40:
+                    return 1
+                return 3
+            if mean_geo < 1.50 and skip_before <= 1 and line_cc >= -0.05 and span_cc >= 0.0:
+                ok_skips = mid_skips <= max(2, int(0.12 * n_cnt)) or (skip_before == 0 and mean_geo < 0.55 and line_cc >= 0.05)
+                ok_geo = geo_cost < 1.80 or (geo_cost < 3.00 and line_cc >= 0.08 and span_cc >= 0.12)
+                if ok_skips and ok_geo:
+                    return 1
+            return 3
+
+        if u["kind"] == "table" and span == 2 and len(u["cells"]) == 2 and (feat["rel_w"][a] < 0.45 or feat["rel_h"][a] < 0.88 * feat["rel_h"][b]):
+            # Stacked 2-line form field (label above value): emit each cell on its own physical line.
+            ba, bb = line_boxes[a], line_boxes[b]
+            cc0 = _sig_corr(_text_signature(u["cells"][0]), line_sigs[a]) if use_sig else 0.0
+            cc1 = _sig_corr(_text_signature(u["cells"][1]), line_sigs[b]) if use_sig else 0.0
+            m_val = _line_margin(min(cc0, cc1), (cc0 + cc1) / 2.0)
+            runs.append(([ba[0], ba[1], ba[2], ba[3]], u["cells"][0], m_val) if with_confidence else ([ba[0], ba[1], ba[2], ba[3]], u["cells"][0]))
+            runs.append(([bb[0], bb[1], bb[2], bb[3]], u["cells"][1], m_val) if with_confidence else ([bb[0], bb[1], bb[2], bb[3]], u["cells"][1]))
+        elif u["kind"] == "table" or span == 1 or len(words) <= 1:
+            xs0 = min(line_boxes[k][0] for k in range(a, b + 1))
+            ys0 = line_boxes[a][1]
+            xs1 = max(line_boxes[k][2] for k in range(a, b + 1))
+            ys1 = line_boxes[b][3]
+            box = [xs0, ys0, xs1, ys1]
+            cc = (_sig_corr(_text_signature(txt), line_sigs[a]) if span == 1 else sig_gain / 2.0) if use_sig else 0.0
+            m_val = _line_margin(cc, cc)
+            runs.append((box, txt, m_val) if with_confidence else (box, txt))
         else:
-            sub_caps = caps[i0:i1 + 1]
-            sub_tot = sum(sub_caps)
-            w_chars = [len(wd) + 1 for wd in words]
-            tot_wc = sum(w_chars)
-            w_idx, c_acc, c_frac = 0, 0, 0.0
-            for k in range(span):
-                c_frac += sub_caps[k] / sub_tot
-                target = c_frac * tot_wc
-                chunk = []
-                while w_idx < len(words) and (k == span - 1 or c_acc < target or not chunk):
-                    chunk.append(words[w_idx])
-                    c_acc += w_chars[w_idx]
-                    w_idx += 1
-                if chunk:
-                    b = line_boxes[i0 + k]
-                    runs.append(([b[0], b[1], b[2], b[3]], " ".join(chunk)))
+            wrapped = _wrap_span_with_sigs(words, line_boxes[a:b + 1], caps[a:b + 1], line_sigs[a:b + 1]) if use_sig else None
+            if wrapped is not None:
+                span_cc = sum(c for _, c in wrapped) / max(1, len(wrapped))
+                ms = [_line_margin(c_sig, span_cc) for _, c_sig in wrapped]
+                # Single-column monotonicity inside one contiguous wrapped paragraph:
+                # a single line strictly sandwiched between two tighter lines on consecutive
+                # physical line boxes (e.g. m=1 above and below) cannot drift further than its neighbours.
+                if n_cols == 1 and len(ms) >= 3:
+                    orig = list(ms)
+                    for k in range(1, len(ms) - 1):
+                        hi = max(orig[k - 1], orig[k + 1])
+                        if orig[k] > hi and hi <= 1:
+                            ms[k] = hi
+                for k, ((chunk_txt, _c_sig), m_val) in enumerate(zip(wrapped, ms)):
+                    bx = line_boxes[a + k]
+                    box = [bx[0], bx[1], bx[2], bx[3]]
+                    runs.append((box, chunk_txt, m_val) if with_confidence else (box, chunk_txt))
+            else:
+                m_val = _line_margin(0.0, 0.0)
+                sub_caps = caps[a:b + 1]
+                sub_tot = sum(sub_caps)
+                w_chars = [len(wd) + 1 for wd in words]
+                tot_wc = sum(w_chars)
+                w_idx, c_acc, c_frac = 0, 0, 0.0
+                for k in range(span):
+                    c_frac += sub_caps[k] / sub_tot
+                    target = c_frac * tot_wc
+                    chunk = []
+                    while w_idx < len(words) and (k == span - 1 or c_acc < target or not chunk):
+                        chunk.append(words[w_idx])
+                        c_acc += w_chars[w_idx]
+                        w_idx += 1
+                    if chunk:
+                        bx = line_boxes[a + k]
+                        box = [bx[0], bx[1], bx[2], bx[3]]
+                        runs.append((box, " ".join(chunk), m_val) if with_confidence else (box, " ".join(chunk)))
     return runs
 
 

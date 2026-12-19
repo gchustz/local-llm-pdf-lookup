@@ -47,6 +47,7 @@ def main():
     app = App()
     if a.fetch_models:
         app.download()
+        app.fetching.patient = False  # a script wants to hear that there is no connection
         while app.fetching.thread.is_alive():
             s = app.fetching.state()
             print(f"\r{s['what']} {s['file']}  {s['have'] / 1e9:.2f} of {s['total'] / 1e9:.2f} GB   ", end="", flush=True)

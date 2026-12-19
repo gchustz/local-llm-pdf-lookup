@@ -4,7 +4,7 @@ PDF Library searches your own PDF files and answers questions about them. Everyt
 anywhere, and after the first download the app works without the internet.
 
 ## What you need
-- Windows 11, macOS 13 or later on Apple silicon (at least 16 GB unified memory), or Linux (x86_64).
+- Windows 10 or 11, macOS 13 or later on Apple silicon (at least 16 GB unified memory), or Linux (x86_64).
 - On a base M1 16 GB Mac (measured): the app runs GPU-only through Metal; page search is instant and written answers take about 60 s median (80 s slowest). Close other large apps or switch to "Only find the pages" when memory is tight. On 16 GB Macs, first-run downloads include the lighter Q3 chat file as well (~15.3 GB total).
 - On Windows: an NVIDIA graphics card from the GeForce RTX 20 series or newer, with NVIDIA driver 580 or newer (the app
   bundles CUDA 13, which older drivers can't run; update at nvidia.com/drivers or with the NVIDIA App). Written answers need
@@ -14,10 +14,10 @@ anywhere, and after the first download the app works without the internet.
 - 12 GB of free disk space for the app and its models (18 GB on a 16 GB Mac), and room for the index: about half a GB for every 10,000 pages (measured: 395 MB for 17,332 pages).
 
 ## Install
-1. Windows: double-click `PDF-Library-Setup.exe`. Windows may say that it protected your PC, because the installer is not signed by a
+1. Windows: double-click `PDF-Library-Setup-0.2.1-beta.exe` (or unzip `PDF-Library-Portable-0.2.1-beta.zip` anywhere and start "PDF Library" in it). Windows may say that it protected your PC, because the installer is not signed by a
    paid certificate: choose "More info", then "Run anyway". No administrator rights are needed.
-   Mac: open `PDF-Library.dmg` and drag PDF Library into Applications. The first time, right-click the app and choose "Open".
-   Linux: unpack `PDF-Library-linux-x86_64.tar.gz` and run `"./PDF Library/PDF Library"` (if your system has no desktop webview toolkit installed, the app opens in your web browser and prints its local `127.0.0.1` address).
+   Mac: open `PDF-Library-0.2.1-beta.dmg` and drag PDF Library into Applications. The first time, right-click the app and choose "Open".
+   Linux: unpack `PDF-Library-linux-x86_64-0.2.1-beta.tar.gz` and run `"./PDF Library/PDF Library"` (if your system has no desktop webview toolkit installed, the app opens in your web browser and prints its local `127.0.0.1` address).
 2. Start PDF Library. It asks once to download its language models (9.5 GB, from huggingface.co). You can pause and go on later.
 
 ## Add your books
@@ -36,10 +36,10 @@ Type a question in your own words, or a few words to search. Matching pages appe
 Each statement in the answer ends with a number like [1]: click it and the page opens beside the answer, with the passage marked.
 The app restates what your books say; it doesn't work things out for you. When two books disagree, it shows both with their dates.
 
-## For game masters (TTRPG sourcebooks)
-If you use PDF Library for tabletop RPG books, adventures and zines, turn on the TTRPG sourcebooks mode so it recognises game blocks and tables directly.
+## For game masters (TTRPG)
+If you use PDF Library for tabletop RPG books, adventures and zines, turn on the mode for tabletop role-playing books so it recognises game blocks and tables directly.
 
-- **Switch it on:** open **Settings and help**, find **Library type**, and choose **TTRPG sourcebooks** (no restart needed). Switch before you add your PDFs; for books already in the library, open **Library**, tick them, and press **Read again** so stat blocks, spells, magic items and tables are indexed. You can also untick **Use in answers** on adventures or sourcebooks you don't want mixed into tonight's session.
+- **Switch it on:** open **Settings and help**, find **Library type**, and choose **Tabletop role-playing books (TTRPG)** (no restart needed). Switch before you add your PDFs; for books already in the library, open **Library**, tick them, and press **Read again** so stat blocks, spells, magic items and tables are indexed. You can also untick **Use in answers** on adventures or sourcebooks you don't want mixed into tonight's session.
 - **What it finds:** monster and NPC stat blocks (CR, AC, HP, speeds, attacks, save DCs, legendary and lair actions), spells and errata revisions, magic items (rarity, attunement, charges, value), random and encounter/rumour tables (d4–d100), locations, and district NPC rosters—across single-column, two-column and scanned PDFs.
 - **What to ask:** shorthand and casual prep questions work out of the box, for example:
   - *"what is the AC and HP of the bone hound?"*

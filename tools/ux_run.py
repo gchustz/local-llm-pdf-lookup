@@ -14,11 +14,24 @@ import time
 from playwright.sync_api import expect, sync_playwright
 
 
-LISTEN = """() => { window.heard = []; const live = '[role=status], [role=alert], [aria-live]:not([aria-live=off])';
+LISTEN = """() => { window.heard = []; const live = '[role=status], [role=alert], [aria-live]';
   const start = () => new MutationObserver(list => { for (const m of list) { const e = (m.target.nodeType === 1 ? m.target : m.target.parentElement)?.closest(live);
-      const text = e && !e.closest('[hidden]') && e.innerText.replace(/\\s+/g, ' ').trim(); if (text && window.heard.at(-1) !== text) window.heard.push(text); } })
+      const text = e && e.getAttribute('aria-live') !== 'off' && !e.closest('[hidden]') && e.innerText.replace(/\\s+/g, ' ').trim(); if (text && window.heard.at(-1) !== text) window.heard.push(text); } })
     .observe(document.body, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['hidden'] });
-  document.body ? start() : addEventListener('DOMContentLoaded', start); }"""  # what the page announces by itself
+  document.body ? start() : addEventListener('DOMContentLoaded', start); }"""  # what the page announces by itself; a status line that is switched off says nothing (until ux-9 it was written down all the same)
+
+
+# Notes in the page when the first words of the next answer appear, in seconds after the question was sent (g34: the recorder's own check came up to a second late).
+FIRST_WORDS = """() => {
+  const turns = document.getElementById("turns"), old = turns.querySelector("li"); let sent = 0;
+  window.recorder_first = 0; window.recorder_watch?.disconnect();
+  document.getElementById("form").addEventListener("submit", () => { sent = performance.now(); }, { capture: true, once: true });
+  const watch = window.recorder_watch = new MutationObserver(() => {
+    const li = turns.querySelector("li");
+    if (sent && li && li !== old && li.querySelector(".answer")?.textContent.trim()) { window.recorder_first = (performance.now() - sent) / 1000; watch.disconnect(); }
+  });
+  watch.observe(turns, { childList: true, subtree: true, characterData: true });
+}"""
 
 
 class Task:
@@ -47,6 +60,14 @@ class Task:
         except TimeoutError:
             pass
         self.step(what, shot)
+
+    def drawn(self, css):
+        """Waits, 3 s at most, for the pictures of this kind that stand in the window, so that a picture of the window shows what a person sees and not the
+        instant before they are drawn. The caller says how long it took (ux-9: grey boxes in seven tasks, which were there for a tenth of a second)."""
+        try:
+            self.until(f"() => ![...document.querySelectorAll('{css}')].some(e => e.getBoundingClientRect().top < innerHeight)", 3)
+        except TimeoutError:
+            pass  # then the picture shows them missing
 
     def until(self, js, seconds):
         """The page's security policy forbids Playwright's own waiting, which needs eval."""
@@ -117,21 +138,27 @@ class Task:
         """Type a question and wait for the answer; notes when the results, the first words and the whole answer came."""
         p = self.page
         p.fill("#q", q)
+        p.evaluate(FIRST_WORDS)
         t = time.time()
         p.keyboard.press("Enter") if enter else p.click("#form button[type=submit]")
         self.until("() => document.querySelector('#results:not(.waits) h2')", 20)
         found = time.time() - t
-        self.step(f"Asked: {q}. Matching pages after {found:.2f} s", f"{shot}-results")
+        self.drawn("#results .hit img.waits")
+        drawn = time.time() - t
+        self.step(f"Asked: {q}. Matching pages after {found:.2f} s, their small pictures after {drawn:.2f} s", f"{shot}-results")
         if not wait:
             return None
         item = p.locator("#turns > li")
         expect(item.locator(".answer")).not_to_be_empty(timeout=90000)
-        first = time.time() - t
+        first = p.evaluate("() => window.recorder_first") or time.time() - t  # the page's own clock: the check above looks only once a second
         if writing:
             p.wait_for_timeout(700)
             self.step("The answer is being written", f"{shot}-writing")
         expect(p.locator("#stop")).to_be_hidden(timeout=90000)
-        self.step(f"Answer complete after {time.time() - t:.1f} s, first words after {first:.1f} s: {item.locator('.answer').inner_text()[:600]}", shot)
+        whole = time.time() - t
+        self.drawn("#turns img.waits")
+        late = time.time() - t - whole
+        self.step(f"Answer complete after {whole:.1f} s, first words after {first:.1f} s{f', its picture {late:.1f} s later' if late > 0.15 else ''}: {item.locator('.answer').inner_text()[:600]}", shot)
         return item
 
 
@@ -178,7 +205,7 @@ def bookkeeper(t, a):
     t.step("Chose three PDFs: a damaged one, one with a password and a scanned receipt", "adding")
     t.until("() => [...document.querySelectorAll('#docs tr')].filter(r => /broken|locked|receipt/i.test(r.textContent) && !/Being added|% added|Waiting/.test(r.textContent)).length >= 3", 120)
     t.page.select_option("#which", "trouble")
-    t.page.wait_for_function("document.querySelectorAll('#docs tr').length >= 2", timeout=60000)  # both files with problems are listed (ux-3: Select all came first)
+    t.until("() => document.querySelectorAll('#docs tr').length >= 2", 60)  # both files with problems are listed (ux-3: Select all came first)
     t.page.wait_for_timeout(300)
     t.step("Showed only documents with problems", "problems")
     t.click("#all", "Selected them")
@@ -188,7 +215,7 @@ def bookkeeper(t, a):
     t.page.wait_for_timeout(300)
     t.step("Showed the whole library again")
     scan = t.page.locator("#docs tr", has_text="scanned").first
-    t.click(scan.get_by_role("button", name="Pages"), "Looked at which pages were not read normally", "page-notes", 700)
+    t.click(scan.get_by_role("button", name=re.compile("scanned page|Which pages")), "Looked at which pages were not read normally", "page-notes", 700)
     t.click("#tab-ask", "Went to asking")
     item = t.ask("when did we pay invoice F-2291", "scan-answer")
     t.click(item.locator(".cite, ul.sources button.link").first, "Opened the bank statement", "statement", 1500)
@@ -237,10 +264,10 @@ def screen_reader(t, _):
     t.ask("hsr-22 oil change interval")
     t.step("Announced by itself while the answer was written: " + " / ".join(t.heard())[:700])
     t.step("The page with an answer:\n" + t.page.locator("main#ask").aria_snapshot()[:2600])
-    t.tab_to("#turns .cite", "Moved to the first source of the answer", "source")
+    t.press("ArrowDown", "Moved to the first source of the answer, as the announcement says", "source")
     t.press("Enter", "Opened the source", "source-page", 1500)
     t.press("Escape", "Went back to the answer", "back", 500)
-    t.tab_to("#results .hit", "Moved on to the first matching page", "matching-page")
+    t.press("ArrowDown", "Moved on to the first matching page, as the announcement says", "matching-page")
     t.click("#tab-library", "Opened the library")
     t.step("The library:\n" + t.page.locator("main#library").aria_snapshot()[:2200])
 
@@ -269,6 +296,8 @@ def model_ready(page, most=300):
 
 def settings(t, _):
     t.click("#tab-settings", "Opened settings and help", "settings")
+    t.click("#set-sum", "Looked at the language models", "models")
+    t.click("#set-sum", "Folded them away again")
     t.page.mouse.wheel(0, 900)
     t.page.wait_for_timeout(300)
     t.step("Read about privacy and the help", "help")
@@ -343,7 +372,7 @@ def desktop_ttrpg(t, a):
         p.wait_for_timeout(2500)
     t.step("The app is ready and asks for documents", "welcome")
     t.click("#tab-settings", "Opened settings and help", "settings", 800)
-    if "TTRPG sourcebooks" not in p.locator("label", has=p.locator("input[name=pack][value=ttrpg]")).inner_text():
+    if "(TTRPG)" not in p.locator("label", has=p.locator("input[name=pack][value=ttrpg]")).inner_text():
         raise AssertionError("Library type does not offer TTRPG sourcebooks")
     t.click("input[name=pack][value=ttrpg]", "Chose the library type TTRPG sourcebooks, before adding any book", "library-type", 1200)
     if not p.evaluate("async () => (await (await fetch('api/state')).json()).pack === 'ttrpg'"):
@@ -393,10 +422,11 @@ def first_run(t, a):
     t.step("(The connection to the download site breaks here)")
     t.until("() => /Trying again/.test(document.getElementById('setup-state').textContent)", 30)
     t.step("The app says that it is trying again", "trying-again")
-    t.until("() => document.getElementById('setup-state').textContent.includes('stopped')", 180)
-    t.step("The app says that the download stopped", "failed")
+    p.wait_for_timeout(20000)
+    t.step("Twenty seconds later it is still trying", "still-trying")
     site("fine")
-    t.click("#setup-go", "Went on with it", "going-on", 1500)
+    t.step("(The connection is back)")
+    t.click("#setup-now", "Pressed Try now", "going-on", 1500)
     expect(p.locator("#setup")).to_be_hidden(timeout=300000)
     p.wait_for_timeout(2500)
     t.step("The download is done and the app asks for documents", "welcome")
@@ -482,7 +512,7 @@ def extras(folder):
 
 def browser(pw):
     exe = sorted(glob.glob(os.path.expanduser("~/Library/Caches/ms-playwright/chromium_headless_shell-*/*/chrome-headless-shell")))
-    return pw.chromium.launch(executable_path=exe[-1] if exe else None)
+    return pw.chromium.launch(executable_path=exe[-1] if exe else None, ignore_default_args=["--hide-scrollbars"])  # as a person sees the window (ux-7: a page wider than its frame looked cut off)
 
 
 def main():

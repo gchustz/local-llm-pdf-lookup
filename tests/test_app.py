@@ -69,6 +69,24 @@ def test_settings_accept_only_known_values(app):
         app.choose("ctx", "999999")
 
 
+def test_the_window_opens_only_the_two_folders_of_the_app(app, monkeypatch):
+    shown = []
+    monkeypatch.setattr(app, "_show", shown.append)
+    app.open_folder("home")
+    assert shown == [app.home.resolve()]
+    with pytest.raises(ValueError, match="not there yet"):  # nothing was downloaded
+        app.open_folder("models")
+    app.models.mkdir(parents=True)
+    app.open_folder("models")
+    assert shown[1:] == [app.models.resolve()]
+    with pytest.raises(KeyError):
+        app.open_folder("/etc")
+
+
+def test_free_room_for_the_models_is_known_before_their_folder_exists(app):
+    assert not app.models.exists() and app.where()["models_free"] > 0
+
+
 def test_the_library_type_changes_without_a_restart_of_the_language_model(app):
     app.chat = chat = object()
     app.choose("pack", "ttrpg")
@@ -98,13 +116,14 @@ def test_settings_name_the_card_and_the_speed_of_this_computer(app, monkeypatch)
     assert engine.card_memory("llama-server") == 8192
     assert app.state()["speed"] is None  # nothing is said before there are some answers
     app.set("took", "[190, 4, 188, 193]")
-    assert app.state()["speed"] == 189
+    assert app.state()["speed"] == 193  # what most answers stay within, not the middle one (ux-8: "about 6 seconds" stood there and it took 9)
     app.choose("ctx", "8192")  # the times were of another setting
     assert app.state()["speed"] is None
 
 
 def test_plain_words():
     assert told({"text": 3}) == "3 pages added" and told({"ocr": 1}) == "1 page added (1 scanned)"
+    assert told({"text": 1}, True) == "the file was read again, 1 page"
     assert told(None) == "already in the library" and "could not be read" in told({"failed": 1})
 
 
@@ -196,6 +215,19 @@ def test_dropped_copy_goes_with_the_document_and_other_files_stay(filled):
     app.remove([d["id"] for d in app.library()])
     assert not copy.exists() and len(list(folder.iterdir())) == 2 and app.library() == []
     assert list((app.home / "covers").iterdir()) == []
+
+
+def test_a_file_that_is_there_already_is_told_at_once_and_a_moved_one_is_taken(filled):
+    import pathlib, shutil
+    app, folder = filled
+    (app.home / "files").mkdir()
+    copy = pathlib.Path(shutil.copy(folder / "a.pdf", app.home / "files" / "again.pdf"))
+    drain(app)
+    assert app.add([copy]) == 0 and app.jobs.empty()  # the worker may be busy with a picture: this doesn't wait for it
+    assert app.log[-1]["good"] == "same" and app.log[-1]["text"].startswith("again.pdf: already in the library as") and not copy.exists()
+    assert app.add([folder / "a.pdf"]) == 0 and (folder / "a.pdf").exists()
+    moved = (folder / "a.pdf").rename(folder / "elsewhere.pdf")
+    assert app.add([moved]) == 1 and not app.jobs.empty()
 
 
 def test_language_model_that_stops_is_started_again_and_documents_are_not_blamed(filled, monkeypatch):
@@ -418,7 +450,7 @@ class FakeChat:
     started = []
 
     def __init__(self, server, model, mmproj=None, ctx=16384, *args, think=False, pictures=None, log=None):
-        self.mmproj, self.ctx, self.args, self.sees, self.proc, self.closed = mmproj, ctx, args, mmproj is not None, Proc(), False
+        self.model, self.mmproj, self.ctx, self.args, self.sees, self.proc, self.closed = model, mmproj, ctx, args, mmproj is not None, Proc(), False
         FakeChat.started.append(self)
 
     def close(self):
@@ -477,6 +509,19 @@ def test_a_level_that_swaps_describes_pictures_on_the_card_and_answers_without_t
     assert app.mode == "answers" and FakeChat.started[-1].mmproj is None and len(FakeChat.started) == 4
     app._swap_check()
     assert len(FakeChat.started) == 4  # it stays so
+
+
+def test_a_named_level_whose_file_is_missing_or_that_does_not_exist_says_so(swapping, monkeypatch):
+    """Release worker, 0.2.1 on Linux: the chat thread ended on the error and answers never came, with no word."""
+    from pdfrag import app as module
+    app, _ = swapping
+    for f in module.manifest()["gemma-4-12b-q3km"]["files"]:
+        (app.models / "gemma-4-12b-q3km" / f["name"]).unlink()
+    app._start_chat()
+    assert FakeChat.started == [] and app.problem == "answers" and "q3swap" in app.trouble["why"] and "not downloaded" in app.trouble["why"]
+    monkeypatch.setenv("PDFRAG_LEVEL", "nosuch")
+    app._start_chat()
+    assert FakeChat.started == [] and app.problem == "answers" and "no level 'nosuch'" in app.trouble["why"]
 
 
 def test_a_level_that_swaps_starts_for_answers_when_nothing_waits_or_someone_asked(swapping):
@@ -589,7 +634,7 @@ def test_the_library_and_models_move_to_another_folder_and_back(tmp_path, monkey
 
 
 def test_a_move_that_does_not_fit_changes_nothing(app, tmp_path, monkeypatch):
-    import shutil
+    import pathlib, shutil
     from collections import namedtuple
     usage = namedtuple("usage", "total used free")
     monkeypatch.setattr(shutil, "disk_usage", lambda p: usage(10, 10, 0))
@@ -617,7 +662,7 @@ def test_a_moved_library_on_a_drive_that_is_not_there_is_not_replaced(tmp_path, 
 
 
 def test_a_move_that_fails_half_way_leaves_the_library_where_it_was(tmp_path, monkeypatch):
-    import shutil
+    import pathlib, shutil
     from pdfrag.app import POINTER
     base, other = tmp_path / "home", tmp_path / "drive"
     monkeypatch.setenv("PDFRAG_HOME", str(base))
@@ -722,6 +767,52 @@ def test_ocr_doc_swaps_chat_off_tight_card_and_restarts(app, tmp_path, monkeypat
     assert events == ["chat-closed", "ocr-started", "ocr-ran", "ocr-closed", "chat-restarted"]
 
 
+def test_a_question_waits_while_a_scan_is_read_in_the_models_place(app, tmp_path, monkeypatch):
+    """On a 10 GB card the model leaves while a scan is read (ux-9: the bookkeeper got "No answer: still starting" and nothing more)."""
+    import threading
+    import time
+    from pdfrag import app as module
+    doc = app.store.add_doc("sha-scan", tmp_path / "scan.pdf", "Scan")
+    app.store.add_page(doc, 1, "ocr", "", "", (612.0, 792.0), 0.0, True)
+    app.store.finish_doc(doc, 1)
+    (app.models / "glm-ocr").mkdir(parents=True)
+    app.server = tmp_path / "llama-server"
+    reading = threading.Event()
+
+    class Chat:
+        sees = True
+        close = lambda self: None
+
+    class FakeOcr:
+        __init__ = lambda self, *a, **kw: None
+        __enter__ = lambda self: self
+        __exit__ = lambda self, *_: None
+
+    def ocr_scans(store, ocr, d, progress, stop):
+        reading.set()
+        while not stop():  # until a question comes
+            time.sleep(0.01)
+        raise module.OcrInterrupted
+
+    def back():
+        app.chat, app.away = Chat(), False
+    monkeypatch.setenv("PDFRAG_LEVEL", "light")
+    monkeypatch.setattr(module, "Ocr", FakeOcr)
+    monkeypatch.setattr(module, "ocr_scans", ocr_scans)
+    monkeypatch.setattr(app, "try_again", lambda: threading.Timer(0.3, back).start())
+    monkeypatch.setattr(module.plain, "answer", lambda *a, **kw: iter([{"text": "yes"}]))
+    app.chat = Chat()
+    app.asked = time.time()
+    assert app._ocr_doc(doc, "Scan") is False and app.chat is not None  # somebody is asking questions: the scan waits
+    app.asked = 0.0
+    worker = threading.Thread(target=app._ocr_doc, args=(doc, "Scan"))
+    worker.start()
+    assert reading.wait(5) and app.chat is None and app.returning() and app.state()["ready"]["answers"]
+    assert list(app.ask("is it there?")) == [{"returning": True}, {"text": "yes"}]
+    worker.join(5)
+    assert not app.returning()
+
+
 def test_first_run_download_size_and_notices_include_ocr_model(app, tmp_path, monkeypatch):
     import sys
     from collections import namedtuple
@@ -737,6 +828,12 @@ def test_first_run_download_size_and_notices_include_ocr_model(app, tmp_path, mo
     monkeypatch.setattr(sys, "platform", "win32")
     win_size = app.state()["size"]
     assert f"{win_size / 1e9:.1f} GB" == "9.5 GB"
+
+    small = [x["model"] for x in module.profiles.of("chat", app.model("chat"))["levels"] if x.get("model")][-1]
+    monkeypatch.setattr(app, "_card", 8192, raising=False)  # Linux T1000: the q3 file was never fetched (release worker, 0.2.1)
+    assert small in app.fetched() and app.state()["size"] > win_size
+    monkeypatch.setattr(app, "_card", 24576, raising=False)
+    assert small not in app.fetched() and app.state()["size"] == win_size
 
     monkeypatch.setattr(sys, "platform", "darwin")
     monkeypatch.setattr(module.psutil, "virtual_memory", lambda: namedtuple("vm", "total")(16 * 2**30))
@@ -754,3 +851,255 @@ def test_first_run_download_size_and_notices_include_ocr_model(app, tmp_path, mo
     notices.write(out, [], llama_dir, module.pathlib.Path(module.__file__).with_name("models.json"), list(want))
     text = out.read_text(encoding="utf-8")
     assert f"- {ocr}: mit," in text
+
+
+def test_a_passage_without_a_place_shows_the_whole_page(filled):
+    app, _ = filled
+    doc, = app.store.db.execute("SELECT doc FROM passages WHERE page = 1 LIMIT 1").fetchone()
+    whole = app.picture(doc, 1)
+    assert app.picture(doc, 1, [0, 0, 0, 0]) == whole and app.picture(doc, 1, [50, 90, 50, 90]) == whole
+    assert app.picture(doc, 1, [72, 72, 200, 120]) != whole
+
+
+def test_a_scan_is_marked_by_area_and_a_page_with_text_by_line(filled):
+    """ux-6, historian: the row above the cited wage was marked as if it were exact."""
+    app, _ = filled
+    doc, = app.store.db.execute("SELECT doc FROM passages WHERE page = 1 LIMIT 1").fetchone()
+    text, = app.store.db.execute("SELECT text FROM pages WHERE doc = ? AND page = 1", (doc,)).fetchone()
+    exact = app.place(doc, 1, [text], ["only"])  # its own text layer: exact, also in a library made before lines could be called sure
+    assert exact["boxes"] and not exact["about"] and not exact["unsure"]
+    app.store.db.execute("UPDATE pages SET note = 'read closely' WHERE doc = ?", (doc,))
+    rows = [[100, 200, 300, 210, "Loom Fixers 52 cents $28.08"], [100, 200, 300, 210, "Weavers Weaving Room 42 cents $22.68"], [100, 400, 300, 410, "The mill opens again on Monday."]]
+    write = lambda runs: app.store.db.execute("INSERT OR REPLACE INTO lines VALUES (?, 1, ?)", (doc, json.dumps(runs)))
+    write(rows)
+    scan = app.place(doc, 1, ["| Weavers | Weaving Room | 42 cents | $22.68 |"], ["42", "22.68"])
+    assert scan["unsure"] and not scan["boxes"] and not scan["strong"]
+    (x0, y0, x1, y1), = scan["about"]
+    assert (x0, x1) == (100, 300) and y0 < 180 and 230 < y1 < 400
+    assert scan["near"] == 3
+    write([[*r, 1] for r in rows])  # within one line: a smaller area
+    (x0, y0, x1, y1), = (close := app.place(doc, 1, ["| Weavers | Weaving Room | 42 cents | $22.68 |"], ["42"]))["about"]
+    assert 180 < y0 < 200 and 210 < y1 < 230 and close["near"] == 1 and not close["boxes"]
+    write([[*r, 9] for r in rows])  # nothing is known: no area
+    lost = app.place(doc, 1, ["| Weavers | Weaving Room | 42 cents | $22.68 |"], ["42"])
+    assert lost["near"] == 9 and not lost["about"] and not lost["boxes"] and lost["unsure"]
+    write([[*r, 0] for r in rows])
+    assert app.place(doc, 1, ["| Weavers | Weaving Room | 42 cents | $22.68 |"], ["42"])["boxes"] == [[100, 200, 300, 210]]
+    write([[*r, True] for r in (rows[0], [100, 215, 300, 225, rows[1][4]], rows[2])])
+    sure = app.place(doc, 1, ["| Weavers | Weaving Room | 42 cents | $22.68 |"], ["42", "22.68"])
+    assert sure["boxes"] == sure["strong"] == [[100, 215, 300, 225]] and not sure["about"] and not sure["unsure"]
+    write(rows)
+    app.store.db.execute("UPDATE pages SET note = '' WHERE doc = ?", (doc,))  # read once: each line has the box measured for it
+    once = app.place(doc, 1, ["| Weavers | Weaving Room | 42 cents | $22.68 |"], ["42"])
+    assert once["boxes"] and not once["about"] and not once["unsure"]
+
+
+def test_only_pictures_are_called_pictures(filled):
+    app, _ = filled
+    doc, = app.store.db.execute("SELECT doc FROM passages WHERE page = 1 LIMIT 1").fetchone()
+    for kind, box in (("figure", [10, 20, 110, 90]), ("figure", [0, 0, 0, 0]), ("text", [10, 100, 110, 120])):
+        app.store.db.execute("INSERT INTO passages(doc, page, kind, section, text, box) VALUES (?, 1, ?, '', 'x', ?)", (doc, kind, json.dumps(box)))
+    assert app.figures(doc, 1) == [[10, 20, 110, 90]] == app.place(doc, 1, [])["figures"]
+
+
+def test_text_only_writer_tier_swaps_to_describer_for_pictures_and_exposes_tier_metadata(swapping, monkeypatch):
+    import time
+    from pdfrag import app as module
+    app, described = swapping
+    monkeypatch.delenv("PDFRAG_LEVEL", raising=False)
+    monkeypatch.setattr(module, "free_memory", lambda _: 24000 * 2**20)
+    monkeypatch.setattr(module, "mac_available", lambda: None)
+    # Stage fake files for gpt-oss-20b-mxfp4 (no mmproj) and its describer gemma-4-12b-qat (with mmproj)
+    want = module.manifest()
+    for mid in ("gpt-oss-20b-mxfp4", "gemma-4-12b-qat"):
+        d = app.models / mid
+        d.mkdir(parents=True, exist_ok=True)
+        for f in want[mid]["files"]:
+            (d / f["name"]).write_bytes(b"x")
+    app.set("chat model", "gpt-oss-20b-mxfp4")
+    assert "gemma-4-12b-qat" in app.needed() and "gpt-oss-20b-mxfp4" in app.needed()
+    # Unenriched doc waiting and idle -> starts describer with mmproj in pictures turn
+    app._start_chat()
+    assert app.mode == "pictures" and FakeChat.started[-1].mmproj is not None and FakeChat.started[-1].model.parent.name == "gemma-4-12b-qat"
+    app._enrich_one()
+    assert described == [(1, True)]
+    # Asking switches to text-only writer (gpt-oss-20b-mxfp4) without mmproj
+    app.asked = time.time()
+    app._switch("answers")
+    assert app.mode == "answers" and FakeChat.started[-1].mmproj is None and FakeChat.started[-1].model.parent.name == "gpt-oss-20b-mxfp4"
+    st = app.state()
+    assert st["best_chat_model"] == module.profiles.default("chat")
+    assert st["chat_models"]["gpt-oss-20b-mxfp4"]["describer"] == "gemma-4-12b-qat"
+    assert "fits" in st["chat_models"]["gpt-oss-20b-mxfp4"] and "recommended" in st["chat_models"]["gpt-oss-20b-mxfp4"]
+
+
+def _stage_complete(models_dir, want, *mids):
+    import os
+    assert not os.environ.get("PDFRAG_MODELS"), "this would overwrite the real models there"  # it did, in a lab box (18 December 2026)
+    for mid in mids:
+        d = models_dir / mid
+        d.mkdir(parents=True, exist_ok=True)
+        for f in want[mid]["files"]:
+            (d / f["name"]).write_bytes(b"x" * f["size"])
+
+
+def test_tier_selection_for_fresh_install_update_and_mac(tmp_path, monkeypatch):
+    import sys
+    from collections import namedtuple
+    from pdfrag import app as module
+    monkeypatch.delenv("PDFRAG_MODELS", raising=False)  # set where the models are kept elsewhere: its files would count as installed
+
+    want = {m: {**info, "files": [{**f, "size": 4} for f in info["files"]]} for m, info in module.manifest().items()}
+    monkeypatch.setattr(module, "manifest", lambda: want)
+    captured = []
+
+    class FakeDownload:
+        def __init__(self, models, m, names):
+            captured.append(list(names))
+            self.thread = type("T", (), {"is_alive": lambda self: False})()
+
+    monkeypatch.setattr(module.fetch, "Download", FakeDownload)
+
+    # 1. Fresh install on Windows/Linux with a 24 GB card: probes card before first download, picks 31B and persists it
+    monkeypatch.setattr(sys, "platform", "win32")
+    monkeypatch.setattr(module, "card_memory", lambda _: 24576)
+    fresh = module.App(tmp_path / "fresh24")
+    fresh.server = tmp_path / "llama-server.exe"
+    assert fresh.model("chat") == "gemma-4-31b-qat"
+    assert fresh.state()["best_chat_model"] == "gemma-4-31b-qat"
+    fresh.download()
+    assert fresh.setting("chat model") == "gemma-4-31b-qat"
+    assert "gemma-4-31b-qat" in captured[-1]
+    fresh.close()
+
+    # Fresh install on a 10 GB card picks 12B
+    monkeypatch.setattr(module, "card_memory", lambda _: 10240)
+    fresh10 = module.App(tmp_path / "fresh10")
+    fresh10.server = tmp_path / "llama-server.exe"
+    assert fresh10.model("chat") == "gemma-4-12b-qat"
+    fresh10.close()
+
+    # 2. Update from beta on a 24 GB card (12B + search + ocr complete on disk, no chat model setting):
+    #    card starts unknown -> missing() is empty; card later discovered as 24576 -> stays on 12B, missing() still empty,
+    #    while best_chat_model recommends 31B, and an explicit choice switches to 31B.
+    monkeypatch.setattr(module, "card_memory", lambda _: None)
+    upd = module.App(tmp_path / "update24")
+    _stage_complete(upd.models, want, "embeddinggemma-2", "glm-ocr", "gemma-4-12b-qat")
+    assert upd.missing() == [] and upd.model("chat") == "gemma-4-12b-qat"
+    upd.card = 24576
+    assert upd.model("chat") == "gemma-4-12b-qat"
+    assert upd.missing() == []
+    assert upd.state()["best_chat_model"] == "gemma-4-31b-qat"
+    upd.choose("chat model", "gemma-4-31b-qat")
+    assert upd.model("chat") == "gemma-4-31b-qat" and len(upd.missing()) == 2
+    upd.close()
+
+    # 3. Mac (32 GB): existing 12B install stays on 12B while recommending 31B; fresh 32 GB Mac picks 31B; fresh 16 GB Mac picks 12B
+    monkeypatch.setattr(sys, "platform", "darwin")
+    monkeypatch.setattr(module.psutil, "virtual_memory", lambda: namedtuple("vm", "total")(32 * 2**30))
+    mac_upd = module.App(tmp_path / "mac32_upd")
+    _stage_complete(mac_upd.models, want, "embeddinggemma-2", "glm-ocr", "gemma-4-12b-qat")
+    assert mac_upd.model("chat") == "gemma-4-12b-qat" and mac_upd.missing() == []
+    assert mac_upd.state()["best_chat_model"] == "gemma-4-31b-qat"
+    mac_upd.close()
+
+    mac_fresh = module.App(tmp_path / "mac32_fresh")
+    assert mac_fresh.model("chat") == "gemma-4-31b-qat"
+    mac_fresh.download()
+    assert mac_fresh.setting("chat model") == "gemma-4-31b-qat"
+    assert "gemma-4-31b-qat" in captured[-1]
+    mac_fresh.close()
+
+    monkeypatch.setattr(module.psutil, "virtual_memory", lambda: namedtuple("vm", "total")(16 * 2**30))
+    mac16 = module.App(tmp_path / "mac16_fresh")
+    assert mac16.model("chat") == "gemma-4-12b-qat"
+    mac16.close()
+
+
+def test_an_older_library_gets_the_places_of_its_scans_worked_out_once(filled, monkeypatch):
+    from pdfrag import app as module
+    app, folder = filled
+    a, b = [d for (d,) in app.store.db.execute("SELECT id FROM docs ORDER BY path")]
+    done = []
+    monkeypatch.setattr(module, "realign", lambda store, doc, progress: done.append(doc))
+    with app.store.writing() as db:
+        db.execute("UPDATE pages SET status = 'ocr', note = 'read closely'")
+    (folder / "b.pdf").rename(folder / "away")
+    app.waiting = 1
+    app._realign_one()
+    assert done == []  # a question goes first
+    app.waiting = 0
+    for _ in range(4):
+        app._realign_one()
+    assert done == [a] and json.loads(app.setting("realign")) == [b]  # its file is out of reach: kept for the next start
+    (folder / "away").rename(folder / "b.pdf")
+    app.unaligned = set()  # as after a start
+    monkeypatch.setattr(module, "realign", lambda store, doc, progress: (_ for _ in ()).throw(module.Stopping()))
+    app._realign_one()
+    assert json.loads(app.setting("realign")) == [b]  # closed in the middle
+    monkeypatch.setattr(module, "realign", lambda store, doc, progress: (progress(1, 9, "aligning scans"), done.append("not stopped")))
+    app.jobs.put(folder / "new.pdf")  # the user adds a file meanwhile: it goes first
+    app._realign_one()
+    assert json.loads(app.setting("realign")) == [b] and "not stopped" not in done and app.working == {}
+    app.jobs.get()
+    monkeypatch.setattr(module, "realign", lambda store, doc, progress: done.append(doc))
+    for _ in range(3):
+        app._realign_one()
+    assert done == [a, b] and app.setting("realign") == "[]" and app.working == {}
+
+
+def test_changing_the_model_during_the_download_fetches_the_files_of_the_new_one(tmp_path, monkeypatch):
+    import sys
+    import threading
+    from pdfrag import app as module
+    monkeypatch.delenv("PDFRAG_MODELS", raising=False)
+    want = {m: {**info, "files": [{**f, "size": 4} for f in info["files"]]} for m, info in module.manifest().items()}
+    monkeypatch.setattr(module, "manifest", lambda: want)
+    monkeypatch.setattr(sys, "platform", "win32")
+    monkeypatch.setattr(module, "card_memory", lambda _: 24576)
+    made = []
+
+    class FakeDownload:
+        def __init__(self, models, m, names):
+            made.append(names)
+            self.stopping, self.now = threading.Event(), threading.Event()
+            self.thread = threading.Thread(target=self.stopping.wait, daemon=True)
+            self.thread.start()
+
+        def state(self):
+            return {"what": "downloading"}
+
+    monkeypatch.setattr(module.fetch, "Download", FakeDownload)
+    app = module.App(tmp_path / "home")
+    app.server, app.problem = tmp_path / "llama-server.exe", "models"
+    both = app.state()["chat_models"]
+    assert both["gemma-4-31b-qat"]["fits"] and both["gemma-4-31b-qat"]["all"] > 0 and both["gemma-4-12b-qat"]["all"] > 0
+    app.download()
+    assert "gemma-4-31b-qat" in made[-1]
+    app.choose("chat model", "gemma-4-12b-qat")  # while it runs: it goes on with the other files
+    assert len(made) == 2 and "gemma-4-12b-qat" in made[-1] and "gemma-4-31b-qat" not in made[-1]
+    app.download(stop=True)
+    app.fetching.thread.join(5)
+    app.choose("chat model", "gemma-4-31b-qat")  # while it is paused: nothing starts unasked
+    assert len(made) == 2 and app.fetching is None and app.model("chat") == "gemma-4-31b-qat"
+    app.close()
+
+
+def test_the_example_question_is_about_a_telling_heading(app):
+    db = app.store.db
+    for i, sections in enumerate((["Guide > Contents", "Guide > 4.2 Boxes 5 to 8"], ["Manual > 5. Care > 5.2 Cleaning the drain pump filter", "Manual > Welcome"]), 1):
+        db.execute("INSERT INTO docs(id, path, sha256, title, status) VALUES (?, ?, ?, ?, 'done')", (i, f"/{i}.pdf", str(i), f"T{i}"))
+        for s in sections:
+            for k in range(2):
+                db.execute("INSERT INTO passages(doc, page, kind, section, text, box) VALUES (?, 1, 'text', ?, ?, '[]')", (i, s, "x" * 50))
+    db.commit()  # the server reads over a connection of its own
+    assert app.heading([1]) is None
+    assert app.heading([1, 2]) == (2, "Cleaning the drain pump filter")
+    import threading
+    server = Server(app)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    base, token = server.url.split("?token=")
+    with urllib.request.urlopen(urllib.request.Request(base + "api/heading?docs=1,2", headers={"Cookie": f"pdfrag={token}"})) as r:
+        assert json.loads(r.read()) == {"doc": 2, "heading": "Cleaning the drain pump filter"}
+    server.shutdown()
+    server.server_close()

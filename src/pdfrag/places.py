@@ -6,8 +6,75 @@ from .evidence import is_table, split, words
 from .search import STOP
 
 NUMBER = re.compile(r"\d")
-YEAR = re.compile(r"(?:19|20)\d\d")
+YEAR = re.compile(r"(?:1[6-9]|20)\d\d")
+DAY_MONTH = re.compile(r"\b\d{1,2}(?:st|nd|rd|th)?\s+(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\b|"
+                       r"\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s+\d{1,2}(?:st|nd|rd|th)?\b", re.I)
+ISO_DATE = re.compile(r"\b(?:1[6-9]|20)\d\d-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])\b")
+MONTHS_SHORT = ("", "jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec")
+QTY_1D = re.compile(
+    r"(?:(?<![\w/])[+\-−±£$€]\s*(\d)(?![\d.,])\s*(%|‰|percent|per\s+cent)?|"
+    r"(?<!\d)(\d)(?![\d.,])\s*(%|‰|percent|per\s+cent|°[CF]|mg/L|mmol/L|mg|kg|g|mL|ml|cm|mm|km|ft|hrs?|h|mins?|min|days?|weeks?|months?|years?|yrs?|bpm|N·m|Nm|kW|bar|psi)\b)",
+    re.I,
+)
+UNIT_NORM = {"percent": "%", "per cent": "%", "hr": "h", "hrs": "h", "mins": "min", "day": "d", "days": "d",
+             "week": "wk", "weeks": "wk", "month": "mo", "months": "mo", "year": "yr", "years": "yr", "yrs": "yr", "n·m": "nm"}
 BULLET = re.compile(r"^\s*(?:[•·▪◦‣*–-]|\(?[a-z0-9]\)|\d+\.)\s+(?=\S)")
+LEAD_NOISE = re.compile(r"^\s*[.!?;:,\s]*(?:Also in your documents:\s*)?", re.I)
+LOCATE_LEAD = re.compile(r'^(?:\s*(?:In\s+)?(?:"[^"\n]{3,200}"|[-*•]\s+(?:"[^"\n]{3,200}"|[^:\n]{3,200}?))\s*(?:\([^)\n]{3,60}\))?(?:,\s*pages?\s+\d+(?:(?:\s*,\s*|\s+and\s+)\d+)*)?(?:\s*\(parts dated[^)]*\))?\s*:\s*)', re.I | re.M)
+CITE_DATE = re.compile(r"\(\s*(?:\d{1,2}\s+)?(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+\d{4}\s*\)", re.I)
+
+
+def clean_claim(claim):
+    """Strip injected document/date/page prefixes (LOCATE, Also bullets) and markers so metadata words and page numbers do not pollute quote matching."""
+    text = LEAD_NOISE.sub("", re.sub(r"\[\d+\]", " ", claim))
+    stripped = CITE_DATE.sub(" ", LOCATE_LEAD.sub("", text)).strip()
+    return stripped if len(words(stripped)) >= 3 else text
+
+
+def num_keys(text):
+    """Normalized numeric values and codes in text: multi-digit non-year, non-date numbers (stripping commas and unit suffixes like 404k -> 404),
+    alphanumeric codes, and signed or unit-qualified 1-digit quantities (-3%, 2 kg, 5 bar) tagged so they do not collide with bare section numbers."""
+    clean = DAY_MONTH.sub(" ", re.sub(r"\[\d+\]", " ", text))
+    out = set()
+    for m in QTY_1D.finditer(clean):
+        d = m[1] or m[3]
+        u = " ".join((m[2] or m[4] or "").lower().split())
+        u = UNIT_NORM.get(u, u)
+        out.add(f"q:{d}:{u}" if u else f"q:{d}:s")
+    for w in words(clean):
+        if not NUMBER.search(w) or len(w) == 1:
+            continue
+        if YEAR.fullmatch(w):
+            continue
+        out.add(w)
+        # Strip commas (1,415 -> 1415) and trailing metric/scale unit suffix on a number (404k -> 404, 150k -> 150, 15g -> 15)
+        stripped = re.sub(r",", "", w)
+        if m := re.fullmatch(r"(\d+(?:\.\d+)?)(?:k|m|g|mg|kg|ml|l|cm|mm|km|h|hr|hrs|min|s|w|kw|v|a|hz|nm|bpm)", stripped, re.I):
+            core = m[1]
+            if len(core) > 1 and not YEAR.fullmatch(core):
+                out.add(core)
+        elif stripped != w and not YEAR.fullmatch(stripped):
+            out.add(stripped)
+    return out
+
+
+def quantities(claim):
+    """Non-year concrete numbers and codes stated by a claim (after stripping citation/header metadata)."""
+    return num_keys(clean_claim(claim))
+
+
+NOT_GIVEN = re.compile(r"\b(?:gives?|names?|states?|says?|shows?|lists?|mentions?)\s+no\s+\w+|\b(?:does|do)(?:\s+not|n't)\s+(?:give|name|state|say|show|list|mention|specify)\s+(?:a|an|the|any)?\s*\w+", re.I)
+
+
+def not_given(claim):
+    """A sentence that only says a page does not give something ("Residential Lease" (12 Aug 2024), page 5, gives no number for this [1]): its words
+    without the document's name, date and page and without the thing that is not given, else None. Such a sentence restates no part of the page, and
+    the word it says is missing must not choose one (ux-9 tenant: "number" marked the paragraph about a repair request number, not clause 9.3)."""
+    text = re.sub(r"\[\d+\]", " ", claim)
+    text = re.sub(r"\bpages?\s+\d+", " ", CITE_DATE.sub(" ", re.sub(r'"[^"\n]{3,200}"', " ", text)), flags=re.I)
+    if not NOT_GIVEN.search(text) or re.search(r"\b(?:but|however|instead|although|only)\b|;", text, re.I) or num_keys(text):
+        return None  # it also says what the page does give
+    return NOT_GIVEN.sub(" ", text)
 
 
 def keys(claim):
@@ -17,9 +84,12 @@ def keys(claim):
 
 def holding(runs, boxes, wanted):
     """Of the boxes found for a part, those of the printed runs that hold one of the claim's amounts or codes: the line to point at."""
+    wanted = [w for w in wanted if len(w) > 1]  # a digit alone chooses the wrong line (ux-10, historian: the "2" of "Mill No. 2" had gone to the line after the name)
     if not wanted:
         return []
-    said = {tuple(b): set(words(t)) for b, t in runs}
+    said = {}
+    for b, t in runs:  # on a scan several lines can have been given one place
+        said.setdefault(tuple(b), set()).update(words(t))
     dated = re.compile(r"(?:19|20)\d\d(?:-\d\d){0,2}")
     for want in ({w for w in wanted if not dated.fullmatch(w)}, set(wanted)):  # an amount or code before a date (technician: 128 N·m, not 2019-03)
         out = [b for b in boxes if said.get(tuple(b), set()) & want]
@@ -40,20 +110,26 @@ def parts_of(text):
     return out
 
 
+FIRST = 2  # the weight a sentence shares with a part before that part is shown as what it restates; one plain word was enough before ("response": a
+#  passage on another site's profile was quoted under the first study's result, ux-10 researcher)
+
+
 def told_by(claim, text, shown=(), most=8):
     """The parts of a page that a sentence restates, best first. shown: the descriptions of its pictures."""
-    claim = re.sub(r"\[\d+\]", " ", claim)
+    claim = clean_claim(claim)
     stem = lambda w: w if NUMBER.search(w) else w[:5]
-    worth = lambda w: 1 if not NUMBER.search(w) else 3 if len(w) < 5 else 4  # an amount or a code says by itself where it comes from
-    weighed = lambda t: {stem(w): worth(w) for w in words(t) if len(w) > 1 and w not in STOP or NUMBER.search(w)}
-    options = [(p, {stem(w) for w in words(p)}, 0.5 if names else 1) for p, names in parts_of(text)] + [(p, {stem(w) for w in words(p)}, 0.8) for p in shown if p]
+    worth = lambda w: 1 if not NUMBER.search(w) or len(w) == 1 else 3 if len(w) < 5 else 4  # an amount or a code says by itself where it comes from
+    weighed = lambda t: {stem(w): worth(w) for w in words(t) if len(w) > 1 and w not in STOP or NUMBER.search(w)} | {q: 4 for q in num_keys(t)}
+    toks = lambda p: {stem(w) for w in words(p)} | num_keys(p)
+    options = [(p, toks(p), 0.5 if names else 1) for p, names in parts_of(text)] + [(p, toks(p), 0.8) for p in shown if p]
     same = lambda want, o: sum(v for w, v in want.items() if w in o[1])
     gain = lambda want, o: o[2] * same(want, o) / (6 + len(o[1])) ** 0.25  # a short part that says it is better than a long one
     left, out = weighed(claim), []
-    hits = lambda o: sum(0.5 if YEAR.fullmatch(w) else 1 for w in left if NUMBER.search(w) and w in o[1])  # the claimed value's part comes first (ux-1)
+    claim_q = num_keys(claim)
+    hits = lambda o: sum(1 for q in claim_q if q in left and q in o[1])
     while options and len(out) < most:
         best = max(options, key=lambda o: (hits(o), gain(left, o)))
-        if best in out or same(left, best) < (1 if not out else 4):
+        if best in out or same(left, best) < (FIRST if not out else 4):
             break
         out.append(best)
         left = {w: v for w, v in left.items() if w not in best[1]}
@@ -63,50 +139,129 @@ def told_by(claim, text, shown=(), most=8):
             best = max(options, key=lambda o: gain(want, o))
             if same(want, best) >= max(3, 0.6 * sum(want.values())) and same(want, best) > max(same(want, o) for o in out):
                 out.append(best)
+    said = " " + " ".join(words(claim)) + " "
+    for o in options:  # a short row that the sentence names word for word, as "CR 8": too few words to win above (ux-8 game master: [1] marked AC and HP, not CR)
+        row = words(o[0]) if o[0].startswith("|") and o[2] == 1 else []
+        if out and len(out) < most and o not in out and 2 <= len(row) <= 4 and any(map(NUMBER.search, row)) and not all(map(NUMBER.search, row)) \
+                and f" {' '.join(row)} " in said:
+            out.append(o)
     return [o[0] for o in out]
 
 
-def quoted(claim, parts, text, most=3, room=330):
+def date_keys(text):
+    """Normalized day+month dates (e.g. '15 February' or '2024-02-15' -> 'd:15:feb') so dates in claims match headings and text without colliding with bare day numbers."""
+    clean = re.sub(r"\[\d+\]", " ", text)
+    out = set()
+    for m in DAY_MONTH.finditer(clean):
+        toks = re.findall(r"\d+|[a-z]{3}", m[0].lower())
+        day = next((t.lstrip("0") or "0" for t in toks if t.isdigit()), "")
+        mon = next((t for t in toks if t in MONTHS_SHORT), "")
+        if day and mon:
+            out.add(f"d:{day}:{mon}")
+    for m in ISO_DATE.finditer(clean):
+        out.add(f"d:{int(m[2])}:{MONTHS_SHORT[int(m[1])]}")
+    return out
+
+
+def quote_worth(claim, quote):
+    """Overlap score between a claim and a rendered quote, weighting multi-digit numbers and stated quantities."""
+    clean = clean_claim(claim)
+    stem = lambda t: {w if NUMBER.search(w) else w[:5] for w in words(re.sub(r"\[\d+\]", " ", t)) if w not in STOP}
+    want = stem(clean)
+    values = num_keys(clean)
+    return sum(3 if NUMBER.search(w) and len(w) > 1 else 1 for w in want & stem(quote)) + 3 * len(values & num_keys(quote))
+
+
+def headers_of(text):
+    """The first (column-name) row of each table block on a page."""
+    return {block.split("\n")[0] for block in split(text) if is_table(block)}
+
+
+def quoted(claim, parts, text, most=3, room=330, title=""):
     """The parts of a page that an answer took something from, word for word, short enough to be read below it. Table rows come with their column names."""
-    names, header = {}, set()
+    names, header = {}, headers_of(text)
     for block in split(text):
         if is_table(block):
-            header.add(block.split("\n")[0])  # column names alone show nothing (ux-4 technician: [1] showed "Part Number; Description; Qty per Vehicle")
             rows = [[c.strip() for c in r.strip().strip("|").split("|")] for r in block.split("\n") if r.strip() and not re.fullmatch(r"[|\s:-]+", r)]
             for line in block.split("\n"):
                 names[line] = rows[0] if len(rows) > 1 and not line.startswith(block.split("\n")[0]) else []
+    claim = clean_claim(claim)
     stem = lambda t: {w if NUMBER.search(w) else w[:5] for w in words(re.sub(r"\[\d+\]", " ", t)) if w not in STOP}
-    out, want = [], stem(claim)
-    worth = lambda p: sum(3 if NUMBER.search(w) else 1 for w in want & stem(p))
-    values = {w for w in want if NUMBER.search(w) and not YEAR.fullmatch(w)}
+    want = stem(claim)
+    values = num_keys(claim)
+    dates = date_keys(claim)
+    need_keys = lambda t: num_keys(t) | date_keys(t)
+    worth = lambda p: sum(3 if NUMBER.search(w) and len(w) > 1 else 1 for w in want & stem(p)) + 3 * len(values & num_keys(p))
     parts = [p for p in parts if p not in header] or parts  # but a page whose table only begins there has nothing else to show
     heads, parts = [p for p in parts if p.startswith("#")], [p for p in parts if not p.startswith("#")]
     if heads and not parts:  # g23: 18 of 847 sources had nothing under them, the claim's best part being a heading (the mill reopened ... fourteen looms)
         body = told_by(claim, re.sub(r"(?m)^#.*$", "", text))
-        held = lambda ps: len(values & set().union(*(stem(p) for p in ps))) if ps else -1
+        held = lambda ps: len(values & set().union(*(num_keys(p) for p in ps))) if ps else -1
         heading = re.sub(r"^#+\s*", "", heads[0])
         parts = body if body and held(body) >= held([heading]) else [heading]  # the heading only when it alone holds the claim's values
-    if values and any(values & stem(p) for p in parts):  # the quote shows the claimed value, not the heading or a neighbour (ux-1: technician, game master)
-        parts = sorted(parts, key=lambda p: -len(values & stem(p)))
-        parts = [p for p in parts if values & stem(p)] + [p for p in parts if not values & stem(p) and worth(window(claim, " ".join(p.split()), room)) >= 4]
+    if values and any(values & num_keys(p) for p in parts):  # the quote shows the claimed value, not the heading or a neighbour (ux-1: technician, game master)
+        parts = sorted(parts, key=lambda p: -len(values & num_keys(p)))
+        parts = [p for p in parts if values & num_keys(p)] + [p for p in parts if not values & num_keys(p) and worth(window(claim, " ".join(p.split()), room)) >= 4]
     else:
         parts = parts[:1] + [p for p in parts[1:] if worth(window(claim, " ".join(p.split()), room)) >= 4]  # a few common words are no reason to show a passage
-    for part in sorted(parts[:most], key=lambda p: text.find(p)):
+
+    def render(part, focus=None):
         if part.lstrip().startswith("|"):
-            cells, heads = [c.strip() for c in part.strip().strip("|").split("|")], names.get(part, [])
-            out.append("; ".join(f"{h.rstrip(':')}: {c}" if h and h != c else c for h, c in zip(heads if len(heads) == len(cells) else [""] * len(cells), cells) if c))
+            cells, hdr = [c.strip() for c in part.strip().strip("|").split("|")], names.get(part, [])
+            s = "; ".join(f"{h.rstrip(':')}: {c}" if h and h != c else c for h, c in zip(hdr if len(hdr) == len(cells) else [""] * len(cells), cells) if c)
         else:
-            out.append(BULLET.sub("", " ".join(part.split())))
-        if len(out[-1]) > room:
-            out[-1] = window(claim, out[-1], room)
+            s = BULLET.sub("", " ".join(re.sub(r"^#+\s*", "", part).split()))
+        return window(claim, s, room, focus=focus) if len(s) > room else s
+
+    chosen = list(parts[:most])
+    out = [render(p) for p in sorted(chosen, key=lambda p: text.find(p))]
+    # If the claim states concrete numbers/codes or day+month dates that appear elsewhere on the page (body first, then headings) but are missing from shown quotes, include them.
+    wanted = values | dates
+    if wanted:
+        missing = {v for v in wanted if not any(v in need_keys(q) for q in out)}
+        if missing:
+            have = set(chosen)
+            title_keys = need_keys(title) if title else set()
+            body_pool = [p for p, is_hdr in parts_of(text) if not is_hdr and not p.startswith("#") and p not in header and p not in have and (missing & need_keys(p))]
+            head_pool = [p for p, is_hdr in parts_of(text) if not is_hdr and p.startswith("#") and p not in have and ((missing - title_keys) & need_keys(p))]
+            head_added = 0
+            for is_head_pool, pool in ((False, body_pool), (True, head_pool)):
+                while missing and pool:
+                    best = max(pool, key=lambda p: (len(missing & need_keys(p)), len(want & stem(p)), -len(p)))
+                    pool.remove(best)
+                    got_q = render(best, focus=missing & values if (missing & values) else None)
+                    found_here = (missing - title_keys if is_head_pool else missing) & need_keys(got_q)
+                    if not found_here:
+                        continue
+                    if len(chosen) < most:
+                        chosen.append(best)
+                    else:
+                        have_here = wanted & need_keys(got_q)
+                        if is_head_pool:
+                            drop_i = next((i for i in range(len(chosen) - 1, -1, -1)
+                                           if (wanted & need_keys(render(chosen[i]))) < have_here and len(render(chosen[i])) < 140
+                                           and not date_keys(render(chosen[i]))), None)
+                        else:
+                            drop_i = next((i for i in range(len(chosen) - 1, -1, -1)
+                                           if not (wanted & need_keys(render(chosen[i])))), None)
+                        if drop_i is not None:
+                            chosen[drop_i] = best
+                        elif is_head_pool and not head_added and len(got_q) <= 120:
+                            chosen.append(best)
+                            head_added += 1
+                        else:
+                            break
+                    out = [render(p) for p in sorted(chosen, key=lambda p: text.find(p))]
+                    missing = {v for v in wanted if not any(v in need_keys(q) for q in out)}
     return out
 
 
-def window(claim, text, room):
+def window(claim, text, room, focus=None):
     """The sentences of a long paragraph that fit the claim best, with their neighbours as long as there is room."""
     want = {w if NUMBER.search(w) else w[:5] for w in words(re.sub(r"\[\d+\]", " ", claim)) if w not in STOP}
+    want_q = focus if focus is not None else num_keys(claim)
     pieces = re.split(r"(?<=[.;!?])\s+(?=[A-Z(\"“•\d])", text)
-    worth = [sum(3 if NUMBER.search(w) else 1 for w in {w if NUMBER.search(w) else w[:5] for w in words(p)} & want) / (8 + len(p)) ** 0.5 for p in pieces]
+    worth = [6 * len(want_q & num_keys(p)) + sum(3 if NUMBER.search(w) and len(w) > 1 else 1 for w in {w if NUMBER.search(w) else w[:5] for w in words(p)} & want) / (8 + len(p)) ** 0.5 for p in pieces]
     a = b = max(range(len(pieces)), key=worth.__getitem__)
     while True:
         size = sum(map(len, pieces[a:b + 1])) + b - a
@@ -170,6 +325,33 @@ def find(part, runs):
         if score > most:
             best, most = boxes, score
     return best if most >= 0.4 * len(want) or most >= 8 else []
+
+
+def head_of(part, text):
+    """The row of column names above this table row in the page's text, or ""."""
+    lines, row = [l.strip() for l in text.splitlines()], part.strip().split("\n")[0].strip()
+    if not row.startswith("|") or row not in lines:
+        return ""
+    k = lines.index(row)
+    while k and lines[k - 1].startswith("|"):
+        k -= 1
+    return lines[k] if lines[k] != row and k + 1 < len(lines) and re.fullmatch(r"[|\s:-]+", lines[k + 1]) else ""
+
+
+def margin(run):
+    """How many lines off a stored line of a scan may stand: its sixth value, 0 (exact), 1 or 3, or 9 where nothing is known about its place
+    (speech in a comic: 8 % of 66 lines within three). Libraries of before 18 December 2026 have none, or
+    true (exact) and false."""
+    off = run[5] if len(run) > 5 else 3
+    return (0 if off else 3) if isinstance(off, bool) else off
+
+
+def around(box, runs, height, lines=3):
+    """The area in which a line of a scan stands whose place is only an estimate: as wide as the estimate, some lines more above and below.
+    (Of the estimated lines of v15 a quarter stood right and two thirds within three lines: eval/line_places.py, 2026-12-18.)"""
+    high = sorted(b[3] - b[1] for b, _ in runs)
+    more = lines * min(16, max(8, high[len(high) // 2] if high else 10)) * 1.2
+    return [box[0], max(0, box[1] - more), box[2], min(height or box[3] + more, box[3] + more)]
 
 
 def distance(a, b):

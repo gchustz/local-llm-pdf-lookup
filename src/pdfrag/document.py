@@ -343,8 +343,13 @@ def from_markdown(text):
     for line in ls:
         s = line.strip()
         if s.startswith("|") and s.count("|") > 1:
-            close()
             row = [c.strip().replace("<br>", " ") for c in s.strip("|").split("|")]
+            if len(row) < 2:
+                # A 1-column bordered cell (e.g. a poster or callout box) is plain text, not a fragmented 1-column table.
+                if not all(re.fullmatch(r":?-*:?", c) for c in row) and row[0]:
+                    para.append(row[0])
+                continue
+            close()
             if all(re.fullmatch(r":?-*:?", c) for c in row):
                 if out and out[-1].kind == "table" and len(out[-1].rows) == 1:
                     out[-1].header = any(out[-1].rows[0])

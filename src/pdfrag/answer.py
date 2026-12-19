@@ -46,39 +46,52 @@ SHARP = tuple(profiles.of("chat", "")["levels"][0]["picture_args"])  # the defau
 class Chat(Engine):
     """The chat model, run as its profile says (profiles.json; found by the name of the model's folder). It works on one prompt at a time:
     each further one costs memory (Gemma: some 320 MiB)."""
+    effort = ""
 
     def __init__(self, server, model, mmproj=None, ctx=16384, *args, think=False, pictures=None, **kw):
         """pictures: how pictures are given to the model (llama-server options); by default those of the first level that reads ctx at once."""
         self.profile = profiles.of("chat", pathlib.Path(model).parent.name)
         if pictures is None:
             pictures = profiles.level(self.profile, ctx, None)["picture_args"]
-        super().__init__(server, model, "-c", ctx, "-np", 1, "-ngl", 99, "-fa", "on", "--jinja", *(pictures if mmproj else ()), *args, mmproj=mmproj, **kw)
+        self.effort = self.profile.get("reasoning_effort") or ""
+        extra = ("--reasoning-effort", self.effort) if self.effort else ()
+        super().__init__(server, model, "-c", ctx, "-np", 1, "-ngl", 99, "-fa", "on", "--jinja", *extra, *self.profile.get("quick", ()), *(pictures if mmproj else ()), *args, mmproj=mmproj, **kw)
         self.ctx, self.think = ctx, think
         self.sees = mmproj is not None
         mute = self.profile.get("mute")  # a token that opens thoughts: some models, with nothing to say, open empty ones until the limit
-        opens = [] if think or not mute else self.call("/tokenize", {"content": mute, "parse_special": True})["tokens"]
+        opens = [] if think or self.effort or not mute else self.call("/tokenize", {"content": mute, "parse_special": True})["tokens"]
         self.mute = {"logit_bias": [[opens[0], False]]} if len(opens) == 1 else {}
+
+    def _template_kwargs(self, thinking=False):
+        return {"reasoning_effort": self.effort} if self.effort else {"enable_thinking": thinking}
+
+    @staticmethod
+    def _clean_content(text):
+        if "<|channel|>final<|message|>" in text:
+            text = text.rsplit("<|channel|>final<|message|>", 1)[1]
+        return text.replace("<|return|>", "").replace("<|end|>", "")
 
     def ask(self, messages, schema=None, max_tokens=400, temperature=0, stop=None, check=None):
         """One answer in one piece; parsed when there is a schema. Raises Interrupted as soon as stop() is true.
 
         check(text so far, pieces so far) is called now and then and at the end; when it returns a text, writing ends with that."""
-        body = {"messages": messages, "max_tokens": max_tokens, "temperature": temperature,
-                "chat_template_kwargs": {"enable_thinking": False}, **self.mute}
+        limit = max_tokens + (1024 if self.effort else 0)
+        body = {"messages": messages, "max_tokens": limit, "temperature": temperature,
+                "chat_template_kwargs": self._template_kwargs(False), **self.mute}
         if schema:
             body["response_format"] = {"type": "json_schema", "json_schema": {"name": "out", "schema": schema}}
         if stop is None and check is None:
-            text = self.call("/v1/chat/completions", body, timeout=300)["choices"][0]["message"]["content"]
+            text = self._clean_content(self.call("/v1/chat/completions", body, timeout=300)["choices"][0]["message"].get("content") or "")
         else:
             parts, text = [], None
             for piece in self._pieces({**body, "stream": True}):
                 if stop and stop():
                     raise Interrupted  # leaving the loop closes the connection, and the server stops generating
                 parts.append(piece.get("content") or "")
-                if check and len(parts) % 40 == 0 and (text := check("".join(parts), len(parts))) is not None:
+                if check and len(parts) % 40 == 0 and (text := check(self._clean_content("".join(parts)), len(parts))) is not None:
                     break
             if text is None:
-                text = "".join(parts)
+                text = self._clean_content("".join(parts))
                 text = (check(text, len(parts)) if check else None) or text
         return json.loads(text) if schema else text
 
@@ -100,13 +113,16 @@ class Chat(Engine):
 
     def stream(self, messages, max_tokens=1400, warm=0):
         """Yields text pieces, and None for each piece of hidden thinking. warm: the temperature; see plain.AGAIN."""
-        body = {"messages": messages, "max_tokens": max_tokens + (2500 if self.think else 0), "temperature": warm, "stream": True,
-                "chat_template_kwargs": {"enable_thinking": self.think}, **self.mute}
+        limit = max_tokens + (2500 if (self.think or self.effort) else 0)
+        body = {"messages": messages, "max_tokens": limit, "temperature": warm, "stream": True,
+                "chat_template_kwargs": self._template_kwargs(self.think), **self.mute}
         for delta in self._pieces(body):
             if delta.get("reasoning_content"):
                 yield None
             if delta.get("content"):
-                yield delta["content"]
+                piece = delta["content"].replace("<|return|>", "").replace("<|end|>", "")
+                if piece:
+                    yield piece
 
 
 MONTHS = "january february march april may june july august september october november december".split()
@@ -116,6 +132,8 @@ PRINTED = re.compile(r"\b(?:(\d{1,2})\s+(%s)|(%s)\.?\s+(\d{1,2}),?)\s+((?:1[6-9]
 NOT_ISSUE = re.compile(r"\b(?:due|until|before|after|deadline|exams?|expir\w*|effective|valid|from|closing|opens?|starts?|ends?|ending|received|paid|"
                        r"payable|takes? place|held|reopened|on or|begins?|beginning|commenc\w*|runs?|dispatch\w*|deliver\w*|shipped|ordered|order date|charging|charges?)\b", re.I)
 WEEKDAY = re.compile(r"\b(?:mon|tues|wednes|thurs|fri|satur|sun)day\b,?", re.I)
+SPAN = re.compile(r"\b((?:1[6-9]|20)\d\d)\s*[-\u2013\u2014]\s*((?:1[6-9]|20)\d\d)\b")
+DATE_LABEL = re.compile(r"\b(?:statement\s+|invoice\s+|meeting\s+|issue\s+)?date\s*:\s*$", re.I)
 
 
 def printed(text, last=False):
@@ -137,9 +155,11 @@ def issue_dates(text):
         line = text[start:end].strip()
         if not line.startswith("|"):  # a cell of a picture's text ([picture: ... | Corriwen Falls, 6 May 1921 | My own dear ...]); a table row stays whole
             line = next(c for c in re.split(r"(?<=\|)|(?=\|)", line) if m[0] in c).strip(" |")
+        before = line[:line.find(m[0])]
         rest = re.sub(r"[\W\d_]+", " ", WEEKDAY.sub("", line.replace(m[0], ""))).strip()
-        issued = re.match(r"\W*(?:issued|dated|published)\b|#{1,2}\s|\W*V[oa]l\.\s*[XVILC\d]+", line, re.I)  # a heading or masthead says more after it
-        head = re.sub(r"[\W\d_]+", " ", WEEKDAY.sub("", line[:line.find(m[0])])).strip()
+        issued = (re.match(r"\W*(?:issued|dated|published)\b|#{1,2}\s|\W*V[oa]l\.\s*[XVILC\d]+", line, re.I)
+                  or (DATE_LABEL.search(before) and not NOT_ISSUE.search(before[max(0, len(before) - 25):])))
+        head = re.sub(r"[\W\d_]+", " ", WEEKDAY.sub("", before)).strip()
         opens = len(head) <= 30 and not NOT_ISSUE.search(head)  # "Regular Meeting, Monday, 9 October 1922 Called to order ..."
         if not (issued or opens or not NOT_ISSUE.search(line) and (rest and rest == rest.upper() or len(rest) <= 30)):
             continue
@@ -173,19 +193,36 @@ class Sources:
             self.numbers[key] = len(self.pages)
         return self.numbers[key]
 
+    def _part_date(self, dates, page, text, at):
+        line = text.find("\n", at + 1) % (len(text) + 1)  # a passage that opens with the date is under it
+        when = next((w for p, end, w in reversed(dates) if p < page or p == page and end <= line), None)
+        for p, end, w in dates:
+            if p == page and line < end <= at + 600:
+                if "\n|" not in text[at:text.rfind("\n", 0, end - 1) + 1] and text[at:at + 1] != "|" and re.search(r"\bdate\b", text[text.rfind("\n", 0, end - 1) + 1:end], re.I):
+                    when = w
+                break
+        return when
+
     def link(self, n, at=None):
         """What the app needs in order to show source n: the document, the page and where the best passage stands. at: where on the page the
-        quoted words stand; the date is the last one printed before them, here or on the pages before (a paper of several issues, an invoice
-        bundle), or else the page's head, or else the document's."""
+        quoted words stand; for a bundle of dated parts (issued()), or an undated document, the date is the part's date at or above that line
+        (or a header date shortly below it); for any other dated document, the document's own date stays."""
         doc, page = self.pages[n - 1]
         title, dated = self.store.db.execute("SELECT title, coalesce(dated, '') FROM docs WHERE id = ?", (doc,)).fetchone()
-        texts = dict(self.store.db.execute("SELECT page, text FROM pages WHERE doc = ? AND page BETWEEN ? AND ?", (doc, page - 5, page)).fetchall())
-        own = texts.get(page) or ""
-        when = printed(own[:at], last=True) if at is not None else printed(own[:600])
-        for p in range(page - 1, page - 6, -1):
-            if when or at is None:
-                break
-            when = printed(texts.get(p) or "", last=True)
+        when = None
+        dates = self.issued(doc) if BUNDLE else []
+        years = SPAN.search(title)  # "four issues, 1922-1925", dated 1922: that is its first part's date, and says nothing about a page that prints none
+        first = bool(years and not dates and dated and years[1] <= dated[:4] < years[2])  # (ux-6 historian: wages of 1923 under 17 March 1922)
+        if first:
+            dated = f"{years[1]}-{years[2]}"
+        if dates or first or not dated:
+            own = (self.store.db.execute("SELECT text FROM pages WHERE doc = ? AND page = ?", (doc, page)).fetchone() or ("",))[0] or ""
+            if not dates:
+                dates = [(page, end, w) for end, w in issue_dates(own)]
+            if at is not None:
+                when = self._part_date(dates, page, own, at)
+            else:
+                when = next((w for p, end, w in dates if p == page and end <= 600), None)
         return {"doc": doc, "page": page, "title": title, "dated": when or dated, "box": self.boxes.get((doc, page))}
 
     def issued(self, doc):
@@ -204,13 +241,7 @@ class Sources:
         doc, page = self.pages[n - 1]
         if BUNDLE and (dates := self.issued(doc)):
             for at in sorted(starts):
-                line = text.find("\n", at + 1) % (len(text) + 1)  # a passage that opens with the date is under it
-                when = next((w for p, end, w in reversed(dates) if p < page or p == page and end <= line), None)
-                for p, end, w in dates:
-                    if p == page and line < end <= at + 600:
-                        if "\n|" not in text[at:text.rfind("\n", 0, end - 1) + 1] and text[at:at + 1] != "|" and re.search(r"\bdate\b", text[text.rfind("\n", 0, end - 1) + 1:end], re.I):
-                            when = w
-                        break
+                when = self._part_date(dates, page, text, at)
                 if when and when not in self.parts.setdefault((doc, page), []):
                     self.parts[doc, page].append(when)
 
@@ -218,7 +249,7 @@ class Sources:
         doc, page = self.pages[n - 1]
         title, dated = self.store.db.execute("SELECT title, dated FROM docs WHERE id = ?", (doc,)).fetchone()
         own = self.parts.get((doc, page), [])
-        dated = own[0] if len(own) == 1 else dated
+        dated = own[0] if len(own) == 1 else "" if len(own) > 1 else dated
         new, whole = self.old.get(doc, (None, False))
         by = new and "\"{}\" ({})".format(*(day(x) if k else x for k, x in enumerate(self.store.db.execute("SELECT title, coalesce(dated, '') FROM docs WHERE id = ?", (new,)).fetchone()))).replace(" ()", "")
         mark = f" - OLD EDITION, replaced by {by}" if new and whole else f" - still in force, except for the clauses that {by} says it changes" if new else ""
@@ -262,9 +293,80 @@ def flagged(text, sources):
     return text
 
 
+def _prune_clusters(text, sources):
+    """In a multi-marker cluster [a][b], drop markers whose page only matches a table's column-name row, or adds no real support beyond the kept marker(s)."""
+    from .evidence import words as _words
+    from .search import STOP as _STOP
+
+    db, cache = sources.store.db, {}
+    stems = lambda t: {w if places.NUMBER.search(w) else w[:5] for w in _words(re.sub(r"\[\d+\]", " ", t)) if (len(w) > 1 and w not in _STOP) or places.NUMBER.search(w)}
+
+    def page_of(n):
+        if n not in cache:
+            key = sources.pages[n - 1]
+            row = db.execute("SELECT text FROM pages WHERE doc = ? AND page = ?", key).fetchone()
+            pics = {t: json.loads(b) for t, b in db.execute("SELECT text, box FROM passages WHERE doc = ? AND page = ? AND kind = 'figure'", key)}
+            ptxt = row[0] if row else ""
+            cache[n] = (ptxt, pics, places.headers_of(ptxt))
+        return cache[n]
+
+    def keep(m):
+        lead, raw = m[1], m[2]
+        nums = list(dict.fromkeys(int(x) for x in re.findall(r"\d+", raw)))
+        valid = [n for n in nums if 1 <= n <= len(sources.pages)]
+        if len(valid) < 2:
+            return m[0]
+        claim = lead[-500:]
+        clean = places.clean_claim(claim)
+        c_stems = stems(clean)
+        c_nums = places.num_keys(re.sub(r'"[^"\n]{3,200}"', " ", clean))
+        info, hdr_only = {}, set()
+        for n in valid:
+            ptxt, pics, hdrs = page_of(n)
+            parts = places.told_by(claim, ptxt, list(pics))
+            has_pic = any(p in pics for p in parts)
+            non_hdr = [p for p in parts if p not in pics and p not in hdrs]
+            if not has_pic and parts and not non_hdr:
+                hdr_only.add(n)
+            info[n] = {
+                "pic": has_pic,
+                "stems": (set().union(*(stems(p) for p in non_hdr)) if non_hdr else set()) & c_stems,
+                "page_stems": stems(ptxt) & c_stems,
+                "nums": (set().union(*(places.num_keys(p) for p in non_hdr)) if non_hdr else set()) & c_nums,
+            }
+        drop = set(hdr_only) if len(hdr_only) < len(valid) else set()
+        rem = [n for n in valid if n not in drop]
+        if len(rem) >= 2 and len(c_stems) >= 4:
+            order = sorted(rem, key=lambda n: (info[n]["pic"], len(info[n]["nums"]), len(info[n]["stems"])), reverse=True)
+            kept, kept_stems, kept_nums = [], set(), set()
+            for n in order:
+                it = info[n]
+                if not kept or it["pic"]:
+                    kept.append(n)
+                    kept_stems |= it["stems"]
+                    kept_nums |= it["nums"]
+                    continue
+                kept_cov = len(kept_stems) / len(c_stems)
+                strong_kept = bool(c_nums) and c_nums <= kept_nums and kept_cov >= 0.35
+                cov = len(it["stems"]) / len(c_stems)
+                adds_on_page = bool((c_stems - kept_stems) & it["page_stems"])
+                if strong_kept and not it["nums"] and not adds_on_page and not (it["stems"] - kept_stems) and (len(it["stems"]) <= 2 or cov < 0.25):
+                    drop.add(n)
+                else:
+                    kept.append(n)
+                    kept_stems |= it["stems"]
+                    kept_nums |= it["nums"]
+        if not drop:
+            return m[0]
+        kept_out = [n for n in nums if n not in drop]
+        return lead + "".join(f"[{n}]" for n in kept_out)
+
+    return re.sub(r"([^\[\n]{8,})((?:\[\d+\]){2,})", keep, text)
+
+
 def done(text, sources):
     """The finished answer: its text, what each number stands for, and for every [n] in turn the parts of that page which its sentence restates."""
-    text = flagged(text, sources)
+    text = _prune_clusters(flagged(text, sources), sources)
     order = list(dict.fromkeys(int(n) for n in re.findall(r"\[(\d+)\]", text) if 1 <= int(n) <= len(sources.pages)))
     if order != list(range(1, len(order) + 1)):  # markers count from [1] in the order they are read (ux-1: collector saw [3], then [2], and no [1])
         new = {o: k + 1 for k, o in enumerate(order)}
@@ -276,26 +378,33 @@ def done(text, sources):
     good, db = [n for n in cited if 1 <= n <= len(sources.pages)], sources.store.db
     page = {n: (db.execute("SELECT text FROM pages WHERE doc = ? AND page = ?", sources.pages[n - 1]).fetchone()[0],
                 {t: json.loads(b) for t, b in db.execute("SELECT text, box FROM passages WHERE doc = ? AND page = ? AND kind = 'figure'", sources.pages[n - 1])}) for n in good}
-    claim, told, links = "", {}, {n: sources.link(n) for n in good}
+    claim, told, links, denials = "", {}, {n: sources.link(n) for n in good}, []
     for m in re.finditer(r"([^\[]*)(?:\[(\d+)\]|\[|$)", text):
         claim = m[1] if len(m[1].split()) > 1 else claim  # [3][4]: both stand for the same words
         if m[2] and int(m[2]) in page:
             words, pictures = page[int(m[2])]
-            parts = places.told_by(claim[-500:], words, list(pictures))
+            denial = places.not_given(claim[-500:])
+            parts = places.told_by(claim[-500:] if denial is None else denial, words, list(pictures))
             marks.append({"n": int(m[2]), "parts": [p for p in parts if p not in pictures], "boxes": [pictures[p] for p in parts if p in pictures],
-                          "keys": places.keys(claim[-500:])})
+                          "keys": places.keys(claim[-500:] if denial is None else denial)})
+            if denial is not None:
+                denials.append(marks[-1])
             told.setdefault(int(m[2]), []).append((claim[-500:], marks[-1]))
         elif m[2]:
             marks.append({"n": int(m[2]), "parts": [], "boxes": []})
+    for d in denials:  # a sentence that says the page gives no number is marked where another sentence citing that page says what it does give
+        after = marks[marks.index(d) + 1:] + marks[:marks.index(d)][::-1]
+        if other := next((o for o in after if o["n"] == d["n"] and o not in denials and (o.get("parts") or o.get("boxes"))), None):
+            d.update(parts=list(other["parts"]), boxes=list(other["boxes"]), keys=list(other.get("keys", [])))
     for n, all_of_it in told.items():  # what the list of sources shows under each one, taken from the page and not from the model
         parts = list(dict.fromkeys(p for _, m in all_of_it for p in m["parts"]))
         pictures = [b for _, m in all_of_it for b in m["boxes"]][:1]
         if pictures:  # the drawing itself is shown, not the words that stand in it
             parts = [p for p in parts if p.startswith("|") or re.search(r"[.;:!?](?:\s|$)", p)]
-        quotes = places.quoted(" ".join(c for c, _ in all_of_it), parts, page[n][0], 1 if len(told) > 4 else 2)
+        quotes = places.quoted("\n".join(c for c, _ in all_of_it), parts, page[n][0], 1 if len(told) > 4 else 2, 330, links[n].get("title", ""))
         for c, m in all_of_it[1:]:  # each sentence that cites this page gets its own line (ux-4 game master: the DC 16 sentence had none under [1])
             own = places.quoted(c, [p for p in m["parts"] if p in parts], page[n][0], 1)
-            if own and own[0] not in quotes and len(quotes) < 4:
+            if own and own[0] not in quotes and len(quotes) < 4 and places.quote_worth(c, own[0]) >= 3:
                 quotes.append(own[0])
         at = [page[n][0].find(q.strip("… ")[:40]) for q in quotes if q.strip("… ")]
         if at := [x for x in at if x >= 0]:  # ux-5 historian: one quote of two was not found, and the page printing 5 Oct 1923 was dated with the paper's first issue

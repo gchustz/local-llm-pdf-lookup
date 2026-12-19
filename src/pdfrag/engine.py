@@ -1,5 +1,6 @@
 """Start llama-server for one model, on this machine only, and talk to it."""
 import base64
+import contextlib
 import json
 import os
 import pathlib
@@ -98,6 +99,9 @@ class Engine:
         env = {**os.environ, "LLAMA_API_KEY": self.key}
         cmd = [str(server), "--host", HOST, "--port", str(self.port), "--offline", "--no-ui", "-m", str(model)]
         cmd += (["--mmproj", str(mmproj)] if mmproj else []) + [str(a) for a in args]
+        if log and pathlib.Path(log).exists():  # the one before is kept: what went wrong, or took long, before a restart
+            with contextlib.suppress(OSError):
+                os.replace(log, pathlib.Path(log).with_suffix(".old.log"))
         out = open(log, "w") if log else subprocess.DEVNULL
         self.proc = subprocess.Popen(cmd, stdin=subprocess.DEVNULL, stdout=out, stderr=out, env=env, **QUIET)
         try:

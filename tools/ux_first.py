@@ -32,6 +32,8 @@ class Site(http.server.BaseHTTPRequestHandler):
             return
         path = self.server.files.get(self.path if self.server.broken is False else "")
         if path is None:
+            if self.server.broken is False:  # not a lost connection: this computer doesn't have the file (ux-7: the app waited for it)
+                self.send_error(404)
             self.close_connection = True
             return
         start, size = int((self.headers.get("Range") or "bytes=0-")[6:-1]), path.stat().st_size
@@ -61,6 +63,7 @@ def main():
     site.files = {f"/{w['repo']}/resolve/{w['revision']}/{f['name']}": models / m / f["name"] for m, w in wanted.items() for f in w["files"]
                   if (models / m / f["name"]).exists()}  # every model of the manifest, by its whole address: two models have files of one name
     threading.Thread(target=site.serve_forever, daemon=True).start()
+    appmod.card_memory = lambda _: 10240  # as on the 10 GB card that the app is made for: a 24 GB card would be given the 31B model, which is not here
     fetch.SITE = f"http://127.0.0.1:{site.server_port}"
     with tempfile.TemporaryDirectory(dir=models.parent) as home:
         os.environ.pop("PDFRAG_MODELS", None)

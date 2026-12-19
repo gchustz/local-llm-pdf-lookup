@@ -5,9 +5,18 @@ Unicode true
 !include "FileFunc.nsh"
 !define NAME "PDF Library"
 !define KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\PDFLibrary"
-!define VERSION "0.2.0-beta"
+!define VERSION "0.2.1-beta"
+!define VERSION4 "0.2.1.0"
 
 Name "${NAME}"
+Caption "${NAME} ${VERSION} Setup"
+UninstallCaption "${NAME} ${VERSION} Uninstall"
+VIProductVersion "${VERSION4}"
+VIAddVersionKey "ProductName" "${NAME}"
+VIAddVersionKey "ProductVersion" "${VERSION}"
+VIAddVersionKey "FileVersion" "${VERSION}"
+VIAddVersionKey "FileDescription" "${NAME} ${VERSION} Setup"
+VIAddVersionKey "LegalCopyright" " "
 OutFile "${OUT}"
 RequestExecutionLevel user
 InstallDir "$LOCALAPPDATA\Programs\${NAME}"
@@ -15,7 +24,7 @@ InstallDirRegKey HKCU "${KEY}" "InstallLocation"
 SetCompressor /SOLID lzma
 BrandingText " "
 
-!define MUI_WELCOMEPAGE_TEXT "This installs ${NAME} for you alone. It searches your PDFs and answers questions about them, on this computer only.$\r$\n$\r$\nThe language models (9.5 GB) are not part of this installer. The app asks before it downloads them.$\r$\n$\r$\nIt needs an NVIDIA graphics card (GeForce RTX 20 series or newer) with NVIDIA driver 580 or newer; written answers need 10 GB of graphics memory."
+!define MUI_WELCOMEPAGE_TEXT "This installs ${NAME} ${VERSION} for you alone. It searches your PDFs and answers questions about them, on this computer only.$\r$\n$\r$\nThe language models (9.5 GB) are not part of this installer. The app asks before it downloads them.$\r$\n$\r$\nIt needs an NVIDIA graphics card (GeForce RTX 20 series or newer) with NVIDIA driver 580 or newer; written answers need 10 GB of graphics memory."
 !define MUI_FINISHPAGE_RUN "$INSTDIR\${NAME}.exe"
 !insertmacro MUI_PAGE_WELCOME
 !insertmacro MUI_PAGE_DIRECTORY

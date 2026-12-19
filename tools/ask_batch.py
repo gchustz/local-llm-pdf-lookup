@@ -25,7 +25,9 @@ from pdfrag.ingest import ingest  # noqa: E402
 from pdfrag.reader import Readers  # noqa: E402
 from pdfrag.store import Store  # noqa: E402
 
-CHATS = {"qwen": ("qwen3.5-9b-q4", "Qwen3.5"), "gemma": ("gemma-4-12b-qat", "gemma"), "qwen4": ("qwen4-35b-a3b", "Qwen4"), "mimo": ("mimo-9b-q5", "MiMo"),
+CHATS = {"qwen": ("qwen3.5-9b-q4", "Qwen3.5"), "gemma": ("gemma-4-12b-qat", "gemma"), "gemma-31b": ("gemma-4-31b-qat", "gemma"),
+         "gpt-oss-20b": ("gpt-oss-20b-mxfp4", "gpt-oss"), "gpt-oss-120b": ("gpt-oss-120b-mxfp4", "gpt-oss"),
+         "qwen4": ("qwen4-35b-a3b", "Qwen4"), "mimo": ("mimo-9b-q5", "MiMo"),
          "gemma-iq4": ("gemma-4-12b-iq4xs", "gemma"), "gemma-q3": ("gemma-4-12b-q3km", "gemma"),
          "granite": ("granite-4.2-8b-q5", "granite"), "ministral": ("ministral-3-14b-iq4", "Ministral"), "glm": ("glm-4.6v-flash-q4", "GLM")}
 
@@ -89,6 +91,7 @@ def main():
     a.add_argument("--ingest", action="store_true")
     a.add_argument("--enrich", action="store_true")
     a.add_argument("--think", action="store_true")
+    a.add_argument("--warm", type=float, default=0.0, help="sampling temperature for answers (default 0.0, greedy)")
     a.add_argument("--level", default="", help="a level of the model's profile (profiles.json), as the app chooses it on a fuller card: light")
     a.add_argument("--limit", type=int, default=0)
     a.add_argument("--only", default="", help="only the questions with these endings: 08,13")
@@ -136,10 +139,27 @@ def main():
                                 ocr_pictures(store, ocr, doc)
                                 print(f"ocr {title[:55]:55} {time.time() - t:.1f} s", flush=True)
         model, mmproj = chat_files(a.home, a.chat)
-        level = profiles.named(profiles.of("chat", pathlib.Path(model).parent.name), a.level, a.ctx) if a.level else {"ctx": a.ctx, "picture_args": None}
+        prof = profiles.of("chat", pathlib.Path(model).parent.name)
+        describer = profiles.describer(prof)
+        if a.enrich and describer:
+            desc_folder = a.home / "models" / describer
+            desc_files = sorted(desc_folder.glob("*.gguf"))
+            desc_model = next(f for f in desc_files if "mmproj" not in f.name)
+            desc_mmproj = next((f for f in desc_files if "mmproj" in f.name), None)
+            with qa.Chat(a.server, desc_model, desc_mmproj, min(a.ctx, 16384), log=a.out / "describer.log") as desc_chat:
+                for d in a.domains:
+                    store = Store(a.db.format(domain=d.split(":")[0]))
+                    for doc, title in store.db.execute("SELECT id, title FROM docs WHERE status = 'done' AND enriched = 0").fetchall():
+                        t = time.time()
+                        enrich(store, emb, desc_chat, doc, pack=pack)
+                        print(f"enriched {title[:50]:50} {time.time() - t:.1f} s", flush=True)
+        level = profiles.named(prof, a.level, a.ctx) if a.level else {"ctx": a.ctx, "picture_args": None}
         with qa.Chat(a.server, model, mmproj, level["ctx"], *filter(None, a.args.split(",")), think=a.think, pictures=level["picture_args"], *level.get("args", ()),
                      log=a.out / "chat.log") as chat:
-            for d in a.domains if a.enrich else []:
+            if a.warm:
+                orig_stream = chat.stream
+                chat.stream = lambda messages, max_tokens=1400, warm=a.warm, _s=orig_stream: _s(messages, max_tokens=max_tokens, warm=warm)
+            for d in (a.domains if a.enrich and not describer else []):
                 store = Store(a.db.format(domain=d.split(":")[0]))
                 for doc, title in store.db.execute("SELECT id, title FROM docs WHERE status = 'done' AND enriched = 0").fetchall():
                     t = time.time()
@@ -187,14 +207,14 @@ def main():
                     cites = {n: {"doc": names[c["doc"]], "title": titles[c["doc"]], **{k: c.get(k) for k in ("dated", "page", "quotes", "pictures")}} for n, c in done["citations"].items()}
                     texts = {n: store.db.execute("SELECT text FROM pages WHERE doc = ? AND page = ?", (c["doc"], c["page"])).fetchone()[0][:9000]
                              for n, c in done["citations"].items()}
-                    out.append({"id": q["id"], "query": q["query"], "before": q["before"], "answer": done["text"], "raw": raw, "unchecked": unchecked, "citations": cites,
+                    out.append({"id": q["id"], "query": q["query"], "before": q["before"], "answer": done["text"], "raw": raw, "unchecked": unchecked, "steps": done.get("steps"), "citations": cites,
                                 "cited_pages": texts, "unknown": done["unknown"], "tools": tools,
                                 "sources": [[names[d], titles[d], p, store.db.execute("SELECT text FROM pages WHERE doc = ? AND page = ?", (d, p)).fetchone()[0][:9000]]
                                             for d, p in done["seen"]],
                                 "top": [[names[h["doc"]], h["page"]] for h in hits[:8]], "pages_read": len(done["seen"]),
                                 "seconds": {"results": round(first_hit, 3), "first_word": round(first_word or total, 2), "total": round(total, 2)}})
                     print(f"{q['id']:22} {total:5.1f} s  {len(tools) - 1} tools  {q['query'][:60]!r} -> {re.sub(chr(10), ' ', done['text'])[:110]!r}", flush=True)
-                meta = {"chat": a.chat, "ctx": level["ctx"], "level": a.level, "set": a.set, "answers": out}
+                meta = {"chat": a.chat, "ctx": level["ctx"], "level": a.level, "warm": a.warm, "set": a.set, "answers": out}
                 if a.pack != "generic":
                     meta["pack"] = a.pack
                 (a.out / f"{domain}-{batch}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")

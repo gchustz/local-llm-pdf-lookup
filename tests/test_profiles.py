@@ -12,7 +12,7 @@ def test_every_model_with_a_profile_is_pinned_and_one_of_each_kind_is_the_defaul
     for kind in ("chat", "search", "ocr"):
         assert sum(bool(p.get("default")) for p in profiles.PROFILES[kind].values()) == 1
         for model, p in profiles.PROFILES[kind].items():
-            assert model in manifest and p["name"] and p["measured"]
+            assert model in manifest and p["name"] and p["measured"] and (kind != "chat" or p["plain"])
             assert profiles.files(manifest, model)[0].endswith(".gguf")
 
 
@@ -75,3 +75,29 @@ def test_the_levels_of_every_profile_go_from_heaviest_to_lightest_and_name_pinne
         assert needs == sorted(needs, reverse=True)
         for x in p.get("levels", []):
             assert x.get("model") is None or x["model"] in manifest
+
+
+def test_tiers_describers_mmproj_matching_and_best_fit():
+    manifest = json.loads((SRC / "models.json").read_text())
+    # Substring mmproj matching finds gemma-4-31B-it-mmproj.gguf and returns None for text-only writers
+    m31, p31 = profiles.files(manifest, "gemma-4-31b-qat")
+    assert m31.endswith(".gguf") and p31 and "mmproj" in p31
+    for m in ("gpt-oss-20b-mxfp4", "gpt-oss-120b-mxfp4"):
+        mf, pf = profiles.files(manifest, m)
+        assert mf.endswith(".gguf") and pf is None
+        prof = profiles.of("chat", m)
+        assert profiles.describer(prof) in profiles.PROFILES["chat"]
+        assert prof.get("reasoning_effort") == "low"
+    # fits() and best_fit() respect room_mib and recommended flag
+    assert profiles.fits(profiles.of("chat", "gpt-oss-20b-mxfp4"), 16000)
+    assert not profiles.fits(profiles.of("chat", "gpt-oss-20b-mxfp4"), 10000)
+    assert profiles.fits(profiles.of("chat", "gemma-4-31b-qat"), 24000)
+    assert not profiles.fits(profiles.of("chat", "gemma-4-31b-qat"), 16000)
+    assert profiles.fits(profiles.of("chat", "gpt-oss-120b-mxfp4"), 80000)
+    assert not profiles.fits(profiles.of("chat", "gpt-oss-120b-mxfp4"), 32000)
+    # best_fit picks highest recommended tier that fits (12B on <=16 GB, 31B on 24 GB+ / 32 GB+ Mac; unrecommended candidates stay unselected)
+    assert profiles.best_fit("chat", None) == "gemma-4-12b-qat"
+    assert profiles.best_fit("chat", 10000) == "gemma-4-12b-qat"
+    assert profiles.best_fit("chat", 16000) == "gemma-4-12b-qat"
+    assert profiles.best_fit("chat", 24000) == "gemma-4-31b-qat"
+    assert profiles.best_fit("chat", 96000) == "gemma-4-31b-qat"

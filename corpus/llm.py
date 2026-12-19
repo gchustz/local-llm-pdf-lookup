@@ -14,7 +14,7 @@ import time
 
 SYSTEM = ("You write original fictional documents that will be used to test a document search tool. "
           "Never copy or closely imitate a real published text. Return only the JSON asked for.")
-CLAUDE_STOP_AT = 88  # percent of the weekly quota
+CLAUDE_STOP_AT = 88  # optional: stop generating at this percent of the account quota
 _quota = {"at": 0.0, "used": 0}
 _lock = threading.Lock()
 _agy_slots = threading.Semaphore(2)
@@ -32,7 +32,7 @@ def claude_used():
             host = os.environ.get("PDFRAG_CLAUDE_QUOTA_HOST") or settings.get("quota_host")
             tool = os.environ.get("PDFRAG_CLAUDE_QUOTA_TOOL") or settings.get("quota_tool")
             if not host or not tool:
-                raise RuntimeError("Set PDFRAG_CLAUDE_QUOTA_HOST and PDFRAG_CLAUDE_QUOTA_TOOL to check the Claude quota")
+                raise RuntimeError("Set PDFRAG_CLAUDE_QUOTA_HOST and PDFRAG_CLAUDE_QUOTA_TOOL (or corpus/llm.local) to a command that reports the quota")
             out = subprocess.run([tool, "--dry-run", f"--host={host}"], capture_output=True, text=True, timeout=90).stdout
             m = re.search(rf"(?<!\S){re.escape(host)}\s+\S+\s+(\d+)%", out)
             if not m:
@@ -73,7 +73,7 @@ def _agy(model, prompt, schema, cwd, timeout):
     # Use a configured wrapper for the signed-in CLI and limit concurrent calls.
     shell = os.environ.get("PDFRAG_AGY_SSH")
     if not shell:
-        raise RuntimeError("set PDFRAG_AGY_SSH to the ssh wrapper for the machine where agy is signed in")
+        raise RuntimeError("set PDFRAG_AGY_SSH to a command that runs a shell where the agy CLI is signed in")
     script = ('PATH=$HOME/.local/bin:/opt/homebrew/bin:$PATH; d=$(mktemp -d) && cd "$d" && cat > in.txt && '
               "head -1 in.txt > schema.json && sed 1d in.txt > prompt.txt && "
               f"agy --model {shlex.quote(model)} --mode plan --sandbox --disable-slash-commands --output-format json "

@@ -20,7 +20,7 @@
    "facts": [],
    "items": [
     "Supplier: Fenwright Fixings Ltd, Units 11–12, Calder Park Trading Estate, Wakefield, WF2 7UA",
-    "Telephone & Email: 01924 555 814 | sales@fenwrightfixings.co.uk | accounts@fenwrightfixings.co.uk",
+    "Telephone & Email: 01632 960 814 | sales@fenwrightfixings.example | accounts@fenwrightfixings.example",
     "Trade Counter Hours: Monday–Friday 07:30–17:00, Saturday 08:00–12:00",
     "Registrations: VAT Reg. No. GB 418 7729 63 | Company Reg. No. 03941827 (England & Wales)",
     "Invoiced To: Hollin Ridge Joinery Ltd, Unit 4, Old Mill Yard, Hebden Road, Mytholmroyd, West Yorkshire, HX7 5DL",
@@ -391,7 +391,7 @@
    "facts": [],
    "items": [],
    "rows": [],
-   "text": "Fenwright Fixings Ltd — Registered Office: Units 11–12, Calder Park Trading Estate, Wakefield, WF2 7UA. Registered in England & Wales No. 03941827. Please email BACS remittance advices to accounts@fenwrightfixings.co.uk quoting account code HRJ-041 to prevent misallocation.",
+   "text": "Fenwright Fixings Ltd — Registered Office: Units 11–12, Calder Park Trading Estate, Wakefield, WF2 7UA. Registered in England & Wales No. 03941827. Please email BACS remittance advices to accounts@fenwrightfixings.example quoting account code HRJ-041 to prevent misallocation.",
    "title": "",
    "type": "footnote"
   },
@@ -430,7 +430,7 @@
    "facts": [],
    "items": [
     "Supplier: Tallis Glue & Finishes Ltd, Sovereign Works, Station Lane, Mirfield, West Yorkshire, WF14 8NL",
-    "Contacts: Tel. 01924 555 309 | Orders: orders@tallisfinishes.co.uk | Technical Desk: lab@tallisfinishes.co.uk",
+    "Contacts: Tel. 01632 960 309 | Orders: orders@tallisfinishes.example | Technical Desk: lab@tallisfinishes.example",
     "Registrations: VAT Reg. No. GB 291 6048 15 | Company Reg. No. 01384519",
     "Customer Account: 4082-HRJ — Hollin Ridge Joinery Ltd, Unit 4, Old Mill Yard, Mytholmroyd, HX7 5DL",
     "Invoice Date / Due Date: 12 April 2024 / 10 May 2024 (Strictly 28 days net)",
@@ -552,7 +552,7 @@
    "facts": [],
    "items": [],
    "rows": [],
-   "text": "Store all PVA and catalysed coatings frost-free between 5°C and 25°C, away from direct heat sources, and rotate stock strictly in batch-number order. Recommended unopened shelf life is six months from manufacture for D4 PVA and acid-catalyst hardeners. Current Safety Data Sheets (Rev. 2024-01) have been emailed to your spray-shop contact and are available on request from lab@tallisfinishes.co.uk. Empty, bung-sealed 25 L steel solvent drums may be returned for reconditioning on our next Mirfield van call.",
+   "text": "Store all PVA and catalysed coatings frost-free between 5°C and 25°C, away from direct heat sources, and rotate stock strictly in batch-number order. Recommended unopened shelf life is six months from manufacture for D4 PVA and acid-catalyst hardeners. Current Safety Data Sheets (Rev. 2024-01) have been emailed to your spray-shop contact and are available on request from lab@tallisfinishes.example. Empty, bung-sealed 25 L steel solvent drums may be returned for reconditioning on our next Mirfield van call.",
    "title": "Storage, COSHH & Container Return Notice",
    "type": "aside"
   },

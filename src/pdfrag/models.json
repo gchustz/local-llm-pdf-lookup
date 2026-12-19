@@ -137,5 +137,49 @@
     "sha256": "91f086971e56d7a7d8d39e271873fccdb49541bd259d6e02c401a4f1cb7a219e"
    }
   ]
+ },
+ "gemma-4-31b-qat": {
+  "role": "chat",
+  "repo": "google/gemma-4-31B-it-qat-q4_0-gguf",
+  "revision": "59dde24573e7e61570dba08b18a2e1fe246955ed",
+  "license": "apache-2.0",
+  "files": [
+   {
+    "name": "gemma-4-31B_q4_0-it.gguf",
+    "size": 17651001568,
+    "sha256": "179cfb99212709597eae5929112cfca677e1bbf566178b479ae1da0c4772874b"
+   },
+   {
+    "name": "gemma-4-31B-it-mmproj.gguf",
+    "size": 1200726368,
+    "sha256": "6bd60bdb958548b4093196d38744b0f2290c12503a3fddd7486bffa9c5eb07a4"
+   }
+  ]
+ },
+ "gpt-oss-20b-mxfp4": {
+  "role": "chat",
+  "repo": "ggml-org/gpt-oss-20b-GGUF",
+  "revision": "41e8a94d15d62070b36cf4553a0250717ecf46b8",
+  "license": "apache-2.0",
+  "files": [
+   {
+    "name": "gpt-oss-20b-MXFP4.gguf",
+    "size": 12109566624,
+    "sha256": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901"
+   }
+  ]
+ },
+ "gpt-oss-120b-mxfp4": {
+  "role": "chat",
+  "repo": "ggml-org/gpt-oss-120b-GGUF",
+  "revision": "f59990363fbbb67f01bce03e5e7bf0929e3e320b",
+  "license": "apache-2.0",
+  "files": [
+   {
+    "name": "gpt-oss-120b-MXFP4.gguf",
+    "size": 63387346208,
+    "sha256": "582bd40f6886200101f4c4ed9f25f3fe80cc14c86e9e2b37746cd8904a0c622d"
+   }
+  ]
  }
 }

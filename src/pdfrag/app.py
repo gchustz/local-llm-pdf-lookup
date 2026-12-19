@@ -12,7 +12,6 @@ import queue
 import re
 import shutil
 import sqlite3
-import statistics
 import subprocess
 import sys
 import threading
@@ -25,10 +24,10 @@ from . import answer as qa
 from . import document, fetch, gpu, guard, packs, places, plain, profiles
 from .editions import outdated
 from .engine import Finder, Ocr, OcrInterrupted, card_memory, free_memory, mac_available, memory_users
-from .enrich import enrich, ocr_pictures, ocr_scans
+from .enrich import enrich, ocr_pictures, ocr_scans, realign
 from .ingest import ingest
 from .reader import ReaderError, Readers
-from .search import search
+from .search import follows, meant, search
 from .store import Store
 
 CHAT = profiles.default("chat")      # the defaults; the settings may name another model that has a profile
@@ -134,15 +133,15 @@ def pdfs(folder):
     return sorted(str(f) for f in pathlib.Path(folder).rglob("*") if f.suffix.lower() == ".pdf" and f.is_file() and not f.name.startswith("._"))
 
 
-def told(result):
-    """What became of a file, in plain words. result: {page status: number of pages}, or None."""
+def told(result, again=False):
+    """What became of a file, in plain words. result: {page status: number of pages}, or None; again: it was in the library and was read once more."""
     if result is None:
         return "already in the library"
     n = sum(result.values())
     if result == {"failed": 1}:
         return "could not be read. The library says why."
     extra = [f"{k} {w}" for s, w in (("ocr", "scanned"), ("image-only", "without text"), ("failed", "could not be read")) if (k := result.get(s))]
-    return f"{n} page{'s' * (n != 1)} added" + (f" ({', '.join(extra)})" if extra else "")
+    return f"{'the file was read again, ' * again}{n} page{'s' * (n != 1)}{'' if again else ' added'}" + (f" ({', '.join(extra)})" if extra else "")
 
 
 class Stopping(Exception):
@@ -174,36 +173,100 @@ class App:
         self.worker = None
         self.readers = Readers()
         self.mode = None  # with a level that swaps: "pictures" while documents are described, "answers" otherwise; None for other levels
+        self.unaligned = set()  # scans whose file is out of reach: see _realign_one
+        self.away = False  # the language model has left the card to the one that reads scans, and comes back by itself
         self.asked = 0.0  # when the last question was asked or answered
         self.swap_failed = 0.0  # when the pictures turn last could not start
         self.moving = getattr(self, "moving", None)  # {what, done, total, to, error}: the library and models being moved to another folder
 
     # --- models
 
-    def needed(self):
-        return [self.model("search")] if self.setting("answers", "1") == "0" else [self.model("search"), self.model("ocr"), self.model("chat")]
+    def needed(self, chat=None):
+        """chat: as if this language model were chosen."""
+        if self.setting("answers", "1") == "0":
+            return [self.model("search")]
+        chat = chat or self.model("chat")
+        desc = profiles.describer(profiles.of("chat", chat))
+        return list(dict.fromkeys([self.model("search"), self.model("ocr"), *([desc] if desc else []), chat]))
 
-    def fetched(self):
+    def fetched(self, chat=None):
         """What the download step fetches: the models needed, and on a Mac with 16 GB or less also the smallest file of the chat model, since
         the computer's memory is the card's there and with other programs open only that one usually fits. It is not needed to start."""
         more = []
+        levels = profiles.of("chat", chat or self.model("chat")).get("levels", [])
+        smallest = [x["model"] for x in levels if x.get("model")][-1:]
         if sys.platform == "darwin" and self.setting("answers", "1") != "0" and psutil.virtual_memory().total <= 16 * 2**30:
-            more = [x["model"] for x in profiles.of("chat", self.model("chat")).get("levels", []) if x.get("model")][-1:]
-        return list(dict.fromkeys(self.needed() + more))
+            more = smallest
+        elif self.setting("answers", "1") != "0" and smallest:  # a card smaller than every level of the model's own file runs only a smaller one (Linux T1000, 8 GB:
+            card = self._card_mib()                               # the q3 file was never fetched and had to be placed by hand, 0.2.1 release check)
+            own = [x.get("need_mib") or 0 for x in levels if not x.get("model")]
+            if card is not None and own and card < min(own):
+                more = smallest
+        return list(dict.fromkeys(self.needed(chat) + more))
+
+    def _card_mib(self):
+        """MiB on the largest graphics card, asked once; None without a card or a server to ask."""
+        if not hasattr(self, "_card"):
+            self._card = card_memory(self.server) if getattr(self, "server", None) else None
+        return self._card
+
+    def _download_size(self, chat=None):
+        return sum(f["size"] for m in self.fetched(chat) for f in manifest()[m]["files"])
+
+    def _have_model(self, model_id, want=None):
+        want = want or manifest()
+        if model_id not in want:
+            return False
+        return all((self.models / model_id / f["name"]).exists() and (self.models / model_id / f["name"]).stat().st_size == f["size"]
+                   for f in want[model_id]["files"])
+
+    def _to_fetch(self, model, profile):
+        """Bytes that choosing this chat model would download."""
+        want = manifest()
+        return sum(f["size"] for m in {model, profiles.describer(profile) or model} if m in want and not self._have_model(m, want) for f in want[m]["files"])
+
+    def _installed_chat(self):
+        """A chat model whose files (and any describer's files) are complete on disk, preferring the highest recommended tier."""
+        want = manifest()
+        have = []
+        for m, p in profiles.PROFILES["chat"].items():
+            desc = profiles.describer(p)
+            if self._have_model(m, want) and (not desc or self._have_model(desc, want)):
+                have.append((bool(p.get("recommended", p.get("default"))), p.get("tier", 0), m))
+        return max(have)[2] if have else None
+
+    def _fit_room_mib(self):
+        """Total memory available for tier sizing (card MiB on Windows/Linux, or usable Mac RAM MiB), or None if unknown."""
+        if sys.platform == "darwin":
+            return psutil.virtual_memory().total / 2**20 - MAC_KEEP_MIB
+        if getattr(self, "card", None) is None and self.server and not getattr(self, "_card_probed", False):
+            self._card_probed = True
+            self.card = card_memory(self.server)
+        return getattr(self, "card", None)
 
     def model(self, kind):
-        """The model of that kind in use: the one that the settings name, if it has a profile, or the default."""
-        return profiles.chosen(kind, self.setting(f"{kind} model"))
+        """The model of that kind in use: an explicit setting wins; else for chat, any complete model already on disk stays in use so updates
+        never break a working setup or start a large download unasked; only when none is installed is the best fit for this machine chosen."""
+        picked = self.setting(f"{kind} model")
+        if picked and picked in profiles.PROFILES[kind]:
+            return picked
+        if kind == "chat":
+            return self._installed_chat() or profiles.best_fit("chat", self._fit_room_mib())
+        return profiles.default(kind)
 
     def sizes(self):
         """The context sizes that the chat model offers, for cards with so many GB."""
         return {str(v) for v in profiles.of("chat", self.model("chat"))["ctx"].values()}
 
-    def download(self, stop=False):
+    def download(self, stop=False, now=False):
         if self.fetching and self.fetching.thread.is_alive():
             if stop:
                 self.fetching.stopping.set()
+            elif now:  # not after the pause between two attempts
+                self.fetching.now.set()
         elif not stop:
+            if self.setting("answers", "1") != "0" and not self.setting("chat model"):
+                self.set("chat model", self.model("chat"))
             self.fetching = fetch.Download(self.models, manifest(), self.fetched())
 
     def missing(self):
@@ -246,6 +309,7 @@ class App:
                     self.note(str(e))
                     continue
                 self._swap_check()
+                self._realign_one()
                 self._enrich_one()
                 self._watch()
                 continue
@@ -261,7 +325,7 @@ class App:
                     self.set_read([i for (i,) in self.store.db.execute("SELECT id FROM docs WHERE path = ?", (path,))], False)
                 self._seen(path)
                 self._unqueue(path)
-                self.note(f"{pathlib.Path(path).name}: " + (told(result) if result is not None else self._same(path)), good="" if result else "same")
+                self.note(f"{pathlib.Path(path).name}: " + (told(result, path in self.again) if result is not None else self._same(path)), good="" if result else "same")
                 threading.Thread(target=self._warm, args=(path,), daemon=True).start()  # its pages are the next ones to be looked at
             except Stopping:
                 return
@@ -297,8 +361,18 @@ class App:
             return
         if not (name == "answers" and value in ("0", "1") or name == "ctx" and value in self.sizes() or name == "chat model" and value in profiles.PROFILES["chat"]):
             raise ValueError("no such setting")
-        if self.setting(name, {"answers": "1", "ctx": "16384", "chat model": CHAT}[name]) == value:
+        current = self.model("chat") if name == "chat model" else self.setting(name, {"answers": "1", "ctx": "16384"}[name])
+        if current == value and (name != "chat model" or self.setting("chat model")):
             return
+        going = False
+        if name == "chat model" and self.fetching:  # a download of the former choice: what has arrived stays, and the files of the new one come instead
+            going = self.fetching.thread.is_alive()
+            self.fetching.stopping.set()
+            self.fetching.now.set()
+            self.fetching.thread.join(15)
+            if self.fetching.thread.is_alive():
+                raise ValueError("The download is still stopping. Try again in a moment.")
+            self.fetching = None
         self.set(name, value)
         self.set("took", "[]")  # another model or another length: the times so far say nothing about it
         self.waiting += 1  # background work lets go of the model
@@ -309,6 +383,8 @@ class App:
                     old.close()
         finally:
             self.waiting -= 1
+        if going and self.missing():
+            self.download()
         self.try_again()
 
     def try_again(self):
@@ -320,6 +396,8 @@ class App:
         """One search that nobody asked for: it brings the index from the disk, so that the first question needn't wait for it (ux-5: 9 s in the large library)."""
         with contextlib.suppress(Exception):  # the app may be closing, or the library is busy: then the first question does it
             self.find("contents", k=1)
+        with contextlib.suppress(Exception):
+            self.readers.warm(self.home, self.stopping.is_set)
 
     def _start_search(self):
         try:
@@ -387,7 +465,18 @@ class App:
                 there = lambda x: (mac is None or "--no-mmproj-offload" not in x.get("picture_args", ())) and all(f.exists() for f in files_of(x.get("model", want[2])))  # a level that runs a smaller file needs it downloaded; on a Mac everything stays on Metal
                 level = profiles.level(profile, int(want[1]), room, there, strict=mac is not None)
                 if os.environ.get("PDFRAG_LEVEL"):  # for measuring one level by itself, whatever fits
-                    level = profiles.named(profile, os.environ["PDFRAG_LEVEL"], int(want[1]))
+                    name = os.environ["PDFRAG_LEVEL"]
+                    try:
+                        level = profiles.named(profile, name, int(want[1]))
+                    except KeyError:
+                        level = None
+                    missing = [f for f in files_of(level.get("model", want[2]))] if level else []
+                    missing = [f for f in missing if not f.exists()]
+                    if level is None or missing:  # the thread used to end on the error and answers never came, with no word (0.2.1 release check on Linux)
+                        why = (f"The level {name!r} chosen by PDFRAG_LEVEL needs {', '.join(f.name for f in missing)}, which is not downloaded." if level else
+                               f"There is no level {name!r} (PDFRAG_LEVEL) for this model; it has {', '.join(x['name'] for x in profile.get('levels') or [])}.")
+                        self._fail("answers", why, "Download that file into the models folder, or start without PDFRAG_LEVEL to let the app choose.")
+                        return
                 if level is None:  # nothing fits now; it starts by itself when other programs give memory back
                     least = min((x.get("need_mib") or 0 for x in profile.get("levels", []) if not profiles.swapping(x) and there(x)), default=0) + profile.get("spare_mib", 0)
                     need = (least + MAC_KEEP_MIB - getattr(self, "search_mib", 0)) * 2**20  # what macOS must count as available
@@ -395,21 +484,34 @@ class App:
                     self.stopping.wait(3)
                     continue
                 self.problem, self.level = "", level
-                files = files_of(level.get("model", want[2]))
-                need = sum(f.stat().st_size for f in files) + 1.5e9
-                swap, mmproj, ctx = profiles.swapping(level), next((f for f in files if "mmproj" in f.name), None), self.level["ctx"]
+                describer = profiles.describer(profile)
+                swap = profiles.swapping(level) or ({"describer": describer} if describer else None)
                 if not swap:
                     self.mode = None
                 elif self.mode is None:
                     self.mode = "pictures" if self._pictures_due() else "answers"
-                if swap and self.mode == "answers":
-                    mmproj = None  # answers send no pictures (plain.LOOK = 0)
-                elif swap:
-                    ctx = min(ctx, swap["ctx"])
+                if swap and self.mode == "pictures" and describer:
+                    desc_prof = profiles.of("chat", describer)
+                    desc_there = lambda x: (mac is None or "--no-mmproj-offload" not in x.get("picture_args", ())) and all(f.exists() for f in files_of(x.get("model", describer)))
+                    desc_level = profiles.level(desc_prof, int(want[1]), room, desc_there, strict=mac is not None)
+                    if desc_level is None:
+                        self.swap_failed, self.mode = time.time(), "answers"
+                        continue
+                    files = files_of(desc_level.get("model", describer))
+                    mmproj = next((f for f in files if "mmproj" in f.name), None)
+                    ctx, pic_args, extra_args = desc_level["ctx"], desc_level["picture_args"], desc_level.get("args", ())
+                else:
+                    files = files_of(level.get("model", want[2]))
+                    mmproj, ctx, pic_args, extra_args = next((f for f in files if "mmproj" in f.name), None), self.level["ctx"], self.level["picture_args"], self.level.get("args", ())
+                    if swap and self.mode == "answers":
+                        mmproj = None  # answers send no pictures (plain.LOOK = 0)
+                    elif swap:
+                        ctx = min(ctx, swap["ctx"])
+                need = sum(f.stat().st_size for f in files) + 1.5e9
                 mode, want = self.mode, wanted()
                 try:
                     chat = qa.Chat(self.server, files[0], mmproj, ctx,
-                                   think=self.setting("think", "0") == "1", pictures=self.level["picture_args"], *self.level.get("args", ()), log=self.home / "chat.log")
+                                   think=self.setting("think", "0") == "1", pictures=pic_args, *extra_args, log=self.home / "chat.log")
                 except Exception as e:
                     if mode == "pictures" and self.mode == mode:  # answers come first: without pictures it may fit
                         self.swap_failed, self.mode = time.time(), "answers"
@@ -426,7 +528,7 @@ class App:
                 if self.stopping.is_set() or wanted() != want:  # the settings, or the turn of a level that swaps, changed while it was loading
                     chat.close()
                     continue
-                self.chat = chat
+                self.chat, self.away = chat, False
                 if self.tries:
                     self.note("Written answers are available again.", good="answers")
                 self.tries = []
@@ -477,6 +579,8 @@ class App:
 
     def _progress(self, done, total, what):
         if self.stopping.is_set():
+            raise Stopping
+        if what == "aligning scans" and self.jobs.qsize():  # a file that the user adds goes first; this document comes again afterwards
             raise Stopping
         if what in ("reading", "indexing", "pictures") and self.adding is None:
             raise Cancelled
@@ -547,10 +651,12 @@ class App:
         fits_beside = not os.environ.get("PDFRAG_LEVEL") and (free is None or free >= need) and (mac is None or mac - MAC_KEEP_MIB * 2**20 >= need)
         swapped = False
         if not fits_beside:
+            if time.time() - self.asked < SWAP_IDLE:  # not in the middle of a conversation: the next question would wait for the model
+                return False
             with self.asking:
                 if self.waiting or self.stopping.is_set():
                     return False
-                old, self.chat = self.chat, None
+                old, self.chat, self.away = self.chat, None, self.chat is not None
                 if old:
                     old.close()
                     swapped = True
@@ -569,6 +675,43 @@ class App:
         finally:
             if swapped:
                 self.try_again()
+
+    def returning(self):
+        """The language model is off the card for a moment, to let a scan be read: a question waits for it."""
+        return self.away and self.chat is None and self.problem != "answers" and self.setting("answers", "1") != "0"
+
+    def _realign_one(self):
+        """Libraries read before 0.3 have the lines of their scans in the wrong places (a quarter stood on the right line). Once after the update, one document at
+        a time and only when nothing else waits, the places are worked out again from the stored text and the page's picture; no model is needed, and no text
+        changes. A document whose file is out of reach now is tried again at the next start."""
+        if self.waiting:
+            return
+        left = self.setting("realign")
+        if not left:  # a library from before, or a new one: then the list is empty for good
+            left = json.dumps([d for (d,) in self.store.db.execute("SELECT DISTINCT doc FROM pages JOIN docs ON docs.id = pages.doc WHERE pages.status = 'ocr' AND pages.note = 'read closely' AND docs.status = 'done' ORDER BY doc")])
+            self.set("realign", left)
+        left = json.loads(left)
+        row = None
+        for doc in [d for d in left if d not in self.unaligned]:
+            row = self.store.db.execute("SELECT title, path FROM docs WHERE id = ?", (doc,)).fetchone()
+            if row and not pathlib.Path(row[1]).exists():
+                self.unaligned.add(doc)
+                row = None
+                continue
+            break
+        else:
+            return
+        try:
+            if row:
+                self.working = {"file": row[0], "what": "aligning scans", "done": 0, "total": 0, "later": True}
+                realign(self.store, doc, self._progress)
+        except Stopping:  # the app is closing, or files wait: this document again later
+            self.working = {}
+            return
+        except Exception as e:  # its places stay as they were, marked as approximate
+            self.note(f"{row[0]}: the places of its lines could not be worked out again ({type(e).__name__}: {e})")
+        self.working = {}
+        self.set("realign", json.dumps([d for d in left if d != doc]))
 
     def _enrich_one(self):
         """Describe one more document when there is nothing else to do, books marked read first. A level that swaps describes only in its
@@ -654,9 +797,27 @@ class App:
             files = pdfs(p) if p.is_dir() else [str(p)] if p.is_file() else []
             with self.store.writing() as db:
                 db.executemany("DELETE FROM files WHERE path = ?", [(f,) for f in files])  # the user wants them back
+            if p.is_file() and files and self._known(p):
+                continue
             self._queue(files)
             n += len(files)
         return n
+
+    def _known(self, path):
+        """Says at once that a file is in the library already. In the queue it would wait until a picture has been described (ux-9: student, 12 s)."""
+        try:
+            if path.stat().st_size > 300e6:  # reading it whole takes a while: the queue does it
+                return False
+            with open(path, "rb") as f:
+                sha = hashlib.file_digest(f, "sha256").hexdigest()
+        except OSError:
+            return False
+        row = self.store.db.execute("SELECT path FROM docs WHERE sha256 = ? AND status = 'done'", (sha,)).fetchone()
+        if not row or not os.path.exists(row[0]):  # the file was moved: adding it again tells the library where it is
+            return False
+        self._seen(path)
+        self.note(f"{path.name}: {self._same(path)}", good="same")
+        return True
 
     def watch(self, folder):
         folders = set(json.loads(self.setting("folders", "[]"))) | {str(folder)}
@@ -707,7 +868,7 @@ class App:
             year = re.search(r"(?<!\d)(1[5-9]\d\d|20\d\d)(?!\d)", pathlib.Path(path).stem)  # undated: the year in the file's name, if it has one
             out.append({"id": i, "title": document.shown_title(title, path), "author": author, "date": dated or (year[1] if year else None), "pages": pages, "read": bool(read), "status": status, "note": note,
                         "newer": old.get(i), "kind": card.get("kind", ""), "about": card.get("about", ""), "file": pathlib.Path(path).name, "folder": str(pathlib.Path(path).parent),
-                        "described": enriched == 1, "again": self.again.get(path) if status == "working" else None, "page_status": dict((k, int(n)) for k, n in (x.split(":") for x in (counts or "").split(",") if x))})
+                        "described": enriched != 0, "again": self.again.get(path) if status == "working" else None, "page_status": dict((k, int(n)) for k, n in (x.split(":") for x in (counts or "").split(",") if x))})
         return out
 
     def state(self):
@@ -723,27 +884,35 @@ class App:
         unread = {p for (p,) in self.store.db.execute("SELECT path FROM queue WHERE unread = 1")}
         return {"docs": docs, "drive": self.home.drive, "storage": sys.platform in ("win32", "darwin"), "waiting": [{"file": p.name, "path": str(p), "read": str(p) not in unread, "again": self.again.get(str(p))} for p in jobs if (str(p.parent), p.name) not in have][:500], "disk": self.disk and {"free": self.disk, "need": ROOM},
                 "tries": self.tries[-9:], "queue": self.jobs.qsize(), "working": self.working, "problem": self.problem, "trouble": self.trouble if self.problem else {}, "missing": self.missing() if self.problem else [],
-                "ready": {"search": self.embedder is not None, "answers": self.chat is not None}, "mode": self.mode, "loading": self.loading.locked(), "search_only": self.setting("answers", "1") == "0", "log": list(self.log)[-8:], "platform": sys.platform,
+                "ready": {"search": self.embedder is not None, "answers": self.chat is not None or self.returning()}, "mode": self.mode, "loading": self.loading.locked(), "search_only": self.setting("answers", "1") == "0", "log": list(self.log)[-8:], "platform": sys.platform,
                 "folders": json.loads(self.setting("folders", "[]")), "models": str(self.models.resolve()), "home": str(self.home.resolve()), "moving": self.moving, "where": self.where(), "lost": LOST[-1] if LOST and self.home.resolve() == base_dir().resolve() else "",
-                "download": self.fetching and self.fetching.state(), "ctx": self.setting("ctx", "16384"), "pack": self.pack.name, "card": getattr(self, "card", None), "speed": statistics.median(took) if len(took := json.loads(self.setting("took", "[]"))) > 2 else None,
+                "download": self.fetching and self.fetching.state(), "ctx": self.setting("ctx", "16384"), "pack": self.pack.name, "card": getattr(self, "card", None), "speed": sorted(took)[int(0.8 * len(took))] if len(took := json.loads(self.setting("took", "[]"))) > 2 else None,
                 "chat_model": self.model("chat"), "lighter": self.chat is not None and getattr(self, "level", None) is not None
                 and self.level["name"] != (profiles.of("chat", self.model("chat")).get("levels") or [self.level])[0]["name"],
                 "smaller_file": self.chat is not None and bool((getattr(self, "level", None) or {}).get("model")),
-                "level": (getattr(self, "level", None) or {}).get("name") if self.chat is not None else None, "chat_models": {m: {"name": p["name"], "measured": p["measured"]} for m, p in profiles.PROFILES["chat"].items()},
-                "size": sum(f["size"] for m in self.fetched() for f in manifest()[m]["files"]) if self.problem == "models" else 0}
+                "level": (getattr(self, "level", None) or {}).get("name") if self.chat is not None else None,
+                "best_chat_model": profiles.best_fit("chat", self._fit_room_mib()),
+                "chat_models": {m: {"name": p["name"], "plain": p["plain"], "fetch": self._to_fetch(m, p), "all": self._download_size(m) if self.problem == "models" else 0, "card_gb": p.get("card_gb"), "mac_gb": p.get("mac_gb"),
+                                    "recommended": bool(p.get("recommended", p.get("default"))), "tier": p.get("tier", 0),
+                                    "describer": p.get("describer"), "fits": self._fit_room_mib() is None or profiles.fits(p, self._fit_room_mib())}
+                                for m, p in profiles.PROFILES["chat"].items()},
+                "size": self._download_size() if self.problem == "models" else 0}
 
     # --- questions
 
-    def find(self, q, read_only=True, k=12, pictures=False):
-        """words: the search model is being exchanged, so only the words were looked up, and the same search finds more in a moment."""
+    def find(self, q, read_only=True, k=12, pictures=False, before=""):
+        """before: the question asked before it in the same conversation. words: the search model is being exchanged, so only the words were looked up, and the same search finds more in a moment."""
         model = self.embedder if self.embedder.free(0.2) else None
-        hits = search(self.store, model, q, k=k, read_only=read_only, pictures=pictures)
+        guess = meant(self.store, q)
+        typed, q = q, re.sub(r"[^\W_]+", lambda m: guess.get(m[0], m[0]), q)
+        queries = follows(self.store, q, before) + [typed] * bool(guess)
+        hits = search(self.store, model, queries, k=k, read_only=read_only, pictures=pictures)
         elsewhere = []
         if read_only and self.store.db.execute("SELECT EXISTS(SELECT 1 FROM docs WHERE read = 0)").fetchone()[0]:
-            top = search(self.store, model, q, k=3, read_only=False)
+            top = search(self.store, model, queries, k=3, read_only=False)
             unread = {i for (i,) in self.store.db.execute("SELECT id FROM docs WHERE read = 0")}
             elsewhere = sorted({h["title"] for h in top if h["doc"] in unread})
-        return {"hits": hits, "unread": elsewhere, "words": model is None}
+        return {"hits": hits, "unread": elsewhere, "words": model is None, "meant": guess}
 
     def ask(self, q, history=(), read_only=True, again=False):
         """Questions go before describing: with a level that swaps, in its pictures turn the model is started again for answers first."""
@@ -751,11 +920,13 @@ class App:
         try:
             self.asked = time.time()
             end = time.time() + SWAP_WAIT
+            if self.returning():
+                yield {"returning": True}
             while True:  # a switch to pictures that began just before the question is undone too; it holds the model once it has the answers turn
                 if self.mode == "pictures":
                     self._switch("answers")
                 self.asking.acquire()
-                if self.mode is None or self.mode == "answers" and (self.chat is not None or self.problem == "answers") or time.time() > end or self.stopping.is_set():
+                if self.mode is None and not self.returning() or self.mode == "answers" and (self.chat is not None or self.problem == "answers") or time.time() > end or self.stopping.is_set():
                     break
                 self.asking.release()
                 self.stopping.wait(0.2)
@@ -765,7 +936,11 @@ class App:
                 if chat is None:
                     raise RuntimeError("the language model is not running")
                 try:
-                    yield from plain.answer(self.store, self.embedder, chat, q, history, read_only, pack=self.pack, crop=self.picture, again=again)
+                    for event in plain.answer(self.store, self.embedder, chat, q, history, read_only, pack=self.pack, crop=self.picture, again=again):
+                        for c in event["done"].get("closest", ()) if isinstance(event, dict) and isinstance(event.get("done"), dict) else ():  # a text box offered as a picture to look at was a strip of print (ux-6: collector)
+                            c["picture"] = c["box"] in self.figures(c["doc"], c["page"])
+                            c["shows"] = self.described(c["doc"], c["page"]) if c["picture"] else ""  # names the picture for someone who can't see it (ux-8: collector, cook)
+                        yield event
                     self.set("took", json.dumps([*json.loads(self.setting("took", "[]")), round(time.time() - began, 1)][-9:]))  # what Settings says about the speed here
                 except (OSError, http.client.HTTPException, ValueError):
                     if self._chat_stopped(chat):
@@ -781,31 +956,68 @@ class App:
                                     (doc, page)).fetchone()
         if row is None:
             raise KeyError("no such page")
+        if box and not (box[2] > box[0] and box[3] > box[1]):
+            box = None  # text read from a drawing has no place of its own: the whole page, not an error (ux-6: a broken picture in the collector's answer)
         if width and not box:
             most = min(3000, max(300, round(width * max(1, (row[2] or 792) / (row[1] or 612)))))
         return self.readers.use(row[0], lambda reader: reader.crop(page - 1, box or (0, 0, row[1] or 612, row[2] or 792), False, most)[0])
 
+    def described(self, doc, page):
+        """The app's own descriptions of the pictures on a page."""
+        return "\n".join(t for (t,) in self.store.db.execute("SELECT text FROM passages WHERE doc = ? AND page = ? AND kind = 'figure' AND text != '' ORDER BY id", (doc, page)))
+
+    def heading(self, docs):
+        """The first of these documents that has a heading worth asking about, as (its id, the heading), else None. It is for an example question on the
+        start screen: a narrow question about one part is answered well, one about a whole document much less so (g50k: 7.7 against 5.5 of 10)."""
+        dull = re.compile(r"^(?:what|how|which|why|when|where|who|if|from|of|in|your|something)\b|\b(?:discussion|interpretation|methods?|results|conclusions?|abstract|title|letter|fictional|contents|index|introduction|welcome|recitals|definitions|about|notes?|appendix|page|insert|january|february|march|april|may|june|july|august|september|october|november|december)\b", re.I)
+        for doc in docs:
+            for (section,) in self.store.db.execute("SELECT section FROM passages WHERE doc = ? AND kind = 'text' GROUP BY section HAVING count(*) > 1 ORDER BY sum(length(text)) DESC LIMIT 8", (doc,)):
+                path = section.split(" > ")
+                name = re.sub(r"^(?:(?:section|article|chapter|part|rule)\s+)?(?:\d+(?:\.\d+)*|[ivx]+)\b[.:)]?\s*[–—-]?\s*", "", path[-1].strip(), flags=re.I)
+                if len(path) > 1 and 8 <= len(name) <= 45 and not re.search(r"\d|[?!:“”\"]", name) and not dull.search(name):
+                    return doc, name.capitalize() if name.isupper() else name
+        return None
+
+    def figures(self, doc, page):
+        """Where the pictures of a page stand, as far as that is known."""
+        rows = self.store.db.execute("SELECT box FROM passages WHERE doc = ? AND page = ? AND kind IN ('figure', 'picture')", (doc, page))
+        return [b for b in (json.loads(b) for (b,) in rows) if b and b[2] > b[0] and b[3] > b[1]]
+
     def place(self, doc, page, parts, keys=()):
-        """Where these parts of a page stand: {"width", "height", "boxes", "strong"}, a few boxes to draw; strong: the lines among them that hold
-        the claim's amounts, dates or codes (keys), to be marked more strongly and scrolled to."""
+        """Where these parts of a page stand: {"width", "height", "boxes", "strong", "about", "unsure", "heads", "figures"}, a few boxes to draw; strong: the
+        lines among them that hold the claim's amounts, dates or codes (keys), to be marked more strongly and scrolled to; about: areas instead of
+        lines, for a scan whose lines have estimated places (ux-6, historian: the wage row above the cited one was marked as if it were exact);
+        near: the most lines that one of them may stand off; unsure: the page is such a scan; heads: the column names of marked table rows, to be kept in view; figures: where its pictures stand. A page with its own text layer is always exact."""
         db = self.store.db
-        row = db.execute("SELECT d.path, p.width, p.height, l.runs FROM docs d JOIN pages p ON p.doc = d.id LEFT JOIN lines l ON l.doc = p.doc AND l.page = p.page"
+        row = db.execute("SELECT d.path, p.width, p.height, l.runs, p.text, p.note FROM docs d JOIN pages p ON p.doc = d.id LEFT JOIN lines l ON l.doc = p.doc AND l.page = p.page"
                          " WHERE d.id = ? AND p.page = ?", (doc, page)).fetchone()
         if row is None:
             raise KeyError("no such page")
-        out, strong = [], []
-        if parts and row[3]:  # a scan: its lines were kept, since finding them again takes seconds
-            runs = [(r[:4], r[4]) for r in json.loads(row[3])]
+        out, strong, about = [], [], []
+        stored = json.loads(row[3]) if row[3] else []
+        off = {tuple(r[:4]): m for r in stored if (m := places.margin(r))}  # the lines whose place is not exact, and by how many lines
+        if row[5] != "read closely":  # each line still has the box that was measured when it was read
+            off = {}
+        if parts and stored:  # a scan: its lines were kept, since finding them again takes seconds
+            runs = [(r[:4], r[4]) for r in stored]
         elif parts:
             try:
                 runs = self.readers.use(row[0], lambda reader: reader.runs(page - 1))
             except ReaderError:
                 runs = []
+        heads, near = [], 0
         for part in parts:
             found = places.find(part, runs)
-            out += places.merged(found, row=part.lstrip().startswith("|"))
-            strong += places.merged(places.holding(runs, found, keys), row=True)
-        return {"width": row[1], "height": row[2], "boxes": out, "strong": strong}
+            if found and all(off.get(tuple(b), 0) <= 1 for b in found) and (head := places.head_of(part, row[4] or "")):
+                heads += [b for b in places.merged(places.find(head, runs), row=True) if b[1] < min(f[1] for f in found)]
+            firm = [b for b in found if tuple(b) not in off]
+            out += places.merged(firm, row=part.lstrip().startswith("|"))
+            strong += places.merged(places.holding(runs, firm, keys), row=True)
+            for lines in sorted({off[tuple(b)] for b in found if tuple(b) in off}):
+                near = max(near, lines)
+                if lines <= 3:  # an area in the wrong place says less than none
+                    about += [places.around(b, runs, row[2], lines) for b in places.merged([b for b in found if off.get(tuple(b)) == lines], row=True)]
+        return {"width": row[1], "height": row[2], "boxes": out, "strong": strong, "about": about, "near": near, "unsure": bool(off), "heads": heads, "figures": self.figures(doc, page)}
 
     def cover(self, doc):
         """A small JPEG of the first page, kept on disk."""
@@ -832,15 +1044,26 @@ class App:
         elif sys.platform == "darwin":
             subprocess.run(["open", "x-apple.systempreferences:com.apple.settings.Storage"], check=True, timeout=20)
 
+    def open_folder(self, which):
+        """Show one of the app's own two folders in the computer's file manager."""
+        path = {"home": self.home, "models": self.models}[which].resolve()
+        if not path.is_dir():
+            raise ValueError("This folder is not there yet. It is made when the models are downloaded." if which == "models" else f"The folder is no longer at {path}")
+        self._show(path)
+
+    @staticmethod
+    def _show(path):
+        if sys.platform == "win32":
+            os.startfile(path)
+        else:
+            subprocess.Popen(["open" if sys.platform == "darwin" else "xdg-open", path])
+
     def open_file(self, doc):
         """Show the PDF in the program that the computer uses for PDFs."""
         path = self.store.db.execute("SELECT path FROM docs WHERE id = ?", (doc,)).fetchone()[0]
         if not pathlib.Path(path).exists():
             raise ValueError("The file is no longer at " + path)
-        if sys.platform == "win32":
-            os.startfile(path)
-        else:
-            subprocess.Popen(["open" if sys.platform == "darwin" else "xdg-open", path])
+        self._show(path)
 
     def index_again(self, ids):
         for i in ids:
@@ -851,8 +1074,8 @@ class App:
                 self._queue([path], unread=not read)
 
     def problems(self, doc):
-        """Pages that were not read normally, with the reason."""
-        rows = self.store.db.execute("SELECT page, status, note FROM pages WHERE doc = ? AND (status IN ('failed', 'image-only') OR note != '') ORDER BY page", (doc,))
+        """Pages that were not read normally, with the reason; every scanned one (ux-6, bookkeeper: "Every page was read" under "1 scanned page")."""
+        rows = self.store.db.execute("SELECT page, status, note FROM pages WHERE doc = ? AND (status IN ('failed', 'image-only', 'ocr') OR note != '') ORDER BY page", (doc,))
         return [{"page": p, "status": s, "note": n} for p, s, n in rows]
 
     def remove(self, ids, forget=True):
@@ -874,8 +1097,9 @@ class App:
     def where(self):
         """Where the library and models are, and whether the user may move them."""
         env_models = bool(os.environ.get("PDFRAG_MODELS"))
-        why_not = "A portable copy keeps everything in its own folder." if portable() else "The models folder is set from outside the app (PDFRAG_MODELS)." if env_models else ""
-        return {"home": str(self.home.resolve()), "models": str(self.models.resolve()), "can_move": not why_not, "why_not": why_not,
+        why_not = "A portable copy keeps everything in its own folder." if portable() else "The folder for the models was chosen outside the app, when it was set up on this computer, so the data can't be moved from here." if env_models else ""
+        there = next(p for p in (self.models, *self.models.parents) if p.exists())  # the folder itself is made with the first download
+        return {"models_free": shutil.disk_usage(there).free, "home": str(self.home.resolve()), "models": str(self.models.resolve()), "can_move": not why_not, "why_not": why_not,
                 "free": shutil.disk_usage(self.home).free}
 
     def move_target(self, dest):

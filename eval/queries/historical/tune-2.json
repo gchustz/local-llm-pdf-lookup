@@ -1,0 +1,78 @@
+{
+ "queries": [
+  {
+   "query": "pieters pencil drawing of the mill floor, where does it say the fire began",
+   "before": [],
+   "type": "picture",
+   "hard": false,
+   "facts": [
+    "letters-floor-sketch"
+   ],
+   "answer": "The sketch marks the north-end dye house with 'here it started'.",
+   "id": "historical-held-1-15"
+  },
+  {
+   "query": "is the stone door sill benchmark on the same building as the mill labelled bldg b",
+   "before": [],
+   "type": "synthesis",
+   "hard": true,
+   "facts": [
+    "survey-benchmark",
+    "survey-map-mill-label"
+   ],
+   "answer": "The survey puts Bench Mark No. 1 on the stone door sill of the mill formerly called Mill No. 2. The label on the mill can't be read in this scan of the plat map, so the documents don't confirm that the mill is the building labelled Bldg. B; the right answer says that the label can't be read or isn't found.",
+   "id": "historical-held-1-21"
+  },
+  {
+   "query": "plat says north end burnt ruin not rebuilt but the photo shows a new tower?",
+   "before": [],
+   "type": "contradiction",
+   "hard": true,
+   "facts": [
+    "survey-map-ruin-hatch",
+    "letters-whitsun-photo"
+   ],
+   "answer": "The 1926 survey plat marks the north end as 'burnt ruin 1922, not rebuilt'. The Whitsun 1925 photograph in Greta's 7 June letter shows a new square brick tower at the near end, without identifying its compass direction. You must decide how to reconcile them.",
+   "id": "historical-held-1-25",
+   "proof": [
+    "The northern end of that building is covered by dense diagonal cross-hatching in a rectangular footprint, annotated in small italic lettering that says it was burnt and not rebuilt.",
+    "Corriwen Woolen Co. — Bldg. B (formerly Mill No. 2) | burnt ruin 1922, not rebuilt",
+    "A conspicuous new square brick tower rises from the near end of the long pitched roof, with two faces visible, straight pale mortar joints, paired high windows and a flat parapet.",
+    "Hendrik, me, Pieter & Jan before the mill, Whitsun 1925"
+   ]
+  },
+  {
+   "query": "whats in the council minutes overall, what kind of business",
+   "before": [],
+   "type": "overview",
+   "hard": false,
+   "facts": [
+    "minutes-lease-rent",
+    "minutes-flame-ordinance",
+    "minutes-survey-commission"
+   ],
+   "answer": "The 1921–1924 minutes record routine motions and votes, including the Mill No. 2 lease, the condemnation vote, the fire ordinance, the Tanner's Bottom petition and the engagement of a surveyor.",
+   "id": "historical-held-1-26"
+  },
+  {
+   "query": "which end of the building is that, and what does the plat show there",
+   "before": [
+    "pieters pencil drawing of the mill floor, where does it say the fire began"
+   ],
+   "type": "follow-up",
+   "hard": true,
+   "facts": [
+    "letters-floor-sketch",
+    "survey-map-ruin-hatch"
+   ],
+   "answer": "Pieter's drawing enclosed with Greta's 16 March 1922 letter marks the north-end dye house. The 1926 survey plat cross-hatches that end as 'burnt ruin 1922, not rebuilt'.",
+   "id": "historical-held-1-32",
+   "proof": [
+    "The dye house occupies the full breadth of the north end of the mill, with two large uneven circles for vats against its outer wall.",
+    "a long pencil arrow from just beneath them, its emphatic dark point well inside the dye house beside the left vat.",
+    "The origin of the disaster remains undetermined at press time",
+    "Corriwen Woolen Co. — Bldg. B (formerly Mill No. 2) | burnt ruin 1922, not rebuilt"
+   ]
+  }
+ ]
+}

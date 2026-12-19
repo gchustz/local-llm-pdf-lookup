@@ -22,14 +22,14 @@
 <main id="ask">
   <form id="form">
     <label for="q" class="sr">Question or search words</label>
-    <input id="q" type="search" autocomplete="off" autofocus placeholder="Ask your PDFs, or type a few words to search">
+    <input id="q" type="search" autocomplete="off" autofocus placeholder="Ask, or type words to find">
     <button type="submit" id="go">Get answer</button>
     <button type="button" id="stop" hidden>Stop</button>
   </form>
   <p id="soon" class="step" role="status" hidden></p>
   <div id="options">
-    <label id="read-filter" hidden><input type="checkbox" id="only-read" checked> <span>Skip the documents that I left out of answers</span></label>
-    <label id="show">List below: <select id="kind"><option value="">all pages</option><option value="1">pages with a matching picture</option></select></label>
+    <label id="read-filter" hidden><input type="checkbox" id="only-read" checked> <span>Leave out documents</span></label>
+    <span id="scope" title="Set in the library, under In answers" hidden><span id="scope-n"></span></span>
     <button type="button" id="save" class="link" hidden>Save this conversation…</button>
     <button type="button" id="fresh" class="link" hidden>New conversation</button>
   </div>
@@ -38,9 +38,11 @@
       <section id="setup" hidden aria-labelledby="setup-title">
         <h2 id="setup-title">One download before you start</h2>
         <p>This app reads and answers with language models that run on this computer. They are <strong id="setup-size"></strong> and are downloaded once, from huggingface.co. After that the app works without the internet, and your documents never leave this computer.</p>
+        <fieldset id="setup-model" hidden></fieldset>
+        <p id="setup-room" class="step"></p>
         <progress id="setup-bar" max="1" value="0" hidden></progress>
         <p id="setup-state" role="status"></p>
-        <button id="setup-go" class="main">Download</button> <button id="setup-stop" hidden>Pause</button>
+        <button id="setup-go" class="main">Download</button> <button id="setup-now" hidden>Try now</button> <button id="setup-stop" hidden>Pause</button>
         <p class="step">You can add documents already, in the Library. They can be searched soon after the download is done.</p>
       </section>
       <section id="welcome" hidden>
@@ -49,21 +51,25 @@
         <button id="welcome-files">Add PDFs…</button> <button id="welcome-folder">Add a folder…</button>
       </section>
       <p id="hint" class="step" hidden></p>
+      <p id="examples" class="step" hidden></p>
       <section id="answer" aria-label="Answer"><ol id="turns"></ol></section>
       <details id="past" hidden><summary id="past-title">Earlier in this conversation</summary><ol id="earlier"></ol></details>
+      <label id="show" hidden>Show <select id="kind" aria-label="Which matching pages to show"><option value="">All matching pages</option><option value="1">Only pages with a matching picture</option></select></label>
       <section id="results" aria-label="Matching pages"></section>
     </div>
+    <div id="split" role="separator" aria-orientation="vertical" aria-label="Width of the page view" aria-controls="viewer" tabindex="0" title="Drag to make the page wider or narrower"></div>
     <aside id="viewer" hidden aria-label="Page">
-      <div id="viewer-head"><h2 id="viewer-title"></h2><button id="close" aria-label="Close the page and go back to the answer">× Close</button></div>
+      <div id="viewer-head"><h2 id="viewer-title"></h2><span id="viewer-keys" class="step" aria-hidden="true">← → pages, ↑ ↓ scroll, + − zoom, Esc closes</span><button id="close" aria-label="Close the page and go back to the answer">× Close</button></div>
       <div id="viewer-bar">
         <span id="viewer-page" aria-live="off"></span>
         <span class="group" role="group" aria-label="Page"><button id="prev" aria-label="Previous page" title="Previous page (←)">‹</button><button id="next" aria-label="Next page" title="Next page (→)">›</button></span>
         <span class="group" role="group" aria-label="Zoom"><button id="smaller" aria-label="Zoom out" title="Zoom out">−</button><span id="zoom-level" aria-live="off">100%</span><button id="bigger" aria-label="Zoom in" title="Zoom in">+</button></span>
         <button id="fit-width" title="Show the whole width of the page">Fit width</button>
         <button id="next-mark" title="Go to the next marked passage on this page" hidden></button>
+        <span id="viewer-acts"><button id="open" class="link" title="Open the PDF in your usual PDF reader">Open the PDF</button><button id="copy-page" class="link" title="Copy the text of this page">Copy text</button></span>
       </div>
       <p id="viewer-aged" class="aged" hidden></p>
-      <p id="viewer-acts"><button id="open" class="link">Open the PDF</button> <button id="copy-page" class="link">Copy the text of this page</button> <span id="viewer-note" role="status"></span></p>
+      <p id="viewer-note" role="status"></p>
       <div id="sheet" tabindex="0" aria-label="Page image"><img id="page" alt=""><div id="marks"></div></div>
     </aside>
   </div>
@@ -91,10 +97,11 @@
     <input id="filter" type="search" placeholder="Title or folder" autocomplete="off">
     <label for="which">Show</label>
     <select id="which"><option value="">All</option><option value="read">Used in answers</option><option value="unread">Left out of answers</option><option value="trouble">With problems</option></select>
-    <span id="sorting" hidden><label for="order">Sort by</label> <select id="order"><option value="title 1">Title</option><option value="date -1">Newest first</option><option value="date 1">Oldest first</option><option value="kind 1">Kind</option><option value="pages -1">Most pages</option><option value="" hidden>As in the list</option></select></span>
+    <label id="all-covers" hidden><input type="checkbox" id="every"> Select all shown</label>
+    <span id="sorting" hidden><label for="order">Sort by</label> <select id="order"><option value="title 1">Title</option><option value="date -1">Newest first</option><option value="date 1">Oldest first</option><option value="kind 1">Kind</option><option value="pages -1">Most pages</option><option value="new" data-new hidden>Added now first</option><option value="" hidden>As in the list</option></select></span>
     <button id="mark-read">Use in answers</button>
     <button id="mark-unread" title="For books that you haven't read yet: nothing in them is given away then">Leave out of answers</button>
-    <button id="again" title="Read the PDF file again from the start, for example after it changed or when a page came out wrong">Read the PDF again</button>
+    <button id="again" title="Read the PDF file again from the start, for example after it changed or when a page came out wrong">Refresh from file</button>
     <button id="remove" title="Your PDF files stay where they are">Remove</button>
   </div>
   <p id="picked" role="status"></p>
@@ -106,41 +113,49 @@
   <p id="empty" hidden>No documents yet. Add a folder of PDFs to start. Everything stays on this computer.</p>
 </main>
 <main id="settings" hidden>
+  <nav id="parts" aria-label="Parts of this page"><span aria-hidden="true">On this page:</span>
+    <button data-to="answers-title">Answers</button><button data-to="pack-title">Library type</button><button data-to="privacy-title">Privacy</button><button data-to="storage-title">Where the data is</button><button data-to="help-title">Help</button>
+  </nav>
   <section>
-    <h2>Answers</h2>
+    <h2 id="answers-title" tabindex="-1">Answers</h2>
     <fieldset><legend>What the app does with a question</legend>
       <label><input type="radio" name="answers" value="1"> Find the pages and write an answer</label>
       <label><input type="radio" name="answers" value="0"> Only find the pages. Needs far less memory.</label>
     </fieldset>
+    <p id="set-state" role="status" class="step"></p>
+    <p id="set-light" class="step" hidden></p>
+    <p id="speed" class="step"></p>
+    <details id="set-more"><summary id="set-sum">Language model and memory</summary>
     <fieldset id="set-ctx"><legend>How much of your documents the model reads for one answer</legend>
       <label><input type="radio" name="ctx" value="8192"> Less: needs the least memory. For a graphics card with 8 GB.</label>
       <label><input type="radio" name="ctx" value="16384"> <span id="ctx-normal">Normal (recommended): for a graphics card with 10 GB or more.</span></label>
       <label><input type="radio" name="ctx" value="24576"> <span id="ctx-more">More: longer answers to wide questions. For a graphics card with 12 GB or more.</span></label>
     </fieldset>
     <fieldset id="set-model"><legend>Language model</legend></fieldset>
-    <p id="speed" class="step"></p>
-    <p id="set-state" role="status" class="step"></p>
+    <p id="set-level" class="step"></p>
+    </details>
   </section>
   <section>
-    <h2 id="pack-title">Library type</h2>
+    <h2 id="pack-title" tabindex="-1">Library type</h2>
     <fieldset aria-labelledby="pack-title">
       <label><input type="radio" name="pack" value="generic"> Any documents</label>
-      <label><input type="radio" name="pack" value="ttrpg"> TTRPG sourcebooks: also finds stat blocks, spells, magic items and random tables</label>
+      <label><input type="radio" name="pack" value="ttrpg"> Tabletop role-playing books (TTRPG): also finds stat blocks, spells, magic items and random tables</label>
     </fieldset>
-    <p class="step">Switch before you add books. Books that are in the library already must be read again: tick them in the library and press “Read the PDF again”.</p>
+    <p class="step" id="pack-help">Switch before you add books. Books that are in the library already must be read again: tick them in the library and press “Refresh from file”.</p>
     <p id="pack-state" role="status" class="step"></p>
   </section>
   <section>
-    <h2>Privacy</h2>
+    <h2 id="privacy-title" tabindex="-1">Privacy</h2>
     <p>Everything runs on this computer: reading, searching and answering. The app opens no connection to the internet except for the model download that you start yourself, and it collects nothing about you. It never changes your PDF files.</p>
     <p>Files that you drop on the window are copied into the app's data folder; files that you add with the buttons stay where they are and are only read. To remove every trace, remove the app and delete the folders under “Where the app keeps its data”<span id="apart-note"></span>.</p>
   </section>
   <section id="storage" aria-labelledby="storage-title">
-    <h2 id="storage-title">Where the app keeps its data</h2>
+    <h2 id="storage-title" tabindex="-1">Where the app keeps its data</h2>
     <dl class="where">
-      <dt>The library's index and settings</dt><dd><code id="set-home"></code> <span id="set-used" class="step"></span></dd>
-      <dt>The models</dt><dd><code id="set-models"></code> <span id="set-apart" class="step"></span></dd>
+      <dt>The library's index and settings</dt><dd><code id="set-home"></code> <span id="set-used" class="step"></span> <button class="link" data-folder="home" >Open the library's folder</button></dd>
+      <dt>The models</dt><dd><code id="set-models"></code> <span id="set-apart" class="step"></span> <button class="link" data-folder="models" >Open the models folder</button></dd>
     </dl>
+    <p id="folder-state" role="status" class="step"></p>
     <p class="step" id="move-why">The models take several gigabytes. You can keep them and the library on another drive, for example one with more room.</p>
     <p><button id="move">Move to another folder or drive…</button></p>
     <form id="move-form" hidden>
@@ -151,15 +166,15 @@
     <p id="move-state" role="status"></p>
   </section>
   <section>
-    <h2>Help</h2>
+    <h2 id="help-title" tabindex="-1">Help</h2>
     <dl>
-      <dt>Asking</dt><dd>Write a question or a few words. The answer comes first: a short summary in which every statement has a number like [1]. Click a number to see its page beside the answer, with the passage marked. The matching pages are listed below the answer.</dd>
-      <dt>Books that you haven't read yet</dt><dd>In the library, switch "In answers" to "Left out" for one book, or tick many and press "Leave out of answers". Answers then leave them out, so that nothing in them is given away. Switch it back when you have read the book. A box under the question lets you search everything after all.</dd>
+      <dt>Asking</dt><dd>Write a question or a few words. Unless you chose “Only find the pages”, the answer comes first: a short summary in which every statement has a number like [1]. Click a number to see its page beside the answer, with the passage marked. The matching pages are listed below the answer.</dd>
+      <dt>Books that you haven't read yet</dt><dd>In the library, switch off “In answers” for one book, or tick many and press “Leave out of answers”. Answers then leave them out, so that nothing in them is given away. Switch it back when you have read the book. To search everything after all, untick the box under the question.</dd>
       <dt>Scanned pages</dt><dd>They are read with text recognition. When the computer is idle, pages with tables and numbers are read a second time, more closely.</dd>
       <dt>Files that change or go</dt><dd>In a watched folder, new and changed files are added by themselves. A document that you remove from the library stays out until you add it again.</dd>
       <dt>A wrong answer</dt><dd>Open the cited page and check. The model can misread a page, above all a poor scan.</dd>
-      <dt>Keys</dt><dd><kbd>/</kbd> goes to the question box, <kbd>←</kbd> and <kbd>→</kbd> turn the page that is open, <kbd>Esc</kbd> stops an answer or closes the page.</dd>
-      <dt>Licences</dt><dd>This app is built from open software. <a href="notices.txt" target="_blank">Read the licences.</a></dd>
+      <dt>Keys</dt><dd><kbd>/</kbd> goes to the question box.<br><kbd>↓</kbd> in the question box goes to the first source of the answer, and from there to the matching pages.<br><kbd>←</kbd> and <kbd>→</kbd> turn the page that is open, <kbd>↑</kbd> and <kbd>↓</kbd> scroll it, <kbd>+</kbd> and <kbd>−</kbd> zoom.<br><kbd>Esc</kbd> stops an answer or closes the page.</dd>
+      <dt>Licences</dt><dd>This app is built from open software. <a class="link" href="notices.txt" target="_blank">Read the licences.</a></dd>
     </dl>
   </section>
 </main>

@@ -95,3 +95,17 @@ def test_time_spent_paused_does_not_count_against_the_start(monkeypatch):
     e = engine.Engine.__new__(engine.Engine)
     e.port, e.proc = 1, type("P", (), {"poll": lambda self: None})()
     e._wait("model", 180)  # 500 s went by, but all of it in one gap
+
+
+def test_the_log_before_a_restart_is_kept(tmp_path, monkeypatch):
+    """ux-7: two slow answers could not be explained, because a restart of the model had emptied its log."""
+    monkeypatch.setattr(engine.Engine, "_wait", lambda *a: None)
+    monkeypatch.setattr(engine.guard, "protect", lambda pid: None)
+    started = []
+    monkeypatch.setattr(engine.subprocess, "Popen", lambda cmd, stdout, **kw: started.append(stdout) or type("P", (), {"pid": 0})())
+    log = tmp_path / "chat.log"
+    for text in ("first", "second"):
+        engine.Engine("server", "model", log=log)
+        started[-1].write(text)
+        started[-1].close()
+    assert log.read_text() == "second" and (tmp_path / "chat.old.log").read_text() == "first"
