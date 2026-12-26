@@ -13,6 +13,7 @@ import threading
 import time
 
 PAGE_SECONDS = 90
+ALIGN_SECONDS = 600
 MEMORY = 3 * 2**30
 MAX_SIDE = 2600  # pixels of a page rendered for OCR
 
@@ -33,6 +34,9 @@ class Locked(ReaderError):
     """The file needs a password."""
 
 
+KEYS = {}
+
+
 class Reader:
     def __init__(self, path, password=None, memory=MEMORY):
         self.path, self.password, self.memory = str(path), password, memory
@@ -44,10 +48,13 @@ class Reader:
             raise ReaderError("the app is closing")
         ctx = mp.get_context("spawn")
         self.pipe, far = ctx.Pipe()
-        self.proc = ctx.Process(target=_serve, args=(far, self.path, self.password), daemon=True)
+        self.proc = ctx.Process(target=_serve, args=(far, self.path, self._keys()), daemon=True)
         self.proc.start()
         far.close()
         return self._wait(PAGE_SECONDS)
+
+    def _keys(self):
+        return [self.password] if self.password is not None else list(KEYS)
 
     def _wait(self, seconds):
         import psutil
@@ -88,7 +95,7 @@ class Reader:
     def open(self, path):
         """Go on with another file in the same process."""
         self.path, self.password = str(path), None
-        self.info = self._ask("open", self.path, None)
+        self.info = self._ask("open", self.path, self._keys())
 
     def page(self, i):
         """Returns (layout.Page, status, note)."""
@@ -114,6 +121,10 @@ class Reader:
     def scan_lines(self, i):
         """Pure-geometry line boxes and 1D shape signatures for one scanned page (no JPEG encoding, used by realign)."""
         return self._ask("scan_lines", i)
+
+    def align(self, text, boxes, sigs=None):
+        """layout.align_text_to_boxes with confidence, in the reader's process: a page can take ten seconds, and in the app's own process every search waited for it."""
+        return self._ask("align", text, boxes, sigs, seconds=ALIGN_SECONDS)
 
     def close(self):
         if self.proc is not None and self.proc.is_alive():
@@ -201,9 +212,9 @@ class Readers:
 
 # --- everything below runs in the separate process -------------------------------------------------------------------
 
-def _serve(pipe, path, password):
+def _serve(pipe, path, passwords):
     try:
-        worker = _Worker(path, password)
+        worker = _Worker(path, passwords)
         pipe.send((True, worker.info))
     except Exception as e:
         pipe.send((False, "locked" if "password" in str(e).lower() else f"{type(e).__name__}: {e}"[:300]))
@@ -252,7 +263,16 @@ def _smooth_speckled(image, dpi=200):
 
 
 class _Worker:
-    def __init__(self, path, password):
+    def __init__(self, path, passwords=()):
+        import pypdfium2 as pdfium
+        for password in (None, *(passwords or ())):
+            try:
+                return self._open(path, password)
+            except pdfium.PdfiumError as e:
+                locked = e
+        raise locked
+
+    def _open(self, path, password):
         import pypdfium2 as pdfium
         note = ""
         try:
@@ -272,7 +292,7 @@ class _Worker:
         meta = self.pdf.get_metadata_dict()
         whole = lambda t: (t or "").encode("utf-16", "surrogatepass").decode("utf-16", "replace").strip()  # half a character can't be stored
         self.info = {"pages": len(self.pdf), "title": whole(meta.get("Title")), "author": whole(meta.get("Author")),
-                     "created": meta.get("CreationDate") or "", "note": note}
+                     "created": meta.get("CreationDate") or "", "note": note, "password": password}
 
     def render(self, i, dpi=200, box=None):
         page = self.pdf[i]
@@ -469,6 +489,10 @@ class _Worker:
                             break
         return {"jpegs": jpegs, "col_parts": col_parts, "extra_bands": extra_bands, "noisy": noisy, "tilt": tilt, "gaps": gaps,
                 "has_table": has_table, "table_count": n_tables, "table_top": table_top, "line_boxes": line_boxes, "pw": pw, "ph": ph}
+
+    def align(self, text, boxes, sigs):
+        from . import layout
+        return layout.align_text_to_boxes(text, boxes, with_confidence=True, line_sigs=sigs)
 
     def scan_lines(self, i):
         """Fast pure-geometry line boxes and 1D shape signatures for realigning stored text on one scanned page."""

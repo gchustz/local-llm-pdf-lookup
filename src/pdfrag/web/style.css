@@ -19,7 +19,7 @@ nav button[aria-current], nav button[aria-current]:hover { border-color: var(--l
 .badge { display: inline-block; min-width: 22px; padding: 0 7px; border-radius: 11px; background: var(--line); font-size: 12.5px; font-weight: 600; text-align: center; }
 main { padding: 18px 20px 60px; max-width: 1500px; margin: 0 auto; }
 #form { display: flex; gap: 8px; }
-#form input { flex: 1; font-size: 17px; padding: 11px 14px; }
+#q-box { flex: 1; min-width: 0; position: relative; } #form input { box-sizing: border-box; width: 100%; font-size: 17px; padding: 11px 46px 11px 14px; } #q-key { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); color: var(--soft); cursor: text; } #q:focus ~ #q-key { visibility: hidden; }
 #q { text-overflow: ellipsis; } #q::-webkit-search-cancel-button { margin-left: 10px; }  /* the cross stood on the last letters (ux-9: tenant) */
 #q:not(:placeholder-shown)::-webkit-search-cancel-button { opacity: 1; pointer-events: auto; }  /* also while the field has no focus */
 #form button[type=submit] { background: var(--accent); border-color: var(--accent); color: var(--on); font-weight: 600; padding: 0 22px; }
@@ -45,7 +45,7 @@ main { padding: 18px 20px 60px; max-width: 1500px; margin: 0 auto; }
 .answer p { margin: 0 0 .7em; } #turns .answer > p:first-child { font-size: 16.5px; }  /* the answer weighs more than the question above it (ux-8) */
 .answer ul, .answer ol { margin: 0 0 .7em; padding-left: 1.4em; }
 .answer h3.also { font-size: 13px; font-weight: 600; color: var(--soft); margin: 1.1em 0 .35em; text-transform: none; }
-.answer h3.also + ul { font-size: 14px; }
+.answer h3.also + ul { font-size: 14px; list-style: disc; } .answer h3.also + ul ul { list-style: circle; margin: 0; }
 .answer table { border-collapse: collapse; margin: 0 0 .8em; display: block; overflow-x: auto; }
 .answer td, .answer th { border: 1px solid var(--line); padding: 4px 9px; text-align: left; vertical-align: top; }
 .cite { border: solid transparent; border-width: 1px 4px; background: none; background-clip: padding-box; color: var(--accent); padding: 2px 1px; margin: -3px -5px; min-width: 26px; font-size: .95em; border-radius: 4px; text-decoration: underline; text-underline-offset: 2px; } .cite + .cite { margin-left: -1px; } button.cite:focus-visible { outline: 2px solid transparent; background-color: var(--accent); color: var(--on); } button.cite:hover:not([aria-current]) { background-color: var(--bg); }  /* 24 px to press, without making the lines taller (ux-6) */
@@ -53,10 +53,10 @@ main { padding: 18px 20px 60px; max-width: 1500px; margin: 0 auto; }
 .step { color: var(--soft); font-size: 13.5px; margin: 0; }
 #past > h2 { font-size: 14px; margin: 22px 0 8px; color: var(--soft); } #hint, #examples { margin: 2px 2px 8px; font-size: 15px; max-width: 85ch; }
 :is(#turns, #earlier) h3 { font-size: 13.5px; margin: 14px 0 0; padding-top: 10px; border-top: 1px solid var(--line); color: var(--soft); font-weight: 600; }
-.sources { margin: 6px 0 0; padding: 0; list-style: none; font-size: 13.5px; display: grid; gap: 10px; }
-.sources .link { text-align: left; font-weight: 600; text-decoration: none; } .sources .link:hover { text-decoration: underline; } .sources .aged { display: block; margin: 0; }
+.sources { margin: 6px 0 0; padding: 0; list-style: none; font-size: 13.5px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.sources .link { text-align: left; font-weight: 600; text-decoration: none; } .sources .link:hover { text-decoration: underline; } .sources.checked { gap: 6px; } .sources.checked .link { font-weight: 400; color: var(--soft); text-decoration: underline; } .sources .aged { display: block; margin: 0; }
 .sources q { display: block; margin: 3px 0 0; padding-left: 10px; border-left: 3px solid var(--line); color: var(--soft); max-width: 100ch; overflow-wrap: anywhere; } .sources q::before { content: "“"; } .sources q::after { content: "”"; }
-.sources .cut { display: inline-block; width: fit-content; max-width: 100%; padding: 3px; margin: 6px 8px 0 0; background: #fff; vertical-align: top; } .sources .cut img { display: block; max-width: min(560px, 100%); max-height: 300px; }
+.sources .cut { display: inline-block; width: fit-content; max-width: 100%; padding: 3px; margin: 6px 8px 0 0; background: #fff; vertical-align: top; } .sources .cut img { display: block; max-width: min(420px, 100%); max-height: 200px; }
 .sources .cut img.waits { width: 220px; height: 120px; background: repeating-linear-gradient(var(--line) 0 3px, transparent 3px 11px) center / 62% 60% no-repeat var(--bg); animation: wait 1s ease-in-out infinite alternate; }  /* still coming in: it looks like it, not like a blank picture (ux-3: nurse, historian) */
 #setup, #welcome, #settings section { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 16px 20px; margin-bottom: 14px; max-width: 80ch; }
 #setup, #welcome { margin: 28px auto; padding: 24px 30px; font-size: 16px; }  /* the one thing to do stands in the middle of the window (mac-1: it used the left part only) */
@@ -71,6 +71,7 @@ fieldset label small.measured { display: block; text-indent: 0; color: var(--sof
 dt { font-weight: 600; } dd { margin: 0 0 10px; }
 kbd, code { font: 13px ui-monospace, Consolas, monospace; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; overflow-wrap: anywhere; }
 .acts { margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13.5px; }
+#turns .acts { gap: 6px 8px; align-items: center; } #turns .acts .link { color: var(--soft); text-decoration: none; border: 1px solid var(--line); border-radius: 6px; padding: 3px 9px; font-size: 13px; } #turns .acts .link:hover { color: var(--ink); border-color: var(--soft); } #turns .acts .step { margin: 0 0 0 6px; }
 #results h2 { font-size: 14px; margin: 4px 0 8px; color: var(--soft); } #results h2.loud { font-size: 17px; color: var(--ink); } .stale > :not(h2) { opacity: .4; } .main { background: var(--accent); border-color: var(--accent); color: var(--on); font-weight: 600; } #late .line { display: block; margin-top: 8px; } #late progress { width: 260px; height: 10px; margin-right: 8px; vertical-align: 1px; } progress[value="0"] { animation: wait 1.4s ease-in-out infinite alternate; } @keyframes wait { to { opacity: .35; } } #soon { margin: 8px 2px 0; } #results > p { margin: 0 0 10px; }
 .hit:hover { border-color: var(--line); background: color-mix(in srgb, var(--accent) 5%, var(--card)); } .hit.open { border-color: var(--accent); box-shadow: inset 4px 0 0 var(--accent); }  /* the page that is open, never the one under the pointer (ux-3: first run) */
 .hit { display: flex; gap: 14px; width: 100%; text-align: left; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px; margin-bottom: 8px; }
@@ -78,7 +79,7 @@ kbd, code { font: 13px ui-monospace, Consolas, monospace; background: var(--bg);
 .hit div { min-width: 0; } .hit p { max-width: 105ch; } .hit img.waits { background: repeating-linear-gradient(var(--line) 0 3px, transparent 3px 11px) center / 62% 76% no-repeat var(--bg); }  /* lines of text on a page */ .hit.pic img.waits { background: linear-gradient(var(--line) 0 0) center / 62% 48% no-repeat var(--bg); }  /* a picture on its way has no lines (ux-7) */
 @media (min-width: 1000px) { #ask:not(:has(#viewer:not([hidden]))) .hit img { width: 160px; } }  /* room for a wide picture, and every title in one line below the other (ux-9) */
 .hit strong { display: block; overflow-wrap: anywhere; }
-.hit small { color: var(--soft); display: block; overflow: hidden; text-overflow: ellipsis; }
+#results:empty, #answer:has(> #turns:empty), .step:empty:not([role]) { display: none; } .hit small.where { color: var(--ink); } .hit small { color: var(--soft); display: block; overflow: hidden; text-overflow: ellipsis; }
 .hit .only-head { color: var(--soft); font-style: italic; }
 .hit p { margin: 4px 0 0; font-size: 13.5px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; white-space: pre-line; }
 .hit .tag { display: inline-block; margin-right: 6px; padding: 0 6px; border: 1px solid var(--line); border-radius: 4px; font-size: 12px; } .hit .tag.used { border-color: var(--accent); color: var(--accent); }
@@ -86,14 +87,14 @@ kbd, code { font: 13px ui-monospace, Consolas, monospace; background: var(--bg);
 #results summary { font-size: 13.5px; margin: 16px 0 8px; color: var(--soft); font-weight: 600; cursor: pointer; width: fit-content; } #results details .hit { margin-bottom: 8px; }
 .hit img.waits { animation: wait 1s ease-in-out infinite alternate; } @media (prefers-reduced-motion: reduce) { .hit img.waits { animation: none; } }
 progress:not([value]) { appearance: none; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; } progress:not([value])::-webkit-progress-bar { background: repeating-linear-gradient(-45deg, var(--accent) 0 7px, var(--card) 7px 14px); opacity: .6; }  /* no share of anything: the whole bar looks the same */
-#library :is(td, tbody th) .link { display: block; margin-top: 2px; } #library td input:disabled { opacity: .4; }
+#library :is(td, tbody th) .link { display: block; margin-top: 2px; text-align: left; } #library td input:disabled { opacity: .4; }
 #go { min-width: 136px; } ::placeholder { color: var(--soft); opacity: 1; } #notice .x { border: 0; background: none; padding: 0 6px; font-size: 20px; line-height: 24px; color: var(--soft); }
-mark { background: var(--hit); color: inherit; border-radius: 2px; }
+mark { background: var(--hit); color: var(--ink); border-radius: 2px; }
 /* The page view is a pane of its own, pinned under the top bar: its header never scrolls away and opening it never moves the window (ux-3) */
 #viewer { flex: 0 0 60%; min-width: 0; position: sticky; top: calc(var(--head, 58px) + 10px); display: flex; flex-direction: column; max-height: var(--pane, calc(100vh - var(--head, 58px) - 20px)); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
 #viewer-head { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 6px; }
-#viewer-title { margin: 0; font-size: inherit; font-weight: 700; flex: 1; min-width: 0; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-#close { flex: none; font-weight: 600; white-space: nowrap; }
+#viewer-title { margin: 0; font-size: inherit; font-weight: 700; flex: 0 1 auto; min-width: 0; overflow-wrap: anywhere; white-space: nowrap; text-overflow: ellipsis; overflow: hidden; }
+#cols #close { margin-left: auto; } #close { flex: none; font-weight: 600; white-space: nowrap; }
 #viewer-bar { display: flex; gap: 6px 12px; align-items: center; margin-bottom: 6px; flex-wrap: wrap; }
 #viewer-bar .group { display: inline-flex; align-items: center; } #viewer-bar .group button { min-width: 34px; padding: 4px 10px; } #viewer-bar .group button:first-child { border-radius: 6px 0 0 6px; } #viewer-bar .group button:last-child { border-radius: 0 6px 6px 0; } #viewer-bar .group > :not(:first-child) { margin-left: -1px; }
 #zoom-level { min-width: 52px; text-align: center; font-size: 13px; color: var(--soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 5px 4px; font-variant-numeric: tabular-nums; }
@@ -116,15 +117,17 @@ mark { background: var(--hit); color: inherit; border-radius: 2px; }
 #path { flex: 1; min-width: 240px; }
 #library table { table-layout: fixed; width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); }
 #library th, #library td { text-align: left; line-height: 1.4; padding: 5px 10px; border-bottom: 1px solid var(--line); vertical-align: top; overflow-wrap: anywhere; }
-#library th:nth-child(1) { width: 40px; } #library th:nth-child(3) { width: 150px; } #library th:nth-child(4) { width: 112px; } #library th:nth-child(4) { width: 128px; } #library th:nth-child(5) { width: 74px; } #library th:nth-child(6) { width: 150px; } #library th:nth-child(7) { width: 250px; } .paused { color: #8a5a00; } #busy.paused { font-weight: 600; } @media (prefers-color-scheme: dark) { .paused { color: #f0b64a; } }
+#library th:nth-child(1) { width: 40px; } #library th:nth-child(3) { width: 150px; } #library th:nth-child(4) { width: 112px; } #library th:nth-child(4) { width: 128px; } #library th:nth-child(5) { width: 74px; } #library th:nth-child(6) { width: 150px; } #library th:nth-child(7) { width: 262px; } .paused { color: #8a5a00; } #busy.paused { font-weight: 600; } @media (prefers-color-scheme: dark) { .paused { color: #f0b64a; } }
 input[type=checkbox], input[type=radio] { width: 16px; height: 16px; margin: 0 4px 0 0; vertical-align: -2.5px; accent-color: var(--accent); } #library td > input[type=checkbox] { vertical-align: -3.5px; }
 #library thead th { white-space: nowrap; overflow-wrap: normal; font-size: 13px; color: var(--soft); } #docs th { font-weight: normal; }
 #library :is(td, tbody th) small { color: var(--soft); display: block; } #docs td:last-child, #covers .none { white-space: pre-line; }
 #library thead th button { border: 0; background: none; padding: 0; font-weight: 600; color: var(--soft); }
-#library thead th[aria-sort=ascending] button::after { content: " ↑"; } #library thead th[aria-sort=descending] button::after { content: " ↓"; }
-#viewer-acts { margin-left: auto; display: inline-flex; gap: 14px; font-size: 13.5px; white-space: nowrap; } #viewer-note { margin: 0 0 6px; font-size: 13.5px; color: var(--soft); } #viewer-note:empty { display: none; }
-#show { float: right; color: var(--soft); font-size: 13.5px; } #show select { padding: 2px 6px; font-size: 13.5px; }  /* beside the heading of the list that it filters (ux-6: big library, first run) */
+#library thead th[aria-sort=ascending] button::after { content: " ↑" / ""; } #library thead th[aria-sort=descending] button::after { content: " ↓" / ""; }
+#viewer-acts { margin-left: auto; display: inline-flex; gap: 14px; font-size: 13.5px; white-space: nowrap; } #viewer-note { margin: 0 0 6px; font-size: 13.5px; color: var(--soft); } #viewer-note:empty { display: none; } #viewer-note details { display: inline-block; vertical-align: top; margin-left: 8px; } #viewer-note details[open] { display: block; margin: 2px 0 0; } #viewer-note summary { cursor: pointer; color: var(--accent); } #viewer-note details p { margin: 4px 0 0; max-height: 8em; overflow: auto; white-space: pre-line; color: var(--ink); }
+#show { scroll-margin-top: calc(var(--head, 60px) + 8px); float: right; color: var(--soft); font-size: 13.5px; } #show select { padding: 2px 6px; font-size: 13.5px; }  /* beside the heading of the list that it filters (ux-6: big library, first run) */
 #ask:has(#viewer:not([hidden])) #show { display: none; }  /* beside an open page the count had three lines (ux-9: nurse, game master) */
+.to-get { margin: 10px 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; } .to-get :is(span, small, button) { display: block; } .to-get small { color: var(--soft); font-size: 12.5px; } .to-get button { margin-top: 8px; } #unlock-more { display: flex; gap: 8px; align-items: center; margin: 10px 0; } #unlock-more[hidden] { display: none; } #unlock #unlock-more { font-weight: 400; } #unlock #unlock-more:not([hidden]) { display: flex; } #unlock #unlock-others, #unlock #unlock-show { width: auto; margin: 0; } #unlock .tick-row { display: flex; gap: 8px; align-items: center; margin: 10px 0 0; font-weight: 400; } .step.old { margin-top: 10px; }
+#unseen { flex-basis: 100%; order: 1; } #turns .follow { margin: 8px 0 0; } #unseen[hidden] { display: none; }
 #read-filter { display: flex; gap: 8px; align-items: center; } #read-filter input { margin: 0; } #read-filter[hidden] { display: none; }
 #look { margin-left: auto; display: flex; }
 #look button:first-child { border-radius: 6px 0 0 6px; } #look button:last-child { border-radius: 0 6px 6px 0; border-left: 0; }
@@ -146,15 +149,17 @@ input[type=checkbox], input[type=radio] { width: 16px; height: 16px; margin: 0 4
 .bad { color: #b3261e; }
 @media (prefers-color-scheme: dark) { .bad, #covers small.bad { color: #ff9c92; } }
 #folders { color: var(--soft); font-size: 13.5px; list-style: none; margin: 0 0 12px; padding: 0; } #folders:empty { display: none; }
-#drop { position: fixed; inset: 0; display: grid; place-items: center; background: rgba(20, 85, 123, .88); color: #fff; font-size: 24px; z-index: 5; }
-@media (max-width: 900px) { #cols { flex-direction: column; } #viewer { position: static; flex: none; width: 100%; } #viewer-bar { position: sticky; top: var(--head, 57px); z-index: 1; background: var(--card); padding: 8px 0; } #cols:has(#viewer:not([hidden])) #left { display: none; } #library th:nth-child(3), #library td:nth-child(3) { display: none; } }
+#drop { position: fixed; inset: 0; display: grid; place-items: center; background: rgba(20, 85, 123, .97); color: #fff; font-size: 24px; z-index: 5; }
+@media (max-width: 1150px) { #library th:nth-child(7) { width: 190px; } #library th:nth-child(3) { width: 130px; } }
+@media (max-width: 600px) { #library :is(th, td):is(:nth-child(4), :nth-child(5)) { display: none; } #library th:nth-child(6) { width: 92px; } #library th:nth-child(7) { width: 96px; } #library :is(th, td) { padding: 5px 6px; } }
+@media (max-width: 900px) { #cols { flex-direction: column; } #left { width: 100%; } #viewer { position: static; flex: none; width: 100%; } #viewer-bar { position: sticky; top: var(--head, 57px); z-index: 1; background: var(--card); padding: 8px 0; } #cols:has(#viewer:not([hidden])) #left { display: none; } #library th:nth-child(3), #library td:nth-child(3) { display: none; } }
 .use { font: inherit; font-size: 13px; border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; background: var(--bg); color: var(--soft); cursor: pointer; }
 .use.on { background: none; color: var(--soft); } .use::before { content: ""; display: inline-block; width: 26px; height: 14px; margin-right: 7px; vertical-align: -2px; border-radius: 7px; background: radial-gradient(circle at 7px 7px, var(--card) 0 4.5px, transparent 5px) var(--soft); } .use.on::before { background: radial-gradient(circle at 19px 7px, var(--card) 0 4.5px, transparent 5px) var(--accent); }  /* it looks like the switch that it is (ux-7, ux-8: taken for a label by all three) */ .use:not(.on) { color: var(--ink); font-weight: 600; } .use:hover { border-color: var(--accent); color: var(--accent); }  /* the usual state is quiet, the exception stands out (ux-6: big library) */  /* a state, not a call to action: not the colour of "Get answer" (ux-4: student, bookkeeper) */
 .use { white-space: nowrap; }
-.use.soon { border-style: dotted; font-weight: 400; background: none; }
+.use.soon { font-weight: 400; white-space: normal; color: var(--ink); max-width: 100%; box-sizing: border-box; }
 #docs tr.out .use, #covers li.out .use { border-style: dashed; }  /* left out: said by the switch, the row stays as readable as the others (ux-3: student) */
 #library > #viewer { position: static; max-width: 1000px; } #library:has(> #viewer:not([hidden])) > :not(#viewer) { display: none; }
-.aged-tag { font-weight: 600; color: #8a5a00; } @media (prefers-color-scheme: dark) { .aged-tag { color: #f0b64a; } }
+.aged-tag { color: var(--soft); font-style: italic; } .hit small.aged, .sources small.aged[title] { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--warn); font-weight: 600; }
 .use { min-height: 26px; }
 #docs td.none { color: var(--soft); font-size: 13px; }
 #past summary { cursor: pointer; font-weight: 600; color: var(--soft); margin: 8px 0; }
@@ -174,15 +179,14 @@ fieldset:disabled { opacity: .72; }
 .sources .cut img.waits { background: var(--bg); }  /* a picture on its way: no lines of text that pass for a blank chart (ux-4: learner) */
 .sources .cut:has(img.waits)::after { content: "Loading the picture…"; position: absolute; inset: 0; display: grid; place-items: center; font-size: 13px; color: var(--soft); }
 body.empty #form, body.empty #options { display: none; }
-#welcome button { background: var(--accent); border-color: var(--accent); color: var(--on); font-weight: 600; }
 .sources.look { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); max-width: 820px; padding-left: 0; } .look-at { width: 100%; height: 100%; display: flex; flex-direction: column; gap: 6px; padding: 8px; text-align: left; font-size: 13px; }
 .look-at small { color: var(--soft); font-size: 12.5px; line-height: 1.4; } .look-at[aria-current] { outline: 2px solid var(--accent); }
 .look-at img { width: 100%; height: 130px; object-fit: contain; background: #fff; }
 .step[data-usual]:not(:empty)::after { content: " " attr(data-usual); }
 #library thead th[data-sort]:not([aria-sort]) button:is(:hover, :focus-visible)::after { content: " ↕"; }
 #stop { min-width: 136px; } #setup .step { margin-top: 16px; }
-.cite[aria-current] { background-color: var(--accent); color: var(--on); border-radius: 3px; text-decoration: none; }
-#setup:is(.failed, .waiting) progress { filter: grayscale(1); opacity: .6; } #setup:is(.failed, .waiting) #setup-state { border-left: 4px solid #c77700; padding-left: 10px; } #setup.failed #setup-state { font-weight: 600; }
+.cite[aria-current]:not(:focus-visible) { background-color: color-mix(in srgb, var(--accent) 20%, var(--card)); } .cite[aria-current] { border-radius: 3px; text-decoration: none; }
+#setup:is(.failed, .waiting, .halted) progress { filter: grayscale(1); opacity: .6; } #setup:is(.failed, .waiting) #setup-state { border-left: 4px solid #c77700; padding-left: 10px; } #setup.failed #setup-state { font-weight: 600; }
 #filter::-webkit-search-cancel-button { opacity: 1; pointer-events: auto; }
 /* A page beside the answer: the window itself no longer scrolls. The page has the whole height on the right, the question and the answer scroll by themselves on the left (ux-8: two scrollbars
    side by side, a cut answer and a small page, in 11 tasks) */
@@ -201,23 +205,38 @@ body:has(main:not([hidden]) #viewer:not([hidden])) > :is(header, #notice) { flex
   #cols:has(#viewer:not([hidden])) > #left { grid-column: 1; grid-row: 4; overflow-y: auto; margin: 6px 0 0 -4px; padding: 4px 8px 20px 4px; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
   #cols > #viewer:not([hidden]) { grid-column: 3; grid-row: 1 / -1; position: static; max-height: none; min-height: 0; }
   #cols:has(#viewer:not([hidden])) > #split { display: grid; place-items: center; grid-column: 2; grid-row: 1 / -1; cursor: col-resize; touch-action: none; border-radius: 4px; }
+  #split { position: relative; } #split::after { content: ""; position: absolute; inset: 0 -5px; }
   #split::before { content: ""; width: 4px; height: 44px; border-radius: 2px; background: var(--soft); opacity: .55; } #split:is(:hover, :active, :focus-visible)::before { background: var(--accent); opacity: 1; }
   #ask:has(#viewer:not([hidden])) #go { min-width: 0; } #ask:has(#viewer:not([hidden])) #q { min-width: 0; }
 }
 @media (min-width: 901px) and (max-width: 1200px) {  /* a small laptop: one row of tools, and what isn't needed while reading comes back when the page is closed */
-  #ask:has(#viewer:not([hidden])) > #options { display: none; } #cols > #viewer #viewer-bar { gap: 6px 8px; } #cols > #viewer #viewer-acts { gap: 10px; font-size: 13px; } #cols > #viewer #viewer-bar button:not(.link) { padding: 4px 8px; }
+  #ask:has(#viewer:not([hidden])) > #options { display: none; } #cols > #viewer #viewer-bar { gap: 6px 8px; } #cols > #viewer #viewer-bar { gap: 6px; } #cols > #viewer #viewer-acts { gap: 6px; font-size: 13px; } #cols > #viewer #viewer-bar button:not(.link) { padding: 4px 6px; font-size: 13px; } #cols > #viewer #viewer-bar .group button { min-width: 26px; } #mark-at .long { display: none; } #cols > #viewer #mark-at { min-width: 46px; } #passages { min-width: 98px; } #zoom-level { min-width: 44px; } #fit-width { min-width: 64px; }
 }
-#viewer-keys { font-size: 12.5px; margin: 4px 0 0; white-space: nowrap; } #viewer:not(:has(:focus-visible)) #viewer-keys { display: none; }  /* for someone who came by keyboard (ux-7) */
+#viewer-head { align-items: center; } #viewer-keys { font-size: 12.5px; margin: 6px 0 0; } #viewer-bar { gap: 6px 8px; font-size: 14px; } #viewer-bar button { font-size: 14px; padding: 4px 9px; } #viewer-acts { gap: 6px; } #library > #viewer #close { order: -1; } #viewer:not(:has(:focus-visible)) #viewer-keys { display: none; }  /* for someone who came by keyboard (ux-7) */
 fieldset + #set-state { margin: -8px 0 16px; } #set-state:empty { display: none; }  /* below the choice that it speaks of */
 #list thead th { position: sticky; top: calc(var(--head, 58px) - 2px); z-index: 1; background: var(--card); box-shadow: inset 0 -1px 0 var(--line); }  /* in a long list the columns keep their names */
-.keep { white-space: nowrap; } .answer.was { opacity: .5; }
-#next-mark.none { visibility: hidden; } #next-mark { min-width: 168px; }
-#scope { margin-left: -8px; } #options { align-items: center; flex-wrap: wrap; gap: 2px 20px; }
-.used-pages { margin-top: 8px; }
+.keep { white-space: nowrap; } .answer.was { opacity: .8; }
+#passages { display: inline-flex; min-width: 190px; } #passages.none:not(.away) { visibility: hidden; } #passages.away .group, #passages:not(.away) #home-mark { display: none; } #mark-at { min-width: 108px; text-align: center; font-size: 13px; color: var(--soft); border: solid var(--line); border-width: 1px 0; padding: 5px 4px; font-variant-numeric: tabular-nums; white-space: nowrap; } #fit-width { min-width: 78px; }
+#ask:has(#viewer:not([hidden])) #scope:not([hidden]) ~ #unseen { display: none; } #options { align-items: center; flex-wrap: wrap; gap: 2px 20px; }
+#ask li.in-box > h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.hit:not(.pic) img:not(.waits) { object-fit: cover; object-position: left top; }
 .use:empty::before { margin-right: 0; } .use:empty { padding: 2px 8px; }
 #library tbody th small.bad { font-size: 14px; } #docs td.bad .link { display: block; margin-top: 2px; }
 #covers .pick { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--soft); cursor: pointer; } #covers .foot { justify-content: flex-start; flex-direction: row; }
-#examples .link { margin-right: 14px; } a.link { color: var(--accent); }
+#examples .link { display: block; margin-top: 6px; text-align: left; } a.link { color: var(--accent); }
 #parts span { padding: 6px 4px 5px 0; color: var(--soft); font-size: 14px; } #parts button { text-decoration: underline; text-underline-offset: 3px; }
 #remove { margin-left: 16px; color: #b3261e; } @media (prefers-color-scheme: dark) { #remove { color: #ff9c92; } }
-.use.soon::before { opacity: .4; }  /* not in answers yet: the switch is only set (ux-11: fault cases, all three) */ #notice .checked { font-weight: 600; }
+#notice .checked { font-weight: 600; }
+#marks div.now:not(.pic, .about, .area) { box-shadow: -5px 0 0 #c25e00; }
+#unlock { max-width: 460px; padding: 20px 24px; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 8px; } #unlock::backdrop { background: rgba(0, 0, 0, .4); }
+#unlock h2 { margin: 0 0 12px; font-size: 18px; overflow-wrap: anywhere; } #unlock label { display: block; font-weight: 600; margin-bottom: 4px; } #unlock input { width: 100%; box-sizing: border-box; } #unlock .bad { margin: 6px 0 0; } #unlock .bad:empty { display: none; } #unlock-why { margin: 10px 0 0; }
+img.lost { visibility: hidden; }
+#docs tr:has(+ .notes) > * { border-bottom: 0; } #docs .notes td { padding-top: 0; } #docs .notes .why { margin-top: 0; } #docs .notes .link { display: inline; margin: 0; } #docs .notes td { white-space: normal; }
+.stopped #unseen { display: none; }
+.sources small.step { display: block; margin: 0; }
+#all-covers { margin-right: 12px; } #acting { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; min-height: 34px; margin: 6px 0; } #acting #picked { margin: 0 8px 0 0; } #acting button { padding: 4px 10px; font-size: 14px; }
+
+.left-warn details.titles { display: inline; } .left-warn details.titles summary { display: inline; cursor: pointer; color: var(--accent); } .left-warn details.titles[open] summary { margin-right: 6px; }
+li:has(.offer) .acts .again { display: none; }
+#ask:has(#viewer:not([hidden])) :is(#scope, #read-filter, #q-key, #turns .step.follow) { display: none; }
+#ask.asked:has(#viewer:not([hidden])) #go { display: none; } #ask:has(#viewer:not([hidden])) #form #q { font-size: 15px; padding-right: 14px; }

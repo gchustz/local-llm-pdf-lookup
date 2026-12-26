@@ -3,7 +3,8 @@
     "gemma-4-12b-qat": {
       "quick": ["--spec-type", "ngram-simple"],
       "name": "Gemma 4 12B",
-      "plain": "The faster one: about 6 seconds for an answer on a fast graphics card (RTX 3090). Most of our testing was done with it.",
+      "label": "Faster",
+      "plain": "Quicker answers. The app was tested most with this one.",
       "default": true,
       "recommended": true,
       "tier": 1,
@@ -235,7 +236,8 @@
     },
     "gemma-4-31b-qat": {
       "name": "Gemma 4 31B",
-      "plain": "The better answers, and about twice the wait: about 12 seconds on a fast graphics card (RTX 3090).",
+      "label": "Better answers",
+      "plain": "Somewhat better answers, for about twice the wait.",
       "recommended": true,
       "tier": 3,
       "measured": "Tested in December 2026: answers rated 7.8 of 10 on average (8.8 of 10 on common questions), about 12 seconds for an answer on an NVIDIA RTX 3090 (p90 18 s, first word 10 s). Needs a 24 GB graphics card or a Mac with 32 GB or more.",

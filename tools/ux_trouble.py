@@ -35,7 +35,7 @@ def main():
         fake.write_text(NO_MEMORY.format(real=os.environ["PDFRAG_LLAMA"]))
         fake.chmod(0o755)
         os.environ.update(PDFRAG_LLAMA=str(fake), PDFRAG_MODELS=str(models), FULL_CARD=str(full))
-        appmod.psutil.virtual_memory = lambda: namedtuple("m", "available")(64e9)  # reach the graphics card's own error
+        appmod.psutil.virtual_memory = lambda: namedtuple("m", "available total")(64e9, 68e9)  # reach the graphics card's own error
         appmod.mac_available = lambda: None  # on a Mac too: the card's figure from --list-devices, as on the Windows PC that this shows
         appmod.memory_users = lambda: [("Star Harbor", 5.9e9), ("Firefox", 4.1e8)] if full.exists() else []
         plain = appmod.App.state

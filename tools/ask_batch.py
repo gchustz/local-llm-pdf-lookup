@@ -99,8 +99,9 @@ def main():
     a.add_argument("--pack", default="generic", help="domain pack name (default: generic)")
     a.add_argument("domains", nargs="+")
     a.add_argument("--set", action="append", default=[], metavar="NAME=NUMBER", help="another setting of plain.py or search.py: PASSAGES=30, ANCHOR=0")
+    a.add_argument("--today", default="2026-12-19", help="the date the writer is told, the same for every run so that pairs compare (d1's date)")
     a = a.parse_args()
-    os.environ.setdefault("PDFRAG_TODAY", __import__("datetime").date.today().isoformat())  # one date for the whole batch, also across midnight
+    os.environ.setdefault("PDFRAG_TODAY", a.today)
     pack = packs.load(a.pack)
     for name, value in (x.split("=") for x in a.set):
         mod = search if hasattr(search, name) else plain

@@ -604,6 +604,15 @@ def test_clean_pic_ocr_and_pictures_merges_labels(tmp_path, monkeypatch):
     assert enrich._clean_pic_ocr("BAY A\nHalVORine 12 mg tabs\nBAY B\nHalVERine 25 g sachets\nBAY A") == (
         "BAY A | HalVORine 12 mg tabs | BAY B | HalVERine 25 g sachets"
     )
+    assert enrich._clean_pic_ocr("Harrowme\nTime (d\narrowmere Bay\nTime (days)") == "Harrowmere Bay | Time (days)"
+    assert enrich._clean_pic_ocr("PAID 18/0\n8/06/24\nDK") == "PAID 18/06/24 | DK"
+    assert enrich._clean_pic_ocr("0 h\n1 h\n10 h\n11 h\nFile IR-3\nFile IR-3S") == "0 h | 1 h | 10 h | 11 h | File IR-3 | File IR-3S"
+    assert enrich._clean_pic_ocr("GULLWRACK HARBOUR\nHarbourmaster's Stairs\n£5 ON THE DOOR\nDOORS 7.30") == (
+        "GULLWRACK HARBOUR | Harbourmaster's Stairs | £5 ON THE DOOR | DOORS 7.30"
+    )
+    assert enrich._clean_pic_ocr("Unit 4\nit 4\nTarget trough range 2.0 - 6.0 mg/L\n.0 - 6.0 mg/L") == (
+        "Unit 4 | Target trough range 2.0 - 6.0 mg/L"
+    )
 
     # Wide landscape figure (1000x700) splits into 2 overlapping halves for ocr_pictures, then merges into pictures().
     buf = io.BytesIO()
@@ -1291,3 +1300,56 @@ def test_reconcile_pic_ocr_labels_fixes_cross_label_assimilation():
     ocr_slip = "Conference | NeurlPS 2025 workshop | Track A"
     vlm_ok = "The slide title reads NeurIPS 2025 workshop."
     assert enrich._reconcile_pic_ocr_labels(vlm_ok, ocr_slip) == vlm_ok
+
+
+def test_picture_crop_box_clips_bleed_and_preserves_scan_margins(tmp_path):
+    import numpy as np
+    from pdfrag import enrich
+    from pdfrag.store import Store
+
+    s = Store(tmp_path / "crop.db")
+    vec = np.zeros(4, dtype="float32")
+    doc = s.add_doc("c1", tmp_path / "sample.pdf", "Sample")
+
+    s.add_page(doc, 1, "text", "", "", (720.0, 405.4), 1.0, False)
+    s.add_passages(doc, [
+        (1, "text", "", "Harrowmere Bay tide gauge, 15 days", [34.0, 287.1, 365.1, 342.0], vec),
+        (1, "picture", "", "", [157.9, 34.0, 562.1, 286.7], vec),
+    ])
+    box1 = enrich._picture_crop_box(s.db, doc, 1, [157.9, 34.0, 562.1, 286.7], "text")
+    assert box1[3] == 286.7
+
+    s.add_page(doc, 2, "ocr", "", "", (595.3, 841.9), 1.0, False)
+    s.add_passages(doc, [
+        (2, "picture", "", "", [54.0, 72.0, 540.0, 666.0], vec),
+        (2, "text", "WANTED", "Name RED HASKETT, called Red Jack by some, Haskett the Hook by others", [56.0, 702.6, 535.3, 759.9], vec),
+    ])
+    box2 = enrich._picture_crop_box(s.db, doc, 2, [54.0, 72.0, 540.0, 666.0], "ocr")
+    assert 666.0 <= box2[3] <= 700.6
+
+    s.add_page(doc, 3, "ocr", "", "", (595.3, 841.9), 1.0, False)
+    s.add_passages(doc, [
+        (3, "picture", "", "", [54.0, 171.0, 540.0, 585.0], vec),
+        (3, "text", "", "REAR ROW", [58.7, 108.7, 497.3, 136.0], vec),
+        (3, "text", "", "FRONT ROW", [55.3, 590.6, 321.3, 601.9], vec),
+    ])
+    box3 = enrich._picture_crop_box(s.db, doc, 3, [54.0, 171.0, 540.0, 585.0], "ocr")
+    assert box3[1] < 171.0
+    assert box3[3] > 601.9
+
+    s.add_page(doc, 4, "ocr", "", "", (595.3, 841.9), 1.0, False)
+    s.add_passages(doc, [
+        (4, "picture", "", "", [59.5, 270.0, 540.0, 346.1], vec),
+        (4, "text", "", "These are tendencies. Incoming wave steepness matters too across the whole beach.", [56.3, 374.6, 538.7, 589.2], vec),
+    ])
+    box4 = enrich._picture_crop_box(s.db, doc, 4, [59.5, 270.0, 540.0, 346.1], "ocr")
+    assert box4[1] < 235.0
+    assert box4[3] <= 372.6
+
+    s.add_page(doc, 5, "ocr", "", "", (612.0, 792.0), 1.0, False)
+    s.add_passages(doc, [
+        (5, "picture", "", "", [58.3, 266.4, 546.0, 486.0], vec),
+        (5, "text", "", "Long overlapping body passage spanning above and below the scanned trend chart.", [53.8, 156.1, 557.8, 618.0], vec),
+    ])
+    box5 = enrich._picture_crop_box(s.db, doc, 5, [58.3, 266.4, 546.0, 486.0], "ocr")
+    assert box5[3] > 570.0

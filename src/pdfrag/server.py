@@ -298,6 +298,10 @@ class Handler(http.server.BaseHTTPRequestHandler):
         self.server.app.set_read_waiting(str(b["path"]), bool(b["read"]))
         self.reply({"ok": True})
 
+    def post_api_unlock(self):
+        b = self.body()
+        self.reply({"opened": self.server.app.unlock(int(b["id"]), str(b["password"])[:500], others=bool(b.get("others")))})
+
     def post_api_remove(self):
         self.server.app.remove(self.body()["ids"])
         self.reply({"ok": True})
@@ -313,6 +317,10 @@ class Handler(http.server.BaseHTTPRequestHandler):
 
     def post_api_retry(self):
         self.server.app.try_again()
+        self.reply({"ok": True})
+
+    def post_api_restart(self):
+        self.server.app.restart_chat()
         self.reply({"ok": True})
 
     def post_api_set(self):

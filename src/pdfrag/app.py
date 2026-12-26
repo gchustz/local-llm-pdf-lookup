@@ -26,8 +26,9 @@ from .editions import outdated
 from .engine import Finder, Ocr, OcrInterrupted, card_memory, free_memory, mac_available, memory_users
 from .enrich import enrich, ocr_pictures, ocr_scans, realign
 from .ingest import ingest
-from .reader import ReaderError, Readers
-from .search import follows, meant, search
+from .reader import KEYS, Locked, Reader, ReaderError, Readers
+from .evidence import words
+from .search import STOP, follows, listed, meant, rarity, search, stem
 from .store import Store
 
 CHAT = profiles.default("chat")      # the defaults; the settings may name another model that has a profile
@@ -37,6 +38,7 @@ ROOM = 500e6  # bytes that must stay free on the disk
 # available: with 3 GiB reserved, a 16 GB Mac reporting 13.3 GB available (9.3 GB used) started
 # the full 12B QAT light level and swapped 528 MB on the first question; 4 GiB selects q3 instead.
 MAC_KEEP_MIB = 4096
+SWITCH = 0.0001
 SWAP_IDLE = 90  # seconds without a question before a level that swaps (profiles.swapping) runs with the part that reads pictures
 SWAP_WAIT = 300  # seconds that a question waits for the server to be started again without that part
 SWAP_RETRY = 1800  # seconds before the pictures turn is tried again after it could not start
@@ -276,6 +278,7 @@ class App:
                 if not (self.models / m / f["name"]).exists() or (self.models / m / f["name"]).stat().st_size != f["size"]]
 
     def start(self):
+        sys.setswitchinterval(SWITCH)
         for path in self.unfinished():
             self.jobs.put(path)
         self.worker = threading.Thread(target=self._run, daemon=True)
@@ -310,7 +313,11 @@ class App:
                     continue
                 self._swap_check()
                 self._realign_one()
-                self._enrich_one()
+                if self.jobs.empty():
+                    gone = self.store.removals()
+                    self._enrich_one()
+                    if self.store.removals() == gone and not self.waiting:
+                        self.store.settle_words()
                 self._watch()
                 continue
             if self._disk_full(path):  # it filled up while nothing was waiting
@@ -375,6 +382,12 @@ class App:
             self.fetching = None
         self.set(name, value)
         self.set("took", "[]")  # another model or another length: the times so far say nothing about it
+        self._close_chat()
+        if going and self.missing():
+            self.download()
+        self.try_again()
+
+    def _close_chat(self):
         self.waiting += 1  # background work lets go of the model
         try:
             with self.asking:
@@ -383,8 +396,12 @@ class App:
                     old.close()
         finally:
             self.waiting -= 1
-        if going and self.missing():
-            self.download()
+
+    def restart_chat(self):
+        """Start the language model again, now that more memory may be free."""
+        if self.setting("answers", "1") == "0":
+            return
+        self._close_chat()
         self.try_again()
 
     def try_again(self):
@@ -477,6 +494,9 @@ class App:
                                f"There is no level {name!r} (PDFRAG_LEVEL) for this model; it has {', '.join(x['name'] for x in profile.get('levels') or [])}.")
                         self._fail("answers", why, "Download that file into the models folder, or start without PDFRAG_LEVEL to let the app choose.")
                         return
+                elif level and room is not None and (level.get("need_mib") or 0) + profile.get("spare_mib", 0) > room and self.fetching and self.fetching.thread.is_alive():
+                    self.stopping.wait(2)
+                    continue
                 if level is None:  # nothing fits now; it starts by itself when other programs give memory back
                     least = min((x.get("need_mib") or 0 for x in profile.get("levels", []) if not profiles.swapping(x) and there(x)), default=0) + profile.get("spare_mib", 0)
                     need = (least + MAC_KEEP_MIB - getattr(self, "search_mib", 0)) * 2**20  # what macOS must count as available
@@ -536,11 +556,12 @@ class App:
     def _wait_for_memory(self, tries):
         """Start the language model as soon as the graphics card has room for it. Ends when somebody else has tried."""
         self.trouble = {**self.trouble, "users": memory_users()}
+        coming = [m for m in self.fetched() if not self._have_model(m)]
         while not self.stopping.wait(15) and len(self.tries) == tries and self.problem == "answers" and self.chat is None:
             free = free_memory(self.server)
             if free is not None and len(self.tries) == tries and self.problem == "answers":
                 self.trouble = {**self.trouble, "free": free, "users": memory_users()}
-                if free >= self.trouble["need"]:
+                if free >= self.trouble["need"] or coming and all(self._have_model(m) for m in coming):
                     self.try_again()
                     return
 
@@ -693,8 +714,8 @@ class App:
         left = json.loads(left)
         row = None
         for doc in [d for d in left if d not in self.unaligned]:
-            row = self.store.db.execute("SELECT title, path FROM docs WHERE id = ?", (doc,)).fetchone()
-            if row and not pathlib.Path(row[1]).exists():
+            row = self.store.db.execute("SELECT title, path, sha256 FROM docs WHERE id = ?", (doc,)).fetchone()
+            if row and (not pathlib.Path(row[1]).exists() or row[2] in self.closed()):
                 self.unaligned.add(doc)
                 row = None
                 continue
@@ -703,7 +724,8 @@ class App:
             return
         try:
             if row:
-                self.working = {"file": row[0], "what": "aligning scans", "done": 0, "total": 0, "later": True}
+                scans = self.store.db.execute("SELECT COUNT(DISTINCT doc) FROM pages JOIN docs ON docs.id = pages.doc WHERE pages.status = 'ocr' AND pages.note = 'read closely' AND docs.status = 'done'").fetchone()[0]
+                self.working = {"file": row[0], "what": "aligning scans", "done": 0, "total": 0, "later": True, "docs_total": max(scans, len(left)), "docs_done": max(0, max(scans, len(left)) - len(left))}
                 realign(self.store, doc, self._progress)
         except Stopping:  # the app is closing, or files wait: this document again later
             self.working = {}
@@ -716,7 +738,8 @@ class App:
     def _enrich_one(self):
         """Describe one more document when there is nothing else to do, books marked read first. A level that swaps describes only in its
         pictures turn: without the part that reads pictures, a document would be marked described without its pictures."""
-        row = self.store.db.execute("SELECT id, title FROM docs WHERE status = 'done' AND enriched = 0 ORDER BY read DESC, id LIMIT 1").fetchone()
+        closed = self.closed()
+        row = next(((i, title) for i, title, sha in self.store.db.execute("SELECT id, title, sha256 FROM docs WHERE status = 'done' AND enriched = 0 ORDER BY read DESC, id") if sha not in closed), None)
         if not row or self.waiting or self.chat is None or self.mode == "answers":
             return
         (doc, title), chat = row, self.chat
@@ -860,15 +883,16 @@ class App:
 
     def library(self):
         rows = self.store.db.execute(
-            "SELECT d.id, d.title, d.author, d.dated, d.pages, d.read, d.status, d.note, d.card, d.path, d.enriched,"
+            "SELECT d.id, d.title, d.author, d.dated, d.pages, d.read, d.status, d.note, d.card, d.path, d.enriched, d.sha256,"
+            " d.enriched = 0 AND EXISTS (SELECT 1 FROM passages WHERE doc = d.id AND kind = 'picture'),"
             " (SELECT group_concat(status || ':' || n) FROM (SELECT status, count(*) n FROM pages WHERE doc = d.id GROUP BY status)) FROM docs d ORDER BY d.title COLLATE NOCASE")
-        out, old = [], outdated(self.store)
-        for i, title, author, dated, pages, read, status, note, card, path, enriched, counts in rows:
+        out, old, closed = [], outdated(self.store), self.closed()
+        for i, title, author, dated, pages, read, status, note, card, path, enriched, sha, unseen, counts in rows:
             card = json.loads(card) if card else {}
             year = re.search(r"(?<!\d)(1[5-9]\d\d|20\d\d)(?!\d)", pathlib.Path(path).stem)  # undated: the year in the file's name, if it has one
             out.append({"id": i, "title": document.shown_title(title, path), "author": author, "date": dated or (year[1] if year else None), "pages": pages, "read": bool(read), "status": status, "note": note,
-                        "newer": old.get(i), "kind": card.get("kind", ""), "about": card.get("about", ""), "file": pathlib.Path(path).name, "folder": str(pathlib.Path(path).parent),
-                        "described": enriched != 0, "again": self.again.get(path) if status == "working" else None, "page_status": dict((k, int(n)) for k, n in (x.split(":") for x in (counts or "").split(",") if x))})
+                        "newer": old.get(i), "kind": card.get("kind", ""), "about": card.get("about", ""), "topics": card.get("topics") or [], "file": pathlib.Path(path).name, "folder": str(pathlib.Path(path).parent),
+                        "described": enriched != 0 or sha in closed, "pictures_wait": bool(unseen) and sha not in closed, "closed": status == "done" and sha in closed, "again": self.again.get(path) if status == "working" else None, "page_status": dict((k, int(n)) for k, n in (x.split(":") for x in (counts or "").split(",") if x))})
         return out
 
     def state(self):
@@ -886,15 +910,15 @@ class App:
                 "tries": self.tries[-9:], "queue": self.jobs.qsize(), "working": self.working, "problem": self.problem, "trouble": self.trouble if self.problem else {}, "missing": self.missing() if self.problem else [],
                 "ready": {"search": self.embedder is not None, "answers": self.chat is not None or self.returning()}, "mode": self.mode, "loading": self.loading.locked(), "search_only": self.setting("answers", "1") == "0", "log": list(self.log)[-8:], "platform": sys.platform,
                 "folders": json.loads(self.setting("folders", "[]")), "models": str(self.models.resolve()), "home": str(self.home.resolve()), "moving": self.moving, "where": self.where(), "lost": LOST[-1] if LOST and self.home.resolve() == base_dir().resolve() else "",
-                "download": self.fetching and self.fetching.state(), "ctx": self.setting("ctx", "16384"), "pack": self.pack.name, "card": getattr(self, "card", None), "speed": sorted(took)[int(0.8 * len(took))] if len(took := json.loads(self.setting("took", "[]"))) > 2 else None,
+                "download": self.fetching and self.fetching.state(), "ctx": self.setting("ctx", "16384"), "pack": self.pack.name, "card": getattr(self, "card", None), "speed": sorted(took)[int(0.9 * len(took))] if len(took := json.loads(self.setting("took", "[]"))) > 2 else None,
                 "chat_model": self.model("chat"), "lighter": self.chat is not None and getattr(self, "level", None) is not None
                 and self.level["name"] != (profiles.of("chat", self.model("chat")).get("levels") or [self.level])[0]["name"],
                 "smaller_file": self.chat is not None and bool((getattr(self, "level", None) or {}).get("model")),
                 "level": (getattr(self, "level", None) or {}).get("name") if self.chat is not None else None,
                 "best_chat_model": profiles.best_fit("chat", self._fit_room_mib()),
-                "chat_models": {m: {"name": p["name"], "plain": p["plain"], "fetch": self._to_fetch(m, p), "all": self._download_size(m) if self.problem == "models" else 0, "card_gb": p.get("card_gb"), "mac_gb": p.get("mac_gb"),
+                "chat_models": {m: {"name": p["name"], "label": p.get("label", ""), "plain": p["plain"], "fetch": self._to_fetch(m, p), "all": self._download_size(m) if self.problem == "models" else 0, "card_gb": p.get("card_gb"), "mac_gb": p.get("mac_gb"),
                                     "recommended": bool(p.get("recommended", p.get("default"))), "tier": p.get("tier", 0),
-                                    "describer": p.get("describer"), "fits": self._fit_room_mib() is None or profiles.fits(p, self._fit_room_mib())}
+                                    "describer": p.get("describer"), "fits": self._fit_room_mib() is None or profiles.fits(p, self._fit_room_mib(), turns=sys.platform != "darwin")}
                                 for m, p in profiles.PROFILES["chat"].items()},
                 "size": self._download_size() if self.problem == "models" else 0}
 
@@ -906,13 +930,26 @@ class App:
         guess = meant(self.store, q)
         typed, q = q, re.sub(r"[^\W_]+", lambda m: guess.get(m[0], m[0]), q)
         queries = follows(self.store, q, before) + [typed] * bool(guess)
-        hits = search(self.store, model, queries, k=k, read_only=read_only, pictures=pictures)
+        hits = listed(self.store, model, queries, k=k, read_only=read_only, pictures=pictures, photo=bool(plain.OF_PICTURE.search(typed)), typed=typed)
         elsewhere = []
         if read_only and self.store.db.execute("SELECT EXISTS(SELECT 1 FROM docs WHERE read = 0)").fetchone()[0]:
             top = search(self.store, model, queries, k=3, read_only=False)
             unread = {i for (i,) in self.store.db.execute("SELECT id FROM docs WHERE read = 0")}
             elsewhere = sorted({h["title"] for h in top if h["doc"] in unread})
-        return {"hits": hits, "unread": elsewhere, "words": model is None, "meant": guess}
+        for h in hits:
+            h["told"] = self.told_on(h["doc"], h["page"], q)
+        return {"hits": hits, "unread": elsewhere, "words": model is None, "meant": guess, "rarity": rarity(self.store, q)}
+
+    def told_on(self, doc, page, q):
+        """The text of a page that says most about the question, for the excerpt in the list, or None: the search hands on only some of a page's
+        passages (ux-11, technician: the bulletin was found by its heading, and the paragraph with the new torque was not among them)."""
+        asked = {stem(w) for w in words(q) if w not in STOP}
+        rows = self.store.db.execute("SELECT kind, section, text, box FROM passages WHERE doc = ? AND page = ? AND kind IN ('text', 'table') AND length(text) > 60", (doc, page)).fetchall()
+        said = [(len(asked & {stem(w) for w in words(text)}), bool(re.search(r"\d", text))) for _, _, text, _ in rows]
+        if not said or max(said)[0] < 2:
+            return None
+        kind, section, text, box = rows[said.index(max(said))]
+        return {"kind": kind, "section": section, "text": text, "box": json.loads(box)}
 
     def ask(self, q, history=(), read_only=True, again=False):
         """Questions go before describing: with a level that swaps, in its pictures turn the model is started again for answers first."""
@@ -940,8 +977,10 @@ class App:
                         for c in event["done"].get("closest", ()) if isinstance(event, dict) and isinstance(event.get("done"), dict) else ():  # a text box offered as a picture to look at was a strip of print (ux-6: collector)
                             c["picture"] = c["box"] in self.figures(c["doc"], c["page"])
                             c["shows"] = self.described(c["doc"], c["page"]) if c["picture"] else ""  # names the picture for someone who can't see it (ux-8: collector, cook)
+                        for c in event["done"].get("citations", {}).values() if isinstance(event, dict) and isinstance(event.get("done"), dict) else ():
+                            c["scan"] = self.store.db.execute("SELECT 1 FROM pages WHERE doc = ? AND page = ? AND status = 'ocr'", (c["doc"], c["page"])).fetchone() is not None
                         yield event
-                    self.set("took", json.dumps([*json.loads(self.setting("took", "[]")), round(time.time() - began, 1)][-9:]))  # what Settings says about the speed here
+                    self.set("took", json.dumps([*json.loads(self.setting("took", "[]")), round(time.time() - began, 1)][-20:]))  # what Settings says about the speed here
                 except (OSError, http.client.HTTPException, ValueError):
                     if self._chat_stopped(chat):
                         raise RuntimeError("the language model stopped. It starts again by itself: ask again in a minute") from None
@@ -969,7 +1008,7 @@ class App:
     def heading(self, docs):
         """The first of these documents that has a heading worth asking about, as (its id, the heading), else None. It is for an example question on the
         start screen: a narrow question about one part is answered well, one about a whole document much less so (g50k: 7.7 against 5.5 of 10)."""
-        dull = re.compile(r"^(?:what|how|which|why|when|where|who|if|from|of|in|your|something)\b|\b(?:discussion|interpretation|methods?|results|conclusions?|abstract|title|letter|fictional|contents|index|introduction|welcome|recitals|definitions|about|notes?|appendix|page|insert|january|february|march|april|may|june|july|august|september|october|november|december)\b", re.I)
+        dull = re.compile(r"^(?:what|how|which|why|when|where|who|if|from|of|in|your|something)\b|\b(?:description|background|summary|overview|general|claims?|field|preface|foreword|discussion|interpretation|methods?|results|conclusions?|abstract|title|letter|fictional|contents|index|introduction|welcome|recitals|definitions|about|notes?|appendix|page|insert|january|february|march|april|may|june|july|august|september|october|november|december)\b", re.I)
         for doc in docs:
             for (section,) in self.store.db.execute("SELECT section FROM passages WHERE doc = ? AND kind = 'text' GROUP BY section HAVING count(*) > 1 ORDER BY sum(length(text)) DESC LIMIT 8", (doc,)):
                 path = section.split(" > ")
@@ -1073,6 +1112,32 @@ class App:
                 self.remove([i], forget=False)
                 self._queue([path], unread=not read)
 
+    def closed(self):
+        return self.store.locked().difference(*KEYS.values())
+
+    def unlock(self, doc, password, others=False):
+        closed = self.closed()
+        rows = [r for r in self.store.db.execute("SELECT id, path, read, sha256, status FROM docs WHERE status IN ('failed', 'done') AND (status = 'done' OR note LIKE '%needs a password%') ORDER BY id != ?", (int(doc),))
+                if r[4] == "failed" or r[3] in closed]
+        if not password or not rows or rows[0][0] != int(doc):
+            return 0
+        opened = 0
+        for i, path, read, sha, status in rows if others else rows[:1]:
+            try:
+                Reader(path, password=password).close()
+            except Locked:
+                if not opened:
+                    return 0
+                continue
+            except ReaderError:
+                continue
+            KEYS.setdefault(password, set()).add(sha)
+            if status == "failed":
+                self.remove([i], forget=False)
+                self._queue([path], unread=not read)
+            opened += 1
+        return opened
+
     def problems(self, doc):
         """Pages that were not read normally, with the reason; every scanned one (ux-6, bookkeeper: "Every page was read" under "1 scanned page")."""
         rows = self.store.db.execute("SELECT page, status, note FROM pages WHERE doc = ? AND (status IN ('failed', 'image-only', 'ocr') OR note != '') ORDER BY page", (doc,))
@@ -1087,6 +1152,12 @@ class App:
             self.store.drop_doc(i)
             if row and forget:
                 self._seen(row[0], removed=1)
+                if row[1] in self.store.locked():
+                    self.store.mark_locked(row[1], False)
+                for password in [p for p, opens in list(KEYS.items()) if row[1] in opens]:
+                    KEYS[password].discard(row[1])
+                    if not KEYS[password]:
+                        del KEYS[password]
                 mine = [self.home / "covers" / f"{row[1]}.jpg"] + [pathlib.Path(row[0])] * (pathlib.Path(row[0]).parent == self.home / "files")
                 for f in mine:
                     with contextlib.suppress(OSError):

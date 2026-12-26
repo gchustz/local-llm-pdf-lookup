@@ -76,6 +76,11 @@ def test_a_short_row_named_word_for_word_is_marked_with_the_others():
     assert set(rows) == {"| CR | 8 |", "| AC | 16 |", "| HP | 136 |"}
     assert places.told_by("Its AC is 16 [1].", page) == ["| AC | 16 |"]  # a lone digit elsewhere does not bring a row along
     assert "| CR | 8 |" not in places.told_by("It has AC 16 and 8 hit dice [1].", page)
+    claim = "The Fenking Husk has a CR of 8, an AC of 16, and 136 HP [1]."
+    rows = places.told_by(claim, page)
+    assert {"| CR | 8 |", "| AC | 16 |", "| HP | 136 |"} <= set(rows)
+    shown = places.quoted(claim, rows, page, most=2)
+    assert any("CR" in q and "8" in q for q in shown) and any("136" in q for q in shown) and any("16" in q for q in shown)
 
 
 def test_a_sentence_full_of_numbers_marks_the_row_of_each():
@@ -110,6 +115,15 @@ def test_quotes_drop_list_bullets():
     assert places.quoted("The pressure must read 6 bar [1].", ["• The pressure must read 6 bar."], page) == ["The pressure must read 6 bar."]
 
 
+def test_a_passage_that_shares_only_the_year_and_month_is_not_quoted_beside_the_value():
+    page = ("| Date | Type | Details and reference | Money out £ | Balance £ |\n|---|---|---|---|---|\n"
+            "| 12 Mar | DD | WEXMOOR ENERGY | 410.22 | 118,319.17 |\n| 14 Mar | FP | FENWRIGHT FIXINGS FF 240306 | 2,580.00 | 115,739.17 |\n\n"
+            "The charge for the period 1 February to 29 February 2024 was debited on 28 March. It is included in money out above.\n")
+    claim = "Probably: Invoice F-2291 was paid on 14 March 2024 for the amount of £2,580.00 [1]."
+    got = places.quoted(claim, places.told_by(claim, page, []), page)
+    assert got and "2,580.00" in got[0] and not any("debited on 28 March" in q for q in got)
+
+
 def test_a_claim_whose_best_part_is_a_heading_still_gets_a_quote():
     """g23: 18 of 847 sources had nothing under them because the best part was a heading, and headings are not shown."""
     text = "### Wage rates at the reopened mill, October 1, 1923\n\nThe newly rebuilt mill reopened on Monday, October 1, 1923, with fourteen looms running.\n"
@@ -118,6 +132,11 @@ def test_a_claim_whose_best_part_is_a_heading_still_gets_a_quote():
     text = "#### The maximum dose is 600 mg per 24 hours, reduced from 900 mg.\n\nCount every dose in the preceding 24 hours.\n"
     claim = "The maximum dose is 600 mg per 24 hours, down from 900 mg [1]."
     assert places.quoted(claim, ["#### The maximum dose is 600 mg per 24 hours, reduced from 900 mg."], text) == ["The maximum dose is 600 mg per 24 hours, reduced from 900 mg."]
+    text = ("## Schedule of Hourly Wage Rates at the Reopened Cortwen Mill, 1923\n\n| Trade | Rate |\n|---|---|\n| Weaver | 0.42 |\n\n"
+            "Neighbors, craftsmen, and friends of Cortwen Falls: we refused, because we knew the temper of the masons, carpenters, farmers, and mill hands.\n")
+    claim = 'It is also referred to as the "Cortwen Mill" in a wage schedule [2].'
+    got = places.quoted(claim, ["## Schedule of Hourly Wage Rates at the Reopened Cortwen Mill, 1923"], text)
+    assert got and "Cortwen Mill" in got[0] and "masons" not in got[0]
 
 
 def test_a_tables_column_names_are_no_quote_when_a_row_is_there():
@@ -348,3 +367,58 @@ def test_a_part_that_shares_one_plain_word_with_the_sentence_is_not_shown_as_wha
     page = "The Brindle Howe profile was sampled in three layers and logged.\n\nEach layer had its own response."
     assert places.told_by("The first study found a large priming response in a loess subsoil.", page) == []
     assert places.told_by("The Brindle Howe profile was sampled in three layers.", page)[0].startswith("The Brindle Howe profile")
+
+
+def test_absence_wordings_are_taken_as_saying_the_page_gives_nothing():
+    for s in ('"Residential Lease" (12 Aug 2024), page 5, does not provide a deposit amount [1].',
+              "The report lacks a sample size [1].",
+              "The document has no signature date [1].",
+              "The source contains no figure for the cost [1].",
+              "The deposit amount is not stated in the lease [1].",
+              "The closing date is not given [1].",
+              "Page 4 does not include the dosage [1].",
+              "The page gives no fee [1].",
+              "Does not provide a maximum milligram dose for Halvorine [2].",
+              "No maximum dose is given in the leaflets [2].",
+              "No dosing intervals are listed [2].",
+              "The leaflet does not provide a maximum dose [2].",
+              "The instructions do not specify a torque [1]."):
+        assert places.not_given(s) is not None, s
+
+
+def test_a_sentence_that_states_something_is_no_absence():
+    for s in ("The policy does not include flood cover [1].",
+              "The tenant has no right to sublet the flat [1].",
+              "The fee is not given to the tenant until May [1].",
+              "The report lacks a sample size but gives 2,580 responses [1].",
+              "The document has no fee above 2,580 [1].",
+              "The deposit is 2,580.00 [1].",
+              "The lease does not include parking [1].",
+              "The contract has no break clause for the first year [1].",
+              "No dose is given to children under 12 [2].",
+              "The documents do not state any loot for it.\n\nAlso in your documents:\n- Salt Port (12 Jun 2021): The rumour is true and involves the keeper's shade [1]",
+              "The page does not list a fee. A lost card is charged once at the desk [1]"):
+        assert places.not_given(s) is None, s
+    assert places.not_given("The rumour is true. The page does not list a fee [1]") is not None
+
+
+def test_an_amount_with_zero_cents_is_the_same_amount():
+    assert "2580" in places.num_keys("2,580") & places.num_keys("2,580.00") & places.num_keys("2580.00")
+    assert not {"12", "7"} & places.num_keys("12.50 and 7.00")
+    lines = "## Deposit\n\nThe deposit is 2,580.00 and is held by the agent.\n\nThe rent is due on the first day of the month."
+    assert places.quoted("The deposit is 2,580 [1].", places.told_by("The deposit is 2,580 [1].", lines), lines)[0].startswith("The deposit is 2,580.00")
+
+
+def test_a_sentence_that_only_says_what_is_missing_shows_no_quote_of_its_own(tmp_path):
+    s = Store(tmp_path / "t.db")
+    doc = s.add_doc("x", tmp_path / "fees.pdf", "Fees")
+    s.add_page(doc, 1, "text", PAGE, "", (612, 792))
+    s.add_page(doc, 2, "text", PAGE.replace("12.50", "13.00"), "", (612, 792))
+    sources = answer.Sources(s)
+    sources.number(doc, 1)
+    sources.number(doc, 2)
+    got = answer.done("The page does not provide a fee for a lost card in another currency [1]. A late payment costs 7.00 [2]. The page has no fee for a replacement pin [2].", sources)
+    assert got["citations"][1]["quotes"] == [] and got["marks"][0]["parts"] == [] and got["marks"][0]["boxes"] == []
+    assert got["marks"][2]["parts"] == got["marks"][1]["parts"] == ["| Late payment | each month | 7.00 |"]
+    assert any("7.00" in q for q in got["citations"][2]["quotes"])
+    json.dumps(got)

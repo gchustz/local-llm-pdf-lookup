@@ -50,6 +50,8 @@ def main():
                     talk = [{"role": "user", "content": f"Report {k}. " + "".join(LINE.format(n=n + 1000 * k) for n in range(330)) + "\nWhat was found on the last five days? Answer in five sentences."}]
                     t, first_word, n = time.perf_counter(), None, 0
                     for piece in chat.stream(talk, 300):
+                        if isinstance(piece, qa.Read):
+                            continue
                         first_word = first_word or time.perf_counter() - t
                         n += 1
                     total = time.perf_counter() - t

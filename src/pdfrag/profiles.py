@@ -30,16 +30,20 @@ def level(profile, ctx, free_mib, usable=None, strict=False):
     nothing is started that would make the computer swap. need_mib of a level (args: its other llama-server options, such as a smaller cache) is
     what all our servers took at most, measured with 16,384 tokens of context while documents were added and questions answered; a level without
     it is taken as fitting. A level may run another file of the same model ("model": its folder in models.json); usable(level) leaves out the
-    levels that can't run here, such as those whose files are not downloaded. A level that swaps (see swapping()) is never chosen here, only by
-    name (named()), so that the choice on every other machine stays as it was."""
+    levels that can't run here, such as those whose files are not downloaded. A level that swaps (see swapping()) is chosen only when no
+    other level fits and the card can be asked, never on a Mac (strict), so the choice stays as it was wherever another level fits; before, an
+    8 GB card got the lightest level, which did not fit, and answers never came (0.2.1 on the Linux T1000, where q3swap peaked at 7,037 MiB).
+    named() gives any level by name."""
     levels = profile.get("levels") or [{"name": "only", "picture_args": profile.get("picture_args", [])}]
-    sized = [{**x, "ctx": min(ctx, x.get("ctx", ctx))} for x in levels if not swapping(x) and (usable is None or usable(x))]
-    if not sized:
-        return None
+    sized = [{**x, "ctx": min(ctx, x.get("ctx", ctx))} for x in levels if usable is None or usable(x)]
+    turns, sized = [x for x in sized if swapping(x)], [x for x in sized if not swapping(x)]
     if free_mib is None:
-        return sized[0]
+        return sized[0] if sized else None
     fits = lambda x: x.get("need_mib") is None or x["need_mib"] + profile.get("spare_mib", 0) <= free_mib
-    return next(filter(fits, sized), None if strict else sized[-1])
+    found = next(filter(fits, sized), None)
+    if found or strict:
+        return found
+    return next(filter(fits, turns), sized[-1] if sized else None)
 
 
 def swapping(level):
@@ -54,12 +58,13 @@ def describer(profile):
     return profile.get("describer")
 
 
-def fits(profile, room_mib, usable=None):
-    """Whether at least one non-swapping level of this profile fits in room_mib (or room_mib is unknown)."""
+def fits(profile, room_mib, usable=None, turns=False):
+    """Whether at least one non-swapping level of this profile fits in room_mib (or room_mib is unknown). turns: count the levels that take turns on
+    the card too, as level() may choose one when nothing else fits; for what the settings say runs here, never for choosing a model (best_fit)."""
     if room_mib is None:
         return bool(profile.get("default"))
     levels = profile.get("levels") or [{"name": "only"}]
-    sized = [x for x in levels if not swapping(x) and (usable is None or usable(x))]
+    sized = [x for x in levels if (turns or not swapping(x)) and (usable is None or usable(x))]
     return any(x.get("need_mib") is None or x["need_mib"] + profile.get("spare_mib", 0) <= room_mib for x in sized)
 
 

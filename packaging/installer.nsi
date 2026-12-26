@@ -5,8 +5,8 @@ Unicode true
 !include "FileFunc.nsh"
 !define NAME "PDF Library"
 !define KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\PDFLibrary"
-!define VERSION "0.2.1-beta"
-!define VERSION4 "0.2.1.0"
+!define VERSION "0.2.2-beta"
+!define VERSION4 "0.2.2.0"
 
 Name "${NAME}"
 Caption "${NAME} ${VERSION} Setup"

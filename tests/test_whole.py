@@ -16,6 +16,15 @@ def test_only_questions_about_a_whole_document_cost_a_call():
     assert whole.meant(chat, "#1 Handbook", "where do the bins go", [], {1}) == [] and not chat.asked
 
 
+def test_plain_wordings_of_a_rundown_reach_the_whole_document_step():
+    """The start screen's "What is TITLE about"."""
+    for q in ("What is Living at Linnet Street about?", "what's the hollowmere adventure about", "What's in the errata sheet",
+              "What is Living at Linnet Street: Residents' Association Handbook, 2025 Edition about?"):
+        assert whole.HINT.search(q), q
+    for q in ("what is the rule about parking", "where do the bins go", "what is the fee for a lost card"):
+        assert not whole.HINT.search(q), q
+
+
 def test_the_documents_named_by_the_model_are_checked():
     ask = lambda reply: whole.meant(Says(reply), "#1 Handbook", "quick rundown of the handbook", [], {1, 2, 3, 4})
     assert ask("#2 #9 #2") == [2]  # 9 isn't in the library
@@ -75,3 +84,25 @@ def test_what_the_new_edition_names_as_changed_is_shown_for_the_choice(tmp_path,
     chat = Says("1, 2, 3")
     whole.read(chat, Sources(store), [1, 2], "what changed in the rules", 9000)
     assert "Form B has gone." in chat.asked[-1]
+
+
+def test_a_value_that_moved_keeps_its_place_among_the_changes():
+    changes = [(1, f"Layout {k}: a new heading", None, "") for k in range(12)]
+    changes += [(2, "Trough target: 3–6 mg/L", 9, "4–8 mg/L"), (2, "Trough target again: 3–6 mg/L", 9, "4–8 mg/L"), (3, "Address: PO Box 77", 9, "PO Box 410"),
+                (3, "Deadline: 31 January 2027", 9, "31 January 2026"), (4, "The bulletin revises the torque from 115 N·m to 128 N·m", None, None)]
+    got = whole.chosen(changes, list(range(10)))
+    assert got[:3] == [16, 12, 14] and 13 not in got and 15 not in got and len(got) == whole.MOST
+    assert whole.chosen(changes[:12], [3, 1, 2]) == [3, 1, 2]
+    assert not whole.value_moved("at least 150 mL", "150 mL of water") and whole.value_moved("Cr 0.42", "Cr 0.39")
+
+
+def test_a_change_that_a_sentence_or_a_table_row_states_is_found_by_code():
+    class Pages:
+        def number(self, doc, page):
+            return doc * 10 + page
+    old = [(1, "| Distance | Rate |\n| First 8,000 km | Cr 0.39 |\n| Each further km | Cr 0.20 |", b"")]
+    new = [(2, "| Distance | Rate |\n| First 8,000 km | Cr 0.42 |\n| Each further km | Cr 0.20 |", b""),
+           (3, "Revenue increased by 11.6% from £4,760k on a restated basis in 2023 to £5,310k in 2024. The walk from 9 to 5 is long.", b"")]
+    got = whole.stated(Pages(), 1, 2, new, old, [])
+    assert got[0] == (22, "First 8,000 km: Cr 0.42", 11, "Cr 0.39") and got[1][0] == 23 and got[1][1].startswith("Revenue increased") and len(got) == 2
+    assert whole.stated(Pages(), 1, 2, new, old, [(1, "Rate: Cr 0.42, up from Cr 0.39; revenue £4,760k, £5,310k", 1, "")]) == []

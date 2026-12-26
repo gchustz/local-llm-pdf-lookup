@@ -154,6 +154,22 @@ def segments(page, frame):
         last = x0
         cur, where, space = Seg(x0, y0, x1, y1, base, size, ch, int(bold)), q, ""
         out.setdefault(q, []).append(cur)
+    for q, ss in out.items():
+        if len(ss) < 2:
+            continue
+        kept, seen = [], {}
+        for s in ss:
+            hits = seen.setdefault(s.text, [])
+            if any(
+                abs(a.size - s.size) <= 0.1 * max(a.size, s.size)
+                and abs(a.x0 - s.x0) <= 0.15 * max(a.size, s.size)
+                and abs(a.base - s.base) <= 0.15 * max(a.size, s.size)
+                for a in hits
+            ):
+                continue
+            hits.append(s)
+            kept.append(s)
+        out[q] = kept
     return out
 
 

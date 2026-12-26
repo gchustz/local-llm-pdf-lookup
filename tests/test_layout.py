@@ -514,3 +514,64 @@ def test_headers_of_a_long_scanned_book_are_found_in_seconds():
     left = _left(_pages(tops, 0.9))
     assert time.time() - t < 20
     assert sum(not x for x in left[1::2]) > 480 and all(left[0::2])
+
+
+def test_best_title_skips_numbered_items_boilerplate_and_ocr_size_jitter():
+    from pdfrag.document import Block, best_title
+    # Uniform-size scanned typewriter page where a numbered list item has slightly larger OCR box height than the heading
+    page = [
+        Block("heading", (72, 40, 420, 52), "LOAD PROPORTIONAL SAFETY BRAKE", 10.9),
+        Block("heading", (72, 60, 260, 72), "Michael J. Cacciola", 11.3),
+        Block("text", (72, 90, 500, 120), "This brake is a self-energizing mechanical friction brake.", 10.4),
+        Block("heading", (72, 140, 420, 152), "1. Low frictional drag when driving.", 11.8),
+        Block("item", (72, 160, 460, 172), "2. Smooth paying-out of an aiding load.", 10.4),
+    ]
+    assert best_title("", [page], "19790014377") == "LOAD PROPORTIONAL SAFETY BRAKE"
+    # Uniform-size page with a running conference header before the actual heading
+    conf = [
+        Block("text", (72, 30, 500, 40), "Sixth International Conference on Mars (2003) 3033.pdf", 10.0),
+        Block("heading", (72, 60, 500, 74), "FROM MONTANA TO MARS", 11.0),
+    ]
+    assert best_title("", [conf], "20030066780") == "FROM MONTANA TO MARS"
+    # Scanner/underscore metadata and boilerplate headings fall through cleanly
+    body = [Block("heading", (72, 40, 400, 60), "Pressure Transducer Calibration Test", 16.0)]
+    assert best_title("New Image - ONLY - Scan to PDF", [body], "20090026302") == "Pressure Transducer Calibration Test"
+    assert best_title("Microsoft Word - M15-4373_Abstract", [body], "20150016271") == "Pressure Transducer Calibration Test"
+    legal = [
+        Block("heading", (72, 40, 300, 60), "Legal Information", 18.0),
+        Block("text", (72, 80, 520, 140), "The System Reference Document is provided free of charge under the terms of the Creative Commons license.", 10.0),
+    ]
+    assert best_title("", [legal], "SRD_CC_v5.1") == "SRD_CC_v5.1"
+    # Lowercase continuation fragments after skipped boilerplate are not titles
+    frag = [Block("heading", (72, 40, 200, 50), "Abstract", 9.0), Block("text", (72, 60, 300, 70), "scale. This report contains", 9.0)]
+    assert best_title("", [frag], "19660020679") == "19660020679"
+
+
+def test_drop_shadow_duplicate_text_is_deduplicated():
+    def draw(c):
+        c.setFont("Helvetica-Bold", 48)
+        c.drawString(72, 720, "Informing research")
+        c.drawString(74.4, 719.5, "Informing research")
+        c.drawString(72, 650, "priorities for")
+        c.drawString(74.4, 649.5, "priorities for")
+    text = read(draw)
+    assert text.count("Informing research") == 1
+    assert text.count("priorities for") == 1
+
+
+def test_a_paragraph_that_begins_in_bold_stays_one_paragraph():
+    from pdfrag.document import rank_headings
+    from pdfrag.layout import Block
+    body = lambda text, box, bold=False, size=10: Block("text", box, text, size, bold)
+    long = body("Plain text of the book that sets the size of its body, line after line. " * 5, (72, 300, 500, 380))
+    def read(lead, rest, gap=2, size=10):
+        page = [body(lead, (72, 100, 500, 112), True, size), body(rest, (72, 112 + gap, 500, 160)), long]
+        rank_headings([page])
+        return [(b.kind, b.text) for b in page[:-1]]
+    assert read("The maximum is 600 mg per 24 hours, reduced from 900 mg. This", "ceiling applies to every patient.") == [
+        ("text", "The maximum is 600 mg per 24 hours, reduced from 900 mg. This ceiling applies to every patient.")]
+    assert read("Student loan repayment assistance. Stu-", "dent loan repayments are free.")[0][1] == "Student loan repayment assistance. Student loan repayments are free."
+    assert read("3.1 Daily ceiling", "the ceiling applies to all.")[0] == ("heading", "3.1 Daily ceiling")
+    assert read("The maximum is 600 mg. This", "ceiling applies to all.", gap=30)[0][0] == "heading"
+    assert read("The maximum is 600 mg. This", "ceiling applies to all.", size=14)[0][0] == "heading"
+    assert read("Limits. Deep water", "Waves in deep water.")[0][0] == "heading"

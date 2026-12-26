@@ -1,3 +1,5 @@
+import datetime
+import io
 import json
 import re
 
@@ -214,6 +216,15 @@ def test_differing_values_lead_the_answer_by_default(store):
     assert plain.DIFFER == 1 and "where notes on exactly this question give different values" in chat.final
 
 
+def test_conflict_rule_keeps_standard_notes_and_requires_same_scope(store):
+    chat = Chat("Answer: Behind Gate C [1].")
+    run(store, chat)
+    assert "side by side" in chat.final
+    assert "same item, period, and measure" in chat.final
+    assert "At most eight lines." in chat.final
+    assert "Asked:" not in chat.final and "asked item" not in chat.final
+
+
 def test_notes_keep_who_does_what_and_mark_readings_of_pictures(store):
     chat = Chat("Answer: Behind Gate C [1].")
     run(store, chat)
@@ -283,7 +294,7 @@ def test_a_denial_stays_when_the_new_answer_leaves_out_the_year_asked_about(stor
     chat = _Asked("Answer: Your documents don't say where the bins go in 2027.", {"answered": True, "answer": "The bin store is behind Gate C [1]."})
     assert run(store, chat, "Where do the bins go in 2027?")[-1]["done"]["text"].startswith("Your documents don't say") and chat.asked[0] == "restate"
     chat = _Asked("Answer: Your documents don't say where the bins go in 2027.", {"answered": True, "answer": "From 2027 the bin store is behind Gate C [1]."})
-    assert run(store, chat, "Where do the bins go in 2027?")[-1]["done"]["text"].startswith("From 2027 the bin store is behind Gate C [")
+    assert run(store, chat, "Where do the bins go in 2027?")[-1]["done"]["text"].startswith("Your documents don't say")
     assert plain.unsaid("Was INV-0042 paid in 2024?", "inv 0042 was paid [1]") == ["2024"] and plain.unsaid("q F-2291", "F2291 [1]") == []
 
 
@@ -302,6 +313,7 @@ def test_a_denial_offers_the_closest_pages_to_open(store):
     done = run(store, chat, "Where do the bikes go?")[-1]["done"]
     assert done["text"] == "Your documents don't say where the bikes go." and not done["citations"], done["text"]  # the text stays a plain denial (g19)
     assert done["closest"] and done["closest"][0]["title"] == "Handbook" and "Pictures were searched by their descriptions" in done["searched"]
+    assert all(c["says"] and c["kind"] for c in done["closest"])
 
 
 def test_a_better_document_left_out_of_answers_is_named_to_the_model(store, tmp_path, monkeypatch):
@@ -454,6 +466,50 @@ def test_a_future_year_is_not_a_question_about_the_past_and_an_unnamed_year_is_f
     lease = "[1] Residential Lease, p. 3\nThe parking space is granted at no charge for the remainder of the Term."
     assert plain.unyeared("can my landlord put up the rent for the parking space in 2027", lease + "\n\n" + tax) == ["2027"]
     assert plain.unyeared("is the parking space free in 2027", lease + " Until 31 August 2027.\n\n" + tax) == []
+
+
+def test_next_year_is_the_year_after_the_one_the_question_is_asked_in():
+    today = datetime.date(2026, 12, 19)
+    asked = plain.with_next_year("can the landlord charge for parking next year", today)
+    lease = "[1] Residential Lease, p. 3\nThe parking space is granted at no charge for the remainder of the Term."
+    assert plain.unyeared(asked, lease) == ["2027"]
+    assert plain.unyeared(asked, lease + " Until 31 August 2027.") == []
+    assert plain.unyeared(plain.with_next_year("what will next year's parking charge be", today), lease) == ["2027"]
+    for q in ("what happened the next year", "what did the 2024 plan say about next year", "what is the fee this year"):
+        assert plain.with_next_year(q, today) == q
+
+
+def test_the_second_part_starts_on_its_own_line():
+    text = 'The sachet is orange [1]. Also in your documents:\n- "Formulary" (10 Nov 2025): a 15 g sachet [2].'
+    assert plain.own_line(text) == 'The sachet is orange [1].\n\nAlso in your documents:\n- "Formulary" (10 Nov 2025): a 15 g sachet [2].'
+    assert plain.parts(plain.own_line(text))[0].strip() == "The sachet is orange [1]."
+    for same in (plain.own_line(text), "It is also in your documents: see the list [1].", "One line [1]."):
+        assert plain.own_line(same) == same
+
+
+def test_a_year_no_cited_passage_names_is_said_first():
+    class Sources:
+        pages = [(1, 3), (2, 2)]
+
+        def name(self, n):
+            return ["Residential Lease (12 Aug 2024)", "Income Return Instructions 2026"][n - 1]
+
+    q = "can my landlord put up the rent for the parking space in 2027"
+    lease = (1, "The parking space is granted at an additional monthly charge of Zero Dollars ($0.00) for the remainder of the Term.", "passage")
+    tax = (2, "If you file online, you must send us your 2026 return by 31 January 2027.", "passage")
+    text = "The parking space costs $0.00 for the remainder of the Term [1].\n\nAlso in your documents:\n- Income Return Instructions 2026: the return is due [2]."
+    assert plain.not_for(q, text, Sources(), [lease, tax]) == "Your documents don't say this for 2027. " + text
+    assert plain.not_for(q, "The fee is $0.00.", Sources(), [lease]) == "Your documents don't say this for 2027. The fee is $0.00."
+    named = (1, "The parking space is free until 31 August 2027.", "passage")
+    assert plain.not_for(q, text, Sources(), [named, tax]) == text
+    denied = "The documents do not state whether the landlord can increase the parking rent in 2027.\n\nAlso in your documents:\n- Lease: $0.00 [1]."
+    assert plain.not_for(q, denied, Sources(), [lease, tax]) == denied
+    assert plain.not_for("can my landlord put up the rent for the parking space", text, Sources(), [lease, tax]) == text
+    assert plain.not_for("profit after tax fy24", "The profit was £404k [1].", Sources(), [(1, "Profit 2024: £404k", "passage")]) == "The profit was £404k [1]."
+    listed = "Gallows Lane is Elm Street [1].\n\nAlso in your documents:\n- Letters (16 Aug 1924): No. 4 Gallows Lane [2]."
+    assert plain.not_for("greta's 1924 address, what street is that now", listed, Sources(), [lease]) == listed
+    assert plain.not_for("the mill 1921-1926", "It was leased in 1921 [1].", Sources(), [(1, "Leased 1921.", "passage")]) == "It was leased in 1921 [1]."
+    assert plain.not_for("when was invoice F-2291 paid", "It was paid on 3 May [1].", Sources(), [(1, "Invoice F 2291 paid 3 May", "passage")]) == "It was paid on 3 May [1]."
 
 
 def test_a_clock_time_only_a_picture_gives_is_called_the_apps_reading():
@@ -647,12 +703,13 @@ def papers(tmp_path):
 def test_no_other_paper_takes_the_place_of_one_that_was_left_out(papers):
     left, ask = ["No priming in loess: a replication"], "did the replication find priming in the subsoil"
     out = plain.stand_in("The replication found a significant effect [1].", ask, left, papers)
-    assert out == ('You left "No priming in loess: a replication" out of answers, and the question seems to be about it: none of the documents in use is it.'
-                   ' What other documents say, not that one: "Field study across four sites" found a significant effect [1].')
+    assert out == ("You left the replication out of answers, so this answer can't give its findings."
+                   '\n\nYour other documents say:\n"Field study across four sites" found a significant effect [1].')
+    assert "priming in loess" not in out
     denied = plain.stand_in("Your documents don't say this.", ask, left, papers)
-    assert denied.startswith("You left") and "What other" not in denied
+    assert denied.startswith("You left") and "other documents" not in denied
     named = plain.stand_in('The replication in "Field study across four sites" (5 Nov 2018) found a significant effect [1].', ask, left, papers)
-    assert named.endswith(' What other documents say, not that one: "Field study across four sites" (5 Nov 2018) found a significant effect [1].')  # ux-9: twice
+    assert named.endswith('\n\nYour other documents say:\n"Field study across four sites" (5 Nov 2018) found a significant effect [1].')  # ux-9: twice
     for text, q, gone in (("It was significant [1].", ask, []), ("It was significant [1].", "was the effect significant", left),
                           ("The replication was left out of answers [1].", ask, left)):
         assert plain.stand_in(text, q, gone, papers) == text
@@ -661,10 +718,10 @@ def test_no_other_paper_takes_the_place_of_one_that_was_left_out(papers):
 def test_a_payment_matched_by_firm_and_amount_is_called_probable(papers):
     pages = {papers.pages[3], papers.pages[4]}
     out = plain.matched("F-2291 was paid on 14 March 2024 [4].", papers, pages, "when did we pay invoice f-2291")
-    assert out.endswith("This is the probable payment: the bank line has the same firm and amount but doesn't name F-2291 [4][5].")  # the conclusion opens the bank line too (ux-7), and the invoice among the sources (ux-9)
+    assert out == "Probably: F-2291 was paid on 14 March 2024 [4]. The bank line has the same firm and amount but doesn't name F-2291 [4][5]."  # ux-11: the doubt leads; the conclusion opens the bank line too (ux-7), and the invoice among the sources (ux-9)
     out = plain.matched("The documents do not state the exact date invoice F-2291 was paid, but they show a payment of 2,580.00 to Fenwright on 14 Mar [4].\n\nAlso in your documents:\n- Due on 31 March [1].",
                         papers, pages, "when did we pay invoice F-2291")  # ux-6: the bookkeeper stopped at the denial
-    assert out.startswith("The documents show a payment of 2,580.00 to Fenwright on 14 Mar [4]. This is the probable payment:") and out.endswith("\n\nAlso in your documents:\n- Due on 31 March [1].")
+    assert out.startswith("Probably: the documents show a payment of 2,580.00 to Fenwright on 14 Mar [4]. The bank line has") and out.endswith("\n\nAlso in your documents:\n- Due on 31 March [1].")
     # When the answer also cites the invoice page containing F-2291 ([5]), the probable-payment sentence cites both bank line and invoice ([4][5])
     both = plain.matched("The documents show a payment of 2,580.00 to Fenwright on 14 Mar [4].\n\nAlso in your documents:\n- Invoice F-2291 total 2,580.00 [5].",
                          papers, pages, "when did we pay invoice F-2291")
@@ -672,7 +729,7 @@ def test_a_payment_matched_by_firm_and_amount_is_called_probable(papers):
     # ux-9: "but a payment ... was made" (no "they show") and the invoice among the sources but not cited: the payment leads, the invoice is cited
     ux9 = plain.matched("The documents do not state the exact date invoice F-2291 was paid, but a payment of 2,580.00 was made to Fenwright on 14 Mar [4].",
                         papers, pages, "when did we pay invoice F-2291")
-    assert ux9 == ("The documents show that a payment of 2,580.00 was made to Fenwright on 14 Mar [4]. This is the probable payment: the bank line has the same"
+    assert ux9 == ("Probably: the documents show that a payment of 2,580.00 was made to Fenwright on 14 Mar [4]. The bank line has the same"
                    " firm and amount but doesn't name F-2291 [4][5].")
     for text in ("The documents do not state when F-2291 was paid, but the documents do not show a payment [4].",
                  "The documents do not state when F-2291 was paid, but note that payments are due in 30 days [4]."):
@@ -834,7 +891,10 @@ def test_a_denial_says_how_many_documents_were_left_out(store, tmp_path):
         db.execute("UPDATE docs SET read = 0 WHERE id = ?", (other,))
     out = asked(none)  # ux-8 student: the bare sentence says it itself, and the window adds no second line
     assert out["denied"] and "left_out_docs" not in out
-    assert out["text"] == "The one document in use doesn't say this. 1 more is left out of answers and was not searched."
+    assert out["text"] == ("I could not find what a limiting reagent is in the one document that was searched. The pages that came closest were read. "
+                           "1 more is left out of answers and was not searched.")
+    assert plain.sought("how do i reset the washer?") == "an answer to “how do i reset the washer”" and plain.sought("What are the opening hours?") == "what the opening hours are"
+    assert plain.sought("what is covered by the lease") == "an answer to “what is covered by the lease”"
     out = asked("Answer: Your documents don't say what a limiting reagent is.")
     assert (out["searched_docs"], out["left_out_docs"]) == (1, 1)
     assert "left_out_docs" not in asked(none, read_only=False) and "left_out_docs" not in asked("Answer: The bins are behind Gate C [1].")
@@ -854,11 +914,12 @@ def test_a_question_for_an_amount_is_told_when_the_page_gives_none(tmp_path):
         return {"amount": chat.found}
     chat.ask = ask
     q, text = "how much notice does the landlord have to give", "Access is given on the notice required by law [1]. In an emergency at once [1]."
-    assert plain.no_amount(chat, q, text, src) == '"Lease", page 5, gives no number for this [1]. ' + text
+    told = 'No number is given for this in "Lease", page 5 [1]. Access is given on the notice required by law [1]. In an emergency at once [1].'
+    assert plain.no_amount(chat, q, text, src) == told
     chat.found = "on the notice required by law"  # words, no amount
-    assert plain.no_amount(chat, q, text, src).startswith('"Lease", page 5, gives no number')
+    assert plain.no_amount(chat, q, text, src) == told
     amended = types.SimpleNamespace(pages=src.pages, store=s, name=lambda n: '"Lease", page 5 - still in force, except for the clauses that "Amendments" says it changes')
-    assert plain.no_amount(chat, q, text, amended).startswith('"Lease", page 5, gives no number for this [1]. ')  # g40: the long aside opened the answer
+    assert plain.no_amount(chat, q, text, amended) == told
     chat.asked, chat.found = 1, "two days"
     assert plain.no_amount(chat, q, text, src) == text and chat.asked == 2
     for question, same in (("who gives notice", text), (q, "It takes 24 hours [1]."), (q, "Two days [1]."), (q, "Your documents don't say this.")):
@@ -872,6 +933,7 @@ def test_prose_is_not_called_a_map_when_a_label_is_not_found():
     got = plain.unread_label(text, {1})
     assert got == ("The documents do not provide a label for the mill on the plat map. It may stand there too small or too faint for the app to read: open the page to check."
                    "\n\nAlso in your documents:\n- x [3]")
+    assert plain.unread_label(text, {1}, "what's the mill labelled as on the plat map").startswith("The app found no label for the mill on the picture itself [1]. It may stand there")
     assert plain.unread_label(text, {1, 2}) == text  # both are pictures
     assert plain.unread_label("The plat labels it Bldg. B [1].", set()) == "The plat labels it Bldg. B [1]."
 
@@ -896,6 +958,68 @@ def test_a_clock_in_a_picture_is_named_instead_of_denied():
     assert plain.clock_time("time on the clock in the lighthouse", said, quotes, sources) == said
     assert plain.clock_time("what time does the shop open", "Your documents don't say this.", quotes, sources) == "Your documents don't say this."
     assert plain.clock_time("time on the clock in the lighthouse", "Your documents don't say this.", quotes[:1], sources) == "Your documents don't say this."
+    street = (1, "A street scene; a clock on the bank.\nClose-up clock reading: not certain", "picture")
+    lamp = (2, "Panel: the lighthouse keeper's room, a stove.\nClose-up clock reading: 4:10", "picture")
+    got = plain.clock_time("time on the clock in the lighthouse", "Your documents don't say this.", [street, lamp], sources)
+    assert got.startswith("The clock in this picture seems to show 4:10 (read from the picture, not from any text) [2].") and got.index("[2]") < got.index("[1]")
+    got = plain.clock_time("time on the clock in the hallway", "Your documents don't say this.", [street, lamp], sources)
+    assert got.index("[2]") < got.index("[1]")
+
+
+def test_a_value_from_a_table_for_one_group_says_which_and_a_look_alike_warning_is_passed_on():
+    table = ("Table 4.1: Ward 7 Adult Antiemetic Dosing Table\n| Drug & Class | Max / 24 h |\n| Halvorine (pyro-oxazine) | 12 mg/24 h |")
+    warn = ("LASA Alert. Halvorine (antiemetic) and Halverine (oral potassium-binding sachet) are a Category A Look-Alike/Sound-Alike pair on Ward 7. "
+            "Never accept unspelled verbal orders.")
+    quotes = [(1, warn, "passage"), (1, table, "passage")]
+    q = "halvorine max mg per 24h"
+    got = plain.scoped(q, "The maximum is 12 mg in 24 hours [1].", quotes)
+    assert got == "The maximum is 12 mg in 24 hours (from Table 4.1: Ward 7 Adult Antiemetic Dosing Table) [1]."
+    assert plain.scoped("adult max dose of halvorine", "The maximum is 12 mg in 24 hours [1].", quotes) == "The maximum is 12 mg in 24 hours [1]."
+    assert plain.scoped(q, "It is given by mouth [1].", quotes) == "It is given by mouth [1]."
+    kept = "It is given by mouth [1].\n\n\nAlso in your documents:\n- x [2]\n"
+    assert plain.scoped(q, kept, quotes) == kept
+    plainer = [(1, "Table 2: Stock levels\n| Halvorine | 12 |", "passage")]
+    assert plain.scoped(q, "There are 12 [1].", plainer) == "There are 12 [1]."
+    got = plain.look_alike(q, "The maximum is 12 mg in 24 hours [1].\n\nAlso in your documents:\n- x [2]", quotes)
+    assert got.startswith("The maximum is 12 mg in 24 hours [1]. The page also warns: Halvorine (antiemetic) and Halverine") and got.endswith("pair on Ward 7. [1]\n\nAlso in your documents:\n- x [2]")
+    assert plain.look_alike("ondansetron max dose", "The maximum is 12 mg [1].", quotes) == "The maximum is 12 mg [1]."
+    assert plain.look_alike(q, "12 mg [1]. Not the same as Halverine [1].", quotes) == "12 mg [1]. Not the same as Halverine [1]."
+
+
+def test_an_also_line_from_another_address_is_left_out(tmp_path):
+    s = Store(tmp_path / "library.db")
+    sources = answer.Sources(s)
+    for key, title in (("home", "Residential Lease Agreement – Unit 4B, 218 Linnet Street"), ("shop", "Commercial Lease – 14 Harbour Road"),
+                       ("rules", "House Rules for Unit 4B, 218 Linnet Street"), ("guide", "Tenant Rights Guide")):
+        doc = s.add_doc(key, tmp_path / f"{key}.pdf", title)
+        s.add_page(doc, 1, "text", "x", "", (600, 800), 1.0, False)
+        sources.number(doc, 1)
+    text = "No number is given for this [1].\n\nAlso in your documents:\n- The shop lease asks 48 hours [2]\n- Quiet hours [3]\n- The law asks 24 hours [4]"
+    assert plain.other_address(text, sources) == "No number is given for this [1].\n\nAlso in your documents:\n- Quiet hours [3]\n- The law asks 24 hours [4]"
+    alone = "No number is given for this [1].\n\nAlso in your documents:\n- The shop lease asks 48 hours [2]"
+    assert plain.other_address(alone, sources) == "No number is given for this [1]."
+    assert plain.other_address(text.replace("[1].", "[4]."), sources) == text.replace("[1].", "[4].")
+    summary = "No number of hours is given [1]. The commercial lease at another address asks 48 hours [2]. House rules ask for notice [3].\n\nAlso in your documents:\n- The law asks 24 hours [4]"
+    assert plain.other_address(summary, sources) == "No number of hours is given [1]. House rules ask for notice [3].\n\nAlso in your documents:\n- The law asks 24 hours [4]"
+    both = "No number of hours is given [1], and the shop lease asks 48 hours [1][2]."
+    assert plain.other_address(both, sources) == both
+    only = "No number of hours is given [1]. The shop lease asks 48 hours [2]."
+    assert plain.other_address(only, sources) == "No number of hours is given [1]."
+
+
+def test_a_label_on_a_map_is_read_only_from_a_picture_of_a_map():
+    q = "what's the mill labelled as on the plat map"
+    clipping = (1, "A black and white newspaper clipping shows a headline: TERRIFYING Blaze at PELLAM FORD - Vandermullen Mill", "picture")
+    plat = (2, "A grainy plat map titled Survey and Plat of the Town. Mill Street runs along the river.", "picture")
+    got = plain.prose_label(q, "The mill is labelled as the Vandermullen Mill [1].", [clipping, plat])
+    assert got.startswith("The app found no label for the mill itself")
+    named = (2, plat[1] + " A building by the river is labelled Vandermullen Mill.", "picture")
+    assert plain.prose_label(q, "The mill is labelled as the Vandermullen Mill [2].", [clipping, named]) == "The mill is labelled as the Vandermullen Mill [2]."
+    assert plain.of_kind("what does the poster say", "A poster for the fair") and not plain.of_kind("on the map", "A newspaper clipping")
+    assert plain.of_kind("what is he holding", "A newspaper clipping")
+    assert plain.of_kind("blue pot photo what colour was the ladle", "An illustration shows a blue pot and a ladle with an orange handle")
+    assert plain.of_kind("in the photo who stands left", "Two men stand by a cart") and not plain.of_kind("in the photo who stands left", "A map of the mill race")
+    assert not plain.of_kind("what is the mill labelled on the map", "An illustration of the mill")
 
 
 def test_a_street_is_not_the_label_of_a_building():
@@ -934,6 +1058,7 @@ def test_comparison_retrieves_earliest_study_only_when_comparison_names_it(tmp_p
     for key, title, dated, text in (
         ("orig", "Subsoil priming baseline jars", "2014-03-11", "Repeated exudate pulses increased subsoil carbon loss by +38% (P = 0.004)."),
         ("rep", "Preregistered replication of subsoil priming", "2019-06-17", "The replication found no evidence of subsoil priming (−3%)."),
+        ("news", "Weekly Sentinel", "1925-09-18", "Planting starts as soon as the frost quits the subsoil, 12 days late."),
     ):
         doc = s.add_doc(key, tmp_path / f"{key}.pdf", title, dated=dated)
         s.add_page(doc, 1, "text", text, "", (600, 800), 1.0, False)
@@ -971,6 +1096,30 @@ def test_the_first_study_gets_a_passage_with_its_figure_when_only_its_introducti
     assert not plain.FIGURE.search("In 2014 the first study, on page 3, found priming.") and plain.FIGURE.search("a mean of 2.5 across sites")
 
 
+def test_both_sides_names_no_date_a_title_already_carries_and_drops_also_lines_of_a_side(tmp_path):
+    """g52 historical-24: a collection's last date read as the date of the fire; the letter was a side and an also-line."""
+    import types
+    s = Store(tmp_path / "library.db")
+    docs = []
+    for key, title, dated in (("min", "Minutes of the Council, 1921-1924", "1924-12-08"), ("news", "The Weekly Sentinel", "1925-09-18"), ("let", "Letters, 1919-1925", "1925-06-07")):
+        doc = s.add_doc(key, tmp_path / f"{key}.pdf", title, dated=dated)
+        s.add_page(doc, 1, "text", "x", "", (600, 800), 1.0, False)
+        s.finish_doc(doc, 1, "done", "")
+        docs.append(doc)
+    sources = answer.Sources(s)
+    n1, n2, n3 = (sources.number(d, 1) for d in docs)
+    chat = types.SimpleNamespace(ask=lambda *a, **k: {"differ": True, "sides": [{"source": n1, "says": "Saturday, 11 March"}, {"source": n2, "says": "Tuesday, 14 March"},
+                                                                                     {"source": n3, "says": "Tuesday night last"}]})
+    text = (f"The minutes say 11 March [{n1}], the paper 14 March [{n2}].\n\nAlso in your documents:\n- Letters, 1919-1925: a fire on Tuesday night last [{n3}].\n"
+            f"- The Weekly Sentinel: the mill was insured [{n2}].")
+    out = plain.both_sides(chat, "mill fire date - was it the 11th or 14th march 1922?", text, sources)
+    assert out.startswith('Your documents differ: "Minutes of the Council, 1921-1924" says Saturday, 11 March [')
+    assert '"The Weekly Sentinel" (18 Sep 2025)' not in out and "(18 Sep 1925)" in out  # no year in the title: its date stays
+    assert "Also in your documents" in out and "a fire on Tuesday night last" not in out.split("Also in your documents")[1] and "insured" not in out
+    revised = plain.both_sides(chat, "mill fire date - was it the 11th or 14th march 1922?", text.replace("The minutes say 11 March", "The date was corrected to 11 March"), sources)
+    assert revised.startswith("The date was corrected to 11 March") and "Your documents differ: " in revised.split("Also in your documents")[0]
+
+
 def test_differ_in_a_comparison_of_two_named_things_does_not_ask_for_both_sides():
     assert not plain.sides_asked("what about pooled across all sites, and did 2016 vs 2017 differ")
     assert not plain.sides_asked("difference between the two wren chairs")
@@ -983,6 +1132,10 @@ def test_two_pack_sizes_of_one_product_are_said_to_differ():
     also = ("The Halverine sachet is orange [1].\n\nAlso in your documents\n\n- Ward 7 Pocket Formulary (10 Nov 2025): Halverine is presented as a 15 g foil sachet [2].\n"
             "- Ward 7 Pocket Formulary (10 Nov 2025): HalVERine 25 g sachets are shown in a container [3].")
     assert plain.pack_sizes(also).endswith("\n\nThe sizes differ: your documents give the Halverine sachet as 15 g [2] and as 25 g [3].")
+    shown = (1, 'A photograph of an orange sachet, labeled with "Halverine" and "HLV 15".', "picture")
+    assert plain.pack_sizes(also, [shown]).endswith('as 25 g [3]. The sachet in the picture is marked "HLV 15" [1].')
+    assert plain.pack_sizes(also, [(2, shown[1], "picture")]).endswith("as 25 g [3].")
+    assert plain.pack_sizes(also, [shown, (1, 'A box marked "25 g".', "picture")]).endswith("as 25 g [3].")
     for same in (also.replace("25 g", "15 g"), also.replace("HalVERine 25", "Salvorine 25"), also + " They differ [2].",
                  "Plant garlic 5 cm deep [1]. Keep 15 cm apart [2]."):
         assert plain.pack_sizes(same) == same
@@ -1034,6 +1187,26 @@ def test_a_question_about_a_photo_is_tried_again_with_more_picture_descriptions(
     assert seen[0][0][2] == "picture" and len(seen[0]) == 9
     plain.restated(No(), "what colour was the ladle", "Your documents don't say this.", sources, quotes)
     assert len(seen[2]) == 8
+
+
+def test_a_denial_about_a_map_is_replaced_only_by_what_a_picture_shows(store):
+    """ux-11 historian: "what's the mill labelled as on the plat map" was denied rightly; the second try named the mill from a newspaper headline."""
+    class Says:
+        def __init__(self, answer):
+            self.answer = answer
+
+        def ask(self, messages, **kw):
+            return {"answered": True, "answer": self.answer}
+    sources = answer.Sources(store)
+    doc = store.db.execute("SELECT id FROM docs").fetchone()[0]
+    for page in (1, 2):
+        sources.number(doc, page)
+    quotes = [(1, "FIRE AT THE VANDERMULLEN MILL", "passage"), (2, "A plat map with Depot Road; the lettering on the mill can't be read.", "picture")]
+    denied = "Your documents don't say this."
+    q = "what's the mill labelled as on the plat map"
+    assert plain.restated(Says("The mill is labelled as the Vandermullen Mill [1]."), q, denied, sources, quotes) == denied
+    assert plain.restated(Says("The mill is labelled Depot Mill [2]."), q, denied, sources, quotes) == "The mill is labelled Depot Mill [2]."
+    assert plain.restated(Says("It was the Vandermullen Mill [1]."), "what was the mill called", denied, sources, quotes) == "It was the Vandermullen Mill [1]."
 
 
 def test_a_label_from_prose_is_not_given_as_the_label_on_the_map():
@@ -1146,16 +1319,21 @@ def test_a_sentence_that_a_page_gives_no_number_is_marked_where_the_page_answers
                " and repair on the notice required by law. In an emergency the Landlord may enter without prior notice.")
     sources = answer.Sources(s)
     sources.number(doc, 5)
-    lead = '"Residential Lease Agreement – Unit 4B, 218 Linnet Street" (12 Aug 2024), page 5, gives no number for this [1].'
+    for lead in ('"Residential Lease Agreement – Unit 4B, 218 Linnet Street" (12 Aug 2024), page 5, gives no number for this [1].',
+                 'No number is given for this in "Residential Lease Agreement – Unit 4B, 218 Linnet Street" (12 Aug 2024), page 5 [1].'):
+        _marked_where_the_page_answers(lead, sources)
+    from pdfrag import places
+    assert places.not_given("The documents do not state the date F-2291 was paid, but a payment of 2,580.00 was made on 14 Mar [1].") is None
+    assert places.not_given("Keep the request number until the work is finished [1].") is None
+
+
+def _marked_where_the_page_answers(lead, sources):
     out = answer.done(lead + " The Landlord must give the notice required by law for inspection, measurement and repair, and may enter without prior notice"
                       " in an emergency [1].", sources)
     first, second = out["marks"]
     assert first["parts"] == second["parts"] and any("9.3" in p for p in first["parts"]) and not any("request number" in p for p in first["parts"])
     alone = answer.done(lead, sources)["marks"][0]  # nothing else cites the page: no part is chosen by the missing word
     assert not any("request number" in p for p in alone["parts"])
-    from pdfrag import places
-    assert places.not_given("The documents do not state the date F-2291 was paid, but a payment of 2,580.00 was made on 14 Mar [1].") is None
-    assert places.not_given("Keep the request number until the work is finished [1].") is None
 
 
 def test_the_room_for_evidence_is_reckoned_from_what_stands_in_the_prompt():
@@ -1176,7 +1354,6 @@ def test_the_bigger_room_is_only_for_comparisons():
     """g42 and g44: the bigger room lost on common questions (-0.22, -0.26 against g40) and won on hard ones; comparisons keep it (ux-9 researcher)."""
     assert plain.COMPARE.search("how does the replication compare with the first study")
     assert not plain.COMPARE.search("how much notice does the landlord give")
-
 
 
 def test_an_also_line_takes_the_date_of_the_part_it_cites():
@@ -1209,6 +1386,11 @@ def test_the_clock_caution_is_only_for_a_picture_of_a_clock_and_only_once():
     out = plain.pictured("The clock shows 4:15 [1]. So the seance began after 4:15 [1].", clock)
     assert out.count("clock hands are often misread") == 1 and out.count("picture") == 1
     assert plain.pictured("They met at 4:15 [2].", clock + [(2, "Minutes of the meeting.", "passage")]) == "They met at 4:15 [2]."  # no picture cited
+    legend = [(3, "PERMITTED TRADING | 00:00 | 22:00 | Zone B: 07:00-22:00\nThe diagram is a circular clock face with three rings. To the right of the"
+                  " clock is a box: “Zone B: 07:00–22:00”.", "picture")]
+    assert plain.pictured("Zone B trades until 22:00 [3].", legend) == "Zone B trades until 22:00 (read from a picture) [3]."
+    hands = [(3, legend[0][1] + "\nA clock above the door, its hands at about 4:10.", "picture")]
+    assert "clock hands" in plain.pictured("The clock over the door shows 4:10 [3].", hands)
 
 
 def test_an_also_line_that_only_introduces_the_same_document_goes():
@@ -1241,3 +1423,473 @@ def test_an_answer_about_another_person_of_that_name_becomes_a_denial():
     lease = ["Under this Lease the tenant may receive clients. See My Home in the app.", "Residential Lease - Unit 4B"]
     said = 'The "Residential Lease" (12 Aug 2024) permits five visits a week [1].'
     assert plain.someone_else("but my lease says i can??", said, lease) == said  # a pronoun is no name (legal-24)
+
+
+def test_the_window_hears_how_far_the_pages_are_read(monkeypatch):
+    said = [{"choices": [{"delta": {"role": "assistant", "content": None}}], "prompt_progress": {"total": 5000, "cache": 1000, "processed": 3000}},
+            {"choices": [], "prompt_progress": {"total": 5000, "cache": 1000, "processed": 5000}},
+            {"choices": [{"delta": {"content": "Notes:\n- a\n\nAnswer: "}}]}, {"choices": [{"delta": {"content": "Ten [1]."}}]}]
+    sent = []
+
+    def opened(request, timeout):
+        sent.append(json.loads(request.data))
+        return io.BytesIO(b"".join(b"data: " + json.dumps(s).encode() + b"\n\n" for s in said) + b"data: [DONE]\n\n")
+
+    monkeypatch.setattr(answer.urllib.request, "urlopen", opened)
+    chat = answer.Chat.__new__(answer.Chat)
+    chat.port, chat.key, chat.think, chat.effort, chat.mute = 1, "k", False, "", {}
+    pieces = list(chat.stream([]))
+    assert sent[0]["return_progress"] is True
+    assert [p.share for p in pieces if isinstance(p, answer.Read)] == [0.5, 1.0]
+    assert "".join(p for p in pieces if p) == "Notes:\n- a\n\nAnswer: Ten [1]."
+    seen = list(plain.after_notes(pieces))
+    assert [p.share for p in seen if isinstance(p, answer.Read)] == [0.5, 1.0] and "".join(p for p in seen if p) == "Ten [1]."
+
+
+def test_a_comparison_read_whole_also_reads_the_first_study_it_refers_to(tmp_path):
+    s, vec = Store(tmp_path / "library.db"), Vectors().texts([0])[0]
+    ids = {}
+    for key, title, dated, text in (
+        ("orig", "Exudate pulses prime old carbon in loess subsoil", "2014-03-11", "Repeated exudate pulses increased subsoil carbon loss by +38% over 21 days."),
+        ("rep", "Preregistered replication of subsoil priming", "2019-06-17", "The replication found no evidence of subsoil priming (-3%)."),
+    ):
+        ids[key] = doc = s.add_doc(key, tmp_path / f"{key}.pdf", title, dated=dated)
+        s.add_page(doc, 1, "text", text, "", (600, 800), 1.0, False)
+        s.add_passages(doc, [(1, "text", "Results", text, [0, 0, 10, 10], vec)])
+        s.finish_doc(doc, 1, "done", "")
+    chat = Chat(says="No priming [1].", whole=f"#{ids['rep']}", points=["No priming was found (-3%)."])
+    events = run(s, chat, "did the replication find priming in the subsoil, and how does that compare with the first study")
+    reading = [d for e in events if e.get("reading") for d, _ in e["reading"]]
+    assert ids["rep"] in reading and ids["orig"] in reading
+    chat = Chat(says="No priming [1].", whole=f"#{ids['rep']}", points=["No priming was found (-3%)."])
+    events = run(s, chat, "give me a summary of the replication")
+    assert [d for e in events if e.get("reading") for d, _ in e["reading"]] == [ids["rep"]]
+
+
+def test_a_value_keeps_the_obligation_its_own_sentence_puts_on_it():
+    shown = {1: '"Service Bulletin SB-14", page 2\nThis bulletin revises the caliper bracket bolt torque from 115 N·m to 128 N·m; the bolts are now single-use and must be replaced whenever removed. Fit the new bolts dry.'}
+    out = plain.heeded("Tighten the caliper bracket bolts to 128 N·m [1].", shown)
+    assert out == "Tighten the caliper bracket bolts to 128 N·m [1]. The bolts are now single-use and must be replaced whenever removed [1]."
+    said = "Tighten them to 128 N·m [1]. The bolts are single-use and must be replaced whenever removed [1]."
+    assert plain.heeded(said, shown) == said
+    plain_page = {1: '"Manual", page 4\nThe wheel nuts take 128 N·m. Check them after 50 km.'}
+    assert plain.heeded("The wheel nuts take 128 N·m [1].", plain_page) == "The wheel nuts take 128 N·m [1]."
+    assert plain.heeded("The documents do not say [1].", shown) == "The documents do not say [1]."
+    elsewhere = {1: '"Manual", page 4\nThe wheel nuts take 128 N·m. You must never drive with a loose wheel.'}
+    assert plain.heeded("The wheel nuts take 128 N·m [1].", elsewhere) == "The wheel nuts take 128 N·m [1]."
+
+
+def test_a_significance_threshold_is_not_the_first_studys_result(tmp_path):
+    s, vec = Store(tmp_path / "library.db"), Vectors().texts([0])[0]
+    for key, title, dated, texts in (
+        ("orig", "Exudate pulses prime old carbon in loess subsoil", "2014-03-11", ["Subsoil priming is the loss of old carbon after fresh inputs; differences were tested at a significance level of 0.05.",
+                                                                                 "Jars of loess subsoil were pulsed weekly.",
+                                                                                 "By day 21 the cumulative soil-derived CO2 was 38% higher than in controls (P = 0.004)."]),
+        ("rep", "Preregistered replication of subsoil priming", "2019-06-17", ["The replication found no evidence of subsoil priming (-3%)."]),
+    ):
+        doc = s.add_doc(key, tmp_path / f"{key}.pdf", title, dated=dated)
+        for n, text in enumerate(texts, 1):
+            s.add_page(doc, n, "text", text, "", (600, 800), 1.0, False)
+            s.add_passages(doc, [(n, "text", "Results", text, [0, 0, 10, 10], vec)])
+        s.finish_doc(doc, len(texts), "done", "")
+    sources = answer.Sources(s)
+    orig = s.db.execute("SELECT id FROM docs WHERE title LIKE 'Exudate%'").fetchone()[0]
+    quotes = [(sources.number(orig, 1), "Subsoil priming is the loss of old carbon after fresh inputs; differences were tested at a significance level of 0.05.", "passage"),
+              (sources.number(orig, 2), "Jars of loess subsoil were pulsed weekly.", "passage")]
+    seen = {(False, q[1]) for q in quotes}
+    out = plain.earliest_source(s, Vectors(), "priming subsoil", True, sources, quotes, seen)
+    assert any("38% higher" in t for _, t, _ in out[2:])
+    assert plain.resulted("38% higher (P = 0.004)") and not plain.resulted("with P < 0.05 taken as significant")
+
+
+def test_a_label_named_by_the_maps_own_document_leads_after_a_bare_denial():
+    from types import SimpleNamespace
+    sources = SimpleNamespace(pages=[("survey", 1), ("survey", 5), ("paper", 3)])
+    text = ('Your documents do not provide a specific label for the mill on the plat map.\nAlso in your documents:\n'
+            '- "Survey and Plat of the Town" (13 Jun 1926): The text refers to it as Mill No. 2 [1].\n- "The Weekly Sentinel" (5 Oct 1923): It is called Cortwen Mill [3].')
+    got = plain.also_label("what's the mill labelled as on the plat map", text, sources, {2})
+    assert got.startswith('The text names it "Mill No. 2" [1], but the app found no label for the mill on the map itself [2].')
+    assert '\n\nThe text ("Survey and Plat of the Town" (13 Jun 1926)): The text refers to it as Mill No. 2 [1].' in got
+    assert plain.prose_label("what's the mill labelled as on the plat map", got, [(1, "Bench mark on the door sill.", "passage")]) == got
+    other = plain.also_label("what's the bridge labelled as on the plat map", text, sources, {2})
+    assert other.startswith("The app found no label for the bridge on the map itself [2].") and "What the text says, not the map" in other
+    assert got.endswith("Cortwen Mill [3].") and plain.DENIAL.search(plain.parts(got)[0]) is None
+    assert plain.also_label("what's the mill labelled as on the plat map", text, sources, set()) == text
+    assert plain.also_label("what's the mill labelled as on the plat map", text.replace("[1]", "[3]"), sources, {2}) == text.replace("[1]", "[3]")
+    assert plain.also_label("who owned the mill", text, sources, {2}) == text
+
+
+def test_a_clock_fits_when_a_page_beside_its_picture_holds_the_asked_words(tmp_path):
+    s = Store(tmp_path / "library.db")
+    sources = answer.Sources(s)
+    book = s.add_doc("book", tmp_path / "book.pdf", "The Errand")
+    other = s.add_doc("other", tmp_path / "other.pdf", "Upstairs")
+    s.add_page(book, 15, "text", "The lighthouse stood above the harbour.", "", (600, 800), 1.0, False)
+    s.add_page(book, 16, "text", "x", "", (600, 800), 1.0, False)
+    s.add_page(other, 1, "text", "A kitchen.", "", (600, 800), 1.0, False)
+    for doc, page in ((other, 1), (book, 16)):
+        sources.number(doc, page)
+    quotes = [(1, "A kitchen.\nClose-up clock reading: 3:53", "picture"), (2, "A room with a stove.\nClose-up clock reading: 4:10", "picture")]
+    got = plain.clock_time("time on the clock in the lighthouse", "Your documents don't say this.", quotes, sources)
+    assert got.startswith("The clock in this picture seems to show 4:10 (read from the picture, not from any text) [2].") and "[1]" in got
+
+
+def test_a_must_clause_in_the_sentence_after_the_value_is_heeded():
+    passage = ("Effective immediately, SB-T350-22-04 revises the front caliper bracket bolt tightening torque from 115 N·m to 128 N·m. In addition, the caliper bracket bolts"
+               " are now single-use fasteners supplied with factory pre-applied threadlocker and must be replaced whenever removed during brake, hub, or front suspension service.")
+    first = "The front caliper bracket bolt torque for the Korvane T350 is 128 N·m [1]."
+    got = plain.heeded(first, {1: passage})
+    assert got == first + " The caliper bracket bolts are now single-use fasteners supplied with factory pre-applied threadlocker and must be replaced whenever removed during brake, hub, or front suspension service [1]."
+    other = passage.replace("In addition, the caliper bracket bolts", "Shop rags")
+    assert plain.heeded(first, {1: other}) == first
+
+
+def test_a_method_setting_is_not_a_result_and_a_share_in_a_table_is():
+    assert not plain.resulted("Soil cores were taken at 30–60 cm and incubated at 15 °C with 50 g of soil per jar.")
+    assert not plain.resulted("A priming effect was reported only where the difference was significant at P < 0.05.")
+    assert plain.resulted("Treatment: ARE, three pulses; Priming (%): +38")
+    assert plain.resulted("Respiration rose to 569 µg per g in the treated jars.")
+    assert plain.resulted("The effect was 38 % over 21 days.")
+
+
+def test_a_picture_answer_in_other_words_says_which_asked_words_it_lacks():
+    quotes = [(1, "A blue bowl of soup with a spoon.", "picture"), (2, "Stock: 1.2 litres", "passage")]
+    said = "In the illustration of a blue bowl of soup, the spoon has a light orange handle and a dark brown head [1]."
+    got = plain.worded("blue pot photo what colour was the ladle", said, quotes)
+    assert got == said + ' Check on the page that this is the picture you mean: its description doesn\'t use "pot" or "ladle".'
+    assert plain.worded("blue bowl photo what colour was the spoon", said, quotes) == said
+    assert plain.worded("blue pot photo what colour was the ladle", said, [(1, "A blue pot with a ladle.", "picture")]) == said
+    assert plain.worded("blue pot photo what colour was the ladle", "It is 1.2 litres [2].", quotes) == "It is 1.2 litres [2]."
+
+
+def test_a_named_claim_quotes_the_row_that_names_it_not_only_the_caption():
+    from pdfrag.places import quoted
+    page = ("Table 1. Theatre posters by venue and print shop\n\n| Venue | Plates | Print shop |\n|---|---|---|\n| Tidemill Hall | 21, 22 | Ferrule & Sons |\n"
+            "| Quay Rooms | 23 | Larch Press |")
+    claim = "The posters for Tidemill Hall were printed by Ferrule & Sons for theatre posters [5]."
+    got = quoted(claim, ["Table 1. Theatre posters by venue and print shop"], page)
+    assert any("Ferrule & Sons" in q for q in got), got
+
+
+def test_a_year_and_a_month_name_do_not_mark_a_second_part_by_themselves():
+    page = ("| Date | Type | Details | Money out | Money in | Balance |\n|---|---|---|---|---|---|\n"
+            "| 14 Mar | FP | FENWRIGHT FIXINGS FF 240306 | 2,580.00 | | 115,739.17 |\n| 28 Mar | DD | MARTON & SONS | 4,080.00 | | 111,659.17 |\n\n"
+            "The charge for the period 1 February to 29 February 2024 was debited on 28 March. It is included in money out above.")
+    from pdfrag.places import told_by
+    got = told_by("Probably: Invoice F-2291 was paid on 14 March 2024 for the amount of £2,580.00", page)
+    assert len(got) == 1 and "FENWRIGHT" in got[0]
+
+
+def test_a_citation_written_out_becomes_the_marker_of_its_page(tmp_path):
+    s = Store(tmp_path / "library.db")
+    sources = answer.Sources(s)
+    tale = s.add_doc("a", tmp_path / "tale.pdf", "The Lamplighter's Errand")
+    deed = s.add_doc("b", tmp_path / "deed.pdf", "Amendments No. 1 and No. 2 to the Lease")
+    s.db.execute("UPDATE docs SET dated = ? WHERE id = ?", ("2021-03-04", tale))
+    for doc, page in ((tale, 11), (tale, 19), (deed, 3)):
+        s.add_page(doc, page, "text", "x")
+        sources.number(doc, page)
+    assert plain.raw_cites('The clock shows 4:10 ["The Lamplighter\'s Errand" (4 Mar 2021), 12].', sources) == "The clock shows 4:10 [1]."
+    assert plain.raw_cites('It shows 4:10 [2] ["The Lamplighter\'s Errand", page 18].', sources) == "It shows 4:10 [2] [2]."
+    assert plain.raw_cites('Parking is free ["Amendments No. 1 and No. 2 ..." (4 Aug 2025), 3].', sources) == "Parking is free [3]."
+    assert plain.raw_cites('Parking is free [The Lamplighter\'s Errand, p. 19; "Amendments No. 1 and No. 2 to the Lease", 3].', sources) == "Parking is free [2][3]."
+    assert plain.raw_cites('Rent rises ["Tenancy Rules" (1 Jan 2020), 4].', sources) == "Rent rises."
+    for same in ("It is [1].", 'He said ["never"] twice.', "Use [see below] and [Note, 4].", "[link](http://x) [1, 2]."):
+        assert plain.raw_cites(same, sources) == same
+
+
+def test_a_claim_whose_words_stand_on_another_shown_page_of_its_document_cites_that_page(tmp_path):
+    s = Store(tmp_path / "library.db")
+    sources = answer.Sources(s)
+    soup = s.add_doc("a", tmp_path / "soup.pdf", "Weeknight Soups")
+    cat = s.add_doc("b", tmp_path / "cat.pdf", "Poster Catalogue")
+    for doc, page, text in ((soup, 6, "Method: bring 1.2 litres of stock to the boil."), (soup, 5, "Ingredients: 1.2 litres of vegetable or light chicken stock, 2 leeks."),
+                            (soup, 7, "Serve with bread."), (cat, 1, "Introduction. This catalogue lists posters from many shops."),
+                            (cat, 11, "| Plate 14 | Brass Orchard workshop | theatre poster |")):
+        s.add_page(doc, page, "text", text)
+        sources.number(doc, page)
+    q = "how much stock for the soup"
+    assert plain.elsewhere("Use 1.2 litres of vegetable or light chicken stock [1].", sources, q) == "Use 1.2 litres of vegetable or light chicken stock [1][2]."
+    assert plain.elsewhere("The plates were printed by the Brass Orchard workshop [4].", sources, "who printed the plates") == (
+        "The plates were printed by the Brass Orchard workshop [5].")
+    for same in ("Use 1.2 litres of stock [1].", "Use the vegetable stock [1].", "Use 1.2 litres of vegetable or light chicken stock [2].",
+                 "Use vegetable or light chicken stock with bread and boil [1][4].", "No marker here at all, vegetable chicken."):
+        assert plain.elsewhere(same, sources, q) == same
+    assert plain.elsewhere("Use 1.2 litres of vegetable or light chicken stock [1].", sources, "vegetable or light chicken stock?") == (
+        "Use 1.2 litres of vegetable or light chicken stock [1].")
+
+
+def test_a_denial_that_cites_what_the_documents_say_instead_is_not_retried(store):
+    class Says:
+        def ask(self, messages, **kw):
+            return {"answered": True, "answer": "The Property Manager shall arrange access to the meter cupboard on reasonable notice [1]."}
+    sources = answer.Sources(store)
+    doc = store.db.execute("SELECT id FROM docs").fetchone()[0]
+    for page in (1, 2):
+        sources.number(doc, page)
+    quotes = [(1, "the Property Manager shall arrange access on reasonable notice", "passage"), (2, "access on the notice required by law", "passage")]
+    q = "how much notice does the landlord have to give before coming in"
+    scoped = "The documents do not specify a number of days, stating instead that access is on the notice required by law [2]."
+    assert plain.restated(Says(), q, scoped, sources, quotes) == scoped
+    facts = "The documents don't say this for 2027. Parking is $0.00 for the remainder of the Term [2]."
+    assert plain.restated(Says(), q, facts, sources, quotes) == facts
+    assert plain.restated(Says(), q, "Your documents don't say this.", sources, quotes).startswith("The Property Manager")
+
+
+def test_an_amount_on_the_next_page_of_the_same_invoice_is_cited_there(tmp_path):
+    s = Store(tmp_path / "library.db")
+    sources = answer.Sources(s)
+    bank = s.add_doc("a", tmp_path / "bank.pdf", "Bank statements")
+    bills = s.add_doc("b", tmp_path / "bills.pdf", "Supplier invoices")
+    s.add_page(bank, 4, "text", "14 Mar FENWRIGHT FIXINGS 2,580.00")
+    for page, text in ((6, "Invoice K-1140 account HR-041 total 2,580.00"), (7, "Invoice F-2291 of 15 February 2024 account HR-041 order PO-0118"),
+                       (8, "Order PO-0118 account HR-041 VAT 430.00 Invoice Total Due 2,580.00"), (9, "Invoice F-2584 account HR-041")):
+        s.add_page(bills, page, "text", text)
+    sources.number(bank, 4)
+    sources.number(bills, 7)
+    assert plain.runs_on("Invoice F-2291 for £2,580.00 [2] was paid on 14 March 2024 [1].", sources) == (
+        "Invoice F-2291 for £2,580.00 [2][3] was paid on 14 March 2024 [1].")
+    assert sources.pages[2] == (bills, 8)
+    for same in ("Invoice F-2291 is dated 15 February 2024 [2].", "The invoice for £2,580.00 [2] was paid [1].", "Invoice F-2291 for £9,999.00 [2] was paid [1].",
+                 "Invoice F-2291 for £2,580.00 [2][3] was paid [1]."):
+        assert plain.runs_on(same, sources) == same
+
+
+def test_a_scoped_denial_gives_way_only_to_the_kind_of_value_asked_for(store):
+    class Says:
+        def __init__(self, answer):
+            self.answer = answer
+
+        def ask(self, messages, **kw):
+            return {"answered": True, "answer": self.answer}
+    sources = answer.Sources(store)
+    doc = store.db.execute("SELECT id FROM docs").fetchone()[0]
+    for page in (1, 2):
+        sources.number(doc, page)
+    quotes = [(1, "14 Mar FENWRIGHT FIXINGS 2,580.00", "passage"), (2, "all Fenwright invoices agreed to the bank statements", "passage")]
+    denied = "The documents do not state the date for invoice F-2291, but they confirm that all Fenwright invoices agreed to the bank statements [2]."
+    paid = "Invoice F-2291 was paid on 14 March 2024 [1]."
+    assert plain.restated(Says(paid), "when did we pay invoice F-2291", denied, sources, quotes) == paid
+    assert plain.restated(Says("Invoice F-2291 was paid by bank transfer [1]."), "when did we pay invoice F-2291", denied, sources, quotes) == denied
+    assert plain.restated(Says(paid), "who paid invoice F-2291", denied, sources, quotes) == denied
+
+
+def test_a_denial_about_a_year_stands_when_the_retry_cites_no_page_naming_it(tmp_path):
+    class Says:
+        def ask(self, messages, **kw):
+            return {"answered": True, "answer": "Parking is $0.00 for the rest of the term, so the rent in 2027 depends on when the term ends [1]."}
+    s = Store(tmp_path / "library.db")
+    sources = answer.Sources(s)
+    doc = s.add_doc("a", tmp_path / "lease.pdf", "Lease")
+    s.add_page(doc, 1, "text", "Parking is $0.00 for the remainder of the term.")
+    s.add_page(doc, 2, "text", "From 1 January 2027 parking is $0.00 for the rest of the term.")
+    for page in (1, 2):
+        sources.number(doc, page)
+    denied, q = "Your documents don't say whether the rent for parking can go up in 2027.", "can the parking rent go up in 2027"
+    assert plain.restated(Says(), q, denied, sources, [(1, "Parking is $0.00", "passage")]) == denied
+    sources.pages[0] = (doc, 2)
+    assert plain.restated(Says(), q, denied, sources, [(1, "Parking is $0.00", "passage")]).startswith("Parking is $0.00")
+
+
+def test_an_uncited_sentence_with_numbers_gets_the_one_page_that_says_it(tmp_path):
+    s = Store(tmp_path / "library.db")
+    sources = answer.Sources(s)
+    lease = s.add_doc("a", tmp_path / "lease.pdf", "Lease")
+    beasts = s.add_doc("b", tmp_path / "beasts.pdf", "Bestiary")
+    for doc, page, text in ((lease, 1, "This lease of Unit 4B begins on 12 August 2024 and the rent is 1,450 a month."), (lease, 2, "Parking costs 0.00 for the remainder of the term."),
+                            (beasts, 5, "Ashen Chorister: CR 1/2 creature, HP 13, AC 11"), (beasts, 9, "Brine Wight: CR 6 creature, HP 90, AC 15")):
+        s.add_page(doc, page, "text", text)
+        sources.number(doc, page)
+    assert plain.uncited("Parking is free [2]. The lease of the unit begins on 12 August 2024.", sources) == (
+        "Parking is free [2]. The lease of the unit begins on 12 August 2024 [1].")
+    assert plain.uncited("The Ashen Chorister (2 Nov 2022) is a CR 1/2 creature with 13 HP and 11 AC, while the Brine Wight is a CR 6 creature with 90 HP and 15 AC.", sources) == (
+        "The Ashen Chorister (2 Nov 2022) is a CR 1/2 creature with 13 HP and 11 AC [3], while the Brine Wight is a CR 6 creature with 90 HP and 15 AC [4].")
+    for same in ("The lease begins on 12 August 2024 and ends in 2031.", "The lease of the unit begins on 12 August 2024 [1].", "The lease is a long one.",
+                 "Your documents don't say this for 2024."):
+        assert plain.uncited(same, sources) == same
+    assert [t for t, _ in answer.sentences("The bench is £360 (inc. VAT) [1]. It is oak [2].")] == ["The bench is £360 (inc. VAT) [1].", "It is oak [2]."]
+    assert plain.raw_cites("Carbon was higher at day 21 [2, 11 Mar 2014].", sources) == "Carbon was higher at day 21 [2]."
+
+
+def test_an_also_line_with_a_new_number_for_the_question_stays():
+    text = ('The chairs are sold in pairs [2].\n\nAlso in your documents:\n- "Spring Collection 2024" (1 Feb 2024): Delivery is £35 per order [2].\n'
+            '- "Spring Collection 2024" (1 Feb 2024): The chairs come in pairs [2].\n- "Spring Collection 2024" (1 Feb 2024): The chairs were first made in 2019 [2].\n'
+            '- "Spring Collection 2024" (1 Feb 2024): Cushions weigh 900 g [2].')
+    assert plain.repeated(text, "two chairs delivered total cost") == (
+        'The chairs are sold in pairs [2].\n\nAlso in your documents:\n- "Spring Collection 2024" (1 Feb 2024): Delivery is £35 per order [2].')
+    told = text.replace('sold in pairs', 'sold at £275')
+    assert '£35' not in plain.repeated(told, "two chairs delivered total cost")
+
+
+def test_a_marker_moves_to_the_page_the_sentence_names_when_that_page_says_it(tmp_path):
+    s = Store(tmp_path / "library.db")
+    sources = answer.Sources(s)
+    doc = s.add_doc("a", tmp_path / "plot.pdf", "Planting Notes")
+    s.add_page(doc, 2, "text", "Beans and peas go in after the frost.")
+    s.add_page(doc, 3, "text", "Ruth makes a courgette loaf from the glut.")
+    sources.number(doc, 2)
+    assert plain.own_page("Ruth's courgette loaf is on page 3 [1].", sources) == "Ruth's courgette loaf is on page 3 [2]."
+    assert sources.pages[1] == (doc, 3)
+    assert plain.own_page("Beans and peas are on page 3 [1].", sources) == "Beans and peas are on page 2 [1]."
+
+
+def test_a_line_with_another_number_for_the_asked_thing_or_the_asked_item_must_stay():
+    first = "The mill ran fourteen looms after it reopened [1]."
+    assert plain.must_stay("how many looms did the mill have", first, '- "Letters" (3 Mar 1921): Greta counted eleven looms, two of them idle [4].')
+    assert not plain.must_stay("how many looms did the mill have", first, '- "Letters" (3 Mar 1921): The mill ran 14 looms [4].')
+    assert not plain.must_stay("how many looms did the mill have", first, '- "Letters" (3 Mar 1921): The dye house had 9 vats [4].')
+    assert plain.must_stay("who holds the deposit for unit 4", "Unit 4B's deposit is held by Harrowgate [1].", '- "Commercial Lease": The deposit for Unit 4 is held by Kelderby Estates [2].')
+    assert plain.must_stay("height at 8am low water 6am", "It rises 3/12 of the range [1].", '- "Past Papers": At 08:00 the height is 1.7 m [3].')
+    assert not plain.must_stay("rent in May 2024", "The rent is 900 [1].", '- "Lease": The term starts in May 2024 [2].')
+
+
+def test_a_claim_cites_the_shown_page_that_holds_the_most_of_it(tmp_path):
+    s = Store(tmp_path / "library.db")
+    sources = answer.Sources(s)
+    doc = s.add_doc("a", tmp_path / "posters.pdf", "Paper Weather")
+    for page, text in ((1, "A printers' index follows the plates."), (4, "Brass Orchard summer concert"), (11, "Tidemill Press, workshop for the Brass Orchard plates")):
+        s.add_page(doc, page, "text", text)
+        sources.number(doc, page)
+    assert plain.elsewhere("Tidemill Press is the workshop for the Brass Orchard plates [1].", sources, "who printed the hall posters") == (
+        "Tidemill Press is the workshop for the Brass Orchard plates [3].")
+
+
+def test_a_condition_of_a_clause_is_not_given_as_what_the_party_owes(monkeypatch):
+    class One:
+        pages = [(1, 5)]
+    page = "### 9.3 Access\n\nThe Tenant shall give the Landlord access to the Premises for repair on the notice required by law. The Tenant shall pay the rent on the first."
+    monkeypatch.setattr(plain, "page_text", lambda sources, doc, number: page)
+    said = "No number of days is given, only that the Tenant must provide the notice required by law for repair [1]."
+    assert plain.duty(said, One()) == "No number of days is given, only that the Tenant shall give the Landlord access to the Premises for repair on the notice required by law [1]."
+    right = "The Tenant must pay the rent on the first [1]."
+    assert plain.duty(right, One()) == right
+    clause = "The Tenant shall give the Landlord access to the Premises for repair on the notice required by law"
+    long = "The Tenant must provide the notice required by law for inspection, measurement, and repair of the whole of the unit and all of its fittings, though the Landlord may enter without prior notice in an emergency to the extent permitted by law [1]."
+    assert plain.duty(long, One()) == clause + ", though the Landlord may enter without prior notice in an emergency to the extent permitted by law [1]."
+    endless = "The Tenant must provide the notice required by law for " + "each and every room, " * 20 + "always [1]."
+    assert plain.duty(endless, One()) == endless
+
+
+def test_of_several_markers_the_page_that_holds_the_claims_figures_comes_first(monkeypatch):
+    class Two:
+        pages = [(1, 1), (1, 11), (2, 4)]
+    held = {1: "A printers' index follows the plates.", 11: "Brass Orchard | Tidemill Press, Tidemill", 4: "The estimate was −3% (not significant)."}
+    monkeypatch.setattr(plain, "page_text", lambda sources, doc, number: held[number])
+    assert plain.shown_first('- "Paper Weather" (5 Nov 2022): the Brass Orchard plates are by Tidemill Press [1][2].', Two()).endswith("Press [2][1].")
+    assert plain.shown_first("The replication gives -3% [1][3].", Two()) == "The replication gives -3% [3][1]."
+    for same in ("The replication gives -3% [3][1].", "Plates are listed [1][2].", "The replication gives -4% [1][3]."):
+        assert plain.shown_first(same, Two()) == same
+
+
+def small_library(tmp_path, docs):
+    vec = Vectors().texts([0])[0]
+    s = Store(tmp_path / "library.db")
+    for title, dated, texts in docs:
+        doc = s.add_doc(title, tmp_path / f"{title}.pdf", title, dated=dated)
+        for n, text in enumerate(texts, 1):
+            s.add_page(doc, n, "text", text, "", (600, 800), 1.0, False)
+            s.add_passages(doc, [(n, "text", "", text, [0, 0, 10, 10], vec)])
+        s.finish_doc(doc, len(texts), "done", "")
+    return answer.Sources(s)
+
+
+def test_the_page_beside_the_cited_one_that_holds_the_claims_phrase_is_cited_too(tmp_path):
+    sources = small_library(tmp_path, [("The Painted Table", "2020-01-01", ["Red lentil soup: 1.2 litres vegetable or light chicken stock, 1 onion.",
+                                                                          "Pour in the 1.2 litres of stock. Serve with vegetable crisps or light bread."])])
+    one = sources.number(1, 2)
+    text = f"Red lentil soup needs 1.2 litres of vegetable or light chicken stock [{one}]."
+    got = plain.next_page(text, sources, "red lentil soup how much stock")
+    assert got.endswith("[1][2].") and sources.pages == [(1, 2), (1, 1)]
+    same = "Pour in the 1.2 litres of stock and serve [1]."
+    assert plain.next_page(same, sources, "how do I finish the soup") == same
+
+
+def test_the_original_study_that_was_given_but_not_cited_speaks_for_itself(tmp_path):
+    import types
+    sources = small_library(tmp_path, [("Exudate pulses", "2014-03-12", ["Exudate pulses raised subsoil carbon loss by 38% over the control."]),
+                                       ("A replication", "2019-05-01", ["The replication estimate was -3% and not significant."])])
+    old, new = sources.number(1, 1), sources.number(2, 1)
+    quotes = [(new, "The replication estimate was -3% and not significant.", "passage"), (old, "Exudate pulses raised subsoil carbon loss by 38% over the control.", "passage")]
+    text = f"The replication found -3% [{new}], unlike the first study [{new}]."
+    says = lambda t: types.SimpleNamespace(ask=lambda *a, **k: {"found": True, "says": t})
+    got = plain.own_account(says("Subsoil carbon loss rose by 38%."), "how does it compare with the first study", text, sources, quotes, 1)
+    assert got == text + f' "Exudate pulses" (12 Mar 2014) itself: Subsoil carbon loss rose by 38% [{old}].'
+    assert plain.own_account(says("Subsoil carbon loss rose by 45%."), "q", text, sources, quotes, 1) == text
+    cites_it = text + f" It gave 38% [{old}]."
+    assert plain.own_account(says("Subsoil carbon loss rose by 38%."), "q", cites_it, sources, quotes, 1) == cites_it
+
+
+def _library(tmp_path, *docs):
+    s = Store(tmp_path / "library.db")
+    sources = answer.Sources(s)
+    for k, (title, dated, pages) in enumerate(docs):
+        doc = s.add_doc(f"sha{k}", tmp_path / f"{k}.pdf", title, dated=dated)
+        for n, said in enumerate(pages, 1):
+            s.add_page(doc, n, "text", said)
+            sources.number(doc, n)
+    return sources
+
+
+def test_who_gets_the_notice_is_not_turned_round_when_the_receiver_stands_before_with(tmp_path):
+    clause = "The Tenant shall give the Landlord access to the Premises for repair on the notice required by law."
+    sources = _library(tmp_path, ("Lease", "2024-08-12", [clause + " In an emergency the Landlord may enter without prior notice."]))
+    said = "The Tenant must provide the Landlord with the notice required by law for repair, though the Landlord may enter without notice in an emergency [1]."
+    assert plain.duty(said, sources) == clause.rstrip(".") + ", though the Landlord may enter without notice in an emergency [1]."
+    fair = _library(tmp_path / "b", ("Lease", "2024-08-12", ["The Tenant shall provide the Landlord with the notice required by law for repair."]))
+    assert plain.duty(said, fair) == said
+
+
+def test_an_address_that_a_cited_page_calls_closed_is_said_to_be_closed(tmp_path):
+    sources = _library(tmp_path, ("Instructions 2026", "2026-10-01", ["Send returns to PO Box 77. Our old address at PO Box 410 closed on 30 June 2026. Check the envelope."]),
+                       ("Notes 2025", "2025-09-15", ["Returns shall be dispatched to PO Box 410, Calder Quay."]))
+    said = "Send returns to PO Box 77 [1]. For 2025, send them to PO Box 410 [2].\n\nAlso in your documents:\n- Permit Papers: Use the back of the form [2]."
+    assert plain.ended(said, sources) == said.replace("PO Box 410 [2].", "PO Box 410 [2]. PO Box 410 closed on 30 June 2026 [1].")
+    listed = "- For 2026: PO Box 77 [1]\n- For 2025: PO Box 410 [2]"
+    assert plain.ended(listed, sources) == listed + "\n\nPO Box 410 closed on 30 June 2026 [1]."
+    for right in ("Send returns to PO Box 77 [1].", "Send returns to PO Box 77, as PO Box 410 has closed [1].", "For 2025, send them to PO Box 410 [2].",
+                  "- Address: PO Box 77 [1] (formerly PO Box 410 [2])"):
+        assert plain.ended(right, sources) == right
+
+
+def test_a_line_from_the_page_the_answer_cites_is_part_of_the_answer():
+    first = "When you move house, refit the bolts first [9]."
+    line = "- Washing Machine: User Manual (30 Jun 2022): remove all 4 bolts before first use [9]."
+    other = '- "Moving House" (1 May 2023): Hire a van [3].'
+    assert plain.same_page(f"{first}\n\nAlso in your documents:\n{line}") == f"{first} Remove all 4 bolts before first use [9]."
+    assert plain.same_page(f"{first}\n\nAlso in your documents:\n{line}\n{other}") == f"{first} Remove all 4 bolts before first use [9].\n\nAlso in your documents:\n{other}"
+    assert plain.same_page(f"{first}\n\nAlso in your documents:\n{other}") == f"{first}\n\nAlso in your documents:\n{other}"
+    denial = f"Your documents don't say this [9].\n\nAlso in your documents:\n{line}"
+    assert plain.same_page(denial) == denial
+
+
+def test_an_answer_about_another_thing_of_a_like_name_is_a_denial(tmp_path):
+    sources = _library(tmp_path, ("Bestiary", "2022-02-08", ["The Sedge Widow is a hag of the fens. CR 5."]),
+                       ("Crypts", "2022-11-02", ["The Widow of the Soundings: Take Below sinks a creature.", "The Widow of the Soundings hates the Sedge Widow."]))
+    said = "The Widow of the Soundings can sink a creature [2]."
+    out = plain.something_else("sedge widow lair actions", said, sources)
+    assert out == "Your documents don't say this for the Sedge Widow: what was found is about the Widow of the Soundings." and plain.DENIAL.search(out)
+    for question, right in (("sedge widow lair actions", "The Sedge Widow has CR 5 [1]."), ("sedge widow lair actions", said.replace("[2]", "[3]")),
+                            ("marsh widow lair actions", said), ("widow lair actions", said),
+                            ("sedge widow lair actions", said + '\n\nAlso in your documents:\n- "Bestiary" (8 Feb 2022): The Sedge Widow has CR 5 [1].')):
+        assert plain.something_else(question, right, sources) == right
+
+
+def test_a_date_goes_from_a_number_that_does_not_stand_beside_it(tmp_path):
+    head = "## Account statement\nAccount number: {}\nStatement date: {}\n"
+    sources = _library(tmp_path, ("Statements 2024", "2024-01-03", [head.format(60441827, "31 July 2024"), head.format(60441827, "31 August 2024"),
+                                                                 head.format(60441827, "30 September 2024"), "18 Sep payment\n" + head.format(31680427, "31 October 2024")]))
+    assert len(sources.issued(sources.pages[0][0])) == 4
+    said = "Account 31680427 (31 Oct 2024, 30 Sep 2024) and account 60441827 (31 Aug 2024, 30 Sep 2024) [1][2][3][4]."
+    assert plain.misdated(said, sources) == "Account 31680427 (31 Oct 2024) and account 60441827 (31 Aug 2024, 30 Sep 2024) [1][2][3][4]."
+    right = "Account 31680427 (31 Oct 2024, 30 Nov 2024) and account 60441827 (31 Aug 2024, 30 Sep 2024) [1][2][3][4]."
+    assert plain.misdated(right, sources) == right
+
+
+def test_two_documents_that_give_another_amount_for_one_step_are_said_to_differ(tmp_path):
+    sources = _library(tmp_path, ("Ward Formulary", "2025-11-10", ["10 mL NaCl 0.9% slow push"]), ("Fever Guideline", "2025-09-22", ["Flush: 20 mL NaCl 0.9%"]))
+    said = "A 10 mL NaCl 0.9% slow push is given before and after [1], while a 20 mL NaCl 0.9% flush is given afterwards [2]."
+    out = plain.two_values("how to flush", said, sources)
+    assert out == said + ' Your documents differ on this: "Ward Formulary" (10 Nov 2025) gives 10 mL [1], "Fever Guideline" (22 Sep 2025) gives 20 mL [2]. Check which one applies to you.'
+    for question, right in (("how to flush", out), ("compare the two flushes", said), ("how to flush", said.replace("20 mL", "10 mL")), ("how to flush", said.replace("[2]", "[1]")),
+                            ("wolf and bear weight", "The wolf weighs 40 kg when grown [1], while the bear weighs 300 kg in autumn [2].")):
+        assert plain.two_values(question, right, sources) == right

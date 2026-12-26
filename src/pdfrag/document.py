@@ -89,6 +89,27 @@ def drop_furniture(pages):
             segs[:] = [s for s in segs if not any(s is t for t in line)]
 
 
+def run_in(b, after, body):
+    if b.kind not in ("text", "item") or after is None or after.kind != "text" or not b.bold or not 0.93 * body <= b.size < 1.12 * body or abs(after.size - b.size) > 0.05 * body:
+        return False
+    if not re.match(r"[^\W_]|[\"“‘'(•]", b.text) or not re.match(r"[a-z]{2,}[ ,;.]", after.text) or re.search(r"[.!?:;]\W*$", b.text):
+        return False
+    if abs(after.box[0] - b.box[0]) > 1.5 * b.size or not -0.5 * b.size <= after.box[1] - b.box[3] <= b.size:
+        return False
+    return bool(re.search(r"[.!?]\s+[A-Z]", b.text)) or len(b.text.split()) >= 10 or b.text.endswith("-")
+
+
+def rejoin(p, body):
+    out = []
+    for b in p:
+        if out and run_in(out[-1], b, body):
+            lead = out.pop()
+            b.text = unwrap([lead.text.rstrip(), b.text])
+            b.box = (min(lead.box[0], b.box[0]), min(lead.box[1], b.box[1]), max(lead.box[2], b.box[2]), max(lead.box[3], b.box[3]))
+        out.append(b)
+    return out
+
+
 def rank_headings(pages):
     """Mark blocks as headings by size and weight against the book's body text, and give each a level."""
     sizes = collections.Counter()
@@ -97,6 +118,7 @@ def rank_headings(pages):
     body = sizes.most_common(1)[0][0] if sizes else 10
     styles = set()
     for p in pages:
+        p[:] = rejoin(p, body)
         for b, after in zip(p, p[1:] + [None]):
             if b.kind not in ("text", "item") or len(b.text) > 160 or b.box[3] - b.box[1] > 5 * b.size:
                 continue
@@ -205,36 +227,63 @@ def layout(pages):
 
 
 def readable_title(text):
-    """A line that can stand as a title: a word of four letters or more, and mostly letters (ux-1, the big library: "$6doC ph.")."""
+    """A line that can stand as a title: a word of four letters or more, mostly letters/digits, no OCR debris (ux-1, ux-11: "$6doC ph.")."""
     seen = re.sub(r"\s", "", text)
-    return bool(re.search(r"[^\W\d_]{4}", text)) and len(re.findall(r"[^\W\d_]", seen)) >= 0.6 * len(seen)
+    return bool(re.search(r"[^\W\d_]{4}", text)) and not re.search(r"[\^~|`]", text) and len(re.findall(r"[^\W_]", seen)) >= 0.6 * len(seen)
+
+
+_TITLE_BOILERPLATE = re.compile(
+    r"^(?:notice|abstract|general disclaimer|disclaimer|legal information|contents|table of contents)$",
+    re.I,
+)
+_NUMBERED_LINE = re.compile(r"^\d+[.)]\s")
 
 
 def shown_title(title, file):
     """The title as the library shows it: without leading dots and dashes (". Vol. 1 ADMINISTRATION"), and the file's name, made readable, when
     the title is not readable at all."""
-    title = re.sub(r"^[\W_]+(?=\w)", "", title or "").strip()
+    title = re.sub(r"[\x00-\x1f\x7f]+", "", title or "")
+    title = re.sub(r"^[\W_]+(?=\w)", "", title).strip()
     if readable_title(title):
         return title
     stem = re.sub(r"[_\s]+", " ", pathlib.PurePath(file).stem).strip()
-    return stem if readable_title(stem) or not title else title or stem
+    return stem or title
 
 
 def best_title(given, pages, stem):
     """The title in the file's metadata, unless it is missing or junk; then the largest line of the first page that has text."""
-    given = re.sub(r"^microsoft (?:word|powerpoint|excel) ?- ?|(?: ?\[(?:read-only|compatibility mode)\])+$", "", " ".join(given.split()), flags=re.I)
-    junk = not given or "\ufffd" in given or given.casefold() == stem.casefold() or re.search(r"^(untitled|title|document\d*|microsoft|slide \d|print|scan|arxiv:)|\.(docx?|pdf|indd|tex|qxd|pptx?|dvi)$|^[\d\W_]+$",
-                                  given, re.I) or len(given) < 4
+    clean = lambda t: " ".join(re.sub(r"[\x00-\x1f\x7f]+", "", t or "").split())
+    given = re.sub(r"^microsoft (?:word|powerpoint|excel) ?- ?|(?: ?\[(?:read-only|compatibility mode)\])+$", "", clean(given), flags=re.I)
+    junk = not given or "\ufffd" in given or given.casefold() == stem.casefold() or re.search(
+        r"^(untitled|title|document\d*|microsoft|slide \d|print|scan|arxiv:)|\bscan to pdf\b|\.(docx?|pdf|indd|tex|qxd|pptx?|dvi)$|^[\d\W_]+$|^[A-Za-z0-9-]+_[A-Za-z0-9_-]+$",
+        given,
+        re.I,
+    ) or len(given) < 4
     if not junk:
         return given
     for p in pages[:3]:
-        lines = [b for b in p if b.kind in ("heading", "text", "item") and 4 <= len(b.text) <= 200 and readable_title(b.text) and not b.text.startswith("arXiv:")]
+        first_head = next((b.text.strip() for b in p if b.kind == "heading" and b.text.strip()), "")
+        if first_head.casefold() in ("general disclaimer", "disclaimer"):
+            continue
+        lines = [
+            b for b in p
+            if b.kind in ("heading", "text")
+            and 4 <= len(b.text) <= 200
+            and readable_title(b.text)
+            and not b.text[0].islower()
+            and not b.text.startswith("arXiv:")
+            and not _NUMBERED_LINE.match(b.text)
+            and not _TITLE_BOILERPLATE.match(b.text.strip())
+        ]
         if lines:
             top = max(b.size for b in lines)
-            best = next(b.text for b in lines if b.size >= 0.97 * top)
-            if len(best) > 100 and top < 1.15 * min(b.size for b in lines):
-                return stem  # a plain page without a heading: that is its first paragraph, not a title
-            return best
+            if top < 1.15 * min(b.size for b in lines):
+                pool = [b for b in lines if b.kind == "heading"] or lines
+                best = clean(pool[0].text)
+                if len(best) > 100:
+                    return stem  # a plain page without a heading: that is its first paragraph, not a title
+                return best
+            return clean(next(b.text for b in lines if b.size >= 0.97 * top))
     return stem
 
 

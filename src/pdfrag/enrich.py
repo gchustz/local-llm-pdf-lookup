@@ -21,7 +21,7 @@ title: as printed. kind: what it is, in two to five words. date: the document's 
 YYYY-MM-DD, YYYY-MM or YYYY; "" if it has none. about: two sentences on what it covers and who it is for. topics: the specific things
 that someone would look up in it. replaces: the document or edition that it amends, corrects or replaces, "" if it doesn't say."""
 PICTURE_ASK = """Describe this picture so that someone who half remembers it can find it, and so that specific questions about it can be answered.
-Start with what kind of picture it is and what it shows. Then give the visible details:
+Start with one concise sentence naming what kind of picture it is, what it shows, and its main visible labels, readings, values or distinctive markings (for a chart or diagram, include its title and key annotated values right in the opening sentence, before describing axes, ticks or grid lines). Then give the visible details:
 - People, creatures, buildings and objects with their exact visible hues (part by part if an object has two colours — name the actual bright hue you see, such as orange, red, yellow, teal or dark brown, rather than defaulting brightly tinted or painted surfaces to light brown), clothes, hairstyles, distinctive marks (scars, tattoos, breeds, furniture leg shapes, building materials such as brick or stone), poses and exact counts (write both word and numeral, e.g. seven (7), for fingers, limbs, objects, panels, boxes, cells or hooks when unusual or clearly countable, plus numbered or lettered ranges concisely such as 0–11, 1–4 or A–G); what is left, right, above, in front or behind; the background including anyone visible through windows or doorways. Say "their own left" or "their own right" for a body side (remembering that when a person faces the viewer, the viewer's left is the person's own right).
 - Every legible label, price, number, date, time, axis, stamp, sign, overprint (including coloured text stamped over other text), carving, handwriting and clock face (tracing the short hour hand and long minute hand separately), quoted word for word.
 - Arrow and rotation directions (explicitly state clockwise or anticlockwise). For a map or plan, say where each labelled place lies using compass directions (north, south-west, etc.), including vertical or rotated labels. For a chart, give its trend and printed values; for unlabelled points estimated from an axis, say "approximately" rather than stating an exact number. For a wiring or technical drawing, say what connects to what. For multi-panel comics or multi-part sheets, describe each panel or view including background figures and objects without repeating long speech bubbles already given.
@@ -946,6 +946,57 @@ def _clean_pic_ocr(raw):
             out.append(s)
     if not out:
         return ""
+    merged = list(out)
+    changed = True
+    while changed:
+        changed = False
+        for i in range(len(merged)):
+            a = merged[i]
+            if not a:
+                continue
+            for j in range(len(merged)):
+                if i == j or not merged[j]:
+                    continue
+                b = merged[j]
+                max_k = min(len(a), len(b)) - 1
+                best_k = 0
+                for k in range(max_k, 2, -1):
+                    ov = a[-k:]
+                    if ov == b[:k] and not any(c.isspace() for c in ov):
+                        has_num_sep = any(c.isdigit() for c in ov) and any(c in "/-:" for c in ov)
+                        if not (ov.isalpha() and k >= 4) and not (has_num_sep and k >= 3):
+                            continue
+                        inside_a = len(a) > k and a[-k - 1].isalnum()
+                        inside_b = len(b) > k and b[k].isalnum()
+                        if inside_a and inside_b:
+                            best_k = k
+                            break
+                if best_k:
+                    merged[i] = a + b[best_k:]
+                    merged[j] = ""
+                    changed = True
+                    break
+            if changed:
+                break
+    out = [p for p in merged if p]
+    def _is_cut_fragment(p, others):
+        pl = p.casefold()
+        unbalanced_end = p.count("(") > p.count(")") or p.count("[") > p.count("]") or p[-1] in "([-/"
+        unbalanced_start = p.count(")") > p.count("(") or p.count("]") > p.count("[") or p[0] in ".,:;)]"
+        for q in others:
+            ql = q.casefold()
+            if len(q) <= len(p):
+                continue
+            if ql.startswith(pl):
+                nxt = q[len(p)]
+                if unbalanced_end or (p[-1].islower() and nxt.islower()):
+                    return True
+            if ql.endswith(pl):
+                prv = q[-len(p) - 1]
+                if unbalanced_start or (p[0].islower() and prv.isalpha()):
+                    return True
+        return False
+    out = [p for p in out if not _is_cut_fragment(p, out)]
     # Drop short single-token scraps (e.g. "Dri", "ea") that are strict prefixes or suffixes of a longer word already in the label line.
     words_in = [w for p in out for w in re.findall(r"[a-z]{3,}", p.casefold())]
     if words_in:
@@ -1220,7 +1271,7 @@ def rescan(store, embedder, chat, doc, progress=lambda done, total, what: None, 
                         u_check = _unseen_word_share(prose_chat, ocr_text) if len(chat_txt) > 1.20 * max(1, len(ocr_text)) else _unseen_word_share(chat_txt, ocr_text)
                         if len(ocr_words) < 5 or u_check <= 0.06:
                             if lboxes and ocr_text.strip():
-                                ocr_runs = [[*b, t] for b, t in layout.align_text_to_boxes(ocr_text, lboxes)]
+                                ocr_runs = [[*b, t] for b, t, _ in _aligned(reader, ocr_text, lboxes)]
                                 chat_txt = _verify_numbers(chat, reader, page - 1, chat_txt, ocr_runs, pw, ph, score=0.96)
                             text, _ = _normalize_ocr_tokens(chat_txt)
                 # On heavily speckled single-column scans with printed years, run an un-anchored 3-strip year cross-check (same-decade patch only; prose untouched).
@@ -1281,7 +1332,7 @@ def rescan(store, embedder, chat, doc, progress=lambda done, total, what: None, 
                     lsigs = sinfo.get("line_sigs") or None
                 except ReaderError:
                     pass
-            aligned_conf = layout.align_text_to_boxes(final_text, lboxes, with_confidence=True, line_sigs=lsigs) if lboxes else []
+            aligned_conf = _aligned(reader, final_text, lboxes, lsigs)
             aligned = [(b, t) for b, t, _ in aligned_conf]
             if aligned_conf:
                 store.add_lines(doc, page, aligned_conf)
@@ -1319,6 +1370,17 @@ def rescan(store, embedder, chat, doc, progress=lambda done, total, what: None, 
                 prev_section = ""
     with store.writing() as db:
         db.execute("UPDATE pages SET close = 0 WHERE doc = ? AND close = 1", (doc,))
+
+
+def _aligned(reader, text, boxes, sigs=None):
+    if not boxes:
+        return []
+    if hasattr(reader, "align"):
+        try:
+            return reader.align(text, boxes, sigs)
+        except ReaderError:
+            pass
+    return layout.align_text_to_boxes(text, boxes, with_confidence=True, line_sigs=sigs)
 
 
 def realign(store, doc=None, progress=lambda done, total, what: None, path_for=None):
@@ -1369,7 +1431,7 @@ def realign(store, doc=None, progress=lambda done, total, what: None, path_for=N
                 ).fetchall()
                 fallback_box = _picture_union(pics)
                 has_fallback = fallback_box[2] > fallback_box[0] and fallback_box[3] > fallback_box[1]
-                aligned_conf = layout.align_text_to_boxes(page_text, lboxes, with_confidence=True, line_sigs=lsigs) if lboxes else []
+                aligned_conf = _aligned(reader, page_text, lboxes, lsigs)
                 aligned = [(b, t) for b, t, _ in aligned_conf]
                 if aligned_conf:
                     store.add_lines(doc_id, page, aligned_conf)
@@ -1437,6 +1499,71 @@ def card(store, embedder, chat, doc):
     store.replace_passage(doc, 1, "card", "", text, [0, 0, 0, 0], embedder.texts([(title, text)])[0])
 
 
+def _box_overlap_area(a, b):
+    return max(0.0, min(a[2], b[2]) - max(a[0], b[0])) * max(0.0, min(a[3], b[3]) - max(a[1], b[1]))
+
+
+def _picture_crop_box(db, doc, page, coords, status):
+    x0, y0, x1, y1 = with_legend(db, doc, page, coords)
+    b = list(coords)
+    rows = db.execute(
+        "SELECT kind, box, text FROM passages WHERE doc = ? AND page = ? AND kind IN ('text', 'table')",
+        (doc, page),
+    ).fetchall()
+    for tk, tb_s, ttxt in rows:
+        try:
+            tb = json.loads(tb_s)
+        except ValueError:
+            continue
+        if len(tb) != 4 or tb[2] <= tb[0] or tb[3] <= tb[1]:
+            continue
+        if _box_overlap_area(b, tb) > 1.0:
+            continue
+        if _box_overlap_area((x0, y0, x1, y1), tb) <= 1.0:
+            continue
+        if status != "text" and tk == "text":
+            stripped = (ttxt or "").strip()
+            if len(stripped) < 48 and "\n" not in stripped:
+                continue
+        h_ov_b = min(b[2], tb[2]) - max(b[0], tb[0]) > 2.0
+        v_ov_b = min(b[3], tb[3]) - max(b[1], tb[1]) > 2.0
+        h_ov = min(x1, tb[2]) - max(x0, tb[0]) > 2.0
+        v_ov = min(y1, tb[3]) - max(y0, tb[1]) > 2.0
+        if tb[1] >= b[3] - 2.0 and h_ov_b and h_ov:
+            y1 = max(b[3], min(y1, tb[1] - 2.0))
+        elif tb[3] <= b[1] + 2.0 and h_ov_b and h_ov:
+            y0 = min(b[1], max(y0, tb[3] + 2.0))
+        elif tb[0] >= b[2] - 2.0 and v_ov_b and v_ov:
+            x1 = max(b[2], min(x1, tb[0] - 2.0))
+        elif tb[2] <= b[0] + 2.0 and v_ov_b and v_ov:
+            x0 = min(b[0], max(x0, tb[2] + 2.0))
+        else:
+            trims = []
+            if tb[1] >= b[3] - 2.0 and h_ov:
+                ny1 = max(b[3], min(y1, tb[1] - 2.0))
+                trims.append((y1 - ny1, "y1", ny1))
+            if tb[3] <= b[1] + 2.0 and h_ov:
+                ny0 = min(b[1], max(y0, tb[3] + 2.0))
+                trims.append((ny0 - y0, "y0", ny0))
+            if tb[0] >= b[2] - 2.0 and v_ov:
+                nx1 = max(b[2], min(x1, tb[0] - 2.0))
+                trims.append((x1 - nx1, "x1", nx1))
+            if tb[2] <= b[0] + 2.0 and v_ov:
+                nx0 = min(b[0], max(x0, tb[2] + 2.0))
+                trims.append((nx0 - x0, "x0", nx0))
+            if trims:
+                _, side, val = min(trims, key=lambda t: t[0])
+                if side == "y1":
+                    y1 = val
+                elif side == "y0":
+                    y0 = val
+                elif side == "x1":
+                    x1 = val
+                else:
+                    x0 = val
+    return [x0, y0, x1, y1]
+
+
 def pictures(store, embedder, chat, doc, progress=lambda done, total, what: None):
     """Give each picture a description that can be searched like text."""
     path, title = store.db.execute("SELECT path, title FROM docs WHERE id = ?", (doc,)).fetchone()
@@ -1476,7 +1603,7 @@ def pictures(store, embedder, chat, doc, progress=lambda done, total, what: None
                     clean_old = f"{clean_old}\n{ocr_lbl}" if clean_old else ocr_lbl
                 else:
                     deferred_lbl = ocr_lbl
-            leg_box = with_legend(store.db, doc, page, coords)
+            leg_box = _picture_crop_box(store.db, doc, page, coords, status)
             try:
                 png, _ = reader.crop(page - 1, leg_box, False, 1800)  # with 1,000 a brown ladle with an orange handle was an orange ladle
             except ReaderError:

@@ -89,13 +89,14 @@ def mend(text, shown, enough=0.6, clearly=0.25):
         words_in = sum(want.values())  # how much the sentence says, before the rarity weights
         raw_want = want
         raw = lambda n: sum(v for w, v in raw_want.items() if w in have[n]) / words_in if words_in else 0
+        raw_of = lambda ns: sum(v for w, v in raw_want.items() if any(w in have[n] for n in ns)) / words_in if words_in else 0
         if RARE:
             want = {w: v / held.get(w, 1) for w, v in want.items()}
         total = sum(want.values())
         share = lambda ns: sum(v for w, v in want.items() if any(w in have[n] for n in ns)) / total
         if words_in >= 4:
             best = max(have, key=lambda n: share([n]))
-            if raw(best) >= enough and share([best]) - (share(known) if known else 0) >= clearly:
+            if raw(best) >= enough and share([best]) - (share(known) if known else 0) >= clearly and not (known and raw_of(known) >= enough):
                 known = [best]
         elif words_in >= 2 and not (known and share(known)):  # a few words: only if the cited passage has none of them and a single one has them all
             all_of_it = [n for n in have if share([n]) == 1]

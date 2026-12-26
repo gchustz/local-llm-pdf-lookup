@@ -22,55 +22,57 @@
 <main id="ask">
   <form id="form">
     <label for="q" class="sr">Question or search words</label>
-    <input id="q" type="search" autocomplete="off" autofocus placeholder="Ask, or type words to find">
+    <span id="q-box"><input id="q" type="search" autocomplete="off" autofocus aria-keyshortcuts="/" placeholder="Ask a question, or type words to find"><kbd id="q-key" aria-hidden="true" title="Press / to come back to this box">/</kbd></span>
     <button type="submit" id="go">Get answer</button>
-    <button type="button" id="stop" hidden>Stop</button>
+    <button type="button" id="stop" hidden>Stop answer</button>
   </form>
   <p id="soon" class="step" role="status" hidden></p>
   <div id="options">
-    <label id="read-filter" hidden><input type="checkbox" id="only-read" checked> <span>Leave out documents</span></label>
-    <span id="scope" title="Set in the library, under In answers" hidden><span id="scope-n"></span></span>
-    <button type="button" id="save" class="link" hidden>Save this conversation…</button>
+    <span id="scope" title="Set in the library, under In answers" hidden><span id="scope-n"></span> <span id="scope-out"></span></span>
+    <label id="read-filter" title="Holds while the box is ticked. The setting in the library stays as it is." hidden><input type="checkbox" id="also-out" aria-describedby="scope-out"> <span>Search the documents that are left out too</span></label>
+    <span id="unseen" hidden></span>
+    <button type="button" id="save" class="link" title="Save this conversation to a file" aria-label="Save this conversation" hidden>Save conversation…</button>
     <button type="button" id="fresh" class="link" hidden>New conversation</button>
   </div>
   <div id="cols">
     <div id="left">
       <section id="setup" hidden aria-labelledby="setup-title">
         <h2 id="setup-title">One download before you start</h2>
-        <p>This app reads and answers with language models that run on this computer. They are <strong id="setup-size"></strong> and are downloaded once, from huggingface.co. After that the app works without the internet, and your documents never leave this computer.</p>
+        <p>This app reads and answers with language models that run on this computer. They are <strong id="setup-size"></strong> and are downloaded once, from huggingface.co, a public site for such models. After that the app works without the internet, and your documents never leave this computer.</p>
         <fieldset id="setup-model" hidden></fieldset>
         <p id="setup-room" class="step"></p>
         <progress id="setup-bar" max="1" value="0" hidden></progress>
         <p id="setup-state" role="status"></p>
         <button id="setup-go" class="main">Download</button> <button id="setup-now" hidden>Try now</button> <button id="setup-stop" hidden>Pause</button>
-        <p class="step">You can add documents already, in the Library. They can be searched soon after the download is done.</p>
+        <p class="step">You can <button type="button" id="setup-library" class="link">add documents in the Library</button> already. They can be searched soon after the download is done.</p>
       </section>
       <section id="welcome" hidden>
         <h2>Add your PDFs to start</h2>
         <p>Choose files or a whole folder. Each document can be searched as soon as it is added.</p>
-        <button id="welcome-files">Add PDFs…</button> <button id="welcome-folder">Add a folder…</button>
+        <button id="welcome-files" class="main">Add PDFs…</button> <button id="welcome-folder">Add a folder…</button>
       </section>
       <p id="hint" class="step" hidden></p>
       <p id="examples" class="step" hidden></p>
       <section id="answer" aria-label="Answer"><ol id="turns"></ol></section>
       <details id="past" hidden><summary id="past-title">Earlier in this conversation</summary><ol id="earlier"></ol></details>
-      <label id="show" hidden>Show <select id="kind" aria-label="Which matching pages to show"><option value="">All matching pages</option><option value="1">Only pages with a matching picture</option></select></label>
+      <label id="show" hidden>Show <select id="kind" aria-label="Which matching pages to show"><option value="">All pages found</option><option value="1">Only pages with a matching picture</option></select></label>
       <section id="results" aria-label="Matching pages"></section>
     </div>
     <div id="split" role="separator" aria-orientation="vertical" aria-label="Width of the page view" aria-controls="viewer" tabindex="0" title="Drag to make the page wider or narrower"></div>
     <aside id="viewer" hidden aria-label="Page">
-      <div id="viewer-head"><h2 id="viewer-title"></h2><span id="viewer-keys" class="step" aria-hidden="true">← → pages, ↑ ↓ scroll, + − zoom, Esc closes</span><button id="close" aria-label="Close the page and go back to the answer">× Close</button></div>
+      <div id="viewer-head"><h2 id="viewer-title"></h2><button id="close" aria-label="Close the page and go back to the answer">× Close</button></div>
       <div id="viewer-bar">
         <span id="viewer-page" aria-live="off"></span>
         <span class="group" role="group" aria-label="Page"><button id="prev" aria-label="Previous page" title="Previous page (←)">‹</button><button id="next" aria-label="Next page" title="Next page (→)">›</button></span>
         <span class="group" role="group" aria-label="Zoom"><button id="smaller" aria-label="Zoom out" title="Zoom out">−</button><span id="zoom-level" aria-live="off">100%</span><button id="bigger" aria-label="Zoom in" title="Zoom in">+</button></span>
         <button id="fit-width" title="Show the whole width of the page">Fit width</button>
-        <button id="next-mark" title="Go to the next marked passage on this page" hidden></button>
-        <span id="viewer-acts"><button id="open" class="link" title="Open the PDF in your usual PDF reader">Open the PDF</button><button id="copy-page" class="link" title="Copy the text of this page">Copy text</button></span>
+        <span id="passages" role="group" aria-label="Marked passages" hidden><button id="home-mark"></button><span class="group"><button id="prev-mark" aria-label="Previous marked passage" title="Previous marked passage">‹</button><span id="mark-at" role="status"></span><button id="next-mark" aria-label="Next marked passage" title="Next marked passage">›</button></span></span>
+        <span id="viewer-acts"><button id="open" aria-label="Open PDF in your PDF reader" title="Open the PDF in your usual PDF reader">Open PDF</button><button id="copy-page" aria-label="Copy text of this page" title="Copy the text of this page">Copy text</button></span>
       </div>
       <p id="viewer-aged" class="aged" hidden></p>
-      <p id="viewer-note" role="status"></p>
+      <div id="viewer-note" role="status"></div>
       <div id="sheet" tabindex="0" aria-label="Page image"><img id="page" alt=""><div id="marks"></div></div>
+      <span id="viewer-keys" class="step" aria-hidden="true">← → pages, ↑ ↓ scroll, + − zoom, Esc closes</span>
     </aside>
   </div>
 </main>
@@ -97,14 +99,16 @@
     <input id="filter" type="search" placeholder="Title or folder" autocomplete="off">
     <label for="which">Show</label>
     <select id="which"><option value="">All</option><option value="read">Used in answers</option><option value="unread">Left out of answers</option><option value="trouble">With problems</option></select>
+    <span id="sorting"><label for="order">Sort by</label> <select id="order"><option value="title 1">Title</option><option value="date -1">Date, newest first</option><option value="date 1">Date, oldest first</option><option value="kind 1">Kind</option><option value="pages -1">Most pages</option><option value="new" data-new hidden>New documents on top</option><option value="" hidden>As in the list</option></select></span>
+  </div>
+  <div id="acting">
     <label id="all-covers" hidden><input type="checkbox" id="every"> Select all shown</label>
-    <span id="sorting" hidden><label for="order">Sort by</label> <select id="order"><option value="title 1">Title</option><option value="date -1">Newest first</option><option value="date 1">Oldest first</option><option value="kind 1">Kind</option><option value="pages -1">Most pages</option><option value="new" data-new hidden>Added now first</option><option value="" hidden>As in the list</option></select></span>
+    <p id="picked" role="status"></p>
     <button id="mark-read">Use in answers</button>
     <button id="mark-unread" title="For books that you haven't read yet: nothing in them is given away then">Leave out of answers</button>
     <button id="again" title="Read the PDF file again from the start, for example after it changed or when a page came out wrong">Refresh from file</button>
     <button id="remove" title="Your PDF files stay where they are">Remove</button>
   </div>
-  <p id="picked" role="status"></p>
   <ul id="covers" hidden></ul>
   <table id="list"><caption id="list-caption" class="sr"></caption>
     <thead><tr><th title="Select all shown"><input type="checkbox" id="all" aria-label="Select all shown"></th><th data-sort="title" aria-sort="ascending"><button>Title</button></th><th data-sort="kind"><button>Kind</button></th><th data-sort="date"><button>Date</button></th><th data-sort="pages" class="num"><button>Pages</button></th><th data-sort="read"><button title="Leave out books that you haven't read yet, so that nothing in them is given away">In answers</button></th><th>State</th></tr></thead>
@@ -126,13 +130,13 @@
     <p id="set-light" class="step" hidden></p>
     <p id="speed" class="step"></p>
     <details id="set-more"><summary id="set-sum">Language model and memory</summary>
+    <p id="set-card" class="step"></p>
     <fieldset id="set-ctx"><legend>How much of your documents the model reads for one answer</legend>
-      <label><input type="radio" name="ctx" value="8192"> Less: needs the least memory. For a graphics card with 8 GB.</label>
+      <label><input type="radio" name="ctx" value="8192"> <span id="ctx-less">Less: needs the least memory.</span></label>
       <label><input type="radio" name="ctx" value="16384"> <span id="ctx-normal">Normal (recommended): for a graphics card with 10 GB or more.</span></label>
       <label><input type="radio" name="ctx" value="24576"> <span id="ctx-more">More: longer answers to wide questions. For a graphics card with 12 GB or more.</span></label>
     </fieldset>
     <fieldset id="set-model"><legend>Language model</legend></fieldset>
-    <p id="set-level" class="step"></p>
     </details>
   </section>
   <section>
@@ -169,7 +173,7 @@
     <h2 id="help-title" tabindex="-1">Help</h2>
     <dl>
       <dt>Asking</dt><dd>Write a question or a few words. Unless you chose “Only find the pages”, the answer comes first: a short summary in which every statement has a number like [1]. Click a number to see its page beside the answer, with the passage marked. The matching pages are listed below the answer.</dd>
-      <dt>Books that you haven't read yet</dt><dd>In the library, switch off “In answers” for one book, or tick many and press “Leave out of answers”. Answers then leave them out, so that nothing in them is given away. Switch it back when you have read the book. To search everything after all, untick the box under the question.</dd>
+      <dt>Books that you haven't read yet</dt><dd>In the library, switch off “In answers” for one book, or tick many and press “Leave out of answers”. Answers then leave them out, so that nothing in them is given away. Switch it back when you have read the book. To search everything after all, tick “Include …” under the question.</dd>
       <dt>Scanned pages</dt><dd>They are read with text recognition. When the computer is idle, pages with tables and numbers are read a second time, more closely.</dd>
       <dt>Files that change or go</dt><dd>In a watched folder, new and changed files are added by themselves. A document that you remove from the library stays out until you add it again.</dd>
       <dt>A wrong answer</dt><dd>Open the cited page and check. The model can misread a page, above all a poor scan.</dd>
@@ -179,6 +183,18 @@
   </section>
 </main>
 <div id="drop" hidden>Drop PDF files to add them</div>
+<dialog id="unlock" aria-labelledby="unlock-title">
+  <form id="unlock-form">
+    <h2 id="unlock-title"></h2>
+    <label for="unlock-word">Password</label>
+    <input id="unlock-word" type="password" autocomplete="off" required autofocus aria-describedby="unlock-said unlock-keeps">
+    <label class="tick-row"><input type="checkbox" id="unlock-show"> Show the password</label>
+    <label id="unlock-more" hidden><input type="checkbox" id="unlock-others"> Try it on the other locked files in the library too</label>
+    <p id="unlock-said" class="bad" role="alert"></p>
+    <p id="unlock-why" class="step"><strong id="unlock-keeps">The text of this document then stays in your library on this computer and can be searched there without the password.</strong> The password itself is not saved: the app asks again after a restart.</p>
+    <p class="acts"><button id="unlock-go" class="main">Unlock</button> <button type="button" id="unlock-cancel">Cancel</button></p>
+  </form>
+</dialog>
 <div id="moving" role="alertdialog" aria-modal="true" aria-labelledby="moving-title" aria-describedby="moving-state" tabindex="-1" hidden>
   <div><h2 id="moving-title">Moving the library and the models…</h2><progress id="moving-bar" max="1" value="0"></progress><p id="moving-state"></p>
   <p class="step">The app goes on by itself when they are there. Please don't close it meanwhile.</p></div>

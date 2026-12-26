@@ -51,6 +51,13 @@ def test_a_number_that_was_never_shown_is_dropped():
     assert cites.mend("Ask the office [17].", SHOWN) == "Ask the office."
 
 
+def test_a_citation_whose_passage_holds_the_claim_stays_even_when_another_holds_a_rarer_word():
+    shown = {1: "QZP may be given in Fenwick's syndrome: Fenwick's syndrome is not a contraindication to QZP at standard doses.",
+             2: "Do not take QZP if you have Fenwick's syndrome. Tell your doctor if you have Fenwick's syndrome before starting QZP."}
+    claim = "QZP is contraindicated in Fenwick's syndrome [2]."
+    assert cites.mend(claim, shown) == claim
+
+
 def test_a_marker_with_a_page_number_is_still_a_marker():
     from pdfrag.cites import plain
     assert plain("Due in 30 days [10, page 3].") == "Due in 30 days [10]."

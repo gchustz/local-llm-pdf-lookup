@@ -1,5 +1,7 @@
 """Files that real collections contain: every one must end with a status for each page, and none may stop the app."""
 import io
+import pathlib
+import json
 import time
 
 import pikepdf
@@ -84,6 +86,50 @@ def test_passwords(store, tmp_path):
     assert ingest(store, Vectors(), tmp_path / "open.pdf") == {"text": 1}
     ingest(store, Vectors(), tmp_path / "locked.pdf")
     assert "password" in store.db.execute("SELECT note FROM docs WHERE status = 'failed'").fetchone()[0]
+
+
+def test_a_password_once_entered_opens_the_file_and_its_like_until_it_is_removed(tmp_path, monkeypatch):
+    from pdfrag import reader
+    from pdfrag.app import App
+    monkeypatch.setenv("PDFRAG_LLAMA", str(tmp_path / "llama-server"))
+    reader.KEYS.clear()
+    for k, word in enumerate(("secret", "secret", "other")):
+        buf = io.BytesIO()
+        c = canvas.Canvas(buf)
+        c.drawString(72, 700, f"{WORDS} {k}")
+        c.save()
+        with pikepdf.open(buf) as pdf:
+            pdf.save(tmp_path / f"{k}.pdf", encryption=pikepdf.Encryption(user=word, owner="owner"))
+    app = App(tmp_path / "home")
+    try:
+        for k in range(3):
+            assert ingest(app.store, Vectors(), tmp_path / f"{k}.pdf") == {"failed": 1}
+        ids = {pathlib.Path(p).stem: i for i, p in app.store.db.execute("SELECT id, path FROM docs")}
+        assert app.unlock(ids["0"], "Secret") == 0 == app.unlock(ids["0"], "") and reader.KEYS == {}
+        assert app.unlock(ids["0"], "secret", others=True) == 2
+        while not app.jobs.empty():
+            assert ingest(app.store, Vectors(), app.jobs.get()) == {"text": 1}
+        assert len(app.store.locked()) == 2 and not app.closed()
+        done = [i for (i,) in app.store.db.execute("SELECT id FROM docs WHERE status = 'done' ORDER BY id")]
+        assert app.picture(done[0], 1).startswith(b"\x89PNG")
+        assert "secret" not in json.dumps(app.state(), default=str)
+        app.close()
+        assert not any(b"secret" in f.read_bytes() for f in (tmp_path / "home").rglob("*") if f.is_file())
+        reader.KEYS.clear()
+        app = App(tmp_path / "home")
+        assert [d["closed"] for d in app.library() if d["status"] == "done"] == [True, True]
+        with pytest.raises(reader.ReaderError):
+            app.picture(done[0], 1)
+        assert app.unlock(done[0], "wrong") == 0 and app.unlock(done[0], "secret") == 1
+        assert sum(d["closed"] for d in app.library()) == 1 and app.unlock(done[1], "secret") == 1
+        assert app.picture(done[0], 1).startswith(b"\x89PNG") and app.jobs.empty() and not app.closed()
+        app.remove(done[:1])
+        assert list(reader.KEYS) == ["secret"]
+        app.remove(done[1:])
+        assert reader.KEYS == {} and app.store.locked() == set()
+    finally:
+        app.close()
+        reader.KEYS.clear()
 
 
 def test_blank_pages_and_one_very_full_page(store, tmp_path):

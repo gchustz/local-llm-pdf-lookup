@@ -11,7 +11,7 @@ from .answer import day
 PARTS, PART = 8, 14000  # a document that doesn't fit is summed up in so many parts of so many characters; one part takes about 5 s
 
 # Words that such a question has. Only then the chat model is asked which documents are meant, so other questions lose no time.
-HINT = re.compile(r"\b(rundown|run-?through|overview|overall|summar\w+|sum(?:med)? up|outline|gist|tl;?dr|recap|contents?|(?:main|key) (?:points?|rules?|things?|ideas?)|roughly|start to finish|whole|entire|everything|"
+HINT = re.compile(r"\bwhat(?:'s|’s| is| are)? (?:\S+ ){1,14}about\W*$|\bwhat(?:'s|’s| is) in (?:the|my|this|that|our)\b|\b(rundown|run-?through|overview|overall|summar\w+|sum(?:med)? up|outline|gist|tl;?dr|recap|contents?|(?:main|key) (?:points?|rules?|things?|ideas?)|roughly|start to finish|whole|entire|everything|"
                   r"all (?:the |of )?(?:\w+ )?(?:rules|points|topics|changes|steps)|chang\w+|differ\w+|new in|what'?s new|updat\w+|amend\w+|revis\w+|compared? (?:to|with))\b", re.I)
 WHICH = """{listing}
 
@@ -111,7 +111,69 @@ def compared(chat, sources, old, new, question):
             m = page_of(c["before"], theirs, near, old) if c["before"].strip() else None
             if n and flat(c["now"]) != flat(c["before"]) and (m or not c["before"].strip()):
                 out.append((n, f"{c['about'].strip()}: {' '.join(c['now'].split())}", m, " ".join(c["before"].split())))
+    return out + stated(sources, old, new, mine, theirs, out)
+
+
+AMOUNT = re.compile(r"([£$€]|\b[A-Za-z]+\.?)?\s?(?<![\w.,])(\d+(?:[.,]\d+)*)(?:\s?[-–]\s?(\d+(?:[.,]\d+)*))?\s?(%|°C|[A-Za-z]+(?:[·/][A-Za-z0-9]+)*)?")
+FROM_TO = re.compile(r"\b(?:revis|rais|lower|reduc|increas|decreas|chang|rose|rising|fell|falling|cut|up|down|moved?)\w*\b(?:[^.;]|\.\d){0,120}?\bfrom\s+([£$€]?\d[\d.,]*\d|\d)\s?([^\W\d_][\w·/]*|%|°C)?(?:[^.;]|\.\d){0,60}?\bto\s+([£$€]?\d[\d.,]*\d|\d)\s?([^\W\d_][\w·/]*|%|°C)?", re.I)
+VALUES = MOST // 2
+MONTHS = {m for name in "january february march april may june july august september october november december".split() for m in (name, name[:3])}
+STATED = 2
+
+
+def amounts(text):
+    out = {}
+    for lead, low, high, unit in AMOUNT.findall(text):
+        if re.fullmatch(r"(?:1[6-9]|20)\d\d", low) and not unit:
+            continue
+        kind = lead if lead in ("£", "$", "€") and lead else unit or lead
+        if kind:
+            out.setdefault(kind.casefold().rstrip("."), set()).add((low.replace(",", ""), high.replace(",", "")))
     return out
+
+
+def value_moved(now, before):
+    a, b = amounts(now), amounts(before)
+    return any(not a[k] & b[k] for k in a.keys() & b.keys() if k not in MONTHS)
+
+
+def label_rows(rows):
+    out = {}
+    for page, text, _ in rows:
+        for line in [x for x in text.split("\n") if x.startswith("|")][1:]:
+            cells = [c.strip() for c in line.strip("| ").split("|")]
+            values = [c for c in cells[1:] if re.search(r"\d", c)]
+            if len(values) == 1 and re.search(r"[^\W\d_]{3}", cells[0]):
+                out.setdefault(flat(cells[0]), []).append((page, cells[0], values[0]))
+    return {k: v[0] for k, v in out.items() if len(v) == 1}
+
+
+def stated(sources, old, new, mine, theirs, known):
+    said = {n for _, now, _, before in known for n in re.findall(r"\d[\d.,]*\d|\d", f"{now} {before}")}
+    out, former = [], label_rows(theirs)
+    for label, (page, name, value) in label_rows(mine).items():
+        if label in former and value_moved(value, former[label][2]) and not set(re.findall(r"\d[\d.,]*\d|\d", value)) <= said:
+            out.append((sources.number(new, page), f"{name}: {value}", sources.number(old, former[label][0]), former[label][2]))
+    told = []
+    for page, text, _ in mine:
+        for s in re.split(r"(?<=[.!?])\s+(?=[A-Z])", " ".join(text.split())) if not text.lstrip().startswith("|") else ():
+            m = FROM_TO.search(s)
+            if m and len(s) < 320 and m[1] != m[3] and (m[2] == m[4] or m[1][0] in "£$€") and not {m[1].strip("£$€"), m[3].strip("£$€")} <= said:
+                told.append((sources.number(new, page), s.rstrip("."), None, None))
+    return out[:STATED] + told[:STATED]
+
+
+def chosen(changes, picked):
+    numbers = lambda t: set(re.findall(r"\d[\d.,]*\d|\d", t))  # noqa: E731
+    told = [k for k, c in enumerate(changes) if c[3] is None]
+    seen, first = [numbers(changes[k][1]) for k in told], []
+    for k, (_, now, m, before) in enumerate(changes):
+        value = now.partition(": ")[2]
+        if m and before and value_moved(value, before) and not any(numbers(value) <= s for s in seen):
+            seen.append(numbers(value))
+            first.append(k)
+    first = (told + first)[:VALUES]
+    return (first + [k for k in picked if k not in first])[:MOST]
 
 
 def named(store, doc, most=3000):
@@ -190,21 +252,22 @@ def flat(text):
     return " ".join(re.findall(r"[^\W_]+(?:[.,][0-9]+)*", text.casefold()))
 
 
-def read(chat, sources, docs, question, room):
+def read(chat, sources, docs, question, room, also=()):
     """(text for the prompt, what to do with it). Documents that don't fit are summed up part by part first."""
     two = pair(sources, docs, question)
     changes = compared(chat, sources, *two, question) if two else []
     if changes:
-        lines = [f"- {now} [{n}]" + (f" (formerly: {before} [{m}])" if m else " (the former text has nothing on this)") for n, now, m, before in changes]
+        lines = [f"- {now} [{n}]" + ("" if before is None else f" (formerly: {before} [{m}])" if m else " (the former text has nothing on this)") for n, now, m, before in changes]
         if len(lines) > MOST:  # written out, forty changes are no answer to anybody
             own = named(sources.store, two[1])
             said = chat.ask([{"role": "user", "content": PICK.format(question=question, most=MOST, own=OWN.format(text=own) if own else "", lines="\n".join(f"{k}. {x[2:]}" for k, x in enumerate(lines, 1))[:room])}], max_tokens=60) or ""
             picked = [int(n) - 1 for n in dict.fromkeys(re.findall(r"\d+", said)) if 0 < int(n) <= len(lines)][:MOST]
-            lines = [lines[k] for k in picked] if len(picked) > 2 else lines
+            lines = [lines[k] for k in chosen(changes, picked)] if len(picked) > 2 else lines
         while sum(map(len, lines)) > room:
             lines = [x for k, x in enumerate(lines) if k % 4 != 3]
         new, old = (sources.store.db.execute("SELECT title, dated FROM docs WHERE id = ?", (d,)).fetchone() for d in reversed(two))
         return f"What \"{new[0]}\" ({day(new[1])}) says differently from \"{old[0]}\" ({day(old[1])}), found by reading both from beginning to end:\n" + "\n".join(lines), CHANGES
+    docs = [*docs, *(d for d in also if d not in docs)]
     texts = {d: paragraphs(sources.store, d) for d in docs}
     if sum(len(t) + 2 for parts in texts.values() for _, t in parts) > room:
         points = sum_up(chat, sources, docs, question)

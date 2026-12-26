@@ -1,6 +1,6 @@
 [project]
 name = "pdfrag"
-version = "0.2.1b0"  # 0.2.1-beta
+version = "0.2.2b0"  # 0.2.2-beta
 description = "Local, private search and question answering over a personal PDF library"
 requires-python = ">=3.12,<3.15"
 dependencies = [

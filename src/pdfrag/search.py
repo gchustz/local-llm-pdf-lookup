@@ -7,6 +7,8 @@ import sqlite3
 
 import numpy as np
 
+from .editions import outdated
+
 POOL = 300  # candidates taken from each list (wider pool with argpartition improves recall on large libraries at ~80 ms p50)
 DOC_POOL = 40  # soft per-document cap in candidate lists (backfilled if under POOL) so one long book cannot crowd out the rest of a large library
 RRF = 30    # larger values flatten the difference between ranks
@@ -139,6 +141,12 @@ def meant(store, q):
         if fits:
             out[t] = max(fits)[1]
     return out
+
+
+def rarity(store, q):
+    total = store.db.execute("SELECT count(*) FROM passages").fetchone()[0]
+    held = {w: _term_df(store, w) for w in dict.fromkeys(re.findall(r"[^\W_]+(?:[-/][^\W_]+)*", q.lower()))}
+    return {w: round(math.log(1 + total / n), 2) for w, n in held.items() if n}
 
 
 LEANS = re.compile(r"^\W*(?:and|but|what about|how about|which one)\b", re.I)
@@ -382,3 +390,112 @@ def search(store, embedder, queries, k=10, read_only=True, doc=None, pictures=Fa
                 for p in h["passages"]:
                     p["score"] *= scale
     return out
+
+
+LIST_POOL = 30
+LIST_RRF = 30
+LIST_MEANING = 1.5
+LIST_PICTURES = 3
+LIST_FORM = 1.0
+LIST_ROW = 0.5
+PHRASE = re.compile(r"\b([^\W\d_]{3,})\s+([^\W_])\b")
+
+
+class _Kept:
+    def __init__(self, embedder):
+        self.embedder, self.have = embedder, {}
+
+    def query(self, q):
+        if q not in self.have:
+            self.have[q] = self.embedder.query(q)
+        return self.have[q]
+
+
+def phrases(q):
+    """A word and a lone letter or digit after it that name one thing: zone b, form 2, Plan A. A lowercase a or i after a word is an article or a pronoun."""
+    return {f"{m[1]} {m[2]}".casefold() for m in PHRASE.finditer(q)
+            if m[1].casefold() not in STOP and (m[2] not in ("a", "i"))}
+
+
+def meaning(store, qv, keys):
+    """{(doc, page): best cosine of the question with any passage or picture description of that page}."""
+    if qv is None or not keys:
+        return {}
+    ids, _, _, vecs = store.matrix()
+    if not len(ids):
+        return {}
+    where = " OR ".join("(doc = ? AND page = ?)" for _ in keys)
+    rows = store.db.execute(f"SELECT id, doc, page FROM passages WHERE kind != 'card' AND ({where})", [x for key in keys for x in key]).fetchall()
+    if not rows:
+        return {}
+    pid = np.array([r[0] for r in rows], np.int64)
+    at = np.searchsorted(ids, pid).clip(0, len(ids) - 1)
+    have = ids[at] == pid
+    sims = vecs[at[have]] @ np.asarray(qv, np.float32)
+    best = {}
+    for (_, d, p), s in zip((r for r, h in zip(rows, have) if h), sims.tolist()):
+        best[d, p] = max(best.get((d, p), -2.0), s)
+    return best
+
+
+def listed(store, embedder, queries, k=12, read_only=True, pictures=False, photo=False, typed=None):
+    """The matching pages the window shows first: the fused search, then its rank and the rank by meaning alone (the question's vector against every
+    passage and picture description of a page) fused again, so that a page that answers in other words is not left below pages that repeat the
+    question's words; a page that holds a word and letter of the question (zone b) comes before one that only shares the word; with photo, the best
+    pages by their pictures join the candidates."""
+    kept = _Kept(embedder) if embedder else None
+    hits = search(store, kept, queries, k=max(k, LIST_POOL), read_only=read_only, pictures=pictures)
+    if photo and not pictures and LIST_PICTURES:
+        have = {(h["doc"], h["page"]) for h in hits}
+        hits += [h for h in search(store, kept, queries, k=LIST_PICTURES, read_only=read_only, pictures=True) if (h["doc"], h["page"]) not in have]
+    if len(hits) < 2:
+        return hits[:k]
+    keys = [(h["doc"], h["page"]) for h in hits]
+    fused = {key: 1.0 / (LIST_RRF + n) for n, key in enumerate(keys)}
+    if kept and LIST_MEANING:
+        near = {}
+        for q in queries:
+            for key, s in meaning(store, kept.query(q), keys).items():
+                near[key] = max(near.get(key, -2.0), s)
+        for n, key in enumerate(sorted(near, key=lambda x: -near[x])):
+            fused[key] += LIST_MEANING / (LIST_RRF + n)
+    asked = phrases(typed or queries[0])
+    if asked or LIST_FORM:
+        where = " OR ".join("(doc = ? AND page = ?)" for _ in keys)
+        text, rowed, ts, old = {}, set(), terms(queries[0]), outdated(store) if LIST_ROW else {}
+        for d, p, t in store.db.execute(f"SELECT doc, page, text FROM passages WHERE {where}", [x for key in keys for x in key]):
+            text[d, p] = text.get((d, p), "") + " " + t
+            if LIST_ROW and d not in old and (d, p) not in rowed and in_one_row(ts, t):
+                rowed.add((d, p))
+        for key, t in text.items():
+            words = " ".join(re.findall(r"[^\W_]+", t.casefold()))
+            if any(re.search(rf"\b{re.escape(a)}\b", words) for a in asked):
+                fused[key] += (1 + LIST_MEANING) / LIST_RRF
+        for key in rowed:
+            fused[key] += LIST_ROW / LIST_RRF
+        for key in other_forms(queries[0], text) if LIST_FORM else ():
+            fused[key] -= LIST_FORM / LIST_RRF
+    order = sorted(range(len(hits)), key=lambda n: -fused[keys[n]])
+    return [hits[n] for n in order[:k]]
+
+
+def in_one_row(ts, text):
+    rows = [x for x in text.split("\n") if x.startswith("|")]
+    if len(ts) < 2 or len(rows) < 2:
+        return False
+    title = text[:text.find("|")]
+    want = [re.compile(rf"\b{m[1]}\s?{m[2]}\b" if (m := UNIT.fullmatch(t)) else rf"\b{re.escape(stem(t))}", re.I) for t in ts if t.casefold() != "per"]
+    return any(all(w.search(f"{title} {rows[0]} {row}") for w in want) and any(w.search(row) for w in want) for row in rows[1:])
+
+
+def other_forms(q, text):
+    ts = [t for t in terms(q) if len(t) > 3 and t.isalpha()]
+    typed = {t: re.escape(re.sub(r"(?<=[^\W\d_]{3})(?<!s)s$", "", t)) for t in terms(q)}
+    as_typed, by_stem = {}, {}
+    for key, words in text.items():
+        by_stem[key] = {t for t in ts if re.search(rf"\b{re.escape(stem(t))}", words, re.I)}
+        as_typed[key] = {t for t, one in typed.items() if re.search(rf"\b{one}(?:e?s)?\b", words, re.I)}
+    if len(set().union(*by_stem.values())) < 2:
+        return set()
+    whole = set().union(*as_typed.values())
+    return {key for key in text if not as_typed[key] and by_stem[key] & whole}

@@ -56,5 +56,5 @@ exe = EXE(PYZ(a.pure), a.scripts, exclude_binaries=True, name=NAME, console=Fals
 out = COLLECT(exe, a.binaries, a.datas, name=NAME, upx=False)
 if mac:
     BUNDLE(out, name=f"{NAME}.app", bundle_identifier="local.pdfrag", info_plist={
-        "CFBundleShortVersionString": "0.2.1-beta", "CFBundleVersion": "0.2.1", "NSHighResolutionCapable": True, "LSMinimumSystemVersion": "13.0",
+        "CFBundleShortVersionString": "0.2.2-beta", "CFBundleVersion": "0.2.2", "NSHighResolutionCapable": True, "LSMinimumSystemVersion": "13.0",
         "NSAppTransportSecurity": {"NSAllowsLocalNetworking": True}})

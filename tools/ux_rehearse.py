@@ -13,6 +13,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "tools"))
 from join import join  # noqa: E402
+from pdfrag.answer import Read  # noqa: E402
 from pdfrag.app import App  # noqa: E402
 from pdfrag.server import Server  # noqa: E402
 from pdfrag.store import Store  # noqa: E402
@@ -26,6 +27,9 @@ class Stand:
 
     def stream(self, talk, *_, **__):
         given = talk[-1]["content"]
+        for k in range(4):
+            time.sleep(0.3)
+            yield Read.of({"processed": 2000 * (k + 1), "total": 8000, "cache": 0})
         yield "Notes: none\n\nAnswer: "
         for m in list(re.finditer(r'^\[(\d+)\] "[^\n]*\n+(?:\([^\n]*?\) )?([^\n|]{40,400}?[.:])\s', given, re.M))[:3]:
             for word in re.findall(r"\S+\s*", m[2]):

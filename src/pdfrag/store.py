@@ -102,18 +102,44 @@ class Store:
             return self.db.execute("INSERT INTO docs(sha256, path, title, author, dated, status) VALUES (?, ?, ?, ?, ?, 'working')",
                                    (sha, str(path), title, info.get("author", ""), info.get("dated", ""))).lastrowid
 
+    def locked(self):
+        row = self.db.execute("SELECT value FROM settings WHERE name = 'locked'").fetchone()
+        return set(json.loads(row[0])) if row else set()
+
+    def mark_locked(self, sha, on=True):
+        kept = self.locked() - {sha} | ({sha} if on else set())
+        with self.writing():
+            self.db.execute("INSERT INTO settings VALUES ('locked', ?) ON CONFLICT(name) DO UPDATE SET value = excluded.value", (json.dumps(sorted(kept)),))
+
     def replace_older(self, doc):
         """The file at this path has changed: drop its earlier version, and keep the read mark."""
-        for old, read in self.db.execute("SELECT id, read FROM docs WHERE path = (SELECT path FROM docs WHERE id = ?) AND id != ?", (doc, doc)).fetchall():
+        for old, read, sha in self.db.execute("SELECT id, read, sha256 FROM docs WHERE path = (SELECT path FROM docs WHERE id = ?) AND id != ?", (doc, doc)).fetchall():
             with self.writing():
                 self.db.execute("UPDATE docs SET read = ? WHERE id = ?", (read, doc))
             self.drop_doc(old)
+            if sha in self.locked():
+                self.mark_locked(sha, False)
 
     def drop_doc(self, doc):
         with self.writing():
             for table in ("words", "grams"):
                 self.db.execute(f"DELETE FROM {table} WHERE rowid IN (SELECT id FROM passages WHERE doc = ?)", (doc,))
             self.db.execute("DELETE FROM docs WHERE id = ?", (doc,))
+
+    def removals(self):
+        return self.db.execute("SELECT n FROM removals").fetchone()[0]
+
+    def settle_words(self):
+        with self.writing():
+            gone = self.removals()
+            row = self.db.execute("SELECT value FROM settings WHERE name = 'words_settled'").fetchone()
+            if gone == int(row[0] if row else 0):
+                return False
+            for table in ("words", "grams"):
+                self.db.execute(f"INSERT INTO {table}({table}) VALUES ('delete-all')")
+                self.db.execute(f"INSERT INTO {table}(rowid, text) SELECT id, section || char(10) || text FROM passages WHERE text != '' ORDER BY id")
+            self.db.execute("INSERT INTO settings VALUES ('words_settled', ?) ON CONFLICT(name) DO UPDATE SET value = excluded.value", (str(gone),))
+        return True
 
     def set_title(self, doc, title):
         with self.writing():

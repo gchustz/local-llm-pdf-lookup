@@ -151,3 +151,121 @@ def test_page_rrf_fuses_lexical_and_vector_hits_on_different_passages_of_the_sam
         assert hits[0]["score"] > 2.0 * (1.0 / search.RRF)
     finally:
         store.close()
+
+
+def test_a_word_that_few_passages_have_weighs_more_than_a_common_one(tmp_path):
+    store = _lib(tmp_path, [("Ward", ["Halvorine: max 12 mg.", "Keep the fridge at max 8 degrees.", "Oven at max heat.", "Invoice F-2291"])])
+    search.meant(store, "halvorine max")
+    got = search.rarity(store, "Halvorine max f-2291 xylophone")
+    assert got["halvorine"] > got["max"] and got["f-2291"] == got["halvorine"] and "xylophone" not in got
+
+
+
+class _Toward:
+    def query(self, _):
+        v = np.zeros(768, "f4")
+        v[0] = 1.0
+        return v
+
+
+def _vec(x):
+    v = np.zeros(768, "f4")
+    v[0], v[1] = x, (1 - x * x) ** 0.5
+    return v
+
+
+def test_the_list_puts_the_page_that_answers_in_other_words_above_pages_that_repeat_the_question(tmp_path):
+    """ux-12 tenant: pages that repeat landlord, give and notice came before the clause on access for work."""
+    store = Store(tmp_path / "l.db")
+    doc = store.add_doc("1" * 64, tmp_path / "lease.pdf", "Lease")
+    rows = [(n, "text", "", f"The landlord must give notice of rent changes, notice of sale and notice of new rules ({n}).", [0, 0, 1, 1], _vec(0.1))
+            for n in range(1, 4)]
+    rows.append((4, "text", "", "Access for work: entry needs 24 hours written warning to the tenant.", [0, 0, 1, 1], _vec(0.95)))
+    rows += [(n, "text", "", f"Keys, locks and the caretaker's visits to the flat ({n}).", [0, 0, 1, 1], _vec(0.6)) for n in range(5, 8)]
+    store.add_passages(doc, rows)
+    store.finish_doc(doc, 7)
+    q = ["how much notice does the landlord have to give before coming in"]
+    assert search.search(store, _Toward(), q, k=12)[0]["page"] != 4
+    assert [h["page"] for h in search.listed(store, _Toward(), q, k=12)][:1] == [4]
+    assert sorted(h["page"] for h in search.listed(store, _Toward(), q, k=12)) == list(range(1, 8))
+    assert [h["page"] for h in search.listed(store, None, q, k=12)] == [h["page"] for h in search.search(store, None, q, k=12)]
+
+
+def test_the_list_puts_a_page_with_only_another_form_of_a_word_after_the_word_itself(tmp_path):
+    q = "what is a limiting reagent"
+    store = _lib(tmp_path, [("Reports", ["H = above upper limit; L = below lower limit. Limit, limit, limit."]),
+                            ("Tides", ["The limiting value of the wave speed is reached in deep water, as students of the coast soon see.", "A reagent is kept cold."]),
+                            ("Coast", ["Sand moves along the beach."])])
+    got = [h["title"] for h in search.listed(store, None, [q], k=5)]
+    assert got.index("Tides") < got.index("Reports")
+    assert search.other_forms(q, {1: "upper limit", 2: "limiting value", 3: "a reagent"}) == {1}
+    assert search.other_forms(q, {1: "upper limit", 3: "a reagent"}) == set()
+    assert search.other_forms("where is the drain", {1: "drainage", 2: "a drain"}) == set()
+    assert search.other_forms("torque for bolts", {1: "one bolt", 2: "two bolts", 3: "torque"}) == set()
+
+
+def test_a_table_row_that_holds_the_whole_question_is_known(tmp_path):
+    table = "Table 4.1: Ward 7 Dosing Table\n| Drug | Route | Max / 24 h |\n| Halvorine | PO | 12 mg |\n| Dornalene | IV | 30 mg |"
+    assert search.in_one_row(["halvorine", "max", "dose"], table.replace("Dosing", "Dose"))
+    assert search.in_one_row(["halvorine", "max", "mg", "per", "24h"], table)
+    assert not search.in_one_row(["halvorine", "dornalene"], table)
+    assert not search.in_one_row(["ward", "max"], table)
+    assert not search.in_one_row(["halvorine"], table) and not search.in_one_row(["halvorine", "max"], "Halvorine: max 12 mg")
+
+
+def test_the_list_puts_the_page_with_the_asked_zone_before_another_zone(tmp_path):
+    store = _lib(tmp_path, [("Market rules", ["Zone A: late trade in zone A runs until 23:00; trade late on Fridays too. Zone A late trade.",
+                                              "Zone B: stalls close at 20:00."])])
+    got = search.listed(store, None, ["how late can i trade in zone b"], k=5)
+    assert [h["page"] for h in got][:1] == [2]
+    assert search.phrases("how late can i trade in zone b") == {"zone b"} and search.phrases("can i give a tip") == set()
+    assert search.phrases("what does Plan A say") == {"plan a"}
+
+
+def test_a_question_about_a_photo_lists_the_page_of_the_picture(tmp_path):
+    """ux-12 cook: the page whose picture the question asks about was not in the list."""
+    store = Store(tmp_path / "c.db")
+    doc = store.add_doc("1" * 64, tmp_path / "cook.pdf", "Cookbook")
+    rows = [(n, "text", "", f"Stir the bowl of soup with a spoon, step {n}.", [0, 0, 1, 1], _vec(0.3)) for n in range(1, 40)]
+    rows.append((40, "picture", "", "A blue enamel pot on a wooden table.", [0, 0, 1, 1], _vec(0.9)))
+    store.add_passages(doc, rows)
+    store.finish_doc(doc, 40)
+    q = ["what colour is the bowl in the photo"]
+    assert 40 not in [h["page"] for h in search.search(store, None, q, k=12)]
+    assert 40 in [h["page"] for h in search.listed(store, _Toward(), q, k=12, photo=True)]
+
+
+def _ranked(store, query):
+    return store.db.execute(
+        "SELECT d.title, p.page, p.text, round(bm25(words), 9) FROM words JOIN passages p ON p.id = words.rowid JOIN docs d ON d.id = p.doc"
+        " WHERE words MATCH ? ORDER BY bm25(words), d.title, p.page", (query,)).fetchall()
+
+
+def test_scores_after_a_removal_are_those_of_a_library_that_never_held_it(tmp_path):
+    kept = [("Lease", ["The landlord gives notice.", "Rent is due on the first."]), ("Lathe", ["The tailstock is aligned with a test bar and a long notice about oil."])]
+    (tmp_path / "a").mkdir()
+    (tmp_path / "b").mkdir()
+    store, never = _lib(tmp_path / "a", [*kept, ("Gone", ["Landlord notice " * 90, "Rent " * 70])]), _lib(tmp_path / "b", kept)
+    store.drop_doc(3)
+    store.db.execute("INSERT INTO words(rowid, text) VALUES (99, ?)", ("Landlord notice " * 90,))
+    store.db.commit()
+    queries = ("landlord OR notice", "rent", "tailstock OR notice")
+    assert any(_ranked(store, q) != _ranked(never, q) for q in queries)
+    assert store.settle_words()
+    for q in queries:
+        assert _ranked(store, q) == _ranked(never, q)
+    assert [h["title"] for h in search.search(store, None, "tailstok aligned")] == ["Lathe"]
+    assert not store.settle_words()
+
+
+def test_settled_words_hold_a_replaced_page_and_passage(tmp_path):
+    store = _lib(tmp_path, [("Lease", ["Old wording about parking.", "Rent is due."])])
+    store.add_page(1, 1, "ocr", "Old wording about parking.")
+    store.replace_page(1, 1, "New wording about gardens.", "", [(1, "text", "Grounds", "New wording about gardens.", [0, 0, 1, 1], None)])
+    store.replace_passage(1, 2, "text", "", "Rent is due monthly.", [0, 0, 1, 1], None)
+    assert store.settle_words()
+    assert _ranked(store, "parking") == []
+    assert [r[1] for r in _ranked(store, "grounds")] == [1]
+    assert [r[1] for r in _ranked(store, "monthly")] == [2]
+    store.add_passages(1, [(3, "text", "", "A later page on parking.", [0, 0, 1, 1], None)])
+    assert [r[1] for r in _ranked(store, "parking")] == [3]

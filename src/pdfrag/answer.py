@@ -43,6 +43,17 @@ class Interrupted(Exception):
 SHARP = tuple(profiles.of("chat", "")["levels"][0]["picture_args"])  # the default model's best level; each model brings its own (profiles.json)
 
 
+class Read(str):
+    share = 0.0
+
+    @classmethod
+    def of(cls, progress):
+        new = cls()
+        kept = progress.get("cache") or 0
+        new.share = min(1.0, max(0.0, (progress["processed"] - kept) / max(1, progress["total"] - kept)))
+        return new
+
+
 class Chat(Engine):
     """The chat model, run as its profile says (profiles.json; found by the name of the model's folder). It works on one prompt at a time:
     each further one costs memory (Gemma: some 320 MiB)."""
@@ -109,14 +120,19 @@ class Chat(Engine):
         with r:
             for raw in r:
                 if raw.startswith(b"data: ") and raw.strip() != b"data: [DONE]":
-                    yield ((json.loads(raw[6:]).get("choices") or [{}])[0]).get("delta") or {}
+                    said = json.loads(raw[6:])
+                    if said.get("prompt_progress"):
+                        yield {"progress": said["prompt_progress"]}
+                    yield ((said.get("choices") or [{}])[0]).get("delta") or {}
 
     def stream(self, messages, max_tokens=1400, warm=0):
         """Yields text pieces, and None for each piece of hidden thinking. warm: the temperature; see plain.AGAIN."""
         limit = max_tokens + (2500 if (self.think or self.effort) else 0)
-        body = {"messages": messages, "max_tokens": limit, "temperature": warm, "stream": True,
+        body = {"messages": messages, "max_tokens": limit, "temperature": warm, "stream": True, "return_progress": True,
                 "chat_template_kwargs": self._template_kwargs(self.think), **self.mute}
         for delta in self._pieces(body):
+            if delta.get("progress"):
+                yield Read.of(delta["progress"])
             if delta.get("reasoning_content"):
                 yield None
             if delta.get("content"):
@@ -396,11 +412,16 @@ def done(text, sources):
         after = marks[marks.index(d) + 1:] + marks[:marks.index(d)][::-1]
         if other := next((o for o in after if o["n"] == d["n"] and o not in denials and (o.get("parts") or o.get("boxes"))), None):
             d.update(parts=list(other["parts"]), boxes=list(other["boxes"]), keys=list(other.get("keys", [])))
+        else:
+            d.update(parts=[], boxes=[], keys=[])
     for n, all_of_it in told.items():  # what the list of sources shows under each one, taken from the page and not from the model
         parts = list(dict.fromkeys(p for _, m in all_of_it for p in m["parts"]))
         pictures = [b for _, m in all_of_it for b in m["boxes"]][:1]
         if pictures:  # the drawing itself is shown, not the words that stand in it
             parts = [p for p in parts if p.startswith("|") or re.search(r"[.;:!?](?:\s|$)", p)]
+        if not parts and not pictures and all(m in denials for _, m in all_of_it):
+            links[n] |= {"quotes": [], "pictures": []}
+            continue
         quotes = places.quoted("\n".join(c for c, _ in all_of_it), parts, page[n][0], 1 if len(told) > 4 else 2, 330, links[n].get("title", ""))
         for c, m in all_of_it[1:]:  # each sentence that cites this page gets its own line (ux-4 game master: the DC 16 sentence had none under [1])
             own = places.quoted(c, [p for p in m["parts"] if p in parts], page[n][0], 1)
@@ -415,7 +436,7 @@ def done(text, sources):
     return {"text": text, "unknown": [n for n in cited if n not in good], "citations": links, "marks": marks, "seen": sources.pages}
 
 
-SHORT = re.compile(r"(?:\b(?i:Dr|Mr|Mrs|Ms|St|approx|vs|cf|ca|e\.g|i\.e|a\.m|p\.m|U\.S)|(?<![\d\u00b0\w])(?<!\d\s)[A-Z]|^\s*(?:[-*\u2022]\s*)?\d{1,2})\.$")
+SHORT = re.compile(r"(?:\b(?i:Dr|Mr|Mrs|Ms|St|approx|vs|cf|ca|e\.g|i\.e|a\.m|p\.m|U\.S)|\((?i:incl?|excl?|ex)|(?<![\d\u00b0\w])(?<!\d\s)[A-Z]|^\s*(?:[-*\u2022]\s*)?\d{1,2})\.$")
 BEFORE_NUMBER = re.compile(r"\b(?i:No|Nos|Fig|Figs|Sec|Art|Ch|Vol|Ed|Eq|Ref|Rev|p|pp|max|min)\.$")
 
 

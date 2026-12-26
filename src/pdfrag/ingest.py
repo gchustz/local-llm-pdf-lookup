@@ -5,7 +5,7 @@ import pathlib
 
 from . import document, layout
 from .packs import Pack
-from .reader import Locked, Reader, ReaderError
+from .reader import KEYS, Locked, Reader, ReaderError
 
 BATCH = 16  # passages sent to the search model at a time; the progress moves after each
 
@@ -42,14 +42,17 @@ def ingest(store, embedder, path, progress=lambda done, total, what: None, pack=
     except ReaderError as e:
         doc = store.add_doc(sha, path, path.stem)
         if doc is not None:
-            store.finish_doc(doc, 0, "failed", "it needs a password. Save a copy without one and add that." if isinstance(e, Locked)
-                             else "the file is empty." if path.stat().st_size == 0 else "the file is damaged or is not a PDF.")
+            store.finish_doc(doc, 0, "failed", "it needs a password." if isinstance(e, Locked)
+                             else "the file is empty." if path.stat().st_size == 0 else "the file is damaged or is not a PDF. If it opens in another program, save a new copy there and add that; if not, download or copy it again.")
         return {"failed": 1}
     with reader:
         info = reader.info
         doc = store.add_doc(sha, path, path.stem, author=info["author"])
         if doc is None:
             return None
+        if info["password"]:
+            KEYS.setdefault(info["password"], set()).add(sha)
+            store.mark_locked(sha)
         pages, states = [], []
         for i in range(info["pages"]):
             try:

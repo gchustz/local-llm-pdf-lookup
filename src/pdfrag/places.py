@@ -55,6 +55,8 @@ def num_keys(text):
                 out.add(core)
         elif stripped != w and not YEAR.fullmatch(stripped):
             out.add(stripped)
+        if (m := re.fullmatch(r"(\d{2,})\.0+", stripped)) and not YEAR.fullmatch(m[1]):
+            out.add(m[1])
     return out
 
 
@@ -63,18 +65,33 @@ def quantities(claim):
     return num_keys(clean_claim(claim))
 
 
-NOT_GIVEN = re.compile(r"\b(?:gives?|names?|states?|says?|shows?|lists?|mentions?)\s+no\s+\w+|\b(?:does|do)(?:\s+not|n't)\s+(?:give|name|state|say|show|list|mention|specify)\s+(?:a|an|the|any)?\s*\w+", re.I)
+NOT_GIVEN = re.compile(r"\bno(?:\s+[\w-]+){1,3}?\s+(?:is|are)\s+(?:given|named|stated|set|listed|specified|provided)\b|\b(?:gives?|names?|states?|says?|shows?|lists?|mentions?)\s+no\s+\w+|\b(?:does|do)(?:\s+not|n't)\s+(?:give|name|state|say|show|list|mention|specify)\s+(?:a|an|the|any)?\s*\w+", re.I)
+
+
+DOC_WORD = r"(?:document|documents|page|pages|source|sources|text|table|section|record|records|file|report|form|notes?|leaflets?|booklets?|brochures?|manuals?|guides?|handbooks?|labels?|sheets?|instructions|papers|notices?|letters?)"
+ABSENT = re.compile(
+    rf"\b{DOC_WORD}\s*,?\s+(?:also\s+)?(?:has|have|lacks?|provides?|includes?|contains?)\s+no\s+\w+"
+    rf"|\b{DOC_WORD}\s*,?\s+(?:also\s+)?lacks?\s+(?:a|an|the|any)\s+\w+"
+    rf"|\b{DOC_WORD}\s*,?\s+(?:also\s+)?(?:does|do)(?:\s+not|n't)\s+(?:provide|include|contain|specify|list)\s+(?:a|an|the|any)?\s*\w+"
+    r"|\A[\W_]*(?:does|do)(?:\s+not|n't)\s+(?:provide|give|state|specify|list|include|contain)\s+(?:a|an|the|any)?\s*\w+"
+    r"|\b(?:is|are)\s+not\s+(?:given|stated|specified|listed|named|mentioned)(?=\s*(?:[.,;:!?\[]|$)|\s+(?:in|on|there|here|anywhere)\b)",
+    re.I,
+)
 
 
 def not_given(claim):
     """A sentence that only says a page does not give something ("Residential Lease" (12 Aug 2024), page 5, gives no number for this [1]): its words
     without the document's name, date and page and without the thing that is not given, else None. Such a sentence restates no part of the page, and
     the word it says is missing must not choose one (ux-9 tenant: "number" marked the paragraph about a repair request number, not clause 9.3)."""
+    pieces = [p for p in re.split(r"(?<=[.!?])\s+(?=[A-Z\"“(*•-])|\n+", claim) if len(words(re.sub(r"\[\d+\]", " ", p))) > 1]
+    claim = pieces[-1] if pieces else claim
     text = re.sub(r"\[\d+\]", " ", claim)
     text = re.sub(r"\bpages?\s+\d+", " ", CITE_DATE.sub(" ", re.sub(r'"[^"\n]{3,200}"', " ", text)), flags=re.I)
-    if not NOT_GIVEN.search(text) or re.search(r"\b(?:but|however|instead|although|only)\b|;", text, re.I) or num_keys(text):
+    named = re.sub(r"\[\d+\]", " ", claim)
+    named = re.sub(r"\bpages?\s+\d+", " the page ", CITE_DATE.sub(" ", re.sub(r'"[^"\n]{3,200}"', " the document ", named)), flags=re.I)
+    if not (NOT_GIVEN.search(text) or ABSENT.search(named)) or re.search(r"\b(?:but|however|instead|although|only)\b|;", text, re.I) or num_keys(text):
         return None  # it also says what the page does give
-    return NOT_GIVEN.sub(" ", text)
+    return ABSENT.sub(" ", NOT_GIVEN.sub(" ", text))
 
 
 def keys(claim):
@@ -114,11 +131,22 @@ FIRST = 2  # the weight a sentence shares with a part before that part is shown 
 #  passage on another site's profile was quoted under the first study's result, ux-10 researcher)
 
 
+def named_row(part, said):
+    row = words(part) if part.lstrip().startswith("|") else []
+    if not (2 <= len(row) <= 4 and any(map(NUMBER.search, row)) and not all(map(NUMBER.search, row))):
+        return False
+    return bool(re.search(" " + r"(?: \S+){0,2} ".join(map(re.escape, row)) + " ", said))
+
+
+MONTH_WORD = re.compile(r"(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)", re.I)
+YEAR_WORD = re.compile(r"(?:1[6-9]|20)\d\d")
+
+
 def told_by(claim, text, shown=(), most=8):
     """The parts of a page that a sentence restates, best first. shown: the descriptions of its pictures."""
     claim = clean_claim(claim)
-    stem = lambda w: w if NUMBER.search(w) else w[:5]
-    worth = lambda w: 1 if not NUMBER.search(w) or len(w) == 1 else 3 if len(w) < 5 else 4  # an amount or a code says by itself where it comes from
+    stem = lambda w: w if NUMBER.search(w) else w[:3] if MONTH_WORD.fullmatch(w) else w[:5]
+    worth = lambda w: 1 if not NUMBER.search(w) or len(w) == 1 or YEAR_WORD.fullmatch(w) else 3 if len(w) < 5 else 4  # an amount or a code says by itself where it comes from
     weighed = lambda t: {stem(w): worth(w) for w in words(t) if len(w) > 1 and w not in STOP or NUMBER.search(w)} | {q: 4 for q in num_keys(t)}
     toks = lambda p: {stem(w) for w in words(p)} | num_keys(p)
     options = [(p, toks(p), 0.5 if names else 1) for p, names in parts_of(text)] + [(p, toks(p), 0.8) for p in shown if p]
@@ -141,9 +169,7 @@ def told_by(claim, text, shown=(), most=8):
                 out.append(best)
     said = " " + " ".join(words(claim)) + " "
     for o in options:  # a short row that the sentence names word for word, as "CR 8": too few words to win above (ux-8 game master: [1] marked AC and HP, not CR)
-        row = words(o[0]) if o[0].startswith("|") and o[2] == 1 else []
-        if out and len(out) < most and o not in out and 2 <= len(row) <= 4 and any(map(NUMBER.search, row)) and not all(map(NUMBER.search, row)) \
-                and f" {' '.join(row)} " in said:
+        if out and len(out) < most and o not in out and o[0].startswith("|") and o[2] == 1 and named_row(o[0], said):
             out.append(o)
     return [o[0] for o in out]
 
@@ -177,6 +203,9 @@ def headers_of(text):
     return {block.split("\n")[0] for block in split(text) if is_table(block)}
 
 
+NAME_RUN = re.compile(r"[A-Z][\w'’-]+(?:\s+(?:&|and|of)\s+[A-Z][\w'’-]+|\s+[A-Z][\w'’-]+)+")
+
+
 def quoted(claim, parts, text, most=3, room=330, title=""):
     """The parts of a page that an answer took something from, word for word, short enough to be read below it. Table rows come with their column names."""
     names, header = {}, headers_of(text)
@@ -190,20 +219,24 @@ def quoted(claim, parts, text, most=3, room=330, title=""):
     want = stem(claim)
     values = num_keys(claim)
     dates = date_keys(claim)
+    said = " " + " ".join(words(claim)) + " "
+    short = lambda p: named_row(p, said)
     need_keys = lambda t: num_keys(t) | date_keys(t)
-    worth = lambda p: sum(3 if NUMBER.search(w) and len(w) > 1 else 1 for w in want & stem(p)) + 3 * len(values & num_keys(p))
+    worth = lambda p: sum(3 if NUMBER.search(w) and len(w) > 1 and not re.fullmatch(r"(?:1[6-9]|20)\d\d", w) else 1 for w in want & stem(p)) + 3 * len(values & num_keys(p))
     parts = [p for p in parts if p not in header] or parts  # but a page whose table only begins there has nothing else to show
     heads, parts = [p for p in parts if p.startswith("#")], [p for p in parts if not p.startswith("#")]
     if heads and not parts:  # g23: 18 of 847 sources had nothing under them, the claim's best part being a heading (the mill reopened ... fourteen looms)
         body = told_by(claim, re.sub(r"(?m)^#.*$", "", text))
         held = lambda ps: len(values & set().union(*(num_keys(p) for p in ps))) if ps else -1
         heading = re.sub(r"^#+\s*", "", heads[0])
-        parts = body if body and held(body) >= held([heading]) else [heading]  # the heading only when it alone holds the claim's values
+        named = lambda ps: sum(n.lower() in " ".join(ps).lower() for n in re.findall(r'["“]([^"”\n]{2,60})["”]', claim))
+        says = lambda ps: (held(ps), named(ps), worth(" ".join(ps)))
+        parts = body if body and says(body) >= says([heading]) else [heading]
     if values and any(values & num_keys(p) for p in parts):  # the quote shows the claimed value, not the heading or a neighbour (ux-1: technician, game master)
         parts = sorted(parts, key=lambda p: -len(values & num_keys(p)))
-        parts = [p for p in parts if values & num_keys(p)] + [p for p in parts if not values & num_keys(p) and worth(window(claim, " ".join(p.split()), room)) >= 4]
+        parts = [p for p in parts if values & num_keys(p) or short(p)] + [p for p in parts if not values & num_keys(p) and not short(p) and worth(window(claim, " ".join(p.split()), room)) >= 4]
     else:
-        parts = parts[:1] + [p for p in parts[1:] if worth(window(claim, " ".join(p.split()), room)) >= 4]  # a few common words are no reason to show a passage
+        parts = parts[:1] + [p for p in parts[1:] if short(p) or worth(window(claim, " ".join(p.split()), room)) >= 4]  # a few common words are no reason to show a passage
 
     def render(part, focus=None):
         if part.lstrip().startswith("|"):
@@ -213,7 +246,12 @@ def quoted(claim, parts, text, most=3, room=330, title=""):
             s = BULLET.sub("", " ".join(re.sub(r"^#+\s*", "", part).split()))
         return window(claim, s, room, focus=focus) if len(s) > room else s
 
-    chosen = list(parts[:most])
+    chosen, used = [], 0
+    for p in parts:
+        cost = 1 if len(words(p)) > 4 or not p.lstrip().startswith("|") else 1 / 3
+        if used + cost <= most + 1e-9:
+            chosen.append(p)
+            used += cost
     out = [render(p) for p in sorted(chosen, key=lambda p: text.find(p))]
     # If the claim states concrete numbers/codes or day+month dates that appear elsewhere on the page (body first, then headings) but are missing from shown quotes, include them.
     wanted = values | dates
@@ -253,6 +291,16 @@ def quoted(claim, parts, text, most=3, room=330, title=""):
                             break
                     out = [render(p) for p in sorted(chosen, key=lambda p: text.find(p))]
                     missing = {v for v in wanted if not any(v in need_keys(q) for q in out)}
+    called = [n for n in dict.fromkeys(NAME_RUN.findall(claim)) if " " in n]
+    if called and out and not any(n.casefold() in q.casefold() for n in called for q in out):
+        pool = [p for p, is_hdr in parts_of(text) if not is_hdr and not p.startswith("#") and p not in chosen and any(n.casefold() in p.casefold() for n in called)]
+        if pool:
+            best = max(pool, key=lambda p: (sum(n.casefold() in p.casefold() for n in called), len(want & stem(p)), -len(p)))
+            if len(chosen) < most:
+                chosen.append(best)
+            else:
+                chosen[-1] = best
+            out = [render(p) for p in sorted(chosen, key=lambda p: text.find(p))]
     return out
 
 

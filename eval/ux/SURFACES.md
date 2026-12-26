@@ -19,7 +19,7 @@ and `tools/ux_trouble.py` (real faults, made on purpose); pictures are
 | Drop files on the window | student | dragging, dropped, added |
 | A file that is in the library already | student | same-again |
 | Indexing progress | bookkeeper | adding |
-| Damaged file, file with a password | bookkeeper | problems |
+| Damaged file, file with a password | bookkeeper | problems, password, unlocked |
 | Pages that were not read normally | bookkeeper | page-notes |
 | Index again | student | index-again |
 | Remove documents | bookkeeper | removed |
