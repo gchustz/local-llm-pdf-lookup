@@ -1,10 +1,33 @@
 "use strict";
 const $ = id => document.getElementById(id);
 const make = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
-const post = (url, body) => fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) })
-  .then(async r => { const d = await r.json(); if (!r.ok) throw new Error(d.error || r.statusText); return d; });
+const ways = [...new URLSearchParams(location.search)].filter(([k]) => k === "ticket" || k === "token").map(([k, v]) => ({ [k]: v }));
+let pass = { token: "", pictures: "" }, entering = null;
+const kept = () => { try { return localStorage.getItem("pdfrag"); } catch { return null; } };
+const keep = token => { try { localStorage.setItem("pdfrag", token); } catch { return false; } return kept() === token; };
+async function enter() {
+  const before = kept();
+  for (const way of [...ways, ...(before ? [{ token: before }] : [])]) {
+    const r = await fetch("api/session", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(way) });
+    if (!r.ok) continue;
+    pass = await r.json();
+    ways.splice(0, ways.length, { token: pass.token });
+    return history.replaceState(history.state, "", keep(pass.token) ? "/" : `/?token=${pass.token}`);
+  }
+  ways.length = 0;
+}
+async function call(url, options = {}) {
+  try { await (entering ??= enter()); } finally { if (!pass.token) entering = null; }
+  const r = await fetch(url, { ...options, headers: { ...options.headers, "X-Pdfrag": pass.token } });
+  if (r.status === 403) { pass.token = ""; entering = null; }
+  return r;
+}
+const post = (url, body) => call(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) })
+  .then(async r => { const d = await r.json(); if (!r.ok) throw new Error(d.error?.replace(/^(?:ValueError|ReaderError): /, "") || r.statusText); return d; });
 let state = { docs: [], waiting: [], working: {}, tries: [], log: [], folders: [] }, talk = [], running = null, shown = null;
 const picked = new Set();
+const sum_of = doc => state.docs.find(d => d.id === doc)?.sum || "";
+const picture = (doc, page, more = "") => `api/page?doc=${doc}&page=${page}&sum=${sum_of(doc)}&key=${pass.pictures}${more}`;
 async function copy(text) {
   try { await navigator.clipboard.writeText(text); } catch {  // some windows don't offer the clipboard to pages
     const area = make("textarea", { value: text, className: "sr" });
@@ -139,24 +162,38 @@ async function ask(q, again = false, alone = false) {  // again: the same questi
   seeking(q);
   origin = "";
   if (!$("viewer").hidden && $("viewer").parentElement === $("cols")) { $("viewer").hidden = true; if (history.state === "page") history.replaceState(null, ""); }  // the old answer's page goes with it (ux-2: technician)
+  const stop = running = new AbortController(), put_by = () => {
+    $("earlier").prepend(...[...$("turns").children].filter(e => !e.dataset.void)); $("past").hidden = !$("earlier").children.length;
+    $("past-title").textContent = `Earlier in this conversation (${$("earlier").children.length})`;
+  }, over = () => {
+    if (running === stop) { running = null; no_longer(); $("stop").hidden = true; $("fresh").hidden = false; $("save").hidden = !saved.length; asked(); }
+  };
   if (!state.ready.answers) await refresh().catch(() => {});  // the window's state may be a moment old, as right after it opened (ux-2 recording: technician)
-  if (!state.ready.answers && state.loading && !state.search_only) {  // the model is being loaded: wait for it in view rather than answer with pages only
+  if (!state.ready.answers && state.loading && !state.search_only && !stop.signal.aborted) {  // the model is being loaded: wait for it in view rather than answer with pages only
     const wait = make("p", { className: "step", role: "status" }), began = Date.now();
-    $("turns").replaceChildren(make("li", {}, make("h2", { textContent: q }), wait));
-    for (let k = 0; k < 90 && !state.ready.answers && state.loading && !state.search_only; k++) {
+    put_by();
+    const item = make("li", {}, make("h2", { textContent: q }), wait);
+    item.dataset.void = "1";
+    $("turns").replaceChildren(item);
+    $("stop").hidden = false; asking.q = $("q").value; asked();
+    for (let k = 0; k < 90 && !state.ready.answers && state.loading && !state.search_only && !stop.signal.aborted; k++) {
       wait.textContent = `Starting the language model… ${Math.round((Date.now() - began) / 1000)} s`;
-      await new Promise(r => setTimeout(r, 2000));
-      await refresh().catch(() => {});
+      await new Promise(r => { setTimeout(r, 2000); stop.signal.onabort = r; });
+      if (!stop.signal.aborted) await refresh().catch(() => {});
     }
+    if (stop.signal.aborted) wait.textContent = "Stopped.";
   }
+  if (stop.signal.aborted) return over();
   if (!state.ready.answers) {  // no language model (yet): the matching pages are the answer, and the window says why (ux-2 recording: cook asked while it restarted)
     $("turns").replaceChildren(...(state.problem ? [] : [make("li", {}, make("p", { className: "step", role: "status" }, ...(state.search_only
       ? ["Written answers are turned off in Settings, so here are the matching pages. ", make("button", { className: "link", textContent: "Turn written answers on", onclick: () => { choose({ name: "answers", value: "1" }); } })]
       : ["The language model is still starting, so here are the matching pages. Ask again in a moment for a written answer."])))]));
+    if (running === stop) running = null;
+    $("stop").hidden = true; asked();
     const land = landing();
     return search_(q).then(r => land(r, q)).catch(e => { $("results").textContent = e.message; });
   }
-  const stop = running = new AbortController(), all = $("also-out").checked;
+  const all = $("also-out").checked;
   const body = make("div", { className: "answer" }), step = make("p", { className: "step working", textContent: "Searching…" });  // moves while it waits (ux-4: a still line for 12 s looked stuck)
   const after_ = !again && linked ? talk.at(-1)[0] : "";
   const item = make("li", {}, make("h2", { textContent: q }), ...(after_ ? [make("p", { className: "step follow" }, `Asked as a follow-up to “${short(after_, 90)}”. `, make("button", { type: "button", className: "link", textContent: "Ask it on its own", onclick: () => ask(q, false, true) }))] : []), body, step), old = make("p", { className: "step old", textContent: "The answer from before:" });
@@ -168,8 +205,7 @@ async function ask(q, again = false, alone = false) {  // again: the same questi
   if (!all && out_n) item.dataset.out = `${out_n === 1 ? "1 document" : `${out_n} documents`} marked “Left out” not used`;  // what could not be searched yet: the answer says so (ux-3: bookkeeper took a flat denial as final)
   for (const l of state.log) if (l.good === "answers") gone.add(l.at);  // used by now
   $("save").hidden = $("fresh").hidden = true;  // while an answer is on its way there is Stop
-  $("earlier").prepend(...[...$("turns").children].filter(e => !e.dataset.void)); $("past").hidden = !$("earlier").children.length;
-  $("past-title").textContent = `Earlier in this conversation (${$("earlier").children.length})`;  // the answer to this question leads, the ones before it follow below
+  put_by();  // the answer to this question leads, the ones before it follow below
   $("turns").replaceChildren(item); scrollTo(0, 0); $("left").scrollTop = 0; $("said").textContent = `Looking for the answer… ${state.speed ? usually() : ""}`.trim();
   $("stop").hidden = false; asking.q = $("q").value; asked();
   let text = "", finished = false;
@@ -181,7 +217,7 @@ async function ask(q, again = false, alone = false) {  // again: the same questi
   used = { q: "", pages: [] };
   try {
     find_({ q, all, pictures: !!$("kind").value, before: earlier_q }).then(r => { land(r, q); landed = true; if (running === stop && !text) $("said").textContent = `${$("results").querySelector("h2")?.textContent || ""}. Reading them now.`; if (/^(?:Searching|Reading the pages…)/.test(step.textContent)) step.textContent = `${reading_()}…`; }).catch(e => { $("results").textContent = e.message; });
-    const r = await fetch("api/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ q, all, history: linked ? talk.slice(-3) : [], ...(again ? { again } : {}) }), signal: stop.signal });
+    const r = await call("api/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ q, all, history: linked ? talk.slice(-3) : [], ...(again ? { again } : {}) }), signal: stop.signal });
     if (!r.ok) throw new Error((await r.json()).error);
     const reader = r.body.pipeThrough(new TextDecoderStream()).getReader();
     for (let buffer = ""; ;) {
@@ -226,7 +262,7 @@ async function ask(q, again = false, alone = false) {  // again: the same questi
     } else if (!finished && (text || e.name !== "AbortError")) { saved.push(`## ${q}\n\n${text ? `${text}\n\n` : ""}(${step.textContent})\n`); $("save").hidden = false; }
   }
   clearInterval(ticking); delete step.dataset.usual; step.classList.remove("working");
-  if (running === stop) { running = null; no_longer(); $("stop").hidden = true; $("fresh").hidden = false; $("save").hidden = !saved.length; asked(); }
+  over();
 }
 const counted_up = text => { const order = []; return text.replace(/\[(\d+)\]/g, (_, n) => { if (!order.includes(n)) order.push(n); return `[${order.indexOf(n) + 1}]`; }); };  // as the finished answer counts them: [8] became [1] under the reader's eyes (ux-10: technician)
 const told = (marks, n, c) => {  // in the list of sources a page stands for all that the answer took from it
@@ -260,7 +296,7 @@ function finish(q, done, body, item) {
       ...((c.pictures || []).length && !(c.quotes || []).length ? [make("small", { className: "aged", textContent: "Read from the picture by the app: check it on the page." })] : []),  // ux-2: collector
       ...(c.scan && (c.quotes || []).length ? [make("small", { className: "step", textContent: "Read from a scan by the app: single letters or digits can be wrong." })] : []),
       ...(c.quotes || []).map(x => make("q", { textContent: x.replace(/\bField: ([^;]{1,60}); Value or effect: /g, "$1: ") })),  // a table row as the table says it (ux-3: game master)
-      ...(c.pictures || []).map(b => make("button", { className: "cut", title: `Open ${source(c)}`, onclick: go }, sized(b, make("img", { src: `api/page?doc=${c.doc}&page=${c.page}&box=${b}`, loading: "eager", alt: `Picture on page ${c.page}`, className: "waits", onload: e => e.target.classList.remove("waits") }))))));
+      ...(c.pictures || []).map(b => make("button", { className: "cut", title: `Open ${source(c)}`, onclick: go }, sized(b, make("img", { src: picture(c.doc, c.page, `&box=${b}`), loading: "eager", alt: `Picture on page ${c.page}`, className: "waits", onload: e => e.target.classList.remove("waits") }))))));
   }
   used = { q, text: done.text, cites: done.citations, marks: done.marks, pages: done.denied ? [] : Object.entries(done.citations).filter(([, c], k, all) => all.findIndex(([, o]) => o.doc === c.doc && o.page === c.page) === k).map(([n, c]) => ({ n, c })) };
   lift();
@@ -289,7 +325,7 @@ function finish(q, done, body, item) {
       const scope_ = item.querySelector(".scope"), how = make("p", { className: "step scope", textContent: `${done.searched}${scope_ ? ` ${scope_.textContent}` : ""}` }); scope_?.remove();
       const at_ = lead_;
       at_.after(make("ul", { className: "sources look" }, ...looks.map(c => make("li", {}, make("button", { className: "look-at", ariaLabel: `Look at ${source(c)}${c.shows ? `. The app’s description: ${fits_(c.shows, q)}` : ""}`, onclick: go(c) },
-        make("img", { src: `api/page?doc=${c.doc}&page=${c.page}${cut(c.box)}&small=1`, alt: "", className: "waits", onload: e => e.target.classList.remove("waits"), onerror: e => { e.target.onerror = null; e.target.src = `api/page?doc=${c.doc}&page=${c.page}&small=1`; } }), make("span", { textContent: source(c).replace(/ (\d+)$/, "\u00a0$1") }), ...(c.shows ? [make("small", { textContent: fits_(c.shows, q) })] : []))))), how);  // the pictures first, then the rest (ux-10: collector, historian)
+        make("img", { src: picture(c.doc, c.page, `${cut(c.box)}&small=1`), alt: "", className: "waits", onload: e => e.target.classList.remove("waits"), onerror: e => { e.target.onerror = null; e.target.src = picture(c.doc, c.page, "&small=1"); } }), make("span", { textContent: source(c).replace(/ (\d+)$/, "\u00a0$1") }), ...(c.shows ? [make("small", { textContent: fits_(c.shows, q) })] : []))))), how);  // the pictures first, then the rest (ux-10: collector, historian)
     } else if (last !== q || in_list(done.closest)) item.append(...(done.searched ? [make("p", { className: "step", textContent: done.searched })] : []));
     else item.append(make("h3", { textContent: "Pages checked (they don't answer it)" }), make("ul", { className: "sources checked" }, ...[...by_doc.values()].map(cs => cs.length === 1
       ? make("li", {}, make("button", { className: "link", textContent: source(cs[0]), onclick: go(cs[0]) }), ...old_note(cs[0].doc))
@@ -417,7 +453,7 @@ let closest_pages = [];
 const in_list = pages => pages.every(c => { const card = $("results").querySelector(`[data-at="${c.doc}-${c.page}"]`); return card && !card.closest("details:not([open])"); });
 function page_card(c, where, says = (c.quotes || [])[0]) {
   const card = make("button", { className: "hit", ariaLabel: `${c.title}, page ${c.page}`, onclick: e => { view(c.doc, c.page, where()); open_hit(e.currentTarget); } },
-    make("img", { src: `api/page?doc=${c.doc}&page=${c.page}&small=1`, alt: "", className: "waits", onload: e => e.target.classList.remove("waits") }),
+    make("img", { src: picture(c.doc, c.page, "&small=1"), alt: "", className: "waits", onload: e => e.target.classList.remove("waits") }),
     make("div", {}, make("strong", { textContent: `${c.title}, p. ${c.page}` }), ...old_note(c.doc), make("small"), ...(says ? [make("p", { textContent: says })] : [])));
   card.dataset.at = `${c.doc}-${c.page}`;
   return card;
@@ -452,7 +488,7 @@ let last = "", searched = 0, none = false;  // the last search, how many documen
 const able = () => state.docs.filter(d => d.status === "done").length;
 const coming = (every = false) => {  // files not searchable yet; for a search, not those that it would skip anyway (ux-3: student was told a left-out file was missing)
   const skip = !every && !$("also-out").checked, out = f => skip && (f.read === false || state.docs.find(d => d.status === "working" && d.file === f.file)?.read === false || state.waiting.find(w => w.path === f.path || w.file === f.file)?.read === false);
-  return [...new Set([...(state.working.file && !state.working.later ? [state.working] : []), ...state.docs.filter(d => d.status === "working"), ...state.waiting].filter(f => !out(f)).map(d => d.file))];
+  return [...new Set([...(state.working.file && !state.working.later ? [state.working] : []), ...state.docs.filter(d => d.status === "working"), ...state.waiting].filter(f => !out(f) && (every || !state.docs.some(d => d.status === "done" && d.file === f.file && anew(d)))).map(d => d.file))];
 };
 function late() {  // while documents are being added a search may miss them
   const p = $("late"), names = coming(), grown = able() > searched;
@@ -464,7 +500,7 @@ function late() {  // while documents are being added a search may miss them
   p.hidden = !names.length && (!grown || $("turns").children.length > 0);  // with an answer, its own note offers to ask again (ux-3: "Ask again" and "Search again" side by side)
   const which = names.length === 1 ? names[0] : `${names.length} documents`, one = names.length === 1;
   const text = !names.length ? "More documents can be searched now. " : none && !searched ? `It runs by itself as soon as ${one ? which : "the first document"} can be searched. `
-    : `${which} ${one ? "is" : "are"} ${state.disk ? "waiting for disk space" : "still being added"} and can't be searched yet.${none ? " This search runs again by itself when that is done." : ""} `;
+    : `${which} ${one ? "is" : "are"} ${state.disk ? "waiting for disk space" : state.short?.memory ? "waiting for memory" : "still being added"} and can't be searched yet.${none ? " This search runs again by itself when that is done." : ""} `;
   const now = none && w.file && !w.later && !state.disk ? share(w) : null;
   const step = { opening: 1, reading: 2, indexing: 3 }[w.what === "reading" && w.done === w.total ? "indexing" : w.what], how = [stage(w) && (step ? `step ${step} of 3: ${stage(w)}` : stage(w)), remaining(w) || (step && none ? "this can take a minute or two" : "")].filter(Boolean).map(sentence).join(" ");
   if (p.dataset.text === text + grown + now + how) return;
@@ -621,7 +657,7 @@ function results({ hits, unread, words, meant = {}, rarity = {} }, q) {
     const count = p => found(p.text || p.section, at), pic = pictured(h);
     const bare = p => [h.title, ...p.section.split(" > ")].some(x => plainly(x) === plainly(p.text));  // a passage that is nothing but its heading (ux-7)
     const best = (pic ? h.passages : [...(h.told ? [h.told] : []), ...h.passages].sort((a, b) => formula(a) - formula(b) || bare(a) - bare(b) || (a.kind === "card") - (b.kind === "card") || count(b) - count(a))).find(p => p.text) || h.passages[0];
-    const src = `api/page?doc=${h.doc}&page=${h.page}` + (pic ? cut(h.passages[0].box) : "") + "&small=1";
+    const src = picture(h.doc, h.page, `${pic ? cut(h.passages[0].box) : ""}&small=1`);
     const caption = pic && (best.text.split("\n")[0].trim().match(/^(?:fig(?:ure)?\.?|exhibit|plate|map|chart|diagram|photo(?:graph)?|illustration|drawing|sketch)\b.{3,120}$/i) || [])[0];
     const low = h.title.toLowerCase(), path = best.section.replace(h.title, "").replace(/^ > /, "").split(" > ").filter(Boolean)
       .filter(x => !low.includes(x.toLowerCase()));  // no piece of the title again, also not a stray capitalised word of it (ux-4: cook saw "Table > TABLE > Everyday Cooking in Colour")
@@ -649,7 +685,7 @@ function results({ hits, unread, words, meant = {}, rarity = {} }, q) {
 // --- page viewer
 let place = () => {}, zoom = 1;
 // the page is drawn exactly as wide as it stands here: one that is stretched or shrunk has soft letters (ux-5: student, trader)
-const address = (doc, page) => `api/page?doc=${doc}&page=${page}&width=${Math.round(($("sheet").clientWidth || $("cols").clientWidth * .55 - 22) * zoom * devicePixelRatio)}`;
+const address = (doc, page) => picture(doc, page, `&width=${Math.round(($("sheet").clientWidth || $("cols").clientWidth * .55 - 22) * zoom * devicePixelRatio)}`);
 const closing_text = () => { $("close").textContent = "× Close"; $("close").ariaLabel = "Close the page and go back to the answer"; };
 const rect_of = t => {  // t: one mark, or "all" of them
   const els = t === "all" ? [...$("marks").children] : t?.isConnected ? [t] : [];
@@ -781,7 +817,14 @@ function joined(boxes) {  // lines that touch are one mark: frames around each r
   }
   return out;
 }
+let lost_page = 0;
 let home = null;  // the passage that the page was opened for, while its pages are turned
+async function no_page(at) {
+  $("viewer-note").textContent = "This page could not be shown. Open the PDF to read it.";
+  const { error } = await fetch(at).then(r => r.json()).catch(() => ({})), where = error?.match(/no longer at (.+)$/s);
+  if (/changed since it was read/.test(error) && $("page").getAttribute("src") === at) $("viewer-note").textContent = "This page can’t be shown, because the file was changed since it was read. Select it in the library and press “Refresh from file”.";
+  if (where && $("page").getAttribute("src") === at) $("viewer-note").textContent = `This page can’t be shown, because the file is no longer at ${where[1]}. Put it back there, or add it again from its new place. Its text can still be searched.`;
+}
 const at_passage = (k, all) => { $("next-mark").dataset.at = k; $("mark-at").replaceChildren(make("span", { className: "long", textContent: "Passage " }), `${(k - $("next-mark").dataset.from + all) % all + 1} of ${all}`); };
 const to_passage = by => {  // several places on one page: one after the other (ux-5: game master's second figure was out of sight)
   if (shown.page !== home?.page) return void view(home.doc, home.page, home.where);  // turned away from it: the way back (ux-8: keyboard, tenant)
@@ -792,7 +835,9 @@ $("next-mark").onclick = () => to_passage(1); $("prev-mark").onclick = () => to_
 function view(doc, page, where) {
   open_hit(null);  // where: {parts of the page's text, boxes of pictures, best: the box to fall back on}
   const d = state.docs.find(x => x.id === doc);
-  if (!d || page < 1 || page > d.pages) return;
+  if (!d) { lost_page = Date.now(); tell(problems()); return; }
+  lost_page = 0;
+  if (page < 1 || page > d.pages) return;
   if (where || shown?.doc !== doc) { aimed = null; zoom_to(1); }
   const led = !!where;  // opened for a passage, not turned to
   if (led) home = { doc, page, where }; else if (home?.doc !== doc) home = null; else if (home.page === page) where = home.where;  // turned back to it: marked again
@@ -876,7 +921,7 @@ function view(doc, page, where) {
   if (img.getAttribute("src") === want && img.complete && img.naturalWidth) show();  // another place on the page that is open already
   else {  // a page that is still coming in is not shown half drawn, and the place is marked only once it is all there (ux-1: tenant, Astra and Opus)
     img.classList.add("waits"); $("sheet").scrollTop = $("sheet").scrollLeft = 0;
-    img.onload = show; img.onerror = () => { img.onerror = null; img.classList.remove("waits"); if (d.closed) $("viewer-note").replaceChildren("This document is locked. Its pages are shown once you enter the password. ", key_(d)); else $("viewer-note").textContent = "This page could not be shown. Open the PDF to read it."; };
+    img.onload = show; img.onerror = () => { img.onerror = null; img.classList.remove("waits"); if (d.closed) $("viewer-note").replaceChildren("This document is locked. Its pages are shown once you enter the password. ", key_(d)); else no_page(want); };
     img.src = want;
   }
 }
@@ -902,7 +947,7 @@ function arrows() {
 }
 async function why(d, cell) {  // pages that say the same are one line, "Pages 1 to 4" (ux-3: bookkeeper read one sentence four times)
   const list = make("ul", { className: "why" }), runs = [];
-  for (const p of await (await fetch(`api/problems?doc=${d.id}`)).json()) {
+  for (const p of await (await call(`api/problems?doc=${d.id}`)).json()) {
     const what = p.status === "image-only" ? "a picture without text: only what the app saw in it can be found" : p.status === "failed" ? "could not be read" : p.note === "read closely" ? "a scan, read with text recognition and checked again for its tables and numbers" : `a scan, read with text recognition${p.note ? ` (${p.note})` : ""}`;
     const r = runs.at(-1);
     if (r && r.what === what && r.to === p.page - 1) r.to = p.page; else runs.push({ from: p.page, to: p.page, what });
@@ -919,10 +964,11 @@ function listed() {
   for (const d of state.docs) if (d.status === "working" || knew && !known.has(d.id)) fresh.add(d.id);  // also one that was added too fast to be seen working (ux-3: student's file jumped into the alphabet)
   const blank = d => ["date", "kind"].includes(sort.by) && !d[sort.by];  // undated and undescribed documents go last, whichever way (ux-1: big library)
   const order = [...fresh], place = d => fresh.has(d.id) ? order.indexOf(d.id) : order.length;  // in the order they came, so that a finished row stays where it was (ux-4: first run)
-  return [...state.docs].sort((a, b) => place(a) - place(b) || blank(a) - blank(b) || sort.way * (typeof key(a) === "number" && typeof key(b) === "number" ? key(a) - key(b) : String(key(a)).localeCompare(String(key(b)), undefined, { numeric: true }))).filter(d => words.every(w => `${d.title} ${d.kind} ${d.folder} ${d.file}`.toLowerCase().includes(w))
+  return state.docs.filter(d => !anew(d)).sort((a, b) => place(a) - place(b) || blank(a) - blank(b) || sort.way * (typeof key(a) === "number" && typeof key(b) === "number" ? key(a) - key(b) : String(key(a)).localeCompare(String(key(b)), undefined, { numeric: true }))).filter(d => words.every(w => `${d.title} ${d.kind} ${d.folder} ${d.file}`.toLowerCase().includes(w))
     && (!which || (which === "read" && d.read) || (which === "unread" && !d.read) || (which === "trouble" && trouble(d))));
 }
 const being = w => `${[share(w) ? `${share(w)}% ${state.working.path && again_of(w) ? "read" : "added"}` : again_of(w) ? "Being read again" : "Being added", remaining(w)].filter(Boolean).join(", ")}.\n${sentence(stage(w))}`;
+const anew = d => state.waiting.some(f => f.again && f.file === d.file && f.path.startsWith(d.folder) && f.path.length === d.folder.length + 1 + d.file.length);
 const again_of = w => state.docs.find(d => d.status === "working" && d.file === w.file)?.again || state.waiting.find(f => f.path === w.path)?.again;  // always two lines, so that nothing below them moves
 const unread_yet = d => !state.search_only && d.status === "done" && !d.described, many_unread = () => state.docs.filter(unread_yet).length > 12;
 const not_there = d => unread_yet(d) ? many_unread() ? "…" : "Still being read" : "";
@@ -934,7 +980,7 @@ function cover(d) {
   const read = use_switch(d);
   box.dataset.key = `pick-${d.id}`; read.dataset.key = `read-${d.id}`;
   const open = make("button", { className: "cover", title: d.about, disabled: d.status !== "done", onclick: () => from_library(d.id) },
-    d.status === "done" ? make("img", { src: `api/cover?doc=${d.id}`, loading: "lazy", alt: "" }) : make("span", { className: "none", textContent: locked(d) ? "Locked" : d.status === "failed" ? "Not readable" : "Being added" }), make("strong", { textContent: d.title }));
+    d.status === "done" ? make("img", { src: `api/cover?doc=${d.id}&sum=${d.sum}&key=${pass.pictures}`, loading: "lazy", alt: "" }) : make("span", { className: "none", textContent: locked(d) ? "Locked" : d.status === "failed" ? "Not readable" : "Being added" }), make("strong", { textContent: d.title }));
   open.dataset.key = `open-${d.id}`;
   const bad = trouble(d);
   if (d.status !== "working") item.append(make("label", { className: "pick" }, box, " Select"));  // above the cover, as in the list at the start of the row (ux-10: big library, student, all three)
@@ -962,9 +1008,9 @@ function library() {
   for (const d of state.docs) if (d.status === "done") was.set(`${d.folder}/${d.file}`, { kind: d.kind, date: d.date, pages: d.pages });
   const docs = listed().map(d => d.status === "working" && d.again ? { ...d, ...was.get(`${d.folder}/${d.file}`) } : d), held = document.activeElement?.dataset?.key; arrows();
   const words = $("filter").value.toLowerCase().split(/\s+/), queued = state.waiting.filter(queue_shown);
-  const waits = f => f.path === state.working.path ? being(state.working) : state.disk ? "Paused until there is disk space." : "Waiting";
+  const waits = f => f.path === state.working.path ? being(state.working) : state.disk ? "Paused until there is disk space." : state.short ? state.short.memory ? "Paused until there is enough memory." : "Paused." : "Waiting";
   const drop = f => make("button", { className: "link", textContent: dropped.has(f.path) ? "Stopping…" : again_of(f) ? "Cancel" : "Cancel adding", disabled: dropped.has(f.path), ariaLabel: again_of(f) ? `Cancel reading ${f.file} again` : `Cancel adding ${f.file}`,
-    title: again_of(f) ? "The document then leaves the library until you add it again" : "", onclick: () => { dropped.add(f.path); library(); post("api/cancel", { path: f.path }).then(refresh); } });
+    title: again_of(f) ? "The document then stays in the library as it was read before" : "", onclick: () => { dropped.add(f.path); library(); post("api/cancel", { path: f.path }).then(refresh); } });
   for (const p of dropped) if (p !== state.working.path && !state.waiting.some(f => f.path === p)) dropped.delete(p);
   const first = docs.filter(d => fresh.has(d.id)).length, at = (all, more) => [...all.slice(0, first), ...more, ...all.slice(first)];  // what was just added, what is being added, then what waits
   $("covers").replaceChildren(...(covers ? at(docs.map(cover), queued.map(f => make("li", { className: "queued" }, make("span", { className: "none", textContent: waits(f) }), make("strong", { textContent: f.again || f.file }), make("div", { className: "foot" }, soon_switch(f.read, f.path, f.file)), drop(f)))) : []));
@@ -979,7 +1025,7 @@ function library() {
       make("td", d.date ? { textContent: day(d.date) } : { className: "none", textContent: not_there(d), ariaLabel: d.status === "done" && !d.described ? "date not read yet" : "no date" }),  // left blank, not words or dashes in every row (ux-3, ux-4: big library)
       make("td", { className: "num", textContent: d.pages || (state.working.file === d.file && state.working.pages) || "" }), busy ? dash(d.read, `${d.folder}/${d.file}`, d.file) : d.status === "failed" ? make("td") : make("td", {}, use),
       busy ? make("td", {}, `${ready(d)} `, ...(state.working.file === d.file ? [drop(state.working)] : [])) : d.status === "failed" ? make("td", { className: "bad" }, locked(d) ? "Locked " : "Not readable ", ...(locked(d) ? [key_(d)] : []), make("button", { className: "link", textContent: "Remove", ariaLabel: `Remove ${d.file} from the library`, onclick: () => remove_([d.id]) })) : state_(d, bad, bad || ready(d)));  // the reason stands under the name, where there is room (ux-6: bookkeeper)
-  }), (covers ? [] : queued).map(f => make("tr", { className: "queued" }, make("td", {}, not_yet()), make("th", { scope: "row", textContent: f.again || f.file }, make("small", { textContent: `${f.path.split(/[\\/]/).at(-2) || ""} / ${f.file}` })), ...(k => [make("td", { textContent: k?.kind || "" }), make("td", { textContent: k?.date ? day(k.date) : "" }), make("td", { className: "num", textContent: k?.pages || "" })])(f.again && was.get(f.path.replace(/[\\/]([^\\/]*)$/, "/$1"))), dash(f.read, f.path, f.file), make("td", { className: state.disk ? "paused" : "" }, `${waits(f)} `, drop(f))))));
+  }), (covers ? [] : queued).map(f => make("tr", { className: "queued" }, make("td", {}, not_yet()), make("th", { scope: "row", textContent: f.again || f.file }, make("small", { textContent: `${f.path.split(/[\\/]/).at(-2) || ""} / ${f.file}` })), ...(k => [make("td", { textContent: k?.kind || "" }), make("td", { textContent: k?.date ? day(k.date) : "" }), make("td", { className: "num", textContent: k?.pages || "" })])(f.again && was.get(f.path.replace(/[\\/]([^\\/]*)$/, "/$1"))), dash(f.read, f.path, f.file), make("td", { className: state.disk || state.short ? "paused" : "" }, `${waits(f)} `, drop(f))))));
   if (held) document.querySelector(`[data-key="${held}"]`)?.focus({ preventScroll: true });  // the list was drawn anew
   const any = state.docs.length + state.waiting.length;
   for (const id of ["bulk", "look"]) $(id).hidden = !any;  // nothing to filter yet (ux-5: first run)
@@ -1043,8 +1089,8 @@ function counted() {
   const bad = state.docs.filter(d => d.status === "failed").length, again = coming(true).filter(f => state.waiting.some(w => w.file === f && w.again) || state.docs.some(d => d.file === f && d.again)).length, adding = coming(true).length - again;
   const extra = state.waiting.filter(f => !state.docs.some(d => d.status === "working" && d.file === f.file));  // files on their way that have no row of their own yet
   const out_n = state.docs.filter(d => d.status === "done" && !d.read).length;  // (ux-8: student, all three)
-  const total = state.docs.length + extra.length, shown_n = listed().length + extra.filter(queue_shown).length;  // the counts are of the rows that the list shows (ux-4: student saw "0 of 71 shown" over one row)
-  const sum = [shown_n !== total && `${shown_n} of ${total} shown`, shown_n === total && total !== able() && `${total} documents`, `${able() - out_n} can be searched`, out_n && `${out_n} left out`, bad && `${bad} could not be read`, adding && `${adding} ${state.disk ? "paused" : "being added"}`, again && `${again} being read again`].filter(Boolean).join(", ");  // a file that could not be read is not counted as searchable (ux-3: bookkeeper)
+  const total = state.docs.filter(d => !anew(d)).length + extra.length, shown_n = listed().length + extra.filter(queue_shown).length;  // the counts are of the rows that the list shows (ux-4: student saw "0 of 71 shown" over one row)
+  const sum = [shown_n !== total && `${shown_n} of ${total} shown`, shown_n === total && total !== able() && `${total} documents`, `${able() - out_n} can be searched`, out_n && `${out_n} left out`, bad && `${bad} could not be read`, adding && `${adding} ${state.disk || state.short ? "paused" : "being added"}`, again && `${again} being read again`].filter(Boolean).join(", ");  // a file that could not be read is not counted as searchable (ux-3: bookkeeper)
   const done_ = outcome(), pending = detailed_left();
   if (flash.adding && (done_ || flash.seen || at_work())) flash.until = 0;  // the counts say it, and go on counting (ux-7: first run, all three)  // "Adding 1 file…" came back after the line that said what became of it (ux-7: student, bookkeeper)
   flash.seen ||= at_work();
@@ -1088,6 +1134,11 @@ function problems() {
     rows.push({ topic: "disk", about: "Disk", storage: true, cancel: one && { path: one.path, file: one.file, stopping: dropped.has(one.path) }, list: n > 1 && $("library").hidden, title: n ? `Adding ${what} is paused: ${drive} is nearly full` : `${drive[0].toUpperCase()}${drive.slice(1)} is nearly full`, act: `Free about ${need} on ${drive}.${n ? " Adding then continues automatically." : ""}`,
       more: `Delete files that you don't need, or move them to another drive. ${gb(state.disk.need)} must be free, and ${gb(state.disk.free)} is free now. Deleted files only make room when they are gone from the ${mac ? "trash" : "Recycle Bin"}, too: look through it before you empty it. Searching goes on working.` });
   }
+  if (!state.disk && state.short) {
+    const n = state.waiting.length, one = n === 1 && state.waiting[0];
+    if (n) rows.push({ topic: "short", about: "Adding", cancel: one && { path: one.path, file: one.file, stopping: dropped.has(one.path) }, title: `Adding ${one ? one.file : `${n} documents`} is paused: ${state.short.memory ? "not enough memory is free" : "the part that searches does not start"}`,
+      act: `${state.short.do} Adding then continues automatically.`, more: `${state.short.why} The files stay in the list. The app tries again every half minute.` });
+  }
   if (p === "server") rows.push({ topic: "answers", title: "This installation is not complete", act: "Install PDF Library again. Your documents are kept.", more: "The part that runs the language model (llama-server) is missing." });
   else if (p === "gpu") rows.push({ topic: "answers", about: "Graphics card", title: t.title, act: t.do, more: t.why });
   else if (p === "search") rows.push({ topic: "answers", title: "Searching doesn't work at the moment", act: t.do, more: t.why });
@@ -1108,6 +1159,7 @@ function problems() {
   if (same.length) rows.push({ topic: "same", good: same.at(-1).at, info: true, title: same.length === 1 ? same[0].text.replace(": already", " is already") : `${same.length} files are already in the library`, act: "The content is the same, so nothing was added again." });
   for (const l of state.log) if (l.good === "answers" && l.at > opened - 15 && !gone.has(l.at) && !rows.some(r => r.topic === l.good)) rows.push({ topic: l.good, good: l.at, title: l.text.replace(/\.$/, ""), act: !(last && !none && !$("turns").children.length) ? "You can ask a question now." : $("ask").hidden ? `You can get an answer to “${short(last, 60)}” now.` : `Press Get answer to have “${short(last, 60)}” answered.` });
   for (const l of state.log) if (l.good === "moved" && !gone.has(l.at) && !rows.some(r => r.topic === "moved")) rows.push({ topic: "moved", good: l.at, title: "The library has moved", act: l.text });
+  if (Date.now() - lost_page < 30000) rows.push({ topic: "lost-page", info: true, dismiss: () => { lost_page = 0; }, title: "This page can’t be opened from here any more", act: "Its document was removed or read again since. Ask again to get to the page." });
   if (freed) rows.push({ topic: "freed", good: freed.at, title: "There is enough disk space again", act: `Adding ${freed.what} continues.` });
   if (state.lost) rows.push({ topic: "lost", title: `Your library is in ${state.lost}, which is not there now`, act: "Connect the drive that holds it, then close the app and open it again. Until then this window shows an empty library." });
   if (state.moving?.what === "failed" && !gone.has("move-failed")) rows.push({ topic: "move", dismiss: () => gone.add("move-failed"), title: "The library could not be moved", act: state.moving.error });
@@ -1181,6 +1233,8 @@ function stopped(on) {  // nothing in the window works any more, and it must not
   for (const e of document.querySelectorAll("header, main")) e.inert = on;
 }
 const closing = () => {
+  if (outside) return [{ topic: "stopped", all: unfolded.has("stopped"), title: "This page is not connected to your library", act: "Close it and open PDF Library again. It opens a page of its own.",
+    then: "Your library is safe. Only the page that the app opens itself can show it.", more: "An address of the app works once, or as long as the app that it came from is running." }];
   const left = coming(), what = left.length === 1 ? left[0] : `${left.length} documents`;
   return [{ topic: "stopped", all: unfolded.has("stopped"), title: "The app has stopped", act: `Close this window and open PDF Library again ${mac ? "from Applications" : "from the Start menu"}.`,
     then: `Your library is safe.${left.length ? ` Adding ${what} continues when you open the app again.` : ""} You can still read this list, but not search or open documents.`,
@@ -1193,11 +1247,16 @@ function show_moving(m) {  // the library is closed while it moves: the window s
   $("moving-state").textContent = `${({ stopping: "Pausing the app…", copying: "Copying", checking: "Checking the copy…", cleaning: "Deleting the old copy…" })[m.what] || ""}${m.what === "copying" ? ` ${bytes(m.done)} of ${bytes(m.total)} to ${m.to}.` : ""}`;
   if (first) box.focus();
 }
-let polls = 0, newest = 0;
+let polls = 0, newest = 0, outside = false;
 async function refresh() {
   const poll = ++polls;
   try {
-    const now = await (await fetch("api/state")).json();
+    outside = false;
+    const answer = await call("api/state");
+    outside = answer.status === 403;
+    if (outside) throw new Error("not signed in");
+    if (!answer.ok) return;
+    const now = await answer.json();
     if (poll < newest) return;
     newest = poll;
     if (now.moving && !now.docs) return show_moving(now.moving);
@@ -1217,7 +1276,7 @@ async function refresh() {
   if (!$("settings").hidden) settings_state();  // the settings tab follows the model's state while it is open (ux-2: settings stayed on "starting")
   const held_ = state.docs.length + state.waiting.filter(f => !state.docs.some(d => d.file === f.file)).length;
   $("count").textContent = held_; $("count").hidden = !held_;
-  const out_n = state.docs.filter(d => !d.read).length + state.waiting.filter(f => f.read === false).length;
+  const out_n = state.docs.filter(d => !d.read).length + state.waiting.filter(f => f.read === false && !(f.again && state.docs.some(d => d.file === f.file))).length;
   offers();  // it would change nothing
   $("scope").hidden = !out_n;
   const out_held = state.docs.filter(d => !d.read && (d.status === "done" || d.status === "working" && d.again)).length + state.waiting.filter(f => f.again && f.read === false && !state.docs.some(d => d.file === f.file)).length;
@@ -1236,7 +1295,7 @@ async function refresh() {
   const waits = state.waiting.length;
   const told = !$("ask").hidden && !!$("late")?.querySelector("progress");  // the same bar stands below already
   $("busy-bar").hidden = !w.file || !!state.disk || told || aligning(w) && !state.queue && !detailed_left(); $("busy-bar").className = w.later && !state.queue ? "later" : ""; if (w.later && state.queue) $("busy-bar").removeAttribute("value"); else if (w.later) $("busy-bar").value = 100 * state.docs.filter(d => d.status === "done" && d.described).length / Math.max(1, able()); else if (w.file) share(w) || to_come > 1 ? $("busy-bar").value = to_come > 1 && !again_of(w) ? (100 * (to_come - state.queue - 1) + share(w)) / to_come : share(w) : $("busy-bar").removeAttribute("value");
-  const paused = !!state.disk && waits > 0;  // the notice says it, and the row in the library (ux-9: told four times on one screen)
+  const paused = !!(state.disk || state.short) && waits > 0;  // the notice says it, and the row in the library (ux-9: told four times on one screen)
   const rest_ = !w.file && !waits && state.ready.search && state.ready.answers && detailed_left();  // the pictures wait for a pause in the questions: the count stays
   const quiet = (rest_ || w.later && !state.queue) && $("library").hidden;  // work in the background is shown in the library, always, and nowhere else: beside answers it came and went at the same count (ux-11: ten tasks)
   if (rest_) { $("busy-bar").hidden = told; $("busy-bar").className = "later"; $("busy-bar").value = 100 * state.docs.filter(d => d.status === "done" && d.described).length / Math.max(1, able()); }
@@ -1260,7 +1319,7 @@ async function refresh() {
   if (!$("examples").hidden) examples_(only_search);
   $("welcome").hidden = state.problem === "models" || state.problem === "gpu" || state.docs.length > 0 || state.queue > 0 || !!w.file;
   document.body.classList.toggle("empty", !$("welcome").hidden);  // nothing to search yet: adding PDFs is the one thing to do (ux-4: first run)
-  const now = JSON.stringify([state.docs, state.folders, state.waiting, !!state.disk, w.later ? 0 : [w.file, share(w), stage(w)]]);
+  const now = JSON.stringify([state.docs, state.folders, state.waiting, !!state.disk, !!state.short, w.later ? 0 : [w.file, share(w), stage(w)]]);
   if (!$("library").hidden) now !== drawn ? library() : counted();  // only when something changed, so that the focus stays where it is
   drawn = now;
 }
@@ -1269,7 +1328,7 @@ async function examples_(only_search) {  // about the user's own documents; a cl
   const own = only_search ? [] : state.docs.filter(d => d.status === "done" && (d.read || $("also-out").checked) && d.title.length <= 60 && /^\p{Lu}.*\s.*[^.,;:]$/u.test(d.title)), box = $("examples"), key = JSON.stringify(own.map(d => [d.id, d.title]));
   if (box.dataset.key !== key) {  // built once: the focus stays where it is
     box.dataset.key = key; box.replaceChildren();
-    const part = own.length ? await fetch(`api/heading?docs=${own.slice(0, 30).map(d => d.id)}`).then(r => r.ok ? r.json() : {}).catch(() => ({})) : {};
+    const part = own.length ? await call(`api/heading?docs=${own.slice(0, 30).map(d => d.id)}`).then(r => r.ok ? r.json() : {}).catch(() => ({})) : {};
     if (box.dataset.key !== key) return;
     const two = own.find(d => d.id === part.doc), one = own.find(d => d !== two && d.kind) || own.find(d => d !== two);  // a question about one part of a document is answered best (lookup)
     const asks = [two && `What do my documents say about ${part.heading.replace(/[\s.,:;!?]+$/, "").replace(/^\p{Lu}(?=\p{Ll}+(?: \p{Ll}+)+$)/u, c => c.toLowerCase())}?`, one && `What is “${one.title}” about?`].filter(Boolean);
@@ -1281,8 +1340,9 @@ const usually = () => `Most answers take less than ${lasts(state.speed)} here, q
 const rounded_up = s => [5, 10, 15, 20, 30, 45, 60, 90].find(n => n > 1.2 * s) || 60 * Math.ceil(1.2 * s / 60);
 const lasts = s => rounded_up(s) < 90 ? `${rounded_up(s)} seconds` : `${Math.ceil(rounded_up(s) / 60)} minutes`;
 const size = n => `${(n / 1e9).toFixed(1)} GB`;
+const under_way = d => !!d && ["starting", "downloading", "checking", "waiting"].includes(d.what);
 function setup() {
-  const d = state.download, going = d && ["starting", "downloading", "checking", "waiting"].includes(d.what);
+  const d = state.download, going = under_way(d);
   $("setup").hidden = state.problem !== "models";
   $("form").hidden = !$("setup").hidden || state.problem === "gpu";  // a card or driver that can't run the models: the message is the one thing to read; nothing can be asked before the models are there: Download is the one thing to do (ux-2: first run)
   if ($("setup").hidden) { setup.focused = false; return; }
@@ -1306,10 +1366,13 @@ function setup() {
   $("setup-go").textContent = d ? "Resume download" : "Download";
   if (!d) { $("setup").className = $("setup-state").textContent = ""; $("setup-now").hidden = true; return; }
   $("setup-bar").value = d.have / d.total; $("setup").className = ["failed", "waiting"].includes(d.what) ? d.what : d.what === "stopped" ? "halted" : "";
+  $("setup-now").hidden = d.what !== "waiting"; $("setup-now").disabled = !d.again; $("setup-now").textContent = d.again ? "Try now" : "Trying…";
+  $("setup-state").textContent = how_far(d);
+}
+function how_far(d) {
   const left = d.seconds_left > 90 ? `, about ${Math.round(d.seconds_left / 60)} minutes left` : d.seconds_left ? ", about a minute left" : d.what === "downloading" ? ". Working out how long it takes…" : "";
   if (d.what !== "waiting") setup.lost = null;
-  $("setup-now").hidden = d.what !== "waiting"; $("setup-now").disabled = !d.again; $("setup-now").textContent = d.again ? "Try now" : "Trying…";
-  $("setup-state").textContent = d.what === "failed" ? `The download has stopped at ${size(d.have)} of ${size(d.total)}, because ${d.error}. ${/connection/.test(d.error) ? "Check your internet connection, then press Resume download. " : ""}Nothing is lost: it goes on from there.` : d.what === "stopped" ? `Paused at ${size(d.have)} of ${size(d.total)} (${Math.floor(d.have / d.total * 100)}%).`
+  return d.what === "failed" ? `The download has stopped at ${size(d.have)} of ${size(d.total)}, because ${d.error}. ${/connection/.test(d.error) ? "Check your internet connection, then press Resume download. " : ""}Nothing is lost: it goes on from there.` : d.what === "stopped" ? `Paused at ${size(d.have)} of ${size(d.total)} (${Math.floor(d.have / d.total * 100)}%).`
     : d.what === "checking" && d.have >= d.total ? "Everything has arrived. Checking the files…" : d.what === "waiting" ? `${d.have ? `The connection was lost at ${size(d.have)} of ${size(d.total)} (${Math.floor(d.have / d.total * 100)}%). Nothing is lost. ` : "There is no connection to the download site. "}${d.again ? `Trying again in ${d.again} s.` : "Trying again now…"} The download goes on by itself when the connection is back.${(setup.lost ??= Date.now()) < Date.now() - 15000 ? " Still no connection: check the cable or the Wi-Fi." : ""}` : `Downloading: ${size(d.have)} of ${size(d.total)} (${Math.floor(d.have / d.total * 100)}%)${left}`;
 }
 let changing = false;
@@ -1323,15 +1386,16 @@ const choose = r => {
     return post("api/set", { name: r.name, value: r.value }).then(refresh).catch(e => { $("pack-state").textContent = e.message; }).then(settings);
   }
   const m = r.name === "chat model" && state.chat_models[r.value];
-  if (m?.fetch && state.problem !== "models" && !confirm(`${m.name} is not on this computer yet. Switch to it and download ${size(m.fetch)}?\n\nYou can't ask questions until the download is done. To go back, choose the former model here.`)) return settings();
+  if (m && under_way(state.download) && (state.problem === "models" || !m.fetch) && !confirm(`Stop the download that is under way and ${m.fetch ? `download ${m.name} instead (${size(m.all)} in all)` : `switch to ${m.name}, which is on this computer already`}?\n\nWhat has arrived so far is kept.${!m.fetch && state.problem === "models" ? " Other files that the app needs are still downloaded." : ""}`)) return settings();
+  if (m?.fetch && state.problem !== "models" && !confirm(`${m.name} is not on this computer yet. Switch to it and download ${size(m.fetch)}?\n\nThe model in use goes on answering until the download is done.`)) return settings();
   r.closest("fieldset").after($("set-state"));  // the outcome stands where the choice was made (ux-7: settings)
   changing = true; $("set-state").textContent = r.name === "answers" ? r.value === "0" ? "Stopping the language model…" : "The language model is starting. You can search already; answers follow as soon as it runs." : "Changing… The language model starts again.";
-  post("api/set", { name: r.name, value: r.value }).catch(e => { $("set-state").textContent = e.message; }).finally(() => { changing = false; }).then(refresh).then(settings);
+  post("api/set", { name: r.name, value: r.value, fetch: !!m?.fetch }).catch(e => { $("set-state").textContent = e.message; }).finally(() => { changing = false; }).then(refresh).then(settings);
 };
 const needs = m => [m[mac ? "mac_gb" : "card_gb"] && `Needs a ${mac ? "Mac" : "graphics card"} with ${m[mac ? "mac_gb" : "card_gb"]} GB${mac ? " of memory" : ""}${m.fits ? " at the Normal setting." : ", more than this computer has."}`, ].filter(Boolean).join(" ");
 const to_get = m => m.fits && m.fetch ? `Not on this computer yet: a download of ${size(m.fetch)}. The app asks before it starts. ` : "";  // first, not at the end of the small print (ux-8: settings)
 function settings() {
-  const models = Object.entries(state.chat_models || {});  // every model that has been tested; the one chosen runs
+  const models = Object.entries(state.chat_models || {}).filter(([id]) => id !== state.next_model);  // every model that has been tested; the one chosen runs
   const gb = state.card ? Math.round(state.card / 1024) : 0, main = ([id, m]) => id === state.chat_model || m.recommended && m.fits, unfolded = $("set-model").querySelector("details")?.open;
   const whole = m => !mac && gb > 0 && m.card_gb >= gb, advised = ([id, m]) => id === state.best_chat_model && !(state.lighter && whole(m));
   const named = m => `${m.label ? `${m.label}: ` : ""}${m.name}`, room = m => whole(m) ? " It takes the whole graphics card: close games and other programs that use it first." : "";
@@ -1347,7 +1411,7 @@ function settings() {
   $("ctx-normal").textContent = gb && !mac && card_ > gb ? `Normal (recommended): as much as your graphics card with ${gb} GB has room for.` : card_ ? `Normal (recommended): ${now_.name} then needs a graphics card with ${card_} GB.` : "Normal (recommended).";
   $("ctx-more").textContent = `More: longer answers to wide questions. ${usual_ ? `${now_.name} then needs a graphics card with 12 GB${gb && gb < 12 ? `; yours has ${gb} GB` : ""}.` : "Needs more memory than Normal."}`;
   const runs = state.chat_models?.[state.chat_model], best = state.chat_models?.[state.best_chat_model];
-  $("set-sum").textContent = `Language model and memory${best && runs && best !== runs && best.tier > runs.tier && advised([state.best_chat_model, best]) ? " (a better model fits this computer)" : ""}`;  // one short line; the list below names the models (ux-10: settings, all three)
+  $("set-sum").textContent = `Language model and memory${state.next_model ? " (another model is on its way)" : best && runs && best !== runs && best.tier > runs.tier && advised([state.best_chat_model, best]) ? " (a better model fits this computer)" : ""}`;  // one short line; the list below names the models (ux-10: settings, all three)
   const light_ = !state.lighter ? "" : state.smaller_file
     ? `It runs a smaller version of the model now, which answers a little less well: there was less memory free when it started. Close other large programs, then start the model again for the full version.`
     : gb && gb <= 10 ? "It uses less memory now, so it reads a little less text for one answer. That is normal with this graphics card." : `It uses less memory now, so it reads a little less text for one answer. There was less ${mac ? "" : "graphics "}memory free when it started. For the full setting, close other large programs, then start the model again.`;
@@ -1363,10 +1427,22 @@ function settings() {
   $("apart-note").textContent = apart ? ", except the models folder if another program uses it" : "";
   const w = state.where || {};
   $("move").hidden = !w.can_move; $("move-why").textContent = w.can_move ? "The models take several gigabytes. You can keep them and the library on another drive, for example one with more room." : w.why_not || "";
-  fetch("api/where").then(r => r.json()).then(x => { $("set-used").textContent = `(${bytes(x.used)} in all; ${bytes(x.free)} free on that drive)`; }).catch(() => {});
+  call("api/where").then(r => r.json()).then(x => { $("set-used").textContent = `(${bytes(x.used)} in all; ${bytes(x.free)} free on that drive)`; }).catch(() => {});
   settings_state(); here();
 }
+function next_model() {
+  const d = state.download, id = state.next_model, going = under_way(d);
+  if (id !== next_model.id || state.chat_model !== next_model.now) { [next_model.id, next_model.now] = [id, state.chat_model]; settings(); }
+  $("to-come").hidden = !id;
+  if (!id) return;
+  $("to-come-name").textContent = `${state.chat_models[id].name} takes over when it is downloaded. Until then ${state.chat_models[state.chat_model].name} writes the answers.`;
+  $("to-come-bar").hidden = !d; $("to-come-bar").value = d ? d.have / d.total : 0;
+  $("to-come-state").textContent = d ? how_far(d) : "The download is not done yet.";
+  $("to-come-go").hidden = going; $("to-come-stop").hidden = !going; $("to-come-now").hidden = d?.what !== "waiting"; $("to-come-now").disabled = !d?.again;
+}
+$("to-come-off").onclick = () => post("api/set", { name: "chat model", value: state.chat_model }).then(refresh).catch(e => { $("to-come-state").textContent = e.message; });
 function settings_state() {
+  next_model();
   $("set-more").hidden = !!state.search_only; $("speed").hidden = $("set-light").hidden = !!state.search_only || !state.ready.answers;  // they only matter for written answers (ux-3, ux-9: settings)
   const ready_ = !changing && !state.problem && !state.search_only && state.ready.answers;
   $("set-state").classList.toggle("good", !!ready_); $("set-state").classList.toggle("working", changing || !state.problem && !state.search_only && !state.ready.answers);
@@ -1383,23 +1459,23 @@ const here = () => {  // the part that is being read
 $("set-more").addEventListener("toggle", () => { if (!$("set-more").open && $("set-more").contains($("set-state"))) $("set-light").before($("set-state")); });  // the status is not folded away with the choice it stood under
 addEventListener("scroll", here, { passive: true });
 for (const b of document.querySelectorAll("#parts button")) b.onclick = () => { const h = $(b.dataset.to); h.closest("section").scrollIntoView({ block: "start" }); h.focus({ preventScroll: true }); };
-for (const b of document.querySelectorAll("[data-folder]")) b.onclick = () => { $("folder-state").textContent = ""; post("api/folder", { which: b.dataset.folder }).catch(e => { $("folder-state").textContent = e.message.replace(/^ValueError: /, ""); }); };
+for (const b of document.querySelectorAll("[data-folder]")) b.onclick = () => { $("folder-state").textContent = ""; post("api/folder", { which: b.dataset.folder }).catch(e => { $("folder-state").textContent = e.message; }); };
 async function move(to, pick) {  // choose the folder, say what happens, then move
   $("move-state").textContent = "";
   try {
     const where = await post("api/move", pick ? { pick: true, check: true } : { to, check: true });
     if (!where.chosen) return;
-    const used = (await (await fetch("api/where")).json()).used;
+    const used = (await (await call("api/where")).json()).used;
     if (!confirm(`Move the library and the models (${bytes(used)}) to ${where.to}?\n\nThe app pauses while they are copied, then goes on from there. The old copy is deleted once the new one has been checked. Your own PDF files stay where they are.`)) return;
     $("move-form").hidden = true;
     await post("api/move", { to: where.to });
     refresh();
-  } catch (e) { $("move-state").textContent = e.message.replace(/^ValueError: /, ""); }
+  } catch (e) { $("move-state").textContent = e.message; }
 }
 $("move").onclick = () => state.desktop ? move("", true) : ($("move-form").hidden = false, $("move-to").focus());
 $("move-form").onsubmit = e => { e.preventDefault(); if ($("move-to").value.trim()) move($("move-to").value.trim(), false); };
 $("move-cancel").onclick = () => { $("move-form").hidden = true; $("move-state").textContent = ""; $("move").focus(); };
-$("setup-go").onclick = () => post("api/download", {}).then(refresh); $("setup-now").onclick = () => post("api/download", { now: true }).then(refresh); $("setup-stop").onclick = () => post("api/download", { stop: true }).then(refresh);
+for (const which of ["setup", "to-come"]) for (const [what, body] of [["go", {}], ["now", { now: true }], ["stop", { stop: true }]]) $(`${which}-${what}`).onclick = () => post("api/download", body).then(refresh);
 const tab = name => {
   if (name !== "library" && !$("library").hidden && !coming(true).length) { fresh.clear(); for (const d of state.docs) known.add(d.id); }  // seen: next time the list is in its order
   if (name !== "library" && $("viewer").parentElement === $("library")) {  // a page opened over the library goes back to its place beside the answers
@@ -1420,7 +1496,7 @@ async function upload(files) {
     if (!/\.pdf$/i.test(f.name)) { bad.push(`${f.name} is not a PDF.`); continue; }
     $("picked").classList.add("working"); $("picked").textContent = files.length > 1 ? `Adding ${++at_file} of ${files.length}: ${f.name}…` : `Adding ${f.name}…`;
     try {
-      const r = await fetch(`api/upload?name=${encodeURIComponent(f.name)}`, { method: "POST", body: f });
+      const r = await call(`api/upload?name=${encodeURIComponent(f.name)}`, { method: "POST", body: f });
       if (r.ok) n++; else bad.push((await r.json()).error);
     } catch { bad.push(`${f.name} could not be added.`); }
   }
@@ -1468,11 +1544,11 @@ addEventListener("keydown", e => {
     if (more) { e.preventDefault(); sheet.scrollLeft += way * 80; } else turn(way);  // a page wider than the pane moves first (ux-6: keyboard)
   }
 });
-history.replaceState(null, "", "/");  // the launch token needn't stay in the address bar
+history.replaceState(null, "");
 const turn = by => { view(shown.doc, shown.page + by); $("sheet").scrollTop = 0; };  // a new page starts at its top (ux-1: keyboard)
 $("prev").onclick = () => turn(-1); $("next").onclick = () => turn(1); $("close").onclick = shut;
 $("pick-files").onclick = () => pick(false); $("pick-folder").onclick = () => pick(true);
-$("files").onchange = e => upload(e.target.files);
+$("files").onchange = e => { const files = [...e.target.files]; e.target.value = ""; upload(files); };
 $("path-form").onsubmit = e => {
   e.preventDefault();
   const path = $("path").value.trim().replace(/^(["'])(.*)\1$/, "$2");  // “Copy as path” puts quotes around it
@@ -1508,11 +1584,14 @@ $("unlock-form").onsubmit = async e => {
   } catch (x) { $("unlock-said").textContent = x.message; }
   $("unlock-go").disabled = false;
 };
-$("again").onclick = () => post("api/again", { ids: [...picked] }).then(refresh);
+$("again").onclick = () => post("api/again", { ids: [...picked] }).then(async ({ gone }) => {
+  await refresh();
+  if (gone.length) said(`${gone.length === 1 ? `${gone[0]} was not read again, because the file is not there any more` : `${gone.length} files were not read again, because they are not there any more: ${gone.slice(0, 3).join(", ")}${gone.length > 3 ? " and others" : ""}`}. What the app read before stays in the library.`);
+}).catch(e => said(e.message));
 $("smaller").onclick = () => zoomed(1 / 1.2); $("bigger").onclick = () => zoomed(1.2); $("fit-width").onclick = () => { if (zoom !== 1) return zoom_to(1); aimed = null; zoom_to(($("sheet").clientHeight - 4) * zoom / Math.max(1, $("page").clientHeight)); }; addEventListener("resize", () => place());
 $("open").onclick = () => post("api/open", { doc: shown.doc }).catch(e => { $("viewer-note").textContent = e.message; });
 $("copy-page").onclick = async () => {
-  const { text } = await (await fetch(`api/text?doc=${shown.doc}&page=${shown.page}`)).json();
+  const { text } = await (await call(`api/text?doc=${shown.doc}&page=${shown.page}`)).json();
   await copy(text);
   const b = $("copy-page"); b.style.minWidth = `${b.offsetWidth}px`; b.textContent = "✓ Page copied"; $("said").textContent = "The page's text is copied"; clearTimeout(b.back); b.back = setTimeout(() => { b.textContent = "Copy text"; }, 2500);  // on the button: the note about the scan stays (ux-8: technician)
 };

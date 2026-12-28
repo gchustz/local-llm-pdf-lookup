@@ -1,5 +1,6 @@
 """What an answer is made of: the chat model and its rules, the numbered sources, and the finished text with its citations. plain.py writes it."""
 import copy
+import datetime
 import json
 import pathlib
 import re
@@ -146,7 +147,7 @@ PRINTED = re.compile(r"\b(?:(\d{1,2})\s+(%s)|(%s)\.?\s+(\d{1,2}),?)\s+((?:1[6-9]
 
 
 NOT_ISSUE = re.compile(r"\b(?:due|until|before|after|deadline|exams?|expir\w*|effective|valid|from|closing|opens?|starts?|ends?|ending|received|paid|"
-                       r"payable|takes? place|held|reopened|on or|begins?|beginning|commenc\w*|runs?|dispatch\w*|deliver\w*|shipped|ordered|order date|charging|charges?)\b", re.I)
+                       r"payable|takes? place|held|reopened|on or|begins?|beginning|commenc\w*|runs?|dispatch\w*|deliver\w*|shipped|ordered|order date|charging|charges?|birth|born|retire\w*|renewal|renews?)\b", re.I)
 WEEKDAY = re.compile(r"\b(?:mon|tues|wednes|thurs|fri|satur|sun)day\b,?", re.I)
 SPAN = re.compile(r"\b((?:1[6-9]|20)\d\d)\s*[-\u2013\u2014]\s*((?:1[6-9]|20)\d\d)\b")
 DATE_LABEL = re.compile(r"\b(?:statement\s+|invoice\s+|meeting\s+|issue\s+)?date\s*:\s*$", re.I)
@@ -173,6 +174,8 @@ def issue_dates(text):
             line = next(c for c in re.split(r"(?<=\|)|(?=\|)", line) if m[0] in c).strip(" |")
         before = line[:line.find(m[0])]
         rest = re.sub(r"[\W\d_]+", " ", WEEKDAY.sub("", line.replace(m[0], ""))).strip()
+        if re.search(r"\b(?:birth|born|retire\w*)\W*$", before, re.I) or re.search(r"\b(?:birth|retirement)\s+date\W*$", before, re.I):
+            continue
         issued = (re.match(r"\W*(?:issued|dated|published)\b|#{1,2}\s|\W*V[oa]l\.\s*[XVILC\d]+", line, re.I)
                   or (DATE_LABEL.search(before) and not NOT_ISSUE.search(before[max(0, len(before) - 25):])))
         head = re.sub(r"[\W\d_]+", " ", WEEKDAY.sub("", before)).strip()
@@ -180,7 +183,8 @@ def issue_dates(text):
         if not (issued or opens or not NOT_ISSUE.search(line) and (rest and rest == rest.upper() or len(rest) <= 30)):
             continue
         d, month, year = (m[1], m[2], m[5]) if m[1] else (m[4], m[3], m[5])
-        yield end, f"{year}-{MONTHS.index(month.lower()) + 1:02d}-{int(d):02d}"
+        if int(year) <= datetime.date.today().year + 1:
+            yield end, f"{year}-{MONTHS.index(month.lower()) + 1:02d}-{int(d):02d}"
 
 
 def day(dated):
@@ -380,9 +384,10 @@ def _prune_clusters(text, sources):
     return re.sub(r"([^\[\n]{8,})((?:\[\d+\]){2,})", keep, text)
 
 
-def done(text, sources):
+def done(text, sources, skip=()):
     """The finished answer: its text, what each number stands for, and for every [n] in turn the parts of that page which its sentence restates."""
-    text = _prune_clusters(flagged(text, sources), sources)
+    text = text if "flagged" in skip else flagged(text, sources)
+    text = text if "prune_clusters" in skip else _prune_clusters(text, sources)
     order = list(dict.fromkeys(int(n) for n in re.findall(r"\[(\d+)\]", text) if 1 <= int(n) <= len(sources.pages)))
     if order != list(range(1, len(order) + 1)):  # markers count from [1] in the order they are read (ux-1: collector saw [3], then [2], and no [1])
         new = {o: k + 1 for k, o in enumerate(order)}
@@ -458,18 +463,57 @@ def sentences(text):
 
 
 NUMBER = re.compile(r"\d+(?:[.,]\d+)*")
-COUNTED = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty".split()
+COUNTED = {w: k for k, w in enumerate("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty".split())}
+COUNTED |= {w: 10 * k for k, w in enumerate("thirty forty fifty sixty seventy eighty ninety".split(), 3)}
+IN_WORDS = re.compile(r"\b(?:{0}|hundred|thousand)(?:(?:[ -]|(?<=hundred) and |(?<=thousand) and )(?:{0}|hundred|thousand))*\b".format("|".join(sorted(COUNTED, key=len, reverse=True))), re.I)
+SPACED = re.compile(r"(?<=\d)[ \u00a0\u2009\u202f](?=\d{3}\b)")
+GROUPS = re.compile(r"\d+(?:[ \u00a0\u2009\u202f]\d{3})+\b")
+SHORT_DATE = re.compile(r"(?<![\d/-])(\d{1,2})([/-])(\d{1,2})\2(\d\d|\d{4})(?![\d/-])")
+
+
+def figure(n):
+    """A number as it is compared: 1,250.00 is 1250."""
+    return n.replace(",", "").rstrip("0").rstrip(".") if "." in n else n.replace(",", "").lstrip("0") or "0"
+
+
+def spelled(text):
+    """The numbers that a text spells out: "one hundred and eighty" is 180, and each word of it counts as well."""
+    out = set()
+    for m in IN_WORDS.finditer(text):
+        whole = part = 0
+        for w in re.findall(r"[a-z]+", m[0].casefold()):
+            if w == "thousand":
+                whole, part = whole + 1000 * (part or 1), 0
+            elif w == "hundred":
+                part = 100 * (part or 1)
+            elif w in COUNTED:
+                part += COUNTED[w]
+                out.add(str(COUNTED[w]))
+        out.add(str(whole + part))
+    return out
+
+
+def figures(known):
+    """Every number that a text gives, however it writes it: in digits, in words, grouped with spaces (120 000)."""
+    return {figure(n) for t in (known, SPACED.sub("", known)) for n in NUMBER.findall(t)} | spelled(known)
+
+
+def unread(text, have):
+    """The numbers of a text that figures() of its sources doesn't hold. 17/10/23 counts as the day 17 and the year 2023: its month may be written out there."""
+    def date(m):
+        year = m[4] if len(m[4]) == 4 else f"{'19' if int(m[4]) > 50 else '20'}{m[4]}"
+        return m[0] if {figure(x) for x in (m[1], m[3], m[4])} <= have else " ".join([*(x for x in (m[1], m[3]) if int(x) > 12), year])
+    text = GROUPS.sub(lambda m: m[0] if {figure(n) for n in NUMBER.findall(m[0])} <= have else SPACED.sub("", m[0]), SHORT_DATE.sub(date, text))
+    return [n for n in dict.fromkeys(NUMBER.findall(text)) if figure(n) not in have]
 
 
 def grounded(text, known):
     """Leave out a sentence with a number that stands nowhere in what the model was given. The first sentence stays, and so do sums and differences."""
-    bare = lambda n: n.replace(",", "").rstrip("0").rstrip(".") if "." in n else n.replace(",", "").lstrip("0") or "0"
-    have = {bare(n) for n in NUMBER.findall(known)} | {str(k) for k, w in enumerate(COUNTED) if re.search(rf"\b{w}\b", known, re.I)}
+    have = figures(known)
     kept = []
     for k, (s, gap) in enumerate(sentences(text)):
         claim = re.sub(r"\[\d+\]|^\s*\d{1,2}[.)]\s", " ", s)
-        new = {bare(n) for n in NUMBER.findall(claim)} - have
-        if k and any(len(n) > 1 for n in new) and not re.search(r"\b(?:total|sum|togeth|difference|combined|altogether|more than|less than|minus|plus|adds? up|about|per)", claim, re.I):
+        if k and any(len(figure(n)) > 1 for n in unread(claim, have)) and not re.search(r"\b(?:total|sum|togeth|difference|combined|altogether|more than|less than|minus|plus|adds? up|about|per)", claim, re.I):
             if "\n" in gap and kept:
                 kept[-1] = kept[-1][0], gap
             continue

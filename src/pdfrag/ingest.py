@@ -1,11 +1,12 @@
 """Index one PDF: read every page, lay it out, cut passages, embed them, then look at the pictures."""
-import hashlib
+import contextlib
 import io
 import pathlib
 
 from . import document, layout
 from .packs import Pack
-from .reader import KEYS, Locked, Reader, ReaderError
+from .reader import DOUBT, KEYS, LAYER, Locked, Reader, ReaderError
+from .store import about
 
 BATCH = 16  # passages sent to the search model at a time; the progress moves after each
 
@@ -24,6 +25,16 @@ def needs_close_reading(page, status):
     return status in ("ocr", "image-only")
 
 
+def trust_layers(pages, states):
+    """The invisible text over a scan can be as good as print, and then reading the scan again takes time for nothing. Pages whose text shows no sign of
+    misread letters count as text, unless one in five of the others does: where many words are wrong, numbers are too."""
+    layered = [k for k, (_, note) in enumerate(states) if note == LAYER]
+    clean = [k for k in layered if not DOUBT.search(" ".join(s.text for segs in pages[k].by_dir.values() for s in segs))]
+    if len(clean) > 0.8 * len(layered):
+        for k in clean:
+            states[k] = "text", ""
+
+
 def blank(w=612.0, h=792.0):
     """Stands in for a page that could not be read."""
     p = layout.Page.__new__(layout.Page)
@@ -32,27 +43,36 @@ def blank(w=612.0, h=792.0):
     return p
 
 
+def same_file(store, path, before, doc=None):
+    """What was read must be the file whose checksum was taken. If it was changed since, this reading goes, and the OSError lets the caller start over."""
+    with contextlib.suppress(OSError):
+        if about(path) == before:
+            return
+    if doc is not None:
+        store.drop_doc(doc)
+    raise OSError("the file was changed while it was read")
+
+
 def ingest(store, embedder, path, progress=lambda done, total, what: None, pack=Pack()):
     """Returns {status: pages}, or None if the same file was already indexed."""
     path = pathlib.Path(path)
-    with open(path, "rb") as f:  # in pieces: a scanned book can be larger than the free memory
-        sha = hashlib.file_digest(f, "sha256").hexdigest()
+    before = about(path)
+    sha = store.sum_of(path, afresh=True)
     try:
         reader = Reader(path)
     except ReaderError as e:
-        doc = store.add_doc(sha, path, path.stem)
+        same_file(store, path, before)
+        doc = store.add_doc(sha, path, path.stem, again=False)
         if doc is not None:
             store.finish_doc(doc, 0, "failed", "it needs a password." if isinstance(e, Locked)
-                             else "the file is empty." if path.stat().st_size == 0 else "the file is damaged or is not a PDF. If it opens in another program, save a new copy there and add that; if not, download or copy it again.")
+                             else "the file is empty." if path.stat().st_size == 0 else "the file is damaged or is not a PDF. If it opens in another program, save a new copy there and add that; if not, download or copy it again.",
+                             check=lambda: progress(1, 1, "reading"))
         return {"failed": 1}
     with reader:
         info = reader.info
         doc = store.add_doc(sha, path, path.stem, author=info["author"])
         if doc is None:
             return None
-        if info["password"]:
-            KEYS.setdefault(info["password"], set()).add(sha)
-            store.mark_locked(sha)
         pages, states = [], []
         for i in range(info["pages"]):
             try:
@@ -62,6 +82,11 @@ def ingest(store, embedder, path, progress=lambda done, total, what: None, pack=
             pages.append(raw)
             states.append((status, note))
             progress(i + 1, info["pages"], "reading")
+        same_file(store, path, before, doc)
+        if info["password"]:
+            KEYS.setdefault(info["password"], set()).add(sha)
+            store.mark_locked(sha)
+        trust_layers(pages, states)
         blocks = document.layout(pages)
         title = document.best_title(info["title"], blocks, path.stem)
         store.set_title(doc, title)
@@ -95,7 +120,9 @@ def ingest(store, embedder, path, progress=lambda done, total, what: None, pack=
                 rows.append((page, "figure", section, text, box, embedder.texts([(title, f"{section}\nPicture: {text}")])[0]))
             store.add_passages(doc, rows)
             progress(n, len(figures), "pictures")
-    store.finish_doc(doc, info["pages"], "done", info["note"])
+        if figures:
+            same_file(store, path, before, doc)
+    store.finish_doc(doc, info["pages"], "done", info["note"], check=lambda: progress(len(todo) or 1, len(todo) or 1, "indexing"))
     counts = {}
     for status, _ in states:
         counts[status] = counts.get(status, 0) + 1

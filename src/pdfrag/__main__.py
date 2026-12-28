@@ -1,20 +1,35 @@
 """Start the app:  python -m pdfrag [--browser] [--port N] [PDF or folder ...]"""
 import argparse
 import multiprocessing
+import os
 import pathlib
 import signal
+import subprocess
 import sys
 import threading
 import webbrowser
 
-from .app import App
+from . import once
+from .app import App, base_dir, data_dir
 from .server import Server
 
 
 class Desktop:
     """The file dialogs of the desktop. The page asks the app's server for them: pywebview's own bridge needs eval in the page, which our security
     policy forbids."""
-    window = None
+    window, small = None, False
+
+    def show(self):
+        """Bring the window to the front."""
+        if self.small or sys.platform.startswith("linux"):
+            self.window.restore()
+        self.window.show()
+        if sys.platform == "win32":
+            self.window.on_top = True
+            self.window.on_top = False
+
+    def sized(self, small):
+        self.small = small
 
     def pick(self, folder):
         import webview
@@ -31,6 +46,31 @@ class Desktop:
         return True
 
 
+def browse(address):
+    """Open the web browser. For a page in a file Python would remote-control the browser on a Mac, which the user has to allow first."""
+    if sys.platform == "darwin" and address.startswith("file:") and not os.environ.get("BROWSER"):
+        subprocess.run(["open", address])
+    else:
+        webbrowser.open(address)
+
+
+def second(a, running):
+    """This copy is not the only one: the other one has taken its files, and this one ends."""
+    if running is None or a.serve or a.fetch_models or running.get("doing"):
+        why = running.get("doing") or f"PDF Library is already open. Close it before you {'start server mode' if a.serve else 'download the models this way'}." if running else "PDF Library is running already but doesn't answer. Restart the computer, then open it again."
+        print(why, file=sys.stderr, flush=True)
+        if sys.platform == "win32" and not (a.serve or a.no_open or a.fetch_models):
+            import ctypes
+            ctypes.windll.user32.MessageBoxW(None, why, "PDF Library", 0x40)
+        return 1
+    if a.no_open:
+        print(f"{running['address']}?token={running['token']}", flush=True)
+    elif running["open"]:
+        browse(running["open"])
+    print("PDF Library is open already.", file=sys.stderr, flush=True)
+    return 0
+
+
 def main():
     multiprocessing.freeze_support()
     p = argparse.ArgumentParser(prog="pdfrag")
@@ -44,8 +84,19 @@ def main():
     a = p.parse_args()
     stop = lambda *_: (_ for _ in ()).throw(KeyboardInterrupt)
     signal.signal(signal.SIGTERM, stop)
-    app = App()
+    base = base_dir()
+    if sys.platform == "win32":
+        import ctypes
+        ctypes.windll.user32.AllowSetForegroundWindow(-1)
+    request = {"paths": [os.path.abspath(p) for p in a.paths], "show": not (a.no_open or a.serve or a.fetch_models), "browser": a.browser}
+    held, running = once.claim(base, request)
+    if held and (home := data_dir()).resolve() != base.resolve():
+        held, running = once.claim(home, request)
+    if not held:
+        return second(a, running)
+    app = App(home)
     if a.fetch_models:
+        once.say(doing="The model files of PDF Library are being downloaded by another program. Open it again when that is done.")
         app.download()
         app.fetching.patient = False  # a script wants to hear that there is no connection
         while app.fetching.thread.is_alive():
@@ -66,29 +117,37 @@ def main():
             if not a.serve:  # server mode prints no token: the log is kept
                 print(server.url, flush=True)
             if not a.no_open:
-                webbrowser.open(server.url)
+                browse(server.entry())
+            once.announce(base, server)
             server.serve_forever()
         else:
-            import os
             try:
                 import webview
                 threading.Thread(target=server.serve_forever, daemon=True).start()
-                server.desktop = Desktop()
-                server.desktop.window = webview.create_window("PDF Library", server.url, width=1280, height=860, min_size=(420, 480))
+                desktop = Desktop()
+                desktop.window = webview.create_window("PDF Library", server.url, width=1280, height=860, min_size=(420, 480))
+                desktop.window.events.minimized += lambda: desktop.sized(True)
+                desktop.window.events.restored += lambda: desktop.sized(False)
+                server.desktop = desktop
+                once.announce(base, server)
                 from .app import portable
                 webview.start(storage_path=str(app.home / "window") if portable() else None)  # a portable copy keeps the window's own data beside it too
             except Exception:
                 if not sys.platform.startswith("linux"):
                     raise
                 server.desktop = None
+                once.announce(base, server)
                 print(server.url, flush=True)
                 if os.environ.get("DISPLAY") or os.environ.get("WAYLAND_DISPLAY"):
-                    webbrowser.open(server.url)
+                    browse(server.entry())
                 threading.Event().wait()
     except KeyboardInterrupt:
         pass
     finally:
+        server.leaving = True
+        once.leave(*once.HELD)
         server.shutdown() if not (a.browser or a.no_open) else None
+        server.server_close()
         app.close()
     return 0
 

@@ -137,6 +137,12 @@
       <label><input type="radio" name="ctx" value="24576"> <span id="ctx-more">More: longer answers to wide questions. For a graphics card with 12 GB or more.</span></label>
     </fieldset>
     <fieldset id="set-model"><legend>Language model</legend></fieldset>
+    <div id="to-come" class="to-get" hidden>
+      <span id="to-come-name"></span>
+      <progress id="to-come-bar" max="1" value="0"></progress>
+      <p id="to-come-state" role="status" class="step"></p>
+      <button type="button" id="to-come-go">Resume download</button><button type="button" id="to-come-now">Try now</button><button type="button" id="to-come-stop">Pause</button><button type="button" id="to-come-off">Keep the present model</button>
+    </div>
     </details>
   </section>
   <section>

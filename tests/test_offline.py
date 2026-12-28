@@ -2,7 +2,6 @@
 
 Needs the models and llama-server, so it runs only where PDFRAG_MODELS and PDFRAG_LLAMA are set. Set PDFRAG_APP instead of PDFRAG_LLAMA to test
 a packaged program with the llama-server inside it, and PDFRAG_ANSWERS=1 to include the language model."""
-import http.cookiejar
 import json
 import os
 import subprocess
@@ -60,9 +59,10 @@ def test_everything_stays_on_this_computer(tmp_path):
     seen = set()
     try:
         url = p.stdout.readline().strip()
-        web = urllib.request.build_opener(urllib.request.ProxyHandler({}), urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+        web = urllib.request.build_opener(urllib.request.ProxyHandler({}))
         web.open(url).read()
-        base = url.split("?")[0]
+        base, token = url.split("?token=")
+        web.addheaders = [("X-Pdfrag", token)]
 
         def post(path, body):
             return web.open(urllib.request.Request(base + path, json.dumps(body).encode(), {"Content-Type": "application/json"}), timeout=180).read().decode()

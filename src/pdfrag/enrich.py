@@ -1,6 +1,7 @@
 """Background work with the chat model after a document is searchable: a card for the document, words for its pictures."""
 import base64
 import collections
+import contextlib
 import difflib
 import functools
 from html.parser import HTMLParser
@@ -11,7 +12,7 @@ import re
 from . import clock, document, layout, places
 from .answer import with_legend
 from .packs import Pack
-from .reader import Reader, ReaderError, _smooth_speckled
+from .reader import LAYER, Changed, Reader, ReaderError, _smooth_speckled
 
 CARD = {"type": "object", "additionalProperties": False, "required": ["title", "kind", "date", "about", "topics", "replaces"], "properties": {
     "title": {"type": "string"}, "kind": {"type": "string"}, "date": {"type": "string"}, "about": {"type": "string"},
@@ -103,6 +104,33 @@ def _chat_image_tokens(chat):
     return 840
 
 
+def _same_line(a, b):
+    """Are these two readings of one printed line? The rows of a dice table differ in little but a number or one short word, so in a row every word counts."""
+    plain = [re.sub(r"\W+", " ", x.casefold()).strip() for x in (a, b)]
+    row = [x.strip().startswith("|") for x in (a, b)]
+    if row[0] != row[1] or min(map(len, plain)) < (1 if row[0] else 12) or any(re.findall(x, a) != re.findall(x, b) for x in ((r"\d+(?:[.,]\d+)*", r"[-+\u2212\u2013<>\u2264\u2265%\u00a3$\u20ac\u00b5\u03bc/\u00b7|]") if row[0] else (r"\d+",))):
+        return False
+    alike = lambda x, y, least: x == y or difflib.SequenceMatcher(None, x, y).ratio() > least
+    if not row[0]:
+        return alike(*plain, 0.72)
+    words = [x.split() for x in plain]
+    return len(words[0]) == len(words[1]) and all(alike(x, y, 0.7) if min(len(x), len(y)) > 4 else x == y for x, y in zip(*words))
+
+
+def _seen_twice(upper, lower):
+    """How many lines at the start of the lower strip stand at the end of the upper one already. The lines must follow each other in both. The cut can go
+    through the last line of the upper strip and the first of the lower one, and the lower one may begin with a header row."""
+    best = 0, 0
+    for less in (0, 1):
+        end = upper[:len(upper) - less]
+        for skip in (0, 1, 2):
+            for n in range(min(len(end), len(lower) - skip), best[0], -1):
+                if all(map(_same_line, end[-n:], lower[skip:skip + n])):
+                    best = n, skip + n
+                    break
+    return best[1]
+
+
 def _join_strips(chunks):
     """Join overlapping vertical strips, dropping duplicated lines (and orphan table separators) at strip boundaries."""
     if len(chunks) <= 1:
@@ -110,20 +138,10 @@ def _join_strips(chunks):
     out = chunks[0].splitlines()
     for ch in chunks[1:]:
         nxt = ch.splitlines()
-        tail = [i for i, l in enumerate(out) if l.strip()][-8:]
-        head = [i for i, l in enumerate(nxt) if l.strip()][:8]
-        drop = 0
-        for hi in head:
-            raw = nxt[hi].strip()
-            if _MD_SEP_ROW.match(raw):
-                continue
-            hl = re.sub(r"\W+", " ", raw.casefold()).strip()
-            is_tbl = raw.startswith("|")
-            if len(hl) < (4 if is_tbl else 12):
-                continue
-            thresh = 0.80 if (is_tbl and len(hl) < 12) else 0.72
-            if any(difflib.SequenceMatcher(None, re.sub(r"\W+", " ", out[ti].casefold()).strip(), hl).ratio() > thresh for ti in tail):
-                drop = hi + 1
+        real = lambda ls: [i for i, l in enumerate(ls) if l.strip() and not _MD_SEP_ROW.match(l.strip())]
+        head = real(nxt)[:8]
+        twice = _seen_twice([out[i] for i in real(out)[-8:]], [nxt[i] for i in head])
+        drop = head[twice - 1] + 1 if twice else 0
         last_non_empty = next((l.strip() for l in reversed(out) if l.strip()), "")
         rest = nxt[drop:]
         if last_non_empty.startswith("|"):
@@ -1037,9 +1055,21 @@ def _confirm_pic_ocr(ocr_lbl, words):
     return (len(lbl_toks & q_toks) / len(lbl_toks)) >= 0.25
 
 
+@contextlib.contextmanager
+def opened(store, doc):
+    """(a reader with the document's file, a check to make before anything read from it is kept): the check fails when another file has taken its place."""
+    path, sha = store.db.execute("SELECT path, sha256 FROM docs WHERE id = ?", (doc,)).fetchone()
+
+    def same():
+        if store.replaced(path, sha):
+            raise Changed(path)
+    same()
+    with Reader(path) as reader:
+        yield reader, same
+
+
 def ocr_pictures(store, ocr, doc, progress=lambda done, total, what: None, stop=None):
     """Phase A (alongside ocr_scans, zero extra peak VRAM): read printed labels inside clean bitmap picture crops with GPU OCR."""
-    path = store.db.execute("SELECT path FROM docs WHERE id = ?", (doc,)).fetchone()[0]
     if "pictures" in store.finished(doc, "step"):
         return
     todo = store.db.execute("SELECT page, box FROM passages WHERE doc = ? AND kind = 'picture' ORDER BY id", (doc,)).fetchall()
@@ -1051,7 +1081,7 @@ def ocr_pictures(store, ocr, doc, progress=lambda done, total, what: None, stop=
         return
     from PIL import Image
     check = lambda txt, _n: stuck(txt)
-    with Reader(path) as reader:
+    with opened(store, doc) as (reader, same):
         for n, (page, box) in enumerate(pending, 1):
             # Skip figures that already carry embedded PDF vector labels from ingest.
             old = store.db.execute("SELECT text FROM passages WHERE doc = ? AND page = ? AND kind = 'figure' AND box = ?", (doc, page, box)).fetchone()
@@ -1063,7 +1093,10 @@ def ocr_pictures(store, ocr, doc, progress=lambda done, total, what: None, stop=
             try:
                 png, _ = reader.crop(page - 1, json.loads(box), False, 1000)
                 im = Image.open(io.BytesIO(png)).convert("RGB")
-            except (ReaderError, Exception):
+            except Exception:
+                im = None
+            same()
+            if im is None:
                 store.finish(doc, "pic_ocr", f"{page} {box}", "")
                 continue
             # Skip heavily speckled/noisy 1-bit scans where OCR hallucinates fake street/place names on map textures.
@@ -1099,7 +1132,6 @@ def ocr_pictures(store, ocr, doc, progress=lambda done, total, what: None, stop=
 
 def ocr_scans(store, ocr, doc, progress=lambda done, total, what: None, stop=None):
     """Phase A: read every scanned page of doc with the dedicated GPU OCR model and save results + geometry in work('ocr')."""
-    path = store.db.execute("SELECT path FROM docs WHERE id = ?", (doc,)).fetchone()[0]
     todo = [pg for (pg,) in store.db.execute("SELECT page FROM pages WHERE doc = ? AND close = 1 ORDER BY page", (doc,)).fetchall()]
     if not todo:
         return
@@ -1108,11 +1140,15 @@ def ocr_scans(store, ocr, doc, progress=lambda done, total, what: None, stop=Non
     if not pending:
         return
     check = lambda txt, _n: stuck(txt)
-    with Reader(path) as reader:
+    with opened(store, doc) as (reader, same):
         for n, page in enumerate(pending, 1):
             try:
                 info = reader.scan_info(page - 1)
             except ReaderError:
+                info = None
+            same()
+            if info is None:
+                store.finish(doc, "ocr", page)
                 continue
             parts = []
             for jpg in info["jpegs"]:
@@ -1219,17 +1255,31 @@ def _passage_box(text, aligned):
     return [0, 0, 0, 0]
 
 
+def _names_columns(table):
+    """Is the first row of this table a header of its own? It names a die, or stands in words above a column of numbers."""
+    first, *rows = table.rows
+    below = lambda k: [r[k].strip() for r in rows if len(r) > k and r[k].strip()]
+    number = lambda x: re.match(r"\W*\d", x)
+    return table.header and any(re.fullmatch(r"\W*\d*d\d+\W*", x.casefold()) or x.strip() and not re.search(r"\d", x) and below(k) and all(map(number, below(k))) for k, x in enumerate(first))
+
+
+def typed(old, blocks):
+    """What the page said before its scan was read, such as a typed title or a comment, as far as the reading doesn't say it."""
+    said = document.bare(document.page_text(blocks))
+    return [layout.Block("text", (0, 0, 0, 0), part.lstrip("# "), 10) for part in old.split("\n\n") if not part.startswith("[picture") and document.bare(part) not in said]
+
+
 def rescan(store, embedder, chat, doc, progress=lambda done, total, what: None, pack=Pack(), ocr=None):
     """Phase B: combine GPU OCR with gated clean-table vision reading (Option 2b), align lines to geometry boxes, and index."""
     if ocr is not None:
         ocr_scans(store, ocr, doc, progress)
-    path, title = store.db.execute("SELECT path, title FROM docs WHERE id = ?", (doc,)).fetchone()
-    todo = store.db.execute("SELECT page, text, score, width, height FROM pages WHERE doc = ? AND close = 1 ORDER BY page", (doc,)).fetchall()
+    (title,) = store.db.execute("SELECT title FROM docs WHERE id = ?", (doc,)).fetchone()
+    todo = store.db.execute("SELECT page, CASE note WHEN ? THEN '' ELSE text END, score, width, height FROM pages WHERE doc = ? AND close = 1 ORDER BY page", (LAYER, doc)).fetchall()
     if not todo:
         return
     ocr_had, had = store.finished(doc, "ocr"), store.finished(doc, "scan")
     blocks, line_boxes_by_page = {}, {}
-    with Reader(path) as reader:
+    with opened(store, doc) as (reader, same):
         for n, (page, old, score, pw, ph) in enumerate(todo, 1):
             pw, ph = pw or 612.0, ph or 792.0
             if str(page) in ocr_had:
@@ -1240,6 +1290,8 @@ def rescan(store, embedder, chat, doc, progress=lambda done, total, what: None, 
             if str(page) in had:  # read before the app was closed
                 if had[str(page)]:
                     blocks[page] = document.from_markdown(had[str(page)])
+                continue
+            if ocr_had.get(str(page)) == "":  # the reading failed on this page, which is tried again at the next start of the app
                 continue
             if str(page) in ocr_had:
                 rec = json.loads(ocr_had[str(page)])
@@ -1281,6 +1333,7 @@ def rescan(store, embedder, chat, doc, progress=lambda done, total, what: None, 
                 if text.strip() and lboxes:
                     text = layout.restore_scan_headings(text, lboxes)
                 good = bool(text.strip()) and not _is_looping(text)
+                same()
                 if good:
                     blocks[page] = document.from_markdown(text)
                 store.finish(doc, "scan", page, text if good else "")
@@ -1300,24 +1353,38 @@ def rescan(store, embedder, chat, doc, progress=lambda done, total, what: None, 
                     text, fine = transcribe(chat, reader.scan(page - 1, parts + 1, gaps, tilt), 2400, parts=parts + 1)
             except ReaderError:
                 continue
+            same()
             good = bool(text.strip()) and not _is_looping(text)
             if good:
                 blocks[page] = document.from_markdown(text)
             store.finish(doc, "scan", page, text if good else "")
             progress(n, len(todo), "reading scans closely")
-        ends = collections.Counter(document._key(b.text) for p in blocks.values() for b in {id(b): b for b in p[:1] + p[-1:]}.values() if b.text)
+        ends, taken = collections.defaultdict(list), []
+        for page, p in blocks.items():
+            for b in {id(b): b for b in p[:1] + p[-1:]}.values():
+                if b.text:
+                    ends[document._key(b.text)].append((page, b.text))
+        furniture = {k for k, lines in ends.items() if len(lines) > 2 and document.steady(lines)}
         for page, p in blocks.items():  # running headers and page numbers
-            while p and p[-1].kind != "table" and (ends[document._key(p[-1].text)] > 2 or document.PAGE_NUMBER.fullmatch(p[-1].text.casefold())):
-                p.pop()
-            while p and p[0].kind != "table" and (ends[document._key(p[0].text)] > 2 or document.PAGE_NUMBER.fullmatch(p[0].text.casefold())):
-                p.pop(0)
+            for at in (-1, 0):
+                while p and p[at].kind != "table" and (document._key(p[at].text) in furniture or document.PAGE_NUMBER.fullmatch(p[at].text.casefold())):
+                    b = p.pop(at)
+                    if not document.PAGE_NUMBER.fullmatch(b.text.casefold()) and document._key(b.text) not in {document._key(x.text) for *_, x in taken}:
+                        taken.append((page, at, b))
         for page, p in blocks.items():  # a table that goes on at the top of this page gets its header row back
             last = blocks.get(page - 1) or [None]
             a, b = last[-1], p[0] if p else None
-            if a and b and a.kind == b.kind == "table" and a.header and len(a.rows[0]) == len(b.rows[0]):
+            if a and b and a.kind == b.kind == "table" and a.header and len(a.rows[0]) == len(b.rows[0]) and not _names_columns(b):
                 if [c.casefold() for c in b.rows[0]] != [c.casefold() for c in a.rows[0]]:
                     b.rows.insert(0, a.rows[0])
                 b.header = True
+        said = document.bare(" ".join(document.page_text(p) for p in blocks.values()))
+        for page, at, b in reversed(taken):  # what such a line says is kept where it stood first
+            if document.says_more(b.text, [x for _, x in ends[document._key(b.text)]], said):
+                blocks[page].insert(len(blocks[page]) if at else 0, b)
+        for page, old, *_ in todo:
+            if page in blocks:
+                blocks[page] += typed(old, blocks[page])
         prev_section = ""
         for page, made in zip(blocks, document.passages(blocks, blocks)):
             final_text = document.page_text(blocks[page])
@@ -1333,6 +1400,7 @@ def rescan(store, embedder, chat, doc, progress=lambda done, total, what: None, 
                 except ReaderError:
                     pass
             aligned_conf = _aligned(reader, final_text, lboxes, lsigs)
+            same()
             aligned = [(b, t) for b, t, _ in aligned_conf]
             if aligned_conf:
                 store.add_lines(doc, page, aligned_conf)
@@ -1369,6 +1437,7 @@ def rescan(store, embedder, chat, doc, progress=lambda done, total, what: None, 
             elif page not in blocks:
                 prev_section = ""
     with store.writing() as db:
+        db.executemany("UPDATE pages SET close = 2 WHERE doc = ? AND page = ? AND close = 1", [(doc, int(page)) for page, record in ocr_had.items() if not record])
         db.execute("UPDATE pages SET close = 0 WHERE doc = ? AND close = 1", (doc,))
 
 
@@ -1566,14 +1635,14 @@ def _picture_crop_box(db, doc, page, coords, status):
 
 def pictures(store, embedder, chat, doc, progress=lambda done, total, what: None):
     """Give each picture a description that can be searched like text."""
-    path, title = store.db.execute("SELECT path, title FROM docs WHERE id = ?", (doc,)).fetchone()
+    (title,) = store.db.execute("SELECT title FROM docs WHERE id = ?", (doc,)).fetchone()
     todo = store.db.execute("SELECT page, section, box FROM passages WHERE doc = ? AND kind = 'picture' ORDER BY id", (doc,)).fetchall()
     if not todo:
         return
     page_info = {pg: (st, w, h) for pg, st, w, h in store.db.execute("SELECT page, status, width, height FROM pages WHERE doc = ?", (doc,))}
     had = store.finished(doc, "picture")
     pic_ocr = store.finished(doc, "pic_ocr")
-    with Reader(path) as reader:
+    with opened(store, doc) as (reader, same):
         for n, (page, section, box) in enumerate(todo, 1):
             if f"{page} {box}" in had:
                 continue
@@ -1653,6 +1722,7 @@ def pictures(store, embedder, chat, doc, progress=lambda done, total, what: None
             if deferred_lbl and _confirm_pic_ocr(deferred_lbl, words) and deferred_lbl.casefold() not in clean_old.casefold():
                 clean_old = f"{clean_old}\n{deferred_lbl}" if clean_old else deferred_lbl
             text = (clean_old + "\n" if clean_old else "") + words
+            same()
             store.replace_passage(doc, page, "figure", section, text, coords, embedder.texts([(title, f"{section}\nPicture: {text}")])[0])
             store.finish(doc, "picture", f"{page} {box}")
             progress(n, len(todo), "describing pictures")

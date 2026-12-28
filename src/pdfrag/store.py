@@ -1,5 +1,6 @@
 """One SQLite file per library: documents, pages, passages, vectors and the full-text index."""
 import contextlib
+import hashlib
 import json
 import os
 import pathlib
@@ -42,18 +43,31 @@ CREATE TRIGGER IF NOT EXISTS passage_gone AFTER DELETE ON passages BEGIN UPDATE 
 CREATE TABLE IF NOT EXISTS settings(name TEXT PRIMARY KEY, value TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS files(path TEXT PRIMARY KEY, changed REAL NOT NULL, removed INTEGER NOT NULL DEFAULT 0);  -- for the watched folders
 CREATE TABLE IF NOT EXISTS queue(path TEXT PRIMARY KEY, unread INTEGER NOT NULL DEFAULT 0);  -- files that wait to be indexed, kept for the next start
+CREATE TABLE IF NOT EXISTS sums(path TEXT PRIMARY KEY, size INTEGER NOT NULL, changed INTEGER NOT NULL, sha256 TEXT NOT NULL);
 CREATE VIRTUAL TABLE IF NOT EXISTS words USING fts5(text, content='', contentless_delete=1, tokenize="unicode61 remove_diacritics 2");
 CREATE VIRTUAL TABLE IF NOT EXISTS grams USING fts5(text, content='', contentless_delete=1, tokenize='trigram');
 """
 
 
 _CONNS = threading.Lock()
+AGAIN = " again"
+
+
+def pdfs(folder):
+    return sorted(str(f) for f in pathlib.Path(folder).rglob("*") if f.suffix.lower() == ".pdf" and f.is_file() and not f.name.startswith("._"))
+
+
+def about(path):
+    """What tells one state of a file from another without reading it: its size and date."""
+    s = os.stat(path)
+    return s.st_size, s.st_mtime_ns
 
 
 class Store:
     def __init__(self, path):
         pathlib.Path(path).parent.mkdir(parents=True, exist_ok=True)
         self.path, self._local, self._lock, self._turn, self._matrix = str(path), threading.local(), threading.Lock(), threading.RLock(), None
+        self._summing, self._became = threading.Lock(), {}
         found = self.db.execute("PRAGMA user_version").fetchone()[0]
         if found not in (0, VERSION):
             raise RuntimeError(f"this library was made by another version (layout {found}, this program needs {VERSION})")
@@ -88,19 +102,62 @@ class Store:
         with self._turn, self.db as db:
             yield db
 
-    def add_doc(self, sha, path, title, **info):
-        """Start a document; returns its id, or None if the same bytes are already indexed."""
+    def unchanged(self, events):
+        """What a generator yields when all that it reads is the library of its beginning. Nothing may be written meanwhile in this thread."""
+        db = self.db
+        db.execute("BEGIN")
+        try:
+            db.execute("SELECT 1 FROM docs LIMIT 1").fetchone()
+            yield from events
+        finally:
+            with contextlib.suppress(sqlite3.ProgrammingError):
+                db.rollback()
+
+    def add_doc(self, sha, path, title, again=True, **info):
+        """Start a document; returns its id, or None if the same bytes are already indexed. A document that the user wants read
+        again stays until the new reading beside it is done; again=False: the file can't be read now, so there is none."""
         row = self.db.execute("SELECT id, status, path FROM docs WHERE sha256 = ?", (sha,)).fetchone()
-        if row and row[1] == "done":
-            if row[2] != str(path) and not os.path.exists(row[2]):  # the file was moved
+        for (i,) in self.db.execute("SELECT id FROM docs WHERE path = ? AND status != 'done' AND sha256 != ?", (str(path), sha)).fetchall():
+            self.drop_doc(i)
+        again = bool(again and row and row[1] == "done" and row[2] == str(path) and str(path) in self.again())
+        if row and row[1] == "done" and not again:
+            if row[2] != str(path) and not self.holds(row[2], sha):
                 with self.writing():
                     self.db.execute("UPDATE docs SET path = ? WHERE id = ?", (str(path), row[0]))
+            self._give_way(str(path), row[0])
             return None
-        if row:
+        if row and not again:
             self.drop_doc(row[0])
-        with self.writing():
-            return self.db.execute("INSERT INTO docs(sha256, path, title, author, dated, status) VALUES (?, ?, ?, ?, ?, 'working')",
-                                   (sha, str(path), title, info.get("author", ""), info.get("dated", ""))).lastrowid
+        with self.writing() as db:
+            return db.execute("INSERT INTO docs(id, sha256, path, title, author, dated, read, status) VALUES (?, ?, ?, ?, ?, ?, ?, 'working')",
+                              (self._number(db), sha + AGAIN * again, str(path), title, info.get("author", ""), info.get("dated", ""), self._used(db, str(path)))).lastrowid
+
+    def _used(self, db, path):
+        """Whether a document may be used in answers while it is being read: not one that was left out, nor a new reading beside the earlier one."""
+        return int(not db.execute("SELECT EXISTS(SELECT 1 FROM queue WHERE path = :path AND unread = 1) OR EXISTS(SELECT 1 FROM docs WHERE path = :path AND status = 'done')", {"path": path}).fetchone()[0])
+
+    def again(self):
+        """{path: title} of the documents that wait to be read again."""
+        row = self.db.execute("SELECT value FROM settings WHERE name = 'again'").fetchone()
+        return json.loads(row[0]) if row else {}
+
+    def _number(self, db):
+        """A number that no document has had: SQLite gives a freed highest one out again, and answers, addresses and marks in the window still mean the old document."""
+        last = db.execute("SELECT max(ifnull((SELECT CAST(value AS INTEGER) FROM settings WHERE name = 'last doc'), 0), ifnull((SELECT max(id) FROM docs), 0))").fetchone()[0]
+        db.execute("INSERT INTO settings VALUES ('last doc', ?) ON CONFLICT(name) DO UPDATE SET value = excluded.value", (str(last + 1),))
+        return last + 1
+
+    def now(self, doc):
+        """The number that this document has now: a window that has not heard of the end of a refresh still says the earlier one."""
+        while doc in self._became:
+            doc = self._became[doc]
+        return doc
+
+    def add_unread(self, path, why):
+        """A file that could never be opened gets a row that says so, unless it has one."""
+        with self.writing() as db:
+            if not db.execute("UPDATE docs SET note = ? WHERE sha256 = ?", (why, f"unread {path}")).rowcount and not db.execute("SELECT 1 FROM docs WHERE path = ?", (str(path),)).fetchone():
+                db.execute("INSERT INTO docs(id, sha256, path, title, status, note) VALUES (?, ?, ?, ?, 'failed', ?)", (self._number(db), f"unread {path}", str(path), pathlib.Path(path).stem, why))
 
     def locked(self):
         row = self.db.execute("SELECT value FROM settings WHERE name = 'locked'").fetchone()
@@ -111,20 +168,65 @@ class Store:
         with self.writing():
             self.db.execute("INSERT INTO settings VALUES ('locked', ?) ON CONFLICT(name) DO UPDATE SET value = excluded.value", (json.dumps(sorted(kept)),))
 
-    def replace_older(self, doc):
-        """The file at this path has changed: drop its earlier version, and keep the read mark."""
-        for old, read, sha in self.db.execute("SELECT id, read, sha256 FROM docs WHERE path = (SELECT path FROM docs WHERE id = ?) AND id != ?", (doc, doc)).fetchall():
-            with self.writing():
-                self.db.execute("UPDATE docs SET read = ? WHERE id = ?", (read, doc))
+    def sum_of(self, path, afresh=False):
+        """The checksum of the file at this path. The file is read for it only when its size or date is another than the last time. afresh: in any case."""
+        def noted():
+            row = None if afresh else self.db.execute("SELECT size, changed, sha256 FROM sums WHERE path = ?", (str(path),)).fetchone()
+            return row and row[:2] == about(path) and row[2]
+        if known := noted():
+            return known
+        with self._summing:
+            if known := noted():
+                return known
+            now = about(path)
+            with open(path, "rb") as f:
+                sha = hashlib.file_digest(f, "sha256").hexdigest()
+            if about(path) == now and not self.db.in_transaction:
+                with self.writing() as db:
+                    db.execute("INSERT OR REPLACE INTO sums VALUES (?, ?, ?, ?)", (str(path), *now, sha))
+            return sha
+
+    def holds(self, path, sha):
+        """Whether the file at this path has these bytes."""
+        try:
+            return self.sum_of(path) == sha.removesuffix(AGAIN)
+        except OSError:
+            return False
+
+    def replaced(self, path, sha):
+        """Whether another file stands at this path now."""
+        return os.path.exists(path) and not self.holds(path, sha)
+
+    def _loose(self):
+        """The files that belong to no document: first those that the library knows of, then the new ones in the watched folders."""
+        yield from [p for (p,) in self.db.execute("SELECT path FROM (SELECT path FROM files WHERE removed = 0 UNION SELECT path FROM queue) WHERE path NOT IN (SELECT path FROM docs) ORDER BY path")]
+        known = {p for (p,) in self.db.execute("SELECT path FROM files UNION SELECT path FROM queue UNION SELECT path FROM docs")}
+        row = self.db.execute("SELECT value FROM settings WHERE name = 'folders'").fetchone()
+        for folder in json.loads(row[0]) if row else []:
+            yield from [f for f in pdfs(folder) if f not in known] if os.path.isdir(folder) else []
+
+    def _give_way(self, path, doc):
+        """This document stands for the file at this path now. An earlier one goes, unless another file of the library still has its content:
+        an old edition that was renamed, also one that still waits its turn or that nobody has seen yet in a watched folder, or a copy beside the file
+        that was edited."""
+        for old, sha in self.db.execute("SELECT id, sha256 FROM docs WHERE path = ? AND id != ?", (path, doc)).fetchall():
+            if copy := next((p for p in self._loose() if self.holds(p, sha)), None):
+                with self.writing():
+                    self.db.execute("UPDATE docs SET path = ? WHERE id = ?", (copy, old))
+                    self._became.pop(old, None)
+                continue
             self.drop_doc(old)
             if sha in self.locked():
                 self.mark_locked(sha, False)
 
     def drop_doc(self, doc):
-        with self.writing():
-            for table in ("words", "grams"):
-                self.db.execute(f"DELETE FROM {table} WHERE rowid IN (SELECT id FROM passages WHERE doc = ?)", (doc,))
-            self.db.execute("DELETE FROM docs WHERE id = ?", (doc,))
+        with self.writing() as db:
+            self._drop(db, doc)
+
+    def _drop(self, db, doc):
+        for table in ("words", "grams"):
+            db.execute(f"DELETE FROM {table} WHERE rowid IN (SELECT id FROM passages WHERE doc = ?)", (doc,))
+        db.execute("DELETE FROM docs WHERE id = ?", (doc,))
 
     def removals(self):
         return self.db.execute("SELECT n FROM removals").fetchone()[0]
@@ -207,11 +309,24 @@ class Store:
         """{item: text}"""
         return dict(self.db.execute("SELECT item, text FROM work WHERE doc = ? AND what = ?", (doc, what)))
 
-    def finish_doc(self, doc, pages, status="done", note=""):
-        with self.writing():
-            self.db.execute("UPDATE docs SET pages = ?, status = ?, note = ? WHERE id = ?", (pages, status, note, doc))
+    def finish_doc(self, doc, pages, status="done", note="", check=lambda: None):
+        """An earlier version of the file hands on its read mark and gives way. check: fails when the document isn't wanted any more; nothing can be removed
+        between that and the end."""
+        path, sha = self.db.execute("SELECT path, sha256 FROM docs WHERE id = ?", (doc,)).fetchone()
+        with self._turn:
+            with self.writing() as db:
+                check()
+                earlier = [i for (i,) in db.execute("SELECT id FROM docs WHERE path = ? AND id != ? AND status = 'done'", (path, doc))] if status == "done" else []
+                if status == "done":
+                    db.execute("UPDATE docs SET read = ifnull((SELECT read FROM docs WHERE path = ? AND id != ? AND status = 'done'), read) WHERE id = ?", (path, doc, doc))
+                    if sha.endswith(AGAIN):
+                        for (old,) in db.execute("SELECT id FROM docs WHERE sha256 = ?", (sha.removesuffix(AGAIN),)).fetchall():
+                            self._drop(db, old)
+                        db.execute("UPDATE docs SET sha256 = ? WHERE id = ?", (sha.removesuffix(AGAIN), doc))
+                db.execute("UPDATE docs SET pages = ?, status = ?, note = ? WHERE id = ?", (pages, status, note, doc))
+            self._became.update(dict.fromkeys(earlier, doc))
         if status == "done":
-            self.replace_older(doc)
+            self._give_way(path, doc)
 
     def matrix(self):
         """(passage ids, their documents, is it a picture, vectors) of the whole library. An exact scan is fast enough for a few hundred books.

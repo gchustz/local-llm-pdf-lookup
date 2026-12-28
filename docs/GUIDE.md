@@ -14,10 +14,10 @@ anywhere, and after the first download the app works without the internet.
 - 12 GB of free disk space for the app and its models (18 GB on a 16 GB Mac), and room for the index: about half a GB for every 10,000 pages (measured: 395 MB for 17,332 pages).
 
 ## Install
-1. Windows: double-click `PDF-Library-Setup-0.2.2-beta.exe` (or unzip `PDF-Library-Portable-0.2.2-beta.zip` anywhere and start "PDF Library" in it). Windows may say that it protected your PC, because the installer is not signed by a
+1. Windows: double-click `PDF-Library-Setup-0.2.3-beta.exe` (or unzip `PDF-Library-Portable-0.2.3-beta.zip` anywhere and start "PDF Library" in it). Windows may say that it protected your PC, because the installer is not signed by a
    paid certificate: choose "More info", then "Run anyway". No administrator rights are needed.
-   Mac: open `PDF-Library-0.2.2-beta.dmg` and drag PDF Library into Applications. The first time, right-click the app and choose "Open".
-   Linux: unpack `PDF-Library-linux-x86_64-0.2.2-beta.tar.gz` and run `"./PDF Library/PDF Library"` (if your system has no desktop webview toolkit installed, the app opens in your web browser and prints its local `127.0.0.1` address).
+   Mac: open `PDF-Library-0.2.3-beta.dmg` and drag PDF Library into Applications. The first time, right-click the app and choose "Open".
+   Linux: unpack `PDF-Library-linux-x86_64-0.2.3-beta.tar.gz` and run `"./PDF Library/PDF Library"` (if your system has no desktop webview toolkit installed, the app opens in your web browser and prints its local `127.0.0.1` address).
 2. Start PDF Library. It asks once to download its language models (9.5 GB, from huggingface.co). You can pause and go on later.
 
 ## Add your books

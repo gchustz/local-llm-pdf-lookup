@@ -5,8 +5,8 @@ Unicode true
 !include "FileFunc.nsh"
 !define NAME "PDF Library"
 !define KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\PDFLibrary"
-!define VERSION "0.2.2-beta"
-!define VERSION4 "0.2.2.0"
+!define VERSION "0.2.3-beta"
+!define VERSION4 "0.2.3.0"
 
 Name "${NAME}"
 Caption "${NAME} ${VERSION} Setup"
@@ -71,6 +71,7 @@ Section "Uninstall"
   RMDir "$INSTDIR"
   Delete "$SMPROGRAMS\${NAME}.lnk"
   DeleteRegKey HKCU "${KEY}"
+  RMDir /r "$LOCALAPPDATA\pdfrag-open"
   IfFileExists "$LOCALAPPDATA\pdfrag\*.*" 0 done
   MessageBox MB_YESNO|MB_ICONQUESTION|MB_DEFBUTTON2 "Also delete your library index, your read marks and the downloaded models?$\r$\n$\r$\nYour own PDF files stay where they are. Only copies of files that you dropped on the window are deleted." /SD IDNO IDNO done
   RMDir /r "$LOCALAPPDATA\pdfrag"

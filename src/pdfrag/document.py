@@ -1,4 +1,5 @@
 """What only shows across pages: running headers, heading ranks, tables that go on, sections; then passages to index."""
+import bisect
 import collections
 import difflib
 import pathlib
@@ -6,7 +7,7 @@ import re
 
 import numpy as np
 
-from .layout import ITEM, VALUE, Block, lines, unwrap
+from .layout import ITEM, VALUE, Block, lines, overlap, union, unwrap
 
 PAGE_NUMBER = re.compile(r"[\s\-–—|·•()]*(?:page\.?\s*)?(?:\d{1,4}|[ivxlc]{1,6})(?:\s*(?:/|of|de|von|sur)\s*\d+)?[\s\-–—|·•()]*")
 TARGET, LIMIT = 900, 1500  # characters in a passage; a table row or paragraph is only cut when it alone passes LIMIT
@@ -14,6 +15,11 @@ TARGET, LIMIT = 900, 1500  # characters in a passage; a table row or paragraph i
 
 def _key(text):
     return re.sub(r"\d+|\b[ivxlc]+\b", "#", text.casefold()).strip()
+
+
+def bare(text):
+    """Letters and digits only: the same words in another layout stay the same."""
+    return re.sub(r"[\W_]+", "", text.casefold())
 
 
 def heads_table(line, segs, width):
@@ -69,24 +75,57 @@ def steady(lines):
 def drop_furniture(pages):
     """Remove text that comes back at the same height in the top or bottom margin, and lone page numbers there.
 
-    This works on the text runs before layout, so a footer can't end up as the last row of a table."""
+    This works on the text runs before layout, so a footer can't end up as the last row of a table. Returns [(place of the page, Block)]: such a line
+    where it stood first, if it says something that the pages don't, as the account number at the top of every statement."""
     marks, where = [], collections.defaultdict(list)
     for i, p in enumerate(pages):
-        for segs in p.by_dir.values():
+        for q, segs in p.by_dir.items():
             for line in lines([s for s in segs if s.y1 < 0.11 * p.h or s.y0 > 0.89 * p.h]):
                 text = " ".join(s.text for s in line)
                 if len(text) < 200:
-                    marks.append((p, segs, line, (_key(text), round(line[0].base / 6)), text))
+                    marks.append((p, segs, line, (_key(text), round(line[0].base / 6)), text, (i, q)))
                     if not where[marks[-1][3]] or where[marks[-1][3]][-1][0] != i:
                         where[marks[-1][3]].append((i, text))
     need = 2 if len(pages) < 8 else max(3, 0.12 * len(pages))
     groups = [[(key, y + d) for d in (-1, 0, 1) if (key, y + d) in where] for key, y in where if len(where[key, y]) >= need]
     if any(p.score < 1 for p in pages):
         groups += lookalikes(where, need)
-    furniture = {k for g in groups if steady([x for k in g for x in where[k]]) for k in g}
-    for p, segs, line, key, text in marks:
-        if key in furniture and not heads_table(line, segs, p.w) or PAGE_NUMBER.fullmatch(text.casefold()):
+    furniture = {k: g for g in groups if steady([x for k in g for x in where[k]]) for k in g}
+    sizes, along, number = collections.Counter(), collections.Counter(), lambda text: re.fullmatch(r"\W*(\d{1,4})\W*", text)
+    for s in (s for p in pages for segs in p.by_dir.values() for s in segs):
+        sizes[round(s.size * 2) / 2] += len(s.text)
+    for *_, text, (i, _) in marks:
+        along[int(number(text)[1]) - i if number(text) else None] += 1
+    first = {}
+    for p, segs, line, key, text, place in marks:
+        lone = PAGE_NUMBER.fullmatch(text.casefold())
+        if lone and number(text) and line[0].size >= 1.3 * sizes.most_common(1)[0][0]:
+            ahead = int(number(text)[1]) - place[0]
+            lone = lone if along[ahead] > 1 or -2 <= ahead <= 4 else None
+        if key in furniture and not heads_table(line, segs, p.w) or lone:
             segs[:] = [s for s in segs if not any(s is t for t in line)]
+            if not lone and not any(k in first for k in furniture[key]):
+                first[key] = place, line, [x for k in furniture[key] for _, x in where[k]]
+    return only_there(pages, first.values())
+
+
+def only_there(pages, repeated):
+    """repeated: [((place of the page, direction), text runs, how the line reads on each page)]"""
+    said, out = bare(" ".join(s.text for p in pages for segs in p.by_dir.values() for s in segs)) if repeated else "", []
+    for (i, q), line, texts in repeated:
+        line = [s for s in line if not PAGE_NUMBER.fullmatch(s.text.casefold())]
+        if any(says_more(s.text, texts, said) for s in line):
+            box = union(line)
+            out.append((i, Block("text", pages[i].frame.back(q, box) if q else box, " ".join(s.text for s in line), line[0].size)))
+            said += "\n" + bare(out[-1][1].text)
+    return out
+
+
+def says_more(text, texts, said):
+    """Does this repeated line say something that isn't in `said`? A number that is another one on every page (texts) counts for nothing."""
+    often = collections.Counter(n for x in texts for n in set(re.findall(r"\d+", x)))
+    parts = re.sub(r"\d+", lambda m: m[0] if often[m[0]] > 1 else "\n", text).split("\n")
+    return any(len(x) > 3 and x not in said for x in map(bare, parts))
 
 
 def run_in(b, after, body):
@@ -214,7 +253,7 @@ def join_tables(pages):
 
 def layout(pages):
     """pages: the layout.Page of every page of one document. Returns the blocks of each page."""
-    drop_furniture(pages)
+    once = drop_furniture(pages)
     blocks = []
     for p in pages:
         try:
@@ -223,7 +262,15 @@ def layout(pages):
             blocks.append([Block("text", (min(s.x0 for s in l), min(s.y0 for s in l), max(s.x1 for s in l), max(s.y1 for s in l)), " ".join(s.text for s in l), l[0].size)
                            for segs in p.by_dir.values() for l in lines(segs)])
     rank_headings(blocks)
-    return join_tables(blocks)
+    join_tables(blocks)
+    for i in dict.fromkeys(i for i, _ in once):
+        top = [b for k, b in once if k == i and b.box[1] < 0.5 * pages[i].h]
+        blocks[i][:] = top + blocks[i] + [b for k, b in once if k == i and b not in top]
+    for p, page in zip(pages, blocks):
+        for box, text in getattr(p, "remarks", ()):
+            at = max(range(len(page)), key=lambda k: overlap(box, page[k].box), default=-1)
+            page.insert(at + 1 if at >= 0 and overlap(box, page[at].box) > 0 else len(page), Block("text", box, text, 10))
+    return blocks
 
 
 def readable_title(text):
@@ -307,10 +354,11 @@ def table_parts(b):
 def cut(text):
     """A paragraph longer than LIMIT, cut at sentence ends."""
     out, part = [], ""
-    for s in re.split(r"(?<=[.!?。！？;])\s*", text):
+    for s in re.split(r"(?<=[.!?;])\s+|(?<=[。！？])\s*", text):
         while len(s) > LIMIT:
+            at = s.rfind(" ", TARGET, LIMIT) + 1 or LIMIT
             out += [part] if part else []
-            out, part, s = out + [s[:LIMIT]], "", s[LIMIT:]
+            out, part, s = out + [s[:at].rstrip()], "", s[at:]
         if part and len(part) + len(s) > TARGET:
             out.append(part)
             part = ""
@@ -318,12 +366,89 @@ def cut(text):
     return out + ([part] if part else [])
 
 
+def _line(text):
+    return " ".join(re.findall(r"\w+", text.casefold()))
+
+
+def form_lines(blocks):
+    """The lines of a page as they stand: (words, block, cells of the row or None, cells of the row above)."""
+    out = []
+    for b in blocks:
+        if b.kind == "table":
+            above = []
+            for row in b.rows:
+                out.append((" ".join(_line(c) for c in row if c.strip()), b, row, above))
+                above = row
+        elif b.kind != "figure" and b.text.strip():
+            out.append((_line(b.text), b, None, None))
+    return out
+
+
+def told_by(mine, other):
+    """What names this copy of a form: the first thing at the top of the page that the other copy has otherwise, as "Full name: Petra Holloway"."""
+    mine, other = mine[:12], other[:12]
+    steps = difflib.SequenceMatcher(None, [l[0] for l in mine], [l[0] for l in other], autojunk=False).get_opcodes()
+    for (a, b, row, above), (c, _, theirs, _) in [(mine[i], other[k]) for step, i, _, k, _ in steps if step == "replace" and i < 7]:
+        if row is None:
+            same, text = set(a.split()) & set(c.split()), " ".join(b.text.split())
+            counted = re.sub(r"\d+", "", a) == re.sub(r"\d+", "", c) and re.match(r"page\b|\d", a)
+            return text if theirs is None and len(text) <= 100 and 2 * len(same) >= len(a.split()) and not counted else ""
+        if theirs is None or len(row) != len(theirs):
+            return ""
+        at = next((k for k in range(len(row)) if _line(row[k]) != _line(theirs[k])), 0)
+        name = row[at].strip()
+        label = row[0].strip() if at else above[at].strip() if at < len(above) else ""
+        return f"{label}: {name}" if label and name and len(label) + len(name) <= 100 and re.search(r"[^\W\d_]", name) else ""
+    return ""
+
+
+def other_name(mine, other, owner):
+    """Does the page say a name that the other copy doesn't, and that isn't its owner's? Then it may be a page of a third copy whose first pages are missing."""
+    there, own, names = {l[0] for l in other}, set(_line(owner).split()), re.compile(r"\b(?:sur|fore|first|last|full)?-?\s?names?\b", re.I)
+    said = [" ".join(row) if row else b.text for a, b, row, _ in mine if a not in there]
+    for a, b, row, above in mine:
+        cells = list(zip(above or [], row or [])) + list(zip(row or [], (row or [])[1:])) if row else [tuple(b.text.split(":", 1))] if ":" in b.text else []
+        if a not in there and any(names.search(label) and not names.search(value) and set(_line(value).split()) - own for label, value in cells):
+            return True
+    return any(set(_line(m[0]).split()) - own for x in said for m in re.finditer(r"\b[^\W\d_a-z][\w'\u2019-]+(?:[ ,]+[^\W\d_a-z][\w'\u2019.-]*)+", x))
+
+
+def owners(pages):
+    """{page number: whose copy it is}, for forms that a document holds several times, filled in for different people or things.
+
+    Without it "Tree nuts" under "Allergies" is anybody's: the name stands once at the top of the form, in another passage."""
+    pages = pages if isinstance(pages, dict) else dict(enumerate(pages))
+    heads, where, ls = {}, {}, {}
+    for n, p in pages.items():
+        found = [_line(b.text) for b in p if b.kind == "heading" and b.text.strip()]
+        heads[n] = set(found) if len(found) == len(set(found)) else set()
+        for h in heads[n]:
+            where.setdefault(h, []).append(n)
+    lines_of = lambda n: ls.get(n) or ls.setdefault(n, form_lines(pages[n]))
+    copies, out = {}, {}
+    for n in pages:
+        near = {m for h in heads[n] for at in [bisect.bisect_left(where[h], n)] for m in where[h][max(0, at - 2):at + 3] if m != n}
+        for m in sorted(near, key=lambda m: abs(m - n)):
+            if len(heads[n] & heads[m]) < 2 or 2 * len(heads[n] & heads[m]) < len(heads[n] | heads[m]):
+                continue
+            a, b = {l[0] for l in lines_of(n)}, {l[0] for l in lines_of(m)}
+            if len(a & b) >= max(4, 0.4 * min(len(a), len(b))):
+                copies.setdefault(n, []).append(m)
+    for n in sorted(copies):
+        name = next((t for m in copies[n] if (t := told_by(lines_of(n), lines_of(m)))), "")
+        if not name and n - 1 in out and any(m - 1 in copies.get(n - 1, ()) and not other_name(lines_of(n), lines_of(m), out[n - 1]) for m in copies[n]):
+            name = out[n - 1]
+        if name:
+            out[n] = name
+    return out
+
+
 def passages(pages, scans=()):
     """For each page: [(kind, section, text, box)]. A passage stays on one page and under one heading.
 
     pages: the blocks of each page, as a list or as {page number: blocks}. scans: numbers (or places in the list) of scanned pages. Headings are easily
     missed on those, and then the last one that was seen would stand over everything that follows. So there a heading goes over to the next page only."""
-    path, out, seen = [], [], None
+    path, out, seen, whose = [], [], None, owners(pages)
     for number, p in pages.items() if isinstance(pages, dict) else enumerate(pages):
         made, part, box, skip = [], [], None, set()
         if number in scans:
@@ -370,6 +495,8 @@ def passages(pages, scans=()):
                 for piece in cut(b.text) if len(b.text) > LIMIT else [b.text]:
                     put(piece, b.box)
         close()
+        if number in whose:
+            made = [(kind, f"{section} ({whose[number]})".strip() if _line(whose[number]) not in _line(section) else section, text, box) for kind, section, text, box in made]
         out.append(made)
     return out
 

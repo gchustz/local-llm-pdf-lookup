@@ -35,12 +35,12 @@ def test_server_wants_its_own_name_and_token(app):
                 return r.status, r.read()
         except urllib.error.HTTPError as e:
             return e.code, e.read()
-    cookie = {"Cookie": f"pdfrag={token}"}
+    right = {"X-Pdfrag": token}
     assert get("api/state")[0] == 403
-    assert get("api/state", Cookie="pdfrag=wrong")[0] == 403
-    assert get("api/state", Host="evil.example", **cookie)[0] == 403
-    assert get("api/state", Origin="https://evil.example", **cookie)[0] == 403
-    code, body = get("api/state", **cookie)
+    assert get("api/state", **{"X-Pdfrag": "wrong"})[0] == get("api/state?token=wr%C3%B6ng")[0] == 403
+    assert get("api/state", Host="evil.example", **right)[0] == get("", Host="evil.example")[0] == 403
+    assert get("api/state", Origin="https://evil.example", **right)[0] == 403
+    code, body = get("api/state", **right)
     assert code == 200 and json.loads(body)["docs"] == []
     server.shutdown()
     server.server_close()
@@ -702,6 +702,7 @@ def _wait_moved(app, timeout=30):
 
 def test_the_library_and_models_move_to_another_folder_and_back(tmp_path, monkeypatch):
     """Keep the models and the library index on another drive. The copy is checked, the old folder is emptied, and the app goes on there."""
+    from pdfrag import once
     from pdfrag.app import POINTER, data_dir
     base, other = tmp_path / "home", tmp_path / "drive" / "pdf"
     monkeypatch.setenv("PDFRAG_HOME", str(base))
@@ -737,7 +738,8 @@ def test_the_library_and_models_move_to_another_folder_and_back(tmp_path, monkey
         assert app.state()["home"] == str(other.resolve())
         app.move(str(base))  # and back where it started: no pointer any more
         assert _wait_moved(app)["what"] == "done"
-        assert not (base / POINTER).exists() and not other.exists()
+        assert not (base / POINTER).exists() and [f.name for f in other.iterdir()] == [once.LOCK]
+        assert app.move_target(str(other)) == other
         assert data_dir() == base and (base / "models" / "m" / "weights.gguf").exists()
         assert dict(app.store.db.execute("SELECT title, path FROM docs"))["A"] == str(base.resolve() / "files" / "a.pdf")
         assert seen == ["cleaning", "cleaning"]  # not said to be done before the library is open again
@@ -774,7 +776,8 @@ def test_a_moved_library_on_a_drive_that_is_not_there_is_not_replaced(tmp_path, 
 
 
 def test_a_move_that_fails_half_way_leaves_the_library_where_it_was(tmp_path, monkeypatch):
-    import pathlib, shutil
+    import shutil
+    from pdfrag import once
     from pdfrag.app import POINTER
     base, other = tmp_path / "home", tmp_path / "drive"
     monkeypatch.setenv("PDFRAG_HOME", str(base))
@@ -797,7 +800,7 @@ def test_a_move_that_fails_half_way_leaves_the_library_where_it_was(tmp_path, mo
         assert m["what"] == "failed" and "stays in" in m["error"]
         assert app.home == base and not (base / POINTER).exists()
         assert sorted(p.name for p in (base / "models").iterdir()) == ["f0", "f1", "f2"]
-        assert not any(other.rglob("*")) if other.exists() else True
+        assert [f.name for f in other.rglob("*")] == [once.LOCK]
         assert app.state()["docs"] == []  # the library works again
     finally:
         app.close()
@@ -1227,7 +1230,7 @@ def test_the_example_question_is_about_a_telling_heading(app):
     server = Server(app)
     threading.Thread(target=server.serve_forever, daemon=True).start()
     base, token = server.url.split("?token=")
-    with urllib.request.urlopen(urllib.request.Request(base + "api/heading?docs=1,2", headers={"Cookie": f"pdfrag={token}"})) as r:
+    with urllib.request.urlopen(urllib.request.Request(base + "api/heading?docs=1,2", headers={"X-Pdfrag": token})) as r:
         assert json.loads(r.read()) == {"doc": 2, "heading": "Cleaning the drain pump filter"}
     server.shutdown()
     server.server_close()
@@ -1242,3 +1245,152 @@ def test_a_result_tells_the_paragraph_about_the_question(app):
         db.execute("INSERT INTO passages(doc, page, kind, section, text, box) VALUES (1, 1, ?, 'S', ?, '[1, 2, 3, 4]')", (kind, text))
     assert app.told_on(1, 1, "caliper bracket bolt torque") == {"kind": "text", "section": "S", "text": said, "box": [1, 2, 3, 4]}
     assert app.told_on(1, 1, "zebra crossing") is None
+
+
+class ScanReader:
+    """Stand-in for the part that reads scans. It knows a page by how many lines are printed on it."""
+    fails, starts, down = (), 0, False
+
+    def __init__(self, *_, **more):
+        ScanReader.starts += 1
+        if ScanReader.down:
+            raise RuntimeError("llama-server stopped with code 1")
+
+    __enter__ = lambda self: self
+    __exit__ = lambda self, *_: None
+
+    def read(self, image, prompt="", **more):
+        import io
+        import numpy as np
+        from PIL import Image
+        ink = (np.asarray(Image.open(io.BytesIO(image)).convert("L")) < 128).any(axis=1)
+        lines = int((ink[1:] & ~ink[:-1]).sum())
+        if lines in ScanReader.fails:
+            raise ConnectionResetError("the connection was closed")
+        return "" if prompt.startswith("Table") else f"This page has {lines} lines and tells of herons."
+
+
+@pytest.fixture
+def scans(app, tmp_path, monkeypatch):
+    """Two scans, of two pages and one, and a document with text, on a card that holds one model at a time."""
+    from pdfrag import app as module
+    from pdfrag.ingest import ingest
+    from test_ingest import Vectors, pdf, scanned
+    ScanReader.fails, ScanReader.starts, ScanReader.down = (), 0, False
+    say = lambda n: "\n".join(f"The heron number {k} stands by the river and waits for a fish." for k in range(n))
+    for f in (scanned(tmp_path / "one.pdf", [say(3), say(4)]), scanned(tmp_path / "two.pdf", [say(5)]), pdf(tmp_path / "three.pdf", say(6))):
+        ingest(app.store, Vectors(), f)
+    monkeypatch.setattr(module, "Ocr", ScanReader)
+    monkeypatch.setattr(module, "free_memory", lambda _: 1500 * 2**20)
+    monkeypatch.setattr(module, "mac_available", lambda: None)
+
+    class Describes(Model):
+        sees, ctx, image_tokens = True, 12288, 840
+
+        def ask(self, messages, schema=None, *_, **more):
+            return {"title": "Herons", "kind": "book", "date": "", "about": "herons", "topics": [], "replaces": ""} if schema else ""
+
+    def ready(a):
+        a.embedder, a.server, a.chat = Vectors(), tmp_path / "llama-server", Describes()
+        (a.models / a.model("ocr")).mkdir(parents=True, exist_ok=True)
+        monkeypatch.setattr(a, "try_again", lambda: setattr(a, "chat", Describes()))
+        return a
+    return ready
+
+
+def rounds(a, n=9):
+    for _ in range(n):
+        a.asked = 0.0
+        a._enrich_one()
+    return [x for x, in a.store.db.execute("SELECT enriched FROM docs ORDER BY id")]
+
+
+def test_a_page_that_cannot_be_read_is_left_out_until_the_next_start(app, scans):
+    a = scans(app)
+    ScanReader.fails = (3,)
+    assert rounds(a) == [1, 1, 1] and ScanReader.starts < 6
+    pages = lambda: dict(a.store.db.execute("SELECT doc * 10 + page, text FROM pages WHERE status = 'ocr'"))
+    assert "4 lines" in pages()[12] and "5 lines" in pages()[21] and "lines" not in pages()[11]
+    assert len([x for x in a.log if "page 1 could not be read" in x["text"]]) == 1 == len(a.log)
+    ScanReader.fails = ()
+    a.chat = None
+    again = scans(App(a.home))
+    try:
+        assert rounds(again) == [1, 1, 1] and "3 lines" in pages()[11] and "4 lines" in pages()[12]
+        assert not again.store.db.execute("SELECT 1 FROM pages WHERE close != 0").fetchone()
+    finally:
+        again.close()
+
+
+def test_a_page_whose_picture_cannot_be_made_does_not_hold_up_the_library(app, scans, monkeypatch):
+    from pdfrag import app as module
+    a = scans(app)
+    whole = module.Reader.scan_info
+
+    def slow(self, page):
+        if page == 1:
+            raise module.ReaderError("took longer than 60 s")
+        return whole(self, page)
+    monkeypatch.setattr(module.Reader, "scan_info", slow)
+    assert rounds(a) == [1, 1, 1] and ScanReader.starts == 2
+    assert a.store.db.execute("SELECT doc, page FROM pages WHERE close = 2").fetchall() == [(1, 2)]
+
+
+@pytest.mark.parametrize("free", [1500, 14000])
+def test_when_the_scan_reader_does_not_start_no_document_is_blamed(app, scans, monkeypatch, free):
+    from pdfrag import app as module
+    a = scans(app)
+    monkeypatch.setattr(module, "free_memory", lambda _: free * 2**20)
+    ScanReader.down = True
+    assert rounds(a) == [0, 0, 1] and ScanReader.starts == 1 and len(a.log) == 1 and "in 5 minutes" in a.log[0]["text"]
+    a.scans_off = (1, 0.0)
+    assert rounds(a) == [0, 0, 1] and ScanReader.starts == 2 and "in 10 minutes" in a.log[-1]["text"]
+    ScanReader.down, a.scans_off = False, (2, 0.0)
+    assert rounds(a) == [1, 1, 1] and a.scans_off == (0, 0.0)
+
+
+def test_when_the_scan_reader_fails_on_every_page_it_is_left_alone(app, scans):
+    a = scans(app)
+    ScanReader.fails = (3, 4, 5)
+    assert rounds(a) == [0, 0, 1] and ScanReader.starts == 4 and "at the moment" in a.log[-1]["text"]
+
+
+def test_a_document_that_is_removed_while_it_is_read_stops_nothing(app, scans, monkeypatch):
+    a = scans(app)
+    read = ScanReader.read
+
+    def removed_meanwhile(self, image, **more):
+        if a.store.db.execute("SELECT 1 FROM docs WHERE id = 1").fetchone():
+            a.store.drop_doc(1)
+            raise ConnectionResetError("the connection was closed")
+        return read(self, image, **more)
+    monkeypatch.setattr(ScanReader, "read", removed_meanwhile)
+    assert rounds(a) == [1, 1] and a.scans_off == (0, 0.0) and not a.log
+
+
+def test_a_scan_whose_file_is_away_waits_until_it_is_back(app, scans, tmp_path):
+    a = scans(app)
+    (tmp_path / "one.pdf").rename(tmp_path / "away.pdf")
+    assert rounds(a) == [0, 1, 1] and ScanReader.starts == 2 and len(a.log) == 1 and "can't be opened" in a.log[0]["text"]
+    (tmp_path / "away.pdf").rename(tmp_path / "one.pdf")
+    assert rounds(a) == [1, 1, 1]
+
+
+def test_scans_are_read_without_a_language_model_too(app, scans, monkeypatch):
+    a = scans(app)
+    a.set("answers", "0")
+    a.chat = None
+    monkeypatch.setattr(a, "_have_model", lambda model: False)
+    assert rounds(a) == [0, 0, 0] and ScanReader.starts == 0
+    monkeypatch.setattr(a, "_have_model", lambda model: True)
+    assert rounds(a) == [0, 0, 0] and ScanReader.starts == 2 and a.chat is None
+    found = {(doc, page) for doc, page in a.store.db.execute("SELECT doc, page FROM passages WHERE text LIKE '%tells of herons%'")}
+    assert found == {(1, 1), (1, 2), (2, 1)} and a.all_read == a.store.db.total_changes
+    a.set("answers", "1")
+    a.try_again()
+    assert rounds(a) == [1, 1, 1] and ScanReader.starts == 2
+
+
+def test_search_only_mode_fetches_the_part_that_reads_scans(app):
+    app.set("answers", "0")
+    assert app.model("ocr") in app.fetched() and app.model("ocr") not in app.needed() and app.model("chat") not in app.fetched()

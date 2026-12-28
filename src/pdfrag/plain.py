@@ -7,7 +7,7 @@ import os
 import re
 
 from . import cites, editions, evidence, places, whole
-from .answer import NUMBER, OTHERS, Read, SYSTEM, Sources, TooLong, day, done, former, grounded, library_list, merged, sentences, with_legend
+from .answer import NUMBER, OTHERS, Read, SYSTEM, Sources, TooLong, day, done, figure, figures, former, grounded, library_list, merged, sentences, unread, with_legend
 from .packs import Pack
 from .reader import ReaderError
 from .evidence import words
@@ -81,6 +81,17 @@ YEAR = re.compile(r"\b(?:19|20)\d\d\b")
 def past(question):
     """Asks about the past: by its words, or by a year before this one (ux-3 tenant: a question about 2027 was taken for one about the past)."""
     return bool(PAST.search(question)) or any(int(y) < datetime.date.today().year for y in YEAR.findall(question))
+
+
+def in_time(question, history):
+    """The question with the year and the words about the past of the last of the three turns before it that has any, when it has none itself:
+    "And when was the first instalment due?" after a question about 2024 is about 2024."""
+    if PAST.search(question) or YEAR.search(question):
+        return question
+    said = next((q for q, _ in reversed(list(history)[-3:]) if PAST.search(q) or YEAR.search(q)), "")
+    return " ".join([question, *(m[0] for m in PAST.finditer(said)), *YEAR.findall(said)])
+
+
 FORMER = 6  # passages from replaced editions that are given when the question doesn't ask about the past
 
 
@@ -149,6 +160,7 @@ ALSO = re.compile(r"\n+\W*also in (?:your|the) documents\W*\n", re.I)
 DENIAL = re.compile(r"^\W*(?:(?:your |the |these )?(?:documents?|library|passages?|sources?) (?:do|does|did)(?: not|n't) (?:say|mention|state|give|hold|contain|"
                     r"include|show|name|list|describe|cover|specify|have|provide|tell)|none of (?:your|the) (?:documents|passages)|there (?:is|are) no\b|"
                     r"i (?:can't|cannot|could not|couldn't) find|no (?:document|passage)s? )", re.I)
+NONE_FOUND = re.compile(r"\W*there (?:is|are) no\b(?![^.\n]{0,80}\b(?:documents?|passages?|sources?|library|mention\w*|information|details?|stated|given|specified|listed|shown|provided)\b)[^\n]*\[\d+\]", re.I)
 BUT = re.compile(r"[,;]?\s+(?:but|however|although|though|yet)\b", re.I)  # "documents don't give X, but Y was paid on Z [1]": a finding, not a denial
 CLOSEST = 8  # passages that a denied answer is tried again with
 MORE_PICTURES = 4  # further picture descriptions for a question about a photo (ux-8 cook: the blue bowl with the spoon was the ninth passage)
@@ -178,21 +190,29 @@ def own_line(text):
 DUTY = re.compile(r"\b(the (\w+)) (?:must|shall|has to|have to|is required to) (?:give|provide|serve|send|pay|supply|deliver)((?: [\w'’-]+){1,8}?)(?=(?: (?:for|to|before|within|when|if)\b| ?\[|[.,;]))"
                   r"((?:(?!,? (?:though|although|but|except|unless|however|while|and the)\b)[^.;\[]){0,300})(?=[.;\[]|,? (?:though|although|but|except|unless|however|while|and the)\b|$)", re.I)
 RECIPIENT = re.compile(r"^\s*(?:(?:the|your|their|its|each|any) )?[\w'’-]+ with (?=(?:the|a|an|any|such|\w+) )", re.I)
-CONDITION = r"\b(?:on|upon|after|with|without|following|subject to|on receipt of) "
+CONDITION = r"\b(?:on|upon|after|with|following|subject to|on receipt of) "
 
 
 def duty(text, sources):
+    """"The Tenant must provide the notice required by law for repair", where the page says that the Tenant shall give access on that notice: the page's own clause takes its place.
+    Only a clause that says what must be done, holds the numbers of the answer's sentence and one of the words after the thing owed does, and only where the page nowhere
+    says that this party gives the thing or that it is due ("a receipt must be issued within 7 days")."""
     first, rest = parts(text)
+    its = lambda t: {stem(w) for w in words(t) if w not in STOP}
     for s, _ in sentences(first):
         cited = [int(n) for n in re.findall(r"\[(\d+)\]", s)]
         for m in DUTY.finditer(s):
             owed = re.escape(re.sub(r"\W+", " ", RECIPIENT.sub(" ", m[3])).strip())
+            given = rf"\b{re.escape(m[1])}\b[^.]*" + r"\b(?:give|provide|serve|send|pay|supply|deliver) (?:(?:[\w'’-]+ ){1,3}with )?" + owed + r"\b|\b" + owed + r" (?:shall|must|will|has to|is to) be\b"
+            after, numbers = its(m[4]), {w for w in its(m[3] + m[4]) if NUMBER.search(w)}
             for n in cited if owed and 1 <= min(cited) and max(cited) <= len(sources.pages) else ():
-                for told in re.split(r"(?<=[.!?])\s+|\s*\n\s*\n\s*", page_text(sources, *sources.pages[n - 1])):
+                page = page_text(sources, *sources.pages[n - 1])
+                if re.search(given, re.sub(r"[^\w.]+", " ", page), re.I):
+                    continue
+                for told in re.split(r"(?<=[.!?])\s+|\s*\n\s*\n\s*", page):
                     told = " ".join(told.split())
-                    flat = re.sub(r"[^\w.]+", " ", told)
-                    if (len(told) < 300 and re.match(rf"\W*{re.escape(m[1])} (?:shall|must|will|has to|is required to)\b", told, re.I) and re.search(CONDITION + owed + r"\b", flat, re.I)
-                            and not re.search(r"\b(?:give|provide|serve|send|pay|supply|deliver) (?:(?:[\w'’-]+ ){1,3}with )?" + owed + r"\b", flat, re.I)):
+                    if (len(told) < 300 and re.match(rf"\W*{re.escape(m[1])} (?:shall|must|will|has to|is required to)\b(?! not\b)", told, re.I)
+                            and re.search(CONDITION + owed + r"\b", re.sub(r"[^\w.]+", " ", told), re.I) and numbers <= its(told) and (not after or after & its(told))):
                         clause = told.strip().rstrip(".")
                         at = m[0].rstrip()
                         return first.replace(at, (clause[0].lower() if at[0].islower() else clause[0]) + clause[1:], 1) + rest
@@ -374,16 +394,54 @@ def same_thing(chat, question, text, sources, quotes, before=""):
     return first + ("\n- ".join([head, *kept]) if kept else "")
 
 
-def step(steps, name, before, after):
-    """after, and (name, after) noted in steps when the step changed the text: which step after the writer made an answer what it is."""
-    if after != before:
+STEPS = ("by_year", "own_line", "raw_cites", "restated", "worded", "grounded", "mend", "computed", "same_thing", "other_address", "side_by_side", "both_sides", "plain",
+         "repeated", "intro_line", "same_page", "empty_also", "unmarked", "pictured", "corrected", "clock_time", "also_label", "unread_label", "street_label",
+         "prose_label", "prose_label_lead", "unyeared", "told_apart", "no_amount", "located", "paged", "own_page", "matched", "elsewhere", "runs_on", "next_page",
+         "uncited", "duty", "ended", "misdated", "two_values", "shown_first", "own_account", "stand_in", "pack_sizes", "scoped", "look_alike", "heeded", "checked",
+         "someone_else", "something_else", "not_for", "flagged", "prune_clusters", "also_dated", "note_marks", "not_searched")
+
+
+def skipped(names):
+    """The steps named in PDFRAG_SKIP. A name that no step has stops the program, so that an experiment never runs with nothing left out."""
+    out = {n.strip() for n in names.split(",")} - {""}
+    if out - set(STEPS):
+        raise ValueError(f"PDFRAG_SKIP: no step is called {', '.join(sorted(out - set(STEPS)))}. The steps: {', '.join(STEPS)}")
+    return out
+
+
+SKIP = skipped(os.environ.get("PDFRAG_SKIP", ""))
+
+
+def step(steps, name, text, **changes):
+    """The text after the changes that SKIP doesn't name, and (name, text) noted in steps when they changed it: which step after the writer made an answer what it is."""
+    after = text
+    for key, change in changes.items():
+        if key not in SKIP:
+            after = change(after)
+    if after != text:
         steps.append((name, after))
     return after
 
 
+CODE = re.compile(r"\b([A-Z]{1,4})-?\d{2,}\b", re.I)
+
+
+def years_in(question):
+    """The years that a question names: not the end of a model code (WF-2010, though Jan-2024 and mid-2024 are years), nor an amount (£2000, 2000 mL)."""
+    others = [m.span() for m in CODE.finditer(question) if m[1].isupper() and m[1] != "FY"]
+    others += [m.span() for amount in (DOSE, PIC_VALUE, re.compile(r"[£$€]\s?\d+")) for m in amount.finditer(question)]
+    return [m[0] for m in YEAR.finditer(question) if not any(a <= m.start() and m.end() <= b for a, b in others)]
+
+
+def names_year(year, text):
+    """Whether the text says 2026, or 2025/26."""
+    return bool(re.search(rf"(?<!\d){year}(?!\d)|(?<!\d){int(year) - 1}\s?[/–-]\s?{year[2:]}(?!\d)", text))
+
+
 def asked_for(question):
     """The years and the codes (an invoice number, a part number) that a question names, with the code pattern that matched() uses."""
-    return [*YEAR.findall(question), *(m[0] for m in re.finditer(r"\b[A-Z]{1,4}-?\d{2,}\b", question, re.I) if not YEAR.fullmatch(m[0]))]
+    years = years_in(question)
+    return [*years, *(m[0] for m in CODE.finditer(question) if m[0][-4:] not in years)]
 
 
 def unsaid(question, text):
@@ -392,15 +450,24 @@ def unsaid(question, text):
     return [w for w in asked_for(question) if flat(w) not in flat(text)]
 
 
-def not_for(question, text, sources, quotes):
+def not_for(question, text, sources, quotes, whole=lambda n: ""):
+    """An answer that names neither the year nor the code that was asked about says so first, unless the cited passages or whole(n), their documents from the first page to the last,
+    name it (the period of insurance on page 1). For a code the whole document counts only when the cited passages name no other code of its kind: a bundle holds many invoices."""
     first, rest = parts(text)
     asked = [w for w in asked_for(question) if not re.fullmatch(r"fy-?\d+", w, re.I)]
     if DENIAL.search(first) or not asked or len(unsaid(question, first)) < len(asked_for(question)):
         return text
     marks = {int(n) for n in re.findall(r"\[(\d+)\]", first)}
     held = [t for n, t, _ in quotes if not marks or n in marks]
-    held += [sources.name(n) for n in marks if 1 <= n <= len(sources.pages)] + [rest]
-    missing = [w for w in asked if w in unsaid(question, " ".join(held))]
+    marks = {n for n in marks if 1 <= n <= len(sources.pages)}
+    held = " ".join([*held, *map(sources.name, marks), rest, first])
+    missing = [w for w in asked if w in unsaid(question, held)]
+    documents = " ".join(map(whole, marks)) if missing else ""
+    def named(w):
+        if YEAR.fullmatch(w):
+            return names_year(w, held + " " + documents)
+        return w not in unsaid(question, documents) and not re.search(rf"\b{re.match('[A-Z]+', w, re.I)[0]}-?\d{{2,}}\b", held, re.I)
+    missing = [w for w in missing if not named(w)]
     if not missing:
         return text
     return f"Your documents don't say this for {' or '.join(missing)}. " + text
@@ -432,7 +499,7 @@ def restated(chat, question, text, sources, quotes, look=None, shown=None):
     "$0.00 for the remainder of the Term [1]" took its place and read as a no): a denial scoped to what no passage names is not the case this step is for.
     So is one of a question about a picture, a map or a drawing that the new answer reads in no picture: what the text says is not what the picture shows."""
     first, rest = parts(text)
-    if not DENIAL.search(first) or not quotes:
+    if NONE_FOUND.match(first) or not DENIAL.search(first) or not quotes:
         return text
     instead = any(re.search(r"\[\d+\]", s) and (not DENIAL.search(s) or BUT.search(s) or re.search(r"\binstead\b", s, re.I)) for s, _ in sentences(first))
     if instead and not (ASKS_DATE.search(question) or ASKS_NUMBER.search(question)):
@@ -455,7 +522,7 @@ def restated(chat, question, text, sources, quotes, look=None, shown=None):
         return text
     if instead and not gives(question, new):
         return text
-    if years := YEAR.findall(question):
+    if years := years_in(question):
         named = " ".join(page_text(sources, *sources.pages[n - 1]) + " " + sources.name(n) for n in marked if 1 <= n <= len(sources.pages))
         if any(y not in named for y in years):
             return text
@@ -466,23 +533,51 @@ def restated(chat, question, text, sources, quotes, look=None, shown=None):
     return new + rest
 
 
+MEASURED = re.compile(r"([£$€])?\s?\d+(?:[.,]\d+)*\s?(%|°?[^\W\d_]+)?")
+
+
+SEEN = re.compile(r"read from the picture|\b(?:figure|diagram|picture|photo(?:graph)?|chart|drawing|illustration)\b(?:\s+\d+)?\s+shows?\b", re.I)
+
+
+def adds(line, first, question):
+    """Whether an also-line from a page that the direct answer cites says something for the question that the answer lacks. A new number does when the line speaks of what is
+    asked at least as much as the answer does (the excess for escape of water), or gives another value of the same thing (a day rate of £380 beside one of £320); so does a new condition or limit
+    on what is asked in mostly new words. A second value of something else on the page doesn't (the rotor's thickness under the pad's), nor one of another year than the asked
+    one, nor what a picture seems to show beside a number that the text gives."""
+    bare = lambda t: re.sub(r"(?<=\d),(?=\d{3})", "", places.CITE_DATE.sub(" ", re.sub(r"\[\d+\]|\bpages?\s+\d+", " ", t)))
+    said, first = bare(line), bare(first)
+    years = set(YEAR.findall(said))
+    if NUMBER.search(first) and (SEEN.search(line) or years and years_in(question) and not years & set(years_in(question))):
+        return False
+    asked = {w[:5] for w in words(question) if w not in STOP and len(w) > 3}
+    told = {w[:5] for w in words(first)}
+    its = {w[:5] for w in words(said) if w not in STOP}
+    new, about = its - told - asked, its & asked
+    has = lambda t, short: any(w.startswith(short) for w in words(t))
+    lacks = any(has(first, w) and not has(said, w) for w in words(question) if w not in STOP and len(w) == 3)
+    if any(NUMBER.search(w) and not YEAR.fullmatch(w) for w in new):
+        kinds = lambda t: {(m[1] or m[2]).casefold() for m in MEASURED.finditer(t) if m[1] or m[2]}
+        if about and (not NUMBER.search(first) or not about < told & asked and not lacks) or kinds(said) & kinds(first) and len({w for w in its & told - asked if not NUMBER.search(w)}) > 1:
+            return True
+    limits = lambda t: {m[0].casefold() for m in CONCRETE.finditer(t) if not NUMBER.search(m[0])}
+    return len(about) > 1 and len(new) * 2 > len(its) and bool(limits(said) - limits(first))
+
+
 def repeated(text, question=""):
-    """Also-lines that cite only pages the direct answer cites already say nothing new: they go (ux-2: tenant's list repeated its [1])."""
+    """Also-lines that cite only pages the direct answer cites already mostly say nothing new: those that add nothing go (ux-2: tenant's list repeated its [1]). Under a denial they are the finding and stay."""
     first, rest = parts(text)
     have = set(re.findall(r"\[(\d+)\]", first))
-    if not rest or not have:
+    if not rest or not have or DENIAL.search(first):
         return text
     head, *lines = rest.split("\n")
-    asked = {w[:5] for w in words(question) if w not in STOP and len(w) > 3}
-    told = {w[:5] for w in words(re.sub(r"\[\d+\]", " ", first))}
     kept = []
     for l in lines:
         marks = set(re.findall(r"\[(\d+)\]", l))
         if marks and marks <= have:
-            said = re.sub(r"^\s*[-*•]?\s*(?:[\"“][^\"”\n]{2,200}[\"”]|[^:\n]{2,120}?\))\s*(?:\([^)]*\))?[^:\n]{0,30}:", " ", l)
-            its = {w[:5] for w in words(places.CITE_DATE.sub(" ", re.sub(r"\[\d+\]|\bpages?\s+\d+", " ", said))) if w not in STOP}
-            new = its - told - asked
-            if NUMBER.search(re.sub(r"\[\d+\]|\bpages?\s+\d+", " ", places.CITE_DATE.sub(" ", first))) or not (its & asked and any(NUMBER.search(w) and not YEAR.fullmatch(w) for w in new)):
+            said = LINE_NAME.sub(" ", l)
+            if said == l:
+                said = re.sub(r"^\s*[-*•]?\s*(?:[\"“][^\"”\n]{2,200}[\"”]|[^:\n]{2,120}?\))\s*(?:\([^)]*\))?[^:\n]{0,30}:", " ", l)
+            if not adds(said, first, question):
                 continue
         kept.append(l)
     return first + "\n".join([head, *kept]) if len(kept) != len(lines) else text
@@ -516,6 +611,19 @@ def misdated(text, sources):
 DOSE = re.compile(r"(?<![\w.,])(\d+(?:[.,]\d+)?)\s?(mL|ml|mg|µg|mcg|g|kg|L|min(?:utes)?|h(?:ours)?|°C|%|mm|cm|m|days|weeks|months)(?![\w%])")
 
 
+def two_things(question, halves, marks, sources):
+    """Whether the halves of a sentence speak of two things: the question names both (pet and car insurance), or each half opens with a word that its own page has and the other's lacks
+    (the loaf, the scones). The titles of the documents alone don't tell two things apart: a formulary and a guideline can differ on one dose."""
+    its = lambda t: {stem(w) for w in words(t) if w not in STOP and not NUMBER.search(w)}
+    title = lambda n: its(sources.store.db.execute("SELECT title FROM docs WHERE id = ?", (sources.pages[n - 1][0],)).fetchone()[0])
+    titles = [title(m[0]) for m in marks]
+    opens = [its(re.split(r"\d", re.sub(r"\[\d+\]", " ", h))[0]) for h in halves]
+    pages = [set().union(*(its(page_text(sources, *sources.pages[n - 1])) for n in m)) for m in marks]
+    asked = its(question)
+    return (all(asked & ((opens[k] | titles[k]) - (opens[1 - k] | titles[1 - k])) for k in (0, 1))
+            or all((opens[k] & pages[k]) - pages[1 - k] - titles[k] for k in (0, 1)))
+
+
 def two_values(question, text, sources):
     first, rest = parts(text)
     if DENIAL.search(first) or COMPARE.search(question) or re.search(r"\b(?:differ|conflict|disagree|contradict)", first, re.I):
@@ -526,6 +634,8 @@ def two_values(question, text, sources):
             continue
         marks = [[int(n) for n in re.findall(r"\[(\d+)\]", h)] for h in halves]
         if not all(marks) or not all(1 <= n <= len(sources.pages) for m in marks for n in m) or {sources.pages[n - 1][0] for n in marks[0]} & {sources.pages[n - 1][0] for n in marks[1]}:
+            continue
+        if two_things(question, halves, marks, sources):
             continue
         sides = []
         for h in halves:
@@ -573,6 +683,11 @@ def _agrees(m, dated):
         return have[0] == y and (len(have) < 2 or int(have[1]) == mo) and (not d or len(have) < 3 or int(have[2]) == d)
     except ValueError:
         return True
+
+
+def note_marks(text):
+    """An answer without the raised marks of a table's or a page's notes, which stand apart from their number ("410 ¹ thousand tonnes"): the note is not in the answer. A power (10⁶) stays."""
+    return re.sub(r"(?<=\d) [⁰¹²³⁴⁵⁶⁷⁸⁹]+(?:,\s?[⁰¹²³⁴⁵⁶⁷⁸⁹]+)*(?=[\s.,;:)]|$)", "", text)
 
 
 def also_dated(text, citations, own):
@@ -641,24 +756,23 @@ KIN = {"mr", "mrs", "ms", "miss", "dr", "sir", "lady", "lord", "captain", "capt"
 def someone_else(question, text, passages):
     """The question names a person by two names and the direct answer is about another person of the same surname or first name, and never names the
     one asked about (ttrpg-29: "where does mags grell live" was answered with where Tobiah Grell lives): it becomes a denial, as a withheld fact is better
-    than a wrong one. A name is a word of the question that the passages write capitalized after a word in lower case and never in lower case, or that
-    is capitalized in the question; never a pronoun, a title or a question word."""
+    than a wrong one. Only where the passages show all three words as names of people: capitalized after a word in lower case, never in lower case, never a
+    pronoun, a title or a question word. A word that stands before other names too is an office (Councillor Hayes, Councillor Okoro), and a surname also
+    stands alone (Day and Street don't): in doubt the answer stays, since it says itself whom it is about."""
     first, _ = parts(text)
     if DENIAL.search(first):
         return text
     said = " ".join(passages)
-    def name(w, k=1):
-        return w.lower() not in KIN and len(w) > 1 and (w[:1].isupper() and k > 0 or re.search(rf"\b[a-z][\w'-]*[,;]?\s+{w[:1].upper()}{re.escape(w[1:].lower())}\b", said)
-                                                         and not re.search(rf"\b{re.escape(w.lower())}\b", said))  # capitalized after a word in lower case: not only at a sentence's start or in a heading
+    def name(w):
+        return (w.lower() not in KIN and len(w) > 1 and re.search(rf"\b[a-z][\w'-]*[,;]?\s+{w[:1].upper()}{re.escape(w[1:].lower())}\b", said)
+                and not re.search(rf"\b{re.escape(w.lower())}\b", said))  # capitalized after a word in lower case: not only at a sentence's start or in a heading
     words = re.findall(r"[A-Za-z][\w'-]*", question)
-    for k, (a, b) in enumerate(zip(words, words[1:])):
-        if not (name(a, k) and name(b)) or re.search(rf"\b{re.escape(a)}\b", first, re.I):
+    for a, b in zip(words, words[1:]):
+        if not (name(a) and name(b)) or re.search(rf"\b{re.escape(a)}\b", first, re.I):
             continue
-        asked = f"{a.capitalize()} {b.capitalize()}"
-        for other, who in [(m[1], m[0]) for m in re.finditer(rf"\b([A-Z][a-z]+)\s+{re.escape(b.capitalize())}\b", first)] + [
-                (m[1], m[0]) for m in re.finditer(rf"\b{re.escape(a.capitalize())}\s+([A-Z][a-z]+)\b", first)]:
-            if other.lower() not in {a.lower(), b.lower()} and name(other, 0):  # a name in the passages too, not a capitalized word of a title
-                return f"Your documents don't say this for {asked}: what was found is about {who}, another person."
+        for m in re.finditer(rf"\b([A-Z][a-z]+)\s+{re.escape(b.capitalize())}\b", first):
+            if m[1].lower() != b.lower() and name(m[1]) and not re.search(rf"\b{m[1]} (?!{re.escape(b.capitalize())}\b)[A-Z][a-z]", said):
+                return f"Your documents don't say this for {a.capitalize()} {b.capitalize()}: what was found is about {m[0]}, another person."
     return text
 
 
@@ -677,7 +791,8 @@ def told_apart(text, sources):
     """When the direct answer draws on two documents of the same kind, each sentence names its document (ux-4 tenant: the residential and the
     commercial lease were joined in one paragraph as "the Landlord" and "the Tenant"; the writer did not follow a rule asking for it)."""
     first, rest = parts(text)
-    said = re.split(r"(?<=[.!?\]])\s+(?=[A-Z])", first.strip())
+    pieces = re.split(r"(?<=[.!?\]])(\s+)(?=[A-Z])", first.strip())
+    said, gaps = pieces[::2], [*pieces[1::2], ""]
     title = lambda n: sources.store.db.execute("SELECT title FROM docs WHERE id = ?", (sources.pages[n - 1][0],)).fetchone()[0]
     docs = [{sources.pages[int(n) - 1][0] for n in re.findall(r"\[(\d+)\]", s) if 1 <= int(n) <= len(sources.pages)} for s in said]
     if len(set().union(*docs) if docs else ()) < 2:
@@ -696,7 +811,7 @@ def told_apart(text, sources):
                 short = re.split(r"\s+[—–:(]\s*", t)[0] if len(t) > 60 else t
                 s = re.sub(r"(\s*(?:\[\d+\])+)([.!?]?)$", lambda m: f" (\"{short}\"){m[1]}{m[2]}", s, count=1) if re.search(r"\[\d+\][.!?]?$", s) else s
         out.append(s)
-    return " ".join(out) + ("\n\n" + rest.lstrip() if rest else "")
+    return "".join(s + gap for s, gap in zip(out, gaps)) + ("\n\n" + rest.lstrip() if rest else "")
 
 
 CHECK = 0  # 1: a short direct answer is checked once against the passage it cites for a condition, limit, exception or second value that it
@@ -826,10 +941,8 @@ def computed(chat, question, text, known):
     """A number in the first part that stands nowhere in what the model was given was calculated (g39: a deduction of 2,274 that is really 2,226; the rules forbid
     it, the writer does it in one or two answers of 352). The first part is written again without it; if that fails, the answer says where the number comes from."""
     first, rest = parts(text)
-    bare = lambda n: n.replace(",", "").rstrip("0").rstrip(".") if "." in n else n.replace(",", "").lstrip("0") or "0"  # noqa: E731
-    numbers = lambda t: NUMBER.findall(re.sub(r"\[\d+\]", " ", re.sub(r"(?<=\d)[ \u00a0\u2009\u202f](?=\d{3}\b)", "", t)))  # noqa: E731
-    have = {bare(n) for n in numbers(known) + NUMBER.findall(known)}
-    new = lambda t: [n for n in dict.fromkeys(numbers(t)) if len(bare(n)) > 1 and bare(n) not in have]  # noqa: E731
+    have = figures(known)
+    new = lambda t: [n for n in unread(re.sub(r"\[\d+\]", " ", t), have) if len(figure(n)) > 1]  # noqa: E731
     made = new(first)
     if not made or DENIAL.search(first):
         return text
@@ -1152,17 +1265,28 @@ def something_else(question, text, sources):
     return text
 
 
-def other_address(text, sources):
+SEVERAL = re.compile(r"\b(?:both|each|every|all|either|or|than|(?:which|who(?:se|['’]s)?)\b.*\b(?:\w{3,}er|more|less))\b", re.I)
+
+
+def other_address(text, sources, question=""):
+    """Sentences and also-lines from a document of another street address than the one that leads go, unless the question is about several (both, faster, compare) or
+    names that address or document by a word that the leading title lacks ("the Elm Road apartment", "the shop lease")."""
     first, rest = parts(text)
+    if COMPARE.search(question) or SEVERAL.search(question):
+        return text
     title = lambda n: sources.store.db.execute("SELECT title FROM docs WHERE id = ?", (sources.pages[n - 1][0],)).fetchone()[0] if 1 <= n <= len(sources.pages) else ""
     lead = next((int(n) for n in re.findall(r"\[(\d+)\]", first)), 0)
     home = {re.sub(r"\W+", " ", a).lower().strip() for a in ADDRESS.findall(title(lead))} if lead else set()
     if not home:
         return text
+    names = lambda t: {stem(w) for w in words(ADDRESS.sub(lambda m: m[0].rstrip(".").rpartition(" ")[0], t)) if len(w) > 2 and w not in STOP}
+    asked = {stem(w) for w in words(question)} - names(title(lead))
+    def other(cited):
+        there = {re.sub(r"\W+", " ", a).lower().strip() for n in cited for a in ADDRESS.findall(title(n))}
+        return bool(there) and not there & home and not any(asked & names(title(n)) for n in cited)
     def elsewhere(s):
         cited = [int(n) for n in re.findall(r"\[(\d+)\]", s)]
-        there = {re.sub(r"\W+", " ", a).lower().strip() for n in cited for a in ADDRESS.findall(title(n))}
-        return bool(cited) and lead not in cited and bool(there) and not there & home
+        return lead not in cited and other(cited)
     said = first
     for s in re.split(r"(?<=[.!?\]])\s+(?=[A-Z\"“])", first.strip()):
         if elsewhere(s):
@@ -1172,9 +1296,7 @@ def other_address(text, sources):
         return text if first == said else first.rstrip()
     lines = rest.split("\n")
     def away(line):
-        cited = [int(n) for n in re.findall(r"\[(\d+)\]", line)] if line.lstrip().startswith(("-", "*", "•")) else []
-        there = {re.sub(r"\W+", " ", a).lower().strip() for n in cited for a in ADDRESS.findall(title(n))}
-        return bool(there) and not there & home
+        return line.lstrip().startswith(("-", "*", "•")) and other([int(n) for n in re.findall(r"\[(\d+)\]", line)])
     kept, moved = [l for l in lines if not away(l)], [l for l in lines if away(l)]
     while kept and not kept[-1].strip():
         kept.pop()
@@ -1475,8 +1597,14 @@ def runs_on(text, sources):
 
 
 def elsewhere(text, sources, question):
+    """A sentence whose words stand on another shown page of its document cites that page, in place of its own or beside it. More than half of the words that lead there have to stand together,
+    in one sentence, list item or row of that page: a page of definitions has them one by one."""
     asked = {stem(w) for w in words(question)}
     held = {}
+
+    def together(n, found):
+        rows = re.split(r"(?<=[.!?])\s+|\n\s*\n|\n(?=\s*[|•*-])", page_text(sources, *sources.pages[n - 1]))
+        return any(len(found & {stem(w) for w in words(r)}) >= min(3, len(found) // 2 + 1) for r in rows)
 
     def page(n):
         if n not in held:
@@ -1498,9 +1626,9 @@ def elsewhere(text, sources, question):
                 out.append(s + gap)
                 continue
             only = {m: {w for w in missing & page(m) if not any(w in page(k) for k in others if k != m)} for m in others}
-            best = [m for m in others if len(only[m]) >= 2]
+            best = [m for m in others if len(only[m]) >= 2 and together(m, only[m])]
             cover = {m: missing & page(m) for m in others}
-            widest = [m for m in others if len(cover[m]) >= 3 and all(cover[k] < cover[m] for k in others if k != m)]
+            widest = [m for m in others if len(cover[m]) >= 3 and together(m, cover[m]) and all(cover[k] < cover[m] for k in others if k != m)]
             if len(best) == 1 and not any(only[m] for m in others if m != best[0]) or widest:
                 m = (widest or best)[0]
                 if len(said & have) <= 0.25 * len(said) and len(cited) == 1:
@@ -1538,11 +1666,11 @@ def located(text, sources, question):
 def denied(text):
     """Nothing in the direct answer is stated from a source: then the window calls its pages the closest ones, which don't answer. A denial of one thing
     that goes on to a cited finding is an answer (ux-6: "do not state the date F-2291 was paid. A payment of the same amount is on 14 Mar [1]" stood over "Closest pages (they don't
-    answer this)"; bookkeeper, tenant, historian)."""
+    answer this)"; bookkeeper, tenant, historian). So is "There is no cancellation fee [1]", unless what is missing is a mention in the documents."""
     first, _ = parts(text)
     if not DENIAL.search(first):
         return False
-    return not any(re.search(r"\[\d+\]", s) and (not DENIAL.search(s) or BUT.search(s)) for s, _ in sentences(first))
+    return not any(re.search(r"\[\d+\]", s) and (not DENIAL.search(s) or BUT.search(s) or NONE_FOUND.match(s)) for s, _ in sentences(first))
 
 
 def closest(text, sources, quotes, most=3, question=""):
@@ -1876,7 +2004,7 @@ def unyeared(question, text):
     def about(part):
         return not stems or any(w[:len(s)] == s for w in re.findall(r"[^\W_]{4,}", part.casefold()) for s in stems)
     near = [p for p in re.split(r"\n\s*\n", text) if about(p)]
-    return [y for y in dict.fromkeys(YEAR.findall(question)) if not any(re.search(rf"\b{y}\b", p) for p in near)]
+    return [y for y in dict.fromkeys(years_in(question)) if not any(names_year(y, p) for p in near)]
 
 
 LABEL = re.compile(r"\b(?:labell?ed|marked|captioned|on (?:the|a|its) (?:map|plan|plat|drawing|diagram|chart|picture|photo\w*|figure|sketch))\b", re.I)
@@ -2026,7 +2154,7 @@ def left_out(store, embedder, queries, read_only, hits, most=2):
     if not read_only or not store.db.execute("SELECT EXISTS(SELECT 1 FROM docs WHERE read = 0 AND status = 'done')").fetchone()[0]:
         return []
     best = max((h["score"] for h in hits), default=float("-inf"))
-    unread = {i for (i,) in store.db.execute("SELECT id FROM docs WHERE read = 0")}
+    unread = {i for (i,) in store.db.execute("SELECT id FROM docs WHERE read = 0 AND status = 'done'")}
     words = lambda s: {w.rstrip("s") for w in re.findall(r"[a-z]{5,}", s.lower())}
     # Also when the question names the document by a word of its title that no searched document has in its own (ux-3 again, 02:13: the field
     # trial's passage scored as high as the replication's, so the score alone missed it, and the answer called the field trial the replication).
@@ -2104,8 +2232,9 @@ def written(store, embedder, chat, question, history=(), read_only=True, trace=F
         quotes = []
     else:
         yield {"evidence": quotes}
-        quotes, old = apart(quotes, sources, question)
-        earlier = by_year(quotes, sources, question) if YEARS else []
+        when = in_time(question, history)
+        quotes, old = apart(quotes, sources, when)
+        earlier = by_year(quotes, sources, when) if YEARS and "by_year" not in SKIP else []
         quotes = [q for q in quotes if q not in earlier]
         if COMPARE.search(question):  # the bigger room only for comparisons: on all questions it lost on common types (g42, g44 against g40)
             most = int(room_for(chat, [SYSTEM, pack.rules or "", listing, *(x[:1500] for turn in list(history)[-3:] for x in turn)], [t for _, t, _ in quotes]) * fit)
@@ -2186,8 +2315,8 @@ def written(store, embedder, chat, question, history=(), read_only=True, trace=F
         yield {"raw": text}
     shown, steps = [], []  # steps: (the step, the text after it) for each step after the writer that changed the text, saved by a traced run
     yield {"checking": True}
-    text = step(steps, "own_line", text, own_line(text))
-    text = step(steps, "raw_cites", text, raw_cites(text, sources))
+    text = step(steps, "own_line", text, own_line=own_line)
+    text = step(steps, "raw_cites", text, raw_cites=lambda t: raw_cites(t, sources))
     if not docs:
         def look(close):
             out = []
@@ -2198,81 +2327,94 @@ def written(store, embedder, chat, question, history=(), read_only=True, trace=F
                 if len(out) >= LOOK:
                     break
             return out
-        again = restated(chat, dated, text, sources, quotes, look if crop else None, shown)
-        text = step(steps, "restated", text, again if not drawn else from_picture(again, text, {n for n, t, kind in quotes if kind == "picture" and of_kind(question, t)}))
+
+        def retried(t):
+            again = restated(chat, dated, t, sources, quotes, look if crop else None, shown)
+            return again if not drawn else from_picture(again, t, {n for n, d, kind in quotes if kind == "picture" and of_kind(question, d)})
+        text = step(steps, "restated", text, restated=retried)
         if steps and steps[-1][0] == "restated":
-            text = step(steps, "worded", text, worded(question, text, quotes))
+            text = step(steps, "worded", text, worded=lambda t: worded(question, t, quotes))
     seen_in = [s for s, _ in sentences(cites.plain(text)) if any(f"[{n}]" in s for n in shown)]  # what it read in a picture stands in no text
-    text = step(steps, "grounded", text, cites.mend(grounded(cites.plain(text), " ".join([listing, given, question, *seen_in, *(x for turn in history for x in turn)])), cites.shown_in(given)))
+    talked = [x for turn in history for x in turn]
+    text = step(steps, "grounded", text, grounded=lambda t: grounded(cites.plain(t), " ".join([listing, given, question, *seen_in, *talked])),
+                mend=lambda t: cites.mend(t, cites.shown_in(given)))
     if not docs:
-        text = step(steps, "computed", text, computed(chat, question, text, " ".join([listing, given, dated, *seen_in, *(x for turn in history for x in turn)])))
+        text = step(steps, "computed", text, computed=lambda t: computed(chat, question, t, " ".join([listing, given, dated, *seen_in, *talked])))
     if SAME and not docs:
-        text = step(steps, "same_thing", text, same_thing(chat, question, text, sources, quotes, before=history[-1][0] if history else ""))
-        text = step(steps, "other_address", text, other_address(text, sources))
+        text = step(steps, "same_thing", text, same_thing=lambda t: same_thing(chat, question, t, sources, quotes, before=history[-1][0] if history else ""))
+        text = step(steps, "other_address", text, other_address=lambda t: other_address(t, sources, question))
     if VERDICTS:
-        text = step(steps, "side_by_side", text, side_by_side(chat, question, text, sources))
-    text = step(steps, "both_sides", text, both_sides(chat, question, text, sources))
-    text = step(steps, "plain", text, cites.plain(text))
-    text = step(steps, "repeated", text, repeated(text, question))
+        text = step(steps, "side_by_side", text, side_by_side=lambda t: side_by_side(chat, question, t, sources))
+    text = step(steps, "both_sides", text, both_sides=lambda t: both_sides(chat, question, t, sources))
+    text = step(steps, "plain", text, plain=cites.plain)
+    text = step(steps, "repeated", text, repeated=lambda t: repeated(t, question))
     if not docs:
-        text = step(steps, "intro_line", text, intro_line(text, lambda n: sources.pages[n - 1][0] if 1 <= n <= len(sources.pages) else None))
-    text = step(steps, "same_page", text, same_page(text))
-    text = step(steps, "empty_also", text, re.sub(r"\n+\W*also in (?:your|the) documents\W*(?:none\b\.?|[—–-])?\s*$", "", text, flags=re.I))  # each of its lines was left out, or the model wrote "none"
-    text = step(steps, "unmarked", text, unmarked(text))
+        text = step(steps, "intro_line", text, intro_line=lambda t: intro_line(t, lambda n: sources.pages[n - 1][0] if 1 <= n <= len(sources.pages) else None))
+    text = step(steps, "same_page", text, same_page=same_page)
+    text = step(steps, "empty_also", text, empty_also=lambda t: re.sub(r"\n+\W*also in (?:your|the) documents\W*(?:none\b\.?|[—–-])?\s*$", "", t, flags=re.I))  # each of its lines was left out, or the model wrote "none"
+    text = step(steps, "unmarked", text, unmarked=unmarked)
     if not docs:
-        text = step(steps, "corrected", text, corrected(pictured(text, quotes)))
+        text = step(steps, "corrected", text, pictured=lambda t: pictured(t, quotes), corrected=corrected)
     first, _ = parts(text)
     pics = {n for n, t, kind in quotes if kind == "picture" and of_kind(question, t)}
     if not docs:
-        text = step(steps, "clock_time", text, clock_time(question, text, quotes, sources))
+        text = step(steps, "clock_time", text, clock_time=lambda t: clock_time(question, t, quotes, sources))
         first, _ = parts(text)
     if drawn and not docs:
-        text = step(steps, "labels", text, prose_label(question, street_label(question, unread_label(also_label(question, text, sources, pics), pics, question)), quotes))
+        text = step(steps, "labels", text, also_label=lambda t: also_label(question, t, sources, pics), unread_label=lambda t: unread_label(t, pics, question),
+                    street_label=lambda t: street_label(question, t), prose_label=lambda t: prose_label(question, t, quotes))
         first, _ = parts(text)
     if drawn and pics and "he app found no label" not in first and not DENIAL.search(first) and not {int(n) for n in re.findall(r"\[(\d+)\]", first)} & pics:  # ux-3 historian: the label came from prose
-        text = step(steps, "prose_label_lead", text, "The descriptions of the pictures in your documents don't show this; the text says: " + text)
+        text = step(steps, "prose_label_lead", text, prose_label_lead=lambda t: "The descriptions of the pictures in your documents don't show this; the text says: " + t)
         first, _ = parts(text)
+
+    def document(n):
+        return sources.name(n) + " " + " ".join(t for (t,) in store.db.execute("SELECT text FROM pages WHERE doc = ?", (sources.pages[n - 1][0],)))
+    if years and not DENIAL.search(first) and not any(y in first for y in years):
+        given_for = " ".join(document(n) for n in {int(n) for n in re.findall(r"\[(\d+)\]", first)} if 1 <= n <= len(sources.pages))
+        years = [y for y in years if not names_year(y, given_for)]
     if years and not DENIAL.search(first) and not any(y in first for y in years):  # the writer took "for the rest of the term" as covering it (ux-3 tenant)
-        text = step(steps, "unyeared", text, f"Your documents don't settle this for {' or '.join(years)}: none of them names that year. " + text)
+        text = step(steps, "unyeared", text, unyeared=lambda t: f"Your documents don't settle this for {' or '.join(years)}: none of them names that year. " + t)
     if not docs:
-        text = step(steps, "no_amount", text, no_amount(chat, question, told_apart(text, sources), sources))
+        text = step(steps, "no_amount", text, told_apart=lambda t: told_apart(t, sources), no_amount=lambda t: no_amount(chat, question, t, sources))
         if LOCATE:
-            text = step(steps, "located", text, located(text, sources, question))
-        text = step(steps, "matched", text, matched(own_page(paged(text, sources), sources), sources, payments, question))
-        text = step(steps, "elsewhere", text, elsewhere(text, sources, question))
-        text = step(steps, "runs_on", text, runs_on(text, sources))
-        text = step(steps, "next_page", text, next_page(text, sources, question))
-        text = step(steps, "uncited", text, uncited(text, sources))
-        text = step(steps, "duty", text, duty(text, sources))
-        text = step(steps, "ended", text, ended(text, sources))
-        text = step(steps, "misdated", text, misdated(text, sources))
-        text = step(steps, "two_values", text, two_values(question, text, sources))
-        text = step(steps, "shown_first", text, shown_first(text, sources))
+            text = step(steps, "located", text, located=lambda t: located(t, sources, question))
+        text = step(steps, "matched", text, paged=lambda t: paged(t, sources), own_page=lambda t: own_page(t, sources), matched=lambda t: matched(t, sources, payments, question))
+        text = step(steps, "elsewhere", text, elsewhere=lambda t: elsewhere(t, sources, question))
+        text = step(steps, "runs_on", text, runs_on=lambda t: runs_on(t, sources))
+        text = step(steps, "next_page", text, next_page=lambda t: next_page(t, sources, question))
+        text = step(steps, "uncited", text, uncited=lambda t: uncited(t, sources))
+        text = step(steps, "duty", text, duty=lambda t: duty(t, sources))
+        text = step(steps, "ended", text, ended=lambda t: ended(t, sources))
+        text = step(steps, "misdated", text, misdated=lambda t: misdated(t, sources))
+        text = step(steps, "two_values", text, two_values=lambda t: two_values(question, t, sources))
+        text = step(steps, "shown_first", text, shown_first=lambda t: shown_first(t, sources))
         if comp_topic:
-            text = step(steps, "own_account", text, own_account(chat, question, text, sources, quotes, earliest_doc(store, embedder, comp_topic, read_only)[0]))
-        text = step(steps, "stand_in", text, pack_sizes(stand_in(text, question, left, sources), quotes))
-        text = step(steps, "scoped", text, scoped(question, text, quotes))
-        text = step(steps, "look_alike", text, look_alike(question, text, quotes))
+            text = step(steps, "own_account", text, own_account=lambda t: own_account(chat, question, t, sources, quotes, earliest_doc(store, embedder, comp_topic, read_only)[0]))
+        text = step(steps, "stand_in", text, stand_in=lambda t: stand_in(t, question, left, sources), pack_sizes=lambda t: pack_sizes(t, quotes))
+        text = step(steps, "scoped", text, scoped=lambda t: scoped(question, t, quotes))
+        text = step(steps, "look_alike", text, look_alike=lambda t: look_alike(question, t, quotes))
         if HEED:
-            text = step(steps, "heeded", text, cites.plain(heeded(text, cites.shown_in(given))))
+            text = step(steps, "heeded", text, heeded=lambda t: cites.plain(heeded(t, cites.shown_in(given))))
         if CHECK:
             before = text
-            text = step(steps, "checked", text, cites.plain(checked(chat, question, text, cites.shown_in(given))))
+            text = step(steps, "checked", text, checked=lambda t: cites.plain(checked(chat, question, t, cites.shown_in(given))))
             if trace and text != before:
-                yield {"unchecked": done(before, sources)["text"]}  # with the markers as the user would have seen them
+                yield {"unchecked": done(before, sources, SKIP)["text"]}  # with the markers as the user would have seen them
     if not docs:
-        text = step(steps, "someone_else", text, someone_else(question, text, [t for _, t, _ in quotes]))
-    if not docs:
-        text = step(steps, "something_else", text, something_else(question, text, sources))
-        text = step(steps, "not_for", text, not_for(question, text, sources, quotes))
+        text = step(steps, "someone_else", text, someone_else=lambda t: someone_else(question, t, [q for _, q, _ in quotes]))
+        text = step(steps, "something_else", text, something_else=lambda t: something_else(question, t, sources))
+        text = step(steps, "not_for", text, not_for=lambda t: not_for(question, t, sources, quotes, document))
     near, how = closest(text, sources, quotes, question=question) if not docs else ([], "")
-    finished = done(text, sources) | {"denied": denied(text)} | ({"steps": steps} if trace else {})
-    if not docs:
+    finished = done(text, sources, SKIP) | {"denied": denied(text)} | ({"steps": steps} if trace else {})
+    if not docs and "also_dated" not in SKIP:
         finished["text"] = also_dated(finished["text"], finished["citations"], lambda doc: store.db.execute("SELECT coalesce(dated, '') FROM docs WHERE id = ?", (doc,)).fetchone()[0])
+    if not docs and "note_marks" not in SKIP:
+        finished["text"] = note_marks(finished["text"])
     if read_only and finished["denied"]:  # ux-7 student: "your documents don't say this", and nothing told that one document had not been searched
         used, out = store.db.execute("SELECT coalesce(sum(read = 1), 0), coalesce(sum(read = 0), 0) FROM docs WHERE status = 'done'").fetchone()
         bare = re.fullmatch(r"\W*(?:your|the) documents (?:do not|don't) say this\W*", finished["text"], re.I)
-        if out and bare:  # ux-8 student: the line below the answer was not enough, "your documents don't say this" is too flat when one was not searched
+        if out and bare and "not_searched" not in SKIP:  # ux-8 student: the line below the answer was not enough, "your documents don't say this" is too flat when one was not searched
             finished["text"] = f"I could not find {sought(question)} in the {f'{used} documents' if used != 1 else 'one document'} that {'were' if used != 1 else 'was'} searched. The pages that came closest were read. " + (
                 f"{out} more {'is' if out == 1 else 'are'} left out of answers and {'was' if out == 1 else 'were'} not searched.")
         else:

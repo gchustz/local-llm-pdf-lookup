@@ -2,6 +2,7 @@
 
 Plugs into the core Pack interface without special cases in the core. Works across text, two-column and scanned (OCR / Markdown) layouts.
 """
+import dataclasses
 import difflib
 import json
 import re
@@ -139,6 +140,15 @@ _STAT_SUBHEAD_RE = re.compile(
     r"^(?:traits?|features?|actions?|bonus actions?|reactions?|legendary actions?(?: options?)?|"
     r"lair actions?|regional effects?|spellcasting|innate spellcasting|mythic actions?|"
     r"special abilities|rights of the household)\b",
+    re.I,
+)
+
+_STAT_LINE_RE = re.compile(  # a line of a stat block or a spell that is short and bold enough to look like a heading
+    r"^(?:(?:armou?r class|ac|hit points|hp|speed|challenge(?: rating)?|cr|proficiency bonus|initiative)\s*[:=]?\s*[+-]?\d|"
+    r"(?:saving throws|skills)\b.*[+-]\d|senses\s*[:=]?\s*(?:darkvision|blindsight|truesight|tremorsense|passive)|"
+    r"languages\s*[:=]?\s*(?:common|understands|telepathy|any|all|[-–—])|(?:damage|condition) (?:immunities|resistances|vulnerabilities)\s*[:=]?\s*\w|"
+    r"(?:casting time|range|components?|duration)\s*[:=]|"
+    r"str\W+(?:\d+\W+(?:[+-]?\d+\W+)?)?dex\b)",
     re.I,
 )
 
@@ -452,6 +462,17 @@ def _is_statblock_text(text):
     return extra >= 2
 
 
+def _plain_stat_lines(blocks):
+    """The same blocks, with the stat lines among the headings as text, so that they don't end the block of their creature or spell."""
+    return [dataclasses.replace(b, kind="text") if b.kind == "heading" and _STAT_LINE_RE.match(" ".join((b.text or "").split())) else b for b in blocks]
+
+
+def _before_actions(blocks, i):
+    """Is this paragraph, as "Patient. It can stay still for days", followed by the Actions of the same creature?"""
+    after = next((b for b in blocks[i:] if b.kind not in ("text", "item")), None)
+    return after is not None and after.kind == "heading" and bool(_STAT_SUBHEAD_RE.match(" ".join((after.text or "").split())))
+
+
 def _collect_statblock_tail(blocks, start_idx, base_level, budget=2400):
     """Collect trailing stat/action/trait/legendary/lair blocks belonging to the same creature."""
     out = []
@@ -462,7 +483,8 @@ def _collect_statblock_tail(blocks, start_idx, base_level, budget=2400):
         if b.kind == "table":
             # Stop at a new unrelated table, unless it's a tiny ability score table
             hdr = " ".join(b.rows[0]).casefold() if b.rows else ""
-            if not ({"str", "dex", "con"}.issubset(set(re.findall(r"[a-z]+", hdr)))):
+            scores = out and all(re.fullmatch(r"[\d\s()+–−-]*", c or "") for r in b.rows for c in r)
+            if not scores and not ({"str", "dex", "con"}.issubset(set(re.findall(r"[a-z]+", hdr)))):
                 break
             t = _table_text(b.rows)
             out.append((i, b, t))
@@ -491,7 +513,7 @@ def _collect_statblock_tail(blocks, start_idx, base_level, budget=2400):
         )
         if not is_stat_para:
             # Allow one short flavour/tactics line only if inside a stat subheading (like Actions)
-            if out and out[-1][1].kind == "heading" and len(t) < 600:
+            if out and (out[-1][1].kind == "heading" or _before_actions(blocks, i)) and len(t) < 600:
                 pass
             else:
                 break
@@ -1414,6 +1436,7 @@ class Pack(BasePack):
         """Extract TTRPG entities from one page's layout blocks: [(kind, name, data, text, box)]."""
         if not blocks:
             return []
+        blocks = _plain_stat_lines(blocks)
         found = []
         table_ents, consumed = _parse_tables(blocks)
         found.extend(table_ents)
@@ -1478,7 +1501,7 @@ class Pack(BasePack):
 
     def _cached_entities(self, store):
         """Pre-parsed and pre-tokenized entities for fast lookup (< 5 ms per query), invalidated on any change."""
-        sig = store.db.execute("SELECT COUNT(*), COALESCE(MAX(id), 0) FROM entities").fetchone()
+        sig = store.db.execute("SELECT COUNT(*), COALESCE(MAX(id), 0), (SELECT n FROM removals) FROM entities").fetchone()
         key = (store.path, sig)
         cache = getattr(self, "_ent_cache", None)
         if cache is not None and cache[0] == key:

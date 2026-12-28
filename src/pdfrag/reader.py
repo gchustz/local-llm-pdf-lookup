@@ -16,6 +16,9 @@ PAGE_SECONDS = 90
 ALIGN_SECONDS = 600
 MEMORY = 3 * 2**30
 MAX_SIDE = 2600  # pixels of a page rendered for OCR
+LAYER = "so far with the text that came with the file"
+DOUBT = re.compile(r"\^|(?<!\S)[~|\\](?!\S)|[a-z]\d[a-z]|\d[OolI]\d|\b(?!(?:https?|html)\b)[b-df-hj-np-tv-xz]{4,}\b|\b(?![dkmpnc][A-Z]\b)[a-z][A-Z]\b"
+                   r"|\b(?:t[lb]i?[ea]t?|tliis|w[bl]i\w+|wit[bl]i?|\w+[cs]li|flr\w+|\w+ii\w+)\b")
 
 
 _ending = []  # filled when the program ends: Python waits for its helper processes then, and a new one would make it wait forever
@@ -32,6 +35,14 @@ class ReaderError(Exception):
 
 class Locked(ReaderError):
     """The file needs a password."""
+
+
+class Changed(ReaderError):
+    """Another file stands where the document's own was."""
+
+    def __init__(self, path):
+        super().__init__(f"the file was changed since it was read: {path}")
+        self.path = path
 
 
 KEYS = {}
@@ -237,7 +248,7 @@ def _serve(pipe, path, passwords):
 
 def language_like(text):
     """Does a text layer read like language? Fonts without a proper character map give symbols or shifted letters."""
-    body = re.sub(r"\s", "", text)
+    body = re.sub(r"[.…·_–—-]{3,}|…", "", re.sub(r"\s", "", text))
     if len(body) < 20:
         return False
     bad = sum(c == "�" or "" <= c <= "" or ord(c) < 32 for c in body)
@@ -305,7 +316,7 @@ class _Worker:
         from . import layout
         page = self.pdf[i]
         raw = layout.Page(page)
-        extra = self.notes(i, raw.frame)
+        extra, raw.remarks = self.notes(i, raw.frame), []
         text = " ".join(s.text for ss in raw.by_dir.values() for s in ss)
         area = raw.w * raw.h
         # Only treat a page that already has a clean digital text layer as a partial-OCR scan when an image covers >82% of the page (a full-page scan, not a cover illustration or diagram).
@@ -322,9 +333,31 @@ class _Worker:
                 raw, status = seen, "ocr" if est >= 20 else "image-only"
                 if status == "image-only":
                     raw.figs = raw.figs or [(0, 0, raw.w, raw.h)]
+        if status == "text" and scanned and self.unseen_text(page):
+            status, note = "ocr", LAYER
+        elif status == "text" and not scanned and raw.letters < 300 and (seen := self.pasted_scan(i, raw, 0.35 * area)):
+            raw.figs, raw.scan_boxes, status = seen.figs, seen.scan_boxes, "ocr"
         if extra:
-            raw.by_dir.setdefault(0, []).extend(extra)
+            raw.by_dir.setdefault(0, []).extend(x for x in extra if isinstance(x, layout.Seg))
+            raw.remarks = [x for x in extra if not isinstance(x, layout.Seg)]
         return raw, status, note
+
+    def pasted_scan(self, i, raw, least):
+        """What read_scan gives for a page with little text of its own and a picture full of lines of text, such as a letter behind the title "Exhibit A"; else None."""
+        from . import layout
+        size = lambda b: (b[2] - b[0]) * (b[3] - b[1])
+        picture = max(raw.images, key=size, default=(0, 0, 0, 0))
+        if size(picture) < least:
+            return None
+        seen = self.read_scan(i, raw)
+        inside = [b for b in seen.scan_boxes if layout.overlap(b, picture) > 0.8]
+        return seen if len(inside) >= 20 and sum((b[2] - b[0]) / max(4.0, (b[3] - b[1]) * 0.52) for b in inside) > 1000 else None
+
+    def unseen_text(self, page):
+        """Is most of the page's text invisible? A scanner or an archive has put it over the picture of the page."""
+        import pypdfium2.raw as C
+        modes = [C.FPDFTextObj_GetTextRenderMode(o) for o in page.get_objects(filter=[C.FPDF_PAGEOBJ_TEXT], max_depth=5)]
+        return 2 * sum(m == C.FPDF_TEXTRENDERMODE_INVISIBLE for m in modes) > len(modes)
 
     def read_scan(self, i, raw):
         """Pure-geometry scan analysis (no CPU OCR): locates figures and physical text-line boxes for GPU OCR without mutating raw."""
@@ -341,7 +374,7 @@ class _Worker:
         return seen
 
     def notes(self, i, frame):
-        """Text that isn't in the page itself: filled form fields and comments."""
+        """Text that isn't in the page itself: filled form fields and what is written on the page, as runs of text; comments as (box, text)."""
         import ctypes
 
         import pypdfium2.raw as C
@@ -369,11 +402,14 @@ class _Worker:
                         text = "[x]" if C.FPDFAnnot_IsChecked(env, annot) else "[ ]"
                     elif what in (C.FPDF_FORMFIELD_TEXTFIELD, C.FPDF_FORMFIELD_COMBOBOX, C.FPDF_FORMFIELD_LISTBOX):
                         text = string(C.FPDFAnnot_GetFormFieldValue, env, annot)
-                elif kind in (C.FPDF_ANNOT_TEXT, C.FPDF_ANNOT_FREETEXT, C.FPDF_ANNOT_HIGHLIGHT, C.FPDF_ANNOT_STAMP):
+                elif kind not in (C.FPDF_ANNOT_LINK, C.FPDF_ANNOT_POPUP, C.FPDF_ANNOT_WIDGET):
                     text = string(C.FPDFAnnot_GetStringValue, annot, b"Contents")
                 rect = C.FS_RECTF()
                 if text and C.FPDFAnnot_GetRect(annot, rect):
                     x0, y0, x1, y1 = frame.box(rect.left, rect.bottom, rect.right, rect.top)
+                    if kind not in (C.FPDF_ANNOT_WIDGET, C.FPDF_ANNOT_FREETEXT):
+                        out.append(((x0, y0, x1, y1), " ".join(text.split())))
+                        continue
                     size = min(10.0, max(6.0, 0.7 * (y1 - y0)))
                     for n, line in enumerate(re.split(r"[\r\n]+", text)):
                         base = min(y1 - 0.25 * size, y0 + size * 1.1) + n * 1.2 * size
@@ -385,8 +421,9 @@ class _Worker:
     def runs(self, i):
         from . import layout
         raw = layout.Page(self.pdf[i])
-        raw.by_dir.setdefault(0, []).extend(self.notes(i, raw.frame))
-        return raw.runs()
+        extra = self.notes(i, raw.frame)
+        raw.by_dir.setdefault(0, []).extend(x for x in extra if isinstance(x, layout.Seg))
+        return raw.runs() + [x for x in extra if not isinstance(x, layout.Seg)]
 
     def scan(self, i, parts=1, gaps=(), tilt=0.0):
         whole = parts == 1 and not gaps

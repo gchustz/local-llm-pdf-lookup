@@ -103,13 +103,25 @@ def letter(u, half=0):
     return "-" if u in (2, 0xFFFE, 0xAD) else "\ufffd" if u in (0, 0xFFFF) else chr(u)
 
 
+RAISED = str.maketrans("0123456789-+\u2212", "\u2070\u00b9\u00b2\u00b3\u2074\u2075\u2076\u2077\u2078\u2079\u207b\u207a\u207b")
+PLAIN = {RAISED[ord(c)]: c for c in "0123456789-+"}
+
+
+def after_number(text, ch):
+    """How a small raised character goes on after a number, so that it doesn't become one of its digits: 3 \u00d7 10^6 where it can only be a power, 10\u2076 as printed after
+    a ten that stands alone, which may be a power or have a note, and otherwise apart, as 410 \u00b9."""
+    if re.search(r"[\u00d7x\u00b7\u22c5*]\s?10$", text) or ch in "-+\u2212" and re.search(r"(?<![\d.,])10$", text):
+        return "^" + ch.replace("\u2212", "-")
+    return ("" if re.search(r"(?<![\d.,])10$", text) else " ") + ch.translate(RAISED)
+
+
 def segments(page, frame):
     """Text runs by direction: {quarter: [Seg]}. A run ends at a wide gap, so table cells stay apart."""
     tp = page.get_textpage()
     out, cur, space, cache, where, last = {}, None, "", {}, None, 0
     ox, oy, rect, m = ctypes.c_double(), ctypes.c_double(), C.FS_RECTF(), C.FS_MATRIX()
     name, flags = ctypes.create_string_buffer(100), ctypes.c_int()
-    half = 0
+    half, up, marked = 0, "", False
     for i in range(tp.count_chars()):
         u = C.FPDFText_GetUnicode(tp, i)
         if 0xD800 <= u < 0xDC00:
@@ -139,19 +151,33 @@ def segments(page, frame):
         base = frame.turn(q, (px, py, px, py))[1]
         if cur is not None and where == q:
             gap, tall = x0 - cur.x1, max(size, cur.size)
-            near = abs(base - cur.base) < 0.45 * tall and min(y1, cur.y1) > max(y0, cur.y0)
+            small = size <= 0.88 * cur.size and cur.base - base >= 0.15 * cur.size
+            high = small and cur.base - base < 0.7 * cur.size and not space and gap < 0.2 * tall and (cur.text[-1:].isdecimal() or up) and (ch.isdecimal() or ch in "-+\u2212,")
+            near = (abs(base - cur.base) < 0.45 * tall or high) and min(y1, cur.y1) > max(y0, cur.y0)
             # "fi" or "ffl" as one glyph: its letters all stand at the place of the first one
             if near and (-0.6 * tall < gap or not space and abs(x0 - last) < 0.05 * tall) and gap < (1.2 if space == "real" else 0.95) * tall:
-                if space:
-                    cur.cuts.append((cur.x1, x0, len(cur.text) + 1))
-                cur.text += (" " if space else "") + ch
+                if (small or ch in PLAIN) and not up and not marked and space != "real" and cur.text[-1:].isdecimal() and (ch.isdecimal() or ch in "-+\u2212" or ch in PLAIN):
+                    up = after_number(cur.text, PLAIN.get(ch, ch))
+                    cur.text += up
+                elif up and (small or ch in PLAIN) and not space:
+                    ch = PLAIN.get(ch, ch)
+                    cur.text += ch if up[0] == "^" else ch.translate(RAISED)
+                else:
+                    if size > cur.size * 1.1 and cur.base < base - 0.15 * size and cur.text.isdecimal() and ch.isdecimal() and not space:
+                        cur.text = cur.text.translate(RAISED) + " "
+                    if space:
+                        cur.cuts.append((cur.x1, x0, len(cur.text) + 1))
+                    cur.text += " " if space or up and ch.isalnum() else ""
+                    cur.text += ch
+                    up = ""
+                marked = small
                 cur.x1, cur.y0, cur.y1 = max(cur.x1, x1), min(cur.y0, y0), max(cur.y1, y1)
                 if size > cur.size * 1.1:  # began with a small raised character
                     cur.size, cur.base = size, base
                 cur.bold += bold
                 space, last = "", x0
                 continue
-        last = x0
+        last, up, marked = x0, "", False
         cur, where, space = Seg(x0, y0, x1, y1, base, size, ch, int(bold)), q, ""
         out.setdefault(q, []).append(cur)
     for q, ss in out.items():
@@ -2563,7 +2589,25 @@ def unglued(segs):
     return [s for l in ls for s in l]
 
 
-def grids(segs, across, down):
+def band_over(segs, fills, xs, y0, size):
+    """The names of the columns in a tinted band on top of a drawn table: (its top, a text for each column, its segments), or None."""
+    for fx0, fy0, fx1, fy1 in fills:
+        if abs(fx0 - xs[0]) > 6 or abs(fx1 - xs[-1]) > 6 or not -3 < y0 - fy1 < 0.6 * size or not size < fy1 - fy0 < 6 * size:
+            continue
+        inside = [s for s in segs if not s.fig and fx0 - 2 < (s.x0 + s.x1) / 2 < fx1 + 2 and fy0 < (s.y0 + s.y1) / 2 < min(fy1, y0)]
+        pieces = inside
+        for x in xs[1:-1]:
+            pieces = [t for s in pieces for t in (parted(s, x) if s.x0 < x - 2 and s.x1 > x + 2 else [s])]
+        cells = [[] for _ in xs[1:]]
+        for s in pieces:
+            cells[max(range(len(xs) - 1), key=lambda k: min(s.x1, xs[k + 1]) - max(s.x0, xs[k]))].append(s)
+        names = [unwrap([joined(l) for l in lines(c)]) if c else "" for c in cells]
+        if len(names) > 1 and all(names[1:]) and max(map(len, names)) < 90 and not any(VALUE.match(n) and not YEAR.search(n) for n in names):
+            return fy0, names, inside
+    return None
+
+
+def grids(segs, across, down, fills=()):
     """Tables whose cells are drawn with lines in both directions: the lines say what belongs to which cell.
 
     Returns the tables as segments that stand for a finished block, and the segments that are left."""
@@ -2631,6 +2675,13 @@ def grids(segs, across, down):
                     row[k] = rows[-1][k]
             rows.append(row)
             bold.append(sum(s.bold for s in here) > 0.6 * sum(len(s.text) for s in here))
+        band = None if bold and bold[0] and not all(bold) else band_over(segs, fills, xs, y0, statistics.median(s.size for s in inside))
+        if band:
+            y0 = band[0]
+            rows.insert(0, band[1])
+            bold.insert(0, True)
+            bold.append(False)
+            inside = inside + band[2]
         keep = [k for k in range(len(xs) - 1) if any(r[k] for r in rows)]
         rows = [[r[k] for k in keep] for r in rows]
         filled = sum(bool(c) for r in rows for c in r)
@@ -2830,7 +2881,7 @@ def overlap(a, b):
 def arrange(segs, figs, thin, fills, size, back=lambda b: b):
     """Blocks for upright segments (from a text layer or from OCR), figures, thin rules and filled boxes."""
     rules = [(x0, x1, (y0 + y1) / 2) for x0, y0, x1, y1 in thin if x1 - x0 > y1 - y0]
-    tables, segs = grids(segs, rules, [(y0, y1, (x0 + x1) / 2) for x0, y0, x1, y1 in thin if x1 - x0 <= y1 - y0]) if not figs else ([], segs)
+    tables, segs = grids(segs, rules, [(y0, y1, (x0 + x1) / 2) for x0, y0, x1, y1 in thin if x1 - x0 <= y1 - y0], fills) if not figs else ([], segs)
     for x0, y0, x1, y1 in fills:
         if y1 - y0 < 0.5 * size[1] and x1 - x0 < 0.98 * size[0]:
             rules += [(x0, x1, y0), (x0, x1, y1)]

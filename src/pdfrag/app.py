@@ -17,19 +17,20 @@ import sys
 import threading
 import time
 import traceback
+import types
 
 import psutil
 
 from . import answer as qa
-from . import document, fetch, gpu, guard, packs, places, plain, profiles
+from . import document, fetch, gpu, guard, once, packs, places, plain, profiles
 from .editions import outdated
 from .engine import Finder, Ocr, OcrInterrupted, card_memory, free_memory, mac_available, memory_users
-from .enrich import enrich, ocr_pictures, ocr_scans, realign
+from .enrich import enrich, ocr_pictures, ocr_scans, realign, rescan
 from .ingest import ingest
-from .reader import KEYS, Locked, Reader, ReaderError, Readers
+from .reader import KEYS, Changed, Locked, Reader, ReaderError, Readers
 from .evidence import words
 from .search import STOP, follows, listed, meant, rarity, search, stem
-from .store import Store
+from .store import Store, pdfs
 
 CHAT = profiles.default("chat")      # the defaults; the settings may name another model that has a profile
 EMBED = profiles.default("search")
@@ -42,6 +43,8 @@ SWITCH = 0.0001
 SWAP_IDLE = 90  # seconds without a question before a level that swaps (profiles.swapping) runs with the part that reads pictures
 SWAP_WAIT = 300  # seconds that a question waits for the server to be started again without that part
 SWAP_RETRY = 1800  # seconds before the pictures turn is tried again after it could not start
+GONE = "it was moved or deleted before it was read, or its drive is not connected. When it is there again, select it here and press “Refresh from file”."
+SCAN_RETRY = 300  # seconds before the part that reads scans is started again after it failed; twice as long after each further failure, up to a day
 
 
 PORTABLE = "portable.txt"  # beside the program: a portable copy, which keeps everything in the folder "data" next to it
@@ -56,6 +59,9 @@ def portable(exe=None):
 
 
 POINTER = "location.json"  # in the usual data folder, after the library and models were moved elsewhere (for a library kept on another drive)
+
+
+STAYS = (POINTER, once.LOCK, once.ADDRESS, once.ADDRESS + ".new")
 
 
 def base_dir():
@@ -131,10 +137,6 @@ def manifest():
     return json.loads(pathlib.Path(__file__).with_name("models.json").read_text(encoding="utf-8"))
 
 
-def pdfs(folder):
-    return sorted(str(f) for f in pathlib.Path(folder).rglob("*") if f.suffix.lower() == ".pdf" and f.is_file() and not f.name.startswith("._"))
-
-
 def told(result, again=False):
     """What became of a file, in plain words. result: {page status: number of pages}, or None; again: it was in the library and was read once more."""
     if result is None:
@@ -159,7 +161,7 @@ class App:
         self.home = pathlib.Path(home or data_dir())
         self.home.mkdir(parents=True, exist_ok=True)
         self.store = Store(self.home / "library.db")
-        self.again = {}  # path: the title of a document that is read again, so that its row keeps its name meanwhile (ux-2: student)
+        self.again = self.store.again()  # path: the title of a document that is read again, so that its row keeps its name meanwhile (ux-2: student)
         self.pack = packs.load(self.setting("pack", "generic"))
         self.models = pathlib.Path(os.environ.get("PDFRAG_MODELS") or self.home / "models")
         self.server = find_server(self.home)
@@ -168,6 +170,7 @@ class App:
         self.working, self.log = {}, collections.deque(maxlen=200)
         self.adding = None  # the file that is being added; None stops it
         self.disk, self.tries = None, []  # disk: free bytes while it is nearly full; tries: when the language model failed to start
+        self.short = None
         self.jobs, self.stopping = queue.Queue(), threading.Event()
         self.asking = threading.Lock()  # the chat model serves one request at a time; questions go before enrichment
         self.waiting = 0
@@ -195,6 +198,8 @@ class App:
         """What the download step fetches: the models needed, and on a Mac with 16 GB or less also the smallest file of the chat model, since
         the computer's memory is the card's there and with other programs open only that one usually fits. It is not needed to start."""
         more = []
+        if self.setting("answers", "1") == "0":
+            return list(dict.fromkeys([*self.needed(chat), self.model("ocr")]))
         levels = profiles.of("chat", chat or self.model("chat")).get("levels", [])
         smallest = [x["model"] for x in levels if x.get("model")][-1:]
         if sys.platform == "darwin" and self.setting("answers", "1") != "0" and psutil.virtual_memory().total <= 16 * 2**30:
@@ -269,7 +274,30 @@ class App:
         elif not stop:
             if self.setting("answers", "1") != "0" and not self.setting("chat model"):
                 self.set("chat model", self.model("chat"))
-            self.fetching = fetch.Download(self.models, manifest(), self.fetched())
+            later = self.setting("next model")
+            self.fetching = fetch.Download(self.models, manifest(), self.fetched(later or None))
+            if later:
+                threading.Thread(target=self._take_over, args=(self.fetching, later), daemon=True).start()
+
+    def _lacks(self, chat):
+        """Whether files are missing that answers with this language model need."""
+        return not all(self._have_model(m) for m in (chat, profiles.describer(profiles.of("chat", chat)) or chat, self.model("ocr")))
+
+    def _take_over(self, download, later):
+        """The language model that was chosen for later takes over when its files are there."""
+        download.thread.join()
+        if self.fetching is download and self.setting("next model") == later and not self._lacks(later) and not self.stopping.is_set():
+            self.choose("chat model", later)
+
+    def _stop_fetching(self):
+        """What has arrived stays."""
+        if self.fetching:
+            self.fetching.stopping.set()
+            self.fetching.now.set()
+            self.fetching.thread.join(15)
+            if self.fetching.thread.is_alive():
+                raise ValueError("The download is still stopping. Try again in a moment.")
+            self.fetching = None
 
     def missing(self):
         """Model files that are not there yet, with their sizes."""
@@ -279,6 +307,10 @@ class App:
 
     def start(self):
         sys.setswitchinterval(SWITCH)
+        later = self.setting("next model")
+        if later and (not self._lacks(later) or self.missing()):
+            self.set("chat model", later)
+            self.set("next model", "")
         for path in self.unfinished():
             self.jobs.put(path)
         self.worker = threading.Thread(target=self._run, daemon=True)
@@ -301,11 +333,10 @@ class App:
         while not self.stopping.is_set():
             if not self.embedder.alive() and not self._start_search():
                 return
-            if self._disk_full():
+            if self._disk_full() or self._held():
                 continue
-            try:
-                path = self.jobs.get(timeout=1)
-            except queue.Empty:
+            path = self._take()
+            if path is None:
                 try:
                     self._size(False)
                 except OSError as e:
@@ -323,45 +354,81 @@ class App:
             if self._disk_full(path):  # it filled up while nothing was waiting
                 continue
             try:
+                changed = self._changed(path)
                 self.working = {"file": pathlib.Path(path).name, "path": path, "what": "opening", "done": 0, "total": 0}
-                self._size(True)
-                self.adding = path
+                try:
+                    self._size(True)
+                    self.short = None
+                except OSError as e:
+                    self._hold(path, e)
+                    continue
+                if self.adding is None:
+                    raise Cancelled
+                again = path in self.again
                 result = ingest(self.store, self.embedder, path, self._progress, self.pack)
-                self.adding = None
-                if self.store.db.execute("SELECT 1 FROM queue WHERE path = ? AND unread = 1", (path,)).fetchone():
-                    self.set_read([i for (i,) in self.store.db.execute("SELECT id FROM docs WHERE path = ?", (path,))], False)
-                self._seen(path)
+                with self.store.writing() as db:
+                    db.execute("UPDATE docs SET read = 0 WHERE path = :path AND EXISTS (SELECT 1 FROM queue WHERE path = :path AND unread = 1)", {"path": path})
+                self._seen(path, changed=changed)
                 self._unqueue(path)
-                self.note(f"{pathlib.Path(path).name}: " + (told(result, path in self.again) if result is not None else self._same(path)), good="" if result else "same")
+                self.note(f"{pathlib.Path(path).name}: " + (told(result, again) if result is not None else self._same(path)), good="" if result else "same")
                 threading.Thread(target=self._warm, args=(path,), daemon=True).start()  # its pages are the next ones to be looked at
+                self.adding = None
             except Stopping:
                 return
             except Cancelled:
-                self.adding = None
-                self.remove([i for (i,) in self.store.db.execute("SELECT id FROM docs WHERE path = ? AND status = 'working'", (path,))])
-                self._unqueue(path)
-                self._seen(path, removed=1)
-                self.note(f"{pathlib.Path(path).name} was not added.")
+                self._called_off(path)
             except (OSError, sqlite3.OperationalError) as e:  # the search model is slow or gone, or the file is out of reach: try again later, then give up
                 full = shutil.disk_usage(self.home).free < ROOM
                 tries[path] = tries.get(path, 0) + (not full)
                 if tries[path] < 3:
-                    self.jobs.put(path)
+                    self._back(path, last=True)
                     self.stopping.wait(2)
                 else:
-                    self._failed(path, f"indexing was interrupted ({e})")
+                    del tries[path]
+                    self._give_up(path, f"indexing was interrupted ({e})" if os.path.exists(path) else GONE)
             except Exception as e:  # a bad file must not stop the others
                 traceback.print_exc()
-                self._failed(path, f"{type(e).__name__}: {e}")
+                self._give_up(path, f"{type(e).__name__}: {e}")
             self.working = {}
+
+    def _take(self):
+        """The next file, or None after a second without one. From the same moment on it is the one being added, so that it can always be cancelled."""
+        with self.jobs.not_empty:
+            if not self.jobs.queue:
+                self.jobs.not_empty.wait(1)
+            self.adding = self.jobs.queue.popleft() if self.jobs.queue else None
+            return self.adding
+
+    def _back(self, path, last=False):
+        """The file goes back to the others, unless it was cancelled meanwhile."""
+        with self.jobs.mutex:
+            wanted, self.adding = self.adding is not None, None
+            if wanted:
+                self.jobs.queue.append(path) if last else self.jobs.queue.appendleft(path)
+        if not wanted:
+            self._called_off(path)
+
+    def _give_up(self, path, why):
+        with self.jobs.mutex:
+            wanted, self.adding = self.adding is not None, None
+        self._failed(path, why) if wanted else self._called_off(path)
+
+    def _called_off(self, path):
+        again = path in self.again
+        self.remove([i for (i,) in self.store.db.execute("SELECT id FROM docs WHERE path = ? AND status = 'working'", (path,))], forget=not again)
+        self._unqueue(path)
+        if not again:
+            self._seen(path, removed=1)
+        self.note(f"{pathlib.Path(path).name} was not {'read again' if again else 'added'}.")
 
     def _warm(self, path):
         """The first pages that someone looks at needn't wait for the start of a process."""
         with contextlib.suppress(ReaderError, OSError):
             self.readers.use(path, lambda reader: None)
 
-    def choose(self, name, value):
-        """Change a setting that the window may change; the language model starts again when it has to."""
+    def choose(self, name, value, fetch=False):
+        """Change a setting that the window may change; the language model starts again when it has to. fetch: download a language model that is
+        not there yet, and go on with the present one until it is."""
         if name == "pack" and value in packs.names():  # what the app looks for beyond pages; it holds from the next document that is read and the next question
             self.set(name, value)
             self.pack = packs.load(value)
@@ -369,17 +436,19 @@ class App:
         if not (name == "answers" and value in ("0", "1") or name == "ctx" and value in self.sizes() or name == "chat model" and value in profiles.PROFILES["chat"]):
             raise ValueError("no such setting")
         current = self.model("chat") if name == "chat model" else self.setting(name, {"answers": "1", "ctx": "16384"}[name])
+        later = self.setting("next model")
+        if name == "chat model" and (later or fetch and current != value and self.problem != "models" and self._lacks(value)):
+            self._stop_fetching()
+            self.set("next model", value if fetch and current != value and self._lacks(value) else "")
+            if self.setting("next model"):
+                self.set("chat model", current)
+                return self.download()
         if current == value and (name != "chat model" or self.setting("chat model")):
             return
         going = False
         if name == "chat model" and self.fetching:  # a download of the former choice: what has arrived stays, and the files of the new one come instead
             going = self.fetching.thread.is_alive()
-            self.fetching.stopping.set()
-            self.fetching.now.set()
-            self.fetching.thread.join(15)
-            if self.fetching.thread.is_alive():
-                raise ValueError("The download is still stopping. Try again in a moment.")
-            self.fetching = None
+            self._stop_fetching()
         self.set(name, value)
         self.set("took", "[]")  # another model or another length: the times so far say nothing about it
         self._close_chat()
@@ -494,7 +563,7 @@ class App:
                                f"There is no level {name!r} (PDFRAG_LEVEL) for this model; it has {', '.join(x['name'] for x in profile.get('levels') or [])}.")
                         self._fail("answers", why, "Download that file into the models folder, or start without PDFRAG_LEVEL to let the app choose.")
                         return
-                elif level and room is not None and (level.get("need_mib") or 0) + profile.get("spare_mib", 0) > room and self.fetching and self.fetching.thread.is_alive():
+                elif level and room is not None and (level.get("need_mib") or 0) + profile.get("spare_mib", 0) > room and self.fetching and self.fetching.thread.is_alive() and not self.setting("next model"):
                     self.stopping.wait(2)
                     continue
                 if level is None:  # nothing fits now; it starts by itself when other programs give memory back
@@ -587,8 +656,7 @@ class App:
         free = shutil.disk_usage(self.home).free
         if free < ROOM:
             if path:
-                with self.jobs.mutex:
-                    self.jobs.queue.appendleft(path)
+                self._back(path)
             self.disk = free
             self.stopping.wait(2)
             return True
@@ -597,6 +665,23 @@ class App:
             waits = list(self.jobs.queue)
             self.note("There is enough disk space again." + (f" Adding {pathlib.Path(waits[0]).name} now." if waits else ""), good="disk")
         return False
+
+    def _hold(self, path, error):
+        """The file goes back to the others, and all of them wait: it is not their fault that the search model doesn't start."""
+        self._back(path)
+        tries = self.short["tries"] + 1 if self.short else 1
+        why, do = self._reason("embedder.log", error)
+        self.working = {}
+        self.short = {"why": why, "do": do, "memory": "memory" in why, "tries": tries, "again": time.time() + min(30, 2 ** tries)}
+
+    def _held(self):
+        """True while files wait for the search model. Between two attempts questions have it in its small size."""
+        if self.short and not self.jobs.qsize():
+            self.short = None
+        if self.short is None or time.time() >= self.short["again"]:
+            return False
+        self.stopping.wait(0.5)
+        return True
 
     def _progress(self, done, total, what):
         if self.stopping.is_set():
@@ -610,17 +695,29 @@ class App:
     def _failed(self, path, why):
         self.note(f"{pathlib.Path(path).name}: {why}")
         try:
+            again = path in self.again
             self._unqueue(path)
+            if again:
+                for (i,) in self.store.db.execute("SELECT id FROM docs WHERE path = :path AND status = 'working' AND EXISTS(SELECT 1 FROM docs WHERE path = :path AND status = 'done')", {"path": path}).fetchall():
+                    self.store.drop_doc(i)
             with self.store.writing() as db:
                 db.execute("UPDATE docs SET status = 'failed', note = ? WHERE path = ? AND status = 'working'", (why, str(path)))
+            if os.path.exists(path) or not self._deleted(path):
+                self.store.add_unread(path, why)
         except sqlite3.Error:  # it stays "working" and is tried again at the next start
             traceback.print_exc()
 
+    def _deleted(self, path):
+        """Whether the file is gone from a watched folder that is there: whoever deletes one there doesn't miss it here."""
+        return any(pathlib.Path(f).is_dir() and pathlib.Path(f) in pathlib.Path(path).parents for f in json.loads(self.setting("folders", "[]")))
+
     def _pictures_due(self):
         """With a level that swaps: are there documents to describe, and has nobody asked anything for a while?"""
+        if not self.resumed:
+            self._resume_scans()
         if time.time() - self.asked < SWAP_IDLE or time.time() - self.swap_failed < SWAP_RETRY:
             return False
-        return self.store.db.execute("SELECT 1 FROM docs WHERE status = 'done' AND enriched = 0 LIMIT 1").fetchone() is not None
+        return self._next_doc() is not None
 
     def _swap_check(self):
         """With a level that swaps: the pictures turn while documents wait to be described and nobody asks, else the answers turn."""
@@ -628,7 +725,7 @@ class App:
             return
         if self.mode == "answers" and self._pictures_due():
             self._switch("pictures")
-        elif self.mode == "pictures" and not self.store.db.execute("SELECT 1 FROM docs WHERE status = 'done' AND enriched = 0 LIMIT 1").fetchone():
+        elif self.mode == "pictures" and not self._next_doc():
             self._switch("answers")
 
     def _switch(self, mode):
@@ -646,20 +743,65 @@ class App:
             self.waiting -= 1
         self.try_again()
 
-    def _ocr_doc(self, doc, title):
-        """Run GPU OCR on any unfinished scanned pages and clean bitmap pictures of doc, swapping self.chat off the card first when VRAM is tight.
-        Returns True if enrichment can continue now, False if it yielded to a question or needs self.chat to restart first."""
+    scans_off = (0, 0.0)  # (how often in a row the part that reads scans failed, until when it is left alone)
+    scans_missed = 0  # pages given up since the last one that was read
+    put_off = {}  # {document: its file as it was when it could not be opened}
+    resumed = False
+    all_read = None  # the state of the library in which no scan was left to read: see _scans_for_search
+
+    def _next_doc(self, scans=False):
+        """The document to describe next, books marked read first: (id, title). Those that can't be read now are left out. scans: only one with scans to read."""
+        closed, off = self.closed(), time.time() < self.scans_off[1]
+        for doc, title, sha, path in self.store.db.execute("SELECT id, title, sha256, path FROM docs WHERE status = 'done' AND enriched = 0 ORDER BY read DESC, id").fetchall():
+            if scans and not self.store.db.execute("SELECT 1 FROM pages WHERE doc = ? AND close = 1 LIMIT 1", (doc,)).fetchone():
+                continue
+            if sha not in closed and not (doc in self.put_off and self.put_off[doc] == self._file_as_it_is(path)) and not (off and self._unread(doc)[0]):
+                return doc, title
+        return None
+
+    def _file_as_it_is(self, path):
+        try:
+            return str(path), os.path.getmtime(path)
+        except OSError:
+            return str(path), None
+
+    def _put_off(self, doc):
+        """Leave a document alone until its file changes or is back. False if it was taken out of the library meanwhile."""
+        row = self.store.db.execute("SELECT path FROM docs WHERE id = ?", (doc,)).fetchone()
+        if row:
+            self.put_off = {**self.put_off, doc: self._file_as_it_is(row[0])}
+        return row is not None
+
+    def _resume_scans(self):
+        """Once after the start: pages on which the reading failed are due again, also in documents that were given up for it."""
+        self.resumed = True
+        with self.store.writing() as db:
+            for doc, enriched in db.execute("SELECT id, enriched FROM docs WHERE status = 'done' AND EXISTS (SELECT 1 FROM pages WHERE doc = docs.id AND (close = 2 OR close = 1 AND docs.enriched = -1))").fetchall():
+                db.execute("DELETE FROM work WHERE doc = ? AND (what = 'step' AND item = 'scans' OR what = 'ocr' AND text = '')", (doc,))
+                if enriched == 1:  # only the scans are left to do
+                    db.executemany("INSERT OR REPLACE INTO work VALUES (?, 'step', ?, '')", [(doc, "card"), (doc, "pictures")])
+                db.execute("UPDATE pages SET close = 1 WHERE doc = ? AND close = 2", (doc,))
+                db.execute("UPDATE docs SET enriched = 0 WHERE id = ?", (doc,))
+
+    def _unread(self, doc):
+        """The scanned pages and the pictures of a document that the part that reads scans has not read yet."""
         todo = [pg for (pg,) in self.store.db.execute("SELECT page FROM pages WHERE doc = ? AND close = 1 ORDER BY page", (doc,))]
         done = set(self.store.finished(doc, "ocr")) | set(self.store.finished(doc, "scan"))
         need_scans = [pg for pg in todo if str(pg) not in done]
         need_pics = []
-        if "pictures" not in self.store.finished(doc, "step"):
+        if "pictures" not in self.store.finished(doc, "step") and self.setting("answers", "1") != "0":
             pic_done = set(self.store.finished(doc, "pic_ocr")) | set(self.store.finished(doc, "picture"))
             need_pics = [
                 (pg, box) for pg, box in self.store.db.execute("SELECT page, box FROM passages WHERE doc = ? AND kind = 'picture' ORDER BY id", (doc,))
                 if f"{pg} {box}" not in pic_done
             ]
-        if not need_scans and not need_pics:
+        return need_scans, need_pics
+
+    def _ocr_doc(self, doc, title):
+        """Run GPU OCR on any unfinished scanned pages and clean bitmap pictures of doc, swapping self.chat off the card first when VRAM is tight.
+        Returns True if enrichment can continue now, False if it yielded to a question, failed, or needs self.chat to restart first."""
+        need_scans, need_pics = self._unread(doc)
+        if not need_scans and (not need_pics or time.time() < self.scans_off[1]):
             return True
         ocr_model = self.model("ocr")
         ocr_dir = self.models / ocr_model
@@ -682,20 +824,59 @@ class App:
                     old.close()
                     swapped = True
         try:
-            with Ocr(self.server, ocr_dir, log=self.home / "ocr.log") as ocr:
-                stop = lambda: self.waiting > 0 or self.stopping.is_set()
-                if need_scans:
-                    self.working = {"file": title, "what": "reading scans", "done": 0, "total": len(need_scans), "later": True}
-                    ocr_scans(self.store, ocr, doc, self._progress, stop=stop)
-                if need_pics and not stop():
-                    self.working = {"file": title, "what": "reading picture labels", "done": 0, "total": len(need_pics), "later": True}
-                    ocr_pictures(self.store, ocr, doc, self._progress, stop=stop)
-            return not swapped
-        except OcrInterrupted:
-            return False
+            return self._read_scans(doc, title, ocr_dir) and not swapped
         finally:
             if swapped:
                 self.try_again()
+
+    def _read_scans(self, doc, title, folder):
+        """A page on which it fails twice is left out until the next start. When it doesn't start, or fails on one page after the other, the fault is not the
+        document's: it is left alone for a while. Without that, a card that holds one model at a time went back and forth between them for good."""
+        stop = lambda: self.waiting > 0 or self.stopping.is_set()
+        failed = collections.Counter()
+        while True:
+            need_scans, need_pics = self._unread(doc)
+            first, started = (need_scans + need_pics + [None])[0], False
+            try:
+                with Ocr(self.server, folder, log=self.home / "ocr.log") as ocr:
+                    started = True
+                    if need_scans:
+                        self.working = {"file": title, "what": "reading scans", "done": 0, "total": len(need_scans), "later": True}
+                        ocr_scans(self.store, ocr, doc, self._progress, stop=stop)
+                    if need_pics and not stop():
+                        self.working = {"file": title, "what": "reading picture labels", "done": 0, "total": len(need_pics), "later": True}
+                        ocr_pictures(self.store, ocr, doc, self._progress, stop=stop)
+                self.scans_off, self.scans_missed = (0, 0.0), 0
+                return True
+            except OcrInterrupted:
+                return False
+            except Exception as e:
+                if stop() or shutil.disk_usage(self.home).free < ROOM:
+                    return False
+                if isinstance(e, ReaderError):
+                    if self._put_off(doc):
+                        self.note(f"{title}: its scanned pages and pictures can't be read, because {e if isinstance(e, Changed) else f"the file can't be opened ({e})"}")
+                    return False
+                need_scans, need_pics = self._unread(doc)
+                item = (need_scans + need_pics + [None])[0]
+                if item is None:  # the document was taken out of the library meanwhile
+                    return False
+                if item != first:
+                    self.scans_off, self.scans_missed = (0, 0.0), 0
+                failed[item] += started
+                if started and failed[item] < 2:
+                    continue
+                if not started or self.scans_missed:
+                    tries = self.scans_off[0] + 1
+                    wait = min(SCAN_RETRY * 2 ** (tries - 1), 86400)
+                    self.scans_off, self.scans_missed = (tries, time.time() + wait), 0
+                    why, do = self._reason("ocr.log", e)
+                    self.note(f"Scans can't be read at the moment. {why} {do} It is tried again in {wait // 60} minutes.")
+                    return False
+                self.scans_missed = 1
+                self.store.finish(doc, "ocr" if need_scans else "pic_ocr", item if need_scans else f"{item[0]} {item[1]}")
+                self.note(f"{title}: {f'page {item}' if need_scans else f'the words in a picture on page {item[0]}'} could not be read ({type(e).__name__}: {e})."
+                          + (" It is tried again at the next start." if need_scans else ""))
 
     def returning(self):
         """The language model is off the card for a moment, to let a scan be read: a question waits for it."""
@@ -715,7 +896,7 @@ class App:
         row = None
         for doc in [d for d in left if d not in self.unaligned]:
             row = self.store.db.execute("SELECT title, path, sha256 FROM docs WHERE id = ?", (doc,)).fetchone()
-            if row and (not pathlib.Path(row[1]).exists() or row[2] in self.closed()):
+            if row and (not pathlib.Path(row[1]).exists() or row[2] in self.closed() or self.store.replaced(row[1], row[2])):
                 self.unaligned.add(doc)
                 row = None
                 continue
@@ -738,9 +919,14 @@ class App:
     def _enrich_one(self):
         """Describe one more document when there is nothing else to do, books marked read first. A level that swaps describes only in its
         pictures turn: without the part that reads pictures, a document would be marked described without its pictures."""
-        closed = self.closed()
-        row = next(((i, title) for i, title, sha in self.store.db.execute("SELECT id, title, sha256 FROM docs WHERE status = 'done' AND enriched = 0 ORDER BY read DESC, id") if sha not in closed), None)
-        if not row or self.waiting or self.chat is None or self.mode == "answers":
+        if self.setting("answers", "1") == "0":
+            return self._scans_for_search()
+        if self.waiting or self.chat is None or self.mode == "answers":
+            return
+        if not self.resumed:
+            self._resume_scans()
+        row = self._next_doc()
+        if not row:
             return
         (doc, title), chat = row, self.chat
         try:
@@ -752,8 +938,34 @@ class App:
         except Exception as e:
             if not self.stopping.is_set() and self.chat is chat and not self._chat_stopped(chat) and shutil.disk_usage(self.home).free > ROOM:
                 self.note(f"{title}: could not be described ({type(e).__name__}: {e})")
+                if isinstance(e, Changed):
+                    self._put_off(doc)
+                    self.working = {}
+                    return
                 with self.store.writing() as db:
                     db.execute("UPDATE docs SET enriched = -1 WHERE id = ?", (doc,))
+        self.working = {}
+
+    def _scans_for_search(self):
+        """Without a language model the scans are read all the same, or a search would not find them. The rest of the description waits for a language model."""
+        if back := {doc for doc, was in self.put_off.items() if self._file_as_it_is(was[0]) != was}:
+            self.put_off, self.all_read = {doc: was for doc, was in self.put_off.items() if doc not in back}, None
+        if self.waiting or time.time() < self.scans_off[1] or self.store.db.total_changes == self.all_read or not self._have_model(self.model("ocr")):
+            return
+        if not self.resumed:
+            self._resume_scans()
+        row = self._next_doc(scans=True)
+        if not row:
+            self.all_read = self.store.db.total_changes
+            return
+        doc, title = row
+        try:
+            if self._ocr_doc(doc, title):
+                rescan(self.store, self.embedder, types.SimpleNamespace(sees=False), doc, self._progress, self.pack)
+        except Exception as e:
+            if not self.stopping.is_set() and shutil.disk_usage(self.home).free > ROOM:
+                if self._put_off(doc):
+                    self.note(f"{title}: its scanned pages could not be read ({type(e).__name__}: {e})")
         self.working = {}
 
     # --- library
@@ -789,29 +1001,34 @@ class App:
         paths = dict.fromkeys(p for (p,) in self.store.db.execute("SELECT path FROM docs WHERE status = 'working' UNION ALL SELECT * FROM (SELECT path FROM queue ORDER BY rowid)"))
         for p in paths:
             if not pathlib.Path(p).exists():
-                self._failed(p, "the file was moved or deleted before it was read. Add it again.")
+                self._failed(p, GONE)
         return [p for p in paths if pathlib.Path(p).exists()]
 
     def _queue(self, paths, unread=False):
         with self.store.writing() as db:
             db.executemany("INSERT INTO queue VALUES (?, ?) ON CONFLICT(path) DO UPDATE SET unread = max(unread, excluded.unread)", [(str(p), int(unread)) for p in paths])
+            db.executemany("UPDATE files SET removed = 0 WHERE path = ?", [(str(p),) for p in paths])
         for p in paths:
             self.jobs.put(p)
 
     def _unqueue(self, path):
         with self.store.writing() as db:
             db.execute("DELETE FROM queue WHERE path = ?", (str(path),))
+        if self.again.pop(str(path), None) is not None:
+            self.set("again", json.dumps(self.again))
 
     def cancel(self, path):
         """Take a file out of the queue, or stop adding it. In a watched folder it stays out until the user adds it again."""
-        if self.adding and path == self.adding:
-            self.adding = None  # noticed at the next page
-            return
         with self.jobs.mutex:
-            if path in self.jobs.queue:
+            while path in self.jobs.queue:
                 self.jobs.queue.remove(path)
+            if self.adding and path == self.adding:
+                self.adding = None  # noticed at the next page
+                return
+        again = path in self.again
         self._unqueue(path)
-        self._seen(path, removed=1)
+        if not again:
+            self._seen(path, removed=1)
 
     def add(self, paths):
         """Queue PDF files and every PDF in folders. Returns how many were queued."""
@@ -829,6 +1046,7 @@ class App:
     def _known(self, path):
         """Says at once that a file is in the library already. In the queue it would wait until a picture has been described (ux-9: student, 12 s)."""
         try:
+            changed = self._changed(path)
             if path.stat().st_size > 300e6:  # reading it whole takes a while: the queue does it
                 return False
             with open(path, "rb") as f:
@@ -836,9 +1054,9 @@ class App:
         except OSError:
             return False
         row = self.store.db.execute("SELECT path FROM docs WHERE sha256 = ? AND status = 'done'", (sha,)).fetchone()
-        if not row or not os.path.exists(row[0]):  # the file was moved: adding it again tells the library where it is
+        if not row or not self.store.holds(row[0], sha):  # the file was moved: adding it again tells the library where it is
             return False
-        self._seen(path)
+        self._seen(path, changed=changed)
         self.note(f"{path.name}: {self._same(path)}", good="same")
         return True
 
@@ -847,16 +1065,22 @@ class App:
         self.set("folders", json.dumps(sorted(folders)))
         return self.add([folder])
 
-    def _seen(self, path, removed=0):
+    def _changed(self, path):
+        with contextlib.suppress(OSError):
+            return os.path.getmtime(path)
+
+    def _seen(self, path, removed=0, changed=None):
+        """changed: the file's date from before it was read, so that a save during the reading counts as a change. A file that was removed stays so until
+        it is queued again."""
         with contextlib.suppress(OSError), self.store.writing() as db:
-            db.execute("INSERT OR REPLACE INTO files VALUES (?, ?, ?)", (str(path), os.path.getmtime(path), removed))
+            db.execute("INSERT INTO files VALUES (?, ?, ?) ON CONFLICT(path) DO UPDATE SET changed = excluded.changed, removed = max(removed, excluded.removed)", (str(path), changed or os.path.getmtime(path), removed))
 
     def _watch(self, every=60):
         """Look for new and changed files in the watched folders, at most once a minute."""
         if time.time() - getattr(self, "_looked", 0) < every:
             return
         self._looked = time.time()
-        known = {p for (p,) in self.store.db.execute("SELECT path FROM docs")}
+        known = {p for (p,) in self.store.db.execute("SELECT path FROM docs WHERE sha256 NOT LIKE 'unread %'")}
         seen = {p: (changed, removed) for p, changed, removed in self.store.db.execute("SELECT * FROM files")}
         for folder in json.loads(self.setting("folders", "[]")):
             for f in pdfs(folder) if pathlib.Path(folder).is_dir() else []:
@@ -875,22 +1099,27 @@ class App:
         """Use or leave out a file that waits to be added, or is being added: it is set so when it is done (ux-3: student)."""
         with self.store.writing() as db:
             db.execute("UPDATE queue SET unread = ? WHERE path = ?", (int(not read), str(path)))
-            db.execute("UPDATE docs SET read = ? WHERE path = ? AND status = 'working'", (int(bool(read)), str(path)))
+            earlier = db.execute("UPDATE docs SET read = ? WHERE path = ? AND status = 'done'", (int(bool(read)), str(path))).rowcount
+            db.execute("UPDATE docs SET read = ? WHERE path = ? AND status = 'working'", (int(bool(read) and not earlier), str(path)))
 
     def set_read(self, ids, read):
+        """Use documents in answers or leave them out. For one that is being read again it holds afterwards too."""
         with self.store.writing() as db:
-            db.executemany("UPDATE docs SET read = ? WHERE id = ?", [(int(bool(read)), int(i)) for i in ids])
+            ids = [self.store.now(int(i)) for i in ids]
+            db.executemany("UPDATE docs SET read = ? WHERE id = ?", [(int(bool(read)), i) for i in ids])
+            db.executemany("UPDATE queue SET unread = ? WHERE path = (SELECT path FROM docs WHERE id = ?)", [(int(not read), i) for i in ids])
 
     def library(self):
         rows = self.store.db.execute(
             "SELECT d.id, d.title, d.author, d.dated, d.pages, d.read, d.status, d.note, d.card, d.path, d.enriched, d.sha256,"
             " d.enriched = 0 AND EXISTS (SELECT 1 FROM passages WHERE doc = d.id AND kind = 'picture'),"
-            " (SELECT group_concat(status || ':' || n) FROM (SELECT status, count(*) n FROM pages WHERE doc = d.id GROUP BY status)) FROM docs d ORDER BY d.title COLLATE NOCASE")
+            " (SELECT group_concat(status || ':' || n) FROM (SELECT status, count(*) n FROM pages WHERE doc = d.id GROUP BY status)) FROM docs d ORDER BY d.title COLLATE NOCASE").fetchall()
         out, old, closed = [], outdated(self.store), self.closed()
+        marks = {r[9]: r[5] for r in rows if r[6] == "done"}
         for i, title, author, dated, pages, read, status, note, card, path, enriched, sha, unseen, counts in rows:
             card = json.loads(card) if card else {}
             year = re.search(r"(?<!\d)(1[5-9]\d\d|20\d\d)(?!\d)", pathlib.Path(path).stem)  # undated: the year in the file's name, if it has one
-            out.append({"id": i, "title": document.shown_title(title, path), "author": author, "date": dated or (year[1] if year else None), "pages": pages, "read": bool(read), "status": status, "note": note,
+            out.append({"id": i, "sum": sha[:16], "title": document.shown_title(title, path), "author": author, "date": dated or (year[1] if year else None), "pages": pages, "read": bool(marks.get(path, read)), "status": status, "note": note,
                         "newer": old.get(i), "kind": card.get("kind", ""), "about": card.get("about", ""), "topics": card.get("topics") or [], "file": pathlib.Path(path).name, "folder": str(pathlib.Path(path).parent),
                         "described": enriched != 0 or sha in closed, "pictures_wait": bool(unseen) and sha not in closed, "closed": status == "done" and sha in closed, "again": self.again.get(path) if status == "working" else None, "page_status": dict((k, int(n)) for k, n in (x.split(":") for x in (counts or "").split(",") if x))})
         return out
@@ -899,19 +1128,19 @@ class App:
         if self.moving and self.moving["what"] not in ("done", "failed"):
             return {"moving": self.moving}  # the library is closed meanwhile
         docs = self.library()
-        for d in docs:
-            if d["status"] != "working":
-                self.again.pop(str(pathlib.Path(d["folder"]) / d["file"]), None)
-        have = {(d["folder"], d["file"]) for d in docs}
+        again = {(str(p.parent), p.name) for p in map(pathlib.Path, list(self.again))}
+        done = {(d["folder"], d["file"]) for d in docs if d["status"] == "done"}
+        docs = [d for d in docs if d["status"] != "working" or (d["folder"], d["file"]) not in again & done]
+        have = {(d["folder"], d["file"]) for d in docs if d["status"] == "working"} | {(d["folder"], d["file"]) for d in docs} - again
         with self.jobs.mutex:
             jobs = [pathlib.Path(p) for p in ([self.working["path"]] if self.working.get("path") else []) + list(self.jobs.queue)]  # a file that is just being opened has no row yet
         unread = {p for (p,) in self.store.db.execute("SELECT path FROM queue WHERE unread = 1")}
-        return {"docs": docs, "drive": self.home.drive, "storage": sys.platform in ("win32", "darwin"), "waiting": [{"file": p.name, "path": str(p), "read": str(p) not in unread, "again": self.again.get(str(p))} for p in jobs if (str(p.parent), p.name) not in have][:500], "disk": self.disk and {"free": self.disk, "need": ROOM},
+        return {"docs": docs, "drive": self.home.drive, "storage": sys.platform in ("win32", "darwin"), "waiting": [{"file": p.name, "path": str(p), "read": str(p) not in unread, "again": self.again.get(str(p))} for p in jobs if (str(p.parent), p.name) not in have][:500], "disk": self.disk and {"free": self.disk, "need": ROOM}, "short": self.short if self.short and self.short["tries"] > 1 else None,
                 "tries": self.tries[-9:], "queue": self.jobs.qsize(), "working": self.working, "problem": self.problem, "trouble": self.trouble if self.problem else {}, "missing": self.missing() if self.problem else [],
                 "ready": {"search": self.embedder is not None, "answers": self.chat is not None or self.returning()}, "mode": self.mode, "loading": self.loading.locked(), "search_only": self.setting("answers", "1") == "0", "log": list(self.log)[-8:], "platform": sys.platform,
                 "folders": json.loads(self.setting("folders", "[]")), "models": str(self.models.resolve()), "home": str(self.home.resolve()), "moving": self.moving, "where": self.where(), "lost": LOST[-1] if LOST and self.home.resolve() == base_dir().resolve() else "",
                 "download": self.fetching and self.fetching.state(), "ctx": self.setting("ctx", "16384"), "pack": self.pack.name, "card": getattr(self, "card", None), "speed": sorted(took)[int(0.9 * len(took))] if len(took := json.loads(self.setting("took", "[]"))) > 2 else None,
-                "chat_model": self.model("chat"), "lighter": self.chat is not None and getattr(self, "level", None) is not None
+                "chat_model": self.model("chat"), "next_model": self.setting("next model"), "lighter": self.chat is not None and getattr(self, "level", None) is not None
                 and self.level["name"] != (profiles.of("chat", self.model("chat")).get("levels") or [self.level])[0]["name"],
                 "smaller_file": self.chat is not None and bool((getattr(self, "level", None) or {}).get("model")),
                 "level": (getattr(self, "level", None) or {}).get("name") if self.chat is not None else None,
@@ -932,9 +1161,9 @@ class App:
         queries = follows(self.store, q, before) + [typed] * bool(guess)
         hits = listed(self.store, model, queries, k=k, read_only=read_only, pictures=pictures, photo=bool(plain.OF_PICTURE.search(typed)), typed=typed)
         elsewhere = []
-        if read_only and self.store.db.execute("SELECT EXISTS(SELECT 1 FROM docs WHERE read = 0)").fetchone()[0]:
+        if read_only and self.store.db.execute("SELECT EXISTS(SELECT 1 FROM docs WHERE read = 0 AND status = 'done')").fetchone()[0]:
             top = search(self.store, model, queries, k=3, read_only=False)
-            unread = {i for (i,) in self.store.db.execute("SELECT id FROM docs WHERE read = 0")}
+            unread = {i for (i,) in self.store.db.execute("SELECT id FROM docs WHERE read = 0 AND status = 'done'")}
             elsewhere = sorted({h["title"] for h in top if h["doc"] in unread})
         for h in hits:
             h["told"] = self.told_on(h["doc"], h["page"], q)
@@ -973,7 +1202,7 @@ class App:
                 if chat is None:
                     raise RuntimeError("the language model is not running")
                 try:
-                    for event in plain.answer(self.store, self.embedder, chat, q, history, read_only, pack=self.pack, crop=self.picture, again=again):
+                    for event in self.store.unchanged(plain.answer(self.store, self.embedder, chat, q, history, read_only, pack=self.pack, crop=self.picture, again=again)):
                         for c in event["done"].get("closest", ()) if isinstance(event, dict) and isinstance(event.get("done"), dict) else ():  # a text box offered as a picture to look at was a strip of print (ux-6: collector)
                             c["picture"] = c["box"] in self.figures(c["doc"], c["page"])
                             c["shows"] = self.described(c["doc"], c["page"]) if c["picture"] else ""  # names the picture for someone who can't see it (ux-8: collector, cook)
@@ -989,9 +1218,18 @@ class App:
             self.waiting -= 1
             self.asked = time.time()
 
+    def from_file(self, path, sha, do):
+        """do(reader) with the document's own file: an error when another one has taken its place, also when that happens meanwhile."""
+        if self.store.replaced(path, sha):
+            raise Changed(path)
+        out = self.readers.use(path, do)
+        if self.store.replaced(path, sha):
+            raise Changed(path)
+        return out
+
     def picture(self, doc, page, box=None, most=1000, width=0):
         """PNG of a page or a part of it. most: pixels on its longer side; width: how wide a whole page has to be instead, within reason."""
-        row = self.store.db.execute("SELECT d.path, p.width, p.height FROM docs d JOIN pages p ON p.doc = d.id WHERE d.id = ? AND p.page = ?",
+        row = self.store.db.execute("SELECT d.path, p.width, p.height, d.sha256 FROM docs d JOIN pages p ON p.doc = d.id WHERE d.id = ? AND p.page = ?",
                                     (doc, page)).fetchone()
         if row is None:
             raise KeyError("no such page")
@@ -999,7 +1237,7 @@ class App:
             box = None  # text read from a drawing has no place of its own: the whole page, not an error (ux-6: a broken picture in the collector's answer)
         if width and not box:
             most = min(3000, max(300, round(width * max(1, (row[2] or 792) / (row[1] or 612)))))
-        return self.readers.use(row[0], lambda reader: reader.crop(page - 1, box or (0, 0, row[1] or 612, row[2] or 792), False, most)[0])
+        return self.from_file(row[0], row[3], lambda reader: reader.crop(page - 1, box or (0, 0, row[1] or 612, row[2] or 792), False, most)[0])
 
     def described(self, doc, page):
         """The app's own descriptions of the pictures on a page."""
@@ -1028,7 +1266,7 @@ class App:
         lines, for a scan whose lines have estimated places (ux-6, historian: the wage row above the cited one was marked as if it were exact);
         near: the most lines that one of them may stand off; unsure: the page is such a scan; heads: the column names of marked table rows, to be kept in view; figures: where its pictures stand. A page with its own text layer is always exact."""
         db = self.store.db
-        row = db.execute("SELECT d.path, p.width, p.height, l.runs, p.text, p.note FROM docs d JOIN pages p ON p.doc = d.id LEFT JOIN lines l ON l.doc = p.doc AND l.page = p.page"
+        row = db.execute("SELECT d.path, p.width, p.height, l.runs, p.text, p.note, d.sha256 FROM docs d JOIN pages p ON p.doc = d.id LEFT JOIN lines l ON l.doc = p.doc AND l.page = p.page"
                          " WHERE d.id = ? AND p.page = ?", (doc, page)).fetchone()
         if row is None:
             raise KeyError("no such page")
@@ -1041,7 +1279,7 @@ class App:
             runs = [(r[:4], r[4]) for r in stored]
         elif parts:
             try:
-                runs = self.readers.use(row[0], lambda reader: reader.runs(page - 1))
+                runs = self.from_file(row[0], row[6], lambda reader: reader.runs(page - 1))
             except ReaderError:
                 runs = []
         heads, near = [], 0
@@ -1105,12 +1343,21 @@ class App:
         self._show(path)
 
     def index_again(self, ids):
+        """Read these documents again, unless they were removed meanwhile. Returns the paths of those whose file is gone."""
+        gone = []
         for i in ids:
-            path, read, title = self.store.db.execute("SELECT path, read, title FROM docs WHERE id = ?", (int(i),)).fetchone()
-            if pathlib.Path(path).exists():
-                self.again[path] = document.shown_title(title, path)
-                self.remove([i], forget=False)
-                self._queue([path], unread=not read)
+            with self.store.writing() as db:
+                row = db.execute("SELECT path, read, title FROM docs WHERE id = ?", (self.store.now(int(i)),)).fetchone()
+                if row is None:
+                    continue
+                path, read, title = row
+                if not pathlib.Path(path).exists():
+                    gone.append(path)
+                elif path not in self.again:
+                    self.again[path] = document.shown_title(title, path)
+                    self.set("again", json.dumps(self.again))
+                    self._queue([path], unread=not read)
+        return gone
 
     def closed(self):
         return self.store.locked().difference(*KEYS.values())
@@ -1132,6 +1379,7 @@ class App:
             except ReaderError:
                 continue
             KEYS.setdefault(password, set()).add(sha)
+            self.all_read = None
             if status == "failed":
                 self.remove([i], forget=False)
                 self._queue([path], unread=not read)
@@ -1146,10 +1394,14 @@ class App:
     def remove(self, ids, forget=True):
         """Take documents out of the library. forget: also the app's own copy of a dropped file, and don't add it again from a watched folder."""
         for i in map(int, ids):
-            row = self.store.db.execute("SELECT path, sha256 FROM docs WHERE id = ?", (i,)).fetchone()
+            with self.store.writing() as db:
+                i = self.store.now(i)
+                row = db.execute("SELECT path, sha256 FROM docs WHERE id = ?", (i,)).fetchone()
+                if row and forget and (row[0] in self.again or row[0] == self.adding):
+                    self.cancel(row[0])
+                self.store.drop_doc(i)
             if row:
                 self.readers.let_go(row[0])
-            self.store.drop_doc(i)
             if row and forget:
                 self._seen(row[0], removed=1)
                 if row[1] in self.store.locked():
@@ -1180,9 +1432,10 @@ class App:
             raise ValueError("Give the full path of a folder, for example D:\\PDF Library or /Volumes/Data/PDF Library.")
         if dest.exists() and not dest.is_dir():
             raise ValueError(f"{dest} is a file, not a folder.")
-        if dest.exists() and any(dest.iterdir()) and dest.resolve() != base_dir().resolve():
+        used = lambda: dest.exists() and any(f.name != once.LOCK for f in dest.iterdir())
+        if used() and dest.resolve() != base_dir().resolve():
             dest = dest / "PDF Library data"
-            if dest.exists() and any(dest.iterdir()):
+            if used():
                 raise ValueError(f"{dest} is already there and not empty. Choose an empty folder.")
         return dest
 
@@ -1202,7 +1455,7 @@ class App:
             raise ValueError("The library is in that folder already.")
         if old in new_r.parents or new_r in old.parents and new_r != base_dir().resolve():
             raise ValueError("Choose a folder that is not inside the library's folder, nor around it.")
-        need = folder_size(old, skip=(POINTER,))
+        need = folder_size(old, skip=STAYS)
         probe = next((p for p in [new, *new.parents] if p.exists()), None)
         if probe is None:
             raise ValueError(f"{new.anchor or new} does not exist. Is the drive connected?")
@@ -1215,6 +1468,8 @@ class App:
             test.unlink()
         except OSError as e:
             raise ValueError(f"The app can't write to {new}: {e.strerror or e}.") from None
+        if not once.take(new):
+            raise ValueError(f"Another copy of PDF Library is using {new}. Close it first, or choose another folder.")
         self.moving = {"what": "stopping", "done": 0, "total": need, "to": str(new), "from": str(old), "error": ""}
         threading.Thread(target=self._move, args=(old, new), daemon=True).start()
 
@@ -1247,7 +1502,7 @@ class App:
                 rel = pathlib.Path(root).relative_to(old)
                 (new / rel).mkdir(parents=True, exist_ok=True)
                 for f in files:
-                    if rel == pathlib.Path(".") and f == POINTER:
+                    if rel == pathlib.Path(".") and f in STAYS:
                         continue
                     src, dst = pathlib.Path(root) / f, new / rel / f
                     shutil.copy2(src, dst)
@@ -1264,8 +1519,9 @@ class App:
                     raise OSError("the copy of the library does not check out")
                 o, n = str(old / "files") + os.sep, str(new / "files") + os.sep  # dropped files live in the data folder: their paths change too
                 with db:
-                    for table in ("docs", "files", "queue"):
+                    for table in ("docs", "files", "queue", "sums"):
                         db.execute(f"UPDATE {table} SET path = ? || substr(path, ?) WHERE substr(path, 1, ?) = ?", (n, len(o) + 1, len(o), o))
+                    db.execute("UPDATE settings SET value = ? WHERE name = 'again'", (json.dumps({n + p.removeprefix(o) if p.startswith(o) else p: t for p, t in self.again.items()}),))
             finally:
                 db.close()
             base = base_dir().resolve()
@@ -1284,20 +1540,21 @@ class App:
             with contextlib.suppress(OSError):
                 for root, dirs, _ in sorted(os.walk(new), key=lambda x: -len(x[0])):
                     pathlib.Path(root).rmdir() if pathlib.Path(root) != new else None
+            if new.resolve() != base_dir().resolve():
+                once.give_up(new)
             self._reopen(old, log, "failed")
             return
         m["what"] = "cleaning"
         left = []
         for item in old.iterdir():  # the old copy goes; the pointer stays where the app looks first
-            if item.name == POINTER:
+            if item.name in STAYS:
                 continue
             try:
                 shutil.rmtree(item) if item.is_dir() and not item.is_symlink() else item.unlink()
             except OSError:
                 left.append(str(item))
         if old != base_dir().resolve():
-            with contextlib.suppress(OSError):
-                old.rmdir()
+            once.give_up(old)
         m["left"] = left
         self._reopen(new, log, "done")
 

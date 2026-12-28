@@ -675,3 +675,58 @@ def test_ocr_die_confusion_and_bare_continuation_rolls():
 
 
 
+
+
+def test_a_short_bold_stat_line_does_not_end_the_block_of_its_creature():
+    pack = packs.load("ttrpg")
+    B = lambda kind, text, rows=(): Block(kind, (50, 50, 300, 60), text, 10, rows=[list(r) for r in rows], level=2 if kind == "heading" else 0)
+
+    def creature(name, ac, cr, scores):
+        return [B("heading", name), B("text", "Medium beast, unaligned"), B("heading", f"Armor Class {ac}"), B("text", "Hit Points 38 (6d8 + 2) Speed 30 ft., swim 30 ft."), *scores,
+                B("text", f"Skills Stealth +4 Senses darkvision 60 ft. Challenge {cr} ({200 * cr} XP)"), B("text", "Patient. The creature can stay still for days and is taken for scenery."),
+                B("heading", "Actions"), B("text", "Rake. Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) slashing damage.")]
+    ways = ([B("heading", "STR DEX CON INT WIS CHA"), B("text", "14 (+2) 12 (+1) 13 (+1) 6 (-2) 10 (+0) 7 (-2)")], [B("table", "", [["STR", "DEX", "CON"], ["14", "12", "13"]])],
+            [B("heading", "STR DEX CON INT WIS CHA"), B("table", "", [["14", "12", "13"], ["(+2)", "(+1)", "(+1)"]])])
+    for scores in ways:
+        page = creature("Gloam Otter", 14, 2, scores) + creature("Bell Wraith", 17, 5, scores) + [B("heading", "Weather"), B("text", "It rains in the Low Weald on most days of the year.")]
+        found = {name: (data, text) for kind, name, data, text, _ in pack.entities(page) if kind == "statblock"}
+        assert {n: (d.get("ac"), d.get("cr"), d.get("hp")) for n, (d, _) in found.items()} == {"Gloam Otter": (14, 2, 38), "Bell Wraith": (17, 5, 38)}
+        assert all("Rake." in t and "Patient." in t and "rains" not in t for _, t in found.values()) and "Bell" not in found["Gloam Otter"][1]
+        assert [b.kind for b in page[:3]] == ["heading", "text", "heading"]
+
+
+def test_a_spell_with_one_short_bold_line_stays_whole():
+    pack = packs.load("ttrpg")
+    B = lambda kind, text: Block(kind, (50, 50, 300, 60), text, 10, level=2 if kind == "heading" else 0)
+    for bold in ("Components: V", "Range: Self", "Duration: 1 hour", "Casting Time: 1 action"):
+        lines = ["Casting Time: 1 action", "Range: Self", "Components: V", "Duration: 1 hour"]
+        page = [B("heading", "Ash Step"), B("text", "2nd-level conjuration"), *(B("heading" if x == bold else "text", x) for x in lines),
+                B("text", "A small thing comes out of the hedge and obeys one order."), B("text", "At Higher Levels. With a 3rd-level slot or higher, two things come.")]
+        (name, data, text), = [(n, d, t) for kind, n, d, t, _ in pack.entities(page) if kind == "spell"]
+        assert name == "Ash Step" and data["level"] == 2 and "obeys one order" in text and "two things" in text, bold
+
+
+def test_the_lookup_sees_a_new_book_that_takes_the_place_of_a_removed_one(tmp_path):
+    from pdfrag.app import App
+    app = App(tmp_path / "home")
+    try:
+        store, pack = app.store, packs.load("ttrpg")
+
+        def add(name, ac):
+            path = tmp_path / f"{name}.pdf"
+            c = canvas.Canvas(str(path), pagesize=letter)
+            c.setFont("Helvetica-Bold", 14)
+            c.drawString(60, 700, name)
+            c.setFont("Helvetica", 10)
+            c.drawString(60, 680, f"AC {ac}, HD 3 (13hp), Att 1 x bite (1d6), MV 90', ML 8, AL Chaotic, XP 50")
+            c.drawString(60, 640, "It waits by the water and is fond of music.")
+            c.save()
+            ingest(store, Vectors(), path, pack=pack)
+        add("Mire Toad", 13)
+        assert pack.look_up(store, "what is the AC of the Mire Toad", None)
+        store.drop_doc(1)
+        add("Glass Heron", 17)
+        assert "17" in pack.look_up(store, "what is the AC of the Glass Heron", None)[0][2]
+        assert not pack.look_up(store, "what is the AC of the Mire Toad", None)
+    finally:
+        app.close()

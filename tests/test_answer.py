@@ -32,6 +32,18 @@ class Chat:
         yield from re.split(r"(?<= )", self.says)
 
 
+class Writes(Chat):
+    """"{Title|page}" in its reply becomes the number that the page has in the prompt. Its short calls leave the answer as it is."""
+
+    def ask(self, messages, schema=None, max_tokens=0):
+        return {"answer": "", "same": True, "keep": True, "answered": False, "amount": "", "missing": ""} if schema else self.whole
+
+    def stream(self, messages):
+        self.final = messages[-1]["content"]
+        at = {(title, page): n for n, title, page in re.findall(r'^\[(\d+)\] "(.*?)"[^\n]*?, page (\d+)', self.final, re.M)}
+        yield "Answer: " + re.sub(r"\{([^{}|]+)\|(\d+)\}", lambda m: f"[{at[m[1], m[2]]}]", self.says)
+
+
 def test_roles_take_turns():
     talk = [{"role": "system", "content": "s"}, {"role": "user", "content": "a"}, {"role": "user", "content": [{"type": "text", "text": "b"}]}]
     out = answer.merged(talk)
@@ -1718,7 +1730,8 @@ def test_an_also_line_with_a_new_number_for_the_question_stays():
     assert plain.repeated(text, "two chairs delivered total cost") == (
         'The chairs are sold in pairs [2].\n\nAlso in your documents:\n- "Spring Collection 2024" (1 Feb 2024): Delivery is £35 per order [2].')
     told = text.replace('sold in pairs', 'sold at £275')
-    assert '£35' not in plain.repeated(told, "two chairs delivered total cost")
+    assert plain.repeated(told, "two chairs delivered total cost") == (
+        'The chairs are sold at £275 [2].\n\nAlso in your documents:\n- "Spring Collection 2024" (1 Feb 2024): Delivery is £35 per order [2].')
 
 
 def test_a_marker_moves_to_the_page_the_sentence_names_when_that_page_says_it(tmp_path):
@@ -1791,6 +1804,16 @@ def small_library(tmp_path, docs):
             s.add_passages(doc, [(n, "text", "", text, [0, 0, 10, 10], vec)])
         s.finish_doc(doc, len(texts), "done", "")
     return answer.Sources(s)
+
+
+def test_a_document_that_is_still_being_read_is_not_named_as_left_out(tmp_path):
+    db = small_library(tmp_path, [("Soup book", "", ["Red lentil soup."]), ("Boiler manual", "", ["The boiler valve."]), ("Lease", "", ["Rent."])]).store
+    db.db.execute("UPDATE docs SET read = 0 WHERE title != 'Soup book'")
+    db.db.execute("UPDATE docs SET status = 'working' WHERE title = 'Boiler manual'")
+    hits = [{"title": "Soup book", "score": -9.0}]
+    assert "Boiler manual" not in plain.left_out(db, Vectors(), ["boiler manual valve"], True, hits)
+    db.db.execute("UPDATE docs SET status = 'done'")
+    assert "Boiler manual" in plain.left_out(db, Vectors(), ["boiler manual valve"], True, hits)
 
 
 def test_the_page_beside_the_cited_one_that_holds_the_claims_phrase_is_cited_too(tmp_path):
@@ -1893,3 +1916,229 @@ def test_two_documents_that_give_another_amount_for_one_step_are_said_to_differ(
     for question, right in (("how to flush", out), ("compare the two flushes", said), ("how to flush", said.replace("20 mL", "10 mL")), ("how to flush", said.replace("[2]", "[1]")),
                             ("wolf and bear weight", "The wolf weighs 40 kg when grown [1], while the bear weighs 300 kg in autumn [2].")):
         assert plain.two_values(question, right, sources) == right
+
+
+def test_single_steps_can_be_left_out_and_none_is_by_default(store, monkeypatch):
+    chat = Chat()
+    run(store, chat)
+    n = re.search(r'\[(\d+)\] \\"Handbook\\"[^\\]*, page 1', chat.final)[1]
+    first = f"The bins live in the shared store, as figure 4 shows [{n}]."
+    says = f"Answer: {first}\n\nAlso in your documents:\n- \"Handbook\": The bins are shared [{n}]."
+    full = run(store, Chat(says))[-1]["done"]
+    assert plain.SKIP == set() and [name for name, _ in full["steps"]] == ["repeated", "empty_also"]
+    assert full["text"] == "The bins live in the shared store, as figure 4 shows [1]."
+    monkeypatch.setattr(plain, "SKIP", {"repeated"})
+    assert run(store, Chat(says))[-1]["done"]["text"] == "The bins live in the shared store, as figure 4 shows [1]. The bins are shared [1]."
+    monkeypatch.setattr(plain, "SKIP", {"repeated", "same_page"})
+    assert run(store, Chat(says))[-1]["done"]["text"] == 'The bins live in the shared store, as figure 4 shows [1].\n\nAlso in your documents:\n- "Handbook": The bins are shared [1].'
+    monkeypatch.setattr(plain, "SKIP", set(plain.STEPS))
+    assert run(store, Chat(says))[-1]["done"]["steps"] == []
+
+
+def test_the_steps_to_leave_out_come_from_the_environment_and_must_exist():
+    import ast
+    import inspect
+    import os
+    import subprocess
+    import sys
+    show = [sys.executable, "-c", "from pdfrag import plain; print(sorted(plain.SKIP))"]
+    env = {**os.environ, "PYTHONPATH": os.pathsep.join(sys.path)}
+    assert subprocess.run(show, env=env | {"PDFRAG_SKIP": " same_page, duty,"}, capture_output=True, text=True, timeout=60).stdout == "['duty', 'same_page']\n"
+    wrong = subprocess.run(show, env=env | {"PDFRAG_SKIP": "dutty"}, capture_output=True, text=True, timeout=60)
+    assert wrong.returncode and "no step is called dutty" in wrong.stderr
+    calls = [c for c in ast.walk(ast.parse(inspect.getsource(plain.written))) if isinstance(c, ast.Call) and getattr(c.func, "id", "") == "step"]
+    named = [k.arg for c in sorted(calls, key=lambda c: c.lineno) for k in c.keywords]
+    assert ["by_year", *named, "flagged", "prune_clusters", "also_dated", "note_marks", "not_searched"] == list(plain.STEPS)
+
+
+def test_the_mark_of_a_note_is_not_part_of_the_number_in_an_answer(tmp_path):
+    for given, shown in (("The pit produced 410 ¹ thousand tonnes [1].", "The pit produced 410 thousand tonnes [1]."), ("It ran for 14 ⁴ weeks and employed 86 ¹,².", "It ran for 14 weeks and employed 86."),
+                         ("The tanks held 10⁶ cells and 3.2 × 10^-4 per second.",) * 2, ("The board is 6 ¹/2 inches and 12 m² [1].",) * 2, ("The rock had 5 ¹³C atoms.",) * 2):
+        assert plain.note_marks(given) == shown
+    store = small_library(tmp_path, [("Quarries", "2024-01-01", ["The Northgate pit produced 410 ¹ thousand tonnes of stone in 2024."])]).store
+    assert run(store, Chat("Answer: The Northgate pit produced 410 ¹ thousand tonnes in 2024 [1]."), "How much did the Northgate pit produce?")[-1]["done"]["text"] == (
+        "The Northgate pit produced 410 thousand tonnes in 2024 [1].")
+
+
+def test_a_title_a_holiday_or_a_street_is_not_another_person():
+    minutes = ["It was proposed by Councillor Hayes, and seconded by Councillor Okoro, that the playground be resurfaced. In the end Hayes thanked Robert.",
+               "Present: Councillor Robert Hayes (Chair). A letter from Hayes was read."]
+    leaflet = ["The museum is closed on Christmas Day and the day after it. The cafe is closed on New Year's Day."]
+    court = ["Your hearing before Judge Moreno is on 4 May."]
+    streets = ["Permit holders of Bridge Street use the car park in Market Street."]
+    for question, said, passages in (("What did Robert Hayes propose about the playground?", "Councillor Hayes proposed that the playground be resurfaced [1].", minutes),
+                                     ("What did Robert Hayes propose about the playground?", "Councillor Hayes proposed that the playground be resurfaced [1].", minutes[:1]),
+                                     ("Is the museum open on Boxing Day?", "No, the museum is closed on Christmas Day and the day after it [1].", leaflet),
+                                     ("When is my hearing with Elena Moreno?", "Your hearing before Judge Moreno is on 4 May [1].", court),
+                                     ("Where do Bridge Street permit holders park?", "They use the car park in Market Street [1].", streets)):
+        assert plain.someone_else(question, said, passages) == said
+    family = ["The house went to Robert. Later on Hayes sold it, and his sister, Margaret, moved out."]
+    assert plain.someone_else("When was Robert Hayes born?", "Margaret Hayes was born in 1921 [1].", family) == (
+        "Your documents don't say this for Robert Hayes: what was found is about Margaret Hayes, another person.")
+
+
+def test_a_second_fact_from_the_answers_page_stays_and_a_repeat_goes(tmp_path):
+    def left(first, line, question):
+        return plain.repeated(f"{first}\n\nAlso in your documents:\n{line}", question) != f"{first}\n\nAlso in your documents:"
+    excess = "What is the excess on my home insurance?"
+    assert left("The standard excess for each claim is £250 [1].", "- Home Insurance Policy: for escape of water the excess is £1,000 [1].", excess)
+    assert left("She has a day rate of £320 [3].", '- "Selected Work" (10 Jun 2025): The day rate is £380 from 1 July 2025 [3].', "flat fee for a book cover")
+    assert left("You have thirty (30) days to fix a default after written notice [1].",
+                '- "Shop Lease" (15 Feb 2024): A default that cannot reasonably be cured in those days is no breach, provided the Tenant pursues it continuously [1].', "how many days do i get to fix a default")
+    assert not left("The standard excess for each claim is £250 [1].", "- Home Insurance Policy: the excess is £250 for each claim [1].", excess)
+    assert not left("The density is 1025 kg per m³ [1].", "- Data Sheet: the density is roughly 1,025 kg per m³ [1].", "seawater density")
+    assert not left("The rotor has a minimum thickness of 24.0 mm [1].", '- "Repair Guide" (2 Aug 2021): The parking cable has 5 clips [1].', "rotor minimum thickness")
+    assert not left("Replace the front pads below 3.0 mm at the thinnest point [1].", '- "Repair Guide" (2 Aug 2021): The front rotor has a minimum thickness of 24.0 mm [1].', "front pad min mm")
+    assert not left("The rotor has a minimum thickness of 24.0 mm [1].", '- "Repair Guide" (2 Aug 2021): A technical diagram shows a thickness of 10 mm at the top of the rotor [1].', "rotor min thickness")
+    assert not left("The trough result was 7.4 mg/L [1].", '- "Pathology Reports" (17 Feb 2026): Figure 1 shows a peak of 14.2 mg/L and a target trough of 2.0 mg/L [1].', "day 3 trough")
+    assert not left("The average number of persons employed in 2024 was 52 [1].", '- "Annual Report" (22 Apr 2025): The average number of persons employed in 2023 was 48 [1].', "average number employed 2024")
+    assert left("The average number of persons employed was 52 [1].", '- "Annual Report" (22 Apr 2025): The average number of persons employed in 2023 was 48 [1].', "average number employed")
+    asked = "Is it right that I can carry over 10 days of holiday?"
+    denial = ("Your documents do not say that you can carry over 10 days [1].\n\nAlso in your documents:\n"
+              "- Employment Contract: you may carry over up to 5 days, but only until 31 March [1].")
+    assert plain.repeated(denial, asked) == denial
+    s = small_library(tmp_path, [("Home Insurance Policy", "2024-01-01", ["The standard excess for each claim is £250. For escape of water the excess is £1,000."])]).store
+    says = "The standard excess for each claim is £250 [1].\n\nAlso in your documents:\n- Home Insurance Policy (1 Jan 2024): for escape of water the excess is £1,000 [1]."
+    assert run(s, Chat(f"Answer: {says}"), excess)[-1]["done"]["text"] == "The standard excess for each claim is £250 [1]. For escape of water the excess is £1,000 [1]."
+
+
+def test_an_address_that_the_question_is_about_too_stays(tmp_path):
+    sources = small_library(tmp_path, [("Lease 12 Oak Street", "", ["Rent $1,200."]), ("Lease 48 Elm Road", "", ["Rent $1,850."]), ("Boat Mooring Contract 7 Quay Lane", "", ["Fee $90."])])
+    for doc in (1, 2, 3):
+        sources.number(doc, 1)
+    said = "The rent for 12 Oak Street is $1,200 per month [1]. The rent for 48 Elm Road is $1,850 per month [2]."
+    question = "What is the rent for the Oak Street and the Elm Road apartments?"
+    both = "The rent for 12 Oak Street is $1,200 {Lease 12 Oak Street|1}. The rent for 48 Elm Road is $1,850 {Lease 48 Elm Road|1}."
+    assert run(sources.store, Writes(both), question)[-1]["done"]["text"] == (
+        'The rent for 12 Oak Street is $1,200 ("Lease 12 Oak Street") [1]. The rent for 48 Elm Road is $1,850 ("Lease 48 Elm Road") [2].')
+    listed = "Oak Street repairs take 14 days [1].\n\nAlso in your documents:\n- Lease 48 Elm Road: repairs take 30 days [2]."
+    for question in ("What is the rent for the Oak Street and the Elm Road apartments?", "Compare the rent of my leases", "What do I pay for each apartment?", "and on elm road?"):
+        assert plain.other_address(said, sources, question) == said
+    for question in ("Which landlord repairs faster?", "who's faster on repairs, flat landlord or shop landlord"):
+        assert plain.other_address(listed, sources, question) == listed
+    assert plain.other_address(listed, sources, "which day is the rent due") == "Oak Street repairs take 14 days [1]."
+    assert plain.other_address(said, sources, "What is the rent for Oak Street?") == "The rent for 12 Oak Street is $1,200 per month [1]."
+    assert plain.other_address(said, sources, "Is there a road tax in the rent?") == "The rent for 12 Oak Street is $1,200 per month [1]."
+    boat = "The rent is $1,200 [1]. The mooring costs $90 [3]."
+    assert plain.other_address(boat, sources, "What do my flat and my mooring cost?") == boat
+
+
+def test_a_follow_up_keeps_the_year_and_the_former_edition_of_the_question_before_it(tmp_path):
+    guides = small_library(tmp_path, [(f"Council Tax Guide {y}", f"{y}-02-01", [f"The first instalment is due on {d} April {y}."]) for y, d in ((2024, 8), (2025, 14))])
+    earlier = "FROM DOCUMENTS FOR AN EARLIER YEAR"
+    def prompt(question, *before):
+        chat = Writes("It was due on 8 April 2024 {Council Tax Guide 2024|1}.")
+        run(guides.store, chat, question, [(q, "x") for q in before])
+        return chat.final
+    follow = "And when was the first instalment due?"
+    assert earlier in prompt(follow) and earlier in prompt(follow, "What is the single person discount on council tax?")
+    assert earlier not in prompt(follow, "What was the single person discount on council tax in 2024?")
+    assert earlier not in prompt("And the second instalment?", "What was the council tax discount in 2024?", follow)
+    assert plain.in_time("And in 2025?", [("The discount in 2024?", "")]) == "And in 2025?"
+
+    class Editions:
+        pages, old = [(1, 1), (2, 1)], {1: (2, True)}
+    quotes = [(1, "a", "text"), (2, "b", "text")]
+    assert plain.apart(quotes, Editions(), plain.in_time("and the fee?", [("What did the former edition say on noise?", "")])) == (quotes, [])
+    assert plain.apart(quotes, Editions(), plain.in_time("and the fee?", [("What does it say on noise?", "")])) == (quotes[1:], quotes[:1])
+
+
+def test_a_right_duty_is_not_swapped_for_another_sentence_about_the_same_party(tmp_path):
+    clause = "The Tenant shall give the Landlord access for repair on the notice required by law."
+    two = _library(tmp_path, ("Lease", "2024-08-12", [clause + " The Landlord shall give the notice required by law."]))
+    assert plain.duty("The Tenant must provide the notice required by law for repair [1].", two) == clause.rstrip(".") + " [1]."
+    for said, page in (("The seller must provide a receipt within 7 days of the sale [1].", "A receipt must be issued within 7 days of the sale. The seller will not accept returns without a receipt."),
+                       ("The Tenant must pay the deposit within 7 days [1].", "The deposit falls due 7 days after signing. The Tenant will not be given keys without the deposit."),
+                       ("The Tenant must pay the deposit within 7 days [1].", "The deposit falls due 7 days after signing. The Tenant will get the keys on the deposit."),
+                       ("The Traveller must provide a passport copy before departure [1].",
+                        "The Traveller must provide a passport copy before departure. The Traveller will get the tickets with a passport copy before departure.")):
+        assert plain.duty(said, _library(tmp_path / said[4:8] / str(len(page)), ("Terms", "2024-08-12", [page]))) == said
+
+
+def test_a_year_that_stands_elsewhere_in_the_cited_document_is_not_denied(tmp_path):
+    store = small_library(tmp_path, [("Home Insurance Policy", "", ["Period of insurance: 1 January 2024 to 31 December 2024.", "The standard excess for each claim is £250."]),
+                                     ("Season Ticket Terms", "2025-06-20", ["Season 2025/26", "A junior ticket costs £95."]),
+                                     ("Village Bus Timetable", "", ["September 2025 to July 2026", "The last bus leaves the square at 22:40."])]).store
+    for question, said in (("What is the excess on my home insurance for 2024?", "The standard excess for each claim is £250 {Home Insurance Policy|2}."),
+                           ("How much is a junior season ticket for 2026?", "A junior ticket costs £95 {Season Ticket Terms|2}."),
+                           ("When does the last bus go in 2026?", "The last bus leaves the square at 22:40 {Village Bus Timetable|2}.")):
+        assert run(store, Writes(said), question)[-1]["done"]["text"] == re.sub(r"\{.*\}", "[1]", said)
+    late = run(store, Writes("The last bus leaves the square at 22:40 {Village Bus Timetable|2}."), "When does the last bus go in 2028?")[-1]["done"]["text"]
+    assert late == "Your documents don't settle this for 2028: none of them names that year. The last bus leaves the square at 22:40 [1]."
+
+
+def test_the_number_of_a_model_or_an_amount_is_not_a_year(tmp_path):
+    store = small_library(tmp_path, [("Printer Manual", "", ["Models WF-2010 and XL.", "Hold the button for 5 seconds to reset the printer."]),
+                                     ("Supplier Invoices", "", ["Invoice F-2290 was paid on 3 May.", "Invoice F-2291 is open."])]).store
+    reset = "Hold the button for 5 seconds {Printer Manual|2}."
+    assert run(store, Writes(reset), "How do I reset the printer WF-2010?")[-1]["done"]["text"] == "Hold the button for 5 seconds [1]."
+    assert run(store, Writes(reset), "How do I reset the printer WF-2055?")[-1]["done"]["text"] == "Your documents don't say this for WF-2055. Hold the button for 5 seconds [1]."
+    paid = run(store, Writes("It was paid on 3 May {Supplier Invoices|1}."), "When was invoice F-2291 paid?")[-1]["done"]["text"]
+    assert "Your documents don't say this for F-2291." in paid
+    assert plain.years_in("reset the WF-2010") == plain.years_in("can I tow 2000 kg or borrow £2000") == []
+    assert plain.years_in("fees from Jan-2024, mid-2025 and 2026-27") == ["2024", "2025", "2026"] and plain.asked_for("the mid-2025 fee") == ["2025"]
+
+
+def test_two_things_with_a_value_each_are_no_conflict(tmp_path):
+    sources = _library(tmp_path, ("Car Insurance Policy", "", ["You can cancel within 30 days of the start date."]), ("Pet Insurance Policy", "", ["You can cancel within 14 days of the start date."]),
+                       ("Bread", "", ["Bake the loaf for 45 minutes in a hot oven."]), ("Tea Time", "", ["Bake the scones for 12 minutes in a hot oven."]),
+                       ("Kettle Manual", "", ["Covered for 24 months from the date of purchase."]), ("Toaster Manual", "", ["Covered for 12 months from the date of purchase."]))
+    covers = "Your pet policy can be cancelled within 14 days of the start date [2], while your car policy can be cancelled within 30 days of the start date [1]."
+    for question, said in (("How long do I have to cancel my pet and car insurance?", covers),
+                           ("How long does it bake?", "The loaf bakes for 45 minutes in a hot oven [3], while the scones bake for 12 minutes in a hot oven [4]."),
+                           ("How long is the warranty on the kettle and the toaster?",
+                            "The kettle is covered for 24 months from the date of purchase [5], whereas the toaster is covered for 12 months from the date of purchase [6].")):
+        assert plain.two_values(question, said, sources) == said
+    assert "Your documents differ on this" in plain.two_values("How long do I have to cancel?", covers, sources)
+
+
+def test_a_number_that_the_document_spells_out_or_spaces_is_not_from_nowhere(tmp_path):
+    known = ("The Customer gives ninety days' written notice, the Supplier one hundred and eighty days' and the agent forty-five days'. The term is two thousand five hundred hours."
+             " Replace the belt at 120 000 km. Signed on 17 October 2023, box 12 300 mm wide.")
+    said = ("It ends by notice.\n\n- The Customer gives 90 days.\n- The Supplier gives 180 days, the agent 45.\n- The term is 2,500 hours.\n- Replace the belt at 120,000 km."
+            "\n- It was signed on 17/10/23.\n- Box 12 300 mm wide.")
+    assert answer.grounded(said, known) == said
+    for wrong in ("The Customer gives 95 days.", "The Supplier gives 280 days.", "Replace the belt at 130,000 km.", "It was signed on 17/10/22.", "It was signed on 19/10/23."):
+        assert answer.grounded("It ends by notice. " + wrong, known) == "It ends by notice."
+    assert answer.spelled("one hundred and eighty, twenty-one and a hundred") == {"1", "80", "180", "20", "21", "100"}
+    assert answer.spelled("between thirty and sixty days") == {"30", "60"}
+    chat = _Asked("")
+    for right in ("The Customer must give 90 days' notice [1].", "The term is 14 weeks [1].", "It was signed on 17/10/23 [1]."):
+        assert plain.computed(chat, "q", right, known + " fourteen weeks") == right
+    store = small_library(tmp_path, [("Supplier Agreement", "", ["The Customer may end this agreement by giving ninety days' written notice."])]).store
+    says = "The Customer must give 90 days' written notice {Supplier Agreement|1}."
+    assert run(store, Writes(says), "How much notice must the customer give?")[-1]["done"]["text"] == "The Customer must give 90 days' written notice [1]."
+
+
+def test_a_page_of_definitions_does_not_take_a_citation(tmp_path):
+    sources = _library(tmp_path, ("Travel Insurance Policy", "", [
+        "If your bags are lost, let us know within 24 hours of finding out and get a report from the airline.",
+        "Policyholder means the person who bought the cover. Belongings means luggage and personal items. Insurer means Northfield Mutual. Notify means to tell in writing."]),
+                       ("Rental Agreement", "", ["If something breaks, call the office the same day. We fix it at our cost.",
+                                                 "Tenant means the person who rents the home. Landlord means Marlow Homes. Defect means damage to the premises. Report means to tell the landlord."]))
+    for question, said in (("What do I do when an airline loses my bags?", "The policyholder has to notify the insurer promptly about missing belongings [1]."),
+                           ("What do I do when an airline loses my bags?", "You must notify the insurer within 24 hours of finding out and get a report from the airline [1]."),
+                           ("What do I do if something breaks?", "The tenant must report the defect to the landlord on the same day [3].")):
+        assert plain.elsewhere(said, sources, question) == said
+
+
+def test_a_list_for_each_document_keeps_its_lines(tmp_path):
+    sources = _library(tmp_path, ("Car Manual Diesel", "", ["Engine oil 5.2 litres. Coolant 7.1 litres."]), ("Car Manual Petrol", "", ["Engine oil 4.1 litres. Coolant 6.0 litres."]))
+    said = "Diesel:\n- Engine oil 5.2 litres [1]\n- Coolant 7.1 litres [1]\n\nPetrol:\n- Engine oil 4.1 litres [2]\n- Coolant 6.0 litres [2]"
+    assert plain.told_apart(said, sources) == said.replace("7.1 litres", '7.1 litres ("Car Manual Diesel")').replace("6.0 litres", '6.0 litres ("Car Manual Petrol")')
+
+
+def test_there_is_no_fee_with_its_page_is_an_answer(tmp_path):
+    store = small_library(tmp_path, [("Gym Agreement", "", ["You may cancel at any time. There is no fee for cancelling after the first year."])]).store
+    done = run(store, Writes("There is no cancellation fee after the first year {Gym Agreement|1}."), "Is there a cancellation fee after a year?")[-1]["done"]
+    assert done["text"] == "There is no cancellation fee after the first year [1]." and not done["denied"]
+    quotes = [(1, "There is no fee for cancelling.", "text")]
+    asked = _Asked("", {"answered": True, "answer": "Cancelling is free [1]."})
+    assert plain.restated(asked, "Is there a fee?", "There is no fee [1].", answer.Sources(store), quotes) == "There is no fee [1]."
+    for still in ("There is no information on a fee in your documents [1].", "There is no mention of a fee [1].", "There is no exact amount given [1].", "There is no fee."):
+        assert plain.denied(still)
+
+
+def test_a_date_of_birth_or_retirement_is_not_the_date_of_the_page():
+    said = "| Statement date: June 30, 2025 |\n| Normal retirement date | April 1, 2045 |\n| Date of birth | March 3, 2013 |\n\nLast payment\n\nMay 1, 2051\n\n## Date of birth: March 3, 2013"
+    assert [when for _, when in answer.issue_dates(said)] == ["2025-06-30"]

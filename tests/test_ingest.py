@@ -1,4 +1,5 @@
 """Real PDFs through the real reader and store, with made-up vectors in place of the embedding model."""
+import hashlib
 import numpy as np
 import pytest
 from reportlab.pdfgen import canvas
@@ -1224,7 +1225,7 @@ def test_light_level_scan_strips_and_table_join(tmp_path, monkeypatch):
         s = Store(tmp_path / f"t_{tok}.db")
         pdf = tmp_path / f"inv_{tok}.pdf"
         pdf.write_bytes(b"%PDF-1.4\n")
-        doc = s.add_doc(f"h{tok}", pdf, "Invoices")
+        doc = s.add_doc(hashlib.sha256(pdf.read_bytes()).hexdigest(), pdf, "Invoices")
         s.add_page(doc, 1, "ocr", "Net Subtotal 100.00", "", (612.0, 792.0), 0.9, True)
         s.finish(doc, "ocr", 1, json.dumps({
             "text": "Net Subtotal 100.00",
@@ -1353,3 +1354,209 @@ def test_picture_crop_box_clips_bleed_and_preserves_scan_margins(tmp_path):
     ])
     box5 = enrich._picture_crop_box(s.db, doc, 5, [58.3, 266.4, 546.0, 486.0], "ocr")
     assert box5[3] > 570.0
+
+
+def test_what_stands_on_top_of_every_page_is_kept_once(store, tmp_path):
+    f, c = tmp_path / "statement.pdf", canvas.Canvas(str(tmp_path / "statement.pdf"))
+    for page in range(1, 4):
+        c.setFont("Helvetica", 9)
+        c.drawString(72, 760, "Account number 40718822  Sort code 20-11-43")
+        c.drawString(72, 40, "Northwind Bank")
+        c.drawString(500, 40, f"Page {page} of 3")
+        c.setFont("Helvetica", 11)
+        for k in range(12):
+            c.drawString(72, 680 - 20 * k, f"Card payment number {page * 100 + k} to a shop, kept by Northwind Bank for you.")
+        c.showPage()
+    c.save()
+    ingest(store, Vectors(), f)
+    pages = [t for (t,) in store.db.execute("SELECT text FROM pages ORDER BY page")]
+    assert "40718822" in pages[0] and "20-11-43" in pages[0] and pages[0].index("40718822") < pages[0].index("Card payment")
+    assert not any("40718822" in t for t in pages[1:])
+    assert store.db.execute("SELECT count(*) FROM passages WHERE text LIKE '%40718822%'").fetchone() == (1,)
+    assert not any("of 3" in t or t.rstrip().endswith("\nNorthwind Bank") for t in pages)
+
+
+def test_remarks_of_every_kind_are_read_and_links_are_not(store, tmp_path):
+    import pikepdf
+    pdf(tmp_path / "plain.pdf", "The valve must be closed before the cover is removed from the pump.\n" * 2)
+    kinds = ["Text", "FreeText", "Highlight", "Stamp", "Underline", "StrikeOut", "Squiggly", "Caret", "Square", "Circle", "Line", "Ink"]
+    with pikepdf.open(tmp_path / "plain.pdf") as doc:
+        doc.pages[0].Annots = doc.make_indirect(pikepdf.Array([doc.make_indirect(pikepdf.Dictionary(
+            Type=pikepdf.Name.Annot, Subtype=pikepdf.Name("/" + kind), Rect=[90, 715 - 30 * n, 300, 731 - 30 * n], Contents=f"Remark by {kind}")) for n, kind in enumerate([*kinds, "Link", "Popup"])]))
+        doc.save(tmp_path / "draft.pdf")
+    ingest(store, Vectors(), tmp_path / "draft.pdf")
+    text = store.db.execute("SELECT text FROM pages").fetchone()[0]
+    assert [k for k in kinds if f"Remark by {k}" not in text] == []
+    assert "by Link" not in text and "by Popup" not in text
+    assert text.count("The valve must be closed before the cover is removed from the pump.") == 2
+
+
+def test_dots_and_lines_to_write_on_do_not_make_a_page_unreadable(store, tmp_path):
+    from pdfrag.reader import language_like
+    prices = "\n".join(f"{dish} {'.' * 90} {price}" for dish, price in (("Tea", "2.40"), ("Coffee", "3.10"), ("Fish pie", "11.80"), ("Apple crumble", "4.80")))
+    assert ingest(store, Vectors(), pdf(tmp_path / "menu.pdf", prices)) == {"text": 1}
+    assert all(p in store.db.execute("SELECT text FROM pages").fetchone()[0] for p in ("Tea", "2.40", "11.80"))
+    assert language_like("Name: " + "_" * 60 + " Address: " + "_ " * 60 + " Phone and employer: " + "— " * 3 + "-" * 80)
+    assert not language_like("." * 400) and not language_like("(cid:3) ### %%% &&& ... ((( ))) *** ^^^ ~~~ ||| \\\\\\ ///")
+
+
+def scan_with_layer(path, shows, says, mode=3):
+    from PIL import Image, ImageDraw
+    from reportlab.lib.utils import ImageReader
+    im = Image.new("RGB", (1275, 1650), "white")
+    for k, line in enumerate(shows):
+        ImageDraw.Draw(im).text((150, 150 + 60 * k), line, fill="black", font_size=30)
+    c = canvas.Canvas(str(path), pagesize=(612, 792))
+    c.drawImage(ImageReader(im), 0, 0, 612, 792)
+    text = c.beginText(72, 710)
+    text.setFont("Helvetica", 14)
+    text.setTextRenderMode(mode)
+    for line in says:
+        text.textLine(line)
+    c.drawText(text)
+    c.showPage()
+    c.save()
+    return path
+
+
+def test_the_hidden_text_of_a_scan_is_used_until_the_scan_is_read(store, tmp_path):
+    from pdfrag import enrich
+    shows = [f"The tenant of house {n} pays 1,{410 + n} pounds on the first day of each month." for n in range(12)]
+    says = [line.replace("1,4", "7,4").replace("pounds", "poiinds") for line in shows]
+    assert ingest(store, Vectors(), scan_with_layer(tmp_path / "lease.pdf", shows, says)) == {"ocr": 1}
+    text, close = store.db.execute("SELECT text, close FROM pages").fetchone()
+    assert "7,412 poiinds" in text and close == 1
+
+    class Eyes:
+        sees = True
+
+    class Ocr:
+        def read(self, _, **how):
+            return "\n".join(shows)
+    enrich.rescan(store, Vectors(), Eyes(), 1, ocr=Ocr())
+    text, close, note = store.db.execute("SELECT text, close, note FROM pages").fetchone()
+    assert "1,412 pounds" in text and "poiinds" not in text and (close, note) == (0, "read closely")
+    assert not store.db.execute("SELECT 1 FROM passages WHERE text LIKE '%poiinds%'").fetchone()
+    assert ingest(store, Vectors(), scan_with_layer(tmp_path / "poster.pdf", [], shows, mode=0)) == {"text": 1}
+    assert ingest(store, Vectors(), scan_with_layer(tmp_path / "clean.pdf", shows, shows)) == {"text": 1}
+
+
+def test_a_layer_with_many_misread_pages_is_read_again_as_a_whole():
+    from types import SimpleNamespace
+    from pdfrag.ingest import trust_layers
+    from pdfrag.reader import LAYER
+    pages = lambda texts: [SimpleNamespace(by_dir={0: [SimpleNamespace(text=t)]}) for t in texts]
+    good, bad = "Bake for 20 minutes at 5 kW, 40 dB.", "2 Cupfuls of Flour J^ Teaspoonful of Salt"
+    for texts, left in (([good] * 9 + [bad], 1), ([good, bad, good], 3), ([good] * 3, 0)):
+        states = [("ocr", LAYER)] * len(texts)
+        trust_layers(pages(texts), states)
+        assert sum(s == ("ocr", LAYER) for s in states) == left and all(s in (("ocr", LAYER), ("text", "")) for s in states)
+    states = [("ocr", ""), ("text", "")]
+    trust_layers(pages([bad, bad]), states)
+    assert states == [("ocr", ""), ("text", "")]
+
+
+def test_a_scan_pasted_under_a_typed_title_is_read_and_the_title_stays(store, tmp_path):
+    from PIL import Image, ImageDraw
+    from reportlab.lib.utils import ImageReader
+    from pdfrag import enrich
+    clauses = [f"Clause {n}. The tenant pays {1000 + 7 * n} pounds on day {n} of each month to a landlord." for n in range(40)]
+    letter = Image.new("RGB", (1300, 1700), "white")
+    for k, line in enumerate(clauses):
+        ImageDraw.Draw(letter).text((60, 40 + 40 * k), line, fill="black", font_size=25)
+    photo = Image.radial_gradient("L").resize((1300, 1700)).convert("RGB")
+    for name, picture in (("exhibit", letter), ("cover", photo)):
+        c = canvas.Canvas(str(tmp_path / f"{name}.pdf"), pagesize=(612, 792))
+        c.setFont("Helvetica", 14)
+        c.drawString(72, 740, "Exhibit A: the signed lease of 14 Quay Street")
+        c.drawImage(ImageReader(picture), 72, 100, 468, 612)
+        c.showPage()
+        c.save()
+    assert ingest(store, Vectors(), tmp_path / "cover.pdf") == {"text": 1}
+    assert ingest(store, Vectors(), tmp_path / "exhibit.pdf") == {"ocr": 1}
+    text, close = store.db.execute("SELECT text, close FROM pages WHERE doc = 2").fetchone()
+    assert "14 Quay Street" in text and close == 1
+
+    class Eyes:
+        sees = False
+
+    class Ocr:
+        says = "Exhibit A: the signed lease of 74 Quay Street\n" + "\n".join(clauses)
+
+        def read(self, _, **how):
+            return self.says
+    enrich.rescan(store, Vectors(), Eyes(), 2, ocr=Ocr())
+    text = store.db.execute("SELECT text FROM pages WHERE doc = 2").fetchone()[0]
+    assert "Clause 37. The tenant pays 1259 pounds" in text and "the signed lease of 14 Quay Street" in text
+    assert enrich.typed("Exhibit A: the lease\n\n[picture]", enrich.document.from_markdown("Exhibit A: the lease\n\nClause 1.")) == []
+
+
+def test_no_row_of_a_table_is_lost_where_the_two_halves_of_a_page_are_joined():
+    from pdfrag.enrich import _join_strips
+    foes = "goblins wolves bandits cultists rats skeletons stirges kobolds".split()
+    tables = {"foes": [f"| {k} | {1 + k % 3}d{4 + 2 * (k % 3)} {foes[k * 3 % 8]} |" for k in range(1, 41)],
+              "coins": [f"| {k} | {k * 10} gp and a gem worth {k * 5} gp |" for k in range(1, 41)],
+              "words": [f"| {a} {b} | in the {b} |" for a in ("red", "tall", "old", "wet") for b in ("cellar", "attic", "chapel", "stable", "orchard")]}
+    head = ["| d20 | Result |", "| --- | --- |"]
+    for name, rows in tables.items():
+        for shared in range(4):
+            upper, lower = rows[:15 + shared], rows[15:]
+            for top, low in ((upper, lower), (upper, head + lower if shared else lower), (upper[:-1] + [upper[-1][:-9]] if shared > 1 else upper, lower)):
+                got = _join_strips(["\n".join(head + top), "\n".join(low)]).splitlines()
+                assert [r for r in got if r in rows] == rows, (name, shared)
+    for upper, lower in (("| 5 | mg | Adult |", "| 5 | mcg | Adult |"), ("| 5 | +10% | Adult |", "| 5 | -10% | Adult |"),
+                         ("| 1.234 | L | Adult |", "| 1,234 | L | Adult |"), ("| 5 | mg/mL | Adult |", "| 5 | mg·mL | Adult |")):
+        assert _join_strips([f"| Dose | Unit | Who |\n| --- | --- | --- |\n{upper}", lower]).endswith(f"{upper}\n{lower}")
+    bill = "Terms: payment within 30 days.\nThank you for your order, which left our yard today.\nGoods stay ours until they are paid."
+    assert _join_strips([bill, "hank you for vour order, which left our yard today.\nGoods stay ours until they are paid.\nNo returns."]) == bill + "\n\nNo returns."
+
+
+class ReadsTo:
+    """A text recognition that gives these texts, page by page."""
+    def __init__(self, texts):
+        self.texts = iter(texts)
+
+    def read(self, _, prompt="", **how):
+        return "" if prompt.startswith("Table") else next(self.texts)
+
+
+def scanned(path, pages):
+    from PIL import Image, ImageDraw
+    drawn = []
+    for page in pages:
+        drawn.append(Image.new("RGB", (1275, 1650), "white"))
+        for k, line in enumerate(page.split("\n")):
+            ImageDraw.Draw(drawn[-1]).text((150, 150 + 40 * k), line, fill="black", font_size=30)
+    drawn[0].save(path, save_all=True, append_images=drawn[1:], resolution=150)
+    return path
+
+
+def as_read(store, path, pages):
+    """The text of the pages of a scan when the text recognition reads these texts on them."""
+    from types import SimpleNamespace
+    from pdfrag import enrich
+    assert ingest(store, Vectors(), scanned(path, pages)) == {"ocr": len(pages)}
+    doc = store.db.execute("SELECT max(id) FROM docs").fetchone()[0]
+    enrich.rescan(store, Vectors(), SimpleNamespace(sees=False), doc, ocr=ReadsTo(pages))
+    return [t for t, in store.db.execute("SELECT text FROM pages WHERE doc = ? ORDER BY page", (doc,))]
+
+
+def test_what_tells_one_scanned_page_from_the_next_stays_at_its_top_and_foot(store, tmp_path):
+    says = ["A ruined tower stands on the ridge and two herons nest in its stair.", "Salt pans, long abandoned, where a hermit trades eels.",
+            "The ford is guarded by a toll keeper who died a year ago.", "Birch wood with one lit window that nobody has ever reached."]
+    made = lambda top, foot: [f"{t}\n\n{s}\n\n{f}" for t, s, f in zip(top, says, foot)]
+    foot = [f"Total due: {x}" for x in ("412.50", "98.00", "1,077.25", "36.10")]
+    read = as_read(store, tmp_path / "hexes.pdf", made([f"# Hex {n}" for n in ("0704", "0705", "0811", "0902")], foot))
+    assert all(f"Hex {n}" in t and f in t for n, t, f in zip(("0704", "0705", "0811", "0902"), read, foot))
+    read = as_read(store, tmp_path / "minutes.pdf", made(["Parish minutes of 1923"] * 4, [f"Page {n} of 9" for n in (3, 4, 5, 6)]))
+    assert [t.count("Parish minutes of 1923") for t in read] == [1, 0, 0, 0] and not any("of 9" in t for t in read)
+
+
+def test_a_table_at_the_top_of_a_scanned_page_keeps_its_own_header(store, tmp_path):
+    rumours = "# Rumours\n\nAsk the ferryman.\n\n| d6 | Rumour |\n| --- | --- |\n| 1 | The Baron is dead |\n| 2 | The mill is haunted |\n| 3 | Eels can talk |"
+    for n, (table, first) in enumerate({"| d8 | Monster |\n| --- | --- |\n| 1 | Goblins |\n| 2 | Wolves |": "| d8 | Monster |",
+                                        "| Item | Price |\n| --- | --- |\n| Rope | 1 gp |\n| Lamp | 5 gp |": "| Item | Price |",
+                                        "| 4 | The ferry is late |\n| 5 | Rain is coming |": "| d6 | Rumour |",
+                                        "| 4 | The ferry is late |\n| --- | --- |\n| 5 | Rain is coming |": "| d6 | Rumour |"}.items()):
+        text = as_read(store, tmp_path / f"{n}.pdf", [rumours + "\n" * n, table + "\n\nRoll once each night."])[1]
+        assert text.startswith(first) and text.count("Rumour") == ("Rumour" in first), text

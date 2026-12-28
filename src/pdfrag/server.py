@@ -2,6 +2,8 @@
 
 Server mode (`--serve ADDRESS`, an explicit setting) listens on one tailnet address instead, never on all interfaces or the LAN, with a token that
 is kept in the data folder so that the address can be bookmarked."""
+import contextlib
+import hashlib
 import hmac
 import ipaddress
 import os
@@ -12,16 +14,25 @@ import pathlib
 import re
 import secrets
 import shutil
+import socket
 import sqlite3
+import sys
+import tempfile
+import time
 import traceback
 import urllib.parse
 
+from . import once
 from .reader import ReaderError
 
 HOST = "127.0.0.1"
 WEB = pathlib.Path(__file__).with_name("web")
 MAX_BODY = 1 << 20
 MAX_UPLOAD = 2 << 30
+TICKET = 300
+TELLS = sys.platform.startswith("linux")
+OPEN = {("get", "index"), ("get", "app"), ("get", "style"), ("get", "notices"), ("post", "api_session")}
+PICTURES = {("get", "api_page"), ("get", "api_cover")}
 
 
 TAILNET = ipaddress.ip_network("100.64.0.0/10")  # tailnet addresses (carrier-grade NAT space, never a home LAN)
@@ -39,8 +50,8 @@ def serve_address(given):
 
 
 def app_size(app):
-    from .app import POINTER, folder_size
-    return folder_size(app.home, skip=(POINTER,))
+    from .app import STAYS, folder_size
+    return folder_size(app.home, skip=STAYS)
 
 
 def kept_token(home):
@@ -54,36 +65,88 @@ def kept_token(home):
     return path.read_text().strip()
 
 
+def same(given, right):
+    return hmac.compare_digest((given or "").encode("utf-8", "replace"), right.encode())
+
+
+def whose(address):
+    """The number of the user whose program is at the other end of a connection on this computer, or None: only Linux tells."""
+    ip = f"{int.from_bytes(socket.inet_aton(address[0]), sys.byteorder):08X}"
+    for table, name in (("tcp", ip), ("tcp6", "0000000000000000FFFF0000" + ip)):
+        try:
+            rows = pathlib.Path("/proc/net", table).read_text().splitlines()[1:]
+        except OSError:
+            continue
+        for row in map(str.split, rows):
+            if row[1] == f"{name}:{address[1]:04X}":
+                return int(row[7])
+    return None
+
+
 class Server(http.server.ThreadingHTTPServer):
     daemon_threads = True
     desktop = None  # the file dialogs, when the app runs in its own window
+    leaving = False
 
     def __init__(self, app, port=0, host=None, names=()):
         """host: server mode's address (checked by serve_address), with its token kept in the app's folder; names: other names of that host, such
         as its tailnet name, that the browser may use in the address bar."""
         self.host = serve_address(host) if host else HOST
         self.app, self.token = app, kept_token(app.home) if host else secrets.token_urlsafe(24)
+        self.pictures, self.tickets = hmac.new(self.token.encode(), b"pictures", hashlib.sha256).hexdigest(), {}
         super().__init__((self.host, port), Handler)
         self.names = {f"{self.host}:{self.server_port}", f"localhost:{self.server_port}", *(f"{n}:{self.server_port}" for n in names)}
     @property
     def url(self):
         return f"http://{self.host}:{self.server_port}/?token={self.token}"
 
+    def entry(self):
+        """What to start a browser with. The list of processes shows it to every user of the computer. Where the system tells whose a connection is, it is
+        an address that opens the app only once, only for a while and only for this user. Elsewhere it is a page that only this user can read, and that
+        goes on to such an address."""
+        for old in [t for t, (end, _) in list(self.tickets.items()) if end < time.monotonic()]:
+            self.forget(old)
+        ticket = secrets.token_urlsafe(24)
+        address, page = f"http://{self.host}:{self.server_port}/?ticket={ticket}", None
+        if not TELLS:
+            fd, page = tempfile.mkstemp(prefix="pdf-library-", suffix=".html", dir=once.own())
+            with os.fdopen(fd, "w", encoding="utf-8") as f:
+                f.write(f'<!doctype html><meta charset="utf-8"><title>PDF Library</title><meta http-equiv="refresh" content="0;url={address}"><a href="{address}">Open PDF Library</a>')
+        self.tickets[ticket] = time.monotonic() + TICKET, page
+        return pathlib.Path(page).as_uri() if page else address
+
+    def redeem(self, ticket, peer):
+        if self.tickets.get(ticket, (0, None))[0] < time.monotonic() or TELLS and whose(peer) not in (0, os.getuid()):
+            return False
+        return self.forget(ticket)
+
+    def forget(self, ticket):
+        """Whether the ticket was still there."""
+        kept = self.tickets.pop(ticket, None)
+        if kept and kept[1]:
+            once.drop(pathlib.Path(kept[1]))
+        return kept is not None
+
+    def server_close(self):
+        super().server_close()
+        for ticket in list(self.tickets):
+            self.forget(ticket)
+
 
 class Handler(http.server.BaseHTTPRequestHandler):
     def log_message(self, *_):
         pass
 
-    def allowed(self):
-        """Another website open in the browser can reach this port too, so the Host, the Origin and the token must all fit."""
+    def allowed(self, method, name):
+        """Another website open in the browser can reach this port too, so the Host, the Origin and the token must all fit. The token comes in a header
+        that only the app's own page sets: a cookie would go to every server on this computer. Pictures have a key of their own in their address. The
+        page itself holds nothing of the library, and gets the token for what its address or an earlier visit gave it."""
         if self.headers.get("Host") not in self.server.names:
             return False
         origin = self.headers.get("Origin")
         if origin and urllib.parse.urlsplit(origin).netloc not in self.server.names:
             return False
-        cookie = re.search(r"pdfrag=([\w-]+)", self.headers.get("Cookie") or "")
-        given = self.query.get("token") or (cookie and cookie[1]) or ""
-        return hmac.compare_digest(given, self.server.token)
+        return (method, name) in OPEN or (method, name) in PICTURES and same(self.query.get("key"), self.server.pictures) or same(self.headers.get("X-Pdfrag") or self.query.get("token"), self.server.token)
 
     def reply(self, body, kind="application/json", code=200, **headers):
         data = body if isinstance(body, bytes) else json.dumps(body, ensure_ascii=False).encode()
@@ -100,11 +163,11 @@ class Handler(http.server.BaseHTTPRequestHandler):
     def handle_one(self, method):
         parts = urllib.parse.urlsplit(self.path)
         self.query = dict(urllib.parse.parse_qsl(parts.query))
-        if not self.allowed():
+        name = (parts.path.strip("/").replace("/", "_") or "index").split(".")[0]
+        if not self.allowed(method, name):
             return self.reply({"error": "Open the app from its own window."}, code=403)
-        name = parts.path.strip("/").replace("/", "_") or "index"
         try:
-            run = getattr(self, f"{method}_{name.split('.')[0]}", None)
+            run = getattr(self, f"{method}_{name}", None)
             if run is None:
                 return self.reply({"error": "not found"}, code=404)
             run()
@@ -134,7 +197,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
 
     def get_index(self):
         page = (WEB / "index.html").read_bytes()
-        self.reply(page, "text/html; charset=utf-8", Set_Cookie=f"pdfrag={self.server.token}; HttpOnly; SameSite=Strict; Path=/", Cache_Control="no-store",
+        self.reply(page, "text/html; charset=utf-8", Set_Cookie="pdfrag=; Max-Age=0; HttpOnly; SameSite=Strict; Path=/", Cache_Control="no-store",
                    Content_Security_Policy="default-src 'self'; img-src 'self' blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; frame-ancestors 'none'")
 
     def asset(self, name):
@@ -158,13 +221,18 @@ class Handler(http.server.BaseHTTPRequestHandler):
     def get_api_state(self):
         self.reply({**self.server.app.state(), "desktop": self.server.desktop is not None})
 
+    def kept(self, seconds):
+        """Pictures may be kept by the browser only under an address that names the file's content."""
+        row = self.server.app.store.db.execute("SELECT sha256 FROM docs WHERE id = ?", (int(self.query["doc"]),)).fetchone()
+        return f"private, max-age={seconds}" if row and self.query.get("sum") == row[0][:16] else "no-store"
+
     def get_api_page(self):
         box = [float(v) for v in self.query["box"].split(",")] if self.query.get("box") else None
         png = self.server.app.picture(int(self.query["doc"]), int(self.query["page"]), box, 320 if self.query.get("small") else 1000, int(self.query.get("width") or 0))
-        self.reply(png, "image/png", Cache_Control="private, max-age=3600")
+        self.reply(png, "image/png", Cache_Control=self.kept(3600))
 
     def get_api_cover(self):
-        self.reply(self.server.app.cover(int(self.query["doc"])), "image/jpeg", Cache_Control="private, max-age=86400")
+        self.reply(self.server.app.cover(int(self.query["doc"])), "image/jpeg", Cache_Control=self.kept(86400))
 
     def get_api_text(self):
         row = self.server.app.store.db.execute("SELECT text, status, note FROM pages WHERE doc = ? AND page = ?",
@@ -172,6 +240,12 @@ class Handler(http.server.BaseHTTPRequestHandler):
         self.reply(dict(zip(("text", "status", "note"), row or ("", "", "no such page"))))
 
     # --- actions
+
+    def post_api_session(self):
+        b = self.body()
+        if not self.server.redeem(str(b.get("ticket")), self.client_address) and not same(str(b.get("token")), self.server.token):
+            return self.reply({"error": "Open the app from its own window."}, code=403)
+        self.reply({"token": self.server.token, "pictures": self.server.pictures}, Cache_Control="no-store")
 
     def post_api_place(self):
         b = self.body()
@@ -199,8 +273,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
         self.reply({"ok": True})
 
     def post_api_again(self):
-        self.server.app.index_again(self.body()["ids"])
-        self.reply({"ok": True})
+        self.reply({"gone": self.server.app.index_again(self.body()["ids"])})
 
     def post_api_ask(self):
         b = self.body()
@@ -230,6 +303,19 @@ class Handler(http.server.BaseHTTPRequestHandler):
         bad = [p for p in paths if not pathlib.Path(p).exists()]
         n = sum(app.watch(p) if pathlib.Path(p).is_dir() and b.get("watch") else app.add([p]) for p in paths)
         self.reply({"queued": n, "not_found": bad})
+
+    def post_api_show(self):
+        """The program was started once more: it hands over its files, and this copy comes to the front."""
+        b, desktop, address = self.body(), self.server.desktop, ""
+        if self.server.leaving:
+            return self.reply({"error": "the app is closing"}, code=503)
+        if b.get("paths"):
+            self.server.app.add([str(p) for p in b["paths"]])
+        if b.get("show") and desktop and not b.get("browser"):
+            desktop.show()
+        elif b.get("show"):
+            address = self.server.entry()
+        self.reply({"open": address})
 
     def post_api_pick(self):
         """Let the user choose files or a folder in the desktop's own dialog, and add them."""
@@ -325,7 +411,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
 
     def post_api_set(self):
         b = self.body()
-        self.server.app.choose(str(b["name"]), str(b["value"]))
+        self.server.app.choose(str(b["name"]), str(b["value"]), fetch=bool(b.get("fetch")))
         self.reply({"ok": True})
 
     def post_api_unwatch(self):

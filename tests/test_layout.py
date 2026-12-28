@@ -2,6 +2,7 @@
 import io
 
 import pypdfium2 as pdfium
+import pytest
 from reportlab.pdfgen import canvas
 
 from pdfrag import document, layout
@@ -575,3 +576,165 @@ def test_a_paragraph_that_begins_in_bold_stays_one_paragraph():
     assert read("The maximum is 600 mg. This", "ceiling applies to all.", gap=30)[0][0] == "heading"
     assert read("The maximum is 600 mg. This", "ceiling applies to all.", size=14)[0][0] == "heading"
     assert read("Limits. Deep water", "Waves in deep water.")[0][0] == "heading"
+
+
+def test_a_long_paragraph_is_cut_between_sentences_and_not_inside_numbers():
+    from pdfrag.document import LIMIT, cut
+    says = " ".join(f"Under clause 4.2.{k} the dose is 2.5 mg per hour, which costs 1,410.50 pounds." for k in range(30))
+    pieces = cut(says)
+    assert len(pieces) > 2 and " ".join(pieces) == says and all(p.endswith("pounds.") for p in pieces)
+    endless = " ".join(f"{k}.25 mg," for k in range(400))
+    assert " ".join(cut(endless)) == endless and all(len(p) <= LIMIT for p in cut(endless))
+    chinese = "剂量为每小时2.5毫克。" * 200
+    assert "".join(cut(chinese)).replace(" ", "") == chinese and len(cut(chinese)) > 1
+
+
+def test_a_repeated_line_is_kept_where_it_stands_first_unless_the_pages_say_it_too():
+    from pdfrag.document import drop_furniture
+    tops = [f"Annual Report 2024 | {n}" for n in range(11, 23)]
+    assert [(i, b.text) for i, b in drop_furniture(_pages(tops))] == [(0, tops[0])]
+    assert drop_furniture(_pages(tops, body="This is the annual report 2024 of the bridge council.")) == []
+    assert drop_furniture(_pages([f"Page {n} of 3" for n in (1, 2, 3)])) == []
+    assert [(i, b.text) for i, b in drop_furniture(_pages(["", "", *["Case 24-118"] * 6]))] == [(2, "Case 24-118")]
+
+
+def test_a_large_number_that_does_not_count_the_pages_is_a_title():
+    def tops(texts, size):
+        pages = _pages(texts)
+        for p in pages:
+            p.by_dir[0][0].size = size
+        return _left(pages)
+    assert tops(["2031", "42", "7", "1914"], 24.0) == ["2031", "42", "7", "1914"]
+    assert tops(["2031", "42", "7", "1914"], 9.0) == [""] * 4
+    assert tops(["11", "12", "13", "14"], 24.0) == [""] * 4 and tops(["", "", "2"], 24.0) == [""] * 3
+
+
+def ruled(c, xs, ys):
+    for y in ys:
+        c.line(xs[0], y, xs[-1], y)
+    for x in xs:
+        c.line(x, ys[0], x, ys[-1])
+
+
+def banded_table(c, bold=True):
+    xs, y = (54, 200, 320, 440, 550), 700
+    c.setFont("Helvetica-Bold", 9)
+    c.drawString(54, 760, "What you pay for care")
+    c.setFillGray(0.2)
+    c.rect(54, y, 496, 24, stroke=0, fill=1)
+    c.setFillGray(1)
+    c.setFont("Helvetica-Bold" if bold else "Helvetica", 9)
+    for x, words in zip(xs, (["Service"], ["Choice plan,", "in network"], ["Choice plan,", "out of network"], ["Notes"])):
+        for k, w in enumerate(words):
+            c.drawString(x + 5, y + 14 - 10 * k, w)
+    c.setFillGray(0)
+    c.setFont("Helvetica", 9)
+    for r, row in enumerate((("Checkups", "$0", "40%", "One a year"), ("Telehealth", "$25", "Not covered", "See note 1"), ("X-ray", "$40", "40%", ""), ("Hospice", "$0", "40%", ""))):
+        for k, w in enumerate(row):
+            c.drawString(xs[k] + 5, y - 18 * (r + 1) + 5, w)
+    ruled(c, xs, [y - 18 * r for r in range(5)])
+
+
+@pytest.mark.parametrize("bold", [True, False])
+def test_a_tinted_band_on_a_drawn_table_names_its_columns(bold):
+    text = read(lambda c: banded_table(c, bold))
+    assert "| Service | Choice plan, in network | Choice plan, out of network | Notes |\n| Checkups | $0 | 40% | One a year |\n| Telehealth | $25 | Not covered |" in text.replace("| --- | --- | --- | --- |\n", "")
+    buf = io.BytesIO()
+    c = canvas.Canvas(buf, pagesize=(595, 842))
+    banded_table(c, bold)
+    c.save()
+    table = next(b for b in document.layout([layout.Page(pdfium.PdfDocument(buf.getvalue())[0])])[0] if b.kind == "table")
+    assert table.header and table.rows[0][2] == "Choice plan, out of network" and len(table.rows) == 5
+
+
+def test_a_tinted_title_does_not_replace_the_header_of_a_table():
+    def draw(c):
+        c.setFillGray(0.8)
+        c.rect(54, 700, 300, 20, stroke=0, fill=1)
+        c.setFillGray(0)
+        c.setFont("Helvetica-Bold", 9)
+        c.drawString(60, 706, "Fee schedule")
+        c.drawString(240, 706, "Standard plan")
+        for r, row in enumerate((("Service", "Price"), ("Checkup", "$20"), ("X-ray", "$40"), ("Cast", "$90"))):
+            c.setFont("Helvetica" if r else "Helvetica-Bold", 9)
+            for k, w in enumerate(row):
+                c.drawString(60 + 180 * k, 687 - 18 * r, w)
+        ruled(c, (54, 234, 354), [700 - 18 * r for r in range(5)])
+    text = read(draw)
+    assert "| Service | Price |" in text and "| Fee schedule |" not in text
+
+
+def raised(*rows, size=11, share=0.65, rise=0.33):
+    def draw(c):
+        for n, row in enumerate(rows):
+            t = c.beginText(60, 720 - 40 * n)
+            for k, x in enumerate(row):
+                t.setFont("Helvetica", size * share if k % 2 else size)
+                t.setRise(size * rise if k % 2 else 0)
+                t.textOut(x)
+            c.drawText(t)
+    return read(draw)
+
+
+@pytest.mark.parametrize("share,rise", [(0.65, 0.33), (0.7, 0.36), (0.58, 0.5), (0.83, 0.33)])
+def test_a_raised_mark_is_not_a_digit_of_the_number_before_it(share, rise):
+    text = raised(["The works made 1,250", "3", " tonnes at 14", "2", " sites."], ["North 410", "1"], ["It held 3.2 × 10", "6", " cells and 5 × 10", "-3", " g."],
+                  ["Both 86", "1,2", " and 7", "12", "."], share=share, rise=rise)
+    assert "1,250 ³ tonnes at 14 ² sites." in text and "North 410 ¹" in text
+    assert "3.2 × 10^6 cells and 5 × 10^-3 g." in text
+    assert "Both 86 ¹,² and 7 ¹²." in text
+
+
+def test_a_raised_mark_before_a_number_stays_apart_and_units_and_ordinals_stay_whole():
+    text = raised(["", "1", "2024 figures"], ["An area of 12 m", "2", " on the 21", "st", " of May"], ["The code is 4101 and 12.5"], ["They held 4 × 10", "6", "cells for 6", "1", "/2 years"], ["Pay within 10", "2", " days"], ["Others found the same.", "12", " Next"])
+    assert "¹ 2024 figures" in text
+    assert "12 m2 on the 21st of May" in text and "4101 and 12.5" in text and "4 × 10^6 cells for 6 ¹/2 years" in text and "within 10² days" in text and "the same.12 Next" in text
+
+
+def form_page(name, allergy, bus, first):
+    head = lambda t: layout.Block("heading", (0, 0, 9, 9), t, 12, level=2)
+    text = lambda t: layout.Block("text", (0, 0, 9, 9), t, 10)
+    if first:
+        return [text("Alder Creek School. One form for each child."), head("1. The child"),
+                layout.Block("table", (0, 0, 9, 9), size=10, rows=[["Full name", "Date of birth"], [name, "March 3, 2013"], ["Home address", "Languages"], ["418 Larkspur Bend", "English"]]),
+                head("2. How the child goes home"), text(bus)]
+    return [head("5. Health"), text("Allergies, and what happens"), text(allergy), text("Medicine at school"), text("Anything else"), head("6. Permissions"),
+            layout.Block("table", (0, 0, 9, 9), size=10, rows=[["Photos on the website", "Yes"], ["The nurse may give acetaminophen", "No"]])]
+
+
+def sections(pages):
+    return [[(section, text) for _, section, text, _ in made] for made in document.passages(pages)]
+
+
+def test_two_copies_of_a_form_say_whose_they_are():
+    pages = [form_page("Petra Holloway", "", "Bus route 5", True), form_page("", "Tree nuts: hives.", "", False),
+             form_page("Jonas Holloway", "", "After-school care", True), form_page("", "Penicillin: rash. No food allergies.", "", False)]
+    pages[0].insert(0, layout.Block("text", (0, 0, 9, 9), "Student Information Form", 10))
+    found = sections(pages)
+    for number, name, words in ((0, "Petra", "Bus route 5"), (1, "Petra", "Tree nuts"), (2, "Jonas", "After-school"), (3, "Jonas", "Penicillin")):
+        section = next(s for s, t in found[number] if words in t)
+        assert f"(Full name: {name} Holloway)" in section, section
+
+
+def test_a_page_of_a_third_copy_does_not_get_the_name_of_the_second():
+    signed = lambda n, a: form_page("", a, "", False) + [layout.Block("text", (0, 0, 9, 9), f"Signed for the child {n}", 10)]
+    pages = [form_page("Alice Reed", "", "Bus route 5", True), signed("Alice Reed", "Tree nuts"), form_page("Bob Stone", "", "Walks", True), signed("Carol Marsh", "Penicillin")]
+    found = sections(pages)
+    assert all("Alice Reed" in s for s, _ in found[1]) and not any("Bob" in s for s, _ in found[3])
+    for rows in ([["Given name", "Surname"], ["Carol", "Marsh"]], [["Name", "Carol"]], [["Child", "Carol", "Marsh"]]):
+        pages[3] = form_page("", "Penicillin", "", False) + [layout.Block("table", (0, 0, 9, 9), size=10, rows=rows)]
+        assert not any("Bob" in s for s, _ in sections(pages)[3]), rows
+    pages[3] = form_page("", "Penicillin", "", False) + [layout.Block("table", (0, 0, 9, 9), size=10, rows=[["Given name", "Surname"], ["Bob", "Stone"]])]
+    assert all("Bob Stone" in s for s, _ in sections(pages)[3])
+    pages[3] = signed("Bob Stone", "Penicillin")
+    assert all("Bob Stone" in s for s, _ in sections(pages)[3])
+
+
+def test_a_line_that_names_the_copy_is_used_and_page_numbers_and_other_subjects_are_not():
+    line = lambda t: layout.Block("text", (0, 0, 9, 9), t, 10)
+    named = [[line(f"Page 2. Health and permissions for: {n}")] + form_page("", a, "", False) for n, a in (("Petra Holloway", "Tree nuts"), ("Jonas Holloway", "Penicillin"))]
+    assert any("for: Jonas Holloway)" in s and "Penicillin" in t for s, t in sections(named)[1])
+    counted = [[line(f"Page {n} of 20")] + form_page("", a, "", False) for n, a in ((2, "Tree nuts"), (4, "Penicillin"))]
+    assert not any("(" in s for made in sections(counted) for s, _ in made)
+    goblin, orc = ([layout.Block("heading", (0, 0, 9, 9), n, 14, level=1), line("Small and quick" if n == "Goblin" else "Large and slow")] + form_page("", n, "", False) for n in ("Goblin", "Orc"))
+    assert not any("(" in s for made in sections([goblin, orc]) for s, _ in made)

@@ -297,7 +297,7 @@ def keyboard(t, _):
 def model_ready(page, most=300):
     """Wait until the app's language model is loaded (or answers are off). evaluate awaits the fetch; wait_for_function did not (ux-2: technician)."""
     for _ in range(most // 2):
-        if page.evaluate("async () => { const s = await (await fetch('api/state')).json(); return s.search_only || (s.ready.answers && !s.loading); }"):
+        if page.evaluate("async () => { const s = await (await call('api/state')).json(); return s.search_only || (s.ready.answers && !s.loading); }"):
             return
         page.wait_for_timeout(2000)
     raise TimeoutError("the language model did not start")
@@ -384,7 +384,7 @@ def desktop_ttrpg(t, a):
     if "(TTRPG)" not in p.locator("label", has=p.locator("input[name=pack][value=ttrpg]")).inner_text():
         raise AssertionError("Library type does not offer TTRPG sourcebooks")
     t.click("input[name=pack][value=ttrpg]", "Chose the library type TTRPG sourcebooks, before adding any book", "library-type", 1200)
-    if not p.evaluate("async () => (await (await fetch('api/state')).json()).pack === 'ttrpg'"):
+    if not p.evaluate("async () => (await (await call('api/state')).json()).pack === 'ttrpg'"):
         raise AssertionError("the library type did not change")
     t.click("#tab-ask", "Went back")
     t.click("#welcome-folder", "Chose to add a folder", None, 1500)
@@ -393,8 +393,8 @@ def desktop_ttrpg(t, a):
         t.click("#path-form button", "Typed the folder and added it")
     expect(p.locator("#docs tr", has_text=re.compile("Ready|Searchable")).first).to_be_visible(timeout=600000)
     t.step("The first book can be searched while the others are still being added", "first-ready")
-    t.until("async () => { const s = await (await fetch('api/state')).json(); return s.docs.length >= 8 && !s.waiting.length && s.docs.every(d => d.status !== 'working'); }", 1800)
-    bad = p.evaluate("async () => (await (await fetch('api/state')).json()).docs.filter(d => d.status !== 'done').map(d => d.file + ': ' + d.note)")
+    t.until("async () => { const s = await (await call('api/state')).json(); return s.docs.length >= 8 && !s.waiting.length && s.docs.every(d => d.status !== 'working'); }", 1800)
+    bad = p.evaluate("async () => (await (await call('api/state')).json()).docs.filter(d => d.status !== 'done').map(d => d.file + ': ' + d.note)")
     p.wait_for_timeout(2500)
     t.step("All books are added" + (f"; not readable: {bad}" if bad else ""), "added")
     if bad:
@@ -572,8 +572,8 @@ def main():
             if name not in ("first-run", "desktop", "desktop-ttrpg"):  # each task starts with the language model running and loaded (ux-2: cook asked while it restarted)
                 model_ready(page)
             if name == "student":  # the file that the student drops is not in the library yet, also after an earlier recording
-                page.evaluate(r"""async () => { const s = await (await fetch('api/state')).json(), ids = s.docs.filter(d => /^reading list(?: \(\d+\))?\.pdf$/.test(d.file)).map(d => d.id);
-                    if (ids.length) await fetch('api/remove', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ids }) }); }""")
+                page.evaluate(r"""async () => { const s = await (await call('api/state')).json(), ids = s.docs.filter(d => /^reading list(?: \(\d+\))?\.pdf$/.test(d.file)).map(d => d.id);
+                    if (ids.length) await call('api/remove', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ids }) }); }""")
                 page.reload()
             page.wait_for_timeout(600)
             t = Task(page, a.out, name, who, goal)
